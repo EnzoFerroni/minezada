@@ -467,6 +467,9 @@
 	quest.18C4838499E4AB07.title: "Minério que se planta"
 	quest.18C4838499E4AB07.quest_subtitle: "Comece por aqui"
 	quest.18C4838499E4AB07.quest_desc: ["O &eMystical Agriculture&r faz &esementes de recursos&r: ferro, carvão, diamante, até bichos. Elas crescem como trigo.", "", "Tudo começa com a &eessência de inferium&r. Mine o &eminério de inferium&r nas cavernas (ele também cai de bichos).", "", "Dica: &eU&r em cima de qualquer essência mostra para que ela serve."]
+	quest.428E5846FA966742.title: "Livro da agricultura"
+	quest.428E5846FA966742.quest_subtitle: "Tutorial do mod"
+	quest.428E5846FA966742.quest_desc: ["O &eguia do Mystical Agriculture&r mostra todas as sementes, as essências, as máquinas e como subir de nível.", "", "Pegue o seu como prêmio desta missão."]
 	quest.0795287AFA07A7F3.title: "Prosperidade"
 	quest.0795287AFA07A7F3.quest_desc: ["O &eminério de prosperidade&r dá &efragmentos de prosperidade&r. Eles fazem a &ebase de semente&r, o corpo de toda semente."]
 	quest.3E70F75BC8D4CC9A.title: "Cristal de infusão"
@@ -725,6 +728,9 @@
 	quest.75C374BE2B147B58.title: "Gadget de construção"
 	quest.75C374BE2B147B58.quest_subtitle: "Building Gadgets"
 	quest.75C374BE2B147B58.quest_desc: ["O &egadget de construção&r coloca vários blocos de uma vez, gastando energia. Recarregue em uma máquina de energia."]
+	quest.72F80661E49CF371.title: "Livro dos gadgets"
+	quest.72F80661E49CF371.quest_subtitle: "Tutorial do Building Gadgets"
+	quest.72F80661E49CF371.quest_desc: ["O livro do &eBuilding Gadgets&r explica cada gadget: construir, trocar, copiar e colar, destruir.", "", "Pegue o seu como prêmio desta missão."]
 	quest.5B6DF40C6895EC24.title: "Copiar e colar"
 	quest.5B6DF40C6895EC24.quest_desc: ["O gadget de &ecopiar e colar&r copia uma construção e cola em outro lugar."]
 	quest.526C7A5E7065F886.title: "Gadget de destruição"
@@ -990,6 +996,9 @@
 	quest.12578001AE3297C2.title: "Masmorras infinitas"
 	quest.12578001AE3297C2.quest_subtitle: "Dimensional Dungeons"
 	quest.12578001AE3297C2.quest_desc: ["Uma dimensão só de &emasmorras&r que se renovam, abertas com uma &echave de portal&r.", "", "Como montar o portal e preparar a chave: veja o &eguia&r do mod e as receitas no JEI (&eR&r e &eU&r)."]
+	quest.4A755D71FF24E056.title: "Livro das masmorras"
+	quest.4A755D71FF24E056.quest_subtitle: "Tutorial do Dimensional Dungeons"
+	quest.4A755D71FF24E056.quest_desc: ["O guia do &eDimensional Dungeons&r explica as chaves, os níveis das masmorras e o que tem dentro.", "", "Pegue o seu como prêmio desta missão."]
 	quest.688A1A2205220F36.title: "Entrar nas masmorras"
 	quest.688A1A2205220F36.quest_desc: ["Cada chave leva a uma masmorra diferente, com baús e inimigos. Saia antes de a chave acabar."]
 	quest.78BEFEA816B93AB6.title: "End"
@@ -1053,6 +1062,9 @@
 	chapter.58CDF0B4C55394C9.chapter_subtitle: ["Chefes em ordem: cada um libera a próxima região"]
 	quest.7F94D60B33668C50.title: "Entrar no crepúsculo"
 	quest.7F94D60B33668C50.quest_desc: ["Faça uma poça de água &e2x2&r, cerque com &eflores&r e jogue um &ediamante&r dentro (tecla &eQ&r). Um raio cria o portal.", "", "Aqui as regiões têm &ebarreiras&r: tentar pular um chefe dá efeitos ruins. Siga a ordem deste capítulo."]
+	quest.2C80CC49B4FBC637.title: "Livro da cozinha do crepúsculo"
+	quest.2C80CC49B4FBC637.quest_subtitle: "Tutorial do Twilight Delight"
+	quest.2C80CC49B4FBC637.quest_desc: ["O livro do &eTwilight Delight&r ensina as comidas e truques com o que você acha na Twilight Forest.", "", "Pegue o seu como prêmio desta missão."]
 	quest.0CA2AF0C7EC159EA.title: "Caçar bichos"
 	quest.0CA2AF0C7EC159EA.quest_desc: ["A floresta tem bichos próprios. Cace alguns para ter os materiais do mapa mágico."]
 	quest.696945016EC617E4.title: "Foco do mapa"
@@ -1179,6 +1191,9 @@
 	quest.7024745C8C6C2B85.title: "Gerador a carvão"
 	quest.7024745C8C6C2B85.quest_subtitle: "Energia"
 	quest.7024745C8C6C2B85.quest_desc: ["As máquinas do &eAd Astra&r gastam energia. O começo mais simples é o &egerador a carvão&r.", "", "Ligue as máquinas com cabos e veja as receitas com &eR&r no JEI."]
+	quest.6A9F1875F60CF620.title: "Astrodux"
+	quest.6A9F1875F60CF620.quest_subtitle: "Tutorial do Ad Astra"
+	quest.6A9F1875F60CF620.quest_desc: ["O &eAstrodux&r é o manual do Ad Astra: foguetes, combustível, trajes, estações e cada planeta.", "", "Pegue o seu como prêmio desta missão."]
 	quest.63EB37EC627A1A03.title: "Compressor"
 	quest.63EB37EC627A1A03.quest_desc: ["O &ecompressor&r transforma lingotes em &echapas&r, usadas em quase tudo do foguete."]
 	quest.5AD3F903CD78E4F3.title: "Aço"

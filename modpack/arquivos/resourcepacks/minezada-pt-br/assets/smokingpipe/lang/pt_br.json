@@ -1,0 +1,19 @@
+{
+  "item.smokingpipe.smoking_pipe": "Cachimbo",
+  "item.smokingpipe.leaf_of_wisdom": "Folha da Sabedoria",
+  "block.smokingpipe.pipemaker_table": "Mesa de Cachimbos",
+  "container.smokingpipe.pipemaker_table": "Mesa de Cachimbos",
+  "container.smokingpipe.pipemaker_table.error": "Esses ajustes não podem ser aplicados",
+  "tooltip.smokingpipe.puff_size": "Tamanho da tragada: %s/%s",
+  "tooltip.smokingpipe.puff_duration": "Duração da tragada: %s/%s",
+  "tooltip.smokingpipe.puff_spread": "Dispersão da tragada: %s/%s",
+  "tooltip.smokingpipe.puff_count": "Quantidade de tragadas: %s/%s",
+  "item.smokingpipe.smoking_pipe.empty": "Vazio",
+  "item.smokingpipe.when_smoked": "Ao fumar:",
+  "tooltip.smokingpipe.smokable": "Fumável",
+  "tooltip.smokingpipe.smokable_infinite": "Fumável (infinito)",
+  "effect.smokingpipe.wisdom": "Sabedoria",
+  "sounds.smokingpipe.smoking_pipe_fill": "Cachimbo enchido",
+  "sounds.smokingpipe.smoking_pipe_use": "Cachimbo usado",
+  "sounds.smokingpipe.smoking_pipe_puff": "Tragada de cachimbo"
+}

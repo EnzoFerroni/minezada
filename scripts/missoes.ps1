@@ -11,6 +11,7 @@
 # da anterior. O livro e desenhado em arvore a partir disso. Texto aceita cores do jogo (&e amarelo, &a verde, &b azul, &c vermelho, &l negrito,
 # &r volta ao normal) e "{@pagebreak}" sozinho em uma linha para comecar outra pagina. mod = slug (ou lista) do mods.txt que a missao
 # ensina, para missao sem id do mod (teclas, mecanicas); conta na cobertura em docs/missoes.md.
+# livro = id de um livro do Patchouli (ex.: 'mysticalagriculture:guide'), com p = 'patchouli:guide_book': o premio vem como aquele livro.
 # Este arquivo tem BOM (UTF-8): os textos podem ter acento.
 # Recusa (e o CI falha) item sem nome ou modelo, titulo ou descricao vazia, titulo repetido, missao em cima de outra
 # e linha de dependencia passando por cima de missao.
@@ -881,6 +882,11 @@ $capitulos = @(
             ''
             'Dica: &eU&r em cima de qualquer essência mostra para que ela serve.'
         ); item = 'mysticalagriculture:inferium_essence'; q = 16; p = 'mysticalagriculture:inferium_essence'; n = 16 }
+        @{ t = 'Livro da agricultura'; depois = 'Minério que se planta'; opcional = $true; sub = 'Tutorial do mod'; d = @(
+            'O &eguia do Mystical Agriculture&r mostra todas as sementes, as essências, as máquinas e como subir de nível.'
+            ''
+            'Pegue o seu como prêmio desta missão.'
+        ); p = 'patchouli:guide_book'; livro = 'mysticalagriculture:guide' }
         @{ t = 'Prosperidade'; depois = 'Minério que se planta'; d = @(
             'O &eminério de prosperidade&r dá &efragmentos de prosperidade&r. Eles fazem a &ebase de semente&r, o corpo de toda semente.'
         ); item = 'mysticalagriculture:prosperity_shard'; q = 8 }
@@ -1129,6 +1135,11 @@ $capitulos = @(
         @{ t = 'Gadget de construção'; depois = 'Casa com cara de casa'; sub = 'Building Gadgets'; d = @(
             'O &egadget de construção&r coloca vários blocos de uma vez, gastando energia. Recarregue em uma máquina de energia.'
         ); item = 'buildinggadgets2:gadget_building' }
+        @{ t = 'Livro dos gadgets'; depois = 'Gadget de construção'; opcional = $true; sub = 'Tutorial do Building Gadgets'; d = @(
+            'O livro do &eBuilding Gadgets&r explica cada gadget: construir, trocar, copiar e colar, destruir.'
+            ''
+            'Pegue o seu como prêmio desta missão.'
+        ); p = 'patchouli:guide_book'; livro = 'buildinggadgets2:buildinggadgets2book' }
         @{ t = 'Copiar e colar'; depois = 'Gadget de construção'; d = @('O gadget de &ecopiar e colar&r copia uma construção e cola em outro lugar.'); item = 'buildinggadgets2:gadget_copy_paste' }
         @{ t = 'Gadget de destruição'; depois = 'Gadget de construção'; opcional = $true; d = @('Apaga uma área de blocos de uma vez.'); item = 'buildinggadgets2:gadget_destruction' }
         @{ t = 'Construir em série'; depois = 'Casa com cara de casa'; mod = @('effortless-building'); opcional = $true; sub = 'Effortless Building'; d = @(
@@ -1447,6 +1458,11 @@ $capitulos = @(
             ''
             'Como montar o portal e preparar a chave: veja o &eguia&r do mod e as receitas no JEI (&eR&r e &eU&r).'
         ); item = 'dimdungeons:item_portal_key' }
+        @{ t = 'Livro das masmorras'; depois = 'Masmorras infinitas'; opcional = $true; sub = 'Tutorial do Dimensional Dungeons'; d = @(
+            'O guia do &eDimensional Dungeons&r explica as chaves, os níveis das masmorras e o que tem dentro.'
+            ''
+            'Pegue o seu como prêmio desta missão.'
+        ); p = 'patchouli:guide_book'; livro = 'dimdungeons:guide_book' }
         @{ t = 'Entrar nas masmorras'; depois = 'Masmorras infinitas'; opcional = $true; d = @(
             'Cada chave leva a uma masmorra diferente, com baús e inimigos. Saia antes de a chave acabar.'
         ); dim = 'dimdungeons:dungeon_dimension' }
@@ -1551,6 +1567,11 @@ $capitulos = @(
             ''
             'Aqui as regiões têm &ebarreiras&r: tentar pular um chefe dá efeitos ruins. Siga a ordem deste capítulo.'
         ); dim = 'twilightforest:twilight_forest' }
+        @{ t = 'Livro da cozinha do crepúsculo'; depois = 'Entrar no crepúsculo'; opcional = $true; sub = 'Tutorial do Twilight Delight'; d = @(
+            'O livro do &eTwilight Delight&r ensina as comidas e truques com o que você acha na Twilight Forest.'
+            ''
+            'Pegue o seu como prêmio desta missão.'
+        ); p = 'patchouli:guide_book'; livro = 'twilightdelight:twilight_guide' }
         @{ t = 'Caçar bichos'; depois = 'Entrar no crepúsculo'; d = @(
             'A floresta tem bichos próprios. Cace alguns para ter os materiais do mapa mágico.'
         ); conquista = 'twilightforest:twilight_hunter' }
@@ -1738,6 +1759,11 @@ $capitulos = @(
             ''
             'Ligue as máquinas com cabos e veja as receitas com &eR&r no JEI.'
         ); item = 'ad_astra:coal_generator' }
+        @{ t = 'Astrodux'; depois = 'Gerador a carvão'; opcional = $true; sub = 'Tutorial do Ad Astra'; d = @(
+            'O &eAstrodux&r é o manual do Ad Astra: foguetes, combustível, trajes, estações e cada planeta.'
+            ''
+            'Pegue o seu como prêmio desta missão.'
+        ); p = 'patchouli:guide_book'; livro = 'ad_astra:astrodux' }
         @{ t = 'Compressor'; depois = 'Gerador a carvão'; d = @(
             'O &ecompressor&r transforma lingotes em &echapas&r, usadas em quase tudo do foguete.'
         ); item = 'ad_astra:compressor' }
@@ -2571,7 +2597,7 @@ foreach ($c in $capitulos) {
             else { "{ id: `"$(Id "tarefa/$qid")`", type: `"checkmark`" }" }
         $xp = if ($m['xp']) { $m['xp'] } elseif ($m['marco']) { 100 } else { 20 }
         $premios = @("{ id: `"$(Id "xp/$qid")`", type: `"xp`", xp: $xp }")
-        if ($m['p']) { $premios += "{ id: `"$(Id "premio/$qid")`", item: { count: $(if ($m['n']) { $m['n'] } else { 1 }), id: `"$($m['p'])`" }, type: `"item`" }" }
+        if ($m['p']) { $premios += "{ id: `"$(Id "premio/$qid")`", item: { count: $(if ($m['n']) { $m['n'] } else { 1 })$(if ($m['livro']) { ', components: { "patchouli:book": "' + $m['livro'] + '" }' }), id: `"$($m['p'])`" }, type: `"item`" }" }
         $extra = "`n`t`t`trewards: [$($premios -join ', ')]"
         if ($m['marco']) { $extra += "`n`t`t`tshape: `"gear`"`n`t`t`tsize: 1.5d" }
         if ($m['opcional']) { $extra += "`n`t`t`toptional: true" }
@@ -2712,6 +2738,18 @@ if (Test-Path $jarsDir) {
         $porSlug[$f.Name -replace '\.pw\.toml$', ''] = $sha; $nomeMod[$f.Name -replace '\.pw\.toml$', ''] = [regex]::Match($t, '(?m)^name = "(.*)"').Groups[1].Value
         $cf = [regex]::Match($t, 'project-id = (\d+)'); if ($cf.Success) { $porCf["cf:$($cf.Groups[1].Value)"] = $sha; $nomeMod["cf:$($cf.Groups[1].Value)"] = $nomeMod[$f.Name -replace '\.pw\.toml$', ''] }
     }
+    # Traducao: chaves pt_br que existem para cada namespace, juntando o jar, o nosso pacote minezada-pt-br e o
+    # Brazilian Project (zip baixado uma vez para tools/, pelo sha1 do .pw.toml).
+    $ptK = @{}
+    function Somar-Pt($ns, $txt) { if (-not $ptK[$ns]) { $ptK[$ns] = New-Object Collections.Generic.HashSet[string] }; foreach ($k in [regex]::Matches($txt, '"([^"\\]+)"\s*:')) { [void]$ptK[$ns].Add($k.Groups[1].Value) } }
+    foreach ($f in Get-ChildItem (Join-Path $root 'modpack/arquivos/resourcepacks/minezada-pt-br/assets') -Recurse -Filter pt_br.json -ErrorAction SilentlyContinue) { Somar-Pt $f.Directory.Parent.Name ([IO.File]::ReadAllText($f.FullName)) }
+    $bpToml = [IO.File]::ReadAllText((Join-Path $root 'modpack/pack/resourcepacks/brazilian-project.pw.toml'))
+    $bpZip = Join-Path $root "tools/brazilian-project-$([regex]::Match($bpToml, 'hash = "([0-9a-f]+)"').Groups[1].Value).zip"
+    if (-not (Test-Path $bpZip)) { Invoke-WebRequest ([regex]::Match($bpToml, 'url = "([^"]+)"').Groups[1].Value) -OutFile $bpZip -UseBasicParsing -Headers @{ 'User-Agent' = 'minezada-pack' } }
+    $z = [IO.Compression.ZipFile]::OpenRead($bpZip)
+    foreach ($e in $z.Entries | Where-Object { $_.FullName -match '^assets/([^/]+)/lang/pt_br\.json$' }) { $ns = $e.FullName.Split("/")[1]; $r = New-Object IO.StreamReader $e.Open(); Somar-Pt $ns $r.ReadToEnd(); $r.Dispose() }
+    $z.Dispose()
+    $enK = @{}
     $modIds = @{}; $itens = @{}
     foreach ($sha in @($porSlug.Values) + @($porCf.Values) | Sort-Object -Unique) {
         $j = Join-Path $jarsDir "$sha.jar"; if (-not (Test-Path $j)) { continue }
@@ -2721,6 +2759,16 @@ if (Test-Path $jarsDir) {
         foreach ($e in $z.Entries | Where-Object { $_.FullName -match '^assets/[^/]+/lang/en_us\.json$' }) {
             $r = New-Object IO.StreamReader $e.Open(); $qtd += [regex]::Matches($r.ReadToEnd(), '"(?:item|block)\.[a-z0-9_]+\.[a-z0-9_]+"\s*:').Count; $r.Dispose() }
         $itens[$sha] = $qtd
+        # Chaves em ingles (en_us) e quantas tem pt_br em algum lugar.
+        $tot = 0; $trad = 0
+        $ptJar = @{}; foreach ($e in $z.Entries | Where-Object { $_.FullName -match '^assets/([^/]+)/lang/pt_br\.json$' }) { $r = New-Object IO.StreamReader $e.Open(); $ptJar[$e.FullName.Split("/")[1]] = $r.ReadToEnd(); $r.Dispose() }
+        foreach ($e in $z.Entries | Where-Object { $_.FullName -match '^assets/([^/]+)/lang/en_us\.json$' }) {
+            $ns = $e.FullName.Split("/")[1]; $r = New-Object IO.StreamReader $e.Open(); $txt = $r.ReadToEnd(); $r.Dispose()
+            $tem = New-Object Collections.Generic.HashSet[string]
+            if ($ptJar[$ns]) { foreach ($k in [regex]::Matches($ptJar[$ns], '"([^"\\]+)"\s*:')) { [void]$tem.Add($k.Groups[1].Value) } }
+            foreach ($k in [regex]::Matches($txt, '"([^"\\]+)"\s*:')) { $tot++; if ($tem.Contains($k.Groups[1].Value) -or ($ptK[$ns] -and $ptK[$ns].Contains($k.Groups[1].Value))) { $trad++ } }
+        }
+        $enK[$sha] = @($tot, $trad)
         # Namespaces dos assets e data contam tambem (mod com id diferente do namespace, como o Aeronautics).
         $ids += $z.Entries | ForEach-Object { if ($_.FullName -match '^(?:assets|data)/([a-z0-9_.-]+)/') { $matches[1] } }
         $z.Dispose()
@@ -2729,7 +2777,7 @@ if (Test-Path $jarsDir) {
     # Linhas por categoria e mod em ordem alfabetica (sem acento; ordinal para dar igual no PS 5.1 e 7).
     $chave = { param($s) (($s.Normalize([Text.NormalizationForm]::FormD) -replace '\p{Mn}', '').ToLowerInvariant()) }
     $dl = New-Object 'Collections.Generic.SortedDictionary[string,string]' ([StringComparer]::Ordinal)
-    $linhas = @(); $cat = ''; $resumo = @{ falta = 0; pouco = 0; ok = 0; nao = 0 }
+    $linhas = @(); $cat = ''; $resumo = @{ falta = 0; pouco = 0; ok = 0; nao = 0; semTrad = 0 }
     foreach ($l in [IO.File]::ReadAllLines((Join-Path $root 'modpack/mods.txt'))) {
         if ($l -match '^## (.+)') { $cat = $matches[1]; continue }
         if ($cat -match '^(Pacotes de recursos|Shaders|Desempenho)') { $resumo.nao++; continue }
@@ -2748,20 +2796,24 @@ if (Test-Path $jarsDir) {
         $meta = if ($metaFixa[$slug]) { $metaFixa[$slug] } elseif ($qi -eq 0) { 1 } elseif ($qi -le 30) { 3 } elseif ($qi -le 150) { 5 } else { 10 }
         $st = if ($motivo[$slug] -and $n -eq 0) { $resumo.nao++; "nao precisa ($($motivo[$slug]))" } elseif ($n -eq 0) { $resumo.falta++; '**falta**' } elseif ($n -lt $meta) { $resumo.pouco++; 'pouco' } else { $resumo.ok++; 'ok' }
         $nm = if ($nomeMod[$slug]) { $nomeMod[$slug] } else { $slug }
-        $dl["$(& $chave $cat)`0$(& $chave $nm)`0$slug"] = "| $cat | $nm (``$slug``) | $qi | $n/$meta | $st | $(($caps.Keys | Sort-Object) -join ', ') |"
+        # Traducao em %: arredonda para baixo, para 99,9% nao virar 100%.
+        $tr = if ($sha -and $enK[$sha] -and $enK[$sha][0]) { $pct = [math]::Floor(100 * $enK[$sha][1] / $enK[$sha][0]); if ($pct -lt 100) { $resumo.semTrad++ }; "$pct%" } else { '-' }
+        $dl["$(& $chave $cat)`0$(& $chave $nm)`0$slug"] = "| $cat | $nm (``$slug``) | $qi | $n/$meta | $st | $tr | $(($caps.Keys | Sort-Object) -join ', ') |"
     }
     $linhas = @($dl.Values)
     $doc = @(
-        '# Cobertura do livro de missoes'
+        '# Painel do pack: missoes e traducao'
         ''
-        'Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro ou no `mods.txt`.'
+        'Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.'
         ''
-        "$($capitulos.Count) capitulos, $(@($capitulos | ForEach-Object { $_.m }).Count) missoes. Mods: $($resumo.ok) ok, $($resumo.pouco) abaixo da meta, $($resumo.falta) faltando, $($resumo.nao) sem necessidade de missao."
+        "$($capitulos.Count) capitulos, $(@($capitulos | ForEach-Object { $_.m }).Count) missoes. Mods: $($resumo.ok) ok, $($resumo.pouco) abaixo da meta, $($resumo.falta) faltando, $($resumo.nao) sem necessidade de missao. Traducao: $($resumo.semTrad) mods abaixo de 100% em pt-BR."
         ''
         'Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).'
         ''
-        '| Categoria | Mod | Itens | Missoes/meta | Status | Capitulos |'
-        '|---|---|---|---|---|---|'
+        'pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project ou no pacote `minezada-pt-br` (modpack/arquivos/resourcepacks).'
+        ''
+        '| Categoria | Mod | Itens | Missoes/meta | Status | pt-BR | Capitulos |'
+        '|---|---|---|---|---|---|---|'
     ) + $linhas
     [IO.File]::WriteAllText((Join-Path $root 'docs/missoes.md'), ($doc -join "`n") + "`n", (New-Object Text.UTF8Encoding $false))
     Write-Host "Cobertura: $($resumo.ok) ok, $($resumo.pouco) pouco, $($resumo.falta) falta, $($resumo.nao) nao precisa -> docs/missoes.md"

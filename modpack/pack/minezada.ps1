@@ -43,12 +43,12 @@ if (Test-Path options.txt) {
         $n = $o.FindIndex({ param($l) $l -like "$($t[0]):*" })
         if ($n -lt 0) { $o.Add("$($t[0]):$($t[2])") } elseif ($o[$n] -eq "$($t[0]):$($t[1])") { $o[$n] = "$($t[0]):$($t[2])" }
     }
-    # Pacotes feitos para outra versao do Minecraft (3D Crops, pack_format 55; Deep Aether Tooltips): o jogo tira da
+    # Pacote de traducao minezada-pt-br sempre ligado. Pacotes feitos para outra versao (3D Crops, pack_format 55; Deep Aether Tooltips): o jogo tira da
     # lista a cada abertura, a menos que o nome conste tambem em incompatibleResourcePacks. Garante nas duas listas.
     # Nome do zip do 3D Crops pelo packwiz.json, porque ele muda quando o mod atualiza.
     # shortcut: o packwiz.json e da abertura anterior; quando o nome muda, o pacote volta so na abertura seguinte.
     $crops = try { (Get-Content packwiz.json -Raw -ErrorAction Stop | ConvertFrom-Json).cachedFiles.'resourcepacks/3d-crops.pw.toml'.cachedLocation } catch { $null }
-    $forcados = @(if ($crops) { 'file/' + ($crops -replace '^resourcepacks/', '') }) + 'builtin/client/deep_aether_tooltips'
+    $forcados = @(if ($crops) { 'file/' + ($crops -replace '^resourcepacks/', '') }) + 'builtin/client/deep_aether_tooltips' + 'file/minezada-pt-br'
     foreach ($k in 'resourcePacks', 'incompatibleResourcePacks') {
         $n = $o.FindIndex({ param($l) $l -like "${k}:*" })
         # @(if ...): sem o @() de fora, uma lista de um item so vira texto solto e o + junta as strings.
