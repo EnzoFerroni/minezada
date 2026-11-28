@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-38 capitulos, 744 missoes. Mods: 129 ok, 0 abaixo da meta, 0 faltando, 67 sem necessidade de missao. Traducao: 23 mods abaixo de 100% em pt-BR.
+39 capitulos, 753 missoes. Mods: 132 ok, 0 abaixo da meta, 0 faltando, 67 sem necessidade de missao. Traducao: 24 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -57,6 +57,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Construção e decoração | Beautify! (`beautify`) | 53 | 7/5 | ok | 100% | Construir, Decorar |
 | Construção e decoração | Bubblellaneous (`bubblellaneous`) | 0 | 2/1 | ok | - | Configurar o jogo, Decorar |
 | Construção e decoração | Building Gadgets (`cf:298187`) | 9 | 4/3 | ok | 100% | Decorar, Utilidades |
+| Construção e decoração | Construction Sticks (`construction-sticks`) | 10 | 4/3 | ok | 100% | Construir |
 | Construção e decoração | Effortless Building (`effortless-building`) | 1 | 3/3 | ok | 100% | Construir, Decorar |
 | Construção e decoração | Handcrafted (`handcrafted`) | 301 | 11/4 | ok | 100% | Construir, Decorar |
 | Construção e decoração | Macaw's Bridges (`macaws-bridges`) | 152 | 10/2 | ok | 100% | Construir, Decorar |
@@ -130,7 +131,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Mapas e viagem | Explorer's Compass (`explorers-compass`) | 1 | 3/3 | ok | 100% | Explorar |
 | Mapas e viagem | Map Atlases [Forge] (`map-atlases-forge`) | 3 | 3/3 | ok | 17% | Explorar |
 | Mapas e viagem | Nature's Compass (`natures-compass`) | 1 | 3/3 | ok | 100% | Explorar |
-| Mapas e viagem | Ping Wheel (`ping-wheel`) | 0 | 1/1 | ok | 100% | Primeiros passos |
+| Mapas e viagem | Ping Wheel (`ping-wheel`) | 0 | 2/1 | ok | 100% | Jogar junto, Primeiros passos |
 | Mapas e viagem | Waystones (`waystones`) | 58 | 5/5 | ok | 99% | Explorar, Primeiros passos |
 | Mapas e viagem | Xaero's Minimap (`xaeros-minimap`) | 0 | 2/1 | ok | 100% | Configurar o jogo, Primeiros passos |
 | Mapas e viagem | Xaero's Minimap & World Map - Waystones Compatibility (`xaeros-minimap-world-map-waystones-compatibility-forge`) | 0 | 5/1 | ok | - | Explorar, Primeiros passos |
@@ -151,11 +152,13 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Qualidade de vida | Comforts (`comforts`) | 34 | 5/5 | ok | 100% | Explorar, Utilidades |
 | Qualidade de vida | Corpse (`corpse`) | 0 | 1/1 | ok | 90% | Primeiros passos |
 | Qualidade de vida | Easy Anvils (`easy-anvils`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
+| Qualidade de vida | Emotecraft (`emotecraft`) | 0 | 1/1 | ok | 98% | Jogar junto |
 | Qualidade de vida | Trade Cycling (`trade-cycling`) | 0 | 1/1 | ok | 100% | Utilidades |
 | Servidor e login | Crash Assistant (`crash-assistant`) | 0 | 0/1 | nao precisa (servidor, login ou skin) | - |  |
 | Servidor e login | CustomSkinLoader (`customskinloader`) | 0 | 0/1 | nao precisa (servidor, login ou skin) | - |  |
 | Servidor e login | MixAuth (`mixauth`) | 0 | 0/1 | nao precisa (servidor, login ou skin) | 100% |  |
 | Servidor e login | Modflared (`modflared`) | 0 | 0/1 | nao precisa (servidor, login ou skin) | 0% |  |
+| Servidor e login | Open Parties and Claims (`open-parties-and-claims`) | 0 | 2/1 | ok | 100% | Jogar junto |
 | Servidor e login | Skin Restorer (`skinrestorer`) | 0 | 0/1 | nao precisa (servidor, login ou skin) | 100% |  |
 | Servidor e login | Yeetus Experimentus (`yeetus-experimentus`) | 0 | 0/1 | nao precisa (desempenho) | - |  |
 | Tecnologia | Create (`create`) | 742 | 84/10 | ok | 100% | Create 1: o básico, Create 2: primeiras máquinas, Create 3: era do latão, Create 4: fluidos e vapor, Create 5: trens, Create 6: logística, Create: ferramentas, Jornada |

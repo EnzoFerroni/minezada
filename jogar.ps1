@@ -132,3 +132,18 @@ else {
     Write-Host "`nPronto! Na primeira vez o launcher pede um nome: use seu nick exatamente como esta na"
     Write-Host "whitelist (maiusculas contam). Depois e so $comoAbrir."
 }
+# Avisos de problemas comuns do PC (so leitura, sem admin): paginacao pequena com pouca RAM e driver de video velho.
+try {
+    if (-not $gb) { $gb = (Get-CimInstance Win32_ComputerSystem).TotalPhysicalMemory / 1GB }
+    $pg = Get-CimInstance Win32_PageFileUsage -ErrorAction Stop | Measure-Object AllocatedBaseSize -Sum
+    $auto = (Get-CimInstance Win32_ComputerSystem).AutomaticManagedPagefile
+    if ($gb -lt 11 -and -not $auto -and $pg.Sum -lt 4096) {
+        Write-Warning "Arquivo de paginacao pequeno ($($pg.Sum) MB) com pouca RAM: o jogo pode fechar sozinho. Em 'Configuracoes avancadas do sistema' > Desempenho > Memoria virtual, marque 'Gerenciar automaticamente'."
+    }
+    foreach ($v in Get-CimInstance Win32_VideoController -ErrorAction Stop) {
+        if ($v.DriverDate -and $v.DriverDate -lt (Get-Date).AddYears(-3)) {
+            Write-Warning "Driver de video antigo ($($v.Name), de $($v.DriverDate.ToString('yyyy'))): se o jogo der erro de OpenGL, atualize pelo site da placa (NVIDIA, AMD ou Intel)."
+        }
+    }
+}
+catch { }

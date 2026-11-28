@@ -115,6 +115,21 @@
 	quest.1178F8EBA7F42E61.title: "Mundo sozinho"
 	quest.1178F8EBA7F42E61.quest_subtitle: "Treinar sem o servidor"
 	quest.1178F8EBA7F42E61.quest_desc: ["Este livro também funciona em &emundo sozinho&r (Um jogador). O progresso é de cada mundo: o do servidor não mistura com o seu.", "", "Bom para testar uma máquina antes de construir no servidor."]
+	chapter.20F9F115F234992C.title: "Jogar junto"
+	chapter.20F9F115F234992C.chapter_subtitle: ["Terreno protegido, grupo com os amigos e emotes"]
+	quest.7D21D0370D9584DF.title: "Servidor de amigos"
+	quest.7D21D0370D9584DF.quest_subtitle: "Comece por aqui"
+	quest.7D21D0370D9584DF.quest_desc: ["O Minezada é um mundo dividido com os amigos. Estas missões mostram como proteger o que é seu, jogar em grupo e se divertir junto."]
+	quest.71065BAEE6AA8765.title: "Seu terreno"
+	quest.71065BAEE6AA8765.quest_subtitle: "Open Parties and Claims"
+	quest.71065BAEE6AA8765.quest_desc: ["Proteja a sua casa: tecla &e,&r (vírgula) abre o menu. Em &aÁreas&r você marca pedaços do mapa (chunks) como seus.", "", "Ninguém fora do seu grupo quebra blocos, abre baús ou mexe nos bichos dentro da área. As áreas aparecem no mapa (tecla &eM&r)."]
+	quest.4C66431652609E42.title: "Grupo com os amigos"
+	quest.4C66431652609E42.quest_desc: ["No mesmo menu (&e,&r), crie um &egrupo&r e convide os amigos. Quem está no grupo pode construir nas áreas de todos.", "", "Os amigos do grupo aparecem no minimapa e no mapa grande."]
+	quest.4B170B6D1700B73F.title: "Emotes"
+	quest.4B170B6D1700B73F.quest_subtitle: "Emotecraft"
+	quest.4B170B6D1700B73F.quest_desc: ["Tecla &e.&r (ponto) abre a roda de emotes: acenar, dançar, comemorar. Todo mundo por perto vê.", "", "Em &eOpções > Emotecraft&r dá para escolher quais emotes ficam na roda."]
+	quest.0548AD0433996E56.title: "Marcar um lugar"
+	quest.0548AD0433996E56.quest_desc: ["Clique com o &ebotão do meio&r do mouse para marcar um ponto na tela de todos: bom para mostrar minério, bicho ou caminho."]
 	chapter.3BA9B6DE266CCBFE.title: "Create 1: o básico"
 	chapter.3BA9B6DE266CCBFE.chapter_subtitle: ["Máquinas que funcionam com rotação"]
 	quest.743F2D5CC50C160E.title: "O que é o Create"
@@ -515,6 +530,17 @@
 	quest.4AA1F0DD4F1E187E.title: "Bloco aleatório"
 	quest.4AA1F0DD4F1E187E.quest_subtitle: "Effortless Building"
 	quest.4AA1F0DD4F1E187E.quest_desc: ["A &esacola de blocos aleatórios&r coloca um bloco sorteado dos que estão dentro dela. Ótima para chão e parede com textura misturada (pedra, cascalho, andesito)."]
+	quest.24EE59817D3CC496.title: "Varinha de construção"
+	quest.24EE59817D3CC496.quest_subtitle: "Construction Sticks"
+	quest.24EE59817D3CC496.quest_desc: ["A &evarinha&r repete o bloco em toda a face que você está olhando, usando os blocos do seu inventário. Parede, chão e muro em segundos.", "", "Mire em um bloco e clique com o botão direito segurando a varinha. Ela mostra antes, em contorno, onde os blocos vão."]
+	quest.227F73BECB601476.title: "Varinha de ferro"
+	quest.227F73BECB601476.quest_subtitle: "Mais blocos de uma vez"
+	quest.227F73BECB601476.quest_desc: ["Cada material coloca mais blocos de uma vez e dura mais: madeira, cobre, ferro, diamante e netherita.", "", "Agache e clique com a varinha no ar para abrir as opções: direção, só blocos iguais, aleatório com os blocos da barra."]
+	quest.76F957EED4BF88A9.title: "Varinha de diamante"
+	quest.76F957EED4BF88A9.quest_desc: ["A de diamante coloca muito mais blocos e quase não gasta."]
+	quest.2F1F3B4D5D9BA85C.title: "Melhorias da varinha"
+	quest.2F1F3B4D5D9BA85C.quest_subtitle: "Mesa de ferraria"
+	quest.2F1F3B4D5D9BA85C.quest_desc: ["Moldes de melhoria vão na &emesa de ferraria&r com a varinha: &aanjo&r (coloca no ar), &atroca&r (troca blocos pelo da outra mão), &adestruição&r e &ainquebrável&r."]
 	quest.28C9F0C287082F70.title: "Telhado de verdade"
 	quest.28C9F0C287082F70.quest_subtitle: "Macaw's Roofs"
 	quest.28C9F0C287082F70.quest_desc: ["Chega de telhado de escada: o &eMacaw's Roofs&r tem telhados com inclinação, cumeeira e beiral em todas as madeiras e pedras.", "", "Procure &e@mcwroofs&r no JEI para ver todos."]
