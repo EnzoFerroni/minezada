@@ -1189,7 +1189,7 @@ hash = "b6f0d8d93e989c4a9db7f0a7aa88a9e6df7f4b9a98cc99810db6e3e294010139"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/agricultura_mistica.snbt"
-hash = "7007eddf21bfa4a390b628e8c6f9de1f87179d7c5b73e53e899cb45a9a3f2e99"
+hash = "0daeddab272398ce575b620a95abf7dfae37163f13704c19c42844ea5729b014"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/animais.snbt"
@@ -1257,15 +1257,15 @@ hash = "4297635ba93b910c64f7e958d2730b86d9801b7e4992fe7f2d37f6d43e98d16b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/decorar.snbt"
-hash = "40cdcdc0cfd48da8fe68351fb978b50e0f8f50a4935ae6fe1e146f35df9959bb"
+hash = "dc9f2ebb89c66739e945eb216c2e1f00079778ed6aa332ed8f956a9bc97c08f7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dimensoes.snbt"
-hash = "752c705ab70102bc22ef3c11f06830111c4539c301e68531576e3c61538c6901"
+hash = "17a052bf14c9bad82c6e14275b2cf52a746f4af7918d4cdb04fbcb48ea03db59"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/espaco.snbt"
-hash = "c27882e24299636de13835940c074cefa5b941863b0d1ea75d76714cd578c569"
+hash = "c60001a06082e7a33c425c3e9d58b8028ffadf6861685f1029c9ad6bf85a0c22"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/eternal_starlight.snbt"
@@ -1321,7 +1321,7 @@ hash = "b9482c18cd7f1a37e0d576bc88a302c45a595d0a90fa23a67ed41555a0470e96"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/twilight_forest.snbt"
-hash = "4aa8c8399ff076db493b586719dad0f57a37f4e9e32a147eab71c8ec17c96ca8"
+hash = "7bb7c7e3bf70bbb79edcac8ad0bf67c8d8a3db5eefaa416ec998cf33654ab85a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/undergarden.snbt"
@@ -1341,11 +1341,11 @@ hash = "40cb38f1c2de90f472336b09a86505c35737cc95a2c14540a32e82bcdb9ce136"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "c5600a1d84ed15527fa11a483e035a86417cccbcf72530c010735e09c46b334e"
+hash = "8ca015272ab85ffea53e749aa18ff2ae477590a888b64bf8f9981679b79c4860"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "c5600a1d84ed15527fa11a483e035a86417cccbcf72530c010735e09c46b334e"
+hash = "8ca015272ab85ffea53e749aa18ff2ae477590a888b64bf8f9981679b79c4860"
 
 [[files]]
 file = "config/ftbultimine-client.snbt"
@@ -1358,16 +1358,16 @@ preserve = true
 
 [[files]]
 file = "config/xaero/minimap/default_radar_categories_client.json"
-hash = "79e823deb141130c6615b5298f8f0e99c1d2dae6f4aa7eab94a9200d7193d32e"
+hash = "4699ed5a5c73c8008252718a53b43f4424d922fbf0e1de2627ef2df5e591ad4d"
 preserve = true
 
 [[files]]
 file = "minezada.ps1"
-hash = "37f8f5a401dd9d35e134866f529065aeb05d35553998aabd9ffeba2c31381642"
+hash = "f6cca78b66959045236861884a0447c72a68bdc1ff3f78271cfed65e07121ae6"
 
 [[files]]
 file = "minezada.sh"
-hash = "9990471b7422dbc1daba779708462bbfad4ed550da9eff60e5f01f01f43b7808"
+hash = "297c791cbaa34870307ecd5e5c15a7eb1db580eaad973982b3fd17eda93791e4"
 
 [[files]]
 file = "modflared/forced_tunnels.json"
@@ -1482,6 +1482,78 @@ preserve = true
 file = "options-profiles/7 - Ultra/options.txt"
 hash = "8bade7ae05147635e3a277c588ecab63154665256e1a5eb5fcfb61f515993ff0"
 preserve = true
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/adorablehamsterpets/lang/pt_br.json"
+hash = "a8a1cf5372452344cc283f68489d1af9db1a8bb4079edeace42ffe764142ab51"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/aperture_innovations/lang/pt_br.json"
+hash = "8f021bb55b8fbfe7a7c20a3113af434cce623d634fabb842ab629321f1c55969"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/beautify/lang/pt_br.json"
+hash = "36fe509e2883ad97395eecb98beceb3f951c467d6fde0757f974add2ae6c858c"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/completionistsindex/lang/pt_br.json"
+hash = "7ef3f52245b58439edc5b37f0422c8cfa7b28e0823311916972247c042667987"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/create_jetpack/lang/pt_br.json"
+hash = "402caa4a4df5ede4dde43a255357d5a1e7f58b0c1e931f17b4943944ddd141c8"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/createdeco/lang/pt_br.json"
+hash = "52676fe2e60134677ac946f2ee8a36d980e5eff50a2fb5e76c0dcc344a20c9f5"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/crittersandcompanions/lang/pt_br.json"
+hash = "c5da766cfb8cbed38e7d8188af20f1ad4912d56fdb1ab90ec4f966e74fa65891"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/cwb/lang/pt_br.json"
+hash = "30b5a3e25fbf8a5951916c4594f89bc3455682e3564dea3093a7f7e2d1e410e5"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/distanthorizons/lang/pt_br.json"
+hash = "44c5b45ba7e96086162446359fd9f9876bf3c64ebbf86b6cf36cf5d672b7d915"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/dndesires/lang/pt_br.json"
+hash = "39eefabf7052fac977aee15f028d361556004adf0066448b12df214df8a1d19c"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/effortlessbuilding/lang/pt_br.json"
+hash = "0abd8b37520c87e6d28c15d01f656e4b1eaf8ed65965a8e0fb9254f12a6949e7"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/ends_delight/lang/pt_br.json"
+hash = "bce532e6b85cb69742856a97d7a1d9f35d78ce853f09b6138bae3e7d9ab1f183"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/galosphere/lang/pt_br.json"
+hash = "123d1bf378ef5b2ed96c3d71055a5ff0b8ba8da0fe32ef9776c17c6ddbbc4c7e"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/hats/lang/pt_br.json"
+hash = "72c54d5600a5c19a61d7af52dd70ac9bec43ae5629e4173972fadb3c63bd4dc2"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/optionsprofiles/lang/pt_br.json"
+hash = "cc4330f09e5ac3889f70d85ec72cc9f753ed29e255fcccea75219fbe98428698"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/smokingpipe/lang/pt_br.json"
+hash = "2003d168af18d50d4e8a7b4008a1d0796b72d15bf98d216d41aeeffb736a12da"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/yungscavebiomes/lang/pt_br.json"
+hash = "1b7d317961866a601effc446454881e9e34d6a737f63872d764b99d1213e791e"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/pack.mcmeta"
+hash = "7150c10af9fa54033d8d19bfcbb739362ea8a217b3754402eb9b1eaeee90edc9"
 
 [[files]]
 file = "resourcepacks/modo-patinho/assets/alexsmobs/models/item/comb_jelly_bucket.json"

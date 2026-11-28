@@ -41,6 +41,40 @@ jobs:
           git diff --quiet -- modpack/pack docs/missoes.md server-config/config/ftbquests
           if ($LASTEXITCODE) { Write-Host '::error::modpack/pack, livro ou docs/missoes.md nao batem: rode scripts/montar-pack.ps1 e faca commit'; exit 1 }
 
+  # Le o painel (docs/missoes.md) e mantem a issue "Pack incompleto": mod sem missao, abaixo da meta ou sem
+  # traducao completa em pt-BR. Fecha a issue sozinha quando nao falta nada.
+  completude:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Abrir, atualizar ou fechar a issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          titulo='Pack incompleto'
+          # Colunas: | Categoria | Mod | Itens | Missoes/meta | Status | pt-BR | Capitulos |
+          lista=$(awk -F' \\| ' '/^\| / && $2 != "Mod" {
+              st = $5; tr = $6; sub(/%/, "", tr)
+              falta = ""
+              if (st ~ /falta|pouco/) falta = falta " missoes " $4
+              if (tr ~ /^[0-9]+$/ && tr + 0 < 100) falta = falta " pt-BR " tr "%"
+              if (falta != "") print "- " $2 ":" falta
+            }' docs/missoes.md)
+          n=$(gh issue list --state open --search "in:title \"$titulo\"" --json number --jq '.[0].number // empty')
+          if [ -z "$lista" ]; then
+            [ -z "$n" ] || gh issue close "$n" --comment 'Nada faltando no painel (docs/missoes.md).'
+            exit 0
+          fi
+          corpo=$(printf 'Gerado pela Action Pack a partir do [painel](https://github.com/%s/blob/main/docs/missoes.md). Missoes: rode scripts/missoes.ps1 depois de escrever. Traducao: pacote modpack/arquivos/resourcepacks/minezada-pt-br.\n\n%s\n' "$GITHUB_REPOSITORY" "$lista")
+          if [ -n "$n" ]; then gh issue edit "$n" --body "$corpo"; else gh issue create --title "$titulo" --body "$corpo"; fi
+
   atualizacoes:
     if: github.event_name != 'push'
     runs-on: ubuntu-latest
