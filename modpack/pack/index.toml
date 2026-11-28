@@ -621,6 +621,11 @@ hash = "4417373af3091281516fe41f86bb4f1a93a18c378308e946e253f62b1e3ddb1b"
 metafile = true
 
 [[files]]
+file = "mods/mac-input-fixes-neoforged.pw.toml"
+hash = "f48216bb663c3c3c2c80c6e7cb961dbbd4bb93a85d18b67ae55ef151cd984673"
+metafile = true
+
+[[files]]
 file = "mods/macaws-bridges.pw.toml"
 hash = "0b2b043c11aa419122670a875193fdea853349ee6566ebcea28c836d353835fb"
 metafile = true

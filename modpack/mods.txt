@@ -163,6 +163,7 @@ tectonic | Terreno mais bonito e variado: montanhas altas, vales, rios largos e 
 yungs-menu-tweaks | Menus mais fáceis de navegar (lista de mundos, servidores, pacotes de recursos).
 controlling | Busca nas teclas: em Opções → Controles, digite o nome da ação ou aperte a tecla para achar o que ela faz.
 mouse-tweaks | Arraste o mouse com o botão apertado para mover vários itens de uma vez.
+mac-input-fixes-neoforged | Mac: corrige a rolagem do trackpad e o Ctrl+clique, e traz ajustes do mouse em Opções → Mouse. No PC não faz nada.
 inventory-essentials | Organizar inventário e baús (botão do meio do mouse) e mover itens rápido com Shift.
 pick-up-notifier | Mostra no canto da tela os itens que você pegou.
 chat-heads | Mostra a cabeça do jogador ao lado das mensagens do chat.
