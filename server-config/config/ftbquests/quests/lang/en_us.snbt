@@ -40,6 +40,81 @@
 	quest.1C9212BF4A3DD9BC.title: "Achar uma tecla"
 	quest.1C9212BF4A3DD9BC.quest_subtitle: "Controles"
 	quest.1C9212BF4A3DD9BC.quest_desc: ["Em &eOpções > Controles > Teclas&r tem uma &abusca&r: digite o nome da ação (ou do mod) para ver e trocar a tecla.", "", "Tecla em vermelho está em conflito com outra."]
+	chapter.5653E9459E205A64.title: "Jornada"
+	chapter.5653E9459E205A64.chapter_subtitle: ["Um caminho sugerido pelo pack inteiro"]
+	quest.6063A19F9B00AC8A.title: "O caminho"
+	quest.6063A19F9B00AC8A.quest_subtitle: "Comece por aqui se não sabe para onde ir"
+	quest.6063A19F9B00AC8A.quest_desc: ["Este capítulo é a &elinha principal&r: as eras do Minecraft, da madeira ao End.", "", "Cada era mostra ao lado os &acapítulos que fazem sentido nela&r. Clique em um desses ícones para ir direto para o começo do capítulo.", "{@pagebreak}", "Nada fica trancado: todos os capítulos estão abertos desde o começo. A Jornada só diz &e\"isso fica mais fácil agora\"&r.", "", "Joga em grupo? Cada um pode seguir uma era diferente e trocar o que achar."]
+	quest.5CB511B856F31CDE.title: "Era da madeira"
+	quest.5CB511B856F31CDE.quest_subtitle: "Ferramentas, comida e um lugar para guardar"
+	quest.5CB511B856F31CDE.quest_desc: ["Picareta de madeira na mão, o mundo abre. Nesta era vale ver:", "", "&aMochila e baús&r para não perder tempo com inventário cheio, &aConstruir&r para a primeira casa, &aCozinha e fazenda&r para comer bem e &aAnimais&r para conhecer os bichos novos."]
+	quest.26841F09E16D314E.title: "Era da pedra"
+	quest.26841F09E16D314E.quest_subtitle: "Minerar e sair por aí"
+	quest.26841F09E16D314E.quest_desc: ["Com pedra você já minera de verdade. Segure a tecla &eao lado do 1&r para quebrar um veio inteiro.", "", "Bom momento para &aUtilidades&r (ferramentas que poupam tempo), &aExplorar&r (bússolas que acham biomas e estruturas) e &aDecorar&r."]
+	quest.7E40AE3AF9C30450.title: "Era do ferro"
+	quest.7E40AE3AF9C30450.quest_subtitle: "Primeiras máquinas"
+	quest.7E40AE3AF9C30450.quest_desc: ["Ferro é a porta da tecnologia. O &aCreate&r começa aqui: engrenagens, rotação e máquinas que você vê funcionando.", "", "Também é hora de &aFornalhas&r melhores, de procurar &aBichos do mundo&r e de abrir os primeiros baús de &aMasmorras e tesouros&r."]
+	quest.30AE63A83C0A6D50.title: "Era do latão"
+	quest.30AE63A83C0A6D50.quest_subtitle: "Máquinas que se ajudam"
+	quest.30AE63A83C0A6D50.quest_desc: ["Latão (cobre + zinco no misturador do Create) abre as máquinas espertas.", "", "Com ele: o &aCreate 3&r, a &aenergia elétrica do Create&r, as sementes de minério da &aAgricultura mística&r e viagens pelas vilas novas em &aPelo mundo&r."]
+	quest.7761F7F6DBFD68FE.title: "Era do diamante"
+	quest.7761F7F6DBFD68FE.quest_subtitle: "Ficar forte"
+	quest.7761F7F6DBFD68FE.quest_desc: ["Diamante é a hora de pensar grande: o &aMekanism&r (máquinas elétricas que multiplicam minério), as &aDimensões&r e as &aGrandes estruturas&r cheias de inimigos."]
+	quest.43EB1AC2B3B7E7E2.title: "Nether"
+	quest.43EB1AC2B3B7E7E2.quest_subtitle: "O mundo de fogo"
+	quest.43EB1AC2B3B7E7E2.quest_desc: ["No Nether você acha blaze, quartzo e fortalezas. Vale ver &aNether e End&r, a segunda parte do &aMekanism&r (minério em dobro e em triplo) e os &afluidos do Create&r (lava e vapor)."]
+	quest.532B2332257700D0.title: "Outros mundos"
+	quest.532B2332257700D0.quest_subtitle: "Céu, floresta, subsolo e estrelas"
+	quest.532B2332257700D0.quest_desc: ["O pack tem várias dimensões novas. Cada uma tem bichos, chefes e itens só dela.", "", "O &aAether&r fica no céu, a &aTwilight Forest&r é uma floresta mágica cheia de chefes, o &aUndergarden&r fica embaixo do mundo e a &aEternal Starlight&r é um mundo de estrelas."]
+	quest.6649D3E630FC9965.title: "Era da automação"
+	quest.6649D3E630FC9965.quest_subtitle: "A base trabalha sozinha"
+	quest.6649D3E630FC9965.quest_desc: ["Mecanismo de precisão na mão, dá para automatizar quase tudo: &atrens&r que levam carga, &alogística&r que separa os itens e o &aMekanism avançado&r."]
+	quest.66443FE94D0E83FF.title: "End"
+	quest.66443FE94D0E83FF.quest_subtitle: "O fim do jogo normal"
+	quest.66443FE94D0E83FF.quest_desc: ["Chegou no End? O jogo normal acaba aqui, o Minezada não.", "", "Ainda tem o &aEspaço&r (foguetes e planetas), o &aCaçador de chefes&r, o &aColecionador&r e a &aVolta ao mundo&r por todos os biomas."]
+	quest.229D4FDE43BE5067.title: "Lenda do Minezada"
+	quest.229D4FDE43BE5067.quest_subtitle: "Fim da Jornada"
+	quest.229D4FDE43BE5067.quest_desc: ["Derrote o &5dragão do End&r. Você atravessou todas as eras!", "", "Agora é escolher um capítulo e ir até o fim dele. Boa sorte."]
+	chapter.418DA1DC5D9E60E8.title: "Configurar o jogo"
+	chapter.418DA1DC5D9E60E8.chapter_subtitle: ["Deixe o jogo do seu jeito: gráfico, mapa, teclas e pacotes"]
+	quest.04D10938AF8DA8FC.title: "Do seu jeito"
+	quest.04D10938AF8DA8FC.quest_subtitle: "Nada aqui é obrigatório"
+	quest.04D10938AF8DA8FC.quest_desc: ["O pack já vem configurado para funcionar bem. Este capítulo mostra &aonde mudar cada coisa&r, se você quiser.", "", "Clique em &fConcluir&r em cada missão depois de olhar a opção."]
+	quest.4660402F42D5CF4A.title: "Perfis de gráfico"
+	quest.4660402F42D5CF4A.quest_subtitle: "Opções > Perfis"
+	quest.4660402F42D5CF4A.quest_desc: ["Em &eOpções > Perfis&r tem 7 perfis prontos, iguais no PC e no Mac:", "", "&a1 - Mínimo&r e &a2 - Leve&r para computador fraco, &a3 - Médio&r e &a4 - Alto&r para o dia a dia, &a5 - Shader Leve&r, &a6 - Shader&r e &a7 - Ultra&r para quem tem placa boa.", "", "Escolha um e mude o que quiser por cima. Jogo travando? Volte para o 1."]
+	quest.6BF3DC517302B795.title: "Shaders"
+	quest.6BF3DC517302B795.quest_subtitle: "Luz e sombra de cinema"
+	quest.6BF3DC517302B795.quest_desc: ["Shaders deixam o jogo muito mais bonito e pesam bastante. Vêm desligados.", "", "Tecla &eK&r liga e desliga. Para trocar: &eOpções > Vídeo > Shader Packs&r.", "", "Vêm cinco: &aComplementary&r (o padrão, bonito e leve), &aBSL&r, &aPhoton&r, &aBliss&r e &aMakeUp&r (o mais leve). No Mac use os perfis 5 e 6."]
+	quest.3746488C5D50F6FE.title: "Pacotes de recursos"
+	quest.3746488C5D50F6FE.quest_subtitle: "Opções > Pacotes de recursos"
+	quest.3746488C5D50F6FE.quest_desc: ["Pacotes de recursos mudam a aparência sem mudar o jogo. Vários já vêm ligados: bichos animados (&aFresh Animations&r), plantações em 3D, folhas mais cheias e fogo menor na tela.", "", "Em &eOpções > Pacotes de recursos&r você liga, desliga e muda a ordem (o de cima ganha).", "", "Folhas cheias pesam em computador fraco: desligar ajuda."]
+	quest.5667A3F9C840FF8D.title: "Modo patinho"
+	quest.5667A3F9C840FF8D.quest_subtitle: "Um pacote só nosso"
+	quest.5667A3F9C840FF8D.quest_desc: ["O &eModo patinho&r é um pacote feito para o Minezada: as &aáguas-vivas viram patinhos de borracha&r e as águas-vivas de pente viram &abolinhas rosa felizes&r.", "", "Vem desligado. Ligue em &eOpções > Pacotes de recursos&r, passando o &eModo patinho&r para a direita."]
+	quest.6D866FDAECDA020D.title: "Datapacks"
+	quest.6D866FDAECDA020D.quest_subtitle: "Conteúdo que vem pelo servidor"
+	quest.6D866FDAECDA020D.quest_desc: ["Um &edatapack&r muda o jogo pelo servidor, sem mod. O pack tem o &aBubblellaneous&r: móveis, comidas e blocos variados.", "", "Ele carrega sozinho, no servidor e no mundo sozinho, e o pacote de recursos dele já vem ligado. Procure &e@bubblellaneous&r no JEI para ver tudo.", "", "&7Para ver os datapacks de um mundo: &f/datapack list&7."]
+	quest.4860DC5D8EA01101.title: "Minimapa do seu jeito"
+	quest.4860DC5D8EA01101.quest_subtitle: "Tecla Y"
+	quest.4860DC5D8EA01101.quest_desc: ["O minimapa vem simples: só mostra os outros jogadores, com a cabeça de cada um.", "", "Tecla &eY&r abre as opções dele: tamanho, posição, formato, informações embaixo (coordenadas, bioma, hora).", "", "Quer ver bichos e monstros também? Em &eY > Radar de entidades&r ligue as categorias que quiser."]
+	quest.1D2A2F5D71A0ABDD.title: "Mapa grande e marcadores"
+	quest.1D2A2F5D71A0ABDD.quest_desc: ["Tecla &eM&r abre o mapa do mundo. Botão direito nele cria marcadores e teleporta para waystones ativadas.", "", "Tecla &eN&r marca onde você está. Quando você morre, um marcador mostra onde ficaram as coisas."]
+	quest.664F6D458BB6D586.title: "Teclas"
+	quest.664F6D458BB6D586.quest_subtitle: "Opções > Controles"
+	quest.664F6D458BB6D586.quest_desc: ["Muitos mods usam teclas. Em &eOpções > Controles > Teclas&r tem busca por nome ou pela própria tecla.", "", "O pack já tirou os conflitos: a ação mais usada fica na tecla sozinha e as outras com &eAlt&r ou &eShift&r."]
+	quest.207E1BAD8B7FB39B.title: "Ver mais longe"
+	quest.207E1BAD8B7FB39B.quest_subtitle: "Distant Horizons"
+	quest.207E1BAD8B7FB39B.quest_desc: ["O &aDistant Horizons&r desenha montanhas lá no horizonte. É opcional: o instalador pergunta na primeira vez.", "", "No PC fica bonito com shader. &cNo Mac fica desligado&r: ele fecha o jogo e impede os shaders."]
+	quest.2E7A69AA5A3421DE.title: "Opções de cada mod"
+	quest.2E7A69AA5A3421DE.quest_subtitle: "Opções > Mods"
+	quest.2E7A69AA5A3421DE.quest_desc: ["Quase todo mod tem opções. No menu, &eMods&r lista todos; escolha um e clique em &eConfig&r.", "", "Mudou algo e ficou estranho? Rode o comando de instalar de novo: ele volta o que o pack precisa."]
+	quest.6CEE13D80A133EAF.title: "Tudo que existe"
+	quest.6CEE13D80A133EAF.quest_subtitle: "Completionist's Index"
+	quest.6CEE13D80A133EAF.quest_desc: ["O botão do &eCompletionist's Index&r no inventário mostra todos os itens do jogo e dos mods, marca o que você já pegou e quanto falta de cada mod."]
+	quest.1178F8EBA7F42E61.title: "Mundo sozinho"
+	quest.1178F8EBA7F42E61.quest_subtitle: "Treinar sem o servidor"
+	quest.1178F8EBA7F42E61.quest_desc: ["Este livro também funciona em &emundo sozinho&r (Um jogador). O progresso é de cada mundo: o do servidor não mistura com o seu.", "", "Bom para testar uma máquina antes de construir no servidor."]
 	chapter.3BA9B6DE266CCBFE.title: "Create 1: o básico"
 	chapter.3BA9B6DE266CCBFE.chapter_subtitle: ["Máquinas que funcionam com rotação"]
 	quest.743F2D5CC50C160E.title: "O que é o Create"
@@ -297,6 +372,9 @@
 	quest.1A06C261319C8017.title: "Variedade dá vida"
 	quest.1A06C261319C8017.quest_subtitle: "Spice of Life"
 	quest.1A06C261319C8017.quest_desc: ["Comer sempre a mesma coisa não compensa: cada comida &enova&r que você prova pela primeira vez dá &acorações extras para sempre&r.", "", "Passe o mouse em uma comida: o texto diz se você já comeu. Segure uma comida para ver na barra de fome quanto ela enche (&eAppleSkin&r).", "", "Duas receitas com os mesmos ingredientes? Um botão aparece em cima do resultado para escolher qual fazer (&ePolymorph&r)."]
+	quest.09D9269EAADC7829.title: "Livro do Croptopia"
+	quest.09D9269EAADC7829.quest_subtitle: "Tutorial do mod"
+	quest.09D9269EAADC7829.quest_desc: ["O &eguia do Croptopia&r lista as plantações novas, onde achar cada semente e as receitas.", "", "Pegue o seu como prêmio desta missão."]
 	quest.444ED84B583BF94C.title: "Faca"
 	quest.444ED84B583BF94C.quest_subtitle: "Farmer's Delight"
 	quest.444ED84B583BF94C.quest_desc: ["A cozinha do &eFarmer's Delight&r começa com uma &efaca&r. A mais simples é de sílex e graveto.", "", "Segredo: quebre &egrama alta&r, trigo ou arroz com a faca para ganhar &apalha&r. Com a mão não cai."]
@@ -659,9 +737,15 @@
 	quest.709A1A630889A48A.title: "Dicionário animal"
 	quest.709A1A630889A48A.quest_subtitle: "Alex's Mobs"
 	quest.709A1A630889A48A.quest_desc: ["O pack tem &amais de 150 bichos novos&r. O &eDicionário animal&r explica cada um do Alex's Mobs: onde vive, o que come e como domesticar.", "", "Mire em qualquer bicho para ver o nome e o mod no topo da tela. Bicho desconhecido? Procure o nome no JEI."]
+	quest.47398E162CBB6327.title: "Livro dos dinossauros"
+	quest.47398E162CBB6327.quest_subtitle: "Tutorial do Archie's Dinosaurs"
+	quest.47398E162CBB6327.quest_desc: ["O &eguia dos dinossauros&r mostra cada espécie: onde aparece, o que come e se dá para domesticar.", "", "Pegue o seu como prêmio desta missão."]
 	quest.4ADAEBCD1EB47A95.title: "Hamster"
 	quest.4ADAEBCD1EB47A95.quest_subtitle: "Adorable Hamster Pets"
 	quest.4ADAEBCD1EB47A95.quest_desc: ["Hamsters vivem nos campos. Para domesticar, dê &epepino fatiado&r (corte o pepino na tábua de corte).", "", "Dá para carregar até &atrês nos ombros&r: eles avisam quando tem creeper perto e farejam diamante.", "", "O livro do hamster explica tudo: camas, armadura, comidas."]
+	quest.342A03ED32B8AF65.title: "Livro do hamster"
+	quest.342A03ED32B8AF65.quest_subtitle: "Tutorial do mod"
+	quest.342A03ED32B8AF65.quest_desc: ["O &eguia do hamster&r explica tudo do mod: domesticar, comidas, camas, armadura e o que cada um fareja.", "", "Pegue o seu como prêmio desta missão."]
 	quest.61C61A081520CB2D.title: "Hamster no ombro"
 	quest.61C61A081520CB2D.quest_desc: ["Com um hamster domesticado, agache (&eShift&r) e clique nele para colocar no ombro."]
 	quest.06C980678102C2D1.title: "Banana"
@@ -921,6 +1005,9 @@
 	chapter.62BEA1E66A80BAE3.chapter_subtitle: ["Ilhas no céu, três masmorras e um chefe final"]
 	quest.6B1A452EC3CA1779.title: "Chegar no Aether"
 	quest.6B1A452EC3CA1779.quest_desc: ["Faça uma moldura de &eglowstone&r no formato do portal do Nether e despeje um &ebalde de água&r dentro.", "", "Cuidado com a beira das ilhas: cair do Aether leva de volta ao mundo normal, de bem alto. O mod dá um &eparaquedas&r na primeira visita."]
+	quest.61E28437F8B8F444.title: "Livro do saber"
+	quest.61E28437F8B8F444.quest_subtitle: "Tutorial do mod"
+	quest.61E28437F8B8F444.quest_desc: ["O &eLivro do saber&r do Aether explica qualquer item: coloque o item dentro do livro para ler sobre ele.", "", "Pegue o seu como prêmio desta missão."]
 	quest.787B744669ADA254.title: "Ferramentas do céu"
 	quest.787B744669ADA254.quest_desc: ["Ferramentas normais rendem pouco aqui. Faça as do Aether:", "", "&eskyroot&r (madeira) e depois &eholystone&r (pedra)."]
 	quest.0D2620E5B1473973.title: "Ambrosium"
@@ -1054,6 +1141,9 @@
 	chapter.5FD7EA0445DF77BD.chapter_subtitle: ["Um mundo de estrelas, cristais e golens"]
 	quest.2C22BCD8BD64FFFC.title: "Desafio do Guardião"
 	quest.2C22BCD8BD64FFFC.quest_desc: ["Procure as &eruínas de portal&r pelo mundo normal. Lá está o &eGuardião&r: vença o desafio dele."]
+	quest.1791EDA494AB352A.title: "Livro das estrelas"
+	quest.1791EDA494AB352A.quest_subtitle: "Tutorial do mod"
+	quest.1791EDA494AB352A.quest_desc: ["O livro do &eEternal Starlight&r conta a história da dimensão e explica os bichos, chefes e itens dela.", "", "Pegue o seu como prêmio desta missão."]
 	quest.28430639041CD52A.title: "Orbe da profecia"
 	quest.28430639041CD52A.quest_desc: ["O &eorbe da profecia&r é a chave do portal do Eternal Starlight. Veja como usar com &eU&r no JEI."]
 	quest.5A55401740D7F4EC.title: "Céu de mil estrelas"

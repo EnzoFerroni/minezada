@@ -35,6 +35,8 @@ $teclas = @(
     # Shader volta para o K (ficou em Alt+K enquanto um mod de teclado visual usou o K em 20/11).
     @('key_iris.keybind.toggleShaders', 'key.keyboard.k:ALT', 'key.keyboard.k')
 )
+# Jogo em portugues por padrao: so quando ainda nao tem idioma (quem trocou para ingles continua em ingles).
+if (-not (Select-String -Path options.txt -Pattern "^lang:" -Quiet -ErrorAction SilentlyContinue)) { Add-Content options.txt "lang:pt_br" -Encoding ASCII }
 if (Test-Path options.txt) {
     $o = [Collections.Generic.List[string]](Get-Content options.txt -Encoding UTF8)
     foreach ($t in $teclas) {
