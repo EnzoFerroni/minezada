@@ -97,6 +97,15 @@ config/supplementaries-common.toml|sanity_checks_messages|false
 config/xaero/minimap/client.cfg|update_notifications|false
 config/xaero/world-map/client.cfg|update_notifications|false
 FIM
+# Mac: a janela de carregamento do NeoForge deixa o jogo desenhado em 1/4 da janela (tela Retina). Sem ela fica certo.
+# Na primeira abertura o arquivo ainda nao existe: o NeoForge completa o resto das opcoes.
+if [ "$(uname -s)" = "Darwin" ]; then
+  if [ -f config/fml.toml ]; then
+    perl -pi -e 's/^(\s*earlyWindowControl\s*=\s*).*/${1}false/' config/fml.toml
+  else
+    mkdir -p config && echo 'earlyWindowControl = false' > config/fml.toml
+  fi
+fi
 # Na primeira abertura (instancia sem Java escolhido) o Prism passa a pasta de dados dele em INST_JAVA: usa o Java
 # que ele baixou la dentro.
 java="${INST_JAVA:-}"
