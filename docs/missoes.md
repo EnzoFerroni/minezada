@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-39 capitulos, 753 missoes. Mods: 132 ok, 0 abaixo da meta, 0 faltando, 67 sem necessidade de missao. Traducao: 24 mods abaixo de 100% em pt-BR.
+39 capitulos, 753 missoes. Mods: 132 ok, 0 abaixo da meta, 0 faltando, 68 sem necessidade de missao. Traducao: 25 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -123,6 +123,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Interface e controles | Controlling (`controlling`) | 0 | 2/1 | ok | 100% | Configurar o jogo, Primeiros passos |
 | Interface e controles | Cubes Without Borders (`cubes-without-borders`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
 | Interface e controles | Inventory Essentials (`inventory-essentials`) | 0 | 1/1 | ok | 100% | Mochila e baús |
+| Interface e controles | MacOS Input Fixes (Neoforged) (`mac-input-fixes-neoforged`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 0% |  |
 | Interface e controles | Mouse Tweaks (`mouse-tweaks`) | 0 | 1/1 | ok | - | Mochila e baús |
 | Interface e controles | Ok Zoomer - It's Zoom! (`ok-zoomer`) | 0 | 1/1 | ok | 100% | Utilidades |
 | Interface e controles | Pick Up Notifier (`pick-up-notifier`) | 0 | 0/1 | nao precisa (visual ou som) | - |  |

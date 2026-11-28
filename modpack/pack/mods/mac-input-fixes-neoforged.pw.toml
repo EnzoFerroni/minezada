@@ -1,0 +1,8 @@
+name = "MacOS Input Fixes (Neoforged)"
+filename = "macos_input_fixes-26.04.27.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ac3bcWXA/versions/l5jRTw9P/macos_input_fixes-26.04.27.jar"
+hash-format = "sha1"
+hash = "0f8acdfaa588b1c484e0d13f9f2b6bc9ae689cf3"
