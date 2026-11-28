@@ -37,6 +37,7 @@ printf tudo > "$mc/config/xaero/minimap/profiles/entity_radar_categories/default
 
 # shellcheck disable=SC2034 # usado dentro do eval do confere
 o="$mc/options.txt"
+confere "idioma pt_br por padrao" 'grep -qx "lang:pt_br" "$o"'
 confere "tecla nova onde estava sem tecla" 'grep -qx "key_key.pingwheel.ping_location:key.mouse.middle" "$o"'
 confere "tecla no padrao do mod trocada" 'grep -qx "key_key.pickItem:key.mouse.5" "$o"'
 confere "tecla escolhida pelo jogador mantida" 'grep -qx "key_gui.xaero_new_waypoint:key.keyboard.x" "$o"'

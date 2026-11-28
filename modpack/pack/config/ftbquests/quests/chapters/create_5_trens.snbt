@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "create:track_station" }
 	id: "147038098C16BC07"
-	order_index: 5
+	order_index: 7
 	quest_links: [ ]
 	quests: [
 		{

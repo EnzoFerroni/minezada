@@ -5,7 +5,7 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "crittersandcompanions:koi_fish" }
 	id: "5032C0A113D33DAD"
-	order_index: 14
+	order_index: 16
 	quest_links: [ ]
 	quests: [
 		{

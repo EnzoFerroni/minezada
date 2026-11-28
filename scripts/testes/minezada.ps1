@@ -34,6 +34,7 @@ try {
     Conferir 'aviso do Xaero desligado' ((Get-Content config\xaero\minimap\client.cfg -Raw) -match 'update_notifications = false')
     Conferir 'shader removido vira o Reimagined' ((Get-Content config\iris.properties -Raw) -match 'shaderPack=ComplementaryReimagined_r5.10.zip')
     $o = Get-Content options.txt -Raw
+    Conferir 'idioma pt_br por padrao' ($o -match '(?m)^lang:pt_br')
     Conferir 'tecla do Ping Wheel trocada' ($o -match 'key_key.pingwheel.ping_location:key.mouse.middle')
     Conferir 'Deep Aether Tooltips ligado' ($o -match 'resourcePacks:\[.*builtin/client/deep_aether_tooltips')
     Conferir 'Deep Aether Tooltips aceito como incompativel' ($o -match 'incompatibleResourcePacks:\[.*builtin/client/deep_aether_tooltips')

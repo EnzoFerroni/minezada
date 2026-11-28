@@ -19,6 +19,8 @@ if [ "$(uname -s)" = "Darwin" ] && [ "$(uname -m)" = "arm64" ] && [ "$(cat "$ins
   rm -rf "$t"
 fi
 [ "${1:-}" != "--cloudflared" ] || exit 0
+# Jogo em portugues por padrao: so quando ainda nao tem idioma (quem trocou para ingles continua em ingles).
+grep -q "^lang:" options.txt 2>/dev/null || echo "lang:pt_br" >> options.txt
 # Teclas do pack, trocadas so em quem ainda esta sem a tecla salva ou no padrao do mod (tecla padrao nova):
 # Ping Wheel no botao do meio (o padrao e o lateral, que o trackpad nao tem) e o pegar bloco no lateral;
 # shortcut: quem escolher de volta um padrao do mod perde a escolha na abertura seguinte; marcar a troca se alguem reclamar.
