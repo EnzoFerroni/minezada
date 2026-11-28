@@ -113,6 +113,168 @@ $capitulos = @(
             'Tecla em vermelho está em conflito com outra.'
         ) }
     ) }
+    @{ t = 'Jornada'; g = 'Começo'; icone = 'minecraft:filled_map'; sub = 'Um caminho sugerido pelo pack inteiro'; m = @(
+        @{ t = 'O caminho'; marco = $true; sub = 'Comece por aqui se não sabe para onde ir'; d = @(
+            'Este capítulo é a &elinha principal&r: as eras do Minecraft, da madeira ao End.'
+            ''
+            'Cada era mostra ao lado os &acapítulos que fazem sentido nela&r. Clique em um desses ícones para ir direto para o começo do capítulo.'
+            '{@pagebreak}'
+            'Nada fica trancado: todos os capítulos estão abertos desde o começo. A Jornada só diz &e"isso fica mais fácil agora"&r.'
+            ''
+            'Joga em grupo? Cada um pode seguir uma era diferente e trocar o que achar.'
+        ) }
+        @{ t = 'Era da madeira'; sub = 'Ferramentas, comida e um lugar para guardar'; d = @(
+            'Picareta de madeira na mão, o mundo abre. Nesta era vale ver:'
+            ''
+            '&aMochila e baús&r para não perder tempo com inventário cheio, &aConstruir&r para a primeira casa, &aCozinha e fazenda&r para comer bem e &aAnimais&r para conhecer os bichos novos.'
+        ); item = 'minecraft:wooden_pickaxe' }
+        @{ t = '> Mochila e baús'; link = 'Mochila e baús > Mochila'; depois = 'Era da madeira' }
+        @{ t = '> Construir'; link = 'Construir > Construir sem sofrer'; depois = 'Era da madeira' }
+        @{ t = '> Cozinha e fazenda'; link = 'Cozinha e fazenda > Variedade dá vida'; depois = 'Era da madeira' }
+        @{ t = '> Animais'; link = 'Animais > Dicionário animal'; depois = 'Era da madeira' }
+        @{ t = 'Era da pedra'; depois = 'Era da madeira'; sub = 'Minerar e sair por aí'; d = @(
+            'Com pedra você já minera de verdade. Segure a tecla &eao lado do 1&r para quebrar um veio inteiro.'
+            ''
+            'Bom momento para &aUtilidades&r (ferramentas que poupam tempo), &aExplorar&r (bússolas que acham biomas e estruturas) e &aDecorar&r.'
+        ); item = 'minecraft:stone_pickaxe' }
+        @{ t = '> Utilidades'; link = 'Utilidades > Minerar em bloco'; depois = 'Era da pedra' }
+        @{ t = '> Explorar'; link = 'Explorar > Pé na estrada'; depois = 'Era da pedra' }
+        @{ t = '> Decorar'; link = 'Decorar > Casa com cara de casa'; depois = 'Era da pedra' }
+        @{ t = 'Era do ferro'; depois = 'Era da pedra'; sub = 'Primeiras máquinas'; d = @(
+            'Ferro é a porta da tecnologia. O &aCreate&r começa aqui: engrenagens, rotação e máquinas que você vê funcionando.'
+            ''
+            'Também é hora de &aFornalhas&r melhores, de procurar &aBichos do mundo&r e de abrir os primeiros baús de &aMasmorras e tesouros&r.'
+        ); item = 'minecraft:iron_pickaxe'; p = 'minecraft:iron_ingot'; n = 4 }
+        @{ t = '> Create'; link = 'Create 1: o básico > O que é o Create'; depois = 'Era do ferro' }
+        @{ t = '> Fornalhas'; link = 'Fornalhas > Fornalha de ferro'; depois = 'Era do ferro' }
+        @{ t = '> Bichos do mundo'; link = 'Bichos do mundo > Safári'; depois = 'Era do ferro' }
+        @{ t = '> Masmorras'; link = 'Masmorras e tesouros > Baú só seu'; depois = 'Era do ferro' }
+        @{ t = 'Era do latão'; depois = 'Era do ferro'; sub = 'Máquinas que se ajudam'; d = @(
+            'Latão (cobre + zinco no misturador do Create) abre as máquinas espertas.'
+            ''
+            'Com ele: o &aCreate 3&r, a &aenergia elétrica do Create&r, as sementes de minério da &aAgricultura mística&r e viagens pelas vilas novas em &aPelo mundo&r.'
+        ); item = 'create:brass_ingot'; q = 8 }
+        @{ t = '> Create 3'; link = 'Create 3: era do latão > Bacia'; depois = 'Era do latão' }
+        @{ t = '> Create: energia'; link = 'Create: energia > Giro vira energia'; depois = 'Era do latão' }
+        @{ t = '> Agricultura mística'; link = 'Agricultura mística > Minério que se planta'; depois = 'Era do latão' }
+        @{ t = '> Pelo mundo'; link = 'Pelo mundo > Viajante'; depois = 'Era do latão' }
+        @{ t = 'Era do diamante'; depois = 'Era do latão'; sub = 'Ficar forte'; d = @(
+            'Diamante é a hora de pensar grande: o &aMekanism&r (máquinas elétricas que multiplicam minério), as &aDimensões&r e as &aGrandes estruturas&r cheias de inimigos.'
+        ); item = 'minecraft:diamond_pickaxe'; p = 'minecraft:diamond'; n = 2 }
+        @{ t = '> Mekanism'; link = 'Mekanism 1: começo > O que é o Mekanism'; depois = 'Era do diamante' }
+        @{ t = '> Dimensões'; link = 'Dimensões > Além do mundo normal'; depois = 'Era do diamante' }
+        @{ t = '> Grandes estruturas'; link = 'Grandes estruturas > Estruturas gigantes'; depois = 'Era do diamante' }
+        @{ t = 'Nether'; depois = 'Era do diamante'; sub = 'O mundo de fogo'; d = @(
+            'No Nether você acha blaze, quartzo e fortalezas. Vale ver &aNether e End&r, a segunda parte do &aMekanism&r (minério em dobro e em triplo) e os &afluidos do Create&r (lava e vapor).'
+        ); dim = 'minecraft:the_nether' }
+        @{ t = '> Nether e End'; link = 'Nether e End > Fortaleza do Nether'; depois = 'Nether' }
+        @{ t = '> Mekanism 2'; link = 'Mekanism 2: minérios > Câmara de enriquecimento'; depois = 'Nether' }
+        @{ t = '> Create 4'; link = 'Create 4: fluidos e vapor > Canos'; depois = 'Nether' }
+        @{ t = 'Outros mundos'; depois = 'Nether'; sub = 'Céu, floresta, subsolo e estrelas'; d = @(
+            'O pack tem várias dimensões novas. Cada uma tem bichos, chefes e itens só dela.'
+            ''
+            'O &aAether&r fica no céu, a &aTwilight Forest&r é uma floresta mágica cheia de chefes, o &aUndergarden&r fica embaixo do mundo e a &aEternal Starlight&r é um mundo de estrelas.'
+        ); dim = 'aether:the_aether' }
+        @{ t = '> Aether'; link = 'Aether > Chegar no Aether'; depois = 'Outros mundos' }
+        @{ t = '> Twilight Forest'; link = 'Twilight Forest > Entrar no crepúsculo'; depois = 'Outros mundos' }
+        @{ t = '> Undergarden'; link = 'Undergarden > Catalisador'; depois = 'Outros mundos' }
+        @{ t = '> Eternal Starlight'; link = 'Eternal Starlight > Desafio do Guardião'; depois = 'Outros mundos' }
+        @{ t = 'Era da automação'; depois = 'Nether'; sub = 'A base trabalha sozinha'; d = @(
+            'Mecanismo de precisão na mão, dá para automatizar quase tudo: &atrens&r que levam carga, &alogística&r que separa os itens e o &aMekanism avançado&r.'
+        ); item = 'create:precision_mechanism'; q = 4 }
+        @{ t = '> Create 5'; link = 'Create 5: trens > Trilhos'; depois = 'Era da automação' }
+        @{ t = '> Create 6'; link = 'Create 6: logística > Ligação de redstone'; depois = 'Era da automação' }
+        @{ t = '> Mekanism 3'; link = 'Mekanism 3: avançado > Circuito avançado'; depois = 'Era da automação' }
+        @{ t = 'End'; depois = @('Outros mundos', 'Era da automação'); sub = 'O fim do jogo normal'; d = @(
+            'Chegou no End? O jogo normal acaba aqui, o Minezada não.'
+            ''
+            'Ainda tem o &aEspaço&r (foguetes e planetas), o &aCaçador de chefes&r, o &aColecionador&r e a &aVolta ao mundo&r por todos os biomas.'
+        ); dim = 'minecraft:the_end' }
+        @{ t = '> Espaço'; link = 'Espaço > Gerador a carvão'; depois = 'End' }
+        @{ t = '> Caçador de chefes'; link = 'Caçador de chefes > Armado até os dentes'; depois = 'End' }
+        @{ t = '> Colecionador'; link = 'Colecionador > Montinho de diamante'; depois = 'End' }
+        @{ t = '> Volta ao mundo'; link = 'Volta ao mundo > Mundo novo'; depois = 'End' }
+        @{ t = 'Lenda do Minezada'; marco = $true; depois = 'End'; sub = 'Fim da Jornada'; d = @(
+            'Derrote o &5dragão do End&r. Você atravessou todas as eras!'
+            ''
+            'Agora é escolher um capítulo e ir até o fim dele. Boa sorte.'
+        ); mata = 'minecraft:ender_dragon'; p = 'minecraft:nether_star'; xp = 500 }
+    ) }
+    @{ t = 'Configurar o jogo'; g = 'Começo'; icone = 'minecraft:comparator'; sub = 'Deixe o jogo do seu jeito: gráfico, mapa, teclas e pacotes'; m = @(
+        @{ t = 'Do seu jeito'; marco = $true; sub = 'Nada aqui é obrigatório'; d = @(
+            'O pack já vem configurado para funcionar bem. Este capítulo mostra &aonde mudar cada coisa&r, se você quiser.'
+            ''
+            'Clique em &fConcluir&r em cada missão depois de olhar a opção.'
+        ) }
+        @{ t = 'Perfis de gráfico'; mod = @('options-profiles'); depois = 'Do seu jeito'; sub = 'Opções > Perfis'; d = @(
+            'Em &eOpções > Perfis&r tem 7 perfis prontos, iguais no PC e no Mac:'
+            ''
+            '&a1 - Mínimo&r e &a2 - Leve&r para computador fraco, &a3 - Médio&r e &a4 - Alto&r para o dia a dia, &a5 - Shader Leve&r, &a6 - Shader&r e &a7 - Ultra&r para quem tem placa boa.'
+            ''
+            'Escolha um e mude o que quiser por cima. Jogo travando? Volte para o 1.'
+        ) }
+        @{ t = 'Shaders'; mod = @('iris', 'complementary-reimagined', 'bsl-shaders', 'photon-shader', 'bliss-shader', 'makeup-ultra-fast-shaders'); depois = 'Perfis de gráfico'; sub = 'Luz e sombra de cinema'; d = @(
+            'Shaders deixam o jogo muito mais bonito e pesam bastante. Vêm desligados.'
+            ''
+            'Tecla &eK&r liga e desliga. Para trocar: &eOpções > Vídeo > Shader Packs&r.'
+            ''
+            'Vêm cinco: &aComplementary&r (o padrão, bonito e leve), &aBSL&r, &aPhoton&r, &aBliss&r e &aMakeUp&r (o mais leve). No Mac use os perfis 5 e 6.'
+        ) }
+        @{ t = 'Pacotes de recursos'; mod = @('fresh-animations', 'fresh-animations-extensions', '3d-crops', 'better-leaves', 'low-on-fire'); depois = 'Do seu jeito'; sub = 'Opções > Pacotes de recursos'; d = @(
+            'Pacotes de recursos mudam a aparência sem mudar o jogo. Vários já vêm ligados: bichos animados (&aFresh Animations&r), plantações em 3D, folhas mais cheias e fogo menor na tela.'
+            ''
+            'Em &eOpções > Pacotes de recursos&r você liga, desliga e muda a ordem (o de cima ganha).'
+            ''
+            'Folhas cheias pesam em computador fraco: desligar ajuda.'
+        ) }
+        @{ t = 'Modo patinho'; depois = 'Pacotes de recursos'; sub = 'Um pacote só nosso'; opcional = $true; d = @(
+            'O &eModo patinho&r é um pacote feito para o Minezada: as &aáguas-vivas viram patinhos de borracha&r e as águas-vivas de pente viram &abolinhas rosa felizes&r.'
+            ''
+            'Vem desligado. Ligue em &eOpções > Pacotes de recursos&r, passando o &eModo patinho&r para a direita.'
+        ) }
+        @{ t = 'Datapacks'; mod = @('bubblellaneous'); depois = 'Do seu jeito'; sub = 'Conteúdo que vem pelo servidor'; d = @(
+            'Um &edatapack&r muda o jogo pelo servidor, sem mod. O pack tem o &aBubblellaneous&r: móveis, comidas e blocos variados.'
+            ''
+            'Ele carrega sozinho, no servidor e no mundo sozinho, e o pacote de recursos dele já vem ligado. Procure &e@bubblellaneous&r no JEI para ver tudo.'
+            ''
+            '&7Para ver os datapacks de um mundo: &f/datapack list&7.'
+        ) }
+        @{ t = 'Minimapa do seu jeito'; mod = @('xaeros-minimap'); depois = 'Do seu jeito'; sub = 'Tecla Y'; d = @(
+            'O minimapa vem simples: só mostra os outros jogadores, com a cabeça de cada um.'
+            ''
+            'Tecla &eY&r abre as opções dele: tamanho, posição, formato, informações embaixo (coordenadas, bioma, hora).'
+            ''
+            'Quer ver bichos e monstros também? Em &eY > Radar de entidades&r ligue as categorias que quiser.'
+        ) }
+        @{ t = 'Mapa grande e marcadores'; mod = @('xaeros-world-map'); depois = 'Minimapa do seu jeito'; d = @(
+            'Tecla &eM&r abre o mapa do mundo. Botão direito nele cria marcadores e teleporta para waystones ativadas.'
+            ''
+            'Tecla &eN&r marca onde você está. Quando você morre, um marcador mostra onde ficaram as coisas.'
+        ) }
+        @{ t = 'Teclas'; mod = @('controlling'); depois = 'Do seu jeito'; sub = 'Opções > Controles'; d = @(
+            'Muitos mods usam teclas. Em &eOpções > Controles > Teclas&r tem busca por nome ou pela própria tecla.'
+            ''
+            'O pack já tirou os conflitos: a ação mais usada fica na tecla sozinha e as outras com &eAlt&r ou &eShift&r.'
+        ) }
+        @{ t = 'Ver mais longe'; mod = @('distanthorizons'); depois = 'Perfis de gráfico'; sub = 'Distant Horizons'; opcional = $true; d = @(
+            'O &aDistant Horizons&r desenha montanhas lá no horizonte. É opcional: o instalador pergunta na primeira vez.'
+            ''
+            'No PC fica bonito com shader. &cNo Mac fica desligado&r: ele fecha o jogo e impede os shaders.'
+        ) }
+        @{ t = 'Opções de cada mod'; depois = 'Do seu jeito'; sub = 'Opções > Mods'; d = @(
+            'Quase todo mod tem opções. No menu, &eMods&r lista todos; escolha um e clique em &eConfig&r.'
+            ''
+            'Mudou algo e ficou estranho? Rode o comando de instalar de novo: ele volta o que o pack precisa.'
+        ) }
+        @{ t = 'Tudo que existe'; mod = @('completionists-index'); depois = 'Opções de cada mod'; sub = "Completionist's Index"; d = @(
+            'O botão do &eCompletionist''s Index&r no inventário mostra todos os itens do jogo e dos mods, marca o que você já pegou e quanto falta de cada mod.'
+        ) }
+        @{ t = 'Mundo sozinho'; depois = 'Do seu jeito'; sub = 'Treinar sem o servidor'; d = @(
+            'Este livro também funciona em &emundo sozinho&r (Um jogador). O progresso é de cada mundo: o do servidor não mistura com o seu.'
+            ''
+            'Bom para testar uma máquina antes de construir no servidor.'
+        ) }
+    ) }
     @{ t = 'Create 1: o básico'; g = 'Tecnologia'; icone = 'create:cogwheel'; sub = 'Máquinas que funcionam com rotação'; m = @(
         @{ t = 'O que é o Create'; marco = $true; sub = 'Comece por aqui'; d = @(
             'O &eCreate&r é um mod de máquinas que funcionam com &erotação&r, como um moinho de verdade.'
@@ -539,6 +701,11 @@ $capitulos = @(
             ''
             'Duas receitas com os mesmos ingredientes? Um botão aparece em cima do resultado para escolher qual fazer (&ePolymorph&r).'
         ) }
+        @{ t = 'Livro do Croptopia'; depois = 'Variedade dá vida'; opcional = $true; sub = 'Tutorial do mod'; d = @(
+            'O &eguia do Croptopia&r lista as plantações novas, onde achar cada semente e as receitas.'
+            ''
+            'Pegue o seu como prêmio desta missão.'
+        ); p = 'croptopia:guide' }
         @{ t = 'Faca'; depois = 'Variedade dá vida'; sub = 'Farmer''s Delight'; d = @(
             'A cozinha do &eFarmer''s Delight&r começa com uma &efaca&r. A mais simples é de sílex e graveto.'
             ''
@@ -974,6 +1141,11 @@ $capitulos = @(
             ''
             'Mire em qualquer bicho para ver o nome e o mod no topo da tela. Bicho desconhecido? Procure o nome no JEI.'
         ); item = 'alexsmobs:animal_dictionary' }
+        @{ t = 'Livro dos dinossauros'; depois = 'Dicionário animal'; opcional = $true; sub = 'Tutorial do Archie''s Dinosaurs'; d = @(
+            'O &eguia dos dinossauros&r mostra cada espécie: onde aparece, o que come e se dá para domesticar.'
+            ''
+            'Pegue o seu como prêmio desta missão.'
+        ); p = 'ec_ad:guidebook' }
         @{ t = 'Hamster'; depois = 'Dicionário animal'; sub = 'Adorable Hamster Pets'; d = @(
             'Hamsters vivem nos campos. Para domesticar, dê &epepino fatiado&r (corte o pepino na tábua de corte).'
             ''
@@ -981,6 +1153,11 @@ $capitulos = @(
             ''
             'O livro do hamster explica tudo: camas, armadura, comidas.'
         ); conquista = 'adorablehamsterpets:husbandry/tame_hamster'; p = 'adorablehamsterpets:sliced_cucumber'; n = 8 }
+        @{ t = 'Livro do hamster'; depois = 'Hamster'; opcional = $true; sub = 'Tutorial do mod'; d = @(
+            'O &eguia do hamster&r explica tudo do mod: domesticar, comidas, camas, armadura e o que cada um fareja.'
+            ''
+            'Pegue o seu como prêmio desta missão.'
+        ); p = 'adorablehamsterpets:hamster_guide_book' }
         @{ t = 'Hamster no ombro'; depois = 'Hamster'; opcional = $true; d = @(
             'Com um hamster domesticado, agache (&eShift&r) e clique nele para colocar no ombro.'
         ); conquista = 'adorablehamsterpets:husbandry/shoulder_hamster' }
@@ -1288,6 +1465,11 @@ $capitulos = @(
             ''
             'Cuidado com a beira das ilhas: cair do Aether leva de volta ao mundo normal, de bem alto. O mod dá um &eparaquedas&r na primeira visita.'
         ); dim = 'aether:the_aether' }
+        @{ t = 'Livro do saber'; depois = 'Chegar no Aether'; opcional = $true; sub = 'Tutorial do mod'; d = @(
+            'O &eLivro do saber&r do Aether explica qualquer item: coloque o item dentro do livro para ler sobre ele.'
+            ''
+            'Pegue o seu como prêmio desta missão.'
+        ); p = 'aether:book_of_lore' }
         @{ t = 'Ferramentas do céu'; depois = 'Chegar no Aether'; d = @(
             'Ferramentas normais rendem pouco aqui. Faça as do Aether:'
             ''
@@ -1498,6 +1680,11 @@ $capitulos = @(
         @{ t = 'Desafio do Guardião'; marco = $true; d = @(
             'Procure as &eruínas de portal&r pelo mundo normal. Lá está o &eGuardião&r: vença o desafio dele.'
         ); conquista = 'eternal_starlight:challenge_gatekeeper' }
+        @{ t = 'Livro das estrelas'; depois = 'Desafio do Guardião'; opcional = $true; sub = 'Tutorial do mod'; d = @(
+            'O livro do &eEternal Starlight&r conta a história da dimensão e explica os bichos, chefes e itens dela.'
+            ''
+            'Pegue o seu como prêmio desta missão.'
+        ); p = 'eternal_starlight:book' }
         @{ t = 'Orbe da profecia'; depois = 'Desafio do Guardião'; d = @(
             'O &eorbe da profecia&r é a chave do portal do Eternal Starlight. Veja como usar com &eU&r no JEI.'
         ); item = 'eternal_starlight:orb_of_prophecy' }
@@ -2349,13 +2536,16 @@ foreach ($c in $capitulos) {
     $vistos = @{}
     foreach ($m in $c.m) {
         if (-not "$($m.t)".Trim()) { $erros += "$($c.t): missao sem titulo" }
-        if (-not (@($m.d) -join '').Trim()) { $erros += "$($c.t): '$($m.t)' sem descricao" }
+        if (-not $m['link'] -and -not (@($m.d) -join '').Trim()) { $erros += "$($c.t): '$($m.t)' sem descricao" }
         if ($vistos[$m.t]) { $erros += "$($c.t): titulo repetido '$($m.t)'" }
         # & so como codigo de cor (&e, &r, &l...). Qualquer outro & (Friends&Foes, "A & B") da "invalid formatting" no jogo.
         foreach ($txt in @($c.t, $c['sub'], $m.t, $m['sub']) + @($m.d)) { if ("$txt" -cmatch '&(?![0-9a-fk-or])') { $erros += "$($c.t): '$($m.t)' tem & que nao e codigo de cor: $txt" } }
         $vistos[$m.t] = $true
     }
 }
+# Ligacao entre capitulos: 'Capitulo > Missao' em depois (dependencia de outro capitulo, sem linha no desenho)
+# ou em link (no que mostra a missao do outro capitulo e abre ela ao clicar; sempre folha).
+$todas = @{}; foreach ($c in $capitulos) { foreach ($m in $c.m) { if (-not $m['link']) { $todas["$($c.t) > $($m.t)"] = Id "missao/$($c.t)/$($m.t)" } } }
 $ordem = 0
 foreach ($c in $capitulos) {
     $cid = Id "capitulo/$($c.t)"; $nome = ((Sem $c.t).ToLower() -replace '[^a-z0-9]+', '_').Trim('_')
@@ -2366,7 +2556,7 @@ foreach ($c in $capitulos) {
     # Desenho em arvore: x pela profundidade (missao depois da outra vai para a direita). Cada ramo ganha uma faixa
     # propria na vertical e o pai fica no meio dos filhos, assim as linhas nao se cruzam. Com mais de um pai, o ramo
     # segue o primeiro. Soltas (sem dependencia) ficam em grade embaixo da arvore.
-    $qs = @(); $antT = $null; $tit = @{}; $paisDe = @{}; $prof = @{}; $posY = @{}; $filhos = @{}; $raizes = @()
+    $qs = @(); $antT = $null; $tit = @{}; $paisDe = @{}; $prof = @{}; $posY = @{}; $filhos = @{}; $raizes = @(); $links = New-Object Collections.Generic.HashSet[string]
     foreach ($m in $c.m) {
         $qid = Id "missao/$($c.t)/$($m.t)"
         $q = if ($m['q']) { $m['q'] } else { 1 }
@@ -2387,8 +2577,13 @@ foreach ($c in $capitulos) {
         if ($m['opcional']) { $extra += "`n`t`t`toptional: true" }
         $pais = if ($m.ContainsKey('depois')) { @(@($m['depois']) | Where-Object { $_ }) } elseif ($m['solta'] -or -not $antT) { @() } else { @($antT) }
         $pais = @($pais)  # um pai so viraria texto, e $pais[0] seria a primeira letra
-        foreach ($pai in $pais) { if (-not $tit.ContainsKey($pai)) { throw "Capitulo $($c.t), missao $($m.t): depois de '$pai', que nao vem antes dela" } }
-        $lista = ($pais | ForEach-Object { '"' + $tit[$_] + '"' }) -join ', '
+        $fora = @($pais | Where-Object { $_ -like '* > *' }); $pais = @($pais | Where-Object { $_ -notlike '* > *' })
+        foreach ($pai in $fora) { if (-not $todas.ContainsKey($pai)) { throw "Capitulo $($c.t), missao $($m.t): depois de '$pai', que nao existe" } }
+        foreach ($pai in $pais) {
+            if (-not $tit.ContainsKey($pai)) { throw "Capitulo $($c.t), missao $($m.t): depois de '$pai', que nao vem antes dela" }
+            if ($links.Contains($pai)) { throw "Capitulo $($c.t), missao $($m.t): depois de '$pai', que e link (link e sempre folha)" }
+        }
+        $lista = (@($pais | ForEach-Object { '"' + $tit[$_] + '"' }) + @($fora | ForEach-Object { '"' + $todas[$_] + '"' })) -join ', '
         $dep = if ($pais) { "`n`t`t`tdependencies: [$lista]" } else { '' }
         if ($pais -or (-not $m['solta'] -and (-not $tit.Count -or $m.ContainsKey('depois')))) {
             $prof[$m.t] = if ($pais) { 1 + ($pais | ForEach-Object { $prof[$_] } | Measure-Object -Maximum).Maximum } else { 0 }
@@ -2396,6 +2591,13 @@ foreach ($c in $capitulos) {
             $pos = "arvore|$($m.t)"
         }
         else { $prof[$m.t] = 0; $pos = "solta|$($m.t)" }
+        if ($m['link']) {
+            if (-not $todas.ContainsKey($m['link'])) { throw "Capitulo $($c.t): link para '$($m['link'])', que nao existe" }
+            [void]$links.Add($m.t)
+            $qs += "`t`t{ id: `"$(Id "link/$qid")`", linked_quest: `"$($todas[$m['link']])`", @POS@ }@@SEP@@$pos"
+            $tit[$m.t] = $qid; $antT = $m.t; $paisDe[$m.t] = $pais
+            continue
+        }
         $qs += "`t`t{$dep`n`t`t`tid: `"$qid`"$extra`n`t`t`ttasks: [$tarefa]`n`t`t`t@POS@`n`t`t}@@SEP@@$pos"
         $lang += "`tquest.$qid.title: $(Txt $m.t)"
         if ($m['sub']) { $lang += "`tquest.$qid.quest_subtitle: $(Txt $m['sub'])" }
@@ -2453,6 +2655,7 @@ foreach ($c in $capitulos) {
         $px, $py, $n = $pos -split '\|'
         $m = $c.m[$i]
         $pontos += ,@([double]$px.TrimEnd('d'), [double]$py.TrimEnd('d'), $(if ($m['marco']) { 1.5 } else { 1 }), $m.t)
+        if ($m['link']) { $texto.Replace('@POS@', "x: $px, y: $py"); continue }
         $extra = if ($n -and $grade[$n]) { "`n`t`t`thide_dependency_lines: true" } else { '' }
         $texto.Replace('@POS@', "x: $px`n`t`t`ty: $py$extra")
     }
@@ -2465,7 +2668,7 @@ foreach ($c in $capitulos) {
         }
     }
     foreach ($m in $c.m) {
-        if ($grade[$m.t]) { continue }
+        if ($grade[$m.t] -or $m['link']) { continue }
         foreach ($pai in @($paisDe[$m.t])) {
             $p1 = $onde[$pai]; $p2 = $onde[$m.t]; $dx = $p2[0] - $p1[0]; $dy = $p2[1] - $p1[1]; $l2 = $dx * $dx + $dy * $dy
             foreach ($q in $pontos) {
@@ -2476,7 +2679,7 @@ foreach ($c in $capitulos) {
             }
         }
     }
-    $cap = "{`n`tdefault_hide_dependency_lines: false`n`tdefault_quest_shape: `"`"`n`tfilename: `"$nome`"`n`tgroup: `"$grupo`"`n`ticon: { id: `"$($c.icone)`" }`n`tid: `"$cid`"`n`torder_index: $ordem`n`tquest_links: [ ]`n`tquests: [`n$($qs -join "`n")`n`t]`n}`n"
+    $cap = "{`n`tdefault_hide_dependency_lines: false`n`tdefault_quest_shape: `"`"`n`tfilename: `"$nome`"`n`tgroup: `"$grupo`"`n`ticon: { id: `"$($c.icone)`" }`n`tid: `"$cid`"`n`torder_index: $ordem`n`tquest_links: [$(if ($ql = @($qs | Where-Object { $_ -match 'linked_quest' })) { "`n$($ql -join "`n")`n`t" } else { " " })]`n`tquests: [`n$(@($qs | Where-Object { $_ -notmatch 'linked_quest' }) -join "`n")`n`t]`n}`n"
     [IO.File]::WriteAllText((Join-Path $destino "chapters/$nome.snbt"), $cap, $utf8)
     $ordem++
 }

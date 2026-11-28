@@ -1,0 +1,137 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "jornada"
+	group: "2A64FDD2182C23F1"
+	icon: { id: "minecraft:filled_map" }
+	id: "5653E9459E205A64"
+	order_index: 1
+	quest_links: [
+		{ id: "7DE8EDD5D339B91E", linked_quest: "31630AB2FE4C2B11", x: 4d, y: 0.0d }
+		{ id: "5E6DCCE43B9519D7", linked_quest: "147BEF281E8E7856", x: 5.5d, y: 0d }
+		{ id: "187BAA82C85E399B", linked_quest: "1A06C261319C8017", x: 7d, y: 0d }
+		{ id: "2E6BF6BE6A5959E2", linked_quest: "709A1A630889A48A", x: 8.5d, y: 0d }
+		{ id: "30D76CFBC41D3A94", linked_quest: "493065C7669E9089", x: 6d, y: 1.5d }
+		{ id: "2F63DB569C764434", linked_quest: "21C5B7064481CEC8", x: 7.5d, y: 1.5d }
+		{ id: "4983B99A83279BA6", linked_quest: "3A96F0EDB3B0AC47", x: 9d, y: 1.5d }
+		{ id: "3158C26D5907A4CF", linked_quest: "743F2D5CC50C160E", x: 8d, y: 3.0d }
+		{ id: "7A575BD7A61BF619", linked_quest: "7A313F079B7BFBE4", x: 9.5d, y: 3.0d }
+		{ id: "070644C590A0901B", linked_quest: "52B47CC5963D1FCD", x: 11d, y: 3.0d }
+		{ id: "244C082FDE15E86B", linked_quest: "32D94C7A6E9E47F3", x: 12.5d, y: 3.0d }
+		{ id: "106B741F4B29CF99", linked_quest: "0600E8BC2C175FA0", x: 10d, y: 4.5d }
+		{ id: "5DA04C7CFC63A407", linked_quest: "047025B1EE2634F3", x: 11.5d, y: 4.5d }
+		{ id: "3C0954238FA06621", linked_quest: "18C4838499E4AB07", x: 13d, y: 4.5d }
+		{ id: "1B9E7AEE051912B8", linked_quest: "6D5E864441F67FE3", x: 14.5d, y: 4.5d }
+		{ id: "4F558A0593C2CBF3", linked_quest: "0AC3BC569A4CB669", x: 12d, y: 6.0d }
+		{ id: "0D6D1CCCD9E4599A", linked_quest: "36676C6CCD56E1A0", x: 13.5d, y: 6.0d }
+		{ id: "263AF7A2F9F8305C", linked_quest: "33993A261AD763B4", x: 15d, y: 6.0d }
+		{ id: "1276E4506CEAE633", linked_quest: "1ABACF903EF89C9A", x: 14d, y: 7.5d }
+		{ id: "48E25EAA003F6271", linked_quest: "2B65985BF8D201F8", x: 15.5d, y: 7.5d }
+		{ id: "706517BB01F51B1B", linked_quest: "29A5D1D83610A227", x: 17d, y: 7.5d }
+		{ id: "7D0F94F8660C861B", linked_quest: "6B1A452EC3CA1779", x: 16d, y: 9.0d }
+		{ id: "23FD87992AABFD1C", linked_quest: "7F94D60B33668C50", x: 17.5d, y: 9.0d }
+		{ id: "0E14C5397F7EC349", linked_quest: "49ABA829AA40AE05", x: 19d, y: 9.0d }
+		{ id: "435BF5479026AC82", linked_quest: "2C22BCD8BD64FFFC", x: 20.5d, y: 9.0d }
+		{ id: "690582C026D14599", linked_quest: "1105C4A2A5247B4C", x: 16d, y: 13.5d }
+		{ id: "677AA41DA751E0BC", linked_quest: "59BFFC947AD5A0F2", x: 17.5d, y: 13.5d }
+		{ id: "5D893C3CE6BD90E3", linked_quest: "40C43BD34032ECE6", x: 19d, y: 13.5d }
+		{ id: "340D82248D39173A", linked_quest: "7024745C8C6C2B85", x: 18d, y: 10.5d }
+		{ id: "2C8FD8A3F23D8284", linked_quest: "4A95AE35C356C0E0", x: 19.5d, y: 10.5d }
+		{ id: "1A39D8B151E3E69A", linked_quest: "030337DA57D9612C", x: 21d, y: 10.5d }
+		{ id: "6BCA47E6820D6CE9", linked_quest: "4C18048CCC7E2F79", x: 22.5d, y: 10.5d }
+	]
+	quests: [
+		{
+			id: "6063A19F9B00AC8A"
+			rewards: [{ id: "79901F58BC139F0B", type: "xp", xp: 100 }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "5F2D24E0E500FB97", type: "checkmark" }]
+			x: 0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["6063A19F9B00AC8A"]
+			id: "5CB511B856F31CDE"
+			rewards: [{ id: "5C9A4EF3C1EE5F41", type: "xp", xp: 20 }]
+			tasks: [{ id: "29981C35754AF0B9", item: { count: 1, id: "minecraft:wooden_pickaxe" }, type: "item" }]
+			x: 2d
+			y: 6.75d
+		}
+		{
+			dependencies: ["5CB511B856F31CDE"]
+			id: "26841F09E16D314E"
+			rewards: [{ id: "286F6E2DF9F22FCA", type: "xp", xp: 20 }]
+			tasks: [{ id: "4D81AF325EBFB2DF", item: { count: 1, id: "minecraft:stone_pickaxe" }, type: "item" }]
+			x: 4d
+			y: 7.5d
+		}
+		{
+			dependencies: ["26841F09E16D314E"]
+			id: "7E40AE3AF9C30450"
+			rewards: [{ id: "3575BBD8D383CDCF", type: "xp", xp: 20 }, { id: "6B2F02FABC4A137E", item: { count: 4, id: "minecraft:iron_ingot" }, type: "item" }]
+			tasks: [{ id: "741A5BF66CAFF223", item: { count: 1, id: "minecraft:iron_pickaxe" }, type: "item" }]
+			x: 6d
+			y: 8.25d
+		}
+		{
+			dependencies: ["7E40AE3AF9C30450"]
+			id: "30AE63A83C0A6D50"
+			rewards: [{ id: "3A7DE3179C44CD98", type: "xp", xp: 20 }]
+			tasks: [{ id: "717EBFEA9C7F42AD", item: { count: 8, id: "create:brass_ingot" }, type: "item" }]
+			x: 8d
+			y: 9.0d
+		}
+		{
+			dependencies: ["30AE63A83C0A6D50"]
+			id: "7761F7F6DBFD68FE"
+			rewards: [{ id: "19173FE7B8991EB8", type: "xp", xp: 20 }, { id: "733F59242322FFFD", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			tasks: [{ id: "778BE7D9AE74B2C5", item: { count: 1, id: "minecraft:diamond_pickaxe" }, type: "item" }]
+			x: 10d
+			y: 9.75d
+		}
+		{
+			dependencies: ["7761F7F6DBFD68FE"]
+			id: "43EB1AC2B3B7E7E2"
+			rewards: [{ id: "017F0F065057AF73", type: "xp", xp: 20 }]
+			tasks: [{ dimension: "minecraft:the_nether", id: "0CECBB960F3F3409", type: "dimension" }]
+			x: 12d
+			y: 10.5d
+		}
+		{
+			dependencies: ["43EB1AC2B3B7E7E2"]
+			id: "532B2332257700D0"
+			rewards: [{ id: "7D9B4CA86BF6F9EB", type: "xp", xp: 20 }]
+			tasks: [{ dimension: "aether:the_aether", id: "4A779FBC7B144847", type: "dimension" }]
+			x: 14d
+			y: 10.5d
+		}
+		{
+			dependencies: ["43EB1AC2B3B7E7E2"]
+			id: "6649D3E630FC9965"
+			rewards: [{ id: "5F1883692BFF146C", type: "xp", xp: 20 }]
+			tasks: [{ id: "3DC8B76E300CCE3B", item: { count: 4, id: "create:precision_mechanism" }, type: "item" }]
+			x: 14d
+			y: 13.5d
+		}
+		{
+			dependencies: ["532B2332257700D0", "6649D3E630FC9965"]
+			id: "66443FE94D0E83FF"
+			rewards: [{ id: "26E39C91478496CB", type: "xp", xp: 20 }]
+			tasks: [{ dimension: "minecraft:the_end", id: "15B62D0FCE97EE2A", type: "dimension" }]
+			x: 16d
+			y: 11.25d
+		}
+		{
+			dependencies: ["66443FE94D0E83FF"]
+			id: "229D4FDE43BE5067"
+			rewards: [{ id: "7FF0A12CAB79C158", type: "xp", xp: 500 }, { id: "3AABA29606901A0C", item: { count: 1, id: "minecraft:nether_star" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ entity: "minecraft:ender_dragon", id: "4786F2B77D74712F", type: "kill", value: 1L }]
+			x: 18d
+			y: 12.0d
+			hide_dependency_lines: true
+		}
+	]
+}

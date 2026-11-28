@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "create:packager" }
 	id: "2C1570C5830A1593"
-	order_index: 6
+	order_index: 8
 	quest_links: [ ]
 	quests: [
 		{

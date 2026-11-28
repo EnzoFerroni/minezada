@@ -1,0 +1,126 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "configurar_o_jogo"
+	group: "2A64FDD2182C23F1"
+	icon: { id: "minecraft:comparator" }
+	id: "418DA1DC5D9E60E8"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "04D10938AF8DA8FC"
+			rewards: [{ id: "54A617AEEA80D770", type: "xp", xp: 100 }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "53AF7F9E69E2290F", type: "checkmark" }]
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["04D10938AF8DA8FC"]
+			id: "4660402F42D5CF4A"
+			rewards: [{ id: "1986052BD7D658F8", type: "xp", xp: 20 }]
+			tasks: [{ id: "22EF6C8C914F5906", type: "checkmark" }]
+			x: 2d
+			y: 2.25d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["4660402F42D5CF4A"]
+			id: "6BF3DC517302B795"
+			rewards: [{ id: "3BD955E007DD2CFD", type: "xp", xp: 20 }]
+			tasks: [{ id: "343D3C7BC189BF92", type: "checkmark" }]
+			x: 4d
+			y: 1.5d
+		}
+		{
+			dependencies: ["04D10938AF8DA8FC"]
+			id: "3746488C5D50F6FE"
+			rewards: [{ id: "78EBAAD8899D94D2", type: "xp", xp: 20 }]
+			tasks: [{ id: "31D56E32C94A8158", type: "checkmark" }]
+			x: 2d
+			y: 5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["3746488C5D50F6FE"]
+			id: "5667A3F9C840FF8D"
+			rewards: [{ id: "5A188FDF02EC0B29", type: "xp", xp: 20 }]
+			optional: true
+			tasks: [{ id: "17A7D42949744811", type: "checkmark" }]
+			x: 4d
+			y: 5d
+		}
+		{
+			dependencies: ["04D10938AF8DA8FC"]
+			id: "6D866FDAECDA020D"
+			rewards: [{ id: "2CA745E24514E9DD", type: "xp", xp: 20 }]
+			tasks: [{ id: "0AB9FACA3FAB9155", type: "checkmark" }]
+			x: 2d
+			y: 0.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["04D10938AF8DA8FC"]
+			id: "4860DC5D8EA01101"
+			rewards: [{ id: "78CC08BBBF3C784C", type: "xp", xp: 20 }]
+			tasks: [{ id: "7CCEF4824E549BF7", type: "checkmark" }]
+			x: 2d
+			y: 7d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["4860DC5D8EA01101"]
+			id: "1D2A2F5D71A0ABDD"
+			rewards: [{ id: "2EA9E4AF97E8CA8F", type: "xp", xp: 20 }]
+			tasks: [{ id: "39FE0313B1B35396", type: "checkmark" }]
+			x: 4d
+			y: 7d
+		}
+		{
+			dependencies: ["04D10938AF8DA8FC"]
+			id: "664F6D458BB6D586"
+			rewards: [{ id: "7F05D9DCEFDFCF5F", type: "xp", xp: 20 }]
+			tasks: [{ id: "713DF956FE95B723", type: "checkmark" }]
+			x: 3.5d
+			y: 0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["4660402F42D5CF4A"]
+			id: "207E1BAD8B7FB39B"
+			rewards: [{ id: "1AFDE2F700601D96", type: "xp", xp: 20 }]
+			optional: true
+			tasks: [{ id: "1319963F1724BFCE", type: "checkmark" }]
+			x: 4d
+			y: 3d
+		}
+		{
+			dependencies: ["04D10938AF8DA8FC"]
+			id: "2E7A69AA5A3421DE"
+			rewards: [{ id: "062D380657986F9F", type: "xp", xp: 20 }]
+			tasks: [{ id: "0D151BE3C03D9863", type: "checkmark" }]
+			x: 2d
+			y: 9d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["2E7A69AA5A3421DE"]
+			id: "6CEE13D80A133EAF"
+			rewards: [{ id: "61431DF55807C57C", type: "xp", xp: 20 }]
+			tasks: [{ id: "69389C78B088A994", type: "checkmark" }]
+			x: 4d
+			y: 9d
+		}
+		{
+			dependencies: ["04D10938AF8DA8FC"]
+			id: "1178F8EBA7F42E61"
+			rewards: [{ id: "661E9CB39CC8D9BF", type: "xp", xp: 20 }]
+			tasks: [{ id: "56E18FAE5534815B", type: "checkmark" }]
+			x: 5d
+			y: 0d
+			hide_dependency_lines: true
+		}
+	]
+}

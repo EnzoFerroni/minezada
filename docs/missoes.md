@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro ou no `mods.txt`.
 
-36 capitulos, 678 missoes. Mods: 127 ok, 0 abaixo da meta, 0 faltando, 69 sem necessidade de missao.
+38 capitulos, 739 missoes. Mods: 129 ok, 0 abaixo da meta, 0 faltando, 67 sem necessidade de missao.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -11,7 +11,7 @@ Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 
 | Aprender e guias | AppleSkin (`appleskin`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) |  |
 | Aprender e guias | Better Advancements (`better-advancements`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) |  |
 | Aprender e guias | Better Search (`bettersearch`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) |  |
-| Aprender e guias | Completionist's Index (`completionists-index`) | 0 | 1/1 | ok | Colecionador |
+| Aprender e guias | Completionist's Index (`completionists-index`) | 0 | 2/1 | ok | Colecionador, Configurar o jogo |
 | Aprender e guias | Enchantment Descriptions (`enchantment-descriptions`) | 0 | 1/1 | ok | Utilidades |
 | Aprender e guias | FTB Filter System (`cf:943925`) | 1 | 0/3 | nao precisa (biblioteca) |  |
 | Aprender e guias | FTB Library (NeoForge) (`cf:404465`) | 2 | 0/3 | nao precisa (biblioteca) |  |
@@ -53,7 +53,7 @@ Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 
 | Comida e fazenda | Twilight's Flavor & Delight (`twilight-delight`) | 252 | 32/10 | ok | Cozinha e fazenda, Dimensões, Primeiros passos, Twilight Forest |
 | Construção e decoração | Amendments (`amendments`) | 15 | 5/3 | ok | Construir |
 | Construção e decoração | Beautify! (`beautify`) | 53 | 7/5 | ok | Construir, Decorar |
-| Construção e decoração | Bubblellaneous (`bubblellaneous`) | 0 | 1/1 | ok | Decorar |
+| Construção e decoração | Bubblellaneous (`bubblellaneous`) | 0 | 2/1 | ok | Configurar o jogo, Decorar |
 | Construção e decoração | Building Gadgets (`cf:298187`) | 9 | 4/3 | ok | Decorar, Utilidades |
 | Construção e decoração | Effortless Building (`effortless-building`) | 1 | 3/3 | ok | Construir, Decorar |
 | Construção e decoração | Handcrafted (`handcrafted`) | 301 | 11/4 | ok | Construir, Decorar |
@@ -85,13 +85,13 @@ Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 
 | Create: addons | Create: Interiors (`interiors`) | 53 | 2/2 | ok | Construir, Create: addons |
 | Create: addons | CreateBetterFps (`createbetterfps`) | 0 | 0/1 | nao precisa (desempenho) |  |
 | Dimensões | Ad Astra (`ad-astra`) | 416 | 53/10 | ok | Dimensões, Espaço, Mekanism 1: começo, Mekanism 2: minérios, Mekanism 3: avançado |
-| Dimensões | Deep Aether (`deep-aether`) | 448 | 20/10 | ok | Aether, Dimensões |
+| Dimensões | Deep Aether (`deep-aether`) | 448 | 21/10 | ok | Aether, Dimensões, Jornada |
 | Dimensões | Dimensional Dungeons (`dimensional-dungeons`) | 46 | 5/5 | ok | Dimensões |
 | Dimensões | Eternal Starlight (`eternal-starlight`) | 1109 | 16/10 | ok | Dimensões, Eternal Starlight |
 | Dimensões | Incendium Legacy (`incendium`) | 0 | 4/1 | ok | Nether e End, Volta ao mundo |
 | Dimensões | Nullscape (`nullscape`) | 0 | 1/1 | ok | Nether e End |
-| Dimensões | The Aether (`aether`) | 287 | 22/10 | ok | Aether, Construir, Dimensões |
-| Dimensões | The Twilight Forest (`cf:227639`) | 765 | 63/10 | ok | Aether, Cozinha e fazenda, Create: energia, Dimensões, Masmorras e tesouros, Primeiros passos, Twilight Forest |
+| Dimensões | The Aether (`aether`) | 287 | 23/10 | ok | Aether, Construir, Dimensões, Jornada |
+| Dimensões | The Twilight Forest (`cf:227639`) | 765 | 64/10 | ok | Aether, Cozinha e fazenda, Create: energia, Dimensões, Jornada, Masmorras e tesouros, Primeiros passos, Twilight Forest |
 | Dimensões | The Undergarden (`the-undergarden`) | 350 | 17/10 | ok | Dimensões, Undergarden |
 | Estruturas | Dungeons and Taverns (`dungeons-and-taverns`) | 26 | 6/3 | ok | Caçador de chefes, Masmorras e tesouros, Nether e End, Pelo mundo |
 | Estruturas | Explorify (`explorify`) | 0 | 2/1 | ok | Pelo mundo |
@@ -117,7 +117,7 @@ Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 
 | Ferramentas | FTB Ultimine (NeoForge) (`cf:386134`) | 1 | 2/2 | ok | Utilidades |
 | Ferramentas | Just Hammers (`just-hammers`) | 29 | 3/3 | ok | Utilidades |
 | Interface e controles | Chat Heads (`chat-heads`) | 0 | 0/1 | nao precisa (visual ou som) |  |
-| Interface e controles | Controlling (`controlling`) | 0 | 1/1 | ok | Primeiros passos |
+| Interface e controles | Controlling (`controlling`) | 0 | 2/1 | ok | Configurar o jogo, Primeiros passos |
 | Interface e controles | Cubes Without Borders (`cubes-without-borders`) | 0 | 0/1 | nao precisa (visual ou som) |  |
 | Interface e controles | Inventory Essentials (`inventory-essentials`) | 0 | 1/1 | ok | Mochila e baús |
 | Interface e controles | Mouse Tweaks (`mouse-tweaks`) | 0 | 1/1 | ok | Mochila e baús |
@@ -130,9 +130,9 @@ Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 
 | Mapas e viagem | Nature's Compass (`natures-compass`) | 1 | 3/3 | ok | Explorar |
 | Mapas e viagem | Ping Wheel (`ping-wheel`) | 0 | 1/1 | ok | Primeiros passos |
 | Mapas e viagem | Waystones (`waystones`) | 58 | 5/5 | ok | Explorar, Primeiros passos |
-| Mapas e viagem | Xaero's Minimap (`xaeros-minimap`) | 0 | 1/1 | ok | Primeiros passos |
+| Mapas e viagem | Xaero's Minimap (`xaeros-minimap`) | 0 | 2/1 | ok | Configurar o jogo, Primeiros passos |
 | Mapas e viagem | Xaero's Minimap & World Map - Waystones Compatibility (`xaeros-minimap-world-map-waystones-compatibility-forge`) | 0 | 5/1 | ok | Explorar, Primeiros passos |
-| Mapas e viagem | Xaero's World Map (`xaeros-world-map`) | 0 | 1/1 | ok | Primeiros passos |
+| Mapas e viagem | Xaero's World Map (`xaeros-world-map`) | 0 | 2/1 | ok | Configurar o jogo, Primeiros passos |
 | Mobs e animais | [Let's Do] WilderNature (`lets-do-wildernature`) | 53 | 6/5 | ok | Animais, Bichos do mundo |
 | Mobs e animais | Adorable Hamster Pets (`adorable-hamster-pets`) | 54 | 19/5 | ok | Animais, Construir, Cozinha e fazenda, Volta ao mundo |
 | Mobs e animais | Alex's Mobs Continued (`cf:1635121`) | 294 | 11/10 | ok | Animais, Bichos do mundo |
@@ -156,15 +156,15 @@ Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 
 | Servidor e login | Modflared (`modflared`) | 0 | 0/1 | nao precisa (servidor, login ou skin) |  |
 | Servidor e login | Skin Restorer (`skinrestorer`) | 0 | 0/1 | nao precisa (servidor, login ou skin) |  |
 | Servidor e login | Yeetus Experimentus (`yeetus-experimentus`) | 0 | 0/1 | nao precisa (desempenho) |  |
-| Tecnologia | Create (`create`) | 742 | 82/10 | ok | Create 1: o básico, Create 2: primeiras máquinas, Create 3: era do latão, Create 4: fluidos e vapor, Create 5: trens, Create 6: logística, Create: ferramentas |
+| Tecnologia | Create (`create`) | 742 | 84/10 | ok | Create 1: o básico, Create 2: primeiras máquinas, Create 3: era do latão, Create 4: fluidos e vapor, Create 5: trens, Create 6: logística, Create: ferramentas, Jornada |
 | Tecnologia | Iron Furnaces (`iron-furnaces`) | 44 | 7/5 | ok | Fornalhas, Utilidades |
 | Tecnologia | Mekanism (`cf:268560`) | 368 | 30/10 | ok | Mekanism 1: começo, Mekanism 2: minérios, Mekanism 3: avançado |
 | Visual e ambiente | 3D Skin Layers (`3dskinlayers`) | 0 | 0/1 | nao precisa (visual ou som) |  |
 | Visual e ambiente | [EMF] Entity Model Features (`entity-model-features`) | 0 | 0/1 | nao precisa (visual ou som) |  |
 | Visual e ambiente | AmbientSounds (`ambientsounds`) | 0 | 0/1 | nao precisa (visual ou som) |  |
-| Visual e ambiente | Distant Horizons (`distanthorizons`) | 0 | 0/1 | nao precisa (visual ou som) |  |
+| Visual e ambiente | Distant Horizons (`distanthorizons`) | 0 | 1/1 | ok | Configurar o jogo |
 | Visual e ambiente | Dynamic Lights (`dynamic-torches`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) |  |
-| Visual e ambiente | Fresh Animations (`fresh-animations`) | 0 | 0/1 | nao precisa (visual ou som) |  |
+| Visual e ambiente | Fresh Animations (`fresh-animations`) | 0 | 1/1 | ok | Configurar o jogo |
 | Visual e ambiente | Hats Renewed (`hats-renewed`) | 1 | 3/3 | ok | Explorar |
 | Visual e ambiente | Not Enough Animations (`not-enough-animations`) | 0 | 0/1 | nao precisa (visual ou som) |  |
 | Visual e ambiente | Sound Physics Remastered (`sound-physics-remastered`) | 0 | 0/1 | nao precisa (visual ou som) |  |
