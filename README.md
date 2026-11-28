@@ -63,6 +63,9 @@ Na primeira vez, o jogo pede a sua conta. **Tem Minecraft original?** Entre com 
 | Pede senha (só quem não tem original) | Na primeira vez escolha uma senha e digite `/register senha senha`. Nas próximas, `/login senha`. |
 | Jogo lento | **Opções** > **Perfis** > **1 - Minimo**. Os perfis vão de 1 (mais leve) a 7 (mais bonito). |
 | O jogo fechou sozinho | Abre uma janela. Clique em **Enviar todos os logs e copiar uma mensagem para suporte** e cole a mensagem no grupo. |
+| Fecha sempre no PC (erro `-1073741819`) | Feche programas que desenham por cima do jogo: sobreposição do Discord, RivaTuner/MSI Afterburner antigo, gravadores de tela e programas de luz RGB. |
+| Erro de OpenGL ou "Pixel format not accelerated" | Atualize o driver da placa de vídeo pelo site da NVIDIA, AMD ou Intel. |
+| Fecha por falta de memória (PC de 8 GB) | Em **Configurações avançadas do sistema** > **Desempenho** > **Memória virtual**, marque **Gerenciar automaticamente**. |
 | Não conecta ou a janela não abriu | Rode o comando de enviar os registros (abaixo) e mande no grupo o que ele mostrar. |
 
 <details>

@@ -95,6 +95,14 @@ foreach ($a in $ajustes) {
 $java = $env:INST_JAVA
 if (-not ($java -and (Test-Path -LiteralPath $java -PathType Leaf))) { $java = Get-ChildItem "$env:INST_JAVA\java\*\bin\javaw.exe" -ErrorAction SilentlyContinue | Select-Object -First 1 -ExpandProperty FullName }
 $java = if ($java) { $java -replace 'javaw\.exe$', 'java.exe' } else { 'java' }
+# Notebook com duas placas: o Windows roda o jogo no video integrado. Marca o javaw do jogo como alto desempenho
+# (o mesmo que Configuracoes > Video > Graficos), sem admin. Nao mexe se o jogador ja escolheu outra coisa.
+if ($java -ne 'java') {
+    $gpu = 'HKCU:\Software\Microsoft\DirectX\UserGpuPreferences'
+    $javaw = $java -replace 'java\.exe$', 'javaw.exe'
+    if (-not (Test-Path $gpu)) { New-Item $gpu -Force | Out-Null }
+    if ($null -eq (Get-ItemProperty $gpu -Name $javaw -ErrorAction SilentlyContinue)) { New-ItemProperty $gpu -Name $javaw -Value 'GpuPreference=2;' -PropertyType String | Out-Null }
+}
 # Pack pelo link do commit mais novo: o link do main fica ate 5 min velho no cache do GitHub depois de um push.
 $ref = try { "$(Invoke-RestMethod 'https://api.github.com/repos/EnzoFerroni/minezada/commits/main' -Headers @{ Accept = 'application/vnd.github.sha' } -TimeoutSec 10)".Trim() } catch { '' }
 if ($ref -notmatch '^[0-9a-f]{40}$') { $ref = 'main' }
