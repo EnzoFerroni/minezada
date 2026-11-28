@@ -122,6 +122,14 @@ if [ -f mundo-id.txt ]; then
   fi
   printf '%s\n' "$id" > .minezada-mundo-id
 fi
+# Radar do minimapa so com jogadores: o Xaero copia o default para o perfil uma vez so, entao quem instalou antes
+# ficava com todos os bichos. Copia uma vez; depois o jogador muda o que quiser no perfil.
+radar=config/xaero/minimap/default_radar_categories_client.json
+if [ -f "$radar" ] && [ ! -f .minezada-radar-1 ]; then
+  mkdir -p config/xaero/minimap/profiles/entity_radar_categories
+  cp "$radar" config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json
+  : > .minezada-radar-1
+fi
 # Perfis que sairam do pack (o packwiz nao apaga arquivo com preserve). Em 26/11 a escala virou 1 a 7 para PC e Mac.
 for p in "Shader - Sildurs Vibrant" "Shader - Super Duper Vanilla" "Shader - Miniature" "PC - Solas" "PC - Rethinking Voxels" \
   "3 - Equilibrado" "5 - Bonito Shader" "6 - Muito Alto Shader" "7 - Ultra Shader" "8 - FPS Maximo" "9 - Bateria" \

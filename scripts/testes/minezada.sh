@@ -30,6 +30,9 @@ printf 'shaderPack=BSL_v8.2.zip\n' > "$mc/options-profiles/6 - Shader/iris.prope
 
 mkdir -p "$mc/xaero/world-map/Multiplayer_minezada.dpdns.org" "$mc/xaero/minimap/Multiplayer_minezada.dpdns.org" "$mc/xaero/world-map/Novo mundo"
 printf 'mundo-1\n' > "$mc/mundo-id.txt"
+mkdir -p "$mc/config/xaero/minimap/profiles/entity_radar_categories"
+printf so-jogadores > "$mc/config/xaero/minimap/default_radar_categories_client.json"
+printf tudo > "$mc/config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json"
 (cd "$mc" && MINEZADA_SEM_PACKWIZ=1 INST_JAVA=/nada /bin/bash minezada.sh) || { echo "FALHOU: minezada.sh saiu com erro"; exit 1; }
 
 # shellcheck disable=SC2034 # usado dentro do eval do confere
@@ -57,6 +60,8 @@ confere "segunda vez nao duplica o 3D Crops" '[ "$(grep -o "crops-3d(2).zip" "$o
 confere "segunda vez nao duplica teclas" '[ "$(grep -c "^key_key.pingwheel.ping_location:" "$o")" = 1 ]'
 
 confere "primeira vez: mapas do Xaero mantidos e id gravado" '[ -d "$mc/xaero/world-map/Multiplayer_minezada.dpdns.org" ] && grep -qx mundo-1 "$mc/.minezada-mundo-id"'
+confere "radar do perfil vira so jogadores" '[ "$(cat "$mc/config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json")" = so-jogadores ]'
+printf meu > "$mc/config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json"
 
 # Mundo novo (resetar troca o mundo-id.txt): mapas de servidor saem, mundo sozinho fica.
 mkdir -p "$mc/Distant_Horizons_server_data/x"
@@ -64,5 +69,6 @@ printf 'mundo-2\n' > "$mc/mundo-id.txt"
 (cd "$mc" && MINEZADA_SEM_PACKWIZ=1 INST_JAVA=/nada /bin/bash minezada.sh)
 confere "mundo novo: mapas e marcadores do servidor apagados" '[ ! -e "$mc/xaero/world-map/Multiplayer_minezada.dpdns.org" ] && [ ! -e "$mc/xaero/minimap/Multiplayer_minezada.dpdns.org" ] && [ ! -e "$mc/Distant_Horizons_server_data" ]'
 confere "mundo novo: mapa de mundo sozinho mantido e id novo" '[ -d "$mc/xaero/world-map/Novo mundo" ] && grep -qx mundo-2 "$mc/.minezada-mundo-id"'
+confere "radar do jogador mantido na segunda vez" '[ "$(cat "$mc/config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json")" = meu ]'
 
 exit $falhou
