@@ -185,3 +185,9 @@ Livro de missoes (FTB Quests): edite a tabela de `scripts/missoes.ps1` e rode o 
 - O script recusa: item sem nome, modelo ou receita/loot/tag nos jars, missao em cima de outra, linha cruzando missao, titulo ou descricao vazios, titulo repetido no capitulo e `&` que nao seja codigo de cor (escreva "and").
 - Rodar com o `tools/jars` completo (rode o `montar-pack` antes): jar faltando muda a cobertura e o CI do Pack falha. Ordem nunca pode vir de hashtable (`.Keys`): o PowerShell 5.1 e o 7 dariam arvores diferentes.
 - O CI do servidor falha se o log tem "Tried to load invalid item" de um id do livro. Item que existe no jar mas nao no jogo so aparece abrindo o livro.
+- Ligacao entre capitulos: `depois = 'Capitulo > Missao'` (dependencia sem linha) ou `link = 'Capitulo > Missao'` (atalho que abre a missao do outro capitulo; sempre folha). Livro de mod feito no Patchouli: `p = 'patchouli:guide_book'; livro = '<mod>:<livro>'`.
+- O montar-pack copia o livro tambem para o pack do jogador (config/ftbquests/quests, sem preserve, sempre em LF): assim ele funciona no mundo sozinho.
+
+Traducao pt-BR: o painel `docs/missoes.md` mostra a % de cada mod (traducao do proprio mod, do Brazilian Project ou do nosso pacote). O que falta vai em `modpack/arquivos/resourcepacks/minezada-pt-br/assets/<mod>/lang/pt_br.json` so com as chaves que faltam (o jogo junta os idiomas por chave), mantendo `%s`, `§` e `$(...)`. O `minezada.ps1/.sh` liga o pacote a cada abertura.
+
+A Action Pack (job completude) le o painel a cada push no main e toda segunda, e mantem a issue "Pack incompleto" com mod sem missao ou sem traducao completa; fecha sozinha quando nao falta nada. Texto traduzido pode cair na varredura de dados pessoais (palavra comum igual a um dado privado, IP de exemplo do mod): troque o texto.
