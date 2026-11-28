@@ -642,7 +642,17 @@
 			rewards: [{ id: "2D3879D3219F03D9", type: "xp", xp: 20 }]
 			tasks: [{ id: "080F537ED9CBA002", item: { count: 1, id: "buildinggadgets2:gadget_building" }, type: "item" }]
 			x: 26d
-			y: 16.25d
+			y: 15.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["75C374BE2B147B58"]
+			id: "72F80661E49CF371"
+			rewards: [{ id: "5A77FD0575C8AFAE", type: "xp", xp: 20 }, { id: "30A37BFAC3043AFE", item: { count: 1, components: { "patchouli:book": "buildinggadgets2:buildinggadgets2book" }, id: "patchouli:guide_book" }, type: "item" }]
+			optional: true
+			tasks: [{ id: "485DF67E5646B672", type: "checkmark" }]
+			x: 28d
+			y: 15.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -650,8 +660,9 @@
 			id: "5B6DF40C6895EC24"
 			rewards: [{ id: "6FACB31E0AD73411", type: "xp", xp: 20 }]
 			tasks: [{ id: "3F1169F2F742637C", item: { count: 1, id: "buildinggadgets2:gadget_copy_paste" }, type: "item" }]
-			x: 28d
+			x: 29.5d
 			y: 15.5d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["75C374BE2B147B58"]
@@ -659,8 +670,9 @@
 			rewards: [{ id: "51716187E953AE13", type: "xp", xp: 20 }]
 			optional: true
 			tasks: [{ id: "2672875448934499", item: { count: 1, id: "buildinggadgets2:gadget_destruction" }, type: "item" }]
-			x: 28d
-			y: 17.0d
+			x: 31d
+			y: 15.5d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["3A96F0EDB3B0AC47"]
