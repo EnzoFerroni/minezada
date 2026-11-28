@@ -33,7 +33,10 @@ $teclas = @(
     @('key_key.deep_aether.toggle_skyjade_transparency', 'key.keyboard.v', 'key.keyboard.unknown'),
     @('key_key.corpse.death_history', 'key.keyboard.u', 'key.keyboard.u:ALT'),
     # Shader volta para o K (ficou em Alt+K enquanto um mod de teclado visual usou o K em 20/11).
-    @('key_iris.keybind.toggleShaders', 'key.keyboard.k:ALT', 'key.keyboard.k')
+    @('key_iris.keybind.toggleShaders', 'key.keyboard.k:ALT', 'key.keyboard.k'),
+    # Emotes e menu de terreno em teclas livres (o B dos emotes abre a mochila).
+    @('key_key.emotecraft.fastchoose', 'key.keyboard.b', 'key.keyboard.period'),
+    @('key_gui.xaero_pac_key_open_menu', 'key.keyboard.apostrophe', 'key.keyboard.comma')
 )
 # Jogo em portugues por padrao: so quando ainda nao tem idioma (quem trocou para ingles continua em ingles).
 if (-not (Select-String -Path options.txt -Pattern "^lang:" -Quiet -ErrorAction SilentlyContinue)) { Add-Content options.txt "lang:pt_br" -Encoding ASCII }

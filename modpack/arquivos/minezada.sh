@@ -51,6 +51,8 @@ key_key.aether.invisibility_toggle.desc key.keyboard.v key.keyboard.j
 key_key.deep_aether.toggle_skyjade_transparency key.keyboard.v key.keyboard.unknown
 key_key.corpse.death_history key.keyboard.u key.keyboard.u:ALT
 key_iris.keybind.toggleShaders key.keyboard.k:ALT key.keyboard.k
+key_key.emotecraft.fastchoose key.keyboard.b key.keyboard.period
+key_gui.xaero_pac_key_open_menu key.keyboard.apostrophe key.keyboard.comma
 FIM
   # Pacote de traducao minezada-pt-br sempre ligado. Pacotes feitos para outra versao (3D Crops, pack_format 55; Deep Aether Tooltips): o jogo tira da
   # lista a cada abertura, a menos que o nome conste tambem em incompatibleResourcePacks. Garante nas duas listas.

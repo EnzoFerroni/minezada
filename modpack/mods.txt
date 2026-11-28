@@ -32,6 +32,7 @@ ping-wheel | Clique com o botão do meio do mouse (o scroll) para marcar um luga
 underlay | Coloca tapete, laje, alçapão, botão ou trilho embaixo de baús, camas, placas e tochas.
 cf:298187 | Building Gadgets: ferramentas para construir grande (vários blocos de uma vez, copiar e colar construções, trocar blocos em área).
 effortless-building | Espelho, repetição e formas ao construir. Funciona no modo sobrevivência.
+construction-sticks | Varinhas de construção (madeira, cobre, ferro, diamante e netherita): repetem o bloco em toda a face que você olha, usando os blocos do inventário. Parede e chão em segundos.
 macaws-furniture | Móveis: guarda-roupas, gavetas, cadeiras, mesas, sofás, pias.
 macaws-roofs | Telhados de verdade no lugar de escadas.
 macaws-windows | Janelas, vitrais, persianas, venezianas e cortinas.
@@ -176,6 +177,7 @@ comforts | Saco de dormir e rede: dormir sem mudar o ponto de renascimento.
 trade-cycling | Botão para trocar as ofertas de um aldeão que ainda não negociou.
 easy-anvils | Bigorna sem o limite de "Caro demais" e com nomes coloridos.
 corpse | Ao morrer, seus itens ficam guardados num corpo no lugar da morte, sem sumir.
+emotecraft | Emotes e dancinhas: abra a roda de emotes pela tecla e escolha um (todo mundo no servidor vê).
 
 ## Visual e ambiente
 hats-renewed | Mais de 430 chapéus cosméticos: os mobs andam com chapéu e, ao derrotar um, você desbloqueia o dele. Escolha qual usar no menu de chapéus (só visual, não muda a armadura).
@@ -214,6 +216,7 @@ modflared | Liga sozinho o túnel da Cloudflare ao entrar no servidor. A conexã
 crash-assistant | Se o jogo fechar com erro, abre uma janela explicando o motivo e com um botão que manda o log e gera um link: mande esse link no grupo para resolvermos.
 yeetus-experimentus | Tira o aviso de "configurações experimentais" ao criar ou abrir mundo sozinho.
 mixauth | Login no servidor. Com Minecraft original você entra direto (a Mojang confirma a conta) e com a sua skin. Sem original: na primeira vez /register senha senha, depois /login senha, sempre (protege seu nick).
+open-parties-and-claims | Proteja o seu terreno e monte grupos com os amigos: só quem você liberar quebra ou mexe nas suas coisas. As áreas aparecem no mapa do Xaero..
 skinrestorer | Mostra a skin de cada um no servidor, mesmo em rede que bloqueia a Mojang. Trocar: /skin set nick SeuNick ou /skin set web classic <link da imagem>.
 customskinloader | Busca a skin de cada jogador direto no jogo. Se o servidor não conseguir as skins (limite da Mojang em rede compartilhada, como na faculdade), elas continuam aparecendo.
 
