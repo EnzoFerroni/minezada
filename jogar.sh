@@ -20,6 +20,13 @@ case "$(uname -m)" in aarch64|arm64) lx_arch=aarch64; fork_sha_linux="ed25450778
 lx_dir="$HOME/.local/share/minezada"
 flatpak_id="org.prismlauncher.PrismLauncher"
 
+# O Prism (oficial e fork) roda em Mac Intel e Apple Silicon, mas so do macOS 12 em diante.
+if [ "$(uname -s)" = "Darwin" ] && [ "$(sw_vers -productVersion | cut -d. -f1)" -lt 12 ]; then
+  echo "ERRO: o Minezada precisa do macOS 12 (Monterey) ou mais novo. Este Mac tem o macOS $(sw_vers -productVersion)."
+  echo "Atualize em Ajustes do Sistema > Atualizacao de Software, se o Mac permitir."
+  exit 1
+fi
+
 # 0. Conta. Launcher ja instalado responde sozinho (reparar nao pergunta de novo). stdin e o
 # proprio script (curl | bash), por isso a resposta vem do terminal.
 if [ -d "$HOME/Applications/Minezada/Prism Launcher.app" ] || [ -f "$lx_dir/fork.AppImage" ]; then
