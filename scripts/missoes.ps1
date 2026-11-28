@@ -276,6 +276,29 @@ $capitulos = @(
             'Bom para testar uma máquina antes de construir no servidor.'
         ) }
     ) }
+    @{ t = 'Jogar junto'; g = 'Começo'; icone = 'minecraft:player_head'; sub = 'Terreno protegido, grupo com os amigos e emotes'; m = @(
+        @{ t = 'Servidor de amigos'; marco = $true; sub = 'Comece por aqui'; d = @(
+            'O Minezada é um mundo dividido com os amigos. Estas missões mostram como proteger o que é seu, jogar em grupo e se divertir junto.'
+        ) }
+        @{ t = 'Seu terreno'; mod = @('open-parties-and-claims'); depois = 'Servidor de amigos'; sub = 'Open Parties and Claims'; d = @(
+            'Proteja a sua casa: tecla &e,&r (vírgula) abre o menu. Em &aÁreas&r você marca pedaços do mapa (chunks) como seus.'
+            ''
+            'Ninguém fora do seu grupo quebra blocos, abre baús ou mexe nos bichos dentro da área. As áreas aparecem no mapa (tecla &eM&r).'
+        ) }
+        @{ t = 'Grupo com os amigos'; mod = @('open-parties-and-claims'); depois = 'Seu terreno'; d = @(
+            'No mesmo menu (&e,&r), crie um &egrupo&r e convide os amigos. Quem está no grupo pode construir nas áreas de todos.'
+            ''
+            'Os amigos do grupo aparecem no minimapa e no mapa grande.'
+        ) }
+        @{ t = 'Emotes'; mod = @('emotecraft'); depois = 'Servidor de amigos'; sub = 'Emotecraft'; d = @(
+            'Tecla &e.&r (ponto) abre a roda de emotes: acenar, dançar, comemorar. Todo mundo por perto vê.'
+            ''
+            'Em &eOpções > Emotecraft&r dá para escolher quais emotes ficam na roda.'
+        ) }
+        @{ t = 'Marcar um lugar'; mod = @('ping-wheel'); depois = 'Servidor de amigos'; opcional = $true; d = @(
+            'Clique com o &ebotão do meio&r do mouse para marcar um ponto na tela de todos: bom para mostrar minério, bicho ou caminho.'
+        ) }
+    ) }
     @{ t = 'Create 1: o básico'; g = 'Tecnologia'; icone = 'create:cogwheel'; sub = 'Máquinas que funcionam com rotação'; m = @(
         @{ t = 'O que é o Create'; marco = $true; sub = 'Comece por aqui'; d = @(
             'O &eCreate&r é um mod de máquinas que funcionam com &erotação&r, como um moinho de verdade.'
@@ -959,6 +982,22 @@ $capitulos = @(
         @{ t = 'Bloco aleatório'; depois = 'Construir sem sofrer'; opcional = $true; sub = 'Effortless Building'; d = @(
             'A &esacola de blocos aleatórios&r coloca um bloco sorteado dos que estão dentro dela. Ótima para chão e parede com textura misturada (pedra, cascalho, andesito).'
         ); item = 'effortlessbuilding:randomizer_tool' }
+        @{ t = 'Varinha de construção'; depois = 'Construir sem sofrer'; sub = 'Construction Sticks'; d = @(
+            'A &evarinha&r repete o bloco em toda a face que você está olhando, usando os blocos do seu inventário. Parede, chão e muro em segundos.'
+            ''
+            'Mire em um bloco e clique com o botão direito segurando a varinha. Ela mostra antes, em contorno, onde os blocos vão.'
+        ); item = 'constructionstick:wooden_stick' }
+        @{ t = 'Varinha de ferro'; depois = 'Varinha de construção'; sub = 'Mais blocos de uma vez'; d = @(
+            'Cada material coloca mais blocos de uma vez e dura mais: madeira, cobre, ferro, diamante e netherita.'
+            ''
+            'Agache e clique com a varinha no ar para abrir as opções: direção, só blocos iguais, aleatório com os blocos da barra.'
+        ); item = 'constructionstick:iron_stick' }
+        @{ t = 'Varinha de diamante'; depois = 'Varinha de ferro'; opcional = $true; d = @(
+            'A de diamante coloca muito mais blocos e quase não gasta.'
+        ); item = 'constructionstick:diamond_stick' }
+        @{ t = 'Melhorias da varinha'; depois = 'Varinha de ferro'; opcional = $true; sub = 'Mesa de ferraria'; d = @(
+            'Moldes de melhoria vão na &emesa de ferraria&r com a varinha: &aanjo&r (coloca no ar), &atroca&r (troca blocos pelo da outra mão), &adestruição&r e &ainquebrável&r.'
+        ); item = 'constructionstick:template_angel' }
         @{ t = 'Telhado de verdade'; depois = 'Construir sem sofrer'; sub = 'Macaw''s Roofs'; d = @(
             'Chega de telhado de escada: o &eMacaw''s Roofs&r tem telhados com inclinação, cumeeira e beiral em todas as madeiras e pedras.'
             ''
@@ -2723,7 +2762,7 @@ $semMissao = @{
     'servidor, login ou skin' = 'modflared', 'mixauth', 'skinrestorer', 'customskinloader', 'crash-assistant'
     'biblioteca' = 'cf:404465', 'cf:404468', 'cf:885449', 'cf:943925', 'cf:889915'
     'o proprio livro' = 'cf:289412'
-    'funciona sozinho ou so muda a tela' = 'bettersearch', 'appleskin', 'better-advancements', 'yungs-menu-tweaks', 'polymorph', 'travelers-titles', 'dynamic-torches', 'tectonic', 'yungs-bridges', 'yungs-extras', 'easy-anvils'
+    'funciona sozinho ou so muda a tela' = 'bettersearch', 'appleskin', 'better-advancements', 'yungs-menu-tweaks', 'polymorph', 'travelers-titles', 'dynamic-torches', 'tectonic', 'yungs-bridges', 'yungs-extras', 'easy-anvils', 'mac-input-fixes-neoforged'
 }
 # Meta fixa para mod com muitas variantes (madeira, cor) que inflam a contagem de itens.
 $metaFixa = @{ 'storage-delight' = 3; 'botany-pots' = 4; 'cf:415438' = 8; 'macaws-furniture' = 4; 'macaws-roofs' = 2; 'macaws-windows' = 2; 'macaws-doors' = 2; 'macaws-bridges' = 2; 'macaws-fences-and-walls' = 2; 'handcrafted' = 4; 'sophisticated-storage' = 6; 'createdeco' = 3; 'create-deco' = 3; 'copycats' = 2; 'advanced-netherite' = 3; 'interiors' = 2; 'biomes-o-plenty' = 6; 'galosphere' = 6; 'cf:896915' = 4; 'cf:386134' = 2; 'underlay' = 1 }

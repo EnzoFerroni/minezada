@@ -33,7 +33,10 @@ $teclas = @(
     @('key_key.deep_aether.toggle_skyjade_transparency', 'key.keyboard.v', 'key.keyboard.unknown'),
     @('key_key.corpse.death_history', 'key.keyboard.u', 'key.keyboard.u:ALT'),
     # Shader volta para o K (ficou em Alt+K enquanto um mod de teclado visual usou o K em 20/11).
-    @('key_iris.keybind.toggleShaders', 'key.keyboard.k:ALT', 'key.keyboard.k')
+    @('key_iris.keybind.toggleShaders', 'key.keyboard.k:ALT', 'key.keyboard.k'),
+    # Emotes e menu de terreno em teclas livres (o B dos emotes abre a mochila).
+    @('key_key.emotecraft.fastchoose', 'key.keyboard.b', 'key.keyboard.period'),
+    @('key_gui.xaero_pac_key_open_menu', 'key.keyboard.apostrophe', 'key.keyboard.comma')
 )
 # Jogo em portugues por padrao: so quando ainda nao tem idioma (quem trocou para ingles continua em ingles).
 if (-not (Select-String -Path options.txt -Pattern "^lang:" -Quiet -ErrorAction SilentlyContinue)) { Add-Content options.txt "lang:pt_br" -Encoding ASCII }
@@ -95,6 +98,14 @@ foreach ($a in $ajustes) {
 $java = $env:INST_JAVA
 if (-not ($java -and (Test-Path -LiteralPath $java -PathType Leaf))) { $java = Get-ChildItem "$env:INST_JAVA\java\*\bin\javaw.exe" -ErrorAction SilentlyContinue | Select-Object -First 1 -ExpandProperty FullName }
 $java = if ($java) { $java -replace 'javaw\.exe$', 'java.exe' } else { 'java' }
+# Notebook com duas placas: o Windows roda o jogo no video integrado. Marca o javaw do jogo como alto desempenho
+# (o mesmo que Configuracoes > Video > Graficos), sem admin. Nao mexe se o jogador ja escolheu outra coisa.
+if ($java -ne 'java') {
+    $gpu = 'HKCU:\Software\Microsoft\DirectX\UserGpuPreferences'
+    $javaw = $java -replace 'java\.exe$', 'javaw.exe'
+    if (-not (Test-Path $gpu)) { New-Item $gpu -Force | Out-Null }
+    if ($null -eq (Get-ItemProperty $gpu -Name $javaw -ErrorAction SilentlyContinue)) { New-ItemProperty $gpu -Name $javaw -Value 'GpuPreference=2;' -PropertyType String | Out-Null }
+}
 # Pack pelo link do commit mais novo: o link do main fica ate 5 min velho no cache do GitHub depois de um push.
 $ref = try { "$(Invoke-RestMethod 'https://api.github.com/repos/EnzoFerroni/minezada/commits/main' -Headers @{ Accept = 'application/vnd.github.sha' } -TimeoutSec 10)".Trim() } catch { '' }
 if ($ref -notmatch '^[0-9a-f]{40}$') { $ref = 'main' }

@@ -41,11 +41,11 @@ Na primeira vez, o jogo pede a sua conta. **Tem Minecraft original?** Entre com 
 <!-- requisitos:inicio -->
 | | Quanto |
 |---|---|
-| Download dos mods, pacotes de recursos e shaders | 858 MB (216 arquivos) |
+| Download dos mods, pacotes de recursos e shaders | 862 MB (220 arquivos) |
 | Espaço no disco depois de instalado | cerca de 3 GB (com Minecraft, Java e o Prism; medido em 28/11/2026) |
 | RAM do computador | 8 GB no mínimo, 16 GB recomendado |
 | RAM que o jogo usa | 4 GB (6 GB em computador com 24 GB ou mais) |
-| Download do servidor (para quem hospeda) | 720 MB de mods |
+| Download do servidor (para quem hospeda) | 723 MB de mods |
 <!-- requisitos:fim -->
 
 ## Depois de instalado
@@ -63,6 +63,9 @@ Na primeira vez, o jogo pede a sua conta. **Tem Minecraft original?** Entre com 
 | Pede senha (só quem não tem original) | Na primeira vez escolha uma senha e digite `/register senha senha`. Nas próximas, `/login senha`. |
 | Jogo lento | **Opções** > **Perfis** > **1 - Minimo**. Os perfis vão de 1 (mais leve) a 7 (mais bonito). |
 | O jogo fechou sozinho | Abre uma janela. Clique em **Enviar todos os logs e copiar uma mensagem para suporte** e cole a mensagem no grupo. |
+| Fecha sempre no PC (erro `-1073741819`) | Feche programas que desenham por cima do jogo: sobreposição do Discord, RivaTuner/MSI Afterburner antigo, gravadores de tela e programas de luz RGB. |
+| Erro de OpenGL ou "Pixel format not accelerated" | Atualize o driver da placa de vídeo pelo site da NVIDIA, AMD ou Intel. |
+| Fecha por falta de memória (PC de 8 GB) | Em **Configurações avançadas do sistema** > **Desempenho** > **Memória virtual**, marque **Gerenciar automaticamente**. |
 | Não conecta ou a janela não abriu | Rode o comando de enviar os registros (abaixo) e mande no grupo o que ele mostrar. |
 
 <details>
