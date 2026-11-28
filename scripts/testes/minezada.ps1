@@ -4,7 +4,7 @@
 $ErrorActionPreference = 'Stop'
 $script = (Resolve-Path (Join-Path $PSScriptRoot '..\..\modpack\arquivos\minezada.ps1')).Path
 $d = Join-Path ([IO.Path]::GetTempPath()) "minezada-teste-$PID"
-New-Item -ItemType Directory -Force "$d\config\xaero\minimap", "$d\shaderpacks", "$d\options-profiles\Mac 5 - Shader Bonito", "$d\options-profiles\6 - Shader" | Out-Null
+New-Item -ItemType Directory -Force "$d\config\xaero\minimap\profiles\entity_radar_categories", "$d\shaderpacks", "$d\options-profiles\Mac 5 - Shader Bonito", "$d\options-profiles\6 - Shader" | Out-Null
 $utf8 = New-Object Text.UTF8Encoding $false
 function Gravar($rel, $txt) { [IO.File]::WriteAllText((Join-Path $d $rel), $txt, $utf8) }
 Gravar 'options.txt' "key_key.pingwheel.ping_location:key.mouse.5`nresourcePacks:[`"vanilla`"]`n"
@@ -16,6 +16,8 @@ Gravar 'config\iris.properties' "enableShaders=true`nshaderPack=ComplementaryUnb
 Gravar 'options-profiles\6 - Shader\iris.properties' "shaderPack=ComplementaryReimagined_r5.10.zip`n"
 New-Item -ItemType Directory -Force "$d\xaero\world-map\Multiplayer_minezada.dpdns.org", "$d\xaero\minimap\Multiplayer_minezada.dpdns.org", "$d\xaero\world-map\Novo mundo", "$d\Distant_Horizons_server_data\x" | Out-Null
 Gravar 'mundo-id.txt' "mundo-1`n"
+Gravar 'config\xaero\minimap\default_radar_categories_client.json' 'so-jogadores'
+Gravar 'config\xaero\minimap\profiles\entity_radar_categories\default.cfg.json' 'tudo'
 
 $erros = 0
 function Conferir($nome, $ok) { if (-not $ok) { Write-Host "FALHOU: $nome"; $script:erros++ } }
@@ -37,12 +39,15 @@ try {
     Conferir 'Deep Aether Tooltips aceito como incompativel' ($o -match 'incompatibleResourcePacks:\[.*builtin/client/deep_aether_tooltips')
     Conferir 'primeira vez: mapas mantidos' (Test-Path 'xaero\world-map\Multiplayer_minezada.dpdns.org')
     Conferir 'primeira vez: id gravado' ((Get-Content .minezada-mundo-id -Raw).Trim() -eq 'mundo-1')
+    Conferir 'radar do perfil vira so jogadores' ((Get-Content config\xaero\minimap\profiles\entity_radar_categories\default.cfg.json -Raw).Trim() -eq 'so-jogadores')
+    Gravar 'config\xaero\minimap\profiles\entity_radar_categories\default.cfg.json' 'meu'
     # Mundo novo (resetar troca o mundo-id.txt): mapas de servidor saem, mundo sozinho fica.
     Gravar 'mundo-id.txt' "mundo-2`n"
     & powershell -NoProfile -ExecutionPolicy Bypass -File $script | Out-Null
     Conferir 'mundo novo: mapas do servidor apagados' (-not (Test-Path 'xaero\world-map\Multiplayer_minezada.dpdns.org') -and -not (Test-Path 'xaero\minimap\Multiplayer_minezada.dpdns.org') -and -not (Test-Path 'Distant_Horizons_server_data'))
     Conferir 'mundo novo: mapa de mundo sozinho mantido' (Test-Path 'xaero\world-map\Novo mundo')
     Conferir 'mundo novo: id novo' ((Get-Content .minezada-mundo-id -Raw).Trim() -eq 'mundo-2')
+    Conferir 'radar do jogador mantido na segunda vez' ((Get-Content config\xaero\minimap\profiles\entity_radar_categories\default.cfg.json -Raw).Trim() -eq 'meu')
 }
 finally {
     Pop-Location
