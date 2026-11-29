@@ -21,6 +21,16 @@ hash = "30fcd1c02a4b0e9b8e8c09e1cf33e5ce2e67b5a9b81362b1e55e8c21238060fd"
 metafile = true
 
 [[files]]
+file = "mods/advanced-core-info.pw.toml"
+hash = "e3450eb8320ed6f2dc597296a065c8be2d71d68064b4b55c33f524e6bc50ec77"
+metafile = true
+
+[[files]]
+file = "mods/advanced-loot-info.pw.toml"
+hash = "ef9835e783ba1ae14876ecc43900d3d7d8cdab0dc19fe915cb34eae3cc900e25"
+metafile = true
+
+[[files]]
 file = "mods/advanced-netherite.pw.toml"
 hash = "f779495a23d9fa1c80a941d6790db86f7cabedaca1b8e3331b4d6235cfcf1209"
 metafile = true
@@ -138,6 +148,11 @@ metafile = true
 [[files]]
 file = "mods/carry-on.pw.toml"
 hash = "9f6370195457b1c21332e9d8ead5f9e1bc7af70023302fdc2e6d30ceee4e8e36"
+metafile = true
+
+[[files]]
+file = "mods/cerbons-api.pw.toml"
+hash = "b02636d288b4871a313a3d76cef16060ef17fac46ba6280d91c674a65a047cdc"
 metafile = true
 
 [[files]]
@@ -381,6 +396,11 @@ hash = "d3c3c8381a390573eab7eee40345330ba156c83458a8d024cb43ef4d9ed50fe0"
 metafile = true
 
 [[files]]
+file = "mods/durability-tooltip.pw.toml"
+hash = "4830a38714b48fe6a141804b71e53388e70e7fc8471ec09b136c653dfe27071b"
+metafile = true
+
+[[files]]
 file = "mods/dynamic-fps.pw.toml"
 hash = "54bd36ecf965dee3a068ffc1a55e5c8b82c2daa62be88f51e4f2c9f5945df3f0"
 metafile = true
@@ -591,8 +611,38 @@ hash = "0cdb25f4837d961bb0a1beda6acfb9a01d3912d95fe1474dd4ce7fdadc011767"
 metafile = true
 
 [[files]]
+file = "mods/jea.pw.toml"
+hash = "f8e7818188363101f75329eaabe5c3ea5e2d1c3e6c0ba5c9dd9b64bac792d6b6"
+metafile = true
+
+[[files]]
 file = "mods/jei.pw.toml"
 hash = "ca41c3edb55636055d18ed98c84805e8d3878399304f55f0e4b550c3b601f1d7"
+metafile = true
+
+[[files]]
+file = "mods/just-enough-archaeology.pw.toml"
+hash = "6974ff3d7c953583a0f4c6fdf155f1b23183610d6dc76b75b5b299cbcd61f9fa"
+metafile = true
+
+[[files]]
+file = "mods/just-enough-beacons-reforged.pw.toml"
+hash = "bb13742eea1ab814d490dcc81cbbae10c9586fe8b778b0c614285c8d12d59ad3"
+metafile = true
+
+[[files]]
+file = "mods/just-enough-effect-descriptions-jeed.pw.toml"
+hash = "0e9c0e746b09dcd21fd12642fee52dc201d0216ecdf757af50ff4fd88bad629b"
+metafile = true
+
+[[files]]
+file = "mods/just-enough-mekanism-multiblocks.pw.toml"
+hash = "f6adf32a0de94adba6ffd2b651c19dc3928a17c532633492946e971dc9a705f3"
+metafile = true
+
+[[files]]
+file = "mods/just-enough-professions-jep.pw.toml"
+hash = "c2388e7974863395f8288aa518395a647e6043a27fdbee0fc82d2fc57f32710f"
 metafile = true
 
 [[files]]
@@ -606,6 +656,11 @@ hash = "e09c150b1a1c6c2252b6b372b875fe89eb27872c407ea8511493ba5680d20815"
 metafile = true
 
 [[files]]
+file = "mods/justenoughbreeding.pw.toml"
+hash = "11efd7f10da579dadf9bccbc0d9df2705392a9ffa2462a672a51b14272a5d4ad"
+metafile = true
+
+[[files]]
 file = "mods/kotlin-for-forge.pw.toml"
 hash = "c5056f4d15ce00269bb0555bb68ae5ec766b9b02fe44b9d0518b837d2401021f"
 metafile = true
@@ -613,6 +668,11 @@ metafile = true
 [[files]]
 file = "mods/lets-do-wildernature.pw.toml"
 hash = "b35eda0c750b54ba871510b9d9340823d12faff678eee5ece8a3a2d843630641"
+metafile = true
+
+[[files]]
+file = "mods/libx.pw.toml"
+hash = "419f36affa1c545df7a932657a4ae2f4d69322f2cf8f55d5a67b9eb80ec32531"
 metafile = true
 
 [[files]]
@@ -713,6 +773,11 @@ metafile = true
 [[files]]
 file = "mods/moonlight.pw.toml"
 hash = "889deee2f31245a3d1895b2aa77ceec5483e6fa5e00bf0a645eb21ae66a7a113"
+metafile = true
+
+[[files]]
+file = "mods/more-overlays-updated.pw.toml"
+hash = "219e78113d00b29db6c1def972f7cbb07704984603cbe3ad8a88a5d2a74467c8"
 metafile = true
 
 [[files]]
@@ -941,6 +1006,11 @@ hash = "f3949d7c1319b8239c53f751dbfc450af11921ec4e98e6826def91972bc2e4e3"
 metafile = true
 
 [[files]]
+file = "mods/supermartijn642s-config-lib.pw.toml"
+hash = "584daa1b8aec189ce09505134def517764853d5688ab3d6f1cbe10eb2cb6c642"
+metafile = true
+
+[[files]]
 file = "mods/supplementaries.pw.toml"
 hash = "52446cd3ddaf5746ca6154fa4910771c976d80a81ecbbcbf8c331d74c5f3a04a"
 metafile = true
@@ -973,6 +1043,11 @@ metafile = true
 [[files]]
 file = "mods/the-undergarden.pw.toml"
 hash = "3a4ebaf841466ff1f94d2d22d7c34bb151b8477a7937c5e3aedae388748cdde9"
+metafile = true
+
+[[files]]
+file = "mods/tips.pw.toml"
+hash = "42d4d64269fb1503d144c9f6100f66f10e6e1be43b1750383266ff1d05ba0d6c"
 metafile = true
 
 [[files]]
@@ -1402,11 +1477,11 @@ preserve = true
 
 [[files]]
 file = "minezada.ps1"
-hash = "ced89b5ed8d4e4dd632b0025a37e7f4323649d5bc480d0528eb9f4cdad9d1022"
+hash = "a41c2fc79b8e41059e4535578ec21c0d64d930716f0a8db5e6f1aa0dcac6cc39"
 
 [[files]]
 file = "minezada.sh"
-hash = "88728369593b910f10d5f7624700ebcffa3489c9bb556af77857e7a39af30517"
+hash = "21ee5fcb0081a3710d9e151bfcb1316bcc7a285b66932a9c1d342af1e4f78a48"
 
 [[files]]
 file = "modflared/forced_tunnels.json"

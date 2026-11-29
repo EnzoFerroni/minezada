@@ -1,0 +1,8 @@
+name = "LibX"
+filename = "LibX-1.21.1-6.0.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qEH6GYul/versions/CLe8cTHs/LibX-1.21.1-6.0.9.jar"
+hash-format = "sha1"
+hash = "06a144a41aa7affca17f30a28c0e9effdddc3f4e"

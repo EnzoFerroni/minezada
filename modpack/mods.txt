@@ -12,6 +12,17 @@ better-advancements | Tela de conquistas (tecla L) mais clara. Serve de guia do 
 enchantment-descriptions | Mostra o que cada encantamento faz ao passar o mouse no livro.
 completionists-index | Catálogo de todos os itens do jogo e dos mods: marca o que você já pegou e mostra quanto falta de cada mod.
 just-enough-resources-jer | No JEI, mostra em que altura cada minério aparece e o que cada mob dropa.
+just-enough-effect-descriptions-jeed | No JEI, explica o que cada efeito de poção faz (aperte U ou R em uma poção ou efeito).
+justenoughbreeding | No JEI, mostra com qual comida cada animal se reproduz.
+advanced-loot-info | No JEI, mostra o que vem nos baús de estruturas e o que cada bloco e mob dropa, com a chance.
+just-enough-professions-jep | No JEI, mostra qual bloco dá cada profissão aos aldeões.
+just-enough-archaeology | No JEI, mostra o que sai de cada areia e cascalho suspeitos ao escovar.
+just-enough-beacons-reforged | No JEI, mostra os blocos e os efeitos do sinalizador.
+just-enough-mekanism-multiblocks | No JEI, mostra e calcula os blocos das máquinas grandes do Mekanism.
+jea | No JEI, busca conquistas e mostra como conseguir cada uma.
+durability-tooltip | Mostra a durabilidade exata de ferramentas e armaduras ao passar o mouse.
+tips | Dicas do jogo e dos mods na tela de carregamento.
+more-overlays-updated | Por tecla, marca no chão onde monstros podem nascer (lugar escuro) e mostra as bordas dos chunks.
 cf:289412 | FTB Quests: livro de missões para guiar a progressão.
 cf:404465 | FTB Library: biblioteca do FTB Quests.
 cf:404468 | FTB Teams: times do FTB Quests (missões em grupo).
