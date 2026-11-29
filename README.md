@@ -41,11 +41,11 @@ Na primeira vez, o jogo pede a sua conta. **Tem Minecraft original?** Entre com 
 <!-- requisitos:inicio -->
 | | Quanto |
 |---|---|
-| Download dos mods, pacotes de recursos e shaders | 862 MB (221 arquivos) |
+| Download dos mods, pacotes de recursos e shaders | 868 MB (242 arquivos) |
 | Espaço no disco depois de instalado | cerca de 3 GB (com Minecraft, Java e o Prism; medido em 28/11/2026) |
-| RAM do computador | 8 GB no mínimo, 16 GB recomendado |
-| RAM que o jogo usa | 4 GB (6 GB em computador com 24 GB ou mais) |
-| Download do servidor (para quem hospeda) | 723 MB de mods |
+| RAM do computador | 8 GB no mínimo (apertado), 16 GB recomendado. Detalhes e testes em [docs/requisitos.md](docs/requisitos.md) |
+| RAM que o jogo usa | 4 GB (6 GB em computador com 16 GB ou mais) |
+| Download do servidor (para quem hospeda) | 727 MB de mods |
 <!-- requisitos:fim -->
 
 ## Depois de instalado

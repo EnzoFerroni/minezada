@@ -363,8 +363,8 @@ $req = @(
     '| | Quanto |', '|---|---|'
     "| Download dos mods, pacotes de recursos e shaders | $([math]::Round($cli / 1MB)) MB ($(@($pwMods | Where-Object lado -ne 'server').Count) arquivos) |"
     '| Espaço no disco depois de instalado | cerca de 3 GB (com Minecraft, Java e o Prism; medido em 28/11/2026) |'
-    '| RAM do computador | 8 GB no mínimo, 16 GB recomendado |'
-    '| RAM que o jogo usa | 4 GB (6 GB em computador com 24 GB ou mais) |'
+    '| RAM do computador | 8 GB no mínimo (apertado), 16 GB recomendado. Detalhes e testes em [docs/requisitos.md](docs/requisitos.md) |'
+    '| RAM que o jogo usa | 4 GB (6 GB em computador com 16 GB ou mais) |'
     "| Download do servidor (para quem hospeda) | $([math]::Round($srv / 1MB)) MB de mods |"
 )
 $doc = Join-Path $root 'README.md'
