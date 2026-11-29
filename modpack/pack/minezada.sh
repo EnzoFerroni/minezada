@@ -106,6 +106,8 @@ config/xaero/minimap/client.cfg|update_notifications|false
 config/xaero/world-map/client.cfg|update_notifications|false
 config/xaero/minimap/client.cfg|differentiate_by_server_address|false
 config/xaero/world-map/client.cfg|differentiate_by_server_address|false
+config/xaero/minimap/profiles/default.cfg|discovered_waystone_waypoints|false
+config/xaero/minimap/profiles/default.cfg|other_waystone_waypoints|false
 FIM
 # Xaero sem separar por endereco: mapa e pontos iguais pelo Cloudflare, playit ou IP local (pasta "Multiplayer_Any Address";
 # cada mundo continua separado la dentro). Na primeira vez, comeca com o que o jogador ja tinha pelo endereco principal.
