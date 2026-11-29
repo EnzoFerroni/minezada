@@ -493,5 +493,43 @@ foreach ($lado in 'client', 'server') {
 if ($problemas) { Write-Host "$problemas problema(s) de dependencia: corrija antes do push." -ForegroundColor Red; exit 1 }
 Write-Host 'Dependencias dos jars: ok'
 
+# Modo patinho: tem gente com fobia de agua-viva. Todo desenho de agua-viva dos mods precisa estar coberto pelo pacote.
+# Coberto = mesmo caminho em modo-patinho, ou na lista abaixo (textura que ninguem mais usa ou que nao parece agua-viva).
+$patinho = Join-Path $root 'modpack/arquivos/resourcepacks/modo-patinho'
+$aguaVivaOk = @(
+    'assets/aquamirae/textures/item/jellyfish_jelly.png'          # modelo do item trocado
+    'assets/aquamirae/textures/item/jellyfish_jelly.png.mcmeta'
+    'assets/naturalist/models/item/jellyfish_spawn_egg.json'      # ovo gerador comum
+    'assets/naturalist/textures/item/bucket_blue_jellyfish.png'   # modelos dos baldes trocados
+    'assets/naturalist/textures/item/bucket_green_jellyfish.png'
+    'assets/naturalist/textures/item/bucket_orange_jellyfish.png'
+    'assets/naturalist/textures/item/bucket_pink_jellyfish.png'
+    'assets/naturalist/textures/item/bucket_white_jellyfish.png'
+    'assets/aquaculture/textures/item/jellyfish.png'              # modelo do item trocado
+    'assets/aquaculture/textures/item/bucket_content/jellyfish.png'
+    'assets/displaydelight/blockstates/acd_jellyfish_jelly.json'  # bloco de geleia, sem desenho de agua-viva
+    'assets/displaydelight/models/block/acd_jellyfish_jelly.json'
+    'assets/displaydelight/models/item/acd_jellyfish_jelly.json'
+    'assets/displaydelight/textures/block/acd_jellyfish_jelly.png'
+    'assets/alexsmobs/models/item/rainbow_jelly.json'             # geleia, sem desenho de agua-viva
+    'assets/alexsmobs/models/item/spawn_egg_comb_jelly.json'
+    'assets/alexsmobs/textures/item/rainbow_jelly.png'
+    'assets/alexsmobs/textures/item/rainbow_jelly.png.mcmeta'
+    'assets/alexsmobs/textures/item/bucket_content/comb_jelly.png'
+    'assets/ftblibrary/textures/faces/aquaculture/jellyfish.json' # rosto do mob no FTB, recorta a textura do mob (ja trocada)
+)
+$aguaViva = foreach ($m in $pwMods | Where-Object { $_.pasta -eq 'mods' -and $_.lado -ne 'server' }) {
+    $z = [IO.Compression.ZipFile]::OpenRead((Join-Path $cache "$($m.sha1).jar"))
+    foreach ($e in $z.Entries) {
+        $c = $e.FullName
+        if ($c -notmatch '^assets/[^/]+/(textures|models|emf|geo|animations|blockstates)/.*(jellyfish|comb_jelly|rainbow_jelly|medusa)' -or $c.EndsWith('/')) { continue }
+        if ($c -in $aguaVivaOk -or (Test-Path (Join-Path $patinho $c))) { continue }
+        "  $($m.arquivo): $c"
+    }
+    $z.Dispose()
+}
+if ($aguaViva) { $aguaViva | Write-Host -ForegroundColor Red; Write-Host 'Agua-viva sem cobertura no modo-patinho: troque no pacote ou ponha em $aguaVivaOk.' -ForegroundColor Red; exit 1 }
+Write-Host 'Modo patinho: ok'
+
 # Livro de missoes e cobertura por mod (docs/missoes.md): mod novo aparece como "falta".
 & (Join-Path $PSScriptRoot 'missoes.ps1')
