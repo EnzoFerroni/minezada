@@ -156,11 +156,11 @@ mkdir -p "$tmp/x" "$inst/.minecraft"
 (cd "$tmp/x" && unzip -q ../pack.zip)
 # shortcut: instance.cfg e sobrescrito (zera tempo de jogo do Prism); trocar por merge se incomodar.
 cp "$tmp/x/instance.cfg" "$tmp/x/mmc-pack.json" "$inst/"
-# Memoria do jogo: 6 GB com 16 GB+ de RAM (4 GB descarregava chunks e engasgava com 240 mods), 4 GB abaixo de 12 GB
-# (com 3 GB o pack trava); senao fica a do zip. O aviso de memoria livre do Prism esta desligado no zip (LowMemWarning).
+# Memoria do jogo: 6 GB com 16 GB+ de RAM, 3 GB abaixo de 12 GB (cabe com o dynamic_resources do ModernFix, ligado
+# pelo minezada.sh, e perfil Minimo); senao fica a do zip. O aviso de memoria livre do Prism esta desligado no zip.
 bytes="$(sysctl -n hw.memsize 2>/dev/null || awk '/MemTotal/{print $2*1024}' /proc/meminfo)"
 gb=$((bytes / 1073741824)); mem=""
-if [ $gb -ge 16 ]; then mem=6144; elif [ $gb -lt 12 ]; then mem=4096; fi
+if [ $gb -ge 16 ]; then mem=6144; elif [ $gb -lt 12 ]; then mem=3072; fi
 if [ -n "$mem" ]; then
   sed -i.bak "s/^MaxMemAlloc=.*/MaxMemAlloc=$mem/" "$inst/instance.cfg" && rm -f "$inst/instance.cfg.bak"
 fi
