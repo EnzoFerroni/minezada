@@ -17,7 +17,7 @@
 - **Distant Horizons (ver longe):** opcional, marcado na janela da primeira abertura. No Mac fica sempre desligado (fechava o jogo).
 - **Servidores:** em **Multijogador** aparecem **Minezada** (principal, funciona até em rede de faculdade), **Minezada (playit)** (outro caminho, se o principal não conectar) e **Minezada (neste computador)** (só para quem hospeda).
 <!-- mods:inicio -->
-<sub>Minecraft 1.21.1 · NeoForge 21.1.267 · pack `2026.11.29.1` · 309 mods. Gerado por `scripts/montar-pack.ps1`.</sub>
+<sub>Minecraft 1.21.1 · NeoForge 21.1.267 · pack `2026.11.29.2` · 309 mods. Gerado por `scripts/montar-pack.ps1`.</sub>
 
 [Aprender e guias](#aprender-e-guias) · [Aventura e chefes](#aventura-e-chefes) · [Baús e armazenamento](#baús-e-armazenamento) · [Biomas, terreno e cavernas](#biomas-terreno-e-cavernas) · [Comida e fazenda](#comida-e-fazenda) · [Construção e decoração](#construção-e-decoração) · [Create: addons](#create-addons) · [Desempenho](#desempenho) · [Dimensões](#dimensões) · [Estruturas](#estruturas) · [Ferramentas](#ferramentas) · [Interface e controles](#interface-e-controles) · [Mapas e viagem](#mapas-e-viagem) · [Mobs e animais](#mobs-e-animais) · [Pacotes de recursos](#pacotes-de-recursos-todos-vêm-ligados-desligue-em-opções--pacotes-de-recursos) · [Qualidade de vida](#qualidade-de-vida) · [Servidor e login](#servidor-e-login) · [Shaders](#shaders-vêm-desligados-ligue-pelos-perfis-ou-em-opções--vídeo--shader-packs) · [Tecnologia](#tecnologia) · [Visual e ambiente](#visual-e-ambiente)
 
