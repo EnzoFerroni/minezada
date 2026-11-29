@@ -23,6 +23,11 @@ jea | No JEI, busca conquistas e mostra como conseguir cada uma.
 durability-tooltip | Mostra a durabilidade exata de ferramentas e armaduras ao passar o mouse.
 tips | Dicas do jogo e dos mods na tela de carregamento.
 more-overlays-updated | Por tecla, marca no chão onde monstros podem nascer (lugar escuro) e mostra as bordas dos chunks.
+betterf3 | Tela do F3 organizada e colorida, mais fácil de ler.
+searchables | Busca nas telas de controles e de configurações dos mods.
+trashslot | Lixeira no inventário para jogar itens fora.
+netherportalfix | Portal do Nether volta sempre para o portal de onde você saiu, mesmo com vários jogadores.
+fast-ip-ping | A lista de servidores carrega mais rápido.
 cf:289412 | FTB Quests: livro de missões para guiar a progressão.
 cf:404465 | FTB Library: biblioteca do FTB Quests.
 cf:404468 | FTB Teams: times do FTB Quests (missões em grupo).
@@ -234,6 +239,9 @@ skinrestorer | Mostra a skin de cada um no servidor, mesmo em rede que bloqueia 
 customskinloader | Busca a skin de cada jogador direto no jogo. Se o servidor não conseguir as skins (limite da Mojang em rede compartilhada, como na faculdade), elas continuam aparecendo.
 
 ## Desempenho
+packet-fixer | Evita a desconexão por pacote grande demais, comum em pack com muitos mods.
+ksyxis | O mundo abre mais rápido (não carrega os chunks do spawn antes de entrar).
+reeses-sodium-options | Tela de vídeo do Sodium organizada em abas e com busca.
 badoptimizations | Otimiza cálculos fora da renderização (luz, céu, mapa).
 fastsuite | Acelera o sistema de receitas, que pesa em pack grande.
 particle-core | Esconde partículas fora da visão e otimiza o desenho delas.

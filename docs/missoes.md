@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-39 capitulos, 753 missoes. Mods: 133 ok, 0 abaixo da meta, 0 faltando, 79 sem necessidade de missao. Traducao: 29 mods abaixo de 100% em pt-BR.
+39 capitulos, 753 missoes. Mods: 133 ok, 0 abaixo da meta, 0 faltando, 87 sem necessidade de missao. Traducao: 29 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -14,9 +14,11 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | AppleSkin (`appleskin`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Aprender e guias | Better Advancements (`better-advancements`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Aprender e guias | Better Search (`bettersearch`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
+| Aprender e guias | BetterF3 (`betterf3`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Completionist's Index (`completionists-index`) | 0 | 2/1 | ok | 100% | Colecionador, Configurar o jogo |
 | Aprender e guias | Durability Tooltip (`durability-tooltip`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Enchantment Descriptions (`enchantment-descriptions`) | 0 | 1/1 | ok | 100% | Utilidades |
+| Aprender e guias | Fast IP Ping (`fast-ip-ping`) | 0 | 0/1 | nao precisa (ajuda no JEI) | - |  |
 | Aprender e guias | FTB Filter System (`cf:943925`) | 1 | 0/3 | nao precisa (biblioteca) | 95% |  |
 | Aprender e guias | FTB Library (NeoForge) (`cf:404465`) | 2 | 0/3 | nao precisa (biblioteca) | 99% |  |
 | Aprender e guias | FTB Quests (NeoForge) (`cf:289412`) | 18 | 0/3 | nao precisa (o proprio livro) | 98% |  |
@@ -34,7 +36,10 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | Just Enough Professions (JEP) (`just-enough-professions-jep`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Resources (JER) (`just-enough-resources-jer`) | 0 | 1/1 | ok | 100% | Utilidades |
 | Aprender e guias | More Overlays Updated (`more-overlays-updated`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
+| Aprender e guias | NetherPortalFix (`netherportalfix`) | 0 | 0/1 | nao precisa (ajuda no JEI) | - |  |
+| Aprender e guias | Searchables (`searchables`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Tips (`tips`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
+| Aprender e guias | TrashSlot (`trashslot`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aventura e chefes | Artifacts (`artifacts`) | 49 | 5/5 | ok | 100% | Masmorras e tesouros |
 | Aventura e chefes | Lootr (`lootr`) | 9 | 3/3 | ok | 100% | Masmorras e tesouros |
 | Aventura e chefes | When Dungeons Arise (`when-dungeons-arise`) | 0 | 16/1 | ok | 100% | Grandes estruturas |
