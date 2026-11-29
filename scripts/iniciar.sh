@@ -140,6 +140,8 @@ main() {
   # Whitelist e admins: lista na pasta do Drive (vale para todos os hosts) ou, sem Drive, no servidor.
   lista="$server/jogadores.txt"; [ -z "$SYNC_DIR" ] || lista="$SYNC_DIR/jogadores.txt"
   sincronizar_whitelist "$lista" "$server"
+  # Foto da lista de servidores: fica no Drive (tem nicks, fora do repo publico). PNG 64x64. cat: arquivo dataless do Drive.
+  if [ -n "$SYNC_DIR" ] && [ -f "$SYNC_DIR/server-icon.png" ]; then cat "$SYNC_DIR/server-icon.png" > "$server/server-icon.png"; fi
 
   # 6. Rede: tuneis da Cloudflare e do playit. Quem esta nesta maquina entra por localhost; o resto, pelo tunel.
   cf_pid=""; tunel_pid=""

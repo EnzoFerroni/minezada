@@ -297,6 +297,8 @@ if (-not $Rodar) {
     # Mesma logica no Windows e no Mac: scripts/Whitelist.java, rodado com o Java do servidor.
     & $cfg.JAVA (Join-Path $PSScriptRoot 'Whitelist.java') $lista $server
     if ($LASTEXITCODE) { Write-Warning 'Falha ao atualizar a whitelist.' }
+    # Foto da lista de servidores: fica no Drive (tem nicks, fora do repo publico). PNG 64x64.
+    if ($sync -and (Test-Path (Join-Path $sync 'server-icon.png'))) { Copy-Item (Join-Path $sync 'server-icon.png') $server -Force }
 
     # Etapa do servidor num PowerShell escondido, fora desta janela: fechar esta janela nao derruba nada. O servidor
     # abre na janela propria do Minecraft; fechar ela no X salva e para como o stop, e ai o mundo vai para o Drive.

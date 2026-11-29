@@ -237,11 +237,14 @@ if (Test-Path $soltos) {
         $idx += "`n[[files]]`nfile = $(Toml $rel)`nhash = `"$(Sha256 $dest)`"`n$pres"
     }
 }
+# Better Compatibility Checker: jogo e servidor recebem a versao deste pack; versao diferente avisa ao entrar.
+Escrever (Join-Path $pw 'config/bcc-common.toml') "[general]`nmodpackProjectID = 0`nmodpackName = `"Minezada`"`nmodpackVersion = `"$Versao`"`nuseMetadata = false`n"
+$idx += "`n[[files]]`nfile = `"config/bcc-common.toml`"`nhash = `"$(Sha256 (Join-Path $pw 'config/bcc-common.toml'))`"`n"
 # servers.dat (NBT sem compressao): os enderecos do servidor ja na lista do Multiplayer. Vai pelo packwiz
 # sem preserve, entao todo mundo recebe a lista nova a cada abertura (servidor adicionado a mao some).
 # Principal: Cloudflare (HTTPS na 443, passa em rede de faculdade). Reserva: playit (playit-endereco.txt no Drive).
 function NbtStr($ms, $s) { $b = [Text.Encoding]::UTF8.GetBytes($s); $ms.WriteByte($b.Length -shr 8); $ms.WriteByte($b.Length -band 255); $ms.Write($b, 0, $b.Length) }
-$entradas = @(@('Minezada', $servidor), @('Minezada (playit)', $tunel), @('Minezada (neste computador)', '127.0.0.1'))
+$entradas = @(@('Minezada - principal (passa em rede bloqueada)', $servidor), @('Minezada - reserva (mais rapido, casa)', $tunel), @('Minezada - so quem hospeda', '127.0.0.1'))
 $ms = New-Object IO.MemoryStream
 $ms.WriteByte(10); NbtStr $ms ''                                                                 # compound raiz
 $ms.WriteByte(9); NbtStr $ms 'servers'; $ms.WriteByte(10); $ms.Write([byte[]](0, 0, 0, $entradas.Count), 0, 4)  # lista de compounds
