@@ -121,6 +121,11 @@ hash = "0f3ffc870df814e83fa6b9aa86ec75d8e91904764f6e51c23a64d7e27d9d91fc"
 metafile = true
 
 [[files]]
+file = "mods/betterf3.pw.toml"
+hash = "801743745a0faaf00391ea184d8ce3d1eee893eaa1158dc35a175db2a7420ec8"
+metafile = true
+
+[[files]]
 file = "mods/bettersearch.pw.toml"
 hash = "49f25a6dfce4910b7065cf38fb75f92a37c7e566db63f14d2158f380d946195c"
 metafile = true
@@ -476,6 +481,11 @@ hash = "8b102ca83c7f50dc729b206e1bcbe472807d32e8fa2e80165aa4012af2966eb8"
 metafile = true
 
 [[files]]
+file = "mods/fast-ip-ping.pw.toml"
+hash = "336307045a0292ff42616c8f6b7b8ca11ef62518bb08e0782deae769ff864e16"
+metafile = true
+
+[[files]]
 file = "mods/fastsuite.pw.toml"
 hash = "5b4d792e0c9a07baa579fd9d7ede6abd814805511d489f7317c8fca690d25489"
 metafile = true
@@ -666,6 +676,11 @@ hash = "c5056f4d15ce00269bb0555bb68ae5ec766b9b02fe44b9d0518b837d2401021f"
 metafile = true
 
 [[files]]
+file = "mods/ksyxis.pw.toml"
+hash = "d28dc4b67ac7af7632a31f423aab4aa77dd445334c4079a06278c6bdf1cf497c"
+metafile = true
+
+[[files]]
 file = "mods/lets-do-wildernature.pw.toml"
 hash = "b35eda0c750b54ba871510b9d9340823d12faff678eee5ece8a3a2d843630641"
 metafile = true
@@ -811,6 +826,11 @@ hash = "eeb3c1e0702309b366132244dd0475b9f612f9207686e8963433e6b784682104"
 metafile = true
 
 [[files]]
+file = "mods/netherportalfix.pw.toml"
+hash = "5b2e3fb3a5f2728791a1c827e6db4e9e1076779a13e56658da2fcecfa7f84d43"
+metafile = true
+
+[[files]]
 file = "mods/not-enough-animations.pw.toml"
 hash = "5c1761f68c9cb7600ba620b64dd7c00263fdadf439158dfa485167dfad15e119"
 metafile = true
@@ -843,6 +863,11 @@ metafile = true
 [[files]]
 file = "mods/owo-lib.pw.toml"
 hash = "0d76c01b16356f56f1b543efe1e3fec448868cea02dfc6d2a0698834e787a36f"
+metafile = true
+
+[[files]]
+file = "mods/packet-fixer.pw.toml"
+hash = "d93499c05e792d96f75cf3a8c8f181a4b4a795a6ca0c9c3b1229ba458e42fe38"
 metafile = true
 
 [[files]]
@@ -893,6 +918,11 @@ metafile = true
 [[files]]
 file = "mods/puzzles-lib.pw.toml"
 hash = "ecf7d4e751ebdb6e41c5bcebe222cffff2ef272f67662cc1f975d8b6c3db9ecb"
+metafile = true
+
+[[files]]
+file = "mods/reeses-sodium-options.pw.toml"
+hash = "ee0766399aec0327cb41c717558fb37e0206a32cdf0d8d6e4c9d5e142fba52b3"
 metafile = true
 
 [[files]]
@@ -1068,6 +1098,11 @@ metafile = true
 [[files]]
 file = "mods/trade-cycling.pw.toml"
 hash = "2352e484e28ebce0fa23b30d2b22f9b9ca67b2a6282448fb92c918fc0345bd7c"
+metafile = true
+
+[[files]]
+file = "mods/trashslot.pw.toml"
+hash = "61af4f77ee545bbed2faaa79aaeefc40c8609522492ec0d09ac60872e436e7af"
 metafile = true
 
 [[files]]
