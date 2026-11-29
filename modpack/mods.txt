@@ -285,6 +285,7 @@ shulkerboxtooltip | Passe o mouse em uma caixa de shulker no inventário e veja 
 crafting-tweaks | Botões ao lado da grade de crafting para girar, espalhar e limpar os itens de uma vez.
 what-are-they-up-to | Mostra no nome dos outros jogadores se eles estão digitando, no inventário ou parados.
 attributefix | Tira o limite de vida, armadura e outros atributos, para mods que dão muitos corações não travarem no máximo.
+overflowing-bars | Corações e armadura extras ficam por cima dos 10 originais e mudam de cor, em vez de virar várias fileiras.
 modelfix | Tapa as frestas nas bordas dos modelos de blocos e itens.
 better-compatibility-checker | Avisa quando a versão do pack de quem entra é diferente da do servidor.
 disconnect-packet-fix | Corrige a desconexão quando o servidor manda um pacote grande demais (baú cheio, livro grande).
