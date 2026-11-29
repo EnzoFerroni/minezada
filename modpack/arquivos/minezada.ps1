@@ -56,6 +56,8 @@ if (Test-Path options.txt) {
         $n = $o.FindIndex({ param($l) $l -like "${k}:*" })
         # @(if ...): sem o @() de fora, uma lista de um item so vira texto solto e o + junta as strings.
         $lista = @(if ($n -ge 0) { ($o[$n] -replace "^${k}:", '') | ConvertFrom-Json | ForEach-Object { $_ } })
+        # minezada-pt-br sempre no fim (o ultimo da lista vence os outros pacotes de traducao).
+        if ($k -eq 'resourcePacks') { $lista = @($lista | Where-Object { $_ -cne 'file/minezada-pt-br' }) }
         $falta = @($forcados | Where-Object { $lista -cnotcontains $_ })
         if ($falta.Count -eq 0) { continue }
         $linha = "${k}:" + (ConvertTo-Json -InputObject @($lista + $falta) -Compress)
@@ -85,8 +87,16 @@ $ajustes = @(
     @('config/codxlib.json', 'updateNotifications', 'false'),
     @('config/supplementaries-common.toml', 'sanity_checks_messages', 'false'),
     @('config/xaero/minimap/client.cfg', 'update_notifications', 'false'),
-    @('config/xaero/world-map/client.cfg', 'update_notifications', 'false')
+    @('config/xaero/world-map/client.cfg', 'update_notifications', 'false'),
+    @('config/xaero/minimap/client.cfg', 'differentiate_by_server_address', 'false'),
+    @('config/xaero/world-map/client.cfg', 'differentiate_by_server_address', 'false')
 )
+# Xaero sem separar por endereco: mapa e pontos iguais pelo Cloudflare, playit ou IP local (pasta "Multiplayer_Any Address";
+# cada mundo continua separado la dentro). Na primeira vez, comeca com o que o jogador ja tinha pelo endereco principal.
+foreach ($d in 'minimap', 'world-map') {
+    $velho = "xaero/$d/Multiplayer_minezada.dpdns.org"
+    if ((Test-Path $velho) -and -not (Test-Path "xaero/$d/Multiplayer_Any Address")) { Copy-Item $velho "xaero/$d/Multiplayer_Any Address" -Recurse }
+}
 foreach ($a in $ajustes) {
     if (-not (Test-Path $a[0])) { continue }
     $t = [IO.File]::ReadAllText("$PWD\$($a[0])")
