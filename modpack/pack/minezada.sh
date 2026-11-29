@@ -135,6 +135,13 @@ if [ "$(uname -s)" = "Darwin" ]; then
     mkdir -p config && echo 'earlyWindowControl = false' > config/fml.toml
   fi
 fi
+# ModernFix carrega texturas e modelos so quando precisa: ~0,6 GB a menos de memoria, mesmo FPS. Linha do jogador vale.
+if ! grep -q '^[[:space:]]*mixin\.perf\.dynamic_resources' config/modernfix-mixins.properties 2>/dev/null; then
+  mkdir -p config
+  f=config/modernfix-mixins.properties
+  [ -s "$f" ] && [ -n "$(tail -c1 "$f")" ] && echo >> "$f"
+  echo 'mixin.perf.dynamic_resources=true' >> "$f"
+fi
 # Na primeira abertura (instancia sem Java escolhido) o Prism passa a pasta de dados dele em INST_JAVA: usa o Java
 # que ele baixou la dentro.
 java="${INST_JAVA:-}"
