@@ -54,6 +54,8 @@ operadora, token ou e-mail nos arquivos. O `main` é protegido: sem force push.
 
 1. Editar `modpack/mods.txt` (ou `scripts/perfis.ps1` para perfis) e rodar `scripts/montar-pack.ps1 -Versao AAAA.MM.DD.N`
    (no Mac `pwsh scripts/montar-pack.ps1`; shader novo: montar, `perfis.ps1`, montar de novo).
+   Se ele parar em "Agua-viva sem cobertura", um mod trouxe desenho de água-viva: troque no pacote
+   `modpack/arquivos/resourcepacks/modo-patinho` (tem gente com fobia) ou ponha em `$aguaVivaOk` se não parecer água-viva.
 2. As versões ficam fixas: cada mod repete a do pack atual e só mod novo pega a mais nova. Para atualizar
    tudo, rode com `-Atualizar`. Ler a lista **Mudanças desde o pack anterior**: versão nova de mod é código novo no
    PC de todos. Conferir se não entrou `connector` / `forgified-fabric-api` (mod Fabric disfarçado).
