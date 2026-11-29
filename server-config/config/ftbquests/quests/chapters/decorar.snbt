@@ -23,7 +23,7 @@
 			rewards: [{ id: "063E0113B2E724E5", type: "xp", xp: 20 }]
 			tasks: [{ id: "5C9F610D85768A95", item: { count: 8, id: "mcwroofs:oak_roof" }, type: "item" }]
 			x: 2d
-			y: 5.25d
+			y: 3.75d
 			hide_dependency_lines: true
 		}
 		{
@@ -32,7 +32,7 @@
 			rewards: [{ id: "1B2BF1F7208511C1", type: "xp", xp: 20 }]
 			tasks: [{ id: "06B1853D6B5AF574", item: { count: 1, id: "mcwroofs:oak_attic_roof" }, type: "item" }]
 			x: 4d
-			y: 4.5d
+			y: 3d
 		}
 		{
 			dependencies: ["79F414218E7B00ED"]
@@ -40,7 +40,7 @@
 			rewards: [{ id: "55054303BC78E7EC", type: "xp", xp: 20 }]
 			tasks: [{ id: "427F2B7626956557", item: { count: 1, id: "mcwroofs:oak_top_roof" }, type: "item" }]
 			x: 4d
-			y: 1.5d
+			y: 0d
 		}
 		{
 			dependencies: ["79F414218E7B00ED"]
@@ -48,7 +48,7 @@
 			rewards: [{ id: "7AE7DAA3A18646B2", type: "xp", xp: 20 }]
 			tasks: [{ id: "013690EEB4181016", item: { count: 1, id: "mcwroofs:oak_steep_roof" }, type: "item" }]
 			x: 4d
-			y: 6.75d
+			y: 5.25d
 		}
 		{
 			dependencies: ["52968B695E9FCBF6"]
@@ -57,7 +57,7 @@
 			optional: true
 			tasks: [{ id: "5C22A5EB76E39C5F", item: { count: 1, id: "mcwroofs:oak_lower_roof" }, type: "item" }]
 			x: 6d
-			y: 6d
+			y: 4.5d
 		}
 		{
 			dependencies: ["52968B695E9FCBF6"]
@@ -66,7 +66,7 @@
 			optional: true
 			tasks: [{ id: "1ABDF85A972EAD92", item: { count: 1, id: "mcwroofs:oak_upper_steep_roof" }, type: "item" }]
 			x: 6d
-			y: 7.5d
+			y: 6d
 		}
 		{
 			dependencies: ["79F414218E7B00ED"]
@@ -75,7 +75,7 @@
 			optional: true
 			tasks: [{ id: "7304516CB0182F2E", item: { count: 1, id: "mcwroofs:oak_planks_roof" }, type: "item" }]
 			x: 4d
-			y: 3d
+			y: 1.5d
 		}
 		{
 			dependencies: ["79F414218E7B00ED"]
@@ -83,7 +83,7 @@
 			rewards: [{ id: "69A8AAE37656B46C", type: "xp", xp: 20 }]
 			tasks: [{ id: "100A8D3DC498EA6F", item: { count: 1, id: "mcwroofs:stone_roof" }, type: "item" }]
 			x: 4d
-			y: 9d
+			y: 7.5d
 		}
 		{
 			dependencies: ["7AD3E3506F12C0B5"]
@@ -92,7 +92,7 @@
 			optional: true
 			tasks: [{ id: "7C2BC041214F6F42", item: { count: 1, id: "mcwroofs:dark_oak_attic_roof" }, type: "item" }]
 			x: 6d
-			y: 4.5d
+			y: 3d
 		}
 		{
 			dependencies: ["2D7C54CDE1BB8B9C"]
@@ -101,7 +101,7 @@
 			optional: true
 			tasks: [{ id: "72E793D52B6677D8", item: { count: 1, id: "mcwroofs:stone_attic_roof" }, type: "item" }]
 			x: 6d
-			y: 9d
+			y: 7.5d
 		}
 		{
 			dependencies: ["3A96F0EDB3B0AC47"]
@@ -109,7 +109,7 @@
 			rewards: [{ id: "5E7D50F6B3955DBD", type: "xp", xp: 20 }]
 			tasks: [{ id: "203C3D43B5098109", item: { count: 1, id: "mcwfurnitures:oak_wardrobe" }, type: "item" }]
 			x: 2d
-			y: 13.25d
+			y: 11.75d
 			hide_dependency_lines: true
 		}
 		{
@@ -118,7 +118,7 @@
 			rewards: [{ id: "47FE1FC1C1B51D28", type: "xp", xp: 20 }]
 			tasks: [{ id: "531E29ACA04A7938", item: { count: 1, id: "mcwfurnitures:oak_drawer" }, type: "item" }]
 			x: 4d
-			y: 11.0d
+			y: 9.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -127,7 +127,7 @@
 			rewards: [{ id: "2814A68B039316B3", type: "xp", xp: 20 }]
 			tasks: [{ id: "54227BC8B4E19DB8", item: { count: 1, id: "mcwfurnitures:oak_table" }, type: "item" }]
 			x: 4d
-			y: 13.25d
+			y: 11.75d
 		}
 		{
 			dependencies: ["4F0B5A25EFD6BBDF"]
@@ -135,7 +135,7 @@
 			rewards: [{ id: "2A670CC7FB1F6B2D", type: "xp", xp: 20 }]
 			tasks: [{ id: "20AAFFBDC51EFDC3", item: { count: 4, id: "mcwfurnitures:oak_chair" }, type: "item" }]
 			x: 6d
-			y: 12.5d
+			y: 11d
 		}
 		{
 			dependencies: ["5098BD8F697EC7AD"]
@@ -143,7 +143,7 @@
 			rewards: [{ id: "716CF53D550FD1C5", type: "xp", xp: 20 }]
 			tasks: [{ id: "05FBBDF0A2A4AB94", item: { count: 1, id: "mcwfurnitures:oak_bookshelf" }, type: "item" }]
 			x: 5.5d
-			y: 11d
+			y: 9.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -153,7 +153,7 @@
 			optional: true
 			tasks: [{ id: "4FCDF8937F2BC0E1", item: { count: 1, id: "mcwfurnitures:oak_desk" }, type: "item" }]
 			x: 7d
-			y: 11d
+			y: 9.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -162,7 +162,7 @@
 			rewards: [{ id: "6B24909E7CE5C86E", type: "xp", xp: 20 }]
 			tasks: [{ id: "5F41EB6F02467BD3", item: { count: 4, id: "mcwfurnitures:oak_counter" }, type: "item" }]
 			x: 4d
-			y: 15.5d
+			y: 14d
 		}
 		{
 			dependencies: ["17B9EF4FBCB3F66E"]
@@ -171,7 +171,7 @@
 			optional: true
 			tasks: [{ id: "7527ACC5A3F9E897", item: { count: 1, id: "mcwfurnitures:oak_drawer_counter" }, type: "item" }]
 			x: 6d
-			y: 15.5d
+			y: 14d
 		}
 		{
 			dependencies: ["4F0B5A25EFD6BBDF"]
@@ -180,7 +180,7 @@
 			optional: true
 			tasks: [{ id: "609FCF05FAE4DC3F", item: { count: 1, id: "mcwfurnitures:oak_coffee_table" }, type: "item" }]
 			x: 6d
-			y: 14d
+			y: 12.5d
 		}
 		{
 			dependencies: ["3A96F0EDB3B0AC47"]
@@ -188,7 +188,7 @@
 			rewards: [{ id: "10A59440A33A2F7A", type: "xp", xp: 20 }]
 			tasks: [{ id: "08AB5B25B1883AB9", item: { count: 4, id: "mcwwindows:oak_window" }, type: "item" }]
 			x: 14d
-			y: 3.75d
+			y: 2.25d
 			hide_dependency_lines: true
 		}
 		{
@@ -197,7 +197,7 @@
 			rewards: [{ id: "47C5EA6F8D5D0FAA", type: "xp", xp: 20 }]
 			tasks: [{ id: "0E4647DD1288286F", item: { count: 1, id: "mcwwindows:oak_four_window" }, type: "item" }]
 			x: 16d
-			y: 1.5d
+			y: 0.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -206,7 +206,7 @@
 			rewards: [{ id: "29C4BEFD1E9F0E08", type: "xp", xp: 20 }]
 			tasks: [{ id: "333DD420456DF22B", item: { count: 1, id: "mcwwindows:stone_window" }, type: "item" }]
 			x: 16d
-			y: 3.75d
+			y: 2.25d
 		}
 		{
 			dependencies: ["47808FABC0689684"]
@@ -214,7 +214,7 @@
 			rewards: [{ id: "63C1C9824A8B5E7E", type: "xp", xp: 20 }]
 			tasks: [{ id: "734B68A214D7283B", item: { count: 1, id: "mcwwindows:oak_blinds" }, type: "item" }]
 			x: 16d
-			y: 6d
+			y: 4.5d
 		}
 		{
 			dependencies: ["77D13B2F07A86EE7"]
@@ -222,7 +222,7 @@
 			rewards: [{ id: "298DC67CC7F5ED15", type: "xp", xp: 20 }]
 			tasks: [{ id: "7490C49F33EF6C64", item: { count: 1, id: "mcwwindows:oak_shutter" }, type: "item" }]
 			x: 18d
-			y: 6d
+			y: 4.5d
 		}
 		{
 			dependencies: ["6B59744AAF897C9D"]
@@ -231,7 +231,7 @@
 			optional: true
 			tasks: [{ id: "542B1000692317A6", item: { count: 1, id: "mcwwindows:stone_brick_arrow_slit" }, type: "item" }]
 			x: 18d
-			y: 3d
+			y: 1.5d
 		}
 		{
 			dependencies: ["6B59744AAF897C9D"]
@@ -240,7 +240,7 @@
 			optional: true
 			tasks: [{ id: "2EB4FE3182429381", item: { count: 1, id: "mcwwindows:stone_brick_gothic" }, type: "item" }]
 			x: 18d
-			y: 4.5d
+			y: 3d
 		}
 		{
 			dependencies: ["47808FABC0689684"]
@@ -249,7 +249,7 @@
 			optional: true
 			tasks: [{ id: "7AE0D66FD8EC8228", item: { count: 1, id: "mcwwindows:oak_plank_parapet" }, type: "item" }]
 			x: 17.5d
-			y: 1.5d
+			y: 0d
 			hide_dependency_lines: true
 		}
 		{
@@ -259,7 +259,7 @@
 			optional: true
 			tasks: [{ id: "2CECDA0222489E07", item: { count: 1, id: "mcwwindows:stripped_oak_log_window" }, type: "item" }]
 			x: 19d
-			y: 1.5d
+			y: 0d
 			hide_dependency_lines: true
 		}
 		{
@@ -268,7 +268,7 @@
 			rewards: [{ id: "23D967B770939EE4", type: "xp", xp: 20 }]
 			tasks: [{ id: "5DB40C8CB608AD3A", item: { count: 1, id: "mcwdoors:oak_cottage_door" }, type: "item" }]
 			x: 14d
-			y: 11d
+			y: 9.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -277,7 +277,7 @@
 			rewards: [{ id: "0069241E6065522D", type: "xp", xp: 20 }]
 			tasks: [{ id: "23F475BD4216C4D9", item: { count: 1, id: "mcwdoors:oak_barn_door" }, type: "item" }]
 			x: 16d
-			y: 11d
+			y: 9.5d
 		}
 		{
 			dependencies: ["1648D93341544E0B"]
@@ -285,7 +285,7 @@
 			rewards: [{ id: "56EBB9A89DE80226", type: "xp", xp: 20 }]
 			tasks: [{ id: "2C5A8B83F68C7160", item: { count: 1, id: "mcwdoors:oak_japanese_door" }, type: "item" }]
 			x: 16d
-			y: 12.5d
+			y: 11d
 		}
 		{
 			dependencies: ["1648D93341544E0B"]
@@ -293,7 +293,7 @@
 			rewards: [{ id: "6060FC7DE036B052", type: "xp", xp: 20 }]
 			tasks: [{ id: "5EF72D61DE6BDCC7", item: { count: 1, id: "mcwdoors:oak_modern_door" }, type: "item" }]
 			x: 16d
-			y: 14d
+			y: 12.5d
 		}
 		{
 			dependencies: ["0CEF5541B4A96DA1"]
@@ -302,7 +302,7 @@
 			optional: true
 			tasks: [{ id: "493CA3EA5DE23D0B", item: { count: 1, id: "mcwdoors:oak_barn_glass_door" }, type: "item" }]
 			x: 18d
-			y: 11d
+			y: 9.5d
 		}
 		{
 			dependencies: ["1648D93341544E0B"]
@@ -311,7 +311,7 @@
 			optional: true
 			tasks: [{ id: "7C6C0B1B1920B674", item: { count: 1, id: "mcwdoors:oak_beach_door" }, type: "item" }]
 			x: 16d
-			y: 8d
+			y: 6.5d
 		}
 		{
 			dependencies: ["0519E8674B0DE837"]
@@ -320,7 +320,7 @@
 			optional: true
 			tasks: [{ id: "4E070950871ED0E7", item: { count: 1, id: "mcwdoors:oak_paper_door" }, type: "item" }]
 			x: 18d
-			y: 12.5d
+			y: 11d
 		}
 		{
 			dependencies: ["1648D93341544E0B"]
@@ -329,7 +329,7 @@
 			optional: true
 			tasks: [{ id: "193D8BE7389BE4CE", item: { count: 1, id: "mcwdoors:oak_four_panel_door" }, type: "item" }]
 			x: 16d
-			y: 9.5d
+			y: 8d
 		}
 		{
 			dependencies: ["0FA45431C8DBBDBE"]
@@ -338,7 +338,7 @@
 			optional: true
 			tasks: [{ id: "5BBDEA726913C05C", item: { count: 1, id: "mcwdoors:dark_oak_modern_door" }, type: "item" }]
 			x: 18d
-			y: 14d
+			y: 12.5d
 		}
 		{
 			dependencies: ["3A96F0EDB3B0AC47"]
@@ -346,7 +346,7 @@
 			rewards: [{ id: "71C9522E7B4EDC57", type: "xp", xp: 20 }]
 			tasks: [{ id: "159E2DCC2B3E8B4F", item: { count: 8, id: "mcwbridges:rope_oak_bridge" }, type: "item" }]
 			x: 26d
-			y: 2.25d
+			y: 0.75d
 			hide_dependency_lines: true
 		}
 		{
@@ -355,7 +355,7 @@
 			rewards: [{ id: "3CCF6408E9742CBA", type: "xp", xp: 20 }]
 			tasks: [{ id: "1B3BA7DD7F32A1CD", item: { count: 1, id: "mcwbridges:oak_log_bridge_middle" }, type: "item" }]
 			x: 28d
-			y: 1.5d
+			y: 0.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -364,7 +364,7 @@
 			rewards: [{ id: "094190A89DE2BF43", type: "xp", xp: 20 }]
 			tasks: [{ id: "7B230D5E55FF14FD", item: { count: 1, id: "mcwbridges:stone_brick_bridge" }, type: "item" }]
 			x: 28d
-			y: 3.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["6DD9930A5129B5EB"]
@@ -372,7 +372,7 @@
 			rewards: [{ id: "162321336D987CD1", type: "xp", xp: 20 }]
 			tasks: [{ id: "2670251F998556F4", item: { count: 1, id: "mcwbridges:stone_bridge_pier" }, type: "item" }]
 			x: 30d
-			y: 3.0d
+			y: 1.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -381,7 +381,7 @@
 			rewards: [{ id: "76A4FFB546C8C3F4", type: "xp", xp: 20 }]
 			tasks: [{ id: "12E14728EC27FD74", item: { count: 1, id: "mcwbridges:stone_brick_bridge_stair" }, type: "item" }]
 			x: 31.5d
-			y: 3.0d
+			y: 1.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -391,7 +391,7 @@
 			optional: true
 			tasks: [{ id: "2A470FE709CE2801", item: { count: 1, id: "mcwbridges:iron_bridge" }, type: "item" }]
 			x: 29.5d
-			y: 1.5d
+			y: 0d
 			hide_dependency_lines: true
 		}
 		{
@@ -401,7 +401,7 @@
 			optional: true
 			tasks: [{ id: "0993324B9B44B6C7", item: { count: 1, id: "mcwbridges:glass_bridge" }, type: "item" }]
 			x: 31d
-			y: 1.5d
+			y: 0d
 			hide_dependency_lines: true
 		}
 		{
@@ -411,7 +411,7 @@
 			optional: true
 			tasks: [{ id: "142C115DD27C76A0", item: { count: 1, id: "mcwbridges:oak_rail_bridge" }, type: "item" }]
 			x: 32.5d
-			y: 1.5d
+			y: 0d
 			hide_dependency_lines: true
 		}
 		{
@@ -421,7 +421,7 @@
 			optional: true
 			tasks: [{ id: "3B5D1166F0E65D1C", item: { count: 1, id: "mcwbridges:brick_bridge" }, type: "item" }]
 			x: 33d
-			y: 3.0d
+			y: 1.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -430,7 +430,7 @@
 			rewards: [{ id: "149C5053EB2AAD1F", type: "xp", xp: 20 }]
 			tasks: [{ id: "72149D85779A073D", item: { count: 8, id: "mcwfences:oak_picket_fence" }, type: "item" }]
 			x: 26d
-			y: 6.5d
+			y: 5.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -439,7 +439,7 @@
 			rewards: [{ id: "79402B2895CC7FB6", type: "xp", xp: 20 }]
 			tasks: [{ id: "7ADDA131C711E892", item: { count: 1, id: "mcwfences:oak_stockade_fence" }, type: "item" }]
 			x: 28d
-			y: 5.0d
+			y: 3.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -448,7 +448,7 @@
 			rewards: [{ id: "16D660DA7AAD2B92", type: "xp", xp: 20 }]
 			tasks: [{ id: "4816A9652C360C38", item: { count: 1, id: "mcwfences:oak_horse_fence" }, type: "item" }]
 			x: 29.5d
-			y: 5.0d
+			y: 3.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -457,7 +457,7 @@
 			rewards: [{ id: "4F256013C76693BA", type: "xp", xp: 20 }]
 			tasks: [{ id: "74F1E43B12BAE10F", item: { count: 1, id: "mcwfences:oak_wired_fence" }, type: "item" }]
 			x: 31d
-			y: 5.0d
+			y: 3.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -466,7 +466,7 @@
 			rewards: [{ id: "1BD68ACB93511422", type: "xp", xp: 20 }]
 			tasks: [{ id: "2D6834316C5D7F85", item: { count: 1, id: "mcwfences:oak_curved_gate" }, type: "item" }]
 			x: 28d
-			y: 6.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["59651CAF5A3B7F5D"]
@@ -475,7 +475,7 @@
 			optional: true
 			tasks: [{ id: "1F21A797C9B08FDF", item: { count: 1, id: "mcwfences:oak_hedge" }, type: "item" }]
 			x: 32.5d
-			y: 5.0d
+			y: 3.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -485,7 +485,7 @@
 			optional: true
 			tasks: [{ id: "7C1D68BE76A8BD60", item: { count: 1, id: "mcwfences:stone_pillar_wall" }, type: "item" }]
 			x: 28d
-			y: 8.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["11BF109F4034BD87"]
@@ -494,7 +494,7 @@
 			optional: true
 			tasks: [{ id: "36068A02514E9E1F", item: { count: 1, id: "mcwfences:stone_grass_topped_wall" }, type: "item" }]
 			x: 30d
-			y: 8.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["144B733553BADF22"]
@@ -503,7 +503,7 @@
 			optional: true
 			tasks: [{ id: "2B615BEC968836E9", item: { count: 1, id: "mcwfences:oak_pyramid_gate" }, type: "item" }]
 			x: 30d
-			y: 6.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["3A96F0EDB3B0AC47"]
@@ -511,7 +511,7 @@
 			rewards: [{ id: "091A1B9A4A271E33", type: "xp", xp: 20 }]
 			tasks: [{ id: "5628C2DA7131DEB4", item: { count: 1, id: "handcrafted:oak_couch" }, type: "item" }]
 			x: 26d
-			y: 10.75d
+			y: 9.25d
 			hide_dependency_lines: true
 		}
 		{
@@ -520,7 +520,7 @@
 			rewards: [{ id: "5A78F07473B5B0FD", type: "xp", xp: 20 }]
 			tasks: [{ id: "3667086C34212A2A", item: { count: 1, id: "handcrafted:oak_fancy_bed" }, type: "item" }]
 			x: 28d
-			y: 10.0d
+			y: 8.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -529,7 +529,7 @@
 			rewards: [{ id: "3CCF14A8A5F31309", type: "xp", xp: 20 }]
 			tasks: [{ id: "2F8B137CA0A00D4F", item: { count: 1, id: "handcrafted:oak_nightstand" }, type: "item" }]
 			x: 29.5d
-			y: 10.0d
+			y: 8.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -538,7 +538,7 @@
 			rewards: [{ id: "70EB93B55783CD75", type: "xp", xp: 20 }]
 			tasks: [{ id: "791B3CDCE6156E1F", item: { count: 1, id: "handcrafted:oak_dining_bench" }, type: "item" }]
 			x: 31d
-			y: 10.0d
+			y: 8.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -547,7 +547,7 @@
 			rewards: [{ id: "7F055D72EB58E204", type: "xp", xp: 20 }]
 			tasks: [{ id: "16231F4E09B37FC4", item: { count: 1, id: "handcrafted:oak_shelf" }, type: "item" }]
 			x: 32.5d
-			y: 10.0d
+			y: 8.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -556,7 +556,7 @@
 			rewards: [{ id: "47FEAAC6228E85AB", type: "xp", xp: 20 }]
 			tasks: [{ id: "7305CB49C5424E57", item: { count: 1, id: "handcrafted:kitchen_hood" }, type: "item" }]
 			x: 28d
-			y: 11.5d
+			y: 10.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -566,7 +566,7 @@
 			optional: true
 			tasks: [{ id: "5A1BBAD15590F9C2", item: { count: 1, id: "handcrafted:oak_pillar_trim" }, type: "item" }]
 			x: 29.5d
-			y: 11.5d
+			y: 10.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -576,7 +576,7 @@
 			optional: true
 			tasks: [{ id: "4B92B8517C11EACF", item: { count: 1, id: "handcrafted:golden_wide_pot" }, type: "item" }]
 			x: 31d
-			y: 11.5d
+			y: 10.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -586,7 +586,7 @@
 			optional: true
 			tasks: [{ id: "5ED007B85E595433", item: { count: 1, id: "handcrafted:fox_trophy" }, type: "item" }]
 			x: 32.5d
-			y: 11.5d
+			y: 10.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -595,7 +595,7 @@
 			rewards: [{ id: "5766F605C615C338", type: "xp", xp: 20 }]
 			tasks: [{ id: "650D556E474E9AB8", item: { count: 1, id: "beautify:lamp_jar" }, type: "item" }]
 			x: 26d
-			y: 13.5d
+			y: 12.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -604,7 +604,7 @@
 			rewards: [{ id: "2D4B3AAFD21FE333", type: "xp", xp: 20 }]
 			tasks: [{ id: "79F734DBE3B0BCC2", item: { count: 1, id: "beautify:hanging_pot" }, type: "item" }]
 			x: 28d
-			y: 13.5d
+			y: 12.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -613,7 +613,7 @@
 			rewards: [{ id: "766232CBF81CA7BE", type: "xp", xp: 20 }]
 			tasks: [{ id: "50B9663FEACA4F5A", item: { count: 1, id: "beautify:oak_picture_frame" }, type: "item" }]
 			x: 29.5d
-			y: 13.5d
+			y: 12.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -623,7 +623,7 @@
 			optional: true
 			tasks: [{ id: "642D4225D85ABC89", item: { count: 1, id: "beautify:bookstack" }, type: "item" }]
 			x: 31d
-			y: 13.5d
+			y: 12.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -633,7 +633,7 @@
 			optional: true
 			tasks: [{ id: "4EEF7BB7CF3E61FA", item: { count: 1, id: "beautify:oak_trellis" }, type: "item" }]
 			x: 32.5d
-			y: 13.5d
+			y: 12.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -642,7 +642,7 @@
 			rewards: [{ id: "2D3879D3219F03D9", type: "xp", xp: 20 }]
 			tasks: [{ id: "080F537ED9CBA002", item: { count: 1, id: "buildinggadgets2:gadget_building" }, type: "item" }]
 			x: 26d
-			y: 15.5d
+			y: 14.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -652,7 +652,7 @@
 			optional: true
 			tasks: [{ id: "485DF67E5646B672", type: "checkmark" }]
 			x: 28d
-			y: 15.5d
+			y: 14.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -661,7 +661,7 @@
 			rewards: [{ id: "6FACB31E0AD73411", type: "xp", xp: 20 }]
 			tasks: [{ id: "3F1169F2F742637C", item: { count: 1, id: "buildinggadgets2:gadget_copy_paste" }, type: "item" }]
 			x: 29.5d
-			y: 15.5d
+			y: 14.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -671,17 +671,8 @@
 			optional: true
 			tasks: [{ id: "2672875448934499", item: { count: 1, id: "buildinggadgets2:gadget_destruction" }, type: "item" }]
 			x: 31d
-			y: 15.5d
+			y: 14.0d
 			hide_dependency_lines: true
-		}
-		{
-			dependencies: ["3A96F0EDB3B0AC47"]
-			id: "766396862B958168"
-			rewards: [{ id: "081B8C52FEF9FBF8", type: "xp", xp: 20 }]
-			optional: true
-			tasks: [{ id: "176BEFF90C18311A", type: "checkmark" }]
-			x: 2d
-			y: 0d
 		}
 	]
 }

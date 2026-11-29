@@ -1486,11 +1486,6 @@ $capitulos = @(
         ); dim = 'minecraft:the_end' }
     ) }
     @{ t = 'Aether'; g = 'Dimensões'; icone = 'aether:ambrosium_shard'; sub = 'Ilhas no céu, três masmorras e um chefe final'; m = @(
-        @{ t = 'Vila do Aether'; mod = 'aether-villages'; depois = 'Chegar no Aether'; opcional = $true; sub = 'Aether Villages'; d = @(
-            'Pelas ilhas do Aether tem &evilas&r e &etemplos&r grandes, com moradores e baús.'
-            ''
-            '&7Clique em Concluir quando achar uma.'
-        ) }
         @{ t = 'Chegar no Aether'; marco = $true; d = @(
             'Faça uma moldura de &eglowstone&r no formato do portal do Nether e despeje um &ebalde de água&r dentro.'
             ''
@@ -1564,6 +1559,11 @@ $capitulos = @(
         @{ t = 'Armadura de fênix'; depois = 'Masmorra de ouro'; opcional = $true; d = @(
             'A &earmadura de fênix&r protege do fogo e da lava.'
         ); conquista = 'aether:phoenix_armor' }
+        @{ t = 'Vila do Aether'; mod = 'aether-villages'; depois = 'Ferramentas do céu'; opcional = $true; sub = 'Aether Villages'; d = @(
+            'Pelas ilhas do Aether tem &evilas&r e &etemplos&r grandes, com moradores e baús.'
+            ''
+            '&7Clique em Concluir quando achar uma.'
+        ) }
         @{ t = 'Deep Aether'; depois = 'Chegar no Aether'; sub = 'Mais Aether'; d = @(
             'O &eDeep Aether&r adiciona biomas, bichos e uma masmorra nova ao Aether.'
             ''

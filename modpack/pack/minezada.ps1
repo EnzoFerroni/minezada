@@ -115,6 +115,12 @@ foreach ($a in $ajustes) {
     $n = $t -replace "(?m)^(\s*`"?$($a[1])`"?\s*[=:]\s*)[^\r\n,]*", "`${1}$($a[2])"
     if ($n -ne $t) { [IO.File]::WriteAllText("$PWD\$($a[0])", $n) }
 }
+# ModernFix carrega modelos so quando aparecem: 0,6 GB a menos de memoria e o mesmo FPS (benchmark de 29/11).
+# No arquivo padrao a linha vem comentada, entao a tabela acima nao alcanca.
+$mf = 'config/modernfix-mixins.properties'
+if (-not (Test-Path $mf) -or -not (Select-String -Path $mf -Pattern '^mixin\.perf\.dynamic_resources=' -Quiet)) {
+    Add-Content $mf 'mixin.perf.dynamic_resources=true' -Encoding ASCII
+}
 # Na primeira abertura (instancia sem Java escolhido) o Prism passa a pasta de dados dele em INST_JAVA: usa o Java
 # que ele baixou la dentro.
 $java = $env:INST_JAVA

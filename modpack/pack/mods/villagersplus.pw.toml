@@ -1,0 +1,8 @@
+name = "VillagersPlus"
+filename = "villagersplus-neoforge-mc1.21.1-4.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/oHGMwNDR/versions/ABoPiboO/villagersplus-neoforge-mc1.21.1-4.1.1.jar"
+hash-format = "sha1"
+hash = "a740eb81b061562164e5c8d4bb7bc4c1741b4c89"

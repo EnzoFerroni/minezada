@@ -47,7 +47,6 @@ ping-wheel | Clique com o botão do meio do mouse (o scroll) para marcar um luga
 ## Construção e decoração
 underlay | Coloca tapete, laje, alçapão, botão ou trilho embaixo de baús, camas, placas e tochas.
 cf:298187 | Building Gadgets: ferramentas para construir grande (vários blocos de uma vez, copiar e colar construções, trocar blocos em área).
-effortless-building | Espelho, repetição e formas ao construir. Funciona no modo sobrevivência.
 construction-sticks | Varinhas de construção (madeira, cobre, ferro, diamante e netherita): repetem o bloco em toda a face que você olha, usando os blocos do inventário. Parede e chão em segundos.
 macaws-furniture | Móveis: guarda-roupas, gavetas, cadeiras, mesas, sofás, pias.
 macaws-roofs | Telhados de verdade no lugar de escadas.
@@ -62,6 +61,12 @@ supplementaries-squared | Conteúdo extra do Supplementaries que não coube no m
 amendments | Do autor do Supplementaries: muda vários blocos vanilla.
 beautify | Decoração no estilo vanilla com modelos próprios para enfeitar as construções.
 bubblellaneous | Móveis, tecnologia, comidas e blocos variados. Datapack: o servidor carrega sozinho e o pacote de recursos já vem ligado.
+macaws-paths-and-pavings | Caminhos, calçadas e pisos para ruas e jardins.
+macaws-lights-and-lamps | Lâmpadas, postes, lanternas e luminárias.
+macaws-holidays | Decoração de Natal e Halloween.
+connected-glass | Vidros que se emendam sem borda entre os blocos.
+rechiseled | Cinzel que transforma blocos comuns em versões decoradas.
+twigs | Blocos de construção no estilo do jogo: pedrinhas, gravetos, colunas e lajotas.
 
 ## Comida e fazenda
 farmers-delight | Culinária: plantações, panela, tábua de corte e dezenas de comidas novas.
@@ -76,9 +81,12 @@ cf:231484 | Cooking for Blockheads: cozinha montada em blocos que mostra o que d
 cf:277616 | Spice of Life Carrot Edition: cada comida nova que você prova dá corações extras de vida.
 botany-pots | Vasos que plantam e colhem sozinhos: fazenda compacta em um bloco.
 mystical-agriculture | Plantações que dão minérios e materiais (mais de 150 tipos).
-cf:1410391 | Smoking Pipe: cachimbo para fumar, que ainda dá um pouco de experiência.
-ciggycraft | Tabaco que vira cigarro para fumar.
 cf:896915 | Tobacconist: plantar, curar, misturar e fumar tabaco.
+display-delight | Coloque as comidas do Farmer's Delight em cima da mesa, em 3D.
+farming-for-blockheads | Mercado para comprar sementes, comedouro e regador para animais.
+sushigocrafting | Pesque, plante arroz e monte sushi.
+smarter-farmers-farmers-replant | Aldeão fazendeiro replanta a semente certa depois de colher.
+lets-do-vinery | Vinhedos, uvas, vinho e decoração rústica.
 
 ## Tecnologia
 create | Engrenagens, esteiras, moinhos e máquinas que automatizam fazendas e fábricas. Segure W com o mouse em cima de qualquer item do Create para ver um tutorial animado de como ele funciona.
@@ -94,7 +102,6 @@ create-connected | Blocos de qualidade de vida que faltam no Create.
 create-aeronautics | Dirigíveis, aviões e carros montados com blocos do Create.
 create-ore-excavation | Máquinas que extraem minério de veios no chão usando força de rotação.
 create-goggles | Capacetes com os óculos do engenheiro embutidos e backtank que serve de armadura.
-create-stuff-additions | Equipamentos com tecnologia do Create.
 createbetterfps | Mais FPS com shader ligado em bases grandes do Create.
 slice-and-dice | Addon do Create: a Cortadora corta e prepara comida sozinha (receitas do Farmer's Delight).
 create-central-kitchen | Addon do Create: automatiza com máquinas as comidas de outros mods (Farmer's Delight e addons).
@@ -111,7 +118,6 @@ toms-storage | Liga todos os baús da base num terminal: uma tela só com busca 
 cf:228756 | Iron Chests: baús de ferro, ouro, diamante e outros, maiores que o normal.
 
 ## Ferramentas
-just-hammers | Martelos que quebram uma área 3x3 de uma vez. Ótimos para cavar túneis e minas.
 advanced-netherite | Ferramentas e armaduras ainda melhores que netherite, feitas com materiais do jogo. Progressão no estilo vanilla.
 cf:386134 | FTB Ultimine: segure a tecla ao lado do 1 e quebre um bloco: os blocos iguais grudados vêm junto (até 64), com os itens juntos em um lugar. Role o scroll com a tecla segurada para trocar o formato (veio, túnel, área). Com enxada, machado ou pá, o clique direito também age em área.
 aperture-innovations | Portal gun do jogo Portal: atire um portal azul e um laranja e atravesse.
@@ -128,10 +134,15 @@ naturalist | Dezenas de animais realistas (urso, cervo, leão, elefante, borbole
 mowzies-mobs | Mobs e mini-chefes únicos e bem animados, com recompensas ótimas.
 aquamirae | Aventura no oceano congelado: navios, mobs aquáticos, chefe e armaduras.
 adorable-hamster-pets | Hamsters fofos. Domestique com pepino fatiado, carregue até três nos ombros (eles farejam creeper e diamante) e aperte G para arremessar. Tem livro guia no jogo.
+aquaculture | Peixes diferentes em cada bioma, varas, iscas e caixas de pesca novas.
+creeper-overhaul | Creepers com visual e golpes diferentes em cada bioma.
+variants-and-ventures | Novas versões de zumbi, esqueleto e outros mobs em cada bioma.
+vanillabackport | Traz blocos, mobs e itens das versões novas do Minecraft.
+guard-villagers | Guardas que protegem as vilas de mobs e saqueadores.
+villagersplus | Novas profissões para os aldeões.
+nyfs-spiders | Aranhas sobem e andam pelas paredes de verdade.
 
 ## Dimensões
-eternal-starlight | Dimensão mágica e misteriosa sob a luz das estrelas.
-dimensional-dungeons | Uma dimensão de masmorras infinitas que se renovam.
 cf:227639 | Twilight Forest: dimensão mágica de floresta eterna, com chefes e uma progressão de aventura.
 aether | Uma dimensão no céu, com ilhas flutuantes, mobs, chefes e itens novos. Portal: moldura de glowstone e um balde de água dentro.
 deep-aether | Mais biomas, mobs, chefe e itens dentro do Aether.
@@ -139,18 +150,21 @@ the-undergarden | Dimensão subterrânea escura com minérios, mobs e chefe pró
 ad-astra | Foguetes e planetas (Lua, Marte, Vênus, Mercúrio) com minérios novos. Precisa montar energia e combustível antes de decolar.
 incendium | Nether renovado: biomas, estruturas, mobs e chefes novos.
 nullscape | End renovado: ilhas e terreno novos depois do dragão.
+deeperdarker | Dimensão escondida abaixo da Ancient City, com blocos, mobs e um chefe.
+aether-villages | Vilas e templos para explorar no Aether.
 
 ## Aventura e chefes
 when-dungeons-arise | Masmorras e estruturas gigantes (castelos, navios voadores, torres) cheias de mobs e tesouros.
 artifacts | Itens mágicos achados em baús de estruturas: asas de pena, bota de velocidade, anel de fogo.
 lootr | Cada jogador tem o próprio loot nos baús de estruturas: quem chega depois também ganha o tesouro.
+jonns-trophies | Troféus de mobs para colecionar e enfeitar a base.
+better-archeology | Fósseis, artefatos e mais coisas para escavar com o pincel.
 
 ## Estruturas
 dungeons-and-taverns | Tavernas, masmorras, casas de bruxa e mapas de tesouro vendidos por aldeões, no estilo vanilla.
 moogs-voyager-structures | Mais de 130 estruturas pequenas no estilo vanilla espalhadas pelo mundo.
 structory | Ruínas, acampamentos e construções abandonadas com clima e um pouco de história.
 structory-towers | Torres diferentes para cada bioma, com loot.
-philips-ruins | Ruínas antigas pelo mundo, com tesouros.
 yungs-bridges | Pontes de pedra e madeira que surgem sozinhas sobre rios.
 yungs-extras | Enfeites e estruturas pequenas pelo mundo: poços, ruínas de pedra, carroças.
 yungs-better-end-island | Ilha do dragão do End reformulada, com uma luta mais bonita.
@@ -165,6 +179,9 @@ yungs-better-witch-huts | Cabanas de bruxa novas para cada tipo de pântano.
 yungs-better-nether-fortresses | Fortalezas do Nether reformuladas, mais bonitas e com mais loot.
 towns-and-towers | Vilas novas por bioma, torres de saqueadores e navios pelo mundo.
 explorify | Estruturas pequenas espalhadas pelo mundo (ruínas, acampamentos, poços) para dar vontade de explorar.
+repurposed-structures-forge | Versões das estruturas do jogo (vilas, templos, minas) adaptadas a cada bioma.
+formations-nether | Ruínas e construções no Nether.
+mns-moogs-nether-structures | Estruturas no Nether, da mesma série do Moog's Voyager.
 
 ## Biomas, terreno e cavernas
 yungs-cave-biomes | Biomas novos de caverna no estilo vanilla, com blocos e coisas próprias no subsolo.
@@ -196,6 +213,9 @@ trade-cycling | Botão para trocar as ofertas de um aldeão que ainda não negoc
 easy-anvils | Bigorna sem o limite de "Caro demais" e com nomes coloridos.
 corpse | Ao morrer, seus itens ficam guardados num corpo no lugar da morte, sem sumir.
 emotecraft | Emotes e dancinhas: abra a roda de emotes pela tecla e escolha um (todo mundo no servidor vê).
+visual-workbench | Os itens aparecem em cima da bancada de trabalho enquanto você monta.
+cut-through | Acerte o mob através da grama alta e das flores.
+bartering-station | Bloco para trocar ouro com os piglins sem chegar perto deles.
 
 ## Visual e ambiente
 hats-renewed | Mais de 430 chapéus cosméticos: os mobs andam com chapéu e, ao derrotar um, você desbloqueia o dele. Escolha qual usar no menu de chapéus (só visual, não muda a armadura).
@@ -237,6 +257,8 @@ mixauth | Login no servidor. Com Minecraft original você entra direto (a Mojang
 open-parties-and-claims | Proteja o seu terreno e monte grupos com os amigos: só quem você liberar quebra ou mexe nas suas coisas. As áreas aparecem no mapa do Xaero..
 skinrestorer | Mostra a skin de cada um no servidor, mesmo em rede que bloqueia a Mojang. Trocar: /skin set nick SeuNick ou /skin set web classic <link da imagem>.
 customskinloader | Busca a skin de cada jogador direto no jogo. Se o servidor não conseguir as skins (limite da Mojang em rede compartilhada, como na faculdade), elas continuam aparecendo.
+hardcore-revival | Ao morrer, o jogador fica caído por um tempo e um amigo pode revivê-lo.
+immersive-melodies | Instrumentos com músicas para tocar junto com os amigos.
 
 ## Desempenho
 packet-fixer | Evita a desconexão por pacote grande demais, comum em pack com muitos mods.
@@ -259,3 +281,18 @@ modernfix | O jogo abre mais rápido e usa menos memória.
 entityculling | Não desenha mobs e baús escondidos atrás de paredes.
 immediatelyfast | Acelera a interface, textos e mapas.
 iris | Shaders opcionais (vêm desligados). Ative em Opções → Vídeo → Shader Packs.
+shulkerboxtooltip | Passe o mouse em uma caixa de shulker no inventário e veja o que tem dentro sem abrir.
+crafting-tweaks | Botões ao lado da grade de crafting para girar, espalhar e limpar os itens de uma vez.
+what-are-they-up-to | Mostra no nome dos outros jogadores se eles estão digitando, no inventário ou parados.
+attributefix | Tira o limite de vida, armadura e outros atributos, para mods que dão muitos corações não travarem no máximo.
+modelfix | Tapa as frestas nas bordas dos modelos de blocos e itens.
+better-compatibility-checker | Avisa quando a versão do pack de quem entra é diferente da do servidor.
+disconnect-packet-fix | Corrige a desconexão quando o servidor manda um pacote grande demais (baú cheio, livro grande).
+neruina | Se um mob ou bloco der erro no servidor, ele é removido e o mundo segue, em vez de travar ou estragar o mundo.
+c2me-neoforge | Gera e carrega o terreno usando vários núcleos do processador.
+structure-layout-optimizer | Gera vilas e outras estruturas grandes mais rápido.
+alternate-current | Redstone mais leve para o servidor.
+ai-improvements | Deixa a inteligência dos mobs mais leve para o servidor.
+lmft | Uma etiqueta de item com erro em um mod não quebra a etiqueta inteira.
+fast-paintings | Quadros mais leves de desenhar.
+fast-item-frames | Molduras de item mais leves de desenhar.

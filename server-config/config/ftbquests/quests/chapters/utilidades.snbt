@@ -3,9 +3,9 @@
 	default_quest_shape: ""
 	filename: "utilidades"
 	group: "2A64FDD2182C23F1"
-	icon: { id: "justhammers:iron_hammer" }
+	icon: { id: "ironfurnaces:iron_furnace" }
 	id: "1EDB32752725DDCA"
-	order_index: 28
+	order_index: 27
 	quest_links: [ ]
 	quests: [
 		{
@@ -15,15 +15,7 @@
 			size: 1.5d
 			tasks: [{ id: "187A5B13C1AE7DBA", type: "checkmark" }]
 			x: 0d
-			y: 7.5d
-		}
-		{
-			dependencies: ["493065C7669E9089"]
-			id: "44D6D9BE5B35C3AF"
-			rewards: [{ id: "4F09B5467EB7159B", type: "xp", xp: 20 }]
-			tasks: [{ id: "5D37E5FF99F736B0", item: { count: 1, id: "justhammers:iron_hammer" }, type: "item" }]
-			x: 2d
-			y: 5.25d
+			y: 6.75d
 		}
 		{
 			dependencies: ["493065C7669E9089"]
@@ -99,11 +91,11 @@
 			hide_dependency_lines: true
 		}
 		{
-			dependencies: ["44D6D9BE5B35C3AF"]
+			dependencies: ["493065C7669E9089"]
 			id: "205E6C0F5C30753E"
 			rewards: [{ id: "12B7E673E097BF3E", type: "xp", xp: 20 }]
 			tasks: [{ id: "6D7BB6CDA133F496", item: { count: 1, id: "advancednetherite:netherite_diamond_ingot" }, type: "item" }]
-			x: 4d
+			x: 2d
 			y: 4.5d
 		}
 		{
@@ -123,7 +115,7 @@
 			optional: true
 			tasks: [{ id: "38088248514292A3", item: { count: 1, id: "aperture_innovations:portal_gun" }, type: "item" }]
 			x: 2d
-			y: 8.25d
+			y: 6.75d
 		}
 		{
 			dependencies: ["493065C7669E9089"]
@@ -132,31 +124,14 @@
 			optional: true
 			tasks: [{ id: "6D90F169A510EFA5", type: "checkmark" }]
 			x: 2d
-			y: 12.75d
-		}
-		{
-			dependencies: ["44D6D9BE5B35C3AF"]
-			id: "260A6E3AA86FD795"
-			rewards: [{ id: "73D1D67661A456F4", type: "xp", xp: 20 }]
-			tasks: [{ id: "38FCD2DDC0790F11", item: { count: 1, id: "justhammers:iron_impact_hammer" }, type: "item" }]
-			x: 4d
-			y: 6d
-		}
-		{
-			dependencies: ["260A6E3AA86FD795"]
-			id: "33164A253BBB5A2C"
-			rewards: [{ id: "17AFD9500FF66B50", type: "xp", xp: 20 }]
-			optional: true
-			tasks: [{ id: "50104A2A7670ECD5", item: { count: 1, id: "justhammers:iron_reinforced_hammer" }, type: "item" }]
-			x: 6d
-			y: 6d
+			y: 11.25d
 		}
 		{
 			dependencies: ["205E6C0F5C30753E"]
 			id: "1596C6927B92A5F7"
 			rewards: [{ id: "5210E41751EEF340", type: "xp", xp: 20 }]
 			tasks: [{ id: "714DFCF9E79EF4FB", item: { count: 1, id: "advancednetherite:netherite_iron_ingot" }, type: "item" }]
-			x: 6d
+			x: 4d
 			y: 4.5d
 		}
 		{
@@ -167,7 +142,7 @@
 			size: 1.5d
 			optional: true
 			tasks: [{ id: "381F6547BCB97C0A", item: { count: 1, id: "advancednetherite:netherite_diamond_pickaxe" }, type: "item" }]
-			x: 8d
+			x: 6d
 			y: 4.5d
 		}
 		{
@@ -185,7 +160,7 @@
 			rewards: [{ id: "065AD4DA2D19483B", type: "xp", xp: 20 }]
 			tasks: [{ id: "49B8BF2B21C98785", item: { count: 1, id: "aperture_innovations:long_fall_boots" }, type: "item" }]
 			x: 4d
-			y: 7.5d
+			y: 6d
 		}
 		{
 			dependencies: ["029100AF745CC64D"]
@@ -194,23 +169,23 @@
 			optional: true
 			tasks: [{ id: "654F5F080F037A06", type: "checkmark" }]
 			x: 4d
-			y: 9d
+			y: 7.5d
 		}
 		{
 			dependencies: ["08B06B2679D02B1D"]
-			id: "54EE99A80E600475"
-			rewards: [{ id: "79EDAE71BF3E056E", type: "xp", xp: 20 }]
-			tasks: [{ id: "49B870E9DF4218B0", item: { count: 1, id: "smokingpipe:pipemaker_table" }, type: "item" }]
+			id: "092A7681E594A743"
+			rewards: [{ id: "25495CDB0115F22A", type: "xp", xp: 20 }]
+			tasks: [{ id: "5B2C84091A9E6BB4", item: { count: 1, id: "tobacconistmod:wooden_smoking_pipe" }, type: "item" }]
 			x: 4d
-			y: 10.5d
+			y: 9d
 		}
 		{
 			dependencies: ["08B06B2679D02B1D"]
 			id: "05D8F27C20DA114B"
 			rewards: [{ id: "7D66255F32E968E2", type: "xp", xp: 20 }]
-			tasks: [{ id: "7CC1B9C935127335", item: { count: 4, id: "ciggycraft:tobacco_seeds" }, type: "item" }]
+			tasks: [{ id: "7CC1B9C935127335", item: { count: 4, id: "tobacconistmod:virginia_tobacco_seeds" }, type: "item" }]
 			x: 4d
-			y: 13.5d
+			y: 12d
 		}
 		{
 			dependencies: ["05D8F27C20DA114B"]
@@ -218,7 +193,7 @@
 			rewards: [{ id: "4EB70C71EDE2DF05", type: "xp", xp: 20 }]
 			tasks: [{ id: "1A3A2AF1BDDB6735", item: { count: 1, id: "tobacconistmod:tobacco_guide" }, type: "item" }]
 			x: 6d
-			y: 14.25d
+			y: 12.75d
 		}
 		{
 			dependencies: ["727825825196664A"]
@@ -227,7 +202,7 @@
 			optional: true
 			tasks: [{ id: "01928ED9E90F7E75", item: { count: 1, id: "tobacconistmod:gold_smoking_pipe" }, type: "item" }]
 			x: 8d
-			y: 13.5d
+			y: 12d
 		}
 		{
 			dependencies: ["727825825196664A"]
@@ -236,23 +211,14 @@
 			optional: true
 			tasks: [{ id: "37E5233876AB69C1", item: { count: 1, id: "tobacconistmod:cigar" }, type: "item" }]
 			x: 8d
-			y: 15d
+			y: 13.5d
 		}
 		{
 			dependencies: ["05D8F27C20DA114B"]
 			id: "4B4E0CC94EB4459F"
 			rewards: [{ id: "66E8950C53002995", type: "xp", xp: 20 }]
 			optional: true
-			tasks: [{ id: "3314145AADEF1CF3", item: { count: 1, id: "ciggycraft:pack_of_cigarettes" }, type: "item" }]
-			x: 6d
-			y: 12d
-		}
-		{
-			dependencies: ["54EE99A80E600475"]
-			id: "5762EF69F38ED0B3"
-			rewards: [{ id: "388F5767A7DCF2F4", type: "xp", xp: 20 }]
-			optional: true
-			tasks: [{ id: "3901AA8051BAAF38", item: { count: 1, id: "smokingpipe:smoking_pipe" }, type: "item" }]
+			tasks: [{ id: "3314145AADEF1CF3", item: { count: 1, id: "tobacconistmod:cigarette" }, type: "item" }]
 			x: 6d
 			y: 10.5d
 		}
