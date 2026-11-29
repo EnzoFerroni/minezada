@@ -130,7 +130,7 @@ $capitulos = @(
             '&aMochila e baús&r para não perder tempo com inventário cheio, &aConstruir&r para a primeira casa, &aCozinha e fazenda&r para comer bem e &aAnimais&r para conhecer os bichos novos.'
         ); item = 'minecraft:wooden_pickaxe' }
         @{ t = '> Mochila e baús'; link = 'Mochila e baús > Mochila'; depois = 'Era da madeira' }
-        @{ t = '> Construir'; link = 'Construir > Construir sem sofrer'; depois = 'Era da madeira' }
+        @{ t = '> Construir'; link = 'Construir > Varinha de construção'; depois = 'Era da madeira' }
         @{ t = '> Cozinha e fazenda'; link = 'Cozinha e fazenda > Variedade dá vida'; depois = 'Era da madeira' }
         @{ t = '> Animais'; link = 'Animais > Dicionário animal'; depois = 'Era da madeira' }
         @{ t = 'Era da pedra'; depois = 'Era da madeira'; sub = 'Minerar e sair por aí'; d = @(
@@ -174,12 +174,12 @@ $capitulos = @(
         @{ t = 'Outros mundos'; depois = 'Nether'; sub = 'Céu, floresta, subsolo e estrelas'; d = @(
             'O pack tem várias dimensões novas. Cada uma tem bichos, chefes e itens só dela.'
             ''
-            'O &aAether&r fica no céu, a &aTwilight Forest&r é uma floresta mágica cheia de chefes, o &aUndergarden&r fica embaixo do mundo e a &aEternal Starlight&r é um mundo de estrelas.'
+            'O &aAether&r fica no céu, a &aTwilight Forest&r é uma floresta mágica cheia de chefes, o &aUndergarden&r fica embaixo do mundo e o &aOtherside&r fica escondido nas cidades antigas.'
         ); dim = 'aether:the_aether' }
         @{ t = '> Aether'; link = 'Aether > Chegar no Aether'; depois = 'Outros mundos' }
         @{ t = '> Twilight Forest'; link = 'Twilight Forest > Entrar no crepúsculo'; depois = 'Outros mundos' }
         @{ t = '> Undergarden'; link = 'Undergarden > Catalisador'; depois = 'Outros mundos' }
-        @{ t = '> Eternal Starlight'; link = 'Eternal Starlight > Desafio do Guardião'; depois = 'Outros mundos' }
+        @{ t = '> Otherside'; link = 'Dimensões > Otherside'; depois = 'Outros mundos' }
         @{ t = 'Era da automação'; depois = 'Nether'; sub = 'A base trabalha sozinha'; d = @(
             'Mecanismo de precisão na mão, dá para automatizar quase tudo: &atrens&r que levam carga, &alogística&r que separa os itens e o &aMekanism avançado&r.'
         ); item = 'create:precision_mechanism'; q = 4 }
@@ -972,17 +972,7 @@ $capitulos = @(
         ); item = 'mysticalagriculture:awakened_supremium_essence' }
     ) }
     @{ t = 'Construir'; g = 'Começo'; icone = 'mcwroofs:oak_roof'; sub = 'Casas bonitas com móveis de verdade'; m = @(
-        @{ t = 'Construir sem sofrer'; mod = @('effortless-building'); marco = $true; sub = 'Effortless Building'; d = @(
-            'Segure &eAlt&r para abrir o menu de construção. Escolha uma forma: &elinha, parede, chão, cubo, círculo&r.'
-            ''
-            'Com um bloco na mão, clique onde começa, mire onde termina e clique de novo: a forma inteira aparece de uma vez. Funciona no sobrevivência, gastando os blocos do inventário.'
-            ''
-            'No mesmo menu tem &eespelho&r (constrói os dois lados iguais) e &erepetição&r. Para desligar, segure Alt e escolha desligar.'
-        ) }
-        @{ t = 'Bloco aleatório'; depois = 'Construir sem sofrer'; opcional = $true; sub = 'Effortless Building'; d = @(
-            'A &esacola de blocos aleatórios&r coloca um bloco sorteado dos que estão dentro dela. Ótima para chão e parede com textura misturada (pedra, cascalho, andesito).'
-        ); item = 'effortlessbuilding:randomizer_tool' }
-        @{ t = 'Varinha de construção'; depois = 'Construir sem sofrer'; sub = 'Construction Sticks'; d = @(
+        @{ t = 'Varinha de construção'; marco = $true; sub = 'Construction Sticks'; d = @(
             'A &evarinha&r repete o bloco em toda a face que você está olhando, usando os blocos do seu inventário. Parede, chão e muro em segundos.'
             ''
             'Mire em um bloco e clique com o botão direito segurando a varinha. Ela mostra antes, em contorno, onde os blocos vão.'
@@ -998,24 +988,24 @@ $capitulos = @(
         @{ t = 'Melhorias da varinha'; depois = 'Varinha de ferro'; opcional = $true; sub = 'Mesa de ferraria'; d = @(
             'Moldes de melhoria vão na &emesa de ferraria&r com a varinha: &aanjo&r (coloca no ar), &atroca&r (troca blocos pelo da outra mão), &adestruição&r e &ainquebrável&r.'
         ); item = 'constructionstick:template_angel' }
-        @{ t = 'Telhado de verdade'; depois = 'Construir sem sofrer'; sub = 'Macaw''s Roofs'; d = @(
+        @{ t = 'Telhado de verdade'; depois = 'Varinha de construção'; sub = 'Macaw''s Roofs'; d = @(
             'Chega de telhado de escada: o &eMacaw''s Roofs&r tem telhados com inclinação, cumeeira e beiral em todas as madeiras e pedras.'
             ''
             'Procure &e@mcwroofs&r no JEI para ver todos.'
         ); item = 'mcwroofs:oak_roof'; q = 8 }
-        @{ t = 'Janela'; depois = 'Construir sem sofrer'; sub = 'Macaw''s Windows'; d = @(
+        @{ t = 'Janela'; depois = 'Varinha de construção'; sub = 'Macaw''s Windows'; d = @(
             'Janelas de verdade, persianas, venezianas e &ecortinas&r (coloque o varão e clique com lã).'
         ); item = 'mcwwindows:oak_window'; q = 4 }
-        @{ t = 'Porta diferente'; depois = 'Construir sem sofrer'; sub = 'Macaw''s Doors'; d = @(
+        @{ t = 'Porta diferente'; depois = 'Varinha de construção'; sub = 'Macaw''s Doors'; d = @(
             'Portas de celeiro, de vidro, japonesa, de faroeste, de garagem e muitas outras.'
         ); item = 'mcwdoors:oak_barn_door' }
-        @{ t = 'Cerca bonita'; depois = 'Construir sem sofrer'; opcional = $true; sub = 'Macaw''s Fences and Walls'; d = @(
+        @{ t = 'Cerca bonita'; depois = 'Varinha de construção'; opcional = $true; sub = 'Macaw''s Fences and Walls'; d = @(
             'Cercas de estaca, de fazenda, de arame e portões curvos, todos no estilo do Minecraft.'
         ); item = 'mcwfences:oak_picket_fence'; q = 8 }
-        @{ t = 'Ponte'; depois = 'Construir sem sofrer'; opcional = $true; sub = 'Macaw''s Bridges'; d = @(
+        @{ t = 'Ponte'; depois = 'Varinha de construção'; opcional = $true; sub = 'Macaw''s Bridges'; d = @(
             'Pontes de corda, de tronco, de ferro e de vidro. Elas se ajustam sozinhas quando você coloca uma do lado da outra.'
         ); item = 'mcwbridges:rope_oak_bridge'; q = 8 }
-        @{ t = 'Primeiros móveis'; depois = 'Construir sem sofrer'; sub = 'Macaw''s Furniture'; d = @(
+        @{ t = 'Primeiros móveis'; depois = 'Varinha de construção'; sub = 'Macaw''s Furniture'; d = @(
             'Mesas, cadeiras, gavetas, guarda-roupas e armários de cozinha em todas as madeiras.'
             ''
             'Muitos guardam itens: gavetas e guarda-roupas funcionam como baús. Clique com o botão direito numa cadeira para sentar.'
@@ -1036,7 +1026,7 @@ $capitulos = @(
         @{ t = 'Correio'; depois = 'Móveis que funcionam'; opcional = $true; sub = 'Furniture Refurbished'; d = @(
             'Coloque uma &ecaixa de correio&r na frente de casa e dê um nome a ela. Os amigos podem mandar itens para ela de longe. Veja como com &eU&r em cima da caixa.'
         ); item = 'refurbished_furniture:oak_mail_box' }
-        @{ t = 'Pote'; depois = 'Construir sem sofrer'; sub = 'Supplementaries'; d = @(
+        @{ t = 'Pote'; depois = 'Varinha de construção'; sub = 'Supplementaries'; d = @(
             'O &epote&r guarda líquidos, biscoitos e até &abichinhos&r: vagalumes, peixes e lesmas. Clique no bicho com o pote vazio.'
         ); item = 'supplementaries:jar' }
         @{ t = 'Placa de direção'; depois = 'Pote'; sub = 'Supplementaries'; d = @(
@@ -1054,7 +1044,7 @@ $capitulos = @(
         @{ t = 'Globo e enfeites'; depois = 'Pote'; opcional = $true; sub = 'Supplementaries'; d = @(
             'Globo que gira, relógio de parede, fole, torneira, vaso de flor, cofre: o Supplementaries tem dezenas de blocos. Veja com &e@supplementaries&r no JEI.'
         ); item = 'supplementaries:globe' }
-        @{ t = 'Decoração'; depois = 'Construir sem sofrer'; sub = 'Beautify'; d = @(
+        @{ t = 'Decoração'; depois = 'Varinha de construção'; sub = 'Beautify'; d = @(
             'Persianas, porta-retratos, treliça para plantas, lâmpadas e vasos pendurados.'
         ); item = 'beautify:oak_picture_frame' }
         @{ t = 'Vaso pendurado'; depois = 'Decoração'; opcional = $true; sub = 'Beautify'; d = @(
@@ -1063,7 +1053,7 @@ $capitulos = @(
         @{ t = 'Móveis do Create'; depois = 'Primeiros móveis'; opcional = $true; sub = 'Create: Interiors'; d = @(
             'Bancos e cadeiras no estilo do Create. Dá para sentar, inclusive em trens e máquinas que andam.'
         ); item = 'interiors:kelp_chair' }
-        @{ t = 'Tapete embaixo de tudo'; mod = @('underlay'); depois = 'Construir sem sofrer'; opcional = $true; sub = 'Underlay'; d = @(
+        @{ t = 'Tapete embaixo de tudo'; mod = @('underlay'); depois = 'Varinha de construção'; opcional = $true; sub = 'Underlay'; d = @(
             'Com o &eUnderlay&r você põe &etapete&r, laje, alçapão, botão ou trilho &eembaixo&r de baús, camas, placas e tochas.'
             'Clique com o bloco na face de baixo. Clique de novo com outro para trocar; clique esquerdo tira.'
             ''
@@ -1181,9 +1171,6 @@ $capitulos = @(
         ); p = 'patchouli:guide_book'; livro = 'buildinggadgets2:buildinggadgets2book' }
         @{ t = 'Copiar e colar'; depois = 'Gadget de construção'; d = @('O gadget de &ecopiar e colar&r copia uma construção e cola em outro lugar.'); item = 'buildinggadgets2:gadget_copy_paste' }
         @{ t = 'Gadget de destruição'; depois = 'Gadget de construção'; opcional = $true; d = @('Apaga uma área de blocos de uma vez.'); item = 'buildinggadgets2:gadget_destruction' }
-        @{ t = 'Construir em série'; depois = 'Casa com cara de casa'; mod = @('effortless-building'); opcional = $true; sub = 'Effortless Building'; d = @(
-            'O &eEffortless Building&r tem modos de construir paredes, chão e linhas inteiras. Veja a tecla em Controles (busque &eEffortless&r).'
-        ) }
     ) }
     @{ t = 'Animais'; g = 'Começo'; icone = 'alexsmobs:banana'; sub = 'Bichos novos, pets e dragões'; m = @(
         @{ t = 'Dicionário animal'; marco = $true; sub = 'Alex''s Mobs'; d = @(
@@ -1482,39 +1469,28 @@ $capitulos = @(
             ''
             'Escuro, perigoso e com metais novos. Capítulo &eUndergarden&r.'
         ); dim = 'undergarden:undergarden' }
-        @{ t = 'Eternal Starlight'; depois = 'Além do mundo normal'; sub = 'O mundo das estrelas'; d = @(
-            'Procure as &eruínas de portal&r pelo mundo e vença o desafio do &eGuardião&r para ganhar o orbe que abre o portal.'
+        @{ t = 'Otherside'; depois = 'Além do mundo normal'; sub = 'Deeper Darker'; d = @(
+            'Embaixo das &ecidades antigas&r tem um portal de &edeepslate reforçado&r. Ele abre com o &ecoração das profundezas&r, que o &eWarden&r deixa cair.'
             ''
-            'Capítulo &eEternal Starlight&r.'
-        ); dim = 'eternal_starlight:starlight' }
+            'Do outro lado fica o &eOtherside&r: escuro, silencioso e cheio de criaturas do sculk. Ande agachado.'
+        ); dim = 'deeperdarker:otherside' }
         @{ t = 'Espaço'; depois = 'Além do mundo normal'; sub = 'Lua, planetas e foguetes'; d = @(
             'Com o &eAd Astra&r você monta foguetes e voa para a Lua e outros planetas.'
             ''
             'É o mundo mais demorado: precisa de energia, aço e combustível. Capítulo &eEspaço&r.'
         ); dim = 'ad_astra:moon' }
-        @{ t = 'Masmorras infinitas'; depois = 'Além do mundo normal'; sub = 'Dimensional Dungeons'; opcional = $true; d = @(
-            'Uma dimensão só de &emasmorras&r que se renovam, abertas com uma &echave de portal&r.'
-            ''
-            'Como montar o portal e preparar a chave: veja o &eguia&r do mod e as receitas no JEI (&eR&r e &eU&r).'
-        ); item = 'dimdungeons:item_portal_key' }
-        @{ t = 'Livro das masmorras'; depois = 'Masmorras infinitas'; opcional = $true; sub = 'Tutorial do Dimensional Dungeons'; d = @(
-            'O guia do &eDimensional Dungeons&r explica as chaves, os níveis das masmorras e o que tem dentro.'
-            ''
-            'Pegue o seu como prêmio desta missão.'
-        ); p = 'patchouli:guide_book'; livro = 'dimdungeons:guide_book' }
-        @{ t = 'Entrar nas masmorras'; depois = 'Masmorras infinitas'; opcional = $true; d = @(
-            'Cada chave leva a uma masmorra diferente, com baús e inimigos. Saia antes de a chave acabar.'
-        ); dim = 'dimdungeons:dungeon_dimension' }
         @{ t = 'End'; depois = 'Nether'; marco = $true; sub = 'O fim do jogo normal'; d = @(
             'Faça &eolhos de ender&r (pérola de ender e pó de blaze do Nether) e jogue para cima: eles voam até a &efortaleza&r com o portal do End.'
             ''
             'Lá mora o &edragão&r. Leve muitos blocos, arco e poções.'
         ); dim = 'minecraft:the_end' }
-        @{ t = 'Pedra do portal'; depois = 'Masmorras infinitas'; opcional = $true; d = @('A &epedra-chave do portal&r é o começo do portal das masmorras.'); item = 'dimdungeons:block_portal_keyhole' }
-        @{ t = 'Estação de inscrição'; depois = 'Masmorras infinitas'; opcional = $true; d = @('A &eestação de inscrição&r prepara as chaves. Ela aparece nas masmorras.'); item = 'dimdungeons:block_key_charger' }
-        @{ t = 'Pérola de volta'; depois = 'Entrar nas masmorras'; opcional = $true; d = @('A &epérola de volta&r tira você da masmorra.'); item = 'dimdungeons:item_homeward_pearl' }
     ) }
     @{ t = 'Aether'; g = 'Dimensões'; icone = 'aether:ambrosium_shard'; sub = 'Ilhas no céu, três masmorras e um chefe final'; m = @(
+        @{ t = 'Vila do Aether'; mod = 'aether-villages'; depois = 'Chegar no Aether'; opcional = $true; sub = 'Aether Villages'; d = @(
+            'Pelas ilhas do Aether tem &evilas&r e &etemplos&r grandes, com moradores e baús.'
+            ''
+            '&7Clique em Concluir quando achar uma.'
+        ) }
         @{ t = 'Chegar no Aether'; marco = $true; d = @(
             'Faça uma moldura de &eglowstone&r no formato do portal do Nether e despeje um &ebalde de água&r dentro.'
             ''
@@ -1736,62 +1712,6 @@ $capitulos = @(
             'Ache um acampamento dos &eDenizens&r, o povo das profundezas.'
         ); conquista = 'undergarden:undergarden/enter_denizen_camp' }
     ) }
-    @{ t = 'Eternal Starlight'; g = 'Dimensões'; icone = 'eternal_starlight:orb_of_prophecy'; sub = 'Um mundo de estrelas, cristais e golens'; m = @(
-        @{ t = 'Desafio do Guardião'; marco = $true; d = @(
-            'Procure as &eruínas de portal&r pelo mundo normal. Lá está o &eGuardião&r: vença o desafio dele.'
-        ); conquista = 'eternal_starlight:challenge_gatekeeper' }
-        @{ t = 'Livro das estrelas'; depois = 'Desafio do Guardião'; opcional = $true; sub = 'Tutorial do mod'; d = @(
-            'O livro do &eEternal Starlight&r conta a história da dimensão e explica os bichos, chefes e itens dela.'
-            ''
-            'Pegue o seu como prêmio desta missão.'
-        ); p = 'eternal_starlight:book' }
-        @{ t = 'Orbe da profecia'; depois = 'Desafio do Guardião'; d = @(
-            'O &eorbe da profecia&r é a chave do portal do Eternal Starlight. Veja como usar com &eU&r no JEI.'
-        ); item = 'eternal_starlight:orb_of_prophecy' }
-        @{ t = 'Céu de mil estrelas'; depois = 'Orbe da profecia'; marco = $true; d = @(
-            'Entre no &eEternal Starlight&r: noite eterna, plantas que brilham e bichos estranhos.'
-        ); dim = 'eternal_starlight:starlight' }
-        @{ t = 'Diamante estrelado'; depois = 'Céu de mil estrelas'; d = @(
-            'O &ediamante estrelado&r é um dos minérios desta dimensão.'
-        ); item = 'eternal_starlight:starlit_diamond' }
-        @{ t = 'Prata profunda'; depois = 'Céu de mil estrelas'; d = @(
-            'O &elingote de prata profunda&r (deepsilver) vem do minério do fundo da dimensão.'
-        ); item = 'eternal_starlight:deepsilver_ingot' }
-        @{ t = 'Chuva de meteoros'; depois = 'Céu de mil estrelas'; d = @(
-            'Às vezes caem &emeteoros&r do céu. Assista a uma chuva de meteoros.'
-        ); conquista = 'eternal_starlight:witness_meteor_shower' }
-        @{ t = 'Presente do céu'; depois = 'Chuva de meteoros'; d = @(
-            'O &elingote de aethersent&r vem dos meteoros.'
-        ); item = 'eternal_starlight:aethersent_ingot' }
-        @{ t = 'Deserto de cristal'; depois = 'Céu de mil estrelas'; opcional = $true; d = @(
-            'Visite o bioma &edeserto cristalizado&r.'
-        ); conquista = 'eternal_starlight:enter_crystallized_desert' }
-        @{ t = 'Abismo'; depois = 'Céu de mil estrelas'; opcional = $true; d = @(
-            'Mergulhe no bioma &eabismo&r, o fundo do mar desta dimensão.'
-        ); conquista = 'eternal_starlight:enter_abyss' }
-        @{ t = 'Olho que procura'; depois = 'Céu de mil estrelas'; d = @(
-            'O &eolho que procura&r mostra o caminho para a &eforja dos golens&r.'
-        ); item = 'eternal_starlight:seeking_eye' }
-        @{ t = 'Forja dos golens'; depois = 'Olho que procura'; d = @(
-            'Entre na &eforja dos golens&r, a estrutura do primeiro chefe.'
-        ); conquista = 'eternal_starlight:enter_golem_forge' }
-        @{ t = 'Golem Estelar'; depois = 'Forja dos golens'; marco = $true; sub = 'Chefe'; d = @(
-            'O &eGolem Estelar&r se protege com &eblocos de energia&r. Desligue os blocos para ele ficar vulnerável.'
-            ''
-            'Ele deixa o &elingote de aço de golem&r.'
-        ); conquista = 'eternal_starlight:kill_golem' }
-        @{ t = 'Monstruosidade Lunar'; depois = 'Golem Estelar'; marco = $true; sub = 'Chefe'; d = @(
-            'A &eMonstruosidade Lunar&r só leva dano quando está &epegando fogo&r.'
-            ''
-            'Ela libera a &aarmadura de unrealium&r e a lança crescente.'
-        ); conquista = 'eternal_starlight:kill_lunar_monstrosity' }
-        @{ t = 'Armadura de unrealium'; depois = 'Monstruosidade Lunar'; opcional = $true; d = @(
-            'Monte a armadura completa de &eunrealium&r.'
-        ); conquista = 'eternal_starlight:full_unrealium_armor' }
-        @{ t = 'Explorador estelar'; depois = 'Céu de mil estrelas'; opcional = $true; d = @(
-            'Visite &etodos os biomas&r do Eternal Starlight.'
-        ); conquista = 'eternal_starlight:all_starlight_biomes' }
-    ) }
     @{ t = 'Espaço'; g = 'Dimensões'; icone = 'ad_astra:tier_1_rocket'; sub = 'Foguetes, oxigênio e outros planetas'; m = @(
         @{ t = 'Gerador a carvão'; marco = $true; sub = 'Energia'; d = @(
             'As máquinas do &eAd Astra&r gastam energia. O começo mais simples é o &egerador a carvão&r.'
@@ -1873,7 +1793,7 @@ $capitulos = @(
             'O foguete nível 4 chega em &eGlacio&r, o planeta gelado de outro sistema solar.'
         ); dim = 'ad_astra:glacio' }
     ) }
-    @{ t = 'Utilidades'; g = 'Começo'; icone = 'justhammers:iron_hammer'; sub = 'Ferramentas e truques que facilitam a vida'; m = @(
+    @{ t = 'Utilidades'; g = 'Começo'; icone = 'ironfurnaces:iron_furnace'; sub = 'Ferramentas e truques que facilitam a vida'; m = @(
         @{ t = 'Minerar em bloco'; mod = @('cf:386134'); marco = $true; sub = 'FTB Ultimine'; d = @(
             'Segure a &etecla ao lado do 1&r e quebre um bloco: todos os blocos iguais grudados vêm junto (até 64). Funciona com minério, tronco e o que mais quiser.'
             ''
@@ -1881,11 +1801,6 @@ $capitulos = @(
             ''
             '&7Clique em Concluir quando tiver testado.'
         ) }
-        @{ t = 'Martelo'; depois = 'Minerar em bloco'; sub = 'Just Hammers'; d = @(
-            'O &emartelo&r quebra uma área de &e3x3&r de uma vez. Ótimo para túneis e minas.'
-            ''
-            'Tem martelos de pedra a netherite.'
-        ); item = 'justhammers:iron_hammer' }
         @{ t = 'Fornalha rápida'; depois = 'Minerar em bloco'; sub = 'Iron Furnaces'; d = @(
             'Fornalhas de &eferro, ouro, diamante&r e mais: cozinham e derretem &amuito mais rápido&r que a comum.'
             ''
@@ -1920,7 +1835,7 @@ $capitulos = @(
         @{ t = 'Trocar ofertas do aldeão'; mod = @('trade-cycling'); depois = 'Minerar em bloco'; opcional = $true; sub = 'Trade Cycling'; d = @(
             'Aldeão com ofertas ruins? Na tela de troca tem um &ebotão&r que sorteia ofertas novas, enquanto ele ainda não negociou com ninguém.'
         ) }
-        @{ t = 'Netherite melhor'; depois = 'Martelo'; sub = 'Advanced Netherite'; d = @(
+        @{ t = 'Netherite melhor'; depois = 'Minerar em bloco'; sub = 'Advanced Netherite'; d = @(
             'Depois da netherite ainda tem mais: lingotes de netherite com ferro, ouro, esmeralda e diamante. Cada um dá ferramentas e armaduras com bônus próprios.'
             ''
             'Veja as receitas com &eU&r em cima do lingote de netherite.'
@@ -1933,15 +1848,9 @@ $capitulos = @(
         @{ t = 'Portal gun'; depois = 'Minerar em bloco'; opcional = $true; sub = 'Aperture Innovations'; d = @(
             'A &eportal gun&r do jogo Portal: atire um portal &bazul&r e um &6laranja&r e atravesse de um para o outro.'
         ); item = 'aperture_innovations:portal_gun' }
-        @{ t = 'Fumar'; mod = @('cf:1410391', 'cf:896915', 'ciggycraft'); depois = 'Minerar em bloco'; opcional = $true; sub = 'Smoking Pipe e Tobacconist'; d = @(
-            'Plante tabaco, seque e fume no cachimbo. É só diversão: dá um pouco de experiência.'
+        @{ t = 'Fumar'; mod = @('cf:896915'); depois = 'Minerar em bloco'; opcional = $true; sub = 'Tobacconist'; d = @(
+            'Plante tabaco, seque e fume no cachimbo. É só diversão: cada tipo de folha dá um efeito.'
         ) }
-        @{ t = 'Martelo de impacto'; depois = 'Martelo'; d = @(
-            'O &emartelo de impacto&r quebra uma área maior. O &emartelo reforçado&r dura muito mais.'
-        ); item = 'justhammers:iron_impact_hammer' }
-        @{ t = 'Martelo reforçado'; depois = 'Martelo de impacto'; opcional = $true; d = @(
-            'Feito com o &enúcleo reforçado&r. Ótimo para cavar túneis grandes.'
-        ); item = 'justhammers:iron_reinforced_hammer' }
         @{ t = 'Lingote de netherita com ferro'; depois = 'Netherite melhor'; d = @(
             'O Advanced Netherite junta netherita com &eferro&r, &eouro&r, &eesmeralda&r ou &ediamante&r. Cada um dá um bônus diferente.'
         ); item = 'advancednetherite:netherite_iron_ingot' }
@@ -1961,12 +1870,12 @@ $capitulos = @(
             ''
             '&7Clique em Concluir.'
         ) }
-        @{ t = 'Mesa do cachimbo'; depois = 'Fumar'; d = @(
-            'A &emesa de cachimbos&r faz cachimbos do Smoking Pipe. A &efolha da sabedoria&r dá experiência ao fumar.'
-        ); item = 'smokingpipe:pipemaker_table' }
+        @{ t = 'Cachimbo de madeira'; depois = 'Fumar'; d = @(
+            'O &ecachimbo de madeira&r é o primeiro. Veja a receita com &eR&r no JEI.'
+        ); item = 'tobacconistmod:wooden_smoking_pipe' }
         @{ t = 'Plantar tabaco'; depois = 'Fumar'; d = @(
             'Plante &esementes de tabaco&r e seque as folhas (veja como no JEI). Cada tipo de folha tem um efeito.'
-        ); item = 'ciggycraft:tobacco_seeds'; q = 4 }
+        ); item = 'tobacconistmod:virginia_tobacco_seeds'; q = 4 }
         @{ t = 'Guia do tabaco'; depois = 'Plantar tabaco'; d = @(
             'O &eguia do Tobacconist&r explica os tipos de tabaco, cachimbos, charutos e narguilé.'
         ); item = 'tobacconistmod:tobacco_guide' }
@@ -1974,14 +1883,11 @@ $capitulos = @(
             'Cachimbos melhores duram mais. Há de cobre, ferro, ouro, joias e até netherita.'
         ); item = 'tobacconistmod:gold_smoking_pipe' }
         @{ t = 'Charuto'; depois = 'Guia do tabaco'; opcional = $true; d = @(
-            'O Tobacconist também faz &echaruto&r e &ecigarro&r com papel de enrolar. Veja as receitas no JEI.'
+            'O &echaruto&r usa várias folhas secas. Veja a receita no JEI.'
         ); item = 'tobacconistmod:cigar' }
         @{ t = 'Cigarro'; depois = 'Plantar tabaco'; opcional = $true; d = @(
-            'O CiggyCraft faz &ecigarro&r e &emaço&r com as folhas secas.'
-        ); item = 'ciggycraft:pack_of_cigarettes' }
-        @{ t = 'Cachimbo simples'; depois = 'Mesa do cachimbo'; opcional = $true; d = @(
-            'O &ecachimbo&r do Smoking Pipe, feito na mesa de cachimbos.'
-        ); item = 'smokingpipe:smoking_pipe' }
+            'O &ecigarro&r é feito com folha seca e papel de enrolar. Veja a receita no JEI.'
+        ); item = 'tobacconistmod:cigarette' }
     ) }
     @{ t = 'Create: energia'; g = 'Tecnologia'; icone = 'createaddition:electric_motor'; sub = 'Create Crafts and Additions: eletricidade'; m = @(
         @{ t = 'Giro vira energia'; marco = $true; sub = 'Alternador'; d = @(
@@ -2025,15 +1931,6 @@ $capitulos = @(
             'Junte os &eóculos de engenheiro&r com um capacete e use os dois de uma vez.'
             'Os &etanques de ar&r de ferro, ouro e diamante protegem como peitoral.'
         ); item = 'creategoggles:goggle_iron_helmet' }
-        @{ t = 'Exoesqueleto'; sub = 'Create Stuff Additions'; depois = 'Jetpack'; d = @(
-            'O Create Stuff Additions traz &ejetpacks&r de outros materiais, &eexoesqueleto&r (pula e corre mais), broca e ferramentas.'
-        ); item = 'create_sa:andesite_exoskeleton_chestplate' }
-        @{ t = 'Broca portátil'; depois = 'Exoesqueleto'; opcional = $true; d = @(
-            'A &ebroca portátil&r quebra blocos rápido usando ar ou combustível.'
-        ); item = 'create_sa:portable_drill' }
-        @{ t = 'Gancho'; depois = 'Exoesqueleto'; opcional = $true; d = @(
-            'O &egancho&r puxa você até onde ele prende. Ótimo para escalar.'
-        ); item = 'create_sa:grapplin_whisk' }
         @{ t = 'Encantar com máquinas'; marco = $true; sub = 'Create Enchantment Industry'; solta = $true; d = @(
             'O &eencantador de blaze&r encanta itens sozinho, usando &eXP líquido&r.'
             'Veja no JEI e no Ponder (&eW&r) como juntar XP líquido e montar a linha.'
@@ -2122,12 +2019,6 @@ $capitulos = @(
         @{ t = 'Forja de blaze'; depois = 'Encantar com máquinas'; opcional = $true; d = @(
             'A &eforja de blaze&r junta encantos e faz receitas especiais com XP líquido. Veja no JEI.'
         ); item = 'create_enchantment_industry:blaze_forger' }
-        @{ t = 'Lança-chamas'; depois = 'Exoesqueleto'; opcional = $true; d = @(
-            'O &elança-chamas&r queima o que estiver na frente usando combustível.'
-        ); item = 'create_sa:flamethrower' }
-        @{ t = 'Drone'; depois = 'Exoesqueleto'; opcional = $true; d = @(
-            'O &edrone de latão&r voa e carrega itens, guiado pelo controle.'
-        ); item = 'create_sa:brass_drone_item' }
         @{ t = 'Relógio de estação'; depois = 'Navegador'; opcional = $true; d = @(
             'O &erelógio de estação&r e os &epainéis avançados&r mostram horários e destinos dos trens.'
         ); item = 'createrailwaysnavigator:train_station_clock' }
@@ -2327,12 +2218,6 @@ $capitulos = @(
         @{ t = 'Cemitério'; depois = 'Mansão velha'; opcional = $true; d = @(
             'Um &ecemitério&r abandonado do Structory.'
         ); estrutura = 'structory:graveyard' }
-        @{ t = 'Ruínas antigas'; depois = 'Viajante'; d = @(
-            'O &ePhilips Ruins&r espalha ruínas com tesouros. Ache a &ecripta antiga&r.'
-        ); estrutura = 'philipsruins:ancient_crypt' }
-        @{ t = 'Cidade das almas perdidas'; depois = 'Ruínas antigas'; opcional = $true; d = @(
-            'A &eLost Soul City&r é uma das maiores ruínas do Philips Ruins.'
-        ); estrutura = 'philipsruins:lost_soul_city' }
         @{ t = 'Acampamento'; depois = 'Viajante'; d = @(
             'O &eExplorify&r tem acampamentos, mausoléus e torres de vigia. Ache um &eacampamento&r.'
         ); estrutura = 'explorify:campsite' }
@@ -2413,7 +2298,7 @@ $capitulos = @(
         @{ t = 'Armado até os dentes'; marco = $true; d = @(
             'Chefes batem forte. Antes de ir: &earmadura de diamante&r ou melhor, comida boa, poções e um &etotem&r se tiver.'
             ''
-            'Os chefes do Aether, da Twilight, do Undergarden e do Eternal Starlight estão nos capítulos de &eDimensões&r.'
+            'Os chefes do Aether, da Twilight e do Undergarden estão nos capítulos de &eDimensões&r.'
         ) }
         @{ t = 'Guardião ancião'; depois = 'Armado até os dentes'; d = @(
             'Mora no &emonumento do oceano&r. Ele deixa você com &efadiga de mineração&r: mate os três para tirar.'
