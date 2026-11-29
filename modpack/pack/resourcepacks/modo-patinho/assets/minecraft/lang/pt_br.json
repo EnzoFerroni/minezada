@@ -14,5 +14,10 @@
   "item.alexsmobs.comb_jelly_bucket": "Balde com Bolinha Feliz",
   "alexsmobs.sound.subtitle.comb_jelly_hurt": "Bolinha Feliz quica",
   "advancements.alexsmobs.rainbow_jelly.desc": "Consiga Geleia Arco-Íris de um Bolinha Feliz.",
-  "item.aquamirae.jellyfish_jelly": "Geleia do Mar"
+  "item.aquamirae.jellyfish_jelly": "Geleia do Mar",
+  "item.aquaculture.jellyfish": "Patinho de Borracha",
+  "item.aquaculture.jellyfish_bucket": "Balde com Patinho de Borracha",
+  "entity.aquaculture.jellyfish": "Patinho de Borracha",
+  "aquaculture.subtitles.jellyfish_flop": "Patinho de Borracha pula",
+  "block.displaydelight.acd_jellyfish_jelly": "Bloco de Geleia do Mar"
 }
