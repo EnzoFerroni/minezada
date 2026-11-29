@@ -5,7 +5,7 @@
 	group: "0723197381022D89"
 	icon: { id: "minecraft:filled_map" }
 	id: "39F8AA372D9DED95"
-	order_index: 34
+	order_index: 33
 	quest_links: [ ]
 	quests: [
 		{
@@ -15,7 +15,7 @@
 			size: 1.5d
 			tasks: [{ id: "3C6F872C128B95F2", type: "checkmark" }]
 			x: 0d
-			y: 0d
+			y: 3.75d
 		}
 		{
 			dependencies: ["6D5E864441F67FE3"]
@@ -24,7 +24,6 @@
 			tasks: [{ id: "0CAEA226AC55CB8B", structure: "towns_and_towers:exclusives/village_swedish", type: "structure" }]
 			x: 2d
 			y: 4.5d
-			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["1BE8ABF8FDAFF487"]
@@ -60,8 +59,7 @@
 			rewards: [{ id: "2E13B6C59C0CCE76", type: "xp", xp: 20 }]
 			tasks: [{ id: "6722481BCAA2CA2C", structure: "structory:old_manor", type: "structure" }]
 			x: 2d
-			y: 6.5d
-			hide_dependency_lines: true
+			y: 6d
 		}
 		{
 			dependencies: ["26E7AC659E8C7E0E"]
@@ -70,25 +68,7 @@
 			optional: true
 			tasks: [{ id: "0A65753F279E1FFC", structure: "structory:graveyard", type: "structure" }]
 			x: 4d
-			y: 6.5d
-		}
-		{
-			dependencies: ["6D5E864441F67FE3"]
-			id: "0E2A5E80FF4A8BFB"
-			rewards: [{ id: "1F841EFCFBFCCAEE", type: "xp", xp: 20 }]
-			tasks: [{ id: "57B46C14F0DEAA2C", structure: "philipsruins:ancient_crypt", type: "structure" }]
-			x: 2d
-			y: 8.5d
-			hide_dependency_lines: true
-		}
-		{
-			dependencies: ["0E2A5E80FF4A8BFB"]
-			id: "48BA977FC41A5545"
-			rewards: [{ id: "5B16A1300314ED76", type: "xp", xp: 20 }]
-			optional: true
-			tasks: [{ id: "04D6B5A1411297E9", structure: "philipsruins:lost_soul_city", type: "structure" }]
-			x: 4d
-			y: 8.5d
+			y: 6d
 		}
 		{
 			dependencies: ["6D5E864441F67FE3"]
@@ -96,8 +76,7 @@
 			rewards: [{ id: "2DF7B8D4C5BAAA47", type: "xp", xp: 20 }]
 			tasks: [{ id: "35917D14936DFDD4", structure: "explorify:campsite", type: "structure" }]
 			x: 2d
-			y: 10.5d
-			hide_dependency_lines: true
+			y: 7.5d
 		}
 		{
 			dependencies: ["394247738FB30054"]
@@ -106,7 +85,7 @@
 			optional: true
 			tasks: [{ id: "14FF951C1F66AFB6", structure: "explorify:mausoleum", type: "structure" }]
 			x: 4d
-			y: 10.5d
+			y: 7.5d
 		}
 		{
 			dependencies: ["6D5E864441F67FE3"]

@@ -1,0 +1,8 @@
+name = "Sushi Go Crafting"
+filename = "sushigocrafting-1.21-0.6.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/G9WbcGQ2/versions/XpWxBEJd/sushigocrafting-1.21-0.6.7.jar"
+hash-format = "sha1"
+hash = "a020812b02c09637948b26fed4f02d8ba366074e"

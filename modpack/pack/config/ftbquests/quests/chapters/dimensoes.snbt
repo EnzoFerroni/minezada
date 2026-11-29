@@ -15,7 +15,7 @@
 			size: 1.5d
 			tasks: [{ id: "393D878BD4665930", type: "checkmark" }]
 			x: 0d
-			y: 3d
+			y: 1.5d
 		}
 		{
 			dependencies: ["36676C6CCD56E1A0"]
@@ -54,9 +54,9 @@
 		}
 		{
 			dependencies: ["36676C6CCD56E1A0"]
-			id: "132C1D9BA47BE4F2"
-			rewards: [{ id: "38EA54B6FECC7C22", type: "xp", xp: 20 }]
-			tasks: [{ dimension: "eternal_starlight:starlight", id: "2D2D4E7151275D15", type: "dimension" }]
+			id: "68A85FD88CE64FBF"
+			rewards: [{ id: "5779A9B4A8DCCCB4", type: "xp", xp: 20 }]
+			tasks: [{ dimension: "deeperdarker:otherside", id: "3AECDD69DF154D58", type: "dimension" }]
 			x: 6.5d
 			y: 0d
 			hide_dependency_lines: true
@@ -71,34 +71,6 @@
 			hide_dependency_lines: true
 		}
 		{
-			dependencies: ["36676C6CCD56E1A0"]
-			id: "12578001AE3297C2"
-			rewards: [{ id: "6F8F3987083678D9", type: "xp", xp: 20 }]
-			optional: true
-			tasks: [{ id: "55628F32E5D69F42", item: { count: 1, id: "dimdungeons:item_portal_key" }, type: "item" }]
-			x: 2d
-			y: 5.25d
-		}
-		{
-			dependencies: ["12578001AE3297C2"]
-			id: "4A755D71FF24E056"
-			rewards: [{ id: "12EA514883E75B55", type: "xp", xp: 20 }, { id: "3DBB0342DCBB89AA", item: { count: 1, components: { "patchouli:book": "dimdungeons:guide_book" }, id: "patchouli:guide_book" }, type: "item" }]
-			optional: true
-			tasks: [{ id: "3498A68E5CA22950", type: "checkmark" }]
-			x: 4d
-			y: 4.5d
-			hide_dependency_lines: true
-		}
-		{
-			dependencies: ["12578001AE3297C2"]
-			id: "688A1A2205220F36"
-			rewards: [{ id: "33070010DF5BF076", type: "xp", xp: 20 }]
-			optional: true
-			tasks: [{ dimension: "dimdungeons:dungeon_dimension", id: "6D77B5E1478AB6C3", type: "dimension" }]
-			x: 4d
-			y: 6d
-		}
-		{
 			dependencies: ["29026A4FF6CEB946"]
 			id: "78BEFEA816B93AB6"
 			rewards: [{ id: "10DCDE46FAE283B0", type: "xp", xp: 100 }]
@@ -107,35 +79,6 @@
 			tasks: [{ dimension: "minecraft:the_end", id: "0A665287FE2C907B", type: "dimension" }]
 			x: 4d
 			y: 3d
-		}
-		{
-			dependencies: ["12578001AE3297C2"]
-			id: "5506BC13CECFE2F8"
-			rewards: [{ id: "7214D72372895BAF", type: "xp", xp: 20 }]
-			optional: true
-			tasks: [{ id: "04D46B7A39B710A6", item: { count: 1, id: "dimdungeons:block_portal_keyhole" }, type: "item" }]
-			x: 5.5d
-			y: 4.5d
-			hide_dependency_lines: true
-		}
-		{
-			dependencies: ["12578001AE3297C2"]
-			id: "3B1CC24DC15EFB3A"
-			rewards: [{ id: "015BBB305C675BDC", type: "xp", xp: 20 }]
-			optional: true
-			tasks: [{ id: "05B2B0FFBE24B8A3", item: { count: 1, id: "dimdungeons:block_key_charger" }, type: "item" }]
-			x: 7d
-			y: 4.5d
-			hide_dependency_lines: true
-		}
-		{
-			dependencies: ["688A1A2205220F36"]
-			id: "4BDB387A2DE7D1B7"
-			rewards: [{ id: "390D183C22EF9086", type: "xp", xp: 20 }]
-			optional: true
-			tasks: [{ id: "04D42D8AEFC8F595", item: { count: 1, id: "dimdungeons:item_homeward_pearl" }, type: "item" }]
-			x: 6d
-			y: 6d
 		}
 	]
 }
