@@ -16,8 +16,15 @@ $envFile = Join-Path $root 'config.env'
 
 # 1. Repo atualizado: pack e scripts novos chegam sozinhos.
 if (-not $Rodar -and (Test-Path (Join-Path $root '.git')) -and (Get-Command git -ErrorAction SilentlyContinue)) {
+    $antes = git -C $root rev-parse HEAD
     git -C $root pull --ff-only
     if ($LASTEXITCODE) { Write-Warning 'git pull falhou; seguindo com a versao local.' }
+    # O PowerShell ja leu o script antigo: com versao nova, recomeca por ela (uma vez so).
+    if ((git -C $root rev-parse HEAD) -ne $antes -and -not $env:MINEZADA_REEXEC) {
+        $env:MINEZADA_REEXEC = '1'
+        & powershell -NoProfile -ExecutionPolicy Bypass -File $PSCommandPath @PSBoundParameters
+        exit $LASTEXITCODE
+    }
 }
 
 # Link da pasta minezada no Drive: quem nao tem acesso ve o botao "Solicitar acesso".

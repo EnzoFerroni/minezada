@@ -15,7 +15,12 @@ main() {
 
   # 1. Repo atualizado: pack e scripts novos chegam sozinhos.
   if [ -d "$root/.git" ] && command -v git >/dev/null; then
+    antes="$(git -C "$root" rev-parse HEAD)"
     git -C "$root" pull --ff-only || echo "AVISO: git pull falhou; seguindo com a versao local." >&2
+    # O bash ja leu o main antigo: com versao nova, recomeca por ela (uma vez so).
+    if [ "$(git -C "$root" rev-parse HEAD)" != "$antes" ] && [ -z "${MINEZADA_REEXEC:-}" ]; then
+      MINEZADA_REEXEC=1 exec bash "$root/scripts/iniciar.sh" "$@"
+    fi
   fi
 
   # 2. config.env na primeira vez, com o que der para detectar.
