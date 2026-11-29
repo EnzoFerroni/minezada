@@ -1016,6 +1016,11 @@ hash = "d4f0c44274734eeb8099acea0c6e7583e9b8b5821cc8247dc390e98b1c430a54"
 metafile = true
 
 [[files]]
+file = "mods/overflowing-bars.pw.toml"
+hash = "1bf81c30aa4d4a09d4d3549c8b29740b5d5dc3e8aaebb559d117420db9be9e86"
+metafile = true
+
+[[files]]
 file = "mods/owo-lib.pw.toml"
 hash = "0d76c01b16356f56f1b543efe1e3fec448868cea02dfc6d2a0698834e787a36f"
 metafile = true
