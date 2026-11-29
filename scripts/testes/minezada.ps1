@@ -7,7 +7,7 @@ $d = Join-Path ([IO.Path]::GetTempPath()) "minezada-teste-$PID"
 New-Item -ItemType Directory -Force "$d\config\xaero\minimap\profiles\entity_radar_categories", "$d\shaderpacks", "$d\options-profiles\Mac 5 - Shader Bonito", "$d\options-profiles\6 - Shader" | Out-Null
 $utf8 = New-Object Text.UTF8Encoding $false
 function Gravar($rel, $txt) { [IO.File]::WriteAllText((Join-Path $d $rel), $txt, $utf8) }
-Gravar 'options.txt' "key_key.pingwheel.ping_location:key.mouse.5`nresourcePacks:[`"vanilla`"]`n"
+Gravar 'options.txt' "key_key.pingwheel.ping_location:key.mouse.5`nresourcePacks:[`"vanilla`",`"file/minezada-pt-br`",`"file/x.zip`"]`nincompatibleResourcePacks:[`"file/minezada-pt-br`"]`n"
 Gravar 'config\amc.json' "{`n    `"giveBookOnStartup`": true,`n    `"outra`": 1`n}`n"
 Gravar 'config\aether-common.toml' "[gui]`n`t`"Show Patreon message`" = true`n"
 Gravar 'config\xaero\minimap\client.cfg' "update_notifications = true`n"
@@ -38,6 +38,7 @@ try {
     Conferir 'tecla do Ping Wheel trocada' ($o -match 'key_key.pingwheel.ping_location:key.mouse.middle')
     Conferir 'Deep Aether Tooltips ligado' ($o -match 'resourcePacks:\[.*builtin/client/deep_aether_tooltips')
     Conferir 'Deep Aether Tooltips aceito como incompativel' ($o -match 'incompatibleResourcePacks:\[.*builtin/client/deep_aether_tooltips')
+    Conferir 'pt-br so no fim de resourcePacks' (($o -match '(?m)^resourcePacks:\[.*file/x\.zip.*"file/minezada-pt-br"\]\s*$') -and ($o -notmatch '(?m)^incompatibleResourcePacks:.*minezada-pt-br'))
     Conferir 'primeira vez: mapas mantidos' (Test-Path 'xaero\world-map\Multiplayer_minezada.dpdns.org')
     Conferir 'primeira vez: id gravado' ((Get-Content .minezada-mundo-id -Raw).Trim() -eq 'mundo-1')
     Conferir 'radar do perfil vira so jogadores' ((Get-Content config\xaero\minimap\profiles\entity_radar_categories\default.cfg.json -Raw).Trim() -eq 'so-jogadores')

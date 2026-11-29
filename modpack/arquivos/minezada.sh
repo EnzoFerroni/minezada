@@ -59,10 +59,12 @@ FIM
   # Nome do zip do 3D Crops pelo packwiz.json, porque ele muda quando o mod atualiza.
   # shortcut: o packwiz.json e da abertura anterior; quando o nome muda, o pacote volta so na abertura seguinte.
   crops="$(sed -nE 's#.*"resourcepacks/3d-crops\.pw\.toml":\{([^{}]|\{[^}]*\})*"cachedLocation":"resourcepacks/([^"]*)".*#\2#p' packwiz.json 2>/dev/null)" || true
-  # minezada-pt-br sempre no fim (o ultimo da lista vence os outros pacotes de traducao): tira e o laco poe de volta no fim.
-  sed -E '/^resourcePacks:/{s/,"file\/minezada-pt-br"//;s/"file\/minezada-pt-br",?//;}' options.txt > options.txt.novo && mv options.txt.novo options.txt
+  # minezada-pt-br sai das duas listas e o laco poe de volta so no fim de resourcePacks (o ultimo da lista vence os outros pacotes
+  # de traducao). Pacote compativel nas duas listas: o jogo tira de incompatibleResourcePacks e NAO liga naquela sessao.
+  sed -E '/^(resourcePacks|incompatibleResourcePacks):/{s/,"file\/minezada-pt-br"//;s/"file\/minezada-pt-br",?//;}' options.txt > options.txt.novo && mv options.txt.novo options.txt
   for k in resourcePacks incompatibleResourcePacks; do
     for p in ${crops:+"file/$crops"} 'builtin/client/deep_aether_tooltips' 'file/minezada-pt-br'; do
+      if [ "$k" != resourcePacks ] && [ "$p" = 'file/minezada-pt-br' ]; then continue; fi
       atual="$(grep -m 1 "^$k:" options.txt || true)"
       if [ -z "$atual" ]; then
         echo "$k:[\"$p\"]" >> options.txt

@@ -48,18 +48,18 @@ if (Test-Path options.txt) {
     }
     # Pacote de traducao minezada-pt-br sempre ligado. Pacotes feitos para outra versao (3D Crops, pack_format 55; Deep Aether Tooltips): o jogo tira da
     # lista a cada abertura, a menos que o nome conste tambem em incompatibleResourcePacks. Garante nas duas listas.
+    # Pacote compativel nas duas listas: o jogo tira de incompatibleResourcePacks e NAO liga naquela sessao. Por isso o pt-br fica so em resourcePacks.
     # Nome do zip do 3D Crops pelo packwiz.json, porque ele muda quando o mod atualiza.
     # shortcut: o packwiz.json e da abertura anterior; quando o nome muda, o pacote volta so na abertura seguinte.
     $crops = try { (Get-Content packwiz.json -Raw -ErrorAction Stop | ConvertFrom-Json).cachedFiles.'resourcepacks/3d-crops.pw.toml'.cachedLocation } catch { $null }
-    $forcados = @(if ($crops) { 'file/' + ($crops -replace '^resourcepacks/', '') }) + 'builtin/client/deep_aether_tooltips' + 'file/minezada-pt-br'
+    $forcados = @(if ($crops) { 'file/' + ($crops -replace '^resourcepacks/', '') }) + 'builtin/client/deep_aether_tooltips'
     foreach ($k in 'resourcePacks', 'incompatibleResourcePacks') {
         $n = $o.FindIndex({ param($l) $l -like "${k}:*" })
         # @(if ...): sem o @() de fora, uma lista de um item so vira texto solto e o + junta as strings.
         $lista = @(if ($n -ge 0) { ($o[$n] -replace "^${k}:", '') | ConvertFrom-Json | ForEach-Object { $_ } })
-        # minezada-pt-br sempre no fim (o ultimo da lista vence os outros pacotes de traducao).
-        if ($k -eq 'resourcePacks') { $lista = @($lista | Where-Object { $_ -cne 'file/minezada-pt-br' }) }
-        $falta = @($forcados | Where-Object { $lista -cnotcontains $_ })
-        if ($falta.Count -eq 0) { continue }
+        # minezada-pt-br sai das duas listas e volta so no fim de resourcePacks (o ultimo da lista vence os outros pacotes de traducao).
+        $lista = @($lista | Where-Object { $_ -cne 'file/minezada-pt-br' })
+        $falta = @($forcados | Where-Object { $lista -cnotcontains $_ }) + @(if ($k -eq 'resourcePacks') { 'file/minezada-pt-br' })
         $linha = "${k}:" + (ConvertTo-Json -InputObject @($lista + $falta) -Compress)
         if ($n -ge 0) { $o[$n] = $linha } else { $o.Add($linha) }
     }
