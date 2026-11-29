@@ -15,8 +15,8 @@ cp "$raiz/modpack/arquivos/minezada.sh" "$mc/"
 cat > "$mc/options.txt" <<'FIM'
 key_key.pickItem:key.mouse.middle
 key_gui.xaero_new_waypoint:key.keyboard.x
-resourcePacks:["vanilla"]
-incompatibleResourcePacks:[]
+resourcePacks:["vanilla","file/minezada-pt-br","file/x.zip"]
+incompatibleResourcePacks:["file/minezada-pt-br"]
 FIM
 printf '{"cachedFiles":{"resourcepacks/3d-crops.pw.toml":{"cachedLocation":"resourcepacks/crops-3d(2).zip"},"mods/distanthorizons.pw.toml":{"isOptional":true,"optionValue":true}}}' > "$mc/packwiz.json"
 printf 'showGarbageCollectorWarning = true\n' > "$mc/config/DistantHorizons.toml"
@@ -42,7 +42,7 @@ confere "tecla nova onde estava sem tecla" 'grep -qx "key_key.pingwheel.ping_loc
 confere "tecla no padrao do mod trocada" 'grep -qx "key_key.pickItem:key.mouse.5" "$o"'
 confere "tecla escolhida pelo jogador mantida" 'grep -qx "key_gui.xaero_new_waypoint:key.keyboard.x" "$o"'
 confere "3D Crops nas duas listas" '[ "$(grep -c "\"file/crops-3d(2).zip\"" "$o")" = 2 ]'
-confere "lista vazia vira lista de um item" 'grep -q "^incompatibleResourcePacks:\[\"file/crops-3d(2).zip\"," "$o"'
+confere "pt-br so no fim de resourcePacks" 'grep -q "^resourcePacks:.*\"file/x.zip\".*\"file/minezada-pt-br\"]$" "$o" && ! grep -q "^incompatibleResourcePacks:.*minezada-pt-br" "$o"'
 confere "Distant Horizons: aviso desligado" 'grep -qx "showGarbageCollectorWarning = false" "$mc/config/DistantHorizons.toml"'
 confere "JSON: livro do Alex desligado e resto intacto" 'grep -q "\"giveBookOnStartup\": false,$" "$mc/config/amc.json" && grep -q "\"outra\": 1" "$mc/config/amc.json"'
 confere "TOML com espaco no nome" 'grep -q "\"Show Patreon message\" = false" "$mc/config/aether-common.toml"'
