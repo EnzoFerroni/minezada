@@ -172,6 +172,7 @@ ok-zoomer | Zoom da câmera como no OptiFine: segure C e use a roda do mouse par
 cubes-without-borders | Tela cheia sem bordas: em Opções → Vídeo, escolha o modo sem bordas em vez da tela cheia exclusiva.
 
 ## Qualidade de vida
+double-doors | Portas duplas, portões de cerca e alçapões lado a lado abrem e fecham juntos.
 carry-on | Pegue baús e animais no colo (Shift + botão direito com as mãos vazias) e leve para outro lugar.
 clumps | Junta as bolinhas de XP em uma só: menos lag.
 comforts | Saco de dormir e rede: dormir sem mudar o ponto de renascimento.

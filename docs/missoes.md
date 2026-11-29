@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-39 capitulos, 753 missoes. Mods: 132 ok, 0 abaixo da meta, 0 faltando, 68 sem necessidade de missao. Traducao: 25 mods abaixo de 100% em pt-BR.
+39 capitulos, 753 missoes. Mods: 132 ok, 0 abaixo da meta, 0 faltando, 69 sem necessidade de missao. Traducao: 25 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -152,6 +152,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Qualidade de vida | Clumps (`clumps`) | 0 | 0/1 | nao precisa (desempenho) | - |  |
 | Qualidade de vida | Comforts (`comforts`) | 34 | 5/5 | ok | 100% | Explorar, Utilidades |
 | Qualidade de vida | Corpse (`corpse`) | 0 | 1/1 | ok | 90% | Primeiros passos |
+| Qualidade de vida | Double Doors (`double-doors`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | - |  |
 | Qualidade de vida | Easy Anvils (`easy-anvils`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Qualidade de vida | Emotecraft (`emotecraft`) | 0 | 1/1 | ok | 98% | Jogar junto |
 | Qualidade de vida | Trade Cycling (`trade-cycling`) | 0 | 1/1 | ok | 100% | Utilidades |

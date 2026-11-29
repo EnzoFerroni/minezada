@@ -171,6 +171,11 @@ hash = "31b0354f309bc0043371fc754f71edb11fcc9fda0ca976652353fecef916cf21"
 metafile = true
 
 [[files]]
+file = "mods/collective.pw.toml"
+hash = "9f3b160805d87d8def73b007526a29938ae578581e80e5439a11bcb4f5f8fe6a"
+metafile = true
+
+[[files]]
 file = "mods/comforts.pw.toml"
 hash = "b144fbfc967f79dfaee166ff3c0bb4cbaf48f08f450b92bccd9059f7b0025de5"
 metafile = true
@@ -358,6 +363,11 @@ metafile = true
 [[files]]
 file = "mods/dmr.pw.toml"
 hash = "985df06834a030a7ea6c35b2c46b7a5ed01e0f99500cb68ca6ac3e3f7f909ec3"
+metafile = true
+
+[[files]]
+file = "mods/double-doors.pw.toml"
+hash = "bfaf0f8051f9b4681c957b74e6685dcc99556a011528fe386c633e31c2a9e9a5"
 metafile = true
 
 [[files]]
@@ -1392,11 +1402,11 @@ preserve = true
 
 [[files]]
 file = "minezada.ps1"
-hash = "992fdea1eedc306f92718982878beeea6876ad2acde0bb96baee2a866d1e572f"
+hash = "ced89b5ed8d4e4dd632b0025a37e7f4323649d5bc480d0528eb9f4cdad9d1022"
 
 [[files]]
 file = "minezada.sh"
-hash = "bab5108821a49513607ac755535661ec5ef6ec5ff7563a8f4cc176818a612554"
+hash = "88728369593b910f10d5f7624700ebcffa3489c9bb556af77857e7a39af30517"
 
 [[files]]
 file = "modflared/forced_tunnels.json"
