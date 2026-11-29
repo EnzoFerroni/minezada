@@ -9,40 +9,22 @@
 	quest_links: [ ]
 	quests: [
 		{
-			id: "147BEF281E8E7856"
-			rewards: [{ id: "586FC5FB7F14D6F0", type: "xp", xp: 100 }]
+			id: "24EE59817D3CC496"
+			rewards: [{ id: "7221C1842952EBD7", type: "xp", xp: 100 }]
 			shape: "gear"
 			size: 1.5d
-			tasks: [{ id: "772E305691A2AA4D", type: "checkmark" }]
+			tasks: [{ id: "619193594B7B9D2A", item: { count: 1, id: "constructionstick:wooden_stick" }, type: "item" }]
 			x: 0d
 			y: 0d
-		}
-		{
-			dependencies: ["147BEF281E8E7856"]
-			id: "4AA1F0DD4F1E187E"
-			rewards: [{ id: "53500BE9DF4E656C", type: "xp", xp: 20 }]
-			optional: true
-			tasks: [{ id: "6F47ED93B37D35E2", item: { count: 1, id: "effortlessbuilding:randomizer_tool" }, type: "item" }]
-			x: 2d
-			y: 0.0d
-			hide_dependency_lines: true
-		}
-		{
-			dependencies: ["147BEF281E8E7856"]
-			id: "24EE59817D3CC496"
-			rewards: [{ id: "7221C1842952EBD7", type: "xp", xp: 20 }]
-			tasks: [{ id: "619193594B7B9D2A", item: { count: 1, id: "constructionstick:wooden_stick" }, type: "item" }]
-			x: 2d
-			y: 3.75d
-			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["24EE59817D3CC496"]
 			id: "227F73BECB601476"
 			rewards: [{ id: "42D9F455E8CAC118", type: "xp", xp: 20 }]
 			tasks: [{ id: "292CD28DFFB3DF86", item: { count: 1, id: "constructionstick:iron_stick" }, type: "item" }]
-			x: 4d
+			x: 2d
 			y: 3.75d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["227F73BECB601476"]
@@ -50,7 +32,7 @@
 			rewards: [{ id: "30F5CE1570D26070", type: "xp", xp: 20 }]
 			optional: true
 			tasks: [{ id: "04240AE88D56FA25", item: { count: 1, id: "constructionstick:diamond_stick" }, type: "item" }]
-			x: 6d
+			x: 4d
 			y: 3d
 		}
 		{
@@ -59,58 +41,58 @@
 			rewards: [{ id: "5C4C1D1C9AC15F18", type: "xp", xp: 20 }]
 			optional: true
 			tasks: [{ id: "433BC7498B728F03", item: { count: 1, id: "constructionstick:template_angel" }, type: "item" }]
-			x: 6d
+			x: 4d
 			y: 4.5d
 		}
 		{
-			dependencies: ["147BEF281E8E7856"]
+			dependencies: ["24EE59817D3CC496"]
 			id: "28C9F0C287082F70"
 			rewards: [{ id: "7A8FA86D1DDDD9C1", type: "xp", xp: 20 }]
 			tasks: [{ id: "288D9ABDDC2D2DDF", item: { count: 8, id: "mcwroofs:oak_roof" }, type: "item" }]
+			x: 2d
+			y: 0.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["24EE59817D3CC496"]
+			id: "005A06688AF20F0C"
+			rewards: [{ id: "237EF7D93E35E4A7", type: "xp", xp: 20 }]
+			tasks: [{ id: "460FCC1A0A854117", item: { count: 4, id: "mcwwindows:oak_window" }, type: "item" }]
 			x: 3.5d
 			y: 0d
 			hide_dependency_lines: true
 		}
 		{
-			dependencies: ["147BEF281E8E7856"]
-			id: "005A06688AF20F0C"
-			rewards: [{ id: "237EF7D93E35E4A7", type: "xp", xp: 20 }]
-			tasks: [{ id: "460FCC1A0A854117", item: { count: 4, id: "mcwwindows:oak_window" }, type: "item" }]
+			dependencies: ["24EE59817D3CC496"]
+			id: "5BA83E853C28E692"
+			rewards: [{ id: "196DD5052D642E51", type: "xp", xp: 20 }]
+			tasks: [{ id: "0EEE9F2F7AB314EF", item: { count: 1, id: "mcwdoors:oak_barn_door" }, type: "item" }]
 			x: 5d
 			y: 0d
 			hide_dependency_lines: true
 		}
 		{
-			dependencies: ["147BEF281E8E7856"]
-			id: "5BA83E853C28E692"
-			rewards: [{ id: "196DD5052D642E51", type: "xp", xp: 20 }]
-			tasks: [{ id: "0EEE9F2F7AB314EF", item: { count: 1, id: "mcwdoors:oak_barn_door" }, type: "item" }]
+			dependencies: ["24EE59817D3CC496"]
+			id: "6BBB6CBA86C4DF12"
+			rewards: [{ id: "7DEA8D60EAE0B425", type: "xp", xp: 20 }]
+			optional: true
+			tasks: [{ id: "6A92D252D06CBDF6", item: { count: 8, id: "mcwfences:oak_picket_fence" }, type: "item" }]
 			x: 6.5d
 			y: 0d
 			hide_dependency_lines: true
 		}
 		{
-			dependencies: ["147BEF281E8E7856"]
-			id: "6BBB6CBA86C4DF12"
-			rewards: [{ id: "7DEA8D60EAE0B425", type: "xp", xp: 20 }]
+			dependencies: ["24EE59817D3CC496"]
+			id: "1C41171CF78F7CDC"
+			rewards: [{ id: "2D092D347A245F04", type: "xp", xp: 20 }]
 			optional: true
-			tasks: [{ id: "6A92D252D06CBDF6", item: { count: 8, id: "mcwfences:oak_picket_fence" }, type: "item" }]
+			tasks: [{ id: "3F837ED14909FA3D", item: { count: 8, id: "mcwbridges:rope_oak_bridge" }, type: "item" }]
 			x: 2d
 			y: 1.5d
 			hide_dependency_lines: true
 		}
 		{
-			dependencies: ["147BEF281E8E7856"]
-			id: "1C41171CF78F7CDC"
-			rewards: [{ id: "2D092D347A245F04", type: "xp", xp: 20 }]
-			optional: true
-			tasks: [{ id: "3F837ED14909FA3D", item: { count: 8, id: "mcwbridges:rope_oak_bridge" }, type: "item" }]
-			x: 3.5d
-			y: 1.5d
-			hide_dependency_lines: true
-		}
-		{
-			dependencies: ["147BEF281E8E7856"]
+			dependencies: ["24EE59817D3CC496"]
 			id: "2273EE0F20F897A0"
 			rewards: [{ id: "7AB0814D7E83EAA7", type: "xp", xp: 20 }]
 			tasks: [{ id: "2AB1C2282E1068A9", item: { count: 1, id: "mcwfurnitures:oak_chair" }, type: "item" }]
@@ -155,7 +137,7 @@
 			y: 9.5d
 		}
 		{
-			dependencies: ["147BEF281E8E7856"]
+			dependencies: ["24EE59817D3CC496"]
 			id: "0ABD29E83E16B4DF"
 			rewards: [{ id: "788373D0BB3AB4B3", type: "xp", xp: 20 }]
 			tasks: [{ id: "4ED876AA81943680", item: { count: 1, id: "supplementaries:jar" }, type: "item" }]
@@ -212,7 +194,7 @@
 			hide_dependency_lines: true
 		}
 		{
-			dependencies: ["147BEF281E8E7856"]
+			dependencies: ["24EE59817D3CC496"]
 			id: "7029E4B1CD69178F"
 			rewards: [{ id: "2CC2A837EEC02E60", type: "xp", xp: 20 }]
 			tasks: [{ id: "14C949A39C42EEE5", item: { count: 1, id: "beautify:oak_picture_frame" }, type: "item" }]
@@ -239,12 +221,12 @@
 			y: 6.5d
 		}
 		{
-			dependencies: ["147BEF281E8E7856"]
+			dependencies: ["24EE59817D3CC496"]
 			id: "3DA6D83330290EBF"
 			rewards: [{ id: "26BBB5F24FA9E857", type: "xp", xp: 20 }]
 			optional: true
 			tasks: [{ id: "247B6C2D3EEB62B9", type: "checkmark" }]
-			x: 5d
+			x: 3.5d
 			y: 1.5d
 			hide_dependency_lines: true
 		}

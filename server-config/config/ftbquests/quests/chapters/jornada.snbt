@@ -8,7 +8,7 @@
 	order_index: 1
 	quest_links: [
 		{ id: "7DE8EDD5D339B91E", linked_quest: "31630AB2FE4C2B11", x: 4d, y: 0.0d }
-		{ id: "5E6DCCE43B9519D7", linked_quest: "147BEF281E8E7856", x: 5.5d, y: 0d }
+		{ id: "5E6DCCE43B9519D7", linked_quest: "24EE59817D3CC496", x: 5.5d, y: 0d }
 		{ id: "187BAA82C85E399B", linked_quest: "1A06C261319C8017", x: 7d, y: 0d }
 		{ id: "2E6BF6BE6A5959E2", linked_quest: "709A1A630889A48A", x: 8.5d, y: 0d }
 		{ id: "30D76CFBC41D3A94", linked_quest: "493065C7669E9089", x: 6d, y: 1.5d }
@@ -31,7 +31,7 @@
 		{ id: "7D0F94F8660C861B", linked_quest: "6B1A452EC3CA1779", x: 16d, y: 9.0d }
 		{ id: "23FD87992AABFD1C", linked_quest: "7F94D60B33668C50", x: 17.5d, y: 9.0d }
 		{ id: "0E14C5397F7EC349", linked_quest: "49ABA829AA40AE05", x: 19d, y: 9.0d }
-		{ id: "435BF5479026AC82", linked_quest: "2C22BCD8BD64FFFC", x: 20.5d, y: 9.0d }
+		{ id: "24542F499FED191C", linked_quest: "68A85FD88CE64FBF", x: 20.5d, y: 9.0d }
 		{ id: "690582C026D14599", linked_quest: "1105C4A2A5247B4C", x: 16d, y: 13.5d }
 		{ id: "677AA41DA751E0BC", linked_quest: "59BFFC947AD5A0F2", x: 17.5d, y: 13.5d }
 		{ id: "5D893C3CE6BD90E3", linked_quest: "40C43BD34032ECE6", x: 19d, y: 13.5d }

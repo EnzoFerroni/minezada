@@ -1,0 +1,8 @@
+name = "Hardcore Revival"
+filename = "hardcorerevival-neoforge-1.21.1-21.1.22.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HqKoXaXz/versions/uz0zlIe3/hardcorerevival-neoforge-1.21.1-21.1.22.jar"
+hash-format = "sha1"
+hash = "bd5078ded1d24c2ca5a8f5cf82faa739743aec7e"
