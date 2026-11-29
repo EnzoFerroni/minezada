@@ -2072,5 +2072,9 @@ hash = "09b30665396edd77f48c8b4ba53d68dd3a1e99d2323d76c51d5b351fb10193b4"
 preserve = true
 
 [[files]]
+file = "config/bcc-common.toml"
+hash = "977ef9d31a34b8f9cf74a13deb550648d68d3a389de99af40a111366f24a6f33"
+
+[[files]]
 file = "servers.dat"
-hash = "7fb1b38e8c567dab5f8a56e911143114db9b3246209e0cb4e3e2198e719b822f"
+hash = "81730f57b7db63aee22df6d36a6aa6c4af19be8740b0d9b43227075dd0e492f3"
