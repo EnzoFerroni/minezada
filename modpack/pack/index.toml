@@ -1983,12 +1983,28 @@ file = "resourcepacks/modo-patinho/assets/alexsmobs/textures/entity/rainbow_jell
 hash = "3c6c50f94ab35e9f96c772731fe6b7950048179bc81b8ab0396cc1edbde89163"
 
 [[files]]
+file = "resourcepacks/modo-patinho/assets/aquaculture/emf/cem/jellyfish.jem"
+hash = "a470b1cb7e4352d230cff7ff593203c7ac22dbc7651a79936c4100c121f6b8b6"
+
+[[files]]
+file = "resourcepacks/modo-patinho/assets/aquaculture/models/item/jellyfish.json"
+hash = "5a178df98600f1fb96935e579fbe3aecafef6d2eac7ef47a6b5f4ce0c86ac181"
+
+[[files]]
+file = "resourcepacks/modo-patinho/assets/aquaculture/models/item/jellyfish_bucket.json"
+hash = "10be24352c6a8455188b92ca262b864cea26ad481e2f3411d60bb123f8da76b8"
+
+[[files]]
+file = "resourcepacks/modo-patinho/assets/aquaculture/textures/entity/fish/jellyfish.png"
+hash = "cc9be9c8ae52c21d9dfd923fd6127b70338032c1b11be2dd87842497ae528f4f"
+
+[[files]]
 file = "resourcepacks/modo-patinho/assets/aquamirae/models/item/jellyfish_jelly.json"
 hash = "f9a19ae4ad3c25c933a4a110cde5f333de763c1563560630f256d54badec0a4c"
 
 [[files]]
 file = "resourcepacks/modo-patinho/assets/minecraft/lang/pt_br.json"
-hash = "01c187d37808b57c420153cb299360544401ddb638466d8655e55bb5660747f4"
+hash = "39e8f1b369660c3814196daa2b9ae8437802f82ce59e3c8e530fcea7516c09e8"
 
 [[files]]
 file = "resourcepacks/modo-patinho/assets/naturalist/emf/cem/jellyfish.jem"
