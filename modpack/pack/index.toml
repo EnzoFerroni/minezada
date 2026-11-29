@@ -1737,7 +1737,7 @@ hash = "0b033e0032c22dde10f45db5c7ad0fcd70d67a223d5ee5a9799760bf76c06e5f"
 
 [[files]]
 file = "minezada.sh"
-hash = "21ee5fcb0081a3710d9e151bfcb1316bcc7a285b66932a9c1d342af1e4f78a48"
+hash = "54c013f7f27354fa1fdb4c1e8259fed3a2131d98f390603791a4f6f89e33bcce"
 
 [[files]]
 file = "modflared/forced_tunnels.json"
