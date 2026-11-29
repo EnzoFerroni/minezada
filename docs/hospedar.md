@@ -169,7 +169,7 @@ o próximo `iniciar` usa ela sozinho.
 | `whitelist remove Nick` | Tirar alguém (e apagar do `jogadores.txt`) |
 | `auth setpassword Nick nova nova` | Trocar a senha de quem esqueceu |
 | `auth remove Nick` | Apagar o cadastro de senha |
-| `chunky radius 1500` e `chunky start` | Pré-gerar o terreno de um mundo novo (`chunky pause` / `chunky continue`) |
+| `chunky radius 1000` e `chunky start` | Pré-gerar o terreno (`chunky pause` / `chunky continue`; ver docs/manutencao.md) |
 | `spark profiler start`, 1 min, `spark profiler stop` | Servidor lento: gera um link mostrando o que pesa |
 
 ## Mudar o pack

@@ -66,8 +66,32 @@ Para abrir o servidor para todos com mundo novo e progresso zerado (inventários
 2. Rode `bash scripts/resetar.sh` (Mac) ou `powershell -ExecutionPolicy Bypass -File scripts\resetar.ps1` (Windows) e digite `RESETAR`. Ele recusa se o servidor estiver ligado em algum host. Guarda o mundo atual em `arquivo/` no Drive, apaga `mundo.tar.gz`, `backups/` e o `server/world` da máquina e troca o `modpack/arquivos/mundo-id.txt`.
 3. Rode `scripts/montar-pack.ps1`, faça commit e push. Na próxima abertura, o jogo de cada um apaga os mapas do Xaero e o cache do Distant Horizons do mundo velho (o `minezada.ps1`/`.sh` compara o `mundo-id.txt` com o último que viu).
 4. Ligue pelo `iniciar`: sem `mundo.tar.gz` no Drive, ele cria um mundo novo.
-5. Pré-gere no console: `chunky radius 1500` e `chunky start`. Leva horas; deixe ligado até `Task finished`.
+5. Pré-gere o terreno (seção abaixo).
 6. Desligue com `stop`: o mundo pré-gerado vai para o Drive. Entre pelo túnel para conferir e crie a Release do dia.
+
+## Pré-gerar o terreno (Chunky)
+
+Sem pré-geração, o servidor trava de 2 a 6 s quando alguém anda por terreno novo (rubberband e mortes, issue #67). O Chunky gera tudo antes, uma vez só. O raio é em blocos, em volta do spawn, e vale só para o mundo normal (Nether e End não precisam).
+
+Medido em 29/11/2026 no PC (Ryzen 5 5600G, servidor com 8 GB), pack de 240 mods:
+
+| Raio | Área (blocos) | Chunks | Tempo | `mundo.tar.gz` |
+|---|---|---|---|---|
+| 500 | 1000 x 1000 | 4.225 | 4 min | 45 MB |
+| 1000 | 2000 x 2000 | 16.129 | 10 min | 180 MB |
+| 3400 (estimado) | 6800 x 6800 | ~180.000 | ~2,5 h | ~2 GB |
+
+O tamanho cresce com a área (cerca de 11 KB por chunk). Para outro tamanho: raio = 1000 x raiz(MB desejados / 180). O mundo de 28/11 já tem o raio 1000.
+
+Como rodar (no console do servidor, com ele ligado pelo `iniciar`):
+
+1. `chunky world minecraft:overworld`
+2. `chunky spawn`
+3. `chunky radius 3400` (o que já existe é pulado)
+4. `chunky start`. Dá para jogar enquanto roda, mas pesa. `chunky pause` e `chunky continue` param e retomam.
+5. Espere `[Chunky] Task finished` e desligue com `stop`: o mundo vai para o Drive.
+
+O mundo maior demora mais para subir ao Drive no `stop` e para baixar no próximo host (2 GB a 20 Mbit/s: uns 14 minutos).
 
 ## Segurança do repositório
 
