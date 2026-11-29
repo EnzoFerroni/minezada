@@ -59,6 +59,8 @@ FIM
   # Nome do zip do 3D Crops pelo packwiz.json, porque ele muda quando o mod atualiza.
   # shortcut: o packwiz.json e da abertura anterior; quando o nome muda, o pacote volta so na abertura seguinte.
   crops="$(sed -nE 's#.*"resourcepacks/3d-crops\.pw\.toml":\{([^{}]|\{[^}]*\})*"cachedLocation":"resourcepacks/([^"]*)".*#\2#p' packwiz.json 2>/dev/null)" || true
+  # minezada-pt-br sempre no fim (o ultimo da lista vence os outros pacotes de traducao): tira e o laco poe de volta no fim.
+  sed -E '/^resourcePacks:/{s/,"file\/minezada-pt-br"//;s/"file\/minezada-pt-br",?//;}' options.txt > options.txt.novo && mv options.txt.novo options.txt
   for k in resourcePacks incompatibleResourcePacks; do
     for p in ${crops:+"file/$crops"} 'builtin/client/deep_aether_tooltips' 'file/minezada-pt-br'; do
       atual="$(grep -m 1 "^$k:" options.txt || true)"
@@ -100,7 +102,16 @@ config/codxlib.json|updateNotifications|false
 config/supplementaries-common.toml|sanity_checks_messages|false
 config/xaero/minimap/client.cfg|update_notifications|false
 config/xaero/world-map/client.cfg|update_notifications|false
+config/xaero/minimap/client.cfg|differentiate_by_server_address|false
+config/xaero/world-map/client.cfg|differentiate_by_server_address|false
 FIM
+# Xaero sem separar por endereco: mapa e pontos iguais pelo Cloudflare, playit ou IP local (pasta "Multiplayer_Any Address";
+# cada mundo continua separado la dentro). Na primeira vez, comeca com o que o jogador ja tinha pelo endereco principal.
+for d in minimap world-map; do
+  if [ -d "xaero/$d/Multiplayer_minezada.dpdns.org" ] && [ ! -e "xaero/$d/Multiplayer_Any Address" ]; then
+    cp -R "xaero/$d/Multiplayer_minezada.dpdns.org" "xaero/$d/Multiplayer_Any Address"
+  fi
+done
 # Mac: a janela de carregamento do NeoForge deixa o jogo desenhado em 1/4 da janela (tela Retina). Sem ela fica certo.
 # Na primeira abertura o arquivo ainda nao existe: o NeoForge completa o resto das opcoes.
 if [ "$(uname -s)" = "Darwin" ]; then

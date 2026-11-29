@@ -1392,11 +1392,11 @@ preserve = true
 
 [[files]]
 file = "minezada.ps1"
-hash = "18df8d45ae4261a5e7dc935782ffac16776fd904f1a3486ad46331116121129c"
+hash = "6f5547c6a7e212c45737434520fe4ac68522a190f0363295d47e8e1eab875fd4"
 
 [[files]]
 file = "minezada.sh"
-hash = "f3eaf515ae43f2328c4312224147f20e90d7485d3d94f52e5a637e7176b7eb27"
+hash = "3290b454998d7f501a99922eb41a66c3943d1904c77a2616eb465490a395003a"
 
 [[files]]
 file = "modflared/forced_tunnels.json"
