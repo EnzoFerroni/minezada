@@ -289,7 +289,6 @@ modelfix | Tapa as frestas nas bordas dos modelos de blocos e itens.
 better-compatibility-checker | Avisa quando a versão do pack de quem entra é diferente da do servidor.
 disconnect-packet-fix | Corrige a desconexão quando o servidor manda um pacote grande demais (baú cheio, livro grande).
 neruina | Se um mob ou bloco der erro no servidor, ele é removido e o mundo segue, em vez de travar ou estragar o mundo.
-c2me-neoforge | Gera e carrega o terreno usando vários núcleos do processador.
 structure-layout-optimizer | Gera vilas e outras estruturas grandes mais rápido.
 alternate-current | Redstone mais leve para o servidor.
 ai-improvements | Deixa a inteligência dos mobs mais leve para o servidor.

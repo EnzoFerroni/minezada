@@ -191,11 +191,6 @@ hash = "ca46a93db74816eeeb181f88ffaf42a295f28835a20398f01cccff7d41c839c1"
 metafile = true
 
 [[files]]
-file = "mods/c2me-neoforge.pw.toml"
-hash = "2ba0dbb01b88116024bcd5fe9edbccfe28737b08f7b87d349321f52868286069"
-metafile = true
-
-[[files]]
 file = "mods/carry-on.pw.toml"
 hash = "9f6370195457b1c21332e9d8ead5f9e1bc7af70023302fdc2e6d30ceee4e8e36"
 metafile = true
