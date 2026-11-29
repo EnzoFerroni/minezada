@@ -115,7 +115,7 @@ Remove-Item -Recurse -Force $tmp
 # O atalho baixa este script a cada abertura (-Abrir) e atualiza o que mudou; sem internet, abre o launcher direto.
 $comoAbrir = 'abrir o Prism Launcher e jogar a instancia Minezada'
 $lnkPath = "$([Environment]::GetFolderPath('Desktop'))\Minezada.lnk"
-if ((Test-Path $lnkPath) -or (Read-Host 'Criar um atalho "Minezada" na Area de Trabalho para abrir o jogo? [S/n]') -notmatch '^\s*n') {
+if ((Test-Path $lnkPath) -or (Read-Host 'Criar o atalho "Minezada" na Area de Trabalho? RECOMENDADO: ele atualiza mods e configuracoes sozinho a cada abertura [S/n]') -notmatch '^\s*n') {
     $lnk = (New-Object -ComObject WScript.Shell).CreateShortcut($lnkPath)
     $lnk.TargetPath = "$env:SystemRoot\System32\WindowsPowerShell\v1.0\powershell.exe"
     $lnk.Arguments = "-NoProfile -ExecutionPolicy Bypass -Command `"try { & ([scriptblock]::Create((Invoke-RestMethod https://raw.githubusercontent.com/EnzoFerroni/minezada/main/jogar.ps1 -TimeoutSec 15))) -Abrir } catch { Start-Process '$prism' -ArgumentList '--launch', 'Minezada' }`""

@@ -231,7 +231,7 @@ if [ "$(uname -s)" = "Darwin" ] && [ $atalho = 0 ]; then
   if [ -d "$HOME/Desktop/Minezada.app" ]; then
     resp=s
   else
-    printf 'Criar um atalho "Minezada" na Mesa para abrir o jogo? [S/n] '
+    printf 'Criar o atalho "Minezada" na Mesa? RECOMENDADO: ele atualiza mods e configuracoes sozinho a cada abertura [S/n] '
     read -r resp </dev/tty || resp=s
   fi
   case "$resp" in
