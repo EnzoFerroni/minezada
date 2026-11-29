@@ -18,7 +18,7 @@
 |:-:|---|
 | **1** | **Abra o programa de comandos do seu computador.** No **Windows**, aperte a tecla do Windows, digite `PowerShell` e abra. No **Mac**, aperte `Cmd + Espaço`, digite `Terminal` e abra. |
 | **2** | **Copie o comando do seu sistema** (logo abaixo), cole na janela que abriu e aperte **Enter**. Ele instala tudo sozinho. |
-| **3** | **Responda as perguntas** que aparecerem (se tem Minecraft original e se quer o atalho; diga que **sim** ao atalho). O jogo abre no fim. |
+| **3** | **Responda as perguntas** que aparecerem: se tem Minecraft original e se quer o atalho. **Diga sim ao atalho**: ele é o jeito recomendado de abrir o jogo, porque atualiza mods, missões e configurações sozinho toda vez que você abre. O jogo abre no fim. |
 
 **Windows** (no PowerShell):
 
@@ -44,13 +44,13 @@ Na primeira vez, o jogo pede a sua conta. **Tem Minecraft original?** Entre com 
 | Download dos mods, pacotes de recursos e shaders | 910 MB (277 arquivos) |
 | Espaço no disco depois de instalado | cerca de 3 GB (com Minecraft, Java e o Prism; medido em 28/11/2026) |
 | RAM do computador | 8 GB no mínimo (apertado), 16 GB recomendado. Detalhes e testes em [docs/requisitos.md](docs/requisitos.md) |
-| RAM que o jogo usa | 4 GB (6 GB em computador com 16 GB ou mais) |
+| RAM que o jogo usa | 3 GB em computador com menos de 12 GB, 4 GB de 12 a 15 GB, 6 GB com 16 GB ou mais |
 | Download do servidor (para quem hospeda) | 782 MB de mods |
 <!-- requisitos:fim -->
 
 ## Depois de instalado
 
-1. Abra sempre pelo atalho **Minezada** na Área de Trabalho. Ele atualiza tudo sozinho a cada abertura.
+1. Abra sempre pelo atalho **Minezada** na Área de Trabalho (no Mac, na Mesa). Ele atualiza tudo sozinho a cada abertura, então você nunca precisa rodar o comando de novo. Sem o atalho, rode o comando do passo 2 sempre que quiser atualizar.
 2. No menu do jogo, clique em **Multijogador** e entre em **Minezada**.
 3. Perdido? Abra o **livro de missões** pelo botão no inventário: ele ensina o pack passo a passo.
 

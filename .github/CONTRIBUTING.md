@@ -2,6 +2,8 @@
 
 ## Onde fica cada coisa
 
+- **Branches**: `main` é a versão estável, que os jogadores e o host baixam. Trabalho novo e testes vão na `dev`
+  (ou em um branch saído dela) e só entram no `main` depois de testados, por pull request da `dev` com o CI verde.
 - **Mudanças no `main`**: só por pull request com squash, aprovado pelo dono (CODEOWNERS) e com as conversas resolvidas. Force push e apagar o `main` são bloqueados.
 
 - **O que falta fazer**: [issues](https://github.com/EnzoFerroni/minezada/issues), no [quadro do projeto](https://github.com/users/EnzoFerroni/projects/3) (Ideias, A fazer, Fazendo, Feito). Milestone
