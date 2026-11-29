@@ -38,6 +38,7 @@ try {
     Conferir 'tecla do Ping Wheel trocada' ($o -match 'key_key.pingwheel.ping_location:key.mouse.middle')
     Conferir 'Deep Aether Tooltips ligado' ($o -match 'resourcePacks:\[.*builtin/client/deep_aether_tooltips')
     Conferir 'Deep Aether Tooltips aceito como incompativel' ($o -match 'incompatibleResourcePacks:\[.*builtin/client/deep_aether_tooltips')
+    Conferir 'padroes: brilho maximo e sem pulo automatico' (($o -match '(?m)^gamma:1\.0') -and ($o -match '(?m)^autoJump:false') -and (Test-Path .minezada-padroes-1))
     Conferir 'pt-br so no fim de resourcePacks' (($o -match '(?m)^resourcePacks:\[.*file/x\.zip.*"file/minezada-pt-br"\]\s*$') -and ($o -notmatch '(?m)^incompatibleResourcePacks:.*minezada-pt-br'))
     Conferir 'primeira vez: mapas mantidos' (Test-Path 'xaero\world-map\Multiplayer_minezada.dpdns.org')
     Conferir 'primeira vez: id gravado' ((Get-Content .minezada-mundo-id -Raw).Trim() -eq 'mundo-1')

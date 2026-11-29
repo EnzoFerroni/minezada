@@ -46,6 +46,15 @@ if (Test-Path options.txt) {
         $n = $o.FindIndex({ param($l) $l -like "$($t[0]):*" })
         if ($n -lt 0) { $o.Add("$($t[0]):$($t[2])") } elseif ($o[$n] -eq "$($t[0]):$($t[1])") { $o[$n] = "$($t[0]):$($t[2])" }
     }
+    # Padroes recomendados, uma vez so por jogador (marcador): brilho no maximo, sem pulo automatico, dica avancada nos itens.
+    # Depois disso o jogador muda e fica como ele deixou.
+    if (-not (Test-Path .minezada-padroes-1)) {
+        foreach ($p in @('gamma', '1.0'), @('autoJump', 'false'), @('advancedItemTooltips', 'true')) {
+            $n = $o.FindIndex({ param($l) $l -like "$($p[0]):*" })
+            if ($n -ge 0) { $o[$n] = "$($p[0]):$($p[1])" } else { $o.Add("$($p[0]):$($p[1])") }
+        }
+        New-Item .minezada-padroes-1 -ItemType File | Out-Null
+    }
     # Pacote de traducao minezada-pt-br sempre ligado. Pacotes feitos para outra versao (3D Crops, pack_format 55; Deep Aether Tooltips): o jogo tira da
     # lista a cada abertura, a menos que o nome conste tambem em incompatibleResourcePacks. Garante nas duas listas.
     # Pacote compativel nas duas listas: o jogo tira de incompatibleResourcePacks e NAO liga naquela sessao. Por isso o pt-br fica so em resourcePacks.

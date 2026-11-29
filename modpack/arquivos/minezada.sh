@@ -54,6 +54,16 @@ key_iris.keybind.toggleShaders key.keyboard.k:ALT key.keyboard.k
 key_key.emotecraft.fastchoose key.keyboard.b key.keyboard.period
 key_gui.xaero_pac_key_open_menu key.keyboard.apostrophe key.keyboard.comma
 FIM
+  # Padroes recomendados, uma vez so por jogador (marcador): brilho no maximo, sem pulo automatico, dica avancada nos itens.
+  # Depois disso o jogador muda e fica como ele deixou.
+  if [ ! -e .minezada-padroes-1 ]; then
+    for p in gamma:1.0 autoJump:false advancedItemTooltips:true; do
+      grep -v "^${p%%:*}:" options.txt > options.txt.novo || true
+      echo "$p" >> options.txt.novo
+      mv options.txt.novo options.txt
+    done
+    : > .minezada-padroes-1
+  fi
   # Pacote de traducao minezada-pt-br sempre ligado. Pacotes feitos para outra versao (3D Crops, pack_format 55; Deep Aether Tooltips): o jogo tira da
   # lista a cada abertura, a menos que o nome conste tambem em incompatibleResourcePacks. Garante nas duas listas.
   # Nome do zip do 3D Crops pelo packwiz.json, porque ele muda quando o mod atualiza.
