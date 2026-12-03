@@ -23,6 +23,11 @@ public class Servidor {
                 Thread.sleep(1500);
                 log("Saved the game");
             }
+            // Conferencia de servidor vazio: com o arquivo "cheio", tem alguem jogando.
+            if (linha.trim().equals("list")) {
+                int n = Files.exists(Path.of("cheio")) ? 1 : 0;
+                log("[x] [Server thread/INFO] [minecraft/MinecraftServer]: There are " + n + " of a max of 20 players online: ");
+            }
             if (linha.trim().equals("stop")) {
                 salvar("stop");
                 System.exit(0);

@@ -8,7 +8,7 @@ aqui="$(cd "$(dirname "$0")" && pwd)"
 raiz="$(cd "$aqui/../.." && pwd)"
 falhas=0
 
-# caso NOME: stop | ctrlc | janela
+# caso NOME: stop | ctrlc | janela | whitelist | foto | vazio | cheio | pedido
 caso() {
   local nome="$1" t spid erro=""
   t="$(mktemp -d)"
@@ -19,6 +19,7 @@ caso() {
   mkdir -p "$t/bin"
   printf '#!/bin/sh\ncase "$*" in *sessao-atual*) sleep 3 ;; esac\nexec /bin/cp "$@"\n' > "$t/bin/cp"; chmod +x "$t/bin/cp"
   echo '# teste' > "$t/sync/jogadores.txt"
+  [ "$nome" != cheio ] || touch "$t/server/cheio"
   # O fim do iniciar.sh: servidor e envio do mundo.
   cat > "$t/rodar.sh" <<EOF
 #!/usr/bin/env bash
@@ -26,6 +27,8 @@ MINEZADA_TESTE=1 . "$raiz/scripts/iniciar.sh"
 server="$t/server"; SYNC_DIR="$t/sync"; eu=teste; lista="$t/sync/jogadores.txt"; intervalo=1
 # foto: foto do mundo a cada 2 s, JAVA=true pula o envio ao GitHub e o cp da copia da sessao demora 3 s (Drive lento).
 [ "$nome" != foto ] || { intervalo_foto=2; JAVA=true; echo teste > "$t/sync/github.txt"; PATH="$t/bin:\$PATH"; }
+# vazio e cheio: pergunta quem esta online a cada 2 s e desliga depois de 4 s sem ninguem.
+case "$nome" in vazio|cheio) intervalo_lista=2; vazio_seg=4 ;; esac
 rodar_servidor java Servidor.java
 enviar_mundo
 touch "$t/fim"
@@ -57,6 +60,9 @@ EOF
       foto)
         for _ in $(seq 1 60); do grep -q 'save-off' "$t/server/console.txt" 2>/dev/null && break; sleep 0.5; done
         printf 'stop\n' >> "$t/entrada" ;;
+      pedido) sleep 1.2; echo reiniciar > "$t/sync/pedido.txt" ;;
+      vazio) ;;  # ninguem digita nada: o script desliga sozinho
+      cheio) sleep 12; [ ! -f "$t/server/salvo" ] || touch "$t/desligou-cheio"; printf 'stop\n' >> "$t/entrada" ;;
       ctrlc) printf '\003' >> "$t/entrada" ;;
       janela) kill -9 "$spid" ;;  # fecha o terminal: o sistema manda SIGHUP para a sessao
     esac
@@ -64,6 +70,7 @@ EOF
     # foto: a copia da sessao (lenta) termina depois; sem ela a conferencia abaixo nao vale.
     if [ "$nome" = foto ]; then for _ in $(seq 1 20); do [ -f "$t/sync/backups/sessao-atual.tar.gz" ] && break; sleep 0.5; done; sleep 1; fi
     if [ ! -f "$t/server/salvo" ]; then erro="o servidor nao salvou o mundo"
+    elif [ -f "$t/desligou-cheio" ]; then erro="desligou com alguem jogando"
     elif kill -0 "$(cat "$t/server/pid")" 2>/dev/null; then erro="o java continua rodando"
     elif [ ! -f "$t/fim" ]; then erro="o script nao terminou"
     elif [ -f "$t/sync/host.lock" ]; then erro="a trava ficou presa"
@@ -95,4 +102,7 @@ caso ctrlc
 caso janela
 caso whitelist
 caso foto
+caso vazio
+caso cheio
+caso pedido
 [ $falhas -eq 0 ] || { echo "$falhas caso(s) falharam."; exit 1; }

@@ -6,9 +6,11 @@ import java.net.http.HttpResponse;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.nio.file.StandardCopyOption;
+import java.nio.file.attribute.FileTime;
 import java.time.Duration;
+import java.time.Instant;
 import java.time.ZoneOffset;
-import java.time.ZonedDateTime;
 import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
@@ -20,13 +22,17 @@ import java.util.Map;
 //   java scripts/MundoGithub.java MUNDO.TAR.GZ PASTA_DO_DRIVE
 // github.txt na pasta do Drive: na primeira linha o token (fine-grained, Contents: read and write so no
 // repositorio do mundo); numa segunda linha opcional, outro repositorio no lugar de PedroTessaro/minezada-mundo.
-// Sem github.txt nao faz nada. Cada envio vira um arquivo mundo-AAAAMMDD-HHMMSS.tar.gz (hora UTC, igual em
-// todo host) no release "mundo"; os dois mais novos ficam (a Action pode estar baixando o anterior) e o resto e apagado. O Drive continua sendo
-// o mundo que vale: qualquer falha aqui so avisa.
+// Sem github.txt nao faz nada. Cada envio vira um arquivo mundo-AAAAMMDD-HHMMSS.tar.gz (data do arquivo, UTC)
+// no release "mundo"; os seis mais novos ficam e o resto e apagado. Tambem e a reserva do Drive: se o envio de um
+// host para o Drive nao sobe (Drive cheio), o proximo host baixa a copia mais nova daqui:
+//   java scripts/MundoGithub.java --baixar PASTA_DO_DRIVE DESTINO DEPOIS_DE
+// DESTINO so aparece se houver copia mais de 2 minutos mais nova que DEPOIS_DE (segundos desde 1970).
+// Qualquer falha aqui so avisa.
 public class MundoGithub {
     static final String REPO = "PedroTessaro/minezada-mundo";
     static final String TAG = "mundo";
-    static final int FICAM = 2;
+    static final int FICAM = 6;
+    static final DateTimeFormatter DATA = DateTimeFormatter.ofPattern("yyyyMMdd-HHmmss").withZone(ZoneOffset.UTC);
     static final HttpClient HTTP = HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(15))
         .followRedirects(HttpClient.Redirect.NEVER).build();
     // MINEZADA_API: so para o teste, que troca o GitHub por um servidor falso.
@@ -34,7 +40,8 @@ public class MundoGithub {
     static String token;
 
     public static void main(String[] args) throws Exception {
-        Path arquivo = Path.of(args[0]), conf = Path.of(args[1]).resolve("github.txt");
+        boolean baixar = args[0].equals("--baixar");
+        Path arquivo = Path.of(args[baixar ? 2 : 0]), conf = Path.of(args[1]).resolve("github.txt");
         if (!Files.exists(conf)) return;
         List<String> linhas = new ArrayList<>();
         for (String l : Files.readAllLines(conf, StandardCharsets.UTF_8)) {
@@ -46,9 +53,12 @@ public class MundoGithub {
         String repo = linhas.size() > 1 ? linhas.get(1) : REPO;
         if (!repo.matches("[\\w.-]+/[\\w.-]+")) falha("repositorio invalido em github.txt: " + repo);
 
+        if (baixar) { baixar(repo, arquivo, Long.parseLong(args[3])); return; }
+
         System.out.println("Enviando o mundo para o GitHub (" + repo + "), para o mapa e o placar da pagina...");
         Map<String, Object> rel = release(repo);
-        String nome = "mundo-" + ZonedDateTime.now(ZoneOffset.UTC).format(DateTimeFormatter.ofPattern("yyyyMMdd-HHmmss")) + ".tar.gz";
+        // Data do arquivo, nao a do envio: e ela que o proximo host compara com a do Drive.
+        String nome = "mundo-" + DATA.format(Files.getLastModifiedTime(arquivo).toInstant()) + ".tar.gz";
         String upload = ((String) rel.get("upload_url")).replaceAll("\\{.*\\}$", "")
             + "?name=" + URLEncoder.encode(nome, StandardCharsets.UTF_8);
         HttpResponse<String> r = HTTP.send(pedido(upload).timeout(Duration.ofMinutes(15))
@@ -56,13 +66,7 @@ public class MundoGithub {
             .POST(HttpRequest.BodyPublishers.ofFile(arquivo)).build(), HttpResponse.BodyHandlers.ofString());
         if (r.statusCode() != 201) falha("o GitHub recusou o arquivo (HTTP " + r.statusCode() + "): " + curto(r.body()));
 
-        // Os mais novos primeiro: o nome tem a data.
-        List<Map<String, Object>> velhos = new ArrayList<>();
-        for (Object o : (List<?>) json(get(API + "/repos/" + repo + "/releases/" + num(rel.get("id")) + "/assets?per_page=100", 200).body())) {
-            @SuppressWarnings("unchecked") Map<String, Object> a = (Map<String, Object>) o;
-            if (((String) a.get("name")).matches("mundo-\\d{8}-\\d{6}\\.tar\\.gz")) velhos.add(a);
-        }
-        velhos.sort((a, b) -> ((String) b.get("name")).compareTo((String) a.get("name")));
+        List<Map<String, Object>> velhos = mundos(repo, rel);
         for (Map<String, Object> a : velhos.subList(Math.min(FICAM, velhos.size()), velhos.size())) {
             HttpResponse<String> d = HTTP.send(pedido(API + "/repos/" + repo + "/releases/assets/" + num(a.get("id"))).DELETE().build(),
                 HttpResponse.BodyHandlers.ofString());
@@ -70,6 +74,43 @@ public class MundoGithub {
         }
         System.out.println("Mundo no GitHub: " + nome + ".");
         avisarPagina(Path.of(args[1]).resolve("dispatch.txt"));
+    }
+
+    // Copias do mundo no release, as mais novas primeiro: o nome tem a data.
+    static List<Map<String, Object>> mundos(String repo, Map<String, Object> rel) throws Exception {
+        List<Map<String, Object>> l = new ArrayList<>();
+        for (Object o : (List<?>) json(get(API + "/repos/" + repo + "/releases/" + num(rel.get("id")) + "/assets?per_page=100", 200).body())) {
+            @SuppressWarnings("unchecked") Map<String, Object> a = (Map<String, Object>) o;
+            if (((String) a.get("name")).matches("mundo-\\d{8}-\\d{6}\\.tar\\.gz")) l.add(a);
+        }
+        l.sort((a, b) -> ((String) b.get("name")).compareTo((String) a.get("name")));
+        return l;
+    }
+
+    static void baixar(String repo, Path destino, long depois) throws Exception {
+        HttpResponse<String> r = get(API + "/repos/" + repo + "/releases/tags/" + TAG, -1);
+        if (r.statusCode() == 404) return;
+        if (r.statusCode() != 200) falha("o GitHub respondeu HTTP " + r.statusCode() + ".");
+        @SuppressWarnings("unchecked") Map<String, Object> rel = (Map<String, Object>) json(r.body());
+        List<Map<String, Object>> l = mundos(repo, rel);
+        if (l.isEmpty()) return;
+        String nome = (String) l.get(0).get("name");
+        Instant data = DATA.parse(nome.substring(6, 21), Instant::from);
+        if (data.getEpochSecond() <= depois + 120) return;
+        System.out.println("O GitHub tem um mundo mais novo que o do Drive (" + nome + "). Baixando...");
+        Path parte = Path.of(destino + ".parte");
+        HttpResponse<Path> d = HTTP.send(pedido(API + "/repos/" + repo + "/releases/assets/" + num(l.get(0).get("id")))
+            .setHeader("Accept", "application/octet-stream").timeout(Duration.ofMinutes(30)).build(), HttpResponse.BodyHandlers.ofFile(parte));
+        // O GitHub manda para outro endereco, que recusa o token: segue sem ele.
+        if (d.statusCode() == 302) d = HTTP.send(HttpRequest.newBuilder(URI.create(d.headers().firstValue("location").orElseThrow()))
+            .timeout(Duration.ofMinutes(30)).build(), HttpResponse.BodyHandlers.ofFile(parte));
+        long tamanho = ((Number) l.get(0).get("size")).longValue();
+        if (d.statusCode() != 200 || Files.size(parte) != tamanho) {
+            Files.deleteIfExists(parte);
+            falha("o download de " + nome + " falhou (HTTP " + d.statusCode() + ").");
+        }
+        Files.move(parte, destino, StandardCopyOption.REPLACE_EXISTING);
+        Files.setLastModifiedTime(destino, FileTime.from(data));
     }
 
     // Pede a Action da pagina agora (o cron dela o GitHub atrasa por horas). Usa o dispatch.txt do selo, porque o token
@@ -128,7 +169,7 @@ public class MundoGithub {
     static String curto(String s) { return s.length() > 200 ? s.substring(0, 200) + "..." : s; }
 
     static void falha(String msg) {
-        System.out.println("AVISO: mundo nao enviado para o GitHub: " + msg + " (o do Drive esta salvo; o mapa da pagina so fica atrasado)");
+        System.out.println("AVISO: copia do mundo no GitHub falhou: " + msg);
         System.exit(1);
     }
 

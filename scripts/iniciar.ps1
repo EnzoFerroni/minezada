@@ -1,7 +1,9 @@
 # Faz tudo para hospedar: atualiza o repo, instala Java, cria config.env, instala/atualiza o pack,
 # puxa o mundo da pasta sincronizada, liga os tuneis (Cloudflare e playit), roda e devolve o mundo.
-# Uso: iniciar.bat   (ou: powershell -ExecutionPolicy Bypass -File scripts\iniciar.ps1 [-Forcar])
-param([switch]$Forcar, [switch]$Rodar)  # -Rodar: etapa do servidor, chamada pelo proprio script
+# Uso: iniciar.bat   (ou: powershell -ExecutionPolicy Bypass -File scripts\iniciar.ps1 [-Forcar] [-SemGithub] [-Assumir | -Esperar])
+# -Assumir: pede para o host atual desligar e assume quando o mundo chegar. -Esperar: assume quando ele desligar.
+# -SemGithub: usa so o Drive, para voltar a um mundo antigo de proposito.
+param([switch]$Forcar, [switch]$SemGithub, [switch]$Assumir, [switch]$Esperar, [switch]$Rodar)  # -Rodar: etapa do servidor, chamada pelo proprio script
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
 [Net.ServicePointManager]::SecurityProtocol = 'Tls12'
@@ -25,6 +27,26 @@ if (-not $Rodar -and (Test-Path (Join-Path $root '.git')) -and (Get-Command git 
         & powershell -NoProfile -ExecutionPolicy Bypass -File $PSCommandPath @PSBoundParameters
         exit $LASTEXITCODE
     }
+}
+
+# Troca de host: esta maquina ja se preparou; espera o outro soltar a trava e o mundo dele chegar inteiro (o
+# mundo.sha256 do stop confere se o Drive terminou de sincronizar). -Assumir tambem pede o desligamento.
+function Esperar-Entrega($sync, $pedir, $limite = 1200) {
+    $lock = Join-Path $sync 'host.lock'; $estado = Join-Path $sync 'mundo.tar.gz'; $soma = Join-Path $sync 'mundo.sha256'
+    $dono = "$(Get-Content $lock -Raw -ErrorAction SilentlyContinue)".Trim()
+    if ($dono -eq $eu) { return }
+    if ($dono -and $pedir) { Set-Content (Join-Path $sync 'pedido.txt') 'desligar'; Write-Host "Pedi para '$dono' desligar." }
+    Write-Host 'Esperando o mundo chegar. Pode deixar esta janela aberta.'
+    $fim = (Get-Date).AddSeconds($limite)
+    while ((Get-Date) -lt $fim) {
+        if (-not (Test-Path $lock)) {
+            if (-not (Test-Path $soma)) { return }
+            $quer = "$(Get-Content $soma -Raw -ErrorAction SilentlyContinue)".Trim()
+            if ((Test-Path $estado) -and (Get-FileHash $estado -ErrorAction SilentlyContinue).Hash -eq $quer) { return }
+        }
+        Start-Sleep 5
+    }
+    throw 'O mundo nao chegou a tempo. Veja se o outro host desligou e se os dois Drives estao sincronizando (e com espaco).'
 }
 
 # Link da pasta minezada no Drive: quem nao tem acesso ve o botao "Solicitar acesso".
@@ -159,7 +181,7 @@ if (-not (Test-Path $envFile)) {
     Set-Content $envFile -Encoding ascii @("RAM=$ram", 'SYNC_DIR=""', 'JAVA=java')
 }
 
-$cfg = @{ RAM = '6G'; SYNC_DIR = ''; JAVA = 'java'; SEM_DRIVE = '' }
+$cfg = @{ RAM = '6G'; SYNC_DIR = ''; JAVA = 'java'; SEM_DRIVE = ''; VAZIO_MINUTOS = '30' }
 foreach ($l in Get-Content $envFile) {
     if ($l -match '^\s*([A-Z_]+)\s*=\s*(.*?)\s*$') { $cfg[$matches[1]] = $matches[2].Trim('"') }
 }
@@ -263,20 +285,53 @@ if (-not $Rodar) {
         if (-not (Test-Path $sync)) { throw "SYNC_DIR nao existe: $sync" }
         $lock = Join-Path $sync 'host.lock'
         $estado = Join-Path $sync 'mundo.tar.gz'
+        if ($Assumir -or $Esperar) { Esperar-Entrega $sync $Assumir }
         $dono = if (Test-Path $lock) { (Get-Content $lock -Raw).Trim() } else { '' }
         if ($dono -and $dono -ne $eu -and -not $Forcar) {
             throw "Servidor ja esta ativo em '$dono'. Se tiver certeza que nao esta, rode com -Forcar."
         }
-        # Trava ja era desta maquina = ultima sessao caiu sem enviar; o mundo local e o mais novo.
-        if ($dono -ne $eu -and (Test-Path $estado)) {
-            Write-Host 'Baixando mundo da pasta sincronizada...'
-            # Copia da sessao (a cada 30 min) mais nova que o mundo.tar.gz = o ultimo host caiu antes do stop.
-            $origem = $estado
-            $sessao = Join-Path $sync 'backups\sessao-atual.tar.gz'
-            if ((Test-Path $sessao) -and (Get-Item $sessao).LastWriteTimeUtc -gt (Get-Item $estado).LastWriteTimeUtc) {
-                Write-Host "O ultimo host caiu sem salvar: usando a copia da sessao de $((Get-Item $sessao).LastWriteTime)."
-                $origem = $sessao
+        # Espaco antes de pegar a trava: sem ele o stop nao grava o mundo, ou o Drive nao sobe. Cada stop cria o mundo
+        # e um backup novos; folga de 4 mundos, no minimo 2 GB. No Drive de letra propria o Windows mostra a cota da conta.
+        $mundoBytes = [long](Get-Item $estado -ErrorAction SilentlyContinue).Length
+        $precisa = [Math]::Max(2GB, 4 * $mundoBytes)
+        foreach ($p in $server, $sync) {
+            $livre = (New-Object IO.DriveInfo ([IO.Path]::GetPathRoot([IO.Path]::GetFullPath($p)))).AvailableFreeSpace
+            if ($livre -lt $precisa -and -not $Forcar) {
+                throw ("Pouco espaco em {0}: {1:N1} GB livres, preciso de {2:N1} GB. Libere espaco (no Drive: lixeira e arquivos grandes) ou deixe outra pessoa hospedar." -f $p, ($livre / 1GB), ($precisa / 1GB))
             }
+        }
+        # Trava ja era desta maquina = ultima sessao caiu sem enviar; o mundo local e o mais novo.
+        $origem = $null
+        if ($dono -ne $eu) {
+            $bk = Join-Path $sync 'backups'
+            if (Test-Path $estado) {
+                $origem = Get-Item $estado
+                # Copia da sessao (a cada 30 min) mais nova que o mundo.tar.gz = o ultimo host caiu antes do stop.
+                $sessao = Get-Item (Join-Path $bk 'sessao-atual.tar.gz') -ErrorAction SilentlyContinue
+                if ($sessao -and $sessao.LastWriteTimeUtc -gt $origem.LastWriteTimeUtc) { $origem = $sessao }
+            }
+            else { $origem = Get-ChildItem $bk -Filter '*.tar.gz' -ErrorAction SilentlyContinue | Sort-Object LastWriteTimeUtc | Select-Object -Last 1 }
+            # Reserva no GitHub: pega o caso do host com Drive cheio, cujo envio nunca chega aqui.
+            $gh = Join-Path $server '.mundo-github.tar.gz'
+            Remove-Item $gh -ErrorAction SilentlyContinue
+            if (-not $SemGithub) {
+                $depois = if ($origem) { ([DateTimeOffset]$origem.LastWriteTimeUtc).ToUnixTimeSeconds() } else { 0 }
+                # Copia de antes do ultimo reset nao volta.
+                $id = Get-Content (Join-Path $root 'modpack/arquivos/mundo-id.txt') -ErrorAction SilentlyContinue | Select-Object -First 1
+                if ($id -match '(\d{8}-\d{4})') {
+                    $reset = [datetime]::ParseExact($Matches[1], 'yyyyMMdd-HHmm', $null)
+                    $depois = [Math]::Max($depois, ([DateTimeOffset]$reset).ToUnixTimeSeconds())
+                }
+                & $cfg.JAVA (Join-Path $PSScriptRoot 'MundoGithub.java') --baixar $sync $gh $depois
+                if (Test-Path $gh) { $origem = Get-Item $gh }
+            }
+            if (-not $origem -and (Test-Path (Join-Path $server 'world')) -and -not $Forcar) {
+                throw "Nenhum mundo na pasta do Drive, e o desta maquina pode ser antigo. Espere o Drive sincronizar. Para usar o daqui mesmo assim: -Forcar."
+            }
+        }
+        if ($origem) {
+            Write-Host "Baixando o mundo: $($origem.Name), de $($origem.LastWriteTime)."
+            $origem = $origem.FullName
             # Extrai a parte e confere antes de mexer no mundo local ou pegar a trava: um arquivo corrompido
             # nao pode virar o mundo desta maquina (ele seria enviado por cima do bom no proximo stop).
             $novo = Join-Path $server '.mundo-novo'
@@ -285,7 +340,7 @@ if (-not $Rodar) {
             & $tar -xzf $origem -C $novo
             if ($LASTEXITCODE -or -not (Test-Path (Join-Path $novo 'world'))) {
                 Remove-Item -Recurse -Force $novo
-                throw "mundo.tar.gz corrompido. Copie o mais novo de $sync\backups por cima dele e rode de novo."
+                throw "Mundo corrompido ($origem). Copie o mais novo de $sync\backups por cima do mundo.tar.gz e rode com -SemGithub."
             }
             $w = Join-Path $server 'world'
             if (Test-Path $w) {
@@ -297,6 +352,7 @@ if (-not $Rodar) {
                 Move-Item $_.FullName $server
             }
             Remove-Item -Recurse -Force $novo
+            Remove-Item (Join-Path $server '.mundo-github.tar.gz') -ErrorAction SilentlyContinue
         }
         # shortcut: a trava depende da nuvem ja ter sincronizado; dois hosts iniciando no mesmo minuto podem passar os dois.
         Set-Content $lock $eu
@@ -378,6 +434,43 @@ function Foto-Passo([switch]$Comecar) {
     Start-Process -WindowStyle Hidden -FilePath $cfg.JAVA -ArgumentList @("`"$(Join-Path $PSScriptRoot 'MundoGithub.java')`"", "`"$arq`"", "`"$sync`"")
 }
 
+# Servidor vazio por VAZIO_MINUTOS (config.env; 0 desliga isso): manda stop, que salva e envia o mundo como sempre.
+# Pergunta "list" a cada 2 minutos e le a resposta antes da proxima. So vale resposta nova; o "]: " na frente da
+# frase impede que o chat se passe pelo servidor.
+$vazio = @{ Desde = $null; Respostas = 0 }
+function Conferir-Vazio($t) {
+    $limite = 0
+    if (-not [int]::TryParse($cfg.VAZIO_MINUTOS, [ref]$limite)) { $limite = 30 }
+    if ($limite -le 0 -or $t % 4 -gt 1) { return }
+    $linhas = @(Select-String -Pattern '\]: There are (\d+) of a max' (Join-Path $server 'logs\latest.log') -ErrorAction SilentlyContinue)
+    if ($t % 4 -eq 0) {
+        $vazio.Respostas = $linhas.Count
+        try { $proc.StandardInput.WriteLine('list') } catch { }
+        return
+    }
+    if ($linhas.Count -le $vazio.Respostas) { return }
+    if ($linhas[-1].Matches[0].Groups[1].Value -ne '0') { $vazio.Desde = $null; return }
+    if (-not $vazio.Desde) { $vazio.Desde = Get-Date }
+    if (((Get-Date) - $vazio.Desde).TotalMinutes -lt $limite) { return }
+    Write-Host "Ninguem no servidor ha $limite minutos: desligando."
+    $vazio.Desde = $null
+    try { $proc.StandardInput.WriteLine('stop') } catch { }
+}
+
+# Pedido pela pasta do Drive, para quem nao esta na frente do host: pedido.txt com "reiniciar" ou "desligar".
+$pedido = if ($sync) { Join-Path $sync 'pedido.txt' }
+$reiniciar = $false
+if ($pedido) { Remove-Item $pedido -ErrorAction SilentlyContinue }  # sobra de antes nao vale
+function Conferir-Pedido {
+    if (-not $pedido -or -not (Test-Path $pedido)) { return }
+    $p = "$(Get-Content $pedido -Raw -ErrorAction SilentlyContinue)".Trim()
+    if ($p -ne 'reiniciar' -and $p -ne 'desligar') { return }
+    Remove-Item $pedido -ErrorAction SilentlyContinue
+    Write-Host "Pedido pela pasta do Drive: $p."
+    $script:reiniciar = $p -eq 'reiniciar'
+    try { $proc.StandardInput.WriteLine('stop') } catch { }
+}
+
 Push-Location $server
 try {
     # 6. Rede: tuneis da Cloudflare e do playit. Quem esta nesta maquina entra por localhost; o resto, pelo tunel.
@@ -408,6 +501,7 @@ try {
     $wlog = Join-Path $server 'logs\latest.log'
     while (-not $proc.WaitForExit(30000)) {
         $voltas++
+        Conferir-Pedido
         if (-not $pronto) {
             if ((Test-Path $wlog) -and (Get-Item $wlog).LastWriteTime -ge $inicio -and (Select-String -Quiet -SimpleMatch 'Done (' $wlog)) {
                 $pronto = $voltas
@@ -419,6 +513,7 @@ try {
         }
         else {
             $t = $voltas - $pronto
+            Conferir-Vazio $t
             if ($t % 20 -eq 0) { Avisar-Selo 'ligado' }
             if ($t % 60 -eq 0) { Foto-Passo -Comecar } else { Foto-Passo }
         }
@@ -474,6 +569,7 @@ finally {
         }
         else {
             Move-Item -Force "$estado.tmp" $estado
+            Set-Content (Join-Path $sync 'mundo.sha256') (Get-FileHash $estado).Hash
             # Guarda os 5 ultimos mundos com data, caso um envio saia corrompido.
             $bk = Join-Path $sync 'backups'
             New-Item -ItemType Directory -Force $bk | Out-Null
@@ -485,4 +581,10 @@ finally {
             & $cfg.JAVA (Join-Path $PSScriptRoot 'MundoGithub.java') $estado $sync | ForEach-Object { Write-Host $_ }
         }
     }
+}
+
+# Reiniciar: so depois do mundo enviado (trava solta). Abre o iniciar do comeco, que atualiza o repo e o pack.
+if ($reiniciar -and -not (Test-Path $lock)) {
+    $env:MINEZADA_REEXEC = $null
+    Start-Process powershell -ArgumentList '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', "`"$PSCommandPath`""
 }

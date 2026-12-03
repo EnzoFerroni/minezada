@@ -1,7 +1,9 @@
 #!/usr/bin/env bash
 # Faz tudo para hospedar: atualiza o repo, instala Java, cria config.env, instala/atualiza o pack,
 # puxa o mundo da pasta sincronizada, liga os tuneis (Cloudflare e playit), roda e devolve o mundo.
-# Uso: ./iniciar.command (Mac, duplo clique) ou ./scripts/iniciar.sh [--forcar]
+# Uso: ./iniciar.command (Mac, duplo clique) ou ./scripts/iniciar.sh [--forcar] [--sem-github] [--assumir | --esperar]
+# --assumir: pede para o host atual desligar e assume quando o mundo chegar. --esperar: assume quando ele desligar.
+# --sem-github: usa so o Drive, para voltar a um mundo antigo de proposito.
 set -euo pipefail
 
 # Tudo dentro de main: o bash le o arquivo enquanto executa, e o git pull pode reescreve-lo.
@@ -10,7 +12,11 @@ main() {
   server="$root/server"
   tools="$root/tools"
   eu="$(hostname -s)"
-  forcar=0; [ "${1:-}" = "--forcar" ] && forcar=1
+  forcar=0; sem_github=0; assumir=0; esperar=0
+  case " $* " in *" --assumir "*) assumir=1 ;; esac
+  case " $* " in *" --esperar "*) esperar=1 ;; esac
+  case " $* " in *" --forcar "*) forcar=1 ;; esac
+  case " $* " in *" --sem-github "*) sem_github=1 ;; esac
   shopt -s nullglob
 
   # 1. Repo atualizado: pack e scripts novos chegam sozinhos.
@@ -32,7 +38,7 @@ main() {
     printf 'RAM=%s\nSYNC_DIR=""\nJAVA=java\n' "$ram" > "$root/config.env"
   fi
 
-  RAM=6G; SYNC_DIR=""; JAVA=java; SEM_DRIVE=""
+  RAM=6G; SYNC_DIR=""; JAVA=java; SEM_DRIVE=""; VAZIO_MINUTOS=30
   . "$root/config.env"
 
   # Pasta do Drive: acha sozinho; faltou, oferece instalar e configurar ("n" nao pergunta mais).
@@ -107,19 +113,21 @@ main() {
     esac
     lock="$SYNC_DIR/host.lock"
     estado="$SYNC_DIR/mundo.tar.gz"
+    [ $((assumir + esperar)) -eq 0 ] || esperar_entrega $assumir
     dono=""; [ -f "$lock" ] && dono="$(tr -d '[:space:]' < "$lock")"
     if [ -n "$dono" ] && [ "$dono" != "$eu" ] && [ $forcar -eq 0 ]; then
       die "Servidor ja esta ativo em '$dono'. Se tiver certeza que nao esta, rode com --forcar."
     fi
+    [ $forcar -eq 1 ] || conferir_espaco "$server" "$SYNC_DIR"
     # Trava ja era desta maquina = ultima sessao caiu sem enviar; o mundo local e o mais novo.
-    if [ "$dono" != "$eu" ] && [ -f "$estado" ]; then
-      echo "Baixando mundo da pasta sincronizada..."
-      # Copia da sessao (a cada 30 min) mais nova que o mundo.tar.gz = o ultimo host caiu antes do stop.
-      origem="$estado"; sessao="$SYNC_DIR/backups/sessao-atual.tar.gz"
-      if [ -f "$sessao" ] && [ "$sessao" -nt "$estado" ]; then
-        echo "O ultimo host caiu sem salvar: usando a copia da sessao de $(date -r "$sessao" '+%d/%m %H:%M' 2>/dev/null)."
-        origem="$sessao"
-      fi
+    origem=""
+    if [ "$dono" != "$eu" ]; then
+      escolher_mundo
+      [ -n "$origem" ] || [ ! -d "$server/world" ] || [ $forcar -eq 1 ] \
+        || die "Nenhum mundo na pasta do Drive, e o desta maquina pode ser antigo. Espere o Drive sincronizar. Para usar o daqui mesmo assim: --forcar."
+    fi
+    if [ -n "$origem" ]; then
+      echo "Baixando o mundo: $(basename "$origem"), de $(date -r "$origem" '+%d/%m %H:%M' 2>/dev/null)."
       # Extrai a parte e confere antes de mexer no mundo local ou pegar a trava: um arquivo corrompido
       # nao pode virar o mundo desta maquina (ele seria enviado por cima do bom no proximo stop).
       novo="$server/.mundo-novo"; rm -rf "$novo"; mkdir -p "$novo"
@@ -130,11 +138,11 @@ main() {
       fi
       if ! tar -xzf "$server/.mundo.tar.gz" -C "$novo" || [ ! -d "$novo/world" ]; then
         rm -rf "$novo" "$server/.mundo.tar.gz"
-        die "mundo.tar.gz corrompido. Copie o mais novo de $SYNC_DIR/backups por cima dele e rode de novo."
+        die "Mundo corrompido ($origem). Copie o mais novo de $SYNC_DIR/backups por cima do mundo.tar.gz e rode com --sem-github."
       fi
       if [ -d "$server/world" ]; then rm -rf "$server/world.bak"; mv "$server/world" "$server/world.bak"; fi
       for f in "$novo"/*; do rm -rf "${server:?}/$(basename "$f")"; mv "$f" "$server/"; done
-      rm -rf "$novo" "$server/.mundo.tar.gz"
+      rm -rf "$novo" "$server/.mundo.tar.gz" "$server/.mundo-github.tar.gz"
     fi
     # shortcut: a trava depende da nuvem ja ter sincronizado; dois hosts iniciando no mesmo minuto podem passar os dois.
     echo "$eu" > "$lock"
@@ -166,6 +174,10 @@ echo "Iniciando servidor com $RAM de RAM. Para desligar e salvar: digite 'stop',
 
   [ -z "$SYNC_DIR" ] || guardar_logs "$inicio" || echo "Nao copiei os logs da sessao para o Drive." >&2
   [ -z "$SYNC_DIR" ] || enviar_mundo
+  # Reiniciar: so depois do mundo enviado (trava solta). Recomeca o iniciar, que atualiza o repo e o pack.
+  if [ "${reiniciar:-0}" -eq 1 ] && [ ! -f "$SYNC_DIR/host.lock" ]; then
+    unset MINEZADA_REEXEC; exec "$root/scripts/iniciar.sh"
+  fi
 }
 
 die() { echo "ERRO: $*" >&2; exit 1; }
@@ -178,6 +190,8 @@ die() { echo "ERRO: $*" >&2; exit 1; }
 # O console do java e um FIFO: o teclado (cat) e a conferencia do jogadores.txt escrevem nele (issue #16). O fd 4
 # fica aberto ate o fim, entao o java nunca ve o console fechar.
 rodar_servidor() {
+  [ -z "${SYNC_DIR:-}" ] || rm -f "$SYNC_DIR/pedido.txt"  # sobra de antes nao vale
+  reiniciar=0
   mkdir -p "$server/logs"
   local fifo="$server/logs/console.fifo" n=0 teclado_pid
   rm -f "$fifo"; mkfifo "$fifo"
@@ -205,6 +219,7 @@ rodar_servidor() {
     # || true: o Ctrl+C tambem mata o $(...) que estiver rodando na conferencia, e com set -e o script saia sem
     # enviar o mundo (o java morria pelo fim da sessao e a trava ficava presa).
     n=$((n + 1)); [ $((n % ${intervalo:-30})) -ne 0 ] || recarregar_whitelist || true
+    [ $((n % ${intervalo:-30})) -ne 0 ] || conferir_pedido || true
     durante_sessao "$n" || true
   done
   wait "$java_pid" 2>/dev/null || true
@@ -213,6 +228,18 @@ rodar_servidor() {
   trap - INT TERM PIPE
   # Janela fechada durante o envio do mundo: o envio termina, com a saida no registro.
   trap 'exec >>"$server/logs/iniciar.log" 2>&1' HUP
+}
+
+# Pedido pela pasta do Drive, para quem nao esta na frente do host: pedido.txt com "reiniciar" ou "desligar".
+conferir_pedido() {
+  local p
+  [ -n "${SYNC_DIR:-}" ] && [ -f "$SYNC_DIR/pedido.txt" ] || return 0
+  p="$(tr -d '[:space:]' < "$SYNC_DIR/pedido.txt")"
+  case "$p" in reiniciar|desligar) ;; *) return 0 ;; esac
+  rm -f "$SYNC_DIR/pedido.txt"
+  echo "Pedido pela pasta do Drive: $p."
+  [ "$p" != reiniciar ] || reiniciar=1
+  echo "stop" >&4 2>/dev/null || true
 }
 
 # Com o servidor ligado: avisa o selo quando ele termina de abrir e depois a cada 10 minutos, e a cada 30 minutos
@@ -229,11 +256,34 @@ durante_sessao() {
     return 0
   fi
   t=$((n - pronto))
+  conferir_vazio "$t" || true
   [ $((t % 600)) -ne 0 ] || avisar_selo ligado &
   # foto_pid: o envio do mundo espera a foto acabar (senao a sessao-atual sairia mais nova que o mundo do stop).
   # Uma foto por vez: com a anterior ainda rodando, pula esta.
   [ $((t % ${intervalo_foto:-1800})) -ne 0 ] || [ $t -eq 0 ] || kill -0 "${foto_pid:-x}" 2>/dev/null \
     || { foto_do_mundo & foto_pid=$!; }
+}
+
+# Servidor vazio por VAZIO_MINUTOS (config.env; 0 desliga isso): manda stop, que salva e envia o mundo como sempre.
+# Pergunta "list" a cada 2 minutos e le a resposta antes da proxima. So vale resposta nova; o "]: " na frente da
+# frase impede que o chat se passe pelo servidor.
+conferir_vazio() {
+  local t=$1 L=${intervalo_lista:-120} limite=${vazio_seg:-$((${VAZIO_MINUTOS:-30} * 60))} linhas
+  [ "$limite" -gt 0 ] || return 0
+  if [ $((t % L)) -eq 0 ]; then
+    respostas="$(grep -c ']: There are [0-9]* of a max' "$server/logs/latest.log")" || true
+    echo "list" >&4 2>/dev/null || true
+  elif [ $((t % L)) -eq $((L - 1)) ]; then
+    linhas="$(grep ']: There are [0-9]* of a max' "$server/logs/latest.log")" || return 0
+    [ "$(printf '%s\n' "$linhas" | wc -l)" -gt "${respostas:-0}" ] || return 0
+    case "$(printf '%s\n' "$linhas" | tail -n 1)" in
+      *"]: There are 0 of a max"*) vazio_desde="${vazio_desde:-$(date +%s)}" ;;
+      *) vazio_desde=""; return 0 ;;
+    esac
+    [ $(($(date +%s) - vazio_desde)) -ge "$limite" ] || return 0
+    echo "Ninguem no servidor ha $((limite / 60)) minutos: desligando."
+    vazio_desde=""; echo "stop" >&4 2>/dev/null || true
+  fi
 }
 
 # Pede a consulta do selo agora (scripts/Selo.java). Sem dispatch.txt no Drive, nada.
@@ -281,6 +331,69 @@ guardar_logs() {
   return 0
 }
 
+# Espaco antes de pegar a trava: sem ele o stop nao grava o mundo, ou o Drive nao sobe. Cada stop cria o mundo e um
+# backup novos; folga de 4 mundos, no minimo 2 GB.
+conferir_espaco() {
+  local p livre mundo precisa
+  mundo="$(wc -c < "$SYNC_DIR/mundo.tar.gz" 2>/dev/null || echo 0)"
+  precisa=$((mundo * 4 / 1024)); [ "$precisa" -ge "${minimo_kb:-2097152}" ] || precisa=${minimo_kb:-2097152}
+  for p in "$@"; do
+    mkdir -p "$p" 2>/dev/null || true
+    livre="$(df -Pk "$p" 2>/dev/null | awk 'NR==2 {print $4}')"
+    [ -z "$livre" ] || [ "$livre" -ge "$precisa" ] \
+      || die "Pouco espaco em $p: $((livre / 1024)) MB livres, preciso de $((precisa / 1024)) MB. Libere espaco (no Drive: lixeira e arquivos grandes) ou deixe outra pessoa hospedar."
+  done
+}
+
+# Troca de host: esta maquina ja se preparou; espera o outro soltar a trava e o mundo dele chegar inteiro (o
+# mundo.sha256 do stop confere se o Drive terminou de sincronizar). Com 1 tambem pede o desligamento.
+esperar_entrega() {
+  local lock="$SYNC_DIR/host.lock" estado="$SYNC_DIR/mundo.tar.gz" soma="$SYNC_DIR/mundo.sha256" dono="" quer fim
+  [ ! -f "$lock" ] || dono="$(tr -d '[:space:]' < "$lock")"
+  [ "$dono" != "$eu" ] || return 0
+  if [ -n "$dono" ] && [ "$1" -eq 1 ]; then echo desligar > "$SYNC_DIR/pedido.txt"; echo "Pedi para '$dono' desligar."; fi
+  echo "Esperando o mundo chegar. Pode deixar esta janela aberta."
+  fim=$(($(date +%s) + ${limite_entrega:-1200}))
+  while [ "$(date +%s)" -lt "$fim" ]; do
+    if [ ! -f "$lock" ]; then
+      [ -f "$soma" ] || return 0
+      quer="$(tr -d '[:space:]' < "$soma" | tr 'A-F' 'a-f')"
+      [ "$(sha256 "$estado" 2>/dev/null)" != "$quer" ] || return 0
+    fi
+    sleep "${passo_entrega:-5}"
+  done
+  die "O mundo nao chegou a tempo. Veja se o outro host desligou e se os dois Drives estao sincronizando (e com espaco)."
+}
+
+# Escolhe de onde vem o mundo (preenche origem; vazio = nenhum): mundo.tar.gz, ou a copia da sessao se for mais
+# nova (o ultimo host caiu antes do stop); sem mundo.tar.gz, o backup mais novo. A reserva no GitHub ganha se for
+# mais nova: pega o caso do host com Drive cheio, cujo envio nunca chega aqui.
+escolher_mundo() {
+  local estado="$SYNC_DIR/mundo.tar.gz" sessao="$SYNC_DIR/backups/sessao-atual.tar.gz" gh="$server/.mundo-github.tar.gz"
+  local depois=0 id reset f
+  origem=""
+  if [ -f "$estado" ]; then
+    origem="$estado"
+    if [ -f "$sessao" ] && [ "$sessao" -nt "$estado" ]; then origem="$sessao"; fi
+  else
+    for f in "$SYNC_DIR"/backups/*.tar.gz; do
+      [ -f "$f" ] || continue
+      if [ -z "$origem" ] || [ "$f" -nt "$origem" ]; then origem="$f"; fi
+    done
+  fi
+  mkdir -p "$server"; rm -f "$gh"
+  [ "${sem_github:-0}" -eq 0 ] || return 0
+  [ -z "$origem" ] || depois="$(modificado "$origem")"
+  # Copia de antes do ultimo reset nao volta.
+  id="$(sed -n 's/^mundo-\([0-9]\{8\}-[0-9]\{4\}\).*/\1/p' "$root/modpack/arquivos/mundo-id.txt" 2>/dev/null | head -n 1)"
+  if [ -n "$id" ]; then
+    reset="$(date -j -f '%Y%m%d-%H%M%S' "${id}00" +%s 2>/dev/null || date -d "${id%-*} ${id#*-}" +%s)"
+    [ "$reset" -le "$depois" ] || depois="$reset"
+  fi
+  "${JAVA:-java}" "$(dirname "${BASH_SOURCE[0]}")/MundoGithub.java" --baixar "$SYNC_DIR" "$gh" "$depois" || true
+  [ ! -f "$gh" ] || origem="$gh"
+}
+
 # Envia o mundo para a pasta sincronizada, guarda os 5 ultimos e libera a trava.
 enviar_mundo() {
   local estado="$SYNC_DIR/mundo.tar.gz" f itens
@@ -291,6 +404,7 @@ enviar_mundo() {
   # COPYFILE_DISABLE: o tar do macOS nao embute arquivos ._* (metadados) que iriam parar no Windows.
   if COPYFILE_DISABLE=1 tar -czf "$estado.tmp" -C "$server" "${itens[@]}"; then
     mv -f "$estado.tmp" "$estado"
+    sha256 "$estado" > "$SYNC_DIR/mundo.sha256"
     # Guarda os 5 ultimos mundos com data, caso um envio saia corrompido.
     mkdir -p "$SYNC_DIR/backups"
     cp "$estado" "$SYNC_DIR/backups/mundo-$(date +%Y%m%d-%H%M).tar.gz"

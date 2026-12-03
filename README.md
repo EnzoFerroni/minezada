@@ -79,7 +79,7 @@ curl -fsSL https://raw.githubusercontent.com/EnzoFerroni/minezada/main/logs.sh |
 <!-- requisitos:inicio -->
 | | Quanto |
 |---|---|
-| Download dos mods, pacotes de recursos e shaders | 910 MB (278 arquivos) |
+| Download dos mods, pacotes de recursos e shaders | 911 MB (278 arquivos) |
 | Espaço no disco depois de instalado | cerca de 3 GB (com Minecraft, Java e o Prism; medido em 28/11/2026) |
 | RAM do computador | 8 GB no mínimo (apertado), 16 GB recomendado. Detalhes e testes em [docs/requisitos.md](docs/requisitos.md) |
 | RAM que o jogo usa | 3 GB em computador com menos de 12 GB, 4 GB de 12 a 15 GB, 6 GB com 16 GB ou mais |
@@ -118,6 +118,6 @@ Cada [versão](https://github.com/EnzoFerroni/minezada/releases/latest) traz um 
 
 ---
 
-<sub>[Mods](docs/mods.md) · [Hospedar o servidor](docs/hospedar.md) · [Ideias e problemas](https://github.com/EnzoFerroni/minezada/issues/new/choose) · [Como mexer no projeto](.github/CONTRIBUTING.md) · [Versões](https://github.com/EnzoFerroni/minezada/releases) · [Decisões](docs/decisoes.md)</sub>
+<sub>[Mods](docs/mods.md) · [Hospedar o servidor](docs/hospedar.md) · [Comandos e whitelist](docs/comandos.md) · [Ideias e problemas](https://github.com/EnzoFerroni/minezada/issues/new/choose) · [Como mexer no projeto](.github/CONTRIBUTING.md) · [Versões](https://github.com/EnzoFerroni/minezada/releases) · [Decisões](docs/decisoes.md)</sub>
 
 <sub>Código e documentação sob a [licença MIT](LICENSE). Os mods não ficam neste repositório: o jogo baixa cada um do Modrinth ou do CurseForge (só os que o autor libera), com a licença de cada autor. O zip do Prism traz o [packwiz-installer](https://github.com/packwiz/packwiz-installer) (MIT).</sub>
