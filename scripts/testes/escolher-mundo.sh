@@ -16,5 +16,7 @@ touch -t 202601030000 "$SYNC_DIR/mundo.tar.gz"
 espera mundo.tar.gz "mundo.tar.gz mais novo"
 touch -t 202601040000 "$SYNC_DIR/backups/sessao-atual.tar.gz"
 espera sessao-atual.tar.gz "host caiu: copia da sessao mais nova"
+(minimo_kb=1; conferir_espaco "$server" "$SYNC_DIR") || { echo "FALHA espaco: recusou com disco livre"; falhou=1; }
+if (minimo_kb=999999999999; conferir_espaco "$server") 2>/dev/null; then echo "FALHA espaco: aceitou sem espaco"; falhou=1; fi
 [ $falhou -eq 0 ] && echo "ok    escolher mundo"
 exit $falhou

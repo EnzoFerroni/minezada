@@ -114,6 +114,7 @@ main() {
     if [ -n "$dono" ] && [ "$dono" != "$eu" ] && [ $forcar -eq 0 ]; then
       die "Servidor ja esta ativo em '$dono'. Se tiver certeza que nao esta, rode com --forcar."
     fi
+    [ $forcar -eq 1 ] || conferir_espaco "$server" "$SYNC_DIR"
     # Trava ja era desta maquina = ultima sessao caiu sem enviar; o mundo local e o mais novo.
     origem=""
     if [ "$dono" != "$eu" ]; then
@@ -169,6 +170,10 @@ echo "Iniciando servidor com $RAM de RAM. Para desligar e salvar: digite 'stop',
 
   [ -z "$SYNC_DIR" ] || guardar_logs "$inicio" || echo "Nao copiei os logs da sessao para o Drive." >&2
   [ -z "$SYNC_DIR" ] || enviar_mundo
+  # Reiniciar: so depois do mundo enviado (trava solta). Recomeca o iniciar, que atualiza o repo e o pack.
+  if [ "${reiniciar:-0}" -eq 1 ] && [ ! -f "$SYNC_DIR/host.lock" ]; then
+    unset MINEZADA_REEXEC; exec "$root/scripts/iniciar.sh"
+  fi
 }
 
 die() { echo "ERRO: $*" >&2; exit 1; }
@@ -181,6 +186,8 @@ die() { echo "ERRO: $*" >&2; exit 1; }
 # O console do java e um FIFO: o teclado (cat) e a conferencia do jogadores.txt escrevem nele (issue #16). O fd 4
 # fica aberto ate o fim, entao o java nunca ve o console fechar.
 rodar_servidor() {
+  [ -z "${SYNC_DIR:-}" ] || rm -f "$SYNC_DIR/pedido.txt"  # sobra de antes nao vale
+  reiniciar=0
   mkdir -p "$server/logs"
   local fifo="$server/logs/console.fifo" n=0 teclado_pid
   rm -f "$fifo"; mkfifo "$fifo"
@@ -208,6 +215,7 @@ rodar_servidor() {
     # || true: o Ctrl+C tambem mata o $(...) que estiver rodando na conferencia, e com set -e o script saia sem
     # enviar o mundo (o java morria pelo fim da sessao e a trava ficava presa).
     n=$((n + 1)); [ $((n % ${intervalo:-30})) -ne 0 ] || recarregar_whitelist || true
+    [ $((n % ${intervalo:-30})) -ne 0 ] || conferir_pedido || true
     durante_sessao "$n" || true
   done
   wait "$java_pid" 2>/dev/null || true
@@ -216,6 +224,18 @@ rodar_servidor() {
   trap - INT TERM PIPE
   # Janela fechada durante o envio do mundo: o envio termina, com a saida no registro.
   trap 'exec >>"$server/logs/iniciar.log" 2>&1' HUP
+}
+
+# Pedido pela pasta do Drive, para quem nao esta na frente do host: pedido.txt com "reiniciar" ou "desligar".
+conferir_pedido() {
+  local p
+  [ -n "${SYNC_DIR:-}" ] && [ -f "$SYNC_DIR/pedido.txt" ] || return 0
+  p="$(tr -d '[:space:]' < "$SYNC_DIR/pedido.txt")"
+  case "$p" in reiniciar|desligar) ;; *) return 0 ;; esac
+  rm -f "$SYNC_DIR/pedido.txt"
+  echo "Pedido pela pasta do Drive: $p."
+  [ "$p" != reiniciar ] || reiniciar=1
+  echo "stop" >&4 2>/dev/null || true
 }
 
 # Com o servidor ligado: avisa o selo quando ele termina de abrir e depois a cada 10 minutos, e a cada 30 minutos
@@ -305,6 +325,20 @@ guardar_logs() {
     while read -r f; do cp "$f" "$destino/" || true; done
   ls -1d "$SYNC_DIR"/logs/*/ 2>/dev/null | sort -r | tail -n +21 | while read -r f; do rm -rf "$f"; done
   return 0
+}
+
+# Espaco antes de pegar a trava: sem ele o stop nao grava o mundo, ou o Drive nao sobe. Cada stop cria o mundo e um
+# backup novos; folga de 4 mundos, no minimo 2 GB.
+conferir_espaco() {
+  local p livre mundo precisa
+  mundo="$(wc -c < "$SYNC_DIR/mundo.tar.gz" 2>/dev/null || echo 0)"
+  precisa=$((mundo * 4 / 1024)); [ "$precisa" -ge "${minimo_kb:-2097152}" ] || precisa=${minimo_kb:-2097152}
+  for p in "$@"; do
+    mkdir -p "$p" 2>/dev/null || true
+    livre="$(df -Pk "$p" 2>/dev/null | awk 'NR==2 {print $4}')"
+    [ -z "$livre" ] || [ "$livre" -ge "$precisa" ] \
+      || die "Pouco espaco em $p: $((livre / 1024)) MB livres, preciso de $((precisa / 1024)) MB. Libere espaco (no Drive: lixeira e arquivos grandes) ou deixe outra pessoa hospedar."
+  done
 }
 
 # Escolhe de onde vem o mundo (preenche origem; vazio = nenhum): mundo.tar.gz, ou a copia da sessao se for mais

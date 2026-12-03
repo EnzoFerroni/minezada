@@ -268,6 +268,16 @@ if (-not $Rodar) {
         if ($dono -and $dono -ne $eu -and -not $Forcar) {
             throw "Servidor ja esta ativo em '$dono'. Se tiver certeza que nao esta, rode com -Forcar."
         }
+        # Espaco antes de pegar a trava: sem ele o stop nao grava o mundo, ou o Drive nao sobe. Cada stop cria o mundo
+        # e um backup novos; folga de 4 mundos, no minimo 2 GB. No Drive de letra propria o Windows mostra a cota da conta.
+        $mundoBytes = [long](Get-Item $estado -ErrorAction SilentlyContinue).Length
+        $precisa = [Math]::Max(2GB, 4 * $mundoBytes)
+        foreach ($p in $server, $sync) {
+            $livre = (New-Object IO.DriveInfo ([IO.Path]::GetPathRoot([IO.Path]::GetFullPath($p)))).AvailableFreeSpace
+            if ($livre -lt $precisa -and -not $Forcar) {
+                throw ("Pouco espaco em {0}: {1:N1} GB livres, preciso de {2:N1} GB. Libere espaco (no Drive: lixeira e arquivos grandes) ou deixe outra pessoa hospedar." -f $p, ($livre / 1GB), ($precisa / 1GB))
+            }
+        }
         # Trava ja era desta maquina = ultima sessao caiu sem enviar; o mundo local e o mais novo.
         $origem = $null
         if ($dono -ne $eu) {
@@ -425,6 +435,20 @@ function Conferir-Vazio($t) {
     try { $proc.StandardInput.WriteLine('stop') } catch { }
 }
 
+# Pedido pela pasta do Drive, para quem nao esta na frente do host: pedido.txt com "reiniciar" ou "desligar".
+$pedido = if ($sync) { Join-Path $sync 'pedido.txt' }
+$reiniciar = $false
+if ($pedido) { Remove-Item $pedido -ErrorAction SilentlyContinue }  # sobra de antes nao vale
+function Conferir-Pedido {
+    if (-not $pedido -or -not (Test-Path $pedido)) { return }
+    $p = "$(Get-Content $pedido -Raw -ErrorAction SilentlyContinue)".Trim()
+    if ($p -ne 'reiniciar' -and $p -ne 'desligar') { return }
+    Remove-Item $pedido -ErrorAction SilentlyContinue
+    Write-Host "Pedido pela pasta do Drive: $p."
+    $script:reiniciar = $p -eq 'reiniciar'
+    try { $proc.StandardInput.WriteLine('stop') } catch { }
+}
+
 Push-Location $server
 try {
     # 6. Rede: tuneis da Cloudflare e do playit. Quem esta nesta maquina entra por localhost; o resto, pelo tunel.
@@ -455,6 +479,7 @@ try {
     $wlog = Join-Path $server 'logs\latest.log'
     while (-not $proc.WaitForExit(30000)) {
         $voltas++
+        Conferir-Pedido
         if (-not $pronto) {
             if ((Test-Path $wlog) -and (Get-Item $wlog).LastWriteTime -ge $inicio -and (Select-String -Quiet -SimpleMatch 'Done (' $wlog)) {
                 $pronto = $voltas
@@ -533,4 +558,10 @@ finally {
             & $cfg.JAVA (Join-Path $PSScriptRoot 'MundoGithub.java') $estado $sync | ForEach-Object { Write-Host $_ }
         }
     }
+}
+
+# Reiniciar: so depois do mundo enviado (trava solta). Abre o iniciar do comeco, que atualiza o repo e o pack.
+if ($reiniciar -and -not (Test-Path $lock)) {
+    $env:MINEZADA_REEXEC = $null
+    Start-Process powershell -ArgumentList '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', "`"$PSCommandPath`""
 }

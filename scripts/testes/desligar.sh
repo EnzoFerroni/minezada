@@ -8,7 +8,7 @@ aqui="$(cd "$(dirname "$0")" && pwd)"
 raiz="$(cd "$aqui/../.." && pwd)"
 falhas=0
 
-# caso NOME: stop | ctrlc | janela | whitelist | foto | vazio | cheio
+# caso NOME: stop | ctrlc | janela | whitelist | foto | vazio | cheio | pedido
 caso() {
   local nome="$1" t spid erro=""
   t="$(mktemp -d)"
@@ -60,6 +60,7 @@ EOF
       foto)
         for _ in $(seq 1 60); do grep -q 'save-off' "$t/server/console.txt" 2>/dev/null && break; sleep 0.5; done
         printf 'stop\n' >> "$t/entrada" ;;
+      pedido) sleep 1.2; echo reiniciar > "$t/sync/pedido.txt" ;;
       vazio) ;;  # ninguem digita nada: o script desliga sozinho
       cheio) sleep 12; [ ! -f "$t/server/salvo" ] || touch "$t/desligou-cheio"; printf 'stop\n' >> "$t/entrada" ;;
       ctrlc) printf '\003' >> "$t/entrada" ;;
@@ -103,4 +104,5 @@ caso whitelist
 caso foto
 caso vazio
 caso cheio
+caso pedido
 [ $falhas -eq 0 ] || { echo "$falhas caso(s) falharam."; exit 1; }
