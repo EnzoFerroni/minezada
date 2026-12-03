@@ -47,6 +47,8 @@ salva, o mundo volta para o Drive (com backup dos 5 últimos) e a trava é liber
 
 ## Liberar jogadores
 
+Passo a passo curto em [comandos.md](comandos.md). Aqui, como funciona.
+
 1. Abra `jogadores.txt` na pasta `minezada` do Drive.
 2. Escreva o nick numa linha nova, **igual ao do jogo, com as maiúsculas** (`Nick op` também dá
    admin). Não sabe o nick exato? Peça para a pessoa tentar entrar: o console mostra
@@ -198,16 +200,9 @@ pré-gerar o mundo).
   `jogadores.txt`.
 - Nenhuma porta fica aberta no roteador e o IP de casa não aparece. Mais seguro ainda: desligue o UPnP no roteador.
 
-## Comandos úteis (no campo de comando da janela do servidor)
+## Comandos
 
-| Comando | Para quê |
-|---------|----------|
-| `stop` (ou fechar a janela) | Desligar e enviar o mundo |
-| `whitelist remove Nick` | Tirar alguém (e apagar do `jogadores.txt`) |
-| `auth setpassword Nick nova nova` | Trocar a senha de quem esqueceu |
-| `auth remove Nick` | Apagar o cadastro de senha |
-| `chunky radius 1000` e `chunky start` | Pré-gerar o terreno (`chunky pause` / `chunky continue`; ver docs/manutencao.md) |
-| `spark profiler start`, 1 min, `spark profiler stop` | Servidor lento: gera um link mostrando o que pesa |
+Lista completa, com o passo a passo da whitelist, em [comandos.md](comandos.md).
 
 ## Mudar o pack
 

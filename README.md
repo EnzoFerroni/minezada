@@ -118,6 +118,6 @@ Cada [versão](https://github.com/EnzoFerroni/minezada/releases/latest) traz um 
 
 ---
 
-<sub>[Mods](docs/mods.md) · [Hospedar o servidor](docs/hospedar.md) · [Ideias e problemas](https://github.com/EnzoFerroni/minezada/issues/new/choose) · [Como mexer no projeto](.github/CONTRIBUTING.md) · [Versões](https://github.com/EnzoFerroni/minezada/releases) · [Decisões](docs/decisoes.md)</sub>
+<sub>[Mods](docs/mods.md) · [Hospedar o servidor](docs/hospedar.md) · [Comandos e whitelist](docs/comandos.md) · [Ideias e problemas](https://github.com/EnzoFerroni/minezada/issues/new/choose) · [Como mexer no projeto](.github/CONTRIBUTING.md) · [Versões](https://github.com/EnzoFerroni/minezada/releases) · [Decisões](docs/decisoes.md)</sub>
 
 <sub>Código e documentação sob a [licença MIT](LICENSE). Os mods não ficam neste repositório: o jogo baixa cada um do Modrinth ou do CurseForge (só os que o autor libera), com a licença de cada autor. O zip do Prism traz o [packwiz-installer](https://github.com/packwiz/packwiz-installer) (MIT).</sub>
