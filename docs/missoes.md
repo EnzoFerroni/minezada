@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-38 capitulos, 718 missoes. Mods: 129 ok, 0 abaixo da meta, 26 faltando, 102 sem necessidade de missao. Traducao: 32 mods abaixo de 100% em pt-BR.
+38 capitulos, 718 missoes. Mods: 129 ok, 0 abaixo da meta, 26 faltando, 102 sem necessidade de missao. Traducao: 35 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -74,7 +74,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Comida e fazenda | Sushi Go Crafting (`sushigocrafting`) | 71 | 0/5 | **falta** | 100% |  |
 | Comida e fazenda | Tobacconist (`cf:896915`) | 281 | 7/4 | ok | 84% | Utilidades |
 | Comida e fazenda | Twilight's Flavor & Delight (`twilight-delight`) | 252 | 32/10 | ok | 89% | Cozinha e fazenda, Dimensões, Primeiros passos, Twilight Forest |
-| Construção e decoração | Amendments (`amendments`) | 15 | 5/3 | ok | 96% | Construir |
+| Construção e decoração | Amendments (`amendments`) | 15 | 5/3 | ok | 93% | Construir |
 | Construção e decoração | Beautify! (`beautify`) | 53 | 7/5 | ok | 100% | Construir, Decorar |
 | Construção e decoração | Bubblellaneous (`bubblellaneous`) | 0 | 2/1 | ok | - | Configurar o jogo, Decorar |
 | Construção e decoração | Building Gadgets (`cf:298187`) | 9 | 4/3 | ok | 100% | Decorar, Utilidades |
@@ -106,7 +106,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Create: addons | Create Railways Navigator (`create-railways-navigator`) | 11 | 3/3 | ok | 79% | Create: addons |
 | Create: addons | Create Slice & Dice (`slice-and-dice`) | 4 | 7/3 | ok | 0% | Cozinha e fazenda, Create: addons |
 | Create: addons | Create: Central Kitchen (`create-central-kitchen`) | 0 | 13/1 | ok | 100% | Cozinha e fazenda, Create: addons, Primeiros passos |
-| Create: addons | Create: Connected (`create-connected`) | 121 | 10/5 | ok | 100% | Create: addons |
+| Create: addons | Create: Connected (`create-connected`) | 121 | 10/5 | ok | 99% | Create: addons |
 | Create: addons | Create: Copycats+ (`copycats`) | 48 | 2/2 | ok | 100% | Create: addons |
 | Create: addons | Create: Dreams & Desires (`create-dreams-and-desires`) | 105 | 5/5 | ok | 100% | Create: addons |
 | Create: addons | Create: Enchantment Industry (`create-enchantment-industry`) | 34 | 5/5 | ok | 100% | Create: addons |
@@ -143,7 +143,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Estruturas | YUNG's Bridges (`yungs-bridges`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | - |  |
 | Estruturas | YUNG's Extras (`yungs-extras`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | - |  |
 | Ferramentas | Advanced Netherite (`advanced-netherite`) | 44 | 3/3 | ok | 100% | Utilidades |
-| Ferramentas | Aperture Innovations - Portal Gun (`aperture-innovations`) | 20 | 3/3 | ok | 100% | Utilidades |
+| Ferramentas | Aperture Innovations - Portal Gun (`aperture-innovations`) | 21 | 3/3 | ok | 99% | Utilidades |
 | Ferramentas | FTB Ultimine (NeoForge) (`cf:386134`) | 1 | 2/2 | ok | 100% | Utilidades |
 | Interface e controles | Chat Heads (`chat-heads`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
 | Interface e controles | Controlling (`controlling`) | 0 | 2/1 | ok | 100% | Configurar o jogo, Primeiros passos |
@@ -198,7 +198,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Servidor e login | Immersive Melodies (`immersive-melodies`) | 11 | 0/3 | **falta** | 100% |  |
 | Servidor e login | MixAuth (`mixauth`) | 0 | 0/1 | nao precisa (servidor, login ou skin) | 100% |  |
 | Servidor e login | Modflared (`modflared`) | 0 | 0/1 | nao precisa (servidor, login ou skin) | 0% |  |
-| Servidor e login | Open Parties and Claims (`open-parties-and-claims`) | 0 | 2/1 | ok | 100% | Jogar junto |
+| Servidor e login | Open Parties and Claims (`open-parties-and-claims`) | 0 | 2/1 | ok | 89% | Jogar junto |
 | Servidor e login | Skin Restorer (`skinrestorer`) | 0 | 0/1 | nao precisa (servidor, login ou skin) | 100% |  |
 | Servidor e login | Yeetus Experimentus (`yeetus-experimentus`) | 0 | 0/1 | nao precisa (desempenho) | - |  |
 | Tecnologia | Create (`create`) | 742 | 84/10 | ok | 100% | Create 1: o básico, Create 2: primeiras máquinas, Create 3: era do latão, Create 4: fluidos e vapor, Create 5: trens, Create 6: logística, Create: ferramentas, Jornada |

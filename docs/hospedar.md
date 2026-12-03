@@ -47,6 +47,8 @@ salva, o mundo volta para o Drive (com backup dos 5 últimos) e a trava é liber
 
 ## Liberar jogadores
 
+Passo a passo curto em [comandos.md](comandos.md). Aqui, como funciona.
+
 1. Abra `jogadores.txt` na pasta `minezada` do Drive.
 2. Escreva o nick numa linha nova, **igual ao do jogo, com as maiúsculas** (`Nick op` também dá
    admin). Não sabe o nick exato? Peça para a pessoa tentar entrar: o console mostra
@@ -143,6 +145,43 @@ A cada 30 minutos com o servidor ligado, a cópia do mundo vai também para `bac
 (segurança se o host cair). Se essa cópia for mais nova que o `mundo.tar.gz` (o último host caiu antes do `stop`),
 o próximo `iniciar` usa ela sozinho.
 
+## Drive cheio ou sem sincronizar
+
+Antes de pegar a trava, o `iniciar` confere o espaço livre (4 vezes o tamanho do mundo, no mínimo 2 GB) e para se
+faltar. No Windows vale para o disco e para o Drive. No Mac só o disco é conferido com certeza: confira a cota em
+[one.google.com/storage](https://one.google.com/storage) antes de hospedar.
+
+O mundo também vai para um repositório privado no GitHub (a cada 30 minutos e no `stop`; ficam as seis últimas
+cópias), que não ocupa o Drive de ninguém. Ao iniciar, se essa cópia for mais nova que a do Drive, o `iniciar` baixa
+ela sozinho: é o que salva a sessão quando o Drive de quem hospedou está cheio. Se o Drive não tiver mundo nenhum
+e a máquina tiver um mundo antigo, ele para e avisa.
+
+Para voltar de propósito a um mundo antigo, copie o backup por cima do `mundo.tar.gz` e rode `iniciar.bat -SemGithub`
+/ `iniciar.command --sem-github`.
+
+## Reiniciar ou desligar de longe
+
+Crie na pasta `minezada` do Drive um arquivo `pedido.txt` com a palavra `reiniciar` ou `desligar`. O host lê em até
+30 segundos (depois que o Drive sincronizar), apaga o arquivo e faz o `stop` normal. `reiniciar` volta a abrir o
+servidor já com o pack e os scripts novos. Não liga um servidor desligado.
+
+## Passar o host para outra máquina
+
+Na máquina que vai assumir, com o servidor ainda ligado na outra:
+
+- Mac: `./iniciar.command --assumir`
+- Windows: `iniciar.bat -Assumir`
+
+Ela instala o que faltar, pede o desligamento, espera o mundo chegar inteiro pelo Drive e abre o servidor. A queda é
+o tempo de salvar, subir e baixar o mundo, que depende da internet das duas. Com `--esperar` / `-Esperar` ela não pede
+nada: fica de prontidão e assume quando você der `stop` na outra.
+
+## Servidor vazio
+
+Sem ninguém jogando por 30 minutos, o `iniciar` desliga o servidor sozinho: salva, envia o mundo e solta a trava,
+igual ao `stop`. Mude em `config.env` com `VAZIO_MINUTOS=60`; `VAZIO_MINUTOS=0` deixa ligado sempre (use assim para
+pré-gerar o mundo).
+
 ## Trocar de host
 
 - Espere o Drive sincronizar antes de iniciar em outra máquina.
@@ -161,16 +200,9 @@ o próximo `iniciar` usa ela sozinho.
   `jogadores.txt`.
 - Nenhuma porta fica aberta no roteador e o IP de casa não aparece. Mais seguro ainda: desligue o UPnP no roteador.
 
-## Comandos úteis (no campo de comando da janela do servidor)
+## Comandos
 
-| Comando | Para quê |
-|---------|----------|
-| `stop` (ou fechar a janela) | Desligar e enviar o mundo |
-| `whitelist remove Nick` | Tirar alguém (e apagar do `jogadores.txt`) |
-| `auth setpassword Nick nova nova` | Trocar a senha de quem esqueceu |
-| `auth remove Nick` | Apagar o cadastro de senha |
-| `chunky radius 1000` e `chunky start` | Pré-gerar o terreno (`chunky pause` / `chunky continue`; ver docs/manutencao.md) |
-| `spark profiler start`, 1 min, `spark profiler stop` | Servidor lento: gera um link mostrando o que pesa |
+Lista completa, com o passo a passo da whitelist, em [comandos.md](comandos.md).
 
 ## Mudar o pack
 

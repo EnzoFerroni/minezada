@@ -44,18 +44,30 @@ public class MundoGithubTeste {
         assets.put(2, "mundo-20260301-100000.tar.gz");
         assets.put(3, "outra-coisa.zip");
         assets.put(4, "mundo-20260201-100000.tar.gz");
+        for (int i = 5; i < 9; i++) assets.put(i, "mundo-2026030" + i + "-100000.tar.gz");
         s = roda(mundo, drive);
         if (s != 0) erros.add("envio: saiu com " + s);
         if (!temRelease) erros.add("envio: o release nao foi criado");
         if (recebido == null || !Arrays.equals(recebido, conteudo)) erros.add("envio: o arquivo chegou diferente");
         if (!apagados.equals(List.of(4, 1))) erros.add("envio: apagou " + apagados + ", esperado [4, 1]");
-        if (!assets.containsKey(2) || !assets.containsKey(3) || assets.size() != 3) erros.add("envio: ficaram " + assets.values());
+        if (!assets.containsKey(3) || assets.size() != 7) erros.add("envio: ficaram " + assets.values());
 
         // Sem dispatch.txt a pagina nao e avisada; com ele, o envio pede a Action pagina.yml do repositorio dele.
         if (paginas != 0) erros.add("aviso da pagina sem dispatch.txt");
         Files.writeString(drive.resolve("dispatch.txt"), "token-de-teste\nalguem/pack-teste\n");
         s = roda(mundo, drive);
         if (s != 0 || paginas != 1) erros.add("aviso da pagina: saiu com " + s + " e avisou " + paginas + " vez(es)");
+
+        // Reserva do Drive: so baixa se a copia do GitHub for mais de 2 minutos mais nova.
+        Path destino = drive.resolve("baixado.tar.gz");
+        assets.clear();
+        assets.put(9, "mundo-20260401-120000.tar.gz");
+        long data = java.time.Instant.parse("2026-04-01T12:00:00Z").getEpochSecond();
+        s = roda("--baixar", drive.toString(), destino.toString(), String.valueOf(data - 60));
+        if (s != 0 || Files.exists(destino)) erros.add("baixar: trouxe copia que nao e mais nova (saiu com " + s + ")");
+        s = roda("--baixar", drive.toString(), destino.toString(), String.valueOf(data - 3600));
+        if (s != 0 || !Files.exists(destino) || !Arrays.equals(Files.readAllBytes(destino), conteudo)) erros.add("baixar: nao trouxe a copia mais nova (saiu com " + s + ")");
+        else if (Files.getLastModifiedTime(destino).toInstant().getEpochSecond() != data) erros.add("baixar: data do arquivo errada");
 
         // Token que nao vale mais: avisa e sai com 1.
         tokenVale = false;
@@ -70,9 +82,13 @@ public class MundoGithubTeste {
         System.out.println("ok    mundo no GitHub");
     }
 
-    static int roda(Path mundo, Path drive) throws Exception {
+    static int roda(Path mundo, Path drive) throws Exception { return roda(mundo.toString(), drive.toString()); }
+
+    static int roda(String... a) throws Exception {
         String java = Path.of(System.getProperty("java.home"), "bin", "java").toString();
-        ProcessBuilder pb = new ProcessBuilder(java, "scripts/MundoGithub.java", mundo.toString(), drive.toString()).inheritIO();
+        List<String> cmd = new ArrayList<>(List.of(java, "scripts/MundoGithub.java"));
+        cmd.addAll(Arrays.asList(a));
+        ProcessBuilder pb = new ProcessBuilder(cmd).inheritIO();
         pb.environment().put("MINEZADA_API", base);
         return pb.start().waitFor();
     }
@@ -105,9 +121,13 @@ public class MundoGithubTeste {
             for (var e : assets.entrySet()) {
                 if (b.length() > 1) b.append(',');
                 b.append("{\"id\": ").append(e.getKey()).append(", \"name\": \"").append(e.getValue())
-                    .append("\", \"uploader\": {\"login\": \"x\", \"id\": 1}}");
+                    .append("\", \"size\": 300000, \"uploader\": {\"login\": \"x\", \"id\": 1}}");
             }
             manda(x, 200, b.append(']').toString());
+        } else if (m.equals("GET") && p.equals("/repos/alguem/mundo-teste/releases/assets/9")) {
+            x.sendResponseHeaders(200, recebido.length);
+            x.getResponseBody().write(recebido);
+            x.close();
         } else if (m.equals("DELETE") && p.startsWith("/repos/alguem/mundo-teste/releases/assets/")) {
             int id = Integer.parseInt(p.substring(p.lastIndexOf('/') + 1));
             apagados.add(id);
