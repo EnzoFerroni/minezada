@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Faz tudo para hospedar: atualiza o repo, instala Java, cria config.env, instala/atualiza o pack,
 # puxa o mundo da pasta sincronizada, liga os tuneis (Cloudflare e playit), roda e devolve o mundo.
-# Uso: ./iniciar.command (Mac, duplo clique) ou ./scripts/iniciar.sh [--forcar]
+# Uso: ./iniciar.command (Mac, duplo clique) ou ./scripts/iniciar.sh [--forcar] [--sem-github]
+# --sem-github: usa so o Drive, para voltar a um mundo antigo de proposito.
 set -euo pipefail
 
 # Tudo dentro de main: o bash le o arquivo enquanto executa, e o git pull pode reescreve-lo.
@@ -10,7 +11,9 @@ main() {
   server="$root/server"
   tools="$root/tools"
   eu="$(hostname -s)"
-  forcar=0; [ "${1:-}" = "--forcar" ] && forcar=1
+  forcar=0; sem_github=0
+  case " $* " in *" --forcar "*) forcar=1 ;; esac
+  case " $* " in *" --sem-github "*) sem_github=1 ;; esac
   shopt -s nullglob
 
   # 1. Repo atualizado: pack e scripts novos chegam sozinhos.
@@ -112,14 +115,14 @@ main() {
       die "Servidor ja esta ativo em '$dono'. Se tiver certeza que nao esta, rode com --forcar."
     fi
     # Trava ja era desta maquina = ultima sessao caiu sem enviar; o mundo local e o mais novo.
-    if [ "$dono" != "$eu" ] && [ -f "$estado" ]; then
-      echo "Baixando mundo da pasta sincronizada..."
-      # Copia da sessao (a cada 30 min) mais nova que o mundo.tar.gz = o ultimo host caiu antes do stop.
-      origem="$estado"; sessao="$SYNC_DIR/backups/sessao-atual.tar.gz"
-      if [ -f "$sessao" ] && [ "$sessao" -nt "$estado" ]; then
-        echo "O ultimo host caiu sem salvar: usando a copia da sessao de $(date -r "$sessao" '+%d/%m %H:%M' 2>/dev/null)."
-        origem="$sessao"
-      fi
+    origem=""
+    if [ "$dono" != "$eu" ]; then
+      escolher_mundo
+      [ -n "$origem" ] || [ ! -d "$server/world" ] || [ $forcar -eq 1 ] \
+        || die "Nenhum mundo na pasta do Drive, e o desta maquina pode ser antigo. Espere o Drive sincronizar. Para usar o daqui mesmo assim: --forcar."
+    fi
+    if [ -n "$origem" ]; then
+      echo "Baixando o mundo: $(basename "$origem"), de $(date -r "$origem" '+%d/%m %H:%M' 2>/dev/null)."
       # Extrai a parte e confere antes de mexer no mundo local ou pegar a trava: um arquivo corrompido
       # nao pode virar o mundo desta maquina (ele seria enviado por cima do bom no proximo stop).
       novo="$server/.mundo-novo"; rm -rf "$novo"; mkdir -p "$novo"
@@ -130,11 +133,11 @@ main() {
       fi
       if ! tar -xzf "$server/.mundo.tar.gz" -C "$novo" || [ ! -d "$novo/world" ]; then
         rm -rf "$novo" "$server/.mundo.tar.gz"
-        die "mundo.tar.gz corrompido. Copie o mais novo de $SYNC_DIR/backups por cima dele e rode de novo."
+        die "Mundo corrompido ($origem). Copie o mais novo de $SYNC_DIR/backups por cima do mundo.tar.gz e rode com --sem-github."
       fi
       if [ -d "$server/world" ]; then rm -rf "$server/world.bak"; mv "$server/world" "$server/world.bak"; fi
       for f in "$novo"/*; do rm -rf "${server:?}/$(basename "$f")"; mv "$f" "$server/"; done
-      rm -rf "$novo" "$server/.mundo.tar.gz"
+      rm -rf "$novo" "$server/.mundo.tar.gz" "$server/.mundo-github.tar.gz"
     fi
     # shortcut: a trava depende da nuvem ja ter sincronizado; dois hosts iniciando no mesmo minuto podem passar os dois.
     echo "$eu" > "$lock"
@@ -279,6 +282,35 @@ guardar_logs() {
     while read -r f; do cp "$f" "$destino/" || true; done
   ls -1d "$SYNC_DIR"/logs/*/ 2>/dev/null | sort -r | tail -n +21 | while read -r f; do rm -rf "$f"; done
   return 0
+}
+
+# Escolhe de onde vem o mundo (preenche origem; vazio = nenhum): mundo.tar.gz, ou a copia da sessao se for mais
+# nova (o ultimo host caiu antes do stop); sem mundo.tar.gz, o backup mais novo. A reserva no GitHub ganha se for
+# mais nova: pega o caso do host com Drive cheio, cujo envio nunca chega aqui.
+escolher_mundo() {
+  local estado="$SYNC_DIR/mundo.tar.gz" sessao="$SYNC_DIR/backups/sessao-atual.tar.gz" gh="$server/.mundo-github.tar.gz"
+  local depois=0 id reset f
+  origem=""
+  if [ -f "$estado" ]; then
+    origem="$estado"
+    if [ -f "$sessao" ] && [ "$sessao" -nt "$estado" ]; then origem="$sessao"; fi
+  else
+    for f in "$SYNC_DIR"/backups/*.tar.gz; do
+      [ -f "$f" ] || continue
+      if [ -z "$origem" ] || [ "$f" -nt "$origem" ]; then origem="$f"; fi
+    done
+  fi
+  mkdir -p "$server"; rm -f "$gh"
+  [ "${sem_github:-0}" -eq 0 ] || return 0
+  [ -z "$origem" ] || depois="$(modificado "$origem")"
+  # Copia de antes do ultimo reset nao volta.
+  id="$(sed -n 's/^mundo-\([0-9]\{8\}-[0-9]\{4\}\).*/\1/p' "$root/modpack/arquivos/mundo-id.txt" 2>/dev/null | head -n 1)"
+  if [ -n "$id" ]; then
+    reset="$(date -j -f '%Y%m%d-%H%M%S' "${id}00" +%s 2>/dev/null || date -d "${id%-*} ${id#*-}" +%s)"
+    [ "$reset" -le "$depois" ] || depois="$reset"
+  fi
+  "${JAVA:-java}" "$(dirname "${BASH_SOURCE[0]}")/MundoGithub.java" --baixar "$SYNC_DIR" "$gh" "$depois" || true
+  [ ! -f "$gh" ] || origem="$gh"
 }
 
 # Envia o mundo para a pasta sincronizada, guarda os 5 ultimos e libera a trava.

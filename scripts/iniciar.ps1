@@ -1,7 +1,8 @@
 # Faz tudo para hospedar: atualiza o repo, instala Java, cria config.env, instala/atualiza o pack,
 # puxa o mundo da pasta sincronizada, liga os tuneis (Cloudflare e playit), roda e devolve o mundo.
-# Uso: iniciar.bat   (ou: powershell -ExecutionPolicy Bypass -File scripts\iniciar.ps1 [-Forcar])
-param([switch]$Forcar, [switch]$Rodar)  # -Rodar: etapa do servidor, chamada pelo proprio script
+# Uso: iniciar.bat   (ou: powershell -ExecutionPolicy Bypass -File scripts\iniciar.ps1 [-Forcar] [-SemGithub])
+# -SemGithub: usa so o Drive, para voltar a um mundo antigo de proposito.
+param([switch]$Forcar, [switch]$SemGithub, [switch]$Rodar)  # -Rodar: etapa do servidor, chamada pelo proprio script
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
 [Net.ServicePointManager]::SecurityProtocol = 'Tls12'
@@ -268,15 +269,37 @@ if (-not $Rodar) {
             throw "Servidor ja esta ativo em '$dono'. Se tiver certeza que nao esta, rode com -Forcar."
         }
         # Trava ja era desta maquina = ultima sessao caiu sem enviar; o mundo local e o mais novo.
-        if ($dono -ne $eu -and (Test-Path $estado)) {
-            Write-Host 'Baixando mundo da pasta sincronizada...'
-            # Copia da sessao (a cada 30 min) mais nova que o mundo.tar.gz = o ultimo host caiu antes do stop.
-            $origem = $estado
-            $sessao = Join-Path $sync 'backups\sessao-atual.tar.gz'
-            if ((Test-Path $sessao) -and (Get-Item $sessao).LastWriteTimeUtc -gt (Get-Item $estado).LastWriteTimeUtc) {
-                Write-Host "O ultimo host caiu sem salvar: usando a copia da sessao de $((Get-Item $sessao).LastWriteTime)."
-                $origem = $sessao
+        $origem = $null
+        if ($dono -ne $eu) {
+            $bk = Join-Path $sync 'backups'
+            if (Test-Path $estado) {
+                $origem = Get-Item $estado
+                # Copia da sessao (a cada 30 min) mais nova que o mundo.tar.gz = o ultimo host caiu antes do stop.
+                $sessao = Get-Item (Join-Path $bk 'sessao-atual.tar.gz') -ErrorAction SilentlyContinue
+                if ($sessao -and $sessao.LastWriteTimeUtc -gt $origem.LastWriteTimeUtc) { $origem = $sessao }
             }
+            else { $origem = Get-ChildItem $bk -Filter '*.tar.gz' -ErrorAction SilentlyContinue | Sort-Object LastWriteTimeUtc | Select-Object -Last 1 }
+            # Reserva no GitHub: pega o caso do host com Drive cheio, cujo envio nunca chega aqui.
+            $gh = Join-Path $server '.mundo-github.tar.gz'
+            Remove-Item $gh -ErrorAction SilentlyContinue
+            if (-not $SemGithub) {
+                $depois = if ($origem) { ([DateTimeOffset]$origem.LastWriteTimeUtc).ToUnixTimeSeconds() } else { 0 }
+                # Copia de antes do ultimo reset nao volta.
+                $id = Get-Content (Join-Path $root 'modpack/arquivos/mundo-id.txt') -ErrorAction SilentlyContinue | Select-Object -First 1
+                if ($id -match '(\d{8}-\d{4})') {
+                    $reset = [datetime]::ParseExact($Matches[1], 'yyyyMMdd-HHmm', $null)
+                    $depois = [Math]::Max($depois, ([DateTimeOffset]$reset).ToUnixTimeSeconds())
+                }
+                & $cfg.JAVA (Join-Path $PSScriptRoot 'MundoGithub.java') --baixar $sync $gh $depois
+                if (Test-Path $gh) { $origem = Get-Item $gh }
+            }
+            if (-not $origem -and (Test-Path (Join-Path $server 'world')) -and -not $Forcar) {
+                throw "Nenhum mundo na pasta do Drive, e o desta maquina pode ser antigo. Espere o Drive sincronizar. Para usar o daqui mesmo assim: -Forcar."
+            }
+        }
+        if ($origem) {
+            Write-Host "Baixando o mundo: $($origem.Name), de $($origem.LastWriteTime)."
+            $origem = $origem.FullName
             # Extrai a parte e confere antes de mexer no mundo local ou pegar a trava: um arquivo corrompido
             # nao pode virar o mundo desta maquina (ele seria enviado por cima do bom no proximo stop).
             $novo = Join-Path $server '.mundo-novo'
@@ -285,7 +308,7 @@ if (-not $Rodar) {
             & $tar -xzf $origem -C $novo
             if ($LASTEXITCODE -or -not (Test-Path (Join-Path $novo 'world'))) {
                 Remove-Item -Recurse -Force $novo
-                throw "mundo.tar.gz corrompido. Copie o mais novo de $sync\backups por cima dele e rode de novo."
+                throw "Mundo corrompido ($origem). Copie o mais novo de $sync\backups por cima do mundo.tar.gz e rode com -SemGithub."
             }
             $w = Join-Path $server 'world'
             if (Test-Path $w) {
@@ -297,6 +320,7 @@ if (-not $Rodar) {
                 Move-Item $_.FullName $server
             }
             Remove-Item -Recurse -Force $novo
+            Remove-Item (Join-Path $server '.mundo-github.tar.gz') -ErrorAction SilentlyContinue
         }
         # shortcut: a trava depende da nuvem ja ter sincronizado; dois hosts iniciando no mesmo minuto podem passar os dois.
         Set-Content $lock $eu

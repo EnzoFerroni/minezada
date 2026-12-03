@@ -143,6 +143,16 @@ A cada 30 minutos com o servidor ligado, a cópia do mundo vai também para `bac
 (segurança se o host cair). Se essa cópia for mais nova que o `mundo.tar.gz` (o último host caiu antes do `stop`),
 o próximo `iniciar` usa ela sozinho.
 
+## Drive cheio ou sem sincronizar
+
+O mundo também vai para um repositório privado no GitHub (a cada 30 minutos e no `stop`; ficam as seis últimas
+cópias), que não ocupa o Drive de ninguém. Ao iniciar, se essa cópia for mais nova que a do Drive, o `iniciar` baixa
+ela sozinho: é o que salva a sessão quando o Drive de quem hospedou está cheio. Se o Drive não tiver mundo nenhum
+e a máquina tiver um mundo antigo, ele para e avisa.
+
+Para voltar de propósito a um mundo antigo, copie o backup por cima do `mundo.tar.gz` e rode `iniciar.bat -SemGithub`
+/ `iniciar.command --sem-github`.
+
 ## Trocar de host
 
 - Espere o Drive sincronizar antes de iniciar em outra máquina.
