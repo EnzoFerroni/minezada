@@ -1,0 +1,18 @@
+{
+  "block.sliceanddice.fertilizer": "Fertilizante",
+  "block.sliceanddice.slicer": "Fatiador",
+  "block.sliceanddice.sprinkler": "Aspersor",
+  "fluid.sliceanddice.fertilizer": "Fertilizante líquido",
+  "item.sliceanddice.fertilizer_bucket": "Balde de fertilizante líquido",
+  "sliceanddice.gui.contraptions.wrong_direction": "Parece que este %s está girando na _direção errada_.",
+  "sliceanddice.ponder.slicer.header": "Cortando com o fatiador",
+  "sliceanddice.ponder.slicer.text_1": "Clique com o botão direito nele com uma ferramenta válida",
+  "sliceanddice.ponder.slicer.text_2": "O fatiador também funciona sobre uma bacia",
+  "sliceanddice.ponder.sprinkler/intro.header": "Aspersão por cima",
+  "sliceanddice.ponder.sprinkler/intro.text_1": "Coloque um aspersor embaixo de um cano",
+  "sliceanddice.ponder.sprinkler/uses.header": "Tipos de aspersão",
+  "sliceanddice.ponder.sprinkler/uses.text_1": "Fluidos diferentes também afetam as criaturas de jeitos diferentes",
+  "sliceanddice.recipe.assembly.slicer": "Cortar com o fatiador",
+  "sliceanddice.recipe.slicer": "Fatiador",
+  "sliceanddice.tooltip.rotationDirection": "Direção da rotação"
+}
