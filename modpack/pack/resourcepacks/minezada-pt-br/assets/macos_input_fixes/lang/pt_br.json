@@ -1,0 +1,10 @@
+{
+  "options.macos_input_fixes.reverse_scrolling": "Inverter rolagem",
+  "options.macos_input_fixes.reverse_hotbar_scrolling": "Inverter rolagem da barra de itens",
+  "options.macos_input_fixes.trackpad_sensitivity": "Sensibilidade do trackpad",
+  "options.macos_input_fixes.momentum_scrolling": "Rolagem com inércia",
+  "options.macos_input_fixes.smooth_scroll": "Rolagem suave na interface",
+  "options.macos_input_fixes.disable_ctrl_click_fix": "Desligar correção do Ctrl+clique",
+  "options.macos_input_fixes.use_command_key": "Usar a tecla Command",
+  "options.macos_input_fixes.block_command_q": "Bloquear sair com Command+Q"
+}

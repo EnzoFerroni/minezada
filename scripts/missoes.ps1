@@ -298,6 +298,11 @@ $capitulos = @(
         @{ t = 'Marcar um lugar'; mod = @('ping-wheel'); depois = 'Servidor de amigos'; opcional = $true; d = @(
             'Clique com o &ebotão do meio&r do mouse para marcar um ponto na tela de todos: bom para mostrar minério, bicho ou caminho.'
         ) }
+        @{ t = 'Desmaiado, não morto'; depois = 'Servidor de amigos'; mod = @('hardcore-revival'); sub = 'Hardcore Revival'; d = @(
+            'Quando a vida acaba, você &edesmaia&r em vez de morrer na hora.'
+            ''
+            'Um amigo tem um tempo para chegar perto e &asegurar o botão direito&r em você para te levantar. Sozinho, dá para clicar em &eAceitar o destino&r.'
+        ) }
     ) }
     @{ t = 'Create 1: o básico'; g = 'Tecnologia'; icone = 'create:cogwheel'; sub = 'Máquinas que funcionam com rotação'; m = @(
         @{ t = 'O que é o Create'; marco = $true; sub = 'Comece por aqui'; d = @(
@@ -896,6 +901,43 @@ $capitulos = @(
         @{ t = 'Vaso de pedra'; depois = 'Vaso bonito'; opcional = $true; d = @(
             'Vaso de &etijolo de pedra&r com funil, para uma fazenda de vasos bonita no porão.'
         ); item = 'botanypots:stone_bricks_hopper_botany_pot' }
+        @{ t = 'Fazendeiros espertos'; depois = 'Variedade dá vida'; mod = @('smarter-farmers-farmers-replant'); sub = 'Smarter Farmers'; d = @(
+            'Os &efazendeiros da vila&r colhem e &areplantam&r sozinhos, sem pisotear a plantação.'
+            ''
+            'Uma vila com fazendeiro vira uma fazenda que nunca para.'
+        ) }
+        @{ t = 'Uva de vinhedo'; depois = 'Variedade dá vida'; sub = 'Let''s Do Vinery'; d = @(
+            'O &eVinery&r traz uvas, maçãs e cerejas para fazer sucos e vinhos.'
+            ''
+            'Ache &esementes de uva&r em arbustos de uva selvagem e plante.'
+        ); item = 'vinery:red_grape_seeds' }
+        @{ t = 'Cacho de uva'; depois = 'Uva de vinhedo'; d = @('Colha um &ecacho de uva vermelha&r.'); item = 'vinery:red_grape'; q = 8 }
+        @{ t = 'Parreira'; depois = 'Cacho de uva'; d = @('O &ecaule de parreira&r faz a uva crescer em altura, como em um vinhedo de verdade.'); item = 'vinery:grapevine_stem' }
+        @{ t = 'Prensa de frutas'; depois = 'Cacho de uva'; d = @('A &eprensa&r espreme as frutas e tira o suco.'); item = 'vinery:apple_press' }
+        @{ t = 'Suco de maçã'; depois = 'Prensa de frutas'; d = @('Faça um &esuco de maçã&r na prensa.'); item = 'vinery:apple_juice' }
+        @{ t = 'Barril de fermentação'; depois = 'Prensa de frutas'; d = @('O &ebarril de fermentação&r transforma suco em vinho com o tempo.'); item = 'vinery:fermentation_barrel' }
+        @{ t = 'Vinho tinto'; depois = 'Barril de fermentação'; marco = $true; d = @('Fermente o seu primeiro &evinho tinto&r.'); item = 'vinery:red_wine' }
+        @{ t = 'Caixa de vinho'; depois = 'Vinho tinto'; opcional = $true; d = @('A &ecaixa de vinho&r guarda e enfeita as garrafas.'); item = 'vinery:wine_box' }
+        @{ t = 'Chapéu de palha'; depois = 'Uva de vinhedo'; opcional = $true; d = @('O &echapéu de palha&r do vinicultor.'); item = 'vinery:straw_hat' }
+        @{ t = 'Avental de vinicultor'; depois = 'Chapéu de palha'; opcional = $true; d = @('Complete o visual com o &eavental&r.'); item = 'vinery:winemaker_apron' }
+        @{ t = 'Arroz para sushi'; depois = 'Variedade dá vida'; sub = 'Sushi Go Crafting'; d = @(
+            'O &eSushi Go Crafting&r monta sushi peça por peça.'
+            ''
+            'Plante e colha &earroz&r.'
+        ); item = 'sushigocrafting:rice' }
+        @{ t = 'Tábua de sushi'; depois = 'Arroz para sushi'; d = @('A &etábua de corte&r fatia peixe e legumes.'); item = 'sushigocrafting:cutting_board' }
+        @{ t = 'Esteira de sushi'; depois = 'Tábua de sushi'; d = @('A &eesteira&r enrola os ingredientes no formato do sushi.'); item = 'sushigocrafting:roller' }
+        @{ t = 'Oniguiri'; depois = 'Arroz para sushi'; d = @('Um &eoniguiri&r simples de arroz.'); item = 'sushigocrafting:onigiri' }
+        @{ t = 'Niguiri de salmão'; depois = 'Esteira de sushi'; d = @('Monte um &eniguiri de salmão&r.'); item = 'sushigocrafting:salmon_nigiri' }
+        @{ t = 'Vara de pescador'; depois = 'Variedade dá vida'; sub = 'Aquaculture'; d = @(
+            'O &eAquaculture&r tem dezenas de peixes novos, varas melhores e iscas.'
+            ''
+            'Faça uma &evara de pesca de ferro&r.'
+        ); item = 'aquaculture:iron_fishing_rod' }
+        @{ t = 'Minhoca'; depois = 'Vara de pescador'; d = @('A &eminhoca&r é isca: o peixe morde mais rápido. A &efazenda de minhocas&r cria minhocas com restos de comida.'); item = 'aquaculture:worm_farm' }
+        @{ t = 'Caixa de pesca'; depois = 'Vara de pescador'; d = @('A &ecaixa de pesca&r guarda iscas, anzóis e linhas para trocar na vara.'); item = 'aquaculture:tackle_box' }
+        @{ t = 'Filé de peixe'; depois = 'Vara de pescador'; d = @('Corte o peixe com uma &efaca de filé&r para tirar &efilé cru&r.'); item = 'aquaculture:fish_fillet_raw'; q = 4 }
+        @{ t = 'Netúnio'; depois = 'Caixa de pesca'; opcional = $true; d = @('Pescando tesouros às vezes vem &enetúnio&r, um metal do fundo do mar para ferramentas e armadura.'); item = 'aquaculture:neptunium_ingot' }
     ) }
     @{ t = 'Agricultura mística'; g = 'Começo'; icone = 'mysticalagriculture:inferium_essence'; sub = 'Mystical Agriculture: plantar minério'; m = @(
         @{ t = 'Minério que se planta'; marco = $true; sub = 'Comece por aqui'; d = @(
@@ -1059,6 +1101,21 @@ $capitulos = @(
             ''
             '&7Clique em Concluir quando testar.'
         ) }
+        @{ t = 'Cinzel'; depois = 'Varinha de construção'; mod = @('rechiseled'); sub = 'Rechiseled'; d = @(
+            'O &eRechiseled&r transforma blocos comuns em &emilhares de variações&r: tijolos, ladrilhos, mosaicos, vigas.'
+            ''
+            'Faça um &ecinzel&r, abra com o botão direito e coloque blocos dentro para escolher o desenho.'
+        ) }
+        @{ t = 'Ladrilho de pedra'; depois = 'Cinzel'; d = @('Use o cinzel na pedra e faça uma &elaje de ladrilhos grandes de pedra&r.'); item = 'rechiseled:stone_big_tiles_slab'; q = 4 }
+        @{ t = 'Graveto'; depois = 'Varinha de construção'; sub = 'Twigs'; d = @(
+            'O &eTwigs&r espalha &egravetos&r e &epedrinhas&r pelo chão e traz pedras e blocos novos.'
+            ''
+            'Pegue um graveto do chão.'
+        ); item = 'twigs:twig' }
+        @{ t = 'Pedrinha'; depois = 'Graveto'; d = @('A &epedrinha&r do chão pode ser jogada como uma bola de neve.'); item = 'twigs:pebble' }
+        @{ t = 'Palha de bambu'; depois = 'Graveto'; d = @('A &epalha de bambu&r faz telhados de cabana.'); item = 'twigs:bamboo_thatch'; q = 8 }
+        @{ t = 'Lâmpada do Twigs'; depois = 'Graveto'; d = @('Uma &elâmpada&r de ferro que liga e desliga.'); item = 'twigs:lamp' }
+        @{ t = 'Xisto'; depois = 'Graveto'; d = @('O &existo&r é uma pedra nova que aparece nas montanhas.'); item = 'twigs:schist'; q = 8 }
     ) }
     @{ t = 'Decorar'; g = 'Começo'; icone = 'mcwfurnitures:oak_wardrobe'; sub = 'Móveis, telhados, janelas, portas e enfeites'; m = @(
         @{ t = 'Casa com cara de casa'; marco = $true; mod = @('bubblellaneous'); sub = 'Comece por aqui'; d = @(
@@ -1171,6 +1228,34 @@ $capitulos = @(
         ); p = 'patchouli:guide_book'; livro = 'buildinggadgets2:buildinggadgets2book' }
         @{ t = 'Copiar e colar'; depois = 'Gadget de construção'; d = @('O gadget de &ecopiar e colar&r copia uma construção e cola em outro lugar.'); item = 'buildinggadgets2:gadget_copy_paste' }
         @{ t = 'Gadget de destruição'; depois = 'Gadget de construção'; opcional = $true; d = @('Apaga uma área de blocos de uma vez.'); item = 'buildinggadgets2:gadget_destruction' }
+        @{ t = 'Poste de rua'; depois = 'Casa com cara de casa'; sub = 'Macaw''s Lights and Lamps'; d = @(
+            'O &eMacaw''s Lights and Lamps&r tem postes, lustres, tochas tiki e luminárias de jardim.'
+        ); item = 'mcwlights:classic_street_lamp' }
+        @{ t = 'Tocha tiki'; depois = 'Poste de rua'; d = @('Uma &etocha tiki&r para o jardim ou a praia.'); item = 'mcwlights:oak_tiki_torch'; q = 4 }
+        @{ t = 'Lustre'; depois = 'Poste de rua'; d = @('Um &elustre de ferro&r para o salão.'); item = 'mcwlights:iron_chandelier' }
+        @{ t = 'Ventilador de teto'; depois = 'Lustre'; d = @('O &eventilador de teto com luz&r gira de verdade.'); item = 'mcwlights:oak_ceiling_fan_light' }
+        @{ t = 'Luz de jardim'; depois = 'Poste de rua'; d = @('Uma &eluz de jardim&r baixinha para o caminho.'); item = 'mcwlights:garden_light'; q = 4 }
+        @{ t = 'Caminho de tábuas'; depois = 'Casa com cara de casa'; sub = 'Macaw''s Paths and Pavings'; d = @(
+            'O &eMacaw''s Paths and Pavings&r tem caminhos e calçamentos de madeira e pedra.'
+        ); item = 'mcwpaths:oak_planks_path'; q = 8 }
+        @{ t = 'Calçamento'; depois = 'Caminho de tábuas'; d = @('Um &ecalçamento quadrado de pedregulho&r.'); item = 'mcwpaths:cobblestone_square_paving'; q = 8 }
+        @{ t = 'Laje de pedra'; depois = 'Caminho de tábuas'; d = @('Um caminho de &elajes de pedra&r.'); item = 'mcwpaths:stone_flagstone'; q = 8 }
+        @{ t = 'Trilha de terra'; depois = 'Caminho de tábuas'; opcional = $true; d = @('Um bloco de &etrilha de terra&r inteiro.'); item = 'mcwpaths:dirt_path_block'; q = 8 }
+        @{ t = 'Árvore de Natal'; depois = 'Casa com cara de casa'; sub = 'Macaw''s Holidays'; d = @(
+            'O &eMacaw''s Holidays&r tem enfeites de Natal e de Halloween.'
+            ''
+            'Comece pela &ebase da árvore de Natal&r e empilhe as outras partes.'
+        ); item = 'mcwholidays:christmas_tree_base' }
+        @{ t = 'Guirlanda'; depois = 'Árvore de Natal'; d = @('Uma &eguirlanda&r para a porta.'); item = 'mcwholidays:garland' }
+        @{ t = 'Abóbora esculpida'; depois = 'Casa com cara de casa'; d = @('Uma &eabóbora sorridente&r para o Halloween.'); item = 'mcwholidays:carved_friendly_pumpkin' }
+        @{ t = 'Lápide'; depois = 'Abóbora esculpida'; opcional = $true; d = @('Uma &elápide&r para um cemitério assustador.'); item = 'mcwholidays:gravestone' }
+        @{ t = 'Vidro limpo'; depois = 'Casa com cara de casa'; sub = 'Connected Glass'; d = @(
+            'O &eConnected Glass&r tem vidros que &ajuntam as bordas&r quando ficam lado a lado, como uma janela grande só.'
+        ); item = 'connectedglass:clear_glass'; q = 8 }
+        @{ t = 'Vidro sem borda'; depois = 'Vidro limpo'; d = @('O &evidro conectado&r some com as bordas entre os blocos.'); item = 'connectedglass:borderless_glass'; q = 8 }
+        @{ t = 'Vidro arranhado'; depois = 'Vidro limpo'; d = @('Um &evidro arranhado&r, com cara de antigo.'); item = 'connectedglass:scratched_glass'; q = 8 }
+        @{ t = 'Painel limpo'; depois = 'Vidro limpo'; d = @('O &epainel de vidro limpo&r para janelas finas.'); item = 'connectedglass:clear_glass_pane'; q = 8 }
+        @{ t = 'Vidro azul conectado'; depois = 'Vidro sem borda'; opcional = $true; d = @('Os vidros conectados também vêm em cores.'); item = 'connectedglass:borderless_glass_blue'; q = 8 }
     ) }
     @{ t = 'Animais'; g = 'Começo'; icone = 'alexsmobs:banana'; sub = 'Bichos novos, pets e dragões'; m = @(
         @{ t = 'Dicionário animal'; marco = $true; sub = 'Alex''s Mobs'; d = @(
@@ -1311,6 +1396,25 @@ $capitulos = @(
         @{ t = 'Armadura de crocodilo'; depois = 'Beija-flor'; opcional = $true; d = @('Faça o &epeitoral de crocodilo&r com as escamas dele.'); conquista = 'alexsmobs:alexsmobs/crocodile_chestplate' }
         @{ t = 'Ovo estranho'; depois = 'Safári'; sub = 'Dragon Mounts'; d = @('Os &eovos de dragão&r ficam escondidos em estruturas pelo mundo. Ache um.'); conquista = 'dmr:find_egg' }
         @{ t = 'Cinco dragões'; depois = 'Ovo estranho'; opcional = $true; d = @('Choque &ecinco&r ovos de dragão.'); conquista = 'dmr:hatch_5_dragon_eggs' }
+        @{ t = 'Creeper do deserto'; depois = 'Safári'; sub = 'Creeper Overhaul'; d = @(
+            'O &eCreeper Overhaul&r troca o creeper por versões de cada bioma, com ataques diferentes.'
+            ''
+            'Derrote um &ecreeper do deserto&r.'
+        ); mata = 'creeperoverhaul:desert_creeper' }
+        @{ t = 'Creeper da selva'; depois = 'Creeper do deserto'; d = @('Derrote um &ecreeper da selva&r.'); mata = 'creeperoverhaul:jungle_creeper' }
+        @{ t = 'Creeper da caverna'; depois = 'Creeper do deserto'; d = @('Derrote um &ecreeper da caverna&r.'); mata = 'creeperoverhaul:cave_creeper' }
+        @{ t = 'Esqueleto gélido'; depois = 'Safári'; sub = 'Variants and Ventures'; d = @(
+            'O &eVariants and Ventures&r traz novas versões de monstros para cada bioma.'
+            ''
+            'Derrote um &eGelid&r, o esqueleto dos lugares gelados.'
+        ); mata = 'variantsandventures:gelid' }
+        @{ t = 'Monstro do pântano'; depois = 'Esqueleto gélido'; d = @('Derrote um &eMurk&r, que vive no pântano.'); mata = 'variantsandventures:murk' }
+        @{ t = 'Monstro da mata'; depois = 'Esqueleto gélido'; d = @('Derrote um &eThicket&r, escondido na mata fechada.'); mata = 'variantsandventures:thicket' }
+        @{ t = 'Aranhas que escalam'; depois = 'Safári'; mod = @('nyfs-spiders'); sub = 'Nyf''s Spiders'; d = @(
+            'As &earanhas&r agora andam de verdade pelas paredes e pelo teto.'
+            ''
+            'Olhe para cima antes de entrar em caverna.'
+        ) }
     ) }
     @{ t = 'Mekanism 1: começo'; g = 'Tecnologia'; icone = 'mekanism:metallurgic_infuser'; sub = 'Máquinas elétricas e aço'; m = @(
         @{ t = 'O que é o Mekanism'; marco = $true; sub = 'Comece por aqui'; d = @(
@@ -1888,6 +1992,41 @@ $capitulos = @(
         @{ t = 'Cigarro'; depois = 'Plantar tabaco'; opcional = $true; d = @(
             'O &ecigarro&r é feito com folha seca e papel de enrolar. Veja a receita no JEI.'
         ); item = 'tobacconistmod:cigarette' }
+        @{ t = 'Bancada que mostra'; depois = 'Minerar em bloco'; mod = @('visual-workbench'); sub = 'Visual Workbench'; d = @(
+            'Os itens colocados na &ebancada de trabalho&r aparecem em cima dela.'
+        ); item = 'minecraft:crafting_table' }
+        @{ t = 'Atravessar a grama'; depois = 'Minerar em bloco'; mod = @('cut-through'); sub = 'Cut Through'; d = @(
+            'Você &eataca através&r de grama, flores e plantas sem quebrar elas.'
+        ) }
+        @{ t = 'Posto de troca'; depois = 'Minerar em bloco'; sub = 'Bartering Station'; d = @(
+            'O &eposto de troca&r faz a troca com &epiglins&r automaticamente, sem chegar perto deles.'
+        ); item = 'barteringstation:bartering_station' }
+        @{ t = 'Ouro na troca'; depois = 'Posto de troca'; mod = @('bartering-station'); d = @('Coloque &elingotes de ouro&r no posto com um piglin por perto e pegue o que ele dá em troca.'); item = 'minecraft:gold_ingot'; q = 16 }
+        @{ t = 'Troca automática'; depois = 'Ouro na troca'; opcional = $true; mod = @('bartering-station'); d = @('Ligue funis no posto de troca para colocar ouro e tirar os itens sozinho.') }
+        @{ t = 'Novas profissões'; depois = 'Minerar em bloco'; sub = 'Villagers Plus'; d = @(
+            'O &eVillagers Plus&r dá novas profissões aos aldeões. Cada uma tem a sua estação de trabalho.'
+            ''
+            'Faça uma &ebacia encantada&r, a estação do ocultista.'
+        ); item = 'villagersplus:occultist_table' }
+        @{ t = 'Aquário'; depois = 'Novas profissões'; d = @('O &eaquário&r é a estação do oceanógrafo.'); item = 'villagersplus:oceanographer_table' }
+        @{ t = 'Canteiro de flores'; depois = 'Novas profissões'; d = @('O &ecanteiro de flores&r é a estação do horticultor.'); item = 'villagersplus:oak_horticulturist_table' }
+        @{ t = 'Alaúde'; depois = 'Minerar em bloco'; sub = 'Immersive Melodies'; d = @(
+            'O &eImmersive Melodies&r tem instrumentos para tocar músicas de verdade, sozinho ou com os amigos.'
+            ''
+            'Faça um &ealaúde&r e segure o botão direito para escolher a música.'
+        ); item = 'immersive_melodies:lute' }
+        @{ t = 'Flauta'; depois = 'Alaúde'; d = @('Uma &eflauta&r.'); item = 'immersive_melodies:flute' }
+        @{ t = 'Piano'; depois = 'Alaúde'; d = @('Um &epiano&r para a sala de música.'); item = 'immersive_melodies:piano' }
+        @{ t = 'Troféu de bicho'; depois = 'Minerar em bloco'; sub = 'Jonn''s Trophies'; d = @(
+            'Às vezes um bicho derrotado solta um &etroféu&r com a miniatura dele.'
+        ); item = 'trophymanager:trophy' }
+        @{ t = 'Estante de troféus'; depois = 'Troféu de bicho'; mod = @('jonns-trophies'); d = @('Coloque os troféus na parede ou em uma prateleira e monte a sua coleção.') }
+        @{ t = 'Troféu de chefe'; depois = 'Estante de troféus'; opcional = $true; mod = @('jonns-trophies'); d = @('Os &echefes&r também soltam troféus. Tente conseguir um.') }
+        @{ t = 'Guardas da vila'; depois = 'Minerar em bloco'; mod = @('guard-villagers'); sub = 'Guard Villagers'; d = @(
+            'As vilas têm &eguardas&r que lutam contra monstros e saqueadores.'
+        ) }
+        @{ t = 'Armar um guarda'; depois = 'Guardas da vila'; mod = @('guard-villagers'); d = @('Agache e clique com o botão direito em um aldeão sem profissão segurando uma &eespada&r: ele vira guarda.'); item = 'minecraft:iron_sword' }
+        @{ t = 'Guarda ferido'; depois = 'Armar um guarda'; opcional = $true; mod = @('guard-villagers'); d = @('Os &eclérigos&r curam os guardas e os ferreiros consertam o equipamento deles.') }
     ) }
     @{ t = 'Create: energia'; g = 'Tecnologia'; icone = 'createaddition:electric_motor'; sub = 'Create Crafts and Additions: eletricidade'; m = @(
         @{ t = 'Giro vira energia'; marco = $true; sub = 'Alternador'; d = @(
@@ -2089,6 +2228,28 @@ $capitulos = @(
         ) }
         @{ t = 'Coleção de chapéus'; depois = 'Chapéus'; mod = @('hats-renewed'); opcional = $true; d = @('Junte chapéus de cinco bichos diferentes.') }
         @{ t = 'Chapéu de mob raro'; depois = 'Chapéus'; mod = @('hats-renewed'); opcional = $true; d = @('Ganhe o chapéu de um bicho difícil, como um chefe ou um mob do Nether, e use ele.') }
+        @{ t = 'Escova de ferro'; depois = 'Pé na estrada'; sub = 'Better Archeology'; d = @(
+            'O &eBetter Archeology&r deixa a arqueologia maior: escovas melhores, fósseis e artefatos.'
+            ''
+            'Faça uma &eescova de ferro&r, que escova mais rápido.'
+        ); item = 'betterarcheology:iron_brush' }
+        @{ t = 'Mesa de arqueologia'; depois = 'Escova de ferro'; d = @('A &emesa de arqueologia&r identifica os artefatos que você acha.'); item = 'betterarcheology:archeology_table' }
+        @{ t = 'Cacos de artefato'; depois = 'Escova de ferro'; d = @('Escove &eterra fossilífera&r e areia suspeita para achar &ecacos de artefato&r.'); item = 'betterarcheology:artifact_shards' }
+        @{ t = 'Artefato identificado'; depois = 'Mesa de arqueologia'; mod = @('better-archeology'); d = @('Coloque os cacos na mesa e identifique um &eartefato&r. Cada um tem um poder diferente.') }
+        @{ t = 'Totem do crescimento'; depois = 'Artefato identificado'; opcional = $true; d = @('O &etotem do crescimento&r acelera as plantas em volta.'); item = 'betterarcheology:growth_totem' }
+        @{ t = 'Minecraft mais novo'; depois = 'Pé na estrada'; mod = @('vanillabackport'); sub = 'Vanilla Backport'; d = @(
+            'O pack traz para a 1.21.1 coisas das versões mais novas do Minecraft: &eferramentas de cobre&r, o &ejardim pálido&r, o &eghast feliz&r e mais.'
+        ) }
+        @{ t = 'Picareta de cobre'; depois = 'Minecraft mais novo'; mod = @('vanillabackport'); d = @('Faça uma &epicareta de cobre&r, entre a de pedra e a de ferro.'); item = 'minecraft:copper_pickaxe' }
+        @{ t = 'Espada de cobre'; depois = 'Picareta de cobre'; mod = @('vanillabackport'); d = @('Uma &eespada de cobre&r.'); item = 'minecraft:copper_sword' }
+        @{ t = 'Capacete de cobre'; depois = 'Picareta de cobre'; mod = @('vanillabackport'); d = @('A armadura de cobre começa pelo &ecapacete&r.'); item = 'minecraft:copper_helmet' }
+        @{ t = 'Tocha de cobre'; depois = 'Picareta de cobre'; mod = @('vanillabackport'); d = @('A &etocha de cobre&r tem a chama verde.'); item = 'minecraft:copper_torch'; q = 8 }
+        @{ t = 'Baú de cobre'; depois = 'Tocha de cobre'; mod = @('vanillabackport'); d = @('O &ebaú de cobre&r é onde o golem de cobre guarda as coisas.'); item = 'minecraft:copper_chest' }
+        @{ t = 'Jardim pálido'; depois = 'Minecraft mais novo'; mod = @('vanillabackport'); d = @('Ache o &ejardim pálido&r, uma floresta cinza e silenciosa, e pegue &etronco de carvalho pálido&r.'); item = 'minecraft:pale_oak_log'; q = 8 }
+        @{ t = 'Coração do rangedor'; depois = 'Jardim pálido'; mod = @('vanillabackport'); d = @('À noite o jardim pálido tem &erangedores&r. Quebre o &ecoração&r dentro de um tronco para parar eles.'); item = 'minecraft:creaking_heart' }
+        @{ t = 'Prateleira nova'; depois = 'Minecraft mais novo'; mod = @('vanillabackport'); d = @('A &eprateleira&r mostra até três itens.'); item = 'minecraft:oak_shelf' }
+        @{ t = 'Folhas caídas'; depois = 'Prateleira nova'; opcional = $true; mod = @('vanillabackport'); d = @('As &efolhas caídas&r enfeitam o chão da floresta.'); item = 'minecraft:leaf_litter'; q = 8 }
+        @{ t = 'Ghast seco'; depois = 'Minecraft mais novo'; mod = @('vanillabackport'); d = @('Ache um &eghast seco&r no Nether e ponha na água: ele vira um &eghast feliz&r, que você pode montar.'); item = 'minecraft:dried_ghast' }
     ) }
     @{ t = 'Masmorras e tesouros'; g = 'Aventura'; icone = 'artifacts:cloud_in_a_bottle'; sub = 'Masmorras, templos e minas reformulados'; m = @(
         @{ t = 'Baú só seu'; marco = $true; d = @(
@@ -2292,6 +2453,16 @@ $capitulos = @(
         ); estrutura = 'nullscape:dragon_skeleton' }
         @{ t = 'Ilha do dragão nova'; depois = 'Fortaleza do End'; mod = @('yungs-better-end-island'); opcional = $true; sub = 'YUNG''s Better End Island'; d = @(
             'Chegando no End, olhe em volta: a ilha tem torres novas e um portal de volta mais bonito.'
+        ) }
+        @{ t = 'Castelo de pedra-negra'; depois = 'Fortaleza do Nether'; sub = 'Formations Nether'; mod = @('formations-nether'); d = @(
+            'O Nether tem construções novas: castelos, templos e acampamentos.'
+            ''
+            'Ache um &ecastelo de pedra-negra&r.'
+        ); estrutura = 'formationsnether:blackstone_castle' }
+        @{ t = 'Nether mais cheio'; depois = 'Fortaleza do Nether'; mod = @('mns-moogs-nether-structures', 'repurposed-structures-forge'); d = @(
+            'Além do castelo, o Nether ganhou &epontes, ruínas, cidades e fortalezas&r novas.'
+            ''
+            'Explore e ache pelo menos uma construção que você nunca viu.'
         ) }
     ) }
     @{ t = 'Caçador de chefes'; g = 'Aventura'; icone = 'minecraft:wither_skeleton_skull'; sub = 'Os monstros mais fortes do pack'; m = @(
@@ -2651,7 +2822,7 @@ $semMissao = @{
     'ajuda no JEI' = 'just-enough-effect-descriptions-jeed', 'justenoughbreeding', 'advanced-loot-info', 'just-enough-professions-jep', 'just-enough-archaeology', 'just-enough-beacons-reforged', 'just-enough-mekanism-multiblocks', 'jea', 'durability-tooltip', 'tips', 'more-overlays-updated', 'betterf3', 'searchables', 'trashslot', 'netherportalfix', 'fast-ip-ping', 'packet-fixer', 'ksyxis', 'reeses-sodium-options'
 }
 # Meta fixa para mod com muitas variantes (madeira, cor) que inflam a contagem de itens.
-$metaFixa = @{ 'storage-delight' = 3; 'botany-pots' = 4; 'cf:415438' = 8; 'macaws-furniture' = 4; 'macaws-roofs' = 2; 'macaws-windows' = 2; 'macaws-doors' = 2; 'macaws-bridges' = 2; 'macaws-fences-and-walls' = 2; 'handcrafted' = 4; 'sophisticated-storage' = 6; 'createdeco' = 3; 'create-deco' = 3; 'copycats' = 2; 'advanced-netherite' = 3; 'interiors' = 2; 'biomes-o-plenty' = 6; 'galosphere' = 6; 'cf:896915' = 4; 'cf:386134' = 2; 'underlay' = 1 }
+$metaFixa = @{ 'storage-delight' = 3; 'botany-pots' = 4; 'cf:415438' = 8; 'macaws-furniture' = 4; 'macaws-roofs' = 2; 'macaws-windows' = 2; 'macaws-doors' = 2; 'macaws-bridges' = 2; 'macaws-fences-and-walls' = 2; 'handcrafted' = 4; 'sophisticated-storage' = 6; 'createdeco' = 3; 'create-deco' = 3; 'copycats' = 2; 'advanced-netherite' = 3; 'interiors' = 2; 'biomes-o-plenty' = 6; 'galosphere' = 6; 'cf:896915' = 4; 'cf:386134' = 2; 'underlay' = 1; 'macaws-holidays' = 4; 'macaws-paths-and-pavings' = 4; 'rechiseled' = 2; 'twigs' = 5 }
 $motivo = @{}; foreach ($k in $semMissao.Keys) { foreach ($s in $semMissao[$k]) { $motivo[$s] = $k } }
 if (Test-Path $jarsDir) {
     # slug -> jar (sha1 do .pw.toml) -> modIds do neoforge.mods.toml (com os mods embutidos).

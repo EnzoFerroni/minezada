@@ -148,5 +148,6 @@
   "aperture_innovations.configuration.portal_gun_consume_on_shot.tooltip": "Se ativado, a Arma de Portais gasta energia ao disparar o portal, e não quando ele abre de fato",
   "aperture_innovations.configuration.portal_gun_shoot_range.tooltip": "Distância máxima que a Arma de Portais consegue disparar e abrir um portal",
   "tooltip.aperture_innovations.vital_apparatus_vent.dispensing": "Clique com o botão direito com um Cubo ou Ovo gerador em um Duto do Aparelho Vital colocado para ele soltá-lo",
-  "message.aperture_innovations.multiblock.not_enough_room": "Espaço insuficiente para colocar a estrutura!"
+  "message.aperture_innovations.multiblock.not_enough_room": "Espaço insuficiente para colocar a estrutura!",
+  "item.aperture_innovations.old_cube": "Cubo antigo"
 }

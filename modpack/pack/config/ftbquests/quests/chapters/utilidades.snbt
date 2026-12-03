@@ -15,7 +15,7 @@
 			size: 1.5d
 			tasks: [{ id: "187A5B13C1AE7DBA", type: "checkmark" }]
 			x: 0d
-			y: 6.75d
+			y: 0d
 		}
 		{
 			dependencies: ["493065C7669E9089"]
@@ -97,6 +97,7 @@
 			tasks: [{ id: "6D7BB6CDA133F496", item: { count: 1, id: "advancednetherite:netherite_diamond_ingot" }, type: "item" }]
 			x: 2d
 			y: 4.5d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["493065C7669E9089"]
@@ -115,7 +116,8 @@
 			optional: true
 			tasks: [{ id: "38088248514292A3", item: { count: 1, id: "aperture_innovations:portal_gun" }, type: "item" }]
 			x: 2d
-			y: 6.75d
+			y: 7.25d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["493065C7669E9089"]
@@ -124,7 +126,8 @@
 			optional: true
 			tasks: [{ id: "6D90F169A510EFA5", type: "checkmark" }]
 			x: 2d
-			y: 11.25d
+			y: 12.25d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["205E6C0F5C30753E"]
@@ -160,7 +163,7 @@
 			rewards: [{ id: "065AD4DA2D19483B", type: "xp", xp: 20 }]
 			tasks: [{ id: "49B8BF2B21C98785", item: { count: 1, id: "aperture_innovations:long_fall_boots" }, type: "item" }]
 			x: 4d
-			y: 6d
+			y: 6.5d
 		}
 		{
 			dependencies: ["029100AF745CC64D"]
@@ -169,7 +172,7 @@
 			optional: true
 			tasks: [{ id: "654F5F080F037A06", type: "checkmark" }]
 			x: 4d
-			y: 7.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["08B06B2679D02B1D"]
@@ -177,7 +180,7 @@
 			rewards: [{ id: "25495CDB0115F22A", type: "xp", xp: 20 }]
 			tasks: [{ id: "5B2C84091A9E6BB4", item: { count: 1, id: "tobacconistmod:wooden_smoking_pipe" }, type: "item" }]
 			x: 4d
-			y: 9d
+			y: 10.0d
 		}
 		{
 			dependencies: ["08B06B2679D02B1D"]
@@ -185,7 +188,7 @@
 			rewards: [{ id: "7D66255F32E968E2", type: "xp", xp: 20 }]
 			tasks: [{ id: "7CC1B9C935127335", item: { count: 4, id: "tobacconistmod:virginia_tobacco_seeds" }, type: "item" }]
 			x: 4d
-			y: 12d
+			y: 13.0d
 		}
 		{
 			dependencies: ["05D8F27C20DA114B"]
@@ -193,7 +196,7 @@
 			rewards: [{ id: "4EB70C71EDE2DF05", type: "xp", xp: 20 }]
 			tasks: [{ id: "1A3A2AF1BDDB6735", item: { count: 1, id: "tobacconistmod:tobacco_guide" }, type: "item" }]
 			x: 6d
-			y: 12.75d
+			y: 13.75d
 		}
 		{
 			dependencies: ["727825825196664A"]
@@ -202,7 +205,7 @@
 			optional: true
 			tasks: [{ id: "01928ED9E90F7E75", item: { count: 1, id: "tobacconistmod:gold_smoking_pipe" }, type: "item" }]
 			x: 8d
-			y: 12d
+			y: 13.0d
 		}
 		{
 			dependencies: ["727825825196664A"]
@@ -211,7 +214,7 @@
 			optional: true
 			tasks: [{ id: "37E5233876AB69C1", item: { count: 1, id: "tobacconistmod:cigar" }, type: "item" }]
 			x: 8d
-			y: 13.5d
+			y: 14.5d
 		}
 		{
 			dependencies: ["05D8F27C20DA114B"]
@@ -220,7 +223,153 @@
 			optional: true
 			tasks: [{ id: "3314145AADEF1CF3", item: { count: 1, id: "tobacconistmod:cigarette" }, type: "item" }]
 			x: 6d
-			y: 10.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["493065C7669E9089"]
+			id: "27A6EBF11F723069"
+			rewards: [{ id: "6B101964EA217ED7", type: "xp", xp: 20 }]
+			tasks: [{ id: "3CC7B6668A601363", item: { count: 1, id: "minecraft:crafting_table" }, type: "item" }]
+			x: 5d
+			y: 3d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["493065C7669E9089"]
+			id: "496880B12AC87BFF"
+			rewards: [{ id: "309330FAEC0E3BEC", type: "xp", xp: 20 }]
+			tasks: [{ id: "6E45ED45B6522A15", type: "checkmark" }]
+			x: 6.5d
+			y: 3d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["493065C7669E9089"]
+			id: "49428CA5618A1135"
+			rewards: [{ id: "5DF000DB5E8E925C", type: "xp", xp: 20 }]
+			tasks: [{ id: "3A9D87FB4DE7565A", item: { count: 1, id: "barteringstation:bartering_station" }, type: "item" }]
+			x: 2d
+			y: 16.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["49428CA5618A1135"]
+			id: "426975B5C4793529"
+			rewards: [{ id: "4D9F051002C4D2A2", type: "xp", xp: 20 }]
+			tasks: [{ id: "06B4EAE2C92B02ED", item: { count: 16, id: "minecraft:gold_ingot" }, type: "item" }]
+			x: 4d
+			y: 16.5d
+		}
+		{
+			dependencies: ["426975B5C4793529"]
+			id: "1F2F77E640EF7F36"
+			rewards: [{ id: "22507CCD7213CD91", type: "xp", xp: 20 }]
+			optional: true
+			tasks: [{ id: "0250F9573D5F3396", type: "checkmark" }]
+			x: 6d
+			y: 16.5d
+		}
+		{
+			dependencies: ["493065C7669E9089"]
+			id: "27004EC7F18F0DA4"
+			rewards: [{ id: "3307334AF79634CB", type: "xp", xp: 20 }]
+			tasks: [{ id: "788941D424EBC6F5", item: { count: 1, id: "villagersplus:occultist_table" }, type: "item" }]
+			x: 2d
+			y: 19.25d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["27004EC7F18F0DA4"]
+			id: "47882A8D5308FF14"
+			rewards: [{ id: "21D28F91441EA49B", type: "xp", xp: 20 }]
+			tasks: [{ id: "2F892C1D89DA3E84", item: { count: 1, id: "villagersplus:oceanographer_table" }, type: "item" }]
+			x: 4d
+			y: 18.5d
+		}
+		{
+			dependencies: ["27004EC7F18F0DA4"]
+			id: "5FF5C46683B7D3E3"
+			rewards: [{ id: "576A1FAE33E023A3", type: "xp", xp: 20 }]
+			tasks: [{ id: "06008E5A425F76AB", item: { count: 1, id: "villagersplus:oak_horticulturist_table" }, type: "item" }]
+			x: 4d
+			y: 20.0d
+		}
+		{
+			dependencies: ["493065C7669E9089"]
+			id: "52BE112230E94F8A"
+			rewards: [{ id: "6D44241D09D4DD33", type: "xp", xp: 20 }]
+			tasks: [{ id: "40190C2AA3C7399C", item: { count: 1, id: "immersive_melodies:lute" }, type: "item" }]
+			x: 14d
+			y: 5.25d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["52BE112230E94F8A"]
+			id: "0B45991F8193371A"
+			rewards: [{ id: "4DEF0841180D6F20", type: "xp", xp: 20 }]
+			tasks: [{ id: "73DE78921B5D041A", item: { count: 1, id: "immersive_melodies:flute" }, type: "item" }]
+			x: 16d
+			y: 4.5d
+		}
+		{
+			dependencies: ["52BE112230E94F8A"]
+			id: "000B26750F9C765B"
+			rewards: [{ id: "4D0D6AC85C179A84", type: "xp", xp: 20 }]
+			tasks: [{ id: "6FF646C9E40B8C85", item: { count: 1, id: "immersive_melodies:piano" }, type: "item" }]
+			x: 16d
+			y: 6.0d
+		}
+		{
+			dependencies: ["493065C7669E9089"]
+			id: "4AF108CAF9E6A3F4"
+			rewards: [{ id: "685A93E3353F1154", type: "xp", xp: 20 }]
+			tasks: [{ id: "633F5253D862D9B1", item: { count: 1, id: "trophymanager:trophy" }, type: "item" }]
+			x: 14d
+			y: 8.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["4AF108CAF9E6A3F4"]
+			id: "64585A9610BCAA62"
+			rewards: [{ id: "31612D9BCE385707", type: "xp", xp: 20 }]
+			tasks: [{ id: "679AD3DDF800CE10", type: "checkmark" }]
+			x: 16d
+			y: 8.0d
+		}
+		{
+			dependencies: ["64585A9610BCAA62"]
+			id: "4534409E2DE4F1A9"
+			rewards: [{ id: "16B64C5E663E553E", type: "xp", xp: 20 }]
+			optional: true
+			tasks: [{ id: "5BD2BE32FD00E3E7", type: "checkmark" }]
+			x: 18d
+			y: 8.0d
+		}
+		{
+			dependencies: ["493065C7669E9089"]
+			id: "6CF3B0904CFF5369"
+			rewards: [{ id: "1AE7F6BB72CE2FC5", type: "xp", xp: 20 }]
+			tasks: [{ id: "573C479BE649137C", type: "checkmark" }]
+			x: 14d
+			y: 10.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["6CF3B0904CFF5369"]
+			id: "1688BCE995719CF1"
+			rewards: [{ id: "21407FE733725F63", type: "xp", xp: 20 }]
+			tasks: [{ id: "7E9C6458B04C5452", item: { count: 1, id: "minecraft:iron_sword" }, type: "item" }]
+			x: 16d
+			y: 10.0d
+		}
+		{
+			dependencies: ["1688BCE995719CF1"]
+			id: "434662E9600256AA"
+			rewards: [{ id: "12873D6FC23E63BB", type: "xp", xp: 20 }]
+			optional: true
+			tasks: [{ id: "6F5AC5CEF3AD8E78", type: "checkmark" }]
+			x: 18d
+			y: 10.0d
 		}
 	]
 }
