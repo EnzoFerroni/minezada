@@ -1,0 +1,9 @@
+{
+  "gui.tunnel.status.use": "O Modflared criou um túnel até o servidor...",
+  "gui.tunnel.status.failed.0": "O Modflared não conseguiu saber se deve usar o túnel.",
+  "gui.tunnel.status.failed.1": "Seguindo sem túnel...",
+  "gui.tunnel.status.failed.2": "Veja os logs para mais informações.",
+  "gui.multiplayer.tunnel.status.0": "Modflared em uso",
+  "gui.toast.title.error": "O Modflared encontrou um erro.",
+  "gui.toast.body.error": "Veja os logs para mais informações."
+}
