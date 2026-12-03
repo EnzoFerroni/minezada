@@ -28,6 +28,16 @@ Não sabe o nick certo? Peça para a pessoa tentar entrar. A janela do servidor 
 
 Para tirar alguém: apague a linha do `jogadores.txt` e digite `whitelist remove Nick` na janela do servidor.
 
+### Pelo jogo ou pela janela do servidor
+
+Com o servidor ligado, sem abrir o Drive:
+
+- No jogo, quem é administrador abre o chat e digita `/whitelist add Nick`.
+- Ou digite `whitelist add Nick` na janela do servidor.
+
+Em até 30 segundos o nick vai sozinho para o `jogadores.txt`. Funciona direto para quem tem o Minecraft original.
+Para quem não tem, use o `jogadores.txt`: por este caminho o nick é gravado em minúsculas.
+
 ## Ligar, desligar e reiniciar
 
 | O que fazer | Como |
