@@ -674,5 +674,160 @@
 			y: 14.0d
 			hide_dependency_lines: true
 		}
+		{
+			dependencies: ["3A96F0EDB3B0AC47"]
+			id: "20EF887D3EB46825"
+			rewards: [{ id: "5F06F0B4BBA1F1FF", type: "xp", xp: 20 }]
+			tasks: [{ id: "4A6F9CCA3E16BDC4", item: { count: 1, id: "mcwlights:classic_street_lamp" }, type: "item" }]
+			x: 38d
+			y: 1.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["20EF887D3EB46825"]
+			id: "56894576A8AD681C"
+			rewards: [{ id: "4852561093C230F3", type: "xp", xp: 20 }]
+			tasks: [{ id: "46A36CF62F24C5FB", item: { count: 4, id: "mcwlights:oak_tiki_torch" }, type: "item" }]
+			x: 40d
+			y: 0d
+		}
+		{
+			dependencies: ["20EF887D3EB46825"]
+			id: "2A1BBFBBE1A2CDCC"
+			rewards: [{ id: "1BCF720A239EC71F", type: "xp", xp: 20 }]
+			tasks: [{ id: "33493E24596C069E", item: { count: 1, id: "mcwlights:iron_chandelier" }, type: "item" }]
+			x: 40d
+			y: 3d
+		}
+		{
+			dependencies: ["2A1BBFBBE1A2CDCC"]
+			id: "5EB847822379A5B0"
+			rewards: [{ id: "330CF69F3D53EE0D", type: "xp", xp: 20 }]
+			tasks: [{ id: "5C5305620E2B5920", item: { count: 1, id: "mcwlights:oak_ceiling_fan_light" }, type: "item" }]
+			x: 42d
+			y: 3d
+		}
+		{
+			dependencies: ["20EF887D3EB46825"]
+			id: "34D3A42744D4E59D"
+			rewards: [{ id: "39238CA94B7F4740", type: "xp", xp: 20 }]
+			tasks: [{ id: "70C3ADD40082B40C", item: { count: 4, id: "mcwlights:garden_light" }, type: "item" }]
+			x: 40d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3A96F0EDB3B0AC47"]
+			id: "6A6A560F50CFF306"
+			rewards: [{ id: "52AB45FC2D6E518E", type: "xp", xp: 20 }]
+			tasks: [{ id: "6FB70BAA8E372C13", item: { count: 8, id: "mcwpaths:oak_planks_path" }, type: "item" }]
+			x: 38d
+			y: 5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["6A6A560F50CFF306"]
+			id: "2A1B902AD9D6BE86"
+			rewards: [{ id: "250590847FFACBF6", type: "xp", xp: 20 }]
+			tasks: [{ id: "442A358CDCAC3B6E", item: { count: 8, id: "mcwpaths:cobblestone_square_paving" }, type: "item" }]
+			x: 40d
+			y: 5.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["6A6A560F50CFF306"]
+			id: "59109C1078FE4F2D"
+			rewards: [{ id: "7D86E59F160AE41C", type: "xp", xp: 20 }]
+			tasks: [{ id: "5BE70B7DC4A06451", item: { count: 8, id: "mcwpaths:stone_flagstone" }, type: "item" }]
+			x: 41.5d
+			y: 5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["6A6A560F50CFF306"]
+			id: "5D1D0646CC8DE443"
+			rewards: [{ id: "4EC97EFEB4F74E1B", type: "xp", xp: 20 }]
+			optional: true
+			tasks: [{ id: "447CDBA649B23DB9", item: { count: 8, id: "mcwpaths:dirt_path_block" }, type: "item" }]
+			x: 43d
+			y: 5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["3A96F0EDB3B0AC47"]
+			id: "56CAD99B0E32925B"
+			rewards: [{ id: "774DB18DCDE501A2", type: "xp", xp: 20 }]
+			tasks: [{ id: "7B20CF0617C63777", item: { count: 1, id: "mcwholidays:christmas_tree_base" }, type: "item" }]
+			x: 38d
+			y: 7d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["56CAD99B0E32925B"]
+			id: "497DD6AC330A7C4B"
+			rewards: [{ id: "2B7956607F3F614A", type: "xp", xp: 20 }]
+			tasks: [{ id: "0B58B92E84A3BA5B", item: { count: 1, id: "mcwholidays:garland" }, type: "item" }]
+			x: 40d
+			y: 7d
+		}
+		{
+			dependencies: ["3A96F0EDB3B0AC47"]
+			id: "24482C6BF0733E22"
+			rewards: [{ id: "18477551DADFEC98", type: "xp", xp: 20 }]
+			tasks: [{ id: "33FD5801DA86912C", item: { count: 1, id: "mcwholidays:carved_friendly_pumpkin" }, type: "item" }]
+			x: 38d
+			y: 9d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["24482C6BF0733E22"]
+			id: "21F5F4B8D7F7BA30"
+			rewards: [{ id: "53742259C83BEF12", type: "xp", xp: 20 }]
+			optional: true
+			tasks: [{ id: "36F8DB0DAB58EACB", item: { count: 1, id: "mcwholidays:gravestone" }, type: "item" }]
+			x: 40d
+			y: 9d
+		}
+		{
+			dependencies: ["3A96F0EDB3B0AC47"]
+			id: "425CCB27A21D3571"
+			rewards: [{ id: "5C76E8C0B5E3F013", type: "xp", xp: 20 }]
+			tasks: [{ id: "731D08919679E0D6", item: { count: 8, id: "connectedglass:clear_glass" }, type: "item" }]
+			x: 38d
+			y: 12.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["425CCB27A21D3571"]
+			id: "7BD0797A71041C8F"
+			rewards: [{ id: "5F98AC1756737E78", type: "xp", xp: 20 }]
+			tasks: [{ id: "4757C92CCE810F98", item: { count: 8, id: "connectedglass:borderless_glass" }, type: "item" }]
+			x: 40d
+			y: 14d
+		}
+		{
+			dependencies: ["425CCB27A21D3571"]
+			id: "34E042F4CEE256C2"
+			rewards: [{ id: "0CD0D6C15302DE20", type: "xp", xp: 20 }]
+			tasks: [{ id: "4777E153A717180F", item: { count: 8, id: "connectedglass:scratched_glass" }, type: "item" }]
+			x: 40d
+			y: 11d
+		}
+		{
+			dependencies: ["425CCB27A21D3571"]
+			id: "5024E309886EBF30"
+			rewards: [{ id: "59060A785CA5D1E6", type: "xp", xp: 20 }]
+			tasks: [{ id: "22E235626CDAEFC9", item: { count: 8, id: "connectedglass:clear_glass_pane" }, type: "item" }]
+			x: 40d
+			y: 12.5d
+		}
+		{
+			dependencies: ["7BD0797A71041C8F"]
+			id: "43D161AAA85B0F53"
+			rewards: [{ id: "56ACD4A0587034E9", type: "xp", xp: 20 }]
+			optional: true
+			tasks: [{ id: "6FDFC70C1AC6E722", item: { count: 8, id: "connectedglass:borderless_glass_blue" }, type: "item" }]
+			x: 42d
+			y: 14d
+		}
 	]
 }

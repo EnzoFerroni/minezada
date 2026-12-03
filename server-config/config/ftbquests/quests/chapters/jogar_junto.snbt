@@ -15,7 +15,7 @@
 			size: 1.5d
 			tasks: [{ id: "5F62CB5646AAEFFE", type: "checkmark" }]
 			x: 0d
-			y: 1.5d
+			y: 0.75d
 		}
 		{
 			dependencies: ["7D21D0370D9584DF"]
@@ -23,7 +23,7 @@
 			rewards: [{ id: "6B3E42FC80AC7F9C", type: "xp", xp: 20 }]
 			tasks: [{ id: "2F254D3BF54F421B", type: "checkmark" }]
 			x: 2d
-			y: 3d
+			y: 1.5d
 		}
 		{
 			dependencies: ["71065BAEE6AA8765"]
@@ -31,7 +31,7 @@
 			rewards: [{ id: "08E358109C29D199", type: "xp", xp: 20 }]
 			tasks: [{ id: "41D9422F66648E3C", type: "checkmark" }]
 			x: 4d
-			y: 3d
+			y: 1.5d
 		}
 		{
 			dependencies: ["7D21D0370D9584DF"]
@@ -39,7 +39,8 @@
 			rewards: [{ id: "1F7493D83E1A9050", type: "xp", xp: 20 }]
 			tasks: [{ id: "65D81552CAEE1316", type: "checkmark" }]
 			x: 2d
-			y: 0d
+			y: 0.0d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["7D21D0370D9584DF"]
@@ -47,8 +48,18 @@
 			rewards: [{ id: "2CB88F74908D5023", type: "xp", xp: 20 }]
 			optional: true
 			tasks: [{ id: "72D7E68C5CC07816", type: "checkmark" }]
-			x: 2d
-			y: 1.5d
+			x: 3.5d
+			y: 0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["7D21D0370D9584DF"]
+			id: "5441376D6D4E0E30"
+			rewards: [{ id: "59EBE8E714CB3D6C", type: "xp", xp: 20 }]
+			tasks: [{ id: "2E2E91569C8B49DB", type: "checkmark" }]
+			x: 5d
+			y: 0d
+			hide_dependency_lines: true
 		}
 	]
 }

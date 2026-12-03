@@ -1,0 +1,7 @@
+{
+  "createcontraptionterminals.ponder.terminals.header": "Terminais do Tom's Simple Storage com o Create",
+  "createcontraptionterminals.ponder.terminals.text_1": "Terminais de armazenamento acessam fácil o conteúdo dos cofres",
+  "createcontraptionterminals.ponder.terminals.text_2": "Os terminais também funcionam em engenhocas montadas",
+  "createcontraptionterminals.ponder.terminals.text_3": "O terminal acessa todo o inventário da engenhoca",
+  "tooltip.cct.worksOnContraptions": "Funciona em engenhocas do Create"
+}

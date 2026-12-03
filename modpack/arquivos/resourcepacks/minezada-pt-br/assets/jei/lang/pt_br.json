@@ -1,0 +1,6 @@
+{
+  "jei.config.client.advanced.lowMemorySlowSearchEnabled": "Usar menos memória na busca",
+  "jei.config.client.advanced.lowMemorySlowSearchEnabled.description": "Usa menos memória na busca de ingredientes. A busca fica mais lenta.",
+  "jei.config.client.advanced.lowMemorySlowSearchEnabled.value.true.description": "Usa menos memória e busca mais devagar.",
+  "jei.config.client.advanced.lowMemorySlowSearchEnabled.value.false.description": "Usa a velocidade e a memória normais na busca."
+}

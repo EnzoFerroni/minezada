@@ -1,0 +1,7 @@
+{
+  "category.beacon_base_blocks": "Blocos de base do sinalizador",
+  "category.beacon_payments": "Pagamentos do sinalizador",
+  "category.conduit_frame_blocks": "Blocos de estrutura do conduíte",
+  "jei.just_enough_beacons.payment_item.tooltip": "Aumenta o alcance do sinalizador em %s blocos quando usado para ativá-lo",
+  "jei.just_enough_beacons.base_blocks.tooltip": "Aumenta o nível dos efeitos primários para %s quando usado para montar o sinalizador"
+}
