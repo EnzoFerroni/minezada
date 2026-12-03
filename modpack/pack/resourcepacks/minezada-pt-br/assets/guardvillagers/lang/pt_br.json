@@ -1,0 +1,20 @@
+{
+  "guardvillagers.config.GuardFormation": "Guardas com escudo ficam juntos no combate",
+  "guardvillagers.configuration.Structure pieces that spawn guards": "Partes de estrutura que geram guardas",
+  "guardvillagers.configuration.How many guards should spawn in a village?": "Quantos guardas nascem em uma vila?",
+  "guardvillagers.configuration.Allow guards to convert to zombie villagers upon being killed by zombies?": "Guardas mortos por zumbis viram aldeões zumbis?",
+  "guardvillagers.configuration.Guard crossbow attack radius": "Alcance do ataque de besta dos guardas",
+  "guardvillagers.configuration.How many times a villager can heal a guard's equipment in one day": "Quantas vezes por dia um aldeão pode consertar o equipamento de um guarda",
+  "guardvillagers.configuration.How many times a cleric can heal a guard in one day": "Quantas vezes por dia um clérigo pode curar um guarda",
+  "guardvillagers.configuration.Profession Whitelist for guard weaponry repair ai": "Profissões que consertam as armas dos guardas",
+  "guardvillagers.configuration.How many times a smith villager can heal a golem in one day": "Quantas vezes por dia um ferreiro pode consertar um golem",
+  "guardvillagers.configuration.Profession Whitelist for healing ai for clerics": "Profissões que curam como clérigos",
+  "guardvillagers.configuration.Profession Whitelist for golem repair ai": "Profissões que consertam golens",
+  "guardvillagers.configuration.Display guard health in icons": "Mostrar a vida do guarda em ícones",
+  "guardvillagers.configuration.Mobs that guards actively protect when they get hurt": "Criaturas que os guardas protegem quando são feridas",
+  "guardvillagers.configuration.Angle of how ranged guards determine if a friendly mob is infront of them before firing": "Ângulo que os guardas à distância usam para ver se há um aliado na frente antes de atirar",
+  "guardvillagers.configuration.Depth value for guards fighting underwater mobs": "Profundidade para guardas lutarem com criaturas embaixo da água",
+  "guardvillagers.configuration.Allow guards to sink temporarily to fight mobs that are under water?": "Guardas podem afundar um pouco para lutar com criaturas embaixo da água?",
+  "guardvillagers.configuration.Mobs that guards actively protect when they get targeted": "Criaturas que os guardas protegem quando viram alvo",
+  "guardvillagers.configuration.Allow guards to patrol around villager workstations like golems?": "Guardas podem patrulhar as estações de trabalho dos aldeões como os golens?"
+}

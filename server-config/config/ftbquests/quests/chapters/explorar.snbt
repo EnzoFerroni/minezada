@@ -193,5 +193,137 @@
 			x: 16d
 			y: 3d
 		}
+		{
+			dependencies: ["21C5B7064481CEC8"]
+			id: "6002DB317112ED35"
+			rewards: [{ id: "79DF66576E368897", type: "xp", xp: 20 }]
+			tasks: [{ id: "0B18FFDF5187172A", item: { count: 1, id: "betterarcheology:iron_brush" }, type: "item" }]
+			x: 14d
+			y: 5.75d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["6002DB317112ED35"]
+			id: "1F4181BB61FAFA1B"
+			rewards: [{ id: "5AA0804C8A5799F6", type: "xp", xp: 20 }]
+			tasks: [{ id: "4540BD81884EB5D4", item: { count: 1, id: "betterarcheology:archeology_table" }, type: "item" }]
+			x: 16d
+			y: 6.5d
+		}
+		{
+			dependencies: ["6002DB317112ED35"]
+			id: "532237DB08A13D9A"
+			rewards: [{ id: "734AE317C96957E5", type: "xp", xp: 20 }]
+			tasks: [{ id: "26EDCE374B71E479", item: { count: 1, id: "betterarcheology:artifact_shards" }, type: "item" }]
+			x: 16d
+			y: 5d
+		}
+		{
+			dependencies: ["1F4181BB61FAFA1B"]
+			id: "606B7B591E4D7E89"
+			rewards: [{ id: "5DE115CCFE8F657A", type: "xp", xp: 20 }]
+			tasks: [{ id: "402E2DB4268000B3", type: "checkmark" }]
+			x: 18d
+			y: 6.5d
+		}
+		{
+			dependencies: ["606B7B591E4D7E89"]
+			id: "09EDBCDFB95505AE"
+			rewards: [{ id: "6FC2529B95AF0BFB", type: "xp", xp: 20 }]
+			optional: true
+			tasks: [{ id: "4BA014570979D3E9", item: { count: 1, id: "betterarcheology:growth_totem" }, type: "item" }]
+			x: 20d
+			y: 6.5d
+		}
+		{
+			dependencies: ["21C5B7064481CEC8"]
+			id: "50611B65C38690C6"
+			rewards: [{ id: "172876F1BF0FB7ED", type: "xp", xp: 20 }]
+			tasks: [{ id: "422FB6DDC7684E1A", type: "checkmark" }]
+			x: 14d
+			y: 12.25d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["50611B65C38690C6"]
+			id: "7FAC6B22C7C44086"
+			rewards: [{ id: "2A52329C18590711", type: "xp", xp: 20 }]
+			tasks: [{ id: "64338B11FDC5E7E7", item: { count: 1, id: "minecraft:copper_pickaxe" }, type: "item" }]
+			x: 16d
+			y: 11.5d
+		}
+		{
+			dependencies: ["7FAC6B22C7C44086"]
+			id: "4B598C26DE11A203"
+			rewards: [{ id: "39AD7EA94761F025", type: "xp", xp: 20 }]
+			tasks: [{ id: "109BC4F0C7BE9B86", item: { count: 1, id: "minecraft:copper_sword" }, type: "item" }]
+			x: 18d
+			y: 10d
+		}
+		{
+			dependencies: ["7FAC6B22C7C44086"]
+			id: "1BAE627A3AD4BAA0"
+			rewards: [{ id: "3374B1E5B34353EE", type: "xp", xp: 20 }]
+			tasks: [{ id: "6F2FE68C3CDFE18C", item: { count: 1, id: "minecraft:copper_helmet" }, type: "item" }]
+			x: 18d
+			y: 11.5d
+		}
+		{
+			dependencies: ["7FAC6B22C7C44086"]
+			id: "2CD6D653FA12D1D4"
+			rewards: [{ id: "70B1FB0AC1B64809", type: "xp", xp: 20 }]
+			tasks: [{ id: "63FE06F69B2AF997", item: { count: 8, id: "minecraft:copper_torch" }, type: "item" }]
+			x: 18d
+			y: 13d
+		}
+		{
+			dependencies: ["2CD6D653FA12D1D4"]
+			id: "729E8B3430AF26D7"
+			rewards: [{ id: "2E09AD8A81E6274C", type: "xp", xp: 20 }]
+			tasks: [{ id: "58815E327C5E62B1", item: { count: 1, id: "minecraft:copper_chest" }, type: "item" }]
+			x: 20d
+			y: 13d
+		}
+		{
+			dependencies: ["50611B65C38690C6"]
+			id: "4B9F7C3C9699D4CF"
+			rewards: [{ id: "22CE02E9491D3EA4", type: "xp", xp: 20 }]
+			tasks: [{ id: "6D789DE044AEA0B2", item: { count: 8, id: "minecraft:pale_oak_log" }, type: "item" }]
+			x: 16d
+			y: 14.5d
+		}
+		{
+			dependencies: ["4B9F7C3C9699D4CF"]
+			id: "0201F713BD5D19A6"
+			rewards: [{ id: "760B87575E147528", type: "xp", xp: 20 }]
+			tasks: [{ id: "0D969854A02E6F06", item: { count: 1, id: "minecraft:creaking_heart" }, type: "item" }]
+			x: 18d
+			y: 14.5d
+		}
+		{
+			dependencies: ["50611B65C38690C6"]
+			id: "6BBBE3B0B0D14D20"
+			rewards: [{ id: "1B068BE27D7E40F1", type: "xp", xp: 20 }]
+			tasks: [{ id: "4A437EB448A3DDC6", item: { count: 1, id: "minecraft:oak_shelf" }, type: "item" }]
+			x: 16d
+			y: 16d
+		}
+		{
+			dependencies: ["6BBBE3B0B0D14D20"]
+			id: "7F73BF0CBE7A3444"
+			rewards: [{ id: "67B315CD3D043B4C", type: "xp", xp: 20 }]
+			optional: true
+			tasks: [{ id: "14B7E2BB2FC79043", item: { count: 8, id: "minecraft:leaf_litter" }, type: "item" }]
+			x: 18d
+			y: 16d
+		}
+		{
+			dependencies: ["50611B65C38690C6"]
+			id: "3897AC80E01AB795"
+			rewards: [{ id: "740CD3C8CFDB1371", type: "xp", xp: 20 }]
+			tasks: [{ id: "5DA30CBE2FDBB751", item: { count: 1, id: "minecraft:dried_ghast" }, type: "item" }]
+			x: 16d
+			y: 8.5d
+		}
 	]
 }

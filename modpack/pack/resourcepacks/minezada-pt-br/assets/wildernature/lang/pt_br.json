@@ -1,0 +1,8 @@
+{
+  "item.wildernature.termite_spawn_egg": "Ovo gerador de cupim",
+  "entity.wildernature.termite": "Cupim",
+  "block.wildernature.termite_mound": "Cupinzeiro",
+  "tooltip.wildernature.canbeplacedwall": "Pode ser colocado em paredes",
+  "tooltip.wildernature.canbeplaced": "Pode ser colocado",
+  "tooltip.wildernature.bountyboard": "O quadro de recompensas parece vazio..."
+}

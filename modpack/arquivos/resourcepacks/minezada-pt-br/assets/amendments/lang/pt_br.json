@@ -1,0 +1,22 @@
+{
+  "amendments.configuration.misc.disable_experimental_warning": "Desligar aviso de experimental",
+  "amendments.configuration.misc.disable_experimental_warning.description": "Pula a tela de aviso de opções experimentais ao criar ou abrir um mundo",
+  "amendments.configuration.hotbar_slot_animation.layer": "Camada",
+  "amendments.configuration.hotbar_slot_animation.layer.description": "Desenha a seleção deslizante na frente ou atrás dos itens. AUTO põe atrás quando a textura da seleção tem fundo",
+  "amendments.configuration.projectiles.extra_particles": "Partículas extras",
+  "amendments.configuration.projectiles.extra_particles.description": "Bolas de neve deixam um rastro de flocos e soltam mais flocos ao acertar",
+  "amendments.configuration.smart_pickup_persistence": "Permanência inteligente ao pegar itens",
+  "amendments.configuration.smart_pickup_persistence.enabled.description": "Criaturas que pegam itens ficam por um tempo, não para sempre; depois podem sumir e soltar o que pegaram. Itens encantados, gastos ou renomeados fazem elas ficarem de vez",
+  "amendments.configuration.smart_pickup_persistence.timer": "Tempo",
+  "amendments.configuration.smart_pickup_persistence.timer.description": "Segundos em que a criatura não some depois de pegar algo. Só conta com a criatura carregada",
+  "amendments.configuration.treading_water_swim": "Nadar parado",
+  "amendments.configuration.treading_water_swim.surface_swimming": "Nadar na superfície",
+  "amendments.configuration.treading_water_swim.surface_swimming.description": "Segurar pular na água mantém o jogador na superfície com a cabeça para fora, sem ficar subindo e descendo",
+  "amendments.configuration.treading_water_swim.surface_auto_float": "Boiar sozinho",
+  "amendments.configuration.treading_water_swim.surface_auto_float.description": "Boia na superfície sozinho, sem segurar pular. Agache para mergulhar",
+  "amendments.configuration.treading_water_swim.water_jump_needs_depth": "Pulo na água precisa de fundura",
+  "amendments.configuration.treading_water_swim.water_jump_needs_depth.description": "O jogador só consegue se impulsionar na água com água até o peito ou ao lado de uma borda",
+  "amendments.configuration.treading_water_swim.enabled.description": "Jogadores e criaturas humanoides mexem braços e pernas como se nadassem quando estão em pé na água",
+  "amendments.configuration.treading_water_swim.leg_splay": "Pernas abertas",
+  "amendments.configuration.treading_water_swim.leg_splay.description": "Abre um pouco as pernas para os lados ao nadar em pé"
+}

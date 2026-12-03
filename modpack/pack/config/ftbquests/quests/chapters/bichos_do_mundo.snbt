@@ -23,7 +23,7 @@
 			rewards: [{ id: "618D2987B562DB5B", type: "xp", xp: 20 }]
 			tasks: [{ id: "32BD3AA5D4A4C3B7", item: { count: 1, id: "crittersandcompanions:koi_fish_bucket" }, type: "item" }]
 			x: 2d
-			y: 1.5d
+			y: 3.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -32,7 +32,7 @@
 			rewards: [{ id: "3029271A7DA193B1", type: "xp", xp: 20 }]
 			tasks: [{ id: "00010A333ECC9649", item: { count: 1, id: "crittersandcompanions:sea_bunny_bucket" }, type: "item" }]
 			x: 4d
-			y: 1.5d
+			y: 3.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -41,7 +41,7 @@
 			rewards: [{ id: "7C2C7C1FF5833E95", type: "xp", xp: 20 }]
 			tasks: [{ id: "5366813C9CE3164B", item: { count: 1, id: "crittersandcompanions:pearl" }, type: "item" }]
 			x: 5.5d
-			y: 1.5d
+			y: 3d
 			hide_dependency_lines: true
 		}
 		{
@@ -50,7 +50,7 @@
 			rewards: [{ id: "740A8D5E834F8ADA", type: "xp", xp: 20 }]
 			tasks: [{ id: "129FA8267517C6A6", item: { count: 1, id: "crittersandcompanions:silk_lead" }, type: "item" }]
 			x: 7d
-			y: 1.5d
+			y: 3d
 			hide_dependency_lines: true
 		}
 		{
@@ -60,7 +60,7 @@
 			optional: true
 			tasks: [{ id: "539F677DE794112E", item: { count: 1, id: "crittersandcompanions:acorn_hat" }, type: "item" }]
 			x: 8.5d
-			y: 1.5d
+			y: 3d
 			hide_dependency_lines: true
 		}
 		{
@@ -69,7 +69,7 @@
 			rewards: [{ id: "032DA5D3EEEBCD09", type: "xp", xp: 20 }]
 			tasks: [{ id: "730FAD9248F27584", item: { count: 1, id: "wildernature:bounty_board" }, type: "item" }]
 			x: 2d
-			y: 3.5d
+			y: 5.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -78,7 +78,7 @@
 			rewards: [{ id: "714CAD49C31BCA8D", type: "xp", xp: 20 }]
 			tasks: [{ id: "0E506425EFF151E6", item: { count: 1, id: "wildernature:venison" }, type: "item" }]
 			x: 4d
-			y: 3.5d
+			y: 5.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -87,7 +87,7 @@
 			rewards: [{ id: "107D63068D31CD50", type: "xp", xp: 20 }]
 			tasks: [{ id: "60F99995766DD056", item: { count: 1, id: "wildernature:blunderbuss" }, type: "item" }]
 			x: 5.5d
-			y: 3.5d
+			y: 5.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -96,7 +96,7 @@
 			rewards: [{ id: "2CF416D86B2D8764", type: "xp", xp: 20 }]
 			tasks: [{ id: "00F170EF15672768", item: { count: 1, id: "wildernature:fur_cloak" }, type: "item" }]
 			x: 7d
-			y: 3.5d
+			y: 5.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -106,7 +106,7 @@
 			optional: true
 			tasks: [{ id: "42C59E47FD7D15B2", item: { count: 1, id: "wildernature:truffle" }, type: "item" }]
 			x: 8.5d
-			y: 3.5d
+			y: 5.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -115,7 +115,7 @@
 			rewards: [{ id: "3EEA7E0E88F24059", type: "xp", xp: 20 }]
 			tasks: [{ advancement: "ec_ad:spot_therimoss", criterion: "", id: "0FC9B50161CBFE3B", type: "advancement" }]
 			x: 2d
-			y: 5.5d
+			y: 7.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -124,7 +124,7 @@
 			rewards: [{ id: "3701E38C89EBD944", type: "xp", xp: 20 }]
 			tasks: [{ advancement: "ec_ad:tame_lushsaur", criterion: "", id: "4BEB5B13D424D8FD", type: "advancement" }]
 			x: 4d
-			y: 5.5d
+			y: 7.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -133,7 +133,7 @@
 			rewards: [{ id: "4484782BD6D16B70", type: "xp", xp: 20 }]
 			tasks: [{ advancement: "ec_ad:spot_coralosaur", criterion: "", id: "46BDE621F96CA461", type: "advancement" }]
 			x: 5.5d
-			y: 5.5d
+			y: 7.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -142,7 +142,7 @@
 			rewards: [{ id: "47F1F6641720B871", type: "xp", xp: 20 }]
 			tasks: [{ advancement: "ec_ad:spot_obsidiceratops", criterion: "", id: "240047D86C4958E6", type: "advancement" }]
 			x: 7d
-			y: 5.5d
+			y: 7.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -152,7 +152,7 @@
 			optional: true
 			tasks: [{ advancement: "ec_ad:kill_sculkraptor", criterion: "", id: "6423EE85F8FEC82D", type: "advancement" }]
 			x: 8.5d
-			y: 5.5d
+			y: 7.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -161,7 +161,7 @@
 			rewards: [{ id: "7A94528B2AD63700", type: "xp", xp: 20 }]
 			tasks: [{ advancement: "mowziesmobs:kill_foliaath", criterion: "", id: "084C95412129DBDB", type: "advancement" }]
 			x: 2d
-			y: 7.5d
+			y: 9.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -171,7 +171,7 @@
 			optional: true
 			tasks: [{ advancement: "mowziesmobs:sneak_grove", criterion: "", id: "7EEFF66A07C0C38B", type: "advancement" }]
 			x: 4d
-			y: 7.5d
+			y: 9.0d
 		}
 		{
 			dependencies: ["52B47CC5963D1FCD"]
@@ -179,7 +179,7 @@
 			rewards: [{ id: "45804916FC925B97", type: "xp", xp: 20 }]
 			tasks: [{ advancement: "aquamirae:adventure/find_ice_maze", criterion: "", id: "5C02EBA294B1F583", type: "advancement" }]
 			x: 2d
-			y: 9.5d
+			y: 11.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -188,7 +188,7 @@
 			rewards: [{ id: "49368BC1A33A624B", type: "xp", xp: 20 }]
 			tasks: [{ advancement: "aquamirae:adventure/obtain_shell_horn", criterion: "", id: "6380BFD9FCAADD9A", type: "advancement" }]
 			x: 4d
-			y: 9.5d
+			y: 11.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -197,7 +197,7 @@
 			rewards: [{ id: "783DDED84F9AD844", type: "xp", xp: 20 }]
 			tasks: [{ advancement: "aquamirae:adventure/obtain_frozen_key", criterion: "", id: "031B6C2C2B40AC56", type: "advancement" }]
 			x: 5.5d
-			y: 9.5d
+			y: 11.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -207,7 +207,7 @@
 			optional: true
 			tasks: [{ advancement: "aquamirae:adventure/tame_shellback", criterion: "", id: "49BC1AFAD9C76F60", type: "advancement" }]
 			x: 7d
-			y: 9.5d
+			y: 11.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -216,7 +216,7 @@
 			rewards: [{ id: "0F1409FA1109CE42", type: "xp", xp: 20 }]
 			tasks: [{ advancement: "friendsandfoes:adventure/kill_iceologer", criterion: "", id: "4D29B22B989B4E79", type: "advancement" }]
 			x: 2d
-			y: 11.5d
+			y: 13.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -234,7 +234,7 @@
 			optional: true
 			tasks: [{ advancement: "friendsandfoes:nether/kill_wildfire", criterion: "", id: "1EEC2691530F3C63", type: "advancement" }]
 			x: 4d
-			y: 11.5d
+			y: 13.0d
 		}
 		{
 			dependencies: ["52B47CC5963D1FCD"]
@@ -242,7 +242,7 @@
 			rewards: [{ id: "26C993AFAD073748", type: "xp", xp: 20 }]
 			tasks: [{ advancement: "alexsmobs:alexsmobs/breed_hummingbird", criterion: "", id: "5AB8E88B99A7CC95", type: "advancement" }]
 			x: 2d
-			y: 13.5d
+			y: 15.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -251,7 +251,7 @@
 			rewards: [{ id: "42D20EE8D33BB191", type: "xp", xp: 20 }]
 			tasks: [{ advancement: "alexsmobs:alexsmobs/tame_mantis_shrimp", criterion: "", id: "1209B0107DB34659", type: "advancement" }]
 			x: 4d
-			y: 13.5d
+			y: 15.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -260,7 +260,7 @@
 			rewards: [{ id: "57F852F3DD966C1E", type: "xp", xp: 20 }]
 			tasks: [{ advancement: "alexsmobs:alexsmobs/tame_warped_toad", criterion: "", id: "001CD4C211D999FC", type: "advancement" }]
 			x: 5.5d
-			y: 13.5d
+			y: 15.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -270,7 +270,7 @@
 			optional: true
 			tasks: [{ advancement: "alexsmobs:alexsmobs/crocodile_chestplate", criterion: "", id: "694D4C19A40269C2", type: "advancement" }]
 			x: 7d
-			y: 13.5d
+			y: 15.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -279,7 +279,7 @@
 			rewards: [{ id: "1C51297A8560F38E", type: "xp", xp: 20 }]
 			tasks: [{ advancement: "dmr:find_egg", criterion: "", id: "539E94A9437C90B6", type: "advancement" }]
 			x: 2d
-			y: 15.5d
+			y: 17.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -289,7 +289,65 @@
 			optional: true
 			tasks: [{ advancement: "dmr:hatch_5_dragon_eggs", criterion: "", id: "5367590814F6EEBB", type: "advancement" }]
 			x: 4d
-			y: 15.5d
+			y: 17.0d
+		}
+		{
+			dependencies: ["52B47CC5963D1FCD"]
+			id: "76B9FFC6D25ECFA1"
+			rewards: [{ id: "69F7AE21980AADCA", type: "xp", xp: 20 }]
+			tasks: [{ entity: "creeperoverhaul:desert_creeper", id: "566444EE8C71B3C3", type: "kill", value: 1L }]
+			x: 14d
+			y: 3.75d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["76B9FFC6D25ECFA1"]
+			id: "02141A42105E798E"
+			rewards: [{ id: "7158A5ACE108D576", type: "xp", xp: 20 }]
+			tasks: [{ entity: "creeperoverhaul:jungle_creeper", id: "105BB13BFAB8A044", type: "kill", value: 1L }]
+			x: 16d
+			y: 3d
+		}
+		{
+			dependencies: ["76B9FFC6D25ECFA1"]
+			id: "7302C29E0BF6BF66"
+			rewards: [{ id: "6A34633C78586960", type: "xp", xp: 20 }]
+			tasks: [{ entity: "creeperoverhaul:cave_creeper", id: "573FE75B65BD5810", type: "kill", value: 1L }]
+			x: 16d
+			y: 4.5d
+		}
+		{
+			dependencies: ["52B47CC5963D1FCD"]
+			id: "38D22863993BC909"
+			rewards: [{ id: "6B72A005850A93D2", type: "xp", xp: 20 }]
+			tasks: [{ entity: "variantsandventures:gelid", id: "5EB24AEF0B788B7E", type: "kill", value: 1L }]
+			x: 14d
+			y: 7.25d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["38D22863993BC909"]
+			id: "360F539596142164"
+			rewards: [{ id: "23CAA74419F704F0", type: "xp", xp: 20 }]
+			tasks: [{ entity: "variantsandventures:murk", id: "13EF9A20DDCA5E12", type: "kill", value: 1L }]
+			x: 16d
+			y: 6.5d
+		}
+		{
+			dependencies: ["38D22863993BC909"]
+			id: "2A5FED3A0C9E1054"
+			rewards: [{ id: "2CC1DB7841CDF321", type: "xp", xp: 20 }]
+			tasks: [{ entity: "variantsandventures:thicket", id: "7087CB3E442ABC90", type: "kill", value: 1L }]
+			x: 16d
+			y: 8d
+		}
+		{
+			dependencies: ["52B47CC5963D1FCD"]
+			id: "55BF6B872C9771B0"
+			rewards: [{ id: "12310465ECC7D9EA", type: "xp", xp: 20 }]
+			tasks: [{ id: "543C96EDC3BA2B6D", type: "checkmark" }]
+			x: 2d
+			y: 1.5d
 		}
 	]
 }

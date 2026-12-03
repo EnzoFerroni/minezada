@@ -1,0 +1,16 @@
+{
+  "ftbquests.image.aspect": "Proporção sugerida",
+  "ftbquests.quest_link.hide_dependency_lines": "Esconder linhas de dependência",
+  "ftbquests.quest_link.hide_dependency_lines.tooltip": "Controla as linhas de dependência que apontam para este link. Padrão: igual à missão ligada",
+  "ftbquests.gui.resize": "Redimensionar",
+  "ftbquests.gui.rotate": "Girar",
+  "ftbquests.gui.rotate_angle": "Rotação: %s°",
+  "ftbquests.gui.rotate_hint_ctrl": "Ctrl: sem encaixe (passos de 15°)",
+  "ftbquests.gui.resize_size": "Tamanho: %s x %s",
+  "ftbquests.gui.resize_hint_shift": "Shift: manter a proporção",
+  "ftbquests.gui.resize_hint_ctrl": "Ctrl: sem encaixe (passos de 1/16)",
+  "ftbquests.gui.resize_hint_cancel": "Esc: cancelar",
+  "ftbquests.gui.dependency_line_visibility": "Visibilidade das linhas de dependência",
+  "ftbquests.task.ftbquests.custom.recipe_focus": "Item de receita em foco",
+  "ftbquests.task.ftbquests.custom.recipe_focus.tooltip": "Se preenchido, mostra as receitas deste item no visualizador de receitas ao clicar na tarefa\nPode ser útil quando há um item ligado a esta tarefa personalizada"
+}
