@@ -18,5 +18,14 @@ touch -t 202601040000 "$SYNC_DIR/backups/sessao-atual.tar.gz"
 espera sessao-atual.tar.gz "host caiu: copia da sessao mais nova"
 (minimo_kb=1; conferir_espaco "$server" "$SYNC_DIR") || { echo "FALHA espaco: recusou com disco livre"; falhou=1; }
 if (minimo_kb=999999999999; conferir_espaco "$server") 2>/dev/null; then echo "FALHA espaco: aceitou sem espaco"; falhou=1; fi
+# Troca de host: so assume com a trava solta e o mundo igual ao mundo.sha256.
+eu=teste; limite_entrega=3; passo_entrega=1
+echo outro > "$SYNC_DIR/host.lock"
+if (esperar_entrega 1) >/dev/null 2>&1; then echo "FALHA entrega: assumiu com a trava presa"; falhou=1; fi
+[ "$(cat "$SYNC_DIR/pedido.txt")" = desligar ] || { echo "FALHA entrega: nao pediu para desligar"; falhou=1; }
+rm "$SYNC_DIR/host.lock"; echo mundo > "$SYNC_DIR/mundo.tar.gz"; echo 0000 > "$SYNC_DIR/mundo.sha256"
+if (esperar_entrega 0) >/dev/null 2>&1; then echo "FALHA entrega: aceitou mundo pela metade"; falhou=1; fi
+sha256 "$SYNC_DIR/mundo.tar.gz" | tr 'a-f' 'A-F' > "$SYNC_DIR/mundo.sha256"
+(esperar_entrega 0) >/dev/null || { echo "FALHA entrega: recusou o mundo completo"; falhou=1; }
 [ $falhou -eq 0 ] && echo "ok    escolher mundo"
 exit $falhou

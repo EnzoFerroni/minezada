@@ -1,8 +1,9 @@
 # Faz tudo para hospedar: atualiza o repo, instala Java, cria config.env, instala/atualiza o pack,
 # puxa o mundo da pasta sincronizada, liga os tuneis (Cloudflare e playit), roda e devolve o mundo.
-# Uso: iniciar.bat   (ou: powershell -ExecutionPolicy Bypass -File scripts\iniciar.ps1 [-Forcar] [-SemGithub])
+# Uso: iniciar.bat   (ou: powershell -ExecutionPolicy Bypass -File scripts\iniciar.ps1 [-Forcar] [-SemGithub] [-Assumir | -Esperar])
+# -Assumir: pede para o host atual desligar e assume quando o mundo chegar. -Esperar: assume quando ele desligar.
 # -SemGithub: usa so o Drive, para voltar a um mundo antigo de proposito.
-param([switch]$Forcar, [switch]$SemGithub, [switch]$Rodar)  # -Rodar: etapa do servidor, chamada pelo proprio script
+param([switch]$Forcar, [switch]$SemGithub, [switch]$Assumir, [switch]$Esperar, [switch]$Rodar)  # -Rodar: etapa do servidor, chamada pelo proprio script
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
 [Net.ServicePointManager]::SecurityProtocol = 'Tls12'
@@ -26,6 +27,26 @@ if (-not $Rodar -and (Test-Path (Join-Path $root '.git')) -and (Get-Command git 
         & powershell -NoProfile -ExecutionPolicy Bypass -File $PSCommandPath @PSBoundParameters
         exit $LASTEXITCODE
     }
+}
+
+# Troca de host: esta maquina ja se preparou; espera o outro soltar a trava e o mundo dele chegar inteiro (o
+# mundo.sha256 do stop confere se o Drive terminou de sincronizar). -Assumir tambem pede o desligamento.
+function Esperar-Entrega($sync, $pedir, $limite = 1200) {
+    $lock = Join-Path $sync 'host.lock'; $estado = Join-Path $sync 'mundo.tar.gz'; $soma = Join-Path $sync 'mundo.sha256'
+    $dono = "$(Get-Content $lock -Raw -ErrorAction SilentlyContinue)".Trim()
+    if ($dono -eq $eu) { return }
+    if ($dono -and $pedir) { Set-Content (Join-Path $sync 'pedido.txt') 'desligar'; Write-Host "Pedi para '$dono' desligar." }
+    Write-Host 'Esperando o mundo chegar. Pode deixar esta janela aberta.'
+    $fim = (Get-Date).AddSeconds($limite)
+    while ((Get-Date) -lt $fim) {
+        if (-not (Test-Path $lock)) {
+            if (-not (Test-Path $soma)) { return }
+            $quer = "$(Get-Content $soma -Raw -ErrorAction SilentlyContinue)".Trim()
+            if ((Test-Path $estado) -and (Get-FileHash $estado -ErrorAction SilentlyContinue).Hash -eq $quer) { return }
+        }
+        Start-Sleep 5
+    }
+    throw 'O mundo nao chegou a tempo. Veja se o outro host desligou e se os dois Drives estao sincronizando (e com espaco).'
 }
 
 # Link da pasta minezada no Drive: quem nao tem acesso ve o botao "Solicitar acesso".
@@ -264,6 +285,7 @@ if (-not $Rodar) {
         if (-not (Test-Path $sync)) { throw "SYNC_DIR nao existe: $sync" }
         $lock = Join-Path $sync 'host.lock'
         $estado = Join-Path $sync 'mundo.tar.gz'
+        if ($Assumir -or $Esperar) { Esperar-Entrega $sync $Assumir }
         $dono = if (Test-Path $lock) { (Get-Content $lock -Raw).Trim() } else { '' }
         if ($dono -and $dono -ne $eu -and -not $Forcar) {
             throw "Servidor ja esta ativo em '$dono'. Se tiver certeza que nao esta, rode com -Forcar."
@@ -547,6 +569,7 @@ finally {
         }
         else {
             Move-Item -Force "$estado.tmp" $estado
+            Set-Content (Join-Path $sync 'mundo.sha256') (Get-FileHash $estado).Hash
             # Guarda os 5 ultimos mundos com data, caso um envio saia corrompido.
             $bk = Join-Path $sync 'backups'
             New-Item -ItemType Directory -Force $bk | Out-Null

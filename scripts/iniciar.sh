@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Faz tudo para hospedar: atualiza o repo, instala Java, cria config.env, instala/atualiza o pack,
 # puxa o mundo da pasta sincronizada, liga os tuneis (Cloudflare e playit), roda e devolve o mundo.
-# Uso: ./iniciar.command (Mac, duplo clique) ou ./scripts/iniciar.sh [--forcar] [--sem-github]
+# Uso: ./iniciar.command (Mac, duplo clique) ou ./scripts/iniciar.sh [--forcar] [--sem-github] [--assumir | --esperar]
+# --assumir: pede para o host atual desligar e assume quando o mundo chegar. --esperar: assume quando ele desligar.
 # --sem-github: usa so o Drive, para voltar a um mundo antigo de proposito.
 set -euo pipefail
 
@@ -11,7 +12,9 @@ main() {
   server="$root/server"
   tools="$root/tools"
   eu="$(hostname -s)"
-  forcar=0; sem_github=0
+  forcar=0; sem_github=0; assumir=0; esperar=0
+  case " $* " in *" --assumir "*) assumir=1 ;; esac
+  case " $* " in *" --esperar "*) esperar=1 ;; esac
   case " $* " in *" --forcar "*) forcar=1 ;; esac
   case " $* " in *" --sem-github "*) sem_github=1 ;; esac
   shopt -s nullglob
@@ -110,6 +113,7 @@ main() {
     esac
     lock="$SYNC_DIR/host.lock"
     estado="$SYNC_DIR/mundo.tar.gz"
+    [ $((assumir + esperar)) -eq 0 ] || esperar_entrega $assumir
     dono=""; [ -f "$lock" ] && dono="$(tr -d '[:space:]' < "$lock")"
     if [ -n "$dono" ] && [ "$dono" != "$eu" ] && [ $forcar -eq 0 ]; then
       die "Servidor ja esta ativo em '$dono'. Se tiver certeza que nao esta, rode com --forcar."
@@ -341,6 +345,26 @@ conferir_espaco() {
   done
 }
 
+# Troca de host: esta maquina ja se preparou; espera o outro soltar a trava e o mundo dele chegar inteiro (o
+# mundo.sha256 do stop confere se o Drive terminou de sincronizar). Com 1 tambem pede o desligamento.
+esperar_entrega() {
+  local lock="$SYNC_DIR/host.lock" estado="$SYNC_DIR/mundo.tar.gz" soma="$SYNC_DIR/mundo.sha256" dono="" quer fim
+  [ ! -f "$lock" ] || dono="$(tr -d '[:space:]' < "$lock")"
+  [ "$dono" != "$eu" ] || return 0
+  if [ -n "$dono" ] && [ "$1" -eq 1 ]; then echo desligar > "$SYNC_DIR/pedido.txt"; echo "Pedi para '$dono' desligar."; fi
+  echo "Esperando o mundo chegar. Pode deixar esta janela aberta."
+  fim=$(($(date +%s) + ${limite_entrega:-1200}))
+  while [ "$(date +%s)" -lt "$fim" ]; do
+    if [ ! -f "$lock" ]; then
+      [ -f "$soma" ] || return 0
+      quer="$(tr -d '[:space:]' < "$soma" | tr 'A-F' 'a-f')"
+      [ "$(sha256 "$estado" 2>/dev/null)" != "$quer" ] || return 0
+    fi
+    sleep "${passo_entrega:-5}"
+  done
+  die "O mundo nao chegou a tempo. Veja se o outro host desligou e se os dois Drives estao sincronizando (e com espaco)."
+}
+
 # Escolhe de onde vem o mundo (preenche origem; vazio = nenhum): mundo.tar.gz, ou a copia da sessao se for mais
 # nova (o ultimo host caiu antes do stop); sem mundo.tar.gz, o backup mais novo. A reserva no GitHub ganha se for
 # mais nova: pega o caso do host com Drive cheio, cujo envio nunca chega aqui.
@@ -380,6 +404,7 @@ enviar_mundo() {
   # COPYFILE_DISABLE: o tar do macOS nao embute arquivos ._* (metadados) que iriam parar no Windows.
   if COPYFILE_DISABLE=1 tar -czf "$estado.tmp" -C "$server" "${itens[@]}"; then
     mv -f "$estado.tmp" "$estado"
+    sha256 "$estado" > "$SYNC_DIR/mundo.sha256"
     # Guarda os 5 ultimos mundos com data, caso um envio saia corrompido.
     mkdir -p "$SYNC_DIR/backups"
     cp "$estado" "$SYNC_DIR/backups/mundo-$(date +%Y%m%d-%H%M).tar.gz"

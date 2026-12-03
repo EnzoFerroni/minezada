@@ -163,6 +163,17 @@ Crie na pasta `minezada` do Drive um arquivo `pedido.txt` com a palavra `reinici
 30 segundos (depois que o Drive sincronizar), apaga o arquivo e faz o `stop` normal. `reiniciar` volta a abrir o
 servidor já com o pack e os scripts novos. Não liga um servidor desligado.
 
+## Passar o host para outra máquina
+
+Na máquina que vai assumir, com o servidor ainda ligado na outra:
+
+- Mac: `./iniciar.command --assumir`
+- Windows: `iniciar.bat -Assumir`
+
+Ela instala o que faltar, pede o desligamento, espera o mundo chegar inteiro pelo Drive e abre o servidor. A queda é
+o tempo de salvar, subir e baixar o mundo, que depende da internet das duas. Com `--esperar` / `-Esperar` ela não pede
+nada: fica de prontidão e assume quando você der `stop` na outra.
+
 ## Servidor vazio
 
 Sem ninguém jogando por 30 minutos, o `iniciar` desliga o servidor sozinho: salva, envia o mundo e solta a trava,
