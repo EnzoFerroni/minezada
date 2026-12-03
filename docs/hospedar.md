@@ -153,6 +153,12 @@ e a máquina tiver um mundo antigo, ele para e avisa.
 Para voltar de propósito a um mundo antigo, copie o backup por cima do `mundo.tar.gz` e rode `iniciar.bat -SemGithub`
 / `iniciar.command --sem-github`.
 
+## Servidor vazio
+
+Sem ninguém jogando por 30 minutos, o `iniciar` desliga o servidor sozinho: salva, envia o mundo e solta a trava,
+igual ao `stop`. Mude em `config.env` com `VAZIO_MINUTOS=60`; `VAZIO_MINUTOS=0` deixa ligado sempre (use assim para
+pré-gerar o mundo).
+
 ## Trocar de host
 
 - Espere o Drive sincronizar antes de iniciar em outra máquina.

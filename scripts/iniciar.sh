@@ -35,7 +35,7 @@ main() {
     printf 'RAM=%s\nSYNC_DIR=""\nJAVA=java\n' "$ram" > "$root/config.env"
   fi
 
-  RAM=6G; SYNC_DIR=""; JAVA=java; SEM_DRIVE=""
+  RAM=6G; SYNC_DIR=""; JAVA=java; SEM_DRIVE=""; VAZIO_MINUTOS=30
   . "$root/config.env"
 
   # Pasta do Drive: acha sozinho; faltou, oferece instalar e configurar ("n" nao pergunta mais).
@@ -232,11 +232,34 @@ durante_sessao() {
     return 0
   fi
   t=$((n - pronto))
+  conferir_vazio "$t" || true
   [ $((t % 600)) -ne 0 ] || avisar_selo ligado &
   # foto_pid: o envio do mundo espera a foto acabar (senao a sessao-atual sairia mais nova que o mundo do stop).
   # Uma foto por vez: com a anterior ainda rodando, pula esta.
   [ $((t % ${intervalo_foto:-1800})) -ne 0 ] || [ $t -eq 0 ] || kill -0 "${foto_pid:-x}" 2>/dev/null \
     || { foto_do_mundo & foto_pid=$!; }
+}
+
+# Servidor vazio por VAZIO_MINUTOS (config.env; 0 desliga isso): manda stop, que salva e envia o mundo como sempre.
+# Pergunta "list" a cada 2 minutos e le a resposta antes da proxima. So vale resposta nova; o "]: " na frente da
+# frase impede que o chat se passe pelo servidor.
+conferir_vazio() {
+  local t=$1 L=${intervalo_lista:-120} limite=${vazio_seg:-$((${VAZIO_MINUTOS:-30} * 60))} linhas
+  [ "$limite" -gt 0 ] || return 0
+  if [ $((t % L)) -eq 0 ]; then
+    respostas="$(grep -c ']: There are [0-9]* of a max' "$server/logs/latest.log")" || true
+    echo "list" >&4 2>/dev/null || true
+  elif [ $((t % L)) -eq $((L - 1)) ]; then
+    linhas="$(grep ']: There are [0-9]* of a max' "$server/logs/latest.log")" || return 0
+    [ "$(printf '%s\n' "$linhas" | wc -l)" -gt "${respostas:-0}" ] || return 0
+    case "$(printf '%s\n' "$linhas" | tail -n 1)" in
+      *"]: There are 0 of a max"*) vazio_desde="${vazio_desde:-$(date +%s)}" ;;
+      *) vazio_desde=""; return 0 ;;
+    esac
+    [ $(($(date +%s) - vazio_desde)) -ge "$limite" ] || return 0
+    echo "Ninguem no servidor ha $((limite / 60)) minutos: desligando."
+    vazio_desde=""; echo "stop" >&4 2>/dev/null || true
+  fi
 }
 
 # Pede a consulta do selo agora (scripts/Selo.java). Sem dispatch.txt no Drive, nada.

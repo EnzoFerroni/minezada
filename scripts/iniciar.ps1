@@ -160,7 +160,7 @@ if (-not (Test-Path $envFile)) {
     Set-Content $envFile -Encoding ascii @("RAM=$ram", 'SYNC_DIR=""', 'JAVA=java')
 }
 
-$cfg = @{ RAM = '6G'; SYNC_DIR = ''; JAVA = 'java'; SEM_DRIVE = '' }
+$cfg = @{ RAM = '6G'; SYNC_DIR = ''; JAVA = 'java'; SEM_DRIVE = ''; VAZIO_MINUTOS = '30' }
 foreach ($l in Get-Content $envFile) {
     if ($l -match '^\s*([A-Z_]+)\s*=\s*(.*?)\s*$') { $cfg[$matches[1]] = $matches[2].Trim('"') }
 }
@@ -402,6 +402,29 @@ function Foto-Passo([switch]$Comecar) {
     Start-Process -WindowStyle Hidden -FilePath $cfg.JAVA -ArgumentList @("`"$(Join-Path $PSScriptRoot 'MundoGithub.java')`"", "`"$arq`"", "`"$sync`"")
 }
 
+# Servidor vazio por VAZIO_MINUTOS (config.env; 0 desliga isso): manda stop, que salva e envia o mundo como sempre.
+# Pergunta "list" a cada 2 minutos e le a resposta antes da proxima. So vale resposta nova; o "]: " na frente da
+# frase impede que o chat se passe pelo servidor.
+$vazio = @{ Desde = $null; Respostas = 0 }
+function Conferir-Vazio($t) {
+    $limite = 0
+    if (-not [int]::TryParse($cfg.VAZIO_MINUTOS, [ref]$limite)) { $limite = 30 }
+    if ($limite -le 0 -or $t % 4 -gt 1) { return }
+    $linhas = @(Select-String -Pattern '\]: There are (\d+) of a max' (Join-Path $server 'logs\latest.log') -ErrorAction SilentlyContinue)
+    if ($t % 4 -eq 0) {
+        $vazio.Respostas = $linhas.Count
+        try { $proc.StandardInput.WriteLine('list') } catch { }
+        return
+    }
+    if ($linhas.Count -le $vazio.Respostas) { return }
+    if ($linhas[-1].Matches[0].Groups[1].Value -ne '0') { $vazio.Desde = $null; return }
+    if (-not $vazio.Desde) { $vazio.Desde = Get-Date }
+    if (((Get-Date) - $vazio.Desde).TotalMinutes -lt $limite) { return }
+    Write-Host "Ninguem no servidor ha $limite minutos: desligando."
+    $vazio.Desde = $null
+    try { $proc.StandardInput.WriteLine('stop') } catch { }
+}
+
 Push-Location $server
 try {
     # 6. Rede: tuneis da Cloudflare e do playit. Quem esta nesta maquina entra por localhost; o resto, pelo tunel.
@@ -443,6 +466,7 @@ try {
         }
         else {
             $t = $voltas - $pronto
+            Conferir-Vazio $t
             if ($t % 20 -eq 0) { Avisar-Selo 'ligado' }
             if ($t % 60 -eq 0) { Foto-Passo -Comecar } else { Foto-Passo }
         }
