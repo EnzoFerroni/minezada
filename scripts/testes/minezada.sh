@@ -73,4 +73,17 @@ confere "mundo novo: mapas e marcadores do servidor apagados" '[ ! -e "$mc/xaero
 confere "mundo novo: mapa de mundo sozinho mantido e id novo" '[ -d "$mc/xaero/world-map/Novo mundo" ] && grep -qx mundo-2 "$mc/.minezada-mundo-id"'
 confere "radar do jogador mantido na segunda vez" '[ "$(cat "$mc/config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json")" = meu ]'
 
+# Pacote em zip vira pasta ligada; pasta do jogador fica; pasta de zip que saiu do pack some.
+mkdir -p "$tmp/zipfonte" "$mc/resourcepacks/meu" "$mc/resourcepacks/velho"
+printf '{}' > "$tmp/zipfonte/pack.mcmeta"
+(cd "$tmp/zipfonte" && { zip -q "$mc/resourcepacks/p.zip" pack.mcmeta 2> /dev/null || jar cfM "$mc/resourcepacks/p.zip" pack.mcmeta; })
+: > "$mc/resourcepacks/meu.zip"
+printf '1 1\n' > "$mc/resourcepacks/velho/.minezada-zip"
+perl -pi -e 's/^resourcePacks:\[/resourcePacks:["file\/p.zip","file\/p",/; s/^incompatibleResourcePacks:\[/incompatibleResourcePacks:["file\/p.zip",/' "$o"
+(cd "$mc" && MINEZADA_SEM_PACKWIZ=1 INST_JAVA=/nada /bin/bash minezada.sh)
+confere "zip extraido em pasta" '[ -f "$mc/resourcepacks/p/pack.mcmeta" ] && [ -f "$mc/resourcepacks/p/.minezada-zip" ]'
+confere "opcoes apontam para a pasta, sem repetir" 'grep -q "^resourcePacks:\[\"file/p\"," "$o" && grep -q "^incompatibleResourcePacks:\[\"file/p\"," "$o" && ! grep -q "file/p.zip" "$o"'
+confere "pasta do jogador mantida" '[ -d "$mc/resourcepacks/meu" ] && [ ! -e "$mc/resourcepacks/meu/.minezada-zip" ]'
+confere "pasta de zip que saiu apagada" '[ ! -e "$mc/resourcepacks/velho" ]'
+
 exit $falhou
