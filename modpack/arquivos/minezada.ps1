@@ -140,7 +140,14 @@ if ($ref -notmatch '^[0-9a-f]{40}$') { $ref = 'main' }
 $pack = "https://raw.githubusercontent.com/EnzoFerroni/minezada/$ref/modpack/pack/pack.toml"
 # -t 0: sem a espera de 10 s do "Reconfigure optional mods?". Opcional novo continua abrindo a lista.
 # MINEZADA_SEM_PACKWIZ: so nos testes (scripts/testes/minezada.ps1), para conferir o resto sem rede.
-if (-not $env:MINEZADA_SEM_PACKWIZ) {
+# pack.toml igual ao da ultima atualizacao (hash no packwiz.json): pula o Java do packwiz (~8 s).
+# shortcut: arquivo de mod apagado a mao so volta quando o pack mudar; o jogar.ps1 reinstala se precisar.
+$igual = try {
+    $b = (New-Object Net.WebClient).DownloadData($pack)
+    $h = -join ([Security.Cryptography.SHA256]::Create().ComputeHash($b) | ForEach-Object { $_.ToString('x2') })
+    $h -eq (Get-Content packwiz.json -Raw -ErrorAction Stop | ConvertFrom-Json).packFileHash.value
+} catch { $false }
+if (-not $env:MINEZADA_SEM_PACKWIZ -and -not $igual) {
     & $java -jar packwiz-installer-bootstrap.jar --bootstrap-no-update --bootstrap-main-jar packwiz-installer.jar -t 0 $pack
     # Sem internet ou GitHub fora: abre com os mods de antes (mundo sozinho funciona; servidor recusa se mudou).
     if ($LASTEXITCODE) { Write-Warning 'Pack nao atualizado (sem internet?): abrindo com os mods de antes.' }
@@ -174,5 +181,37 @@ foreach ($f in @(Get-ChildItem config/iris.properties, options-profiles/*/iris.p
     # Shader que saiu do pack: vai para o Complementary Reimagined (o mais testado no Mac) em vez de ficar sem shader.
     if (@($novo).Count -ne 1) { $novo = @(Get-ChildItem shaderpacks -Filter 'ComplementaryReimagined*.zip' -ErrorAction SilentlyContinue) }
     if (@($novo).Count -eq 1) { [IO.File]::WriteAllText($f.FullName, $t.Replace("shaderPack=$velho", "shaderPack=$($novo[0].Name)")) }
+}
+# Pacote de recursos em zip: o jogo percorre o zip inteiro a cada busca de recurso (a abertura caiu de 129 s para 59 s
+# no PC com os pacotes em pasta). Extrai cada zip do pack em uma pasta ao lado (de novo so quando o zip muda) e liga a pasta.
+# Pasta de mesmo nome sem a marca .minezada-zip e do jogador: fica como esta.
+Add-Type -AssemblyName System.IO.Compression.FileSystem
+$trocas = @{}
+foreach ($z in @(Get-ChildItem resourcepacks -Filter *.zip -ErrorAction SilentlyContinue)) {
+    $d = Join-Path $z.DirectoryName $z.BaseName
+    $marca = "$($z.Length) $($z.LastWriteTimeUtc.Ticks)"
+    if ((Test-Path -LiteralPath $d) -and -not (Test-Path -LiteralPath "$d\.minezada-zip")) { continue }
+    if (-not (Test-Path -LiteralPath "$d\.minezada-zip") -or ([IO.File]::ReadAllText("$d\.minezada-zip")).Trim() -ne $marca) {
+        Remove-Item -LiteralPath $d -Recurse -Force -ErrorAction SilentlyContinue
+        try { [IO.Compression.ZipFile]::ExtractToDirectory($z.FullName, $d); [IO.File]::WriteAllText("$d\.minezada-zip", $marca) }
+        catch { Remove-Item -LiteralPath $d -Recurse -Force -ErrorAction SilentlyContinue; continue }
+    }
+    $trocas["file/$($z.Name)"] = "file/$($z.BaseName)"
+}
+# Pasta extraida de um zip que saiu do pack.
+foreach ($d in @(Get-ChildItem resourcepacks -Directory -ErrorAction SilentlyContinue)) {
+    if ((Test-Path -LiteralPath "$($d.FullName)\.minezada-zip") -and -not (Test-Path -LiteralPath "$($d.FullName).zip")) { Remove-Item -LiteralPath $d.FullName -Recurse -Force }
+}
+if ($trocas.Count -and (Test-Path options.txt)) {
+    $o = [Collections.Generic.List[string]](Get-Content options.txt -Encoding UTF8)
+    foreach ($k in 'resourcePacks', 'incompatibleResourcePacks') {
+        $n = $o.FindIndex({ param($l) $l -like "${k}:*" })
+        if ($n -lt 0) { continue }
+        $vistos = New-Object 'Collections.Generic.HashSet[string]' ([StringComparer]::Ordinal)
+        # ForEach-Object { $_ } desenrola a lista (no PS 5.1 o ConvertFrom-Json manda o array inteiro como um item).
+        $lista = @(($o[$n] -replace "^${k}:", '') | ConvertFrom-Json | ForEach-Object { $_ } | ForEach-Object { if ($trocas.ContainsKey($_)) { $trocas[$_] } else { $_ } } | Where-Object { $vistos.Add($_) })
+        $o[$n] = "${k}:" + (ConvertTo-Json -InputObject $lista -Compress)
+    }
+    [IO.File]::WriteAllLines("$PWD\options.txt", $o)
 }
 exit 0
