@@ -3,7 +3,9 @@
 name: Servidor de teste
 
 on:
+  # Push so na dev (main e tag ja passaram pelo PR); o force push main:dev depois do squash e pulado nos jobs.
   push:
+    branches: [dev]
     paths: ['modpack/**', 'server-config/**', '.github/workflows/servidor.yml']
   # PR comum (nunca pull_request_target): PR de fork roda sem segredo e com token so de leitura.
   pull_request:
@@ -13,16 +15,17 @@ on:
   schedule:
     - cron: '0 6 * * 0'
 
-# Push novo no mesmo PR cancela a run antiga.
+# Push novo na mesma branch ou PR cancela a run antiga.
 concurrency:
   group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+  cancel-in-progress: true
 
 permissions:
   contents: read
 
 jobs:
   servidor:
+    if: ${{ !github.event.forced }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -94,6 +97,7 @@ jobs:
   # Abre o jogo com os mods de cliente (HeadlessMC em tela virtual), entra em um mundo novo e fecha: pega mod so de
   # cliente com dependencia errada, que o servidor nao carrega. Sem o Distant Horizons (ver o passo abaixo).
   jogo:
+    if: ${{ !github.event.forced }}
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -128,6 +132,7 @@ jobs:
           modloader: neoforge
           java: 21
           mc-runtime-test: neoforge
+          cache-mc: github
           headlessmc-command: --jvm "-DMcRuntimeGameTest=false -Djava.awt.headless=true"
 
       - name: Guardar logs
