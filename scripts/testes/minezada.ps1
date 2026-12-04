@@ -51,6 +51,21 @@ try {
     Conferir 'mundo novo: mapa de mundo sozinho mantido' (Test-Path 'xaero\world-map\Novo mundo')
     Conferir 'mundo novo: id novo' ((Get-Content .minezada-mundo-id -Raw).Trim() -eq 'mundo-2')
     Conferir 'radar do jogador mantido na segunda vez' ((Get-Content config\xaero\minimap\profiles\entity_radar_categories\default.cfg.json -Raw).Trim() -eq 'meu')
+    # Pacote em zip vira pasta ligada; pasta do jogador fica; pasta de zip que saiu do pack some.
+    Add-Type -AssemblyName System.IO.Compression.FileSystem
+    New-Item -ItemType Directory -Force "$d\zipfonte", "$d\resourcepacks\meu", "$d\resourcepacks\velho" | Out-Null
+    Gravar 'zipfonte\pack.mcmeta' '{}'
+    [IO.Compression.ZipFile]::CreateFromDirectory("$d\zipfonte", "$d\resourcepacks\p.zip")
+    Gravar 'resourcepacks\meu.zip' ''
+    Gravar 'resourcepacks\velho\.minezada-zip' '1 1'
+    $o = (Get-Content options.txt -Raw) -replace '(?m)^resourcePacks:\[', 'resourcePacks:["file/p.zip","file/p",' -replace '(?m)^incompatibleResourcePacks:\[', 'incompatibleResourcePacks:["file/p.zip",'
+    Gravar 'options.txt' $o
+    & powershell -NoProfile -ExecutionPolicy Bypass -File $script | Out-Null
+    $o = Get-Content options.txt -Raw
+    Conferir 'zip extraido em pasta' ((Test-Path 'resourcepacks\p\pack.mcmeta') -and (Test-Path 'resourcepacks\p\.minezada-zip'))
+    Conferir 'opcoes apontam para a pasta, sem repetir' (($o -match '(?m)^resourcePacks:\["file/p",') -and ($o -notmatch 'file/p\.zip') -and ($o -match '(?m)^incompatibleResourcePacks:\["file/p",'))
+    Conferir 'pasta do jogador mantida' ((Test-Path 'resourcepacks\meu') -and -not (Test-Path 'resourcepacks\meu\.minezada-zip'))
+    Conferir 'pasta de zip que saiu apagada' (-not (Test-Path 'resourcepacks\velho'))
 }
 finally {
     Pop-Location

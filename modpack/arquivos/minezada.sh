@@ -154,7 +154,11 @@ case "$ref" in *[!0-9a-f]* | "") ref=main ;; esac
 pack="https://raw.githubusercontent.com/EnzoFerroni/minezada/$ref/modpack/pack/pack.toml"
 # -t 0: sem a espera de 10 s do "Reconfigure optional mods?". Opcional novo continua abrindo a lista.
 # Sem internet o jogo abre com os mods que ja tem (com erro aqui o Prism cancelaria a abertura).
-[ -n "${MINEZADA_SEM_PACKWIZ:-}" ] || "$java" -jar packwiz-installer-bootstrap.jar --bootstrap-no-update --bootstrap-main-jar packwiz-installer.jar -t 0 "$pack" \
+# pack.toml igual ao da ultima atualizacao (hash no packwiz.json): pula o Java do packwiz (~8 s).
+# shortcut: arquivo de mod apagado a mao so volta quando o pack mudar; o jogar.sh reinstala se precisar.
+h="$(curl -fsSL --max-time 10 "$pack" 2>/dev/null | shasum -a 256 2>/dev/null | awk '{print $1}')" || h=
+salvo="$(sed -nE 's/.*"packFileHash":\{"type":"sha256","value":"([0-9a-f]{64})".*/\1/p' packwiz.json 2>/dev/null)" || salvo=
+[ -n "${MINEZADA_SEM_PACKWIZ:-}" ] || { [ -n "$h" ] && [ "$h" = "$salvo" ]; } || "$java" -jar packwiz-installer-bootstrap.jar --bootstrap-no-update --bootstrap-main-jar packwiz-installer.jar -t 0 "$pack" \
   || echo "AVISO: pack nao atualizado (sem internet?). Abrindo com os mods atuais." >&2
 # Mundo novo no servidor (scripts/resetar troca o mundo-id.txt): mapas e marcadores do Xaero e cache do DH do
 # mundo velho saem, senao aparecem por cima do novo. Na primeira vez so grava o id.
@@ -200,5 +204,29 @@ for f in config/iris.properties options-profiles/*/iris.properties; do
   { [ $# -eq 1 ] && [ -e "$1" ]; } || continue
   VELHO="$velho" NOVO="${1#shaderpacks/}" perl -pi -e 's/^shaderPack=\Q$ENV{VELHO}\E(?=\r?$)/shaderPack=$ENV{NOVO}/' "$f"
 done
+# Pacote de recursos em zip: o jogo percorre o zip inteiro a cada busca de recurso (a abertura caiu de 129 s para 59 s
+# no PC com os pacotes em pasta). Extrai cada zip do pack em uma pasta ao lado (de novo so quando o zip muda) e liga a pasta.
+# Pasta de mesmo nome sem a marca .minezada-zip e do jogador: fica como esta. Sem unzip, fica o zip.
+if command -v unzip > /dev/null; then
+  for z in resourcepacks/*.zip; do
+    [ -f "$z" ] || continue
+    d="${z%.zip}"
+    marca="$(perl -e '@s = stat shift; print "$s[7] $s[9]"' "$z")"
+    if [ -e "$d" ] && [ ! -f "$d/.minezada-zip" ]; then continue; fi
+    if [ "$(cat "$d/.minezada-zip" 2>/dev/null)" != "$marca" ]; then
+      rm -rf "$d"
+      if unzip -q -o "$z" -d "$d" > /dev/null 2>&1; then printf '%s\n' "$marca" > "$d/.minezada-zip"; else rm -rf "$d"; continue; fi
+    fi
+    # Troca "file/X.zip" por "file/X" nas duas listas e tira repetido.
+    [ -f options.txt ] && Z="file/${z#resourcepacks/}" D="file/${d#resourcepacks/}" perl -pi -e '
+      next unless /^(resourcePacks|incompatibleResourcePacks):\[/;
+      s/"\Q$ENV{Z}\E"/"$ENV{D}"/g; my %v; s/("(?:[^"\\]|\\.)*")(,?)/$v{$1}++ ? "" : "$1$2"/ge; s/,\]/]/; s/\[,/[/' options.txt
+  done
+  # Pasta extraida de um zip que saiu do pack.
+  for d in resourcepacks/*/; do
+    d="${d%/}"
+    if [ -f "$d/.minezada-zip" ] && [ ! -f "$d.zip" ]; then rm -rf "$d"; fi
+  done
+fi
 exit 0
 }
