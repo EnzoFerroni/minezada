@@ -1071,6 +1071,11 @@ hash = "582eb87e28509e321ee8e003ec6680d6775d793305bb25b94c83e3a54436791d"
 metafile = true
 
 [[files]]
+file = "mods/ponder.pw.toml"
+hash = "b23ad4428d7a3a5b458f6317f3894e3e2b8e75dc50932593c04aa674954a670c"
+metafile = true
+
+[[files]]
 file = "mods/prickle.pw.toml"
 hash = "a90f0fc7c6c71eac39b2061a2f23708fb093df696ff6874f2de620ed14330b34"
 metafile = true
@@ -1737,6 +1742,16 @@ hash = "4699ed5a5c73c8008252718a53b43f4424d922fbf0e1de2627ef2df5e591ad4d"
 preserve = true
 
 [[files]]
+file = "config/xaero/minimap/profiles/default.cfg"
+hash = "925e5f713e46361d2a334d66ba8d1681bf6d67402d50876d06e9cb2215210fff"
+preserve = true
+
+[[files]]
+file = "config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json"
+hash = "4699ed5a5c73c8008252718a53b43f4424d922fbf0e1de2627ef2df5e591ad4d"
+preserve = true
+
+[[files]]
 file = "minezada.ps1"
 hash = "33dfabc0c243b224a85aa749b80d8f9ea8a254597b54b01116974e05c3a6275d"
 
@@ -2209,7 +2224,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "4e529b96c93d0bf59f700a570be932c5345dc9a73f1f35dadb22ae203b1a5b65"
+hash = "75c0adf9329c68eddad6f14f1e13fe955c260f28f9d9eb88b00a508052896f17"
 
 [[files]]
 file = "servers.dat"

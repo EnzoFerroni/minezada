@@ -153,6 +153,15 @@ while ($cfFila.Count) {
         pasta = 'mods'; deps = @(); cliente = $true; servidor = $true }
     Write-Host ('{0,-30} {1} (CurseForge)' -f $m.slug, $cf.displayName)
 }
+# Jar fixo de fora do Modrinth e do CurseForge (slug, nome, versao, url, sha1, tamanho); o avulso vence o embutido.
+# Ponder 1.0.92: o 1.0.82 embutido no Create 6.0.10 derruba a abertura as vezes (ConcurrentModificationException
+# em StitchedSprite quando addons do Create montam em paralelo); o 1.0.92 usa ConcurrentHashMap.
+$jarsFixos = @(, @('ponder', 'Ponder', '1.0.92+mc1.21.1', 'https://maven.createmod.net/net/createmod/ponder/ponder-neoforge/1.0.92+mc1.21.1/ponder-neoforge-1.0.92+mc1.21.1.jar', 'ff593fa654f793bbfcf17e5a29f5c5d84a95b716', 822405))
+foreach ($j in $jarsFixos) {
+    $projs["url:$($j[0])"] = [pscustomobject]@{ p = [pscustomobject]@{ slug = $j[0]; title = $j[1]; link = 'https://github.com/Creators-of-Create/Ponder' }
+        v = [pscustomobject]@{ version_number = $j[2] }; f = [pscustomobject]@{ filename = Split-Path $j[3] -Leaf; url = $j[3]; hashes = @{ sha1 = $j[4] }; size = $j[5] }
+        pasta = 'mods'; deps = @(); cliente = $true; servidor = $true }
+}
 
 # Dependencia vai para todo lado onde algum mod que precisa dela esta: o Modrinth marca algumas como
 # "so servidor" (ex: Lithostitched) mesmo quando o mod que depende delas tambem roda no cliente.
