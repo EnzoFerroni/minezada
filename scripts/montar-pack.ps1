@@ -228,6 +228,9 @@ if (Test-Path $soltos) {
     # Ordem ordinal: no Linux (CI) o Get-ChildItem lista em outra ordem e o hash do index mudaria.
     $origem = @{}
     Get-ChildItem $soltos -Recurse -File | ForEach-Object { $origem[$_.FullName.Substring($soltos.Length + 1).Replace('\', '/')] = $_.FullName }
+    # Arquivo ignorado no .gitignore nao vai: o CI nao tem ele e o packwiz falharia ao baixar.
+    # Caminhos como argumento: pelo pipe o PS 5.1 poe BOM e o git nao reconhece nada.
+    @(git -C $root check-ignore -- @($origem.Keys | ForEach-Object { "modpack/arquivos/$_" })) | ForEach-Object { $origem.Remove($_.Substring(17)) }
     # Livro de missoes tambem no jogo: no mundo sozinho o servidor integrado le config/ftbquests/quests da instancia.
     $livro = Join-Path $root 'server-config/config/ftbquests/quests'
     Get-ChildItem $livro -Recurse -File | ForEach-Object { $origem['config/ftbquests/quests/' + $_.FullName.Substring($livro.Length + 1).Replace('\', '/')] = $_.FullName }
