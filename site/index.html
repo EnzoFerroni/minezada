@@ -153,21 +153,13 @@ h2 { margin: 0 0 12px; font-size: 22px; font-weight: 600; color: var(--texto); }
 .dim.superficie { background: #4f8a2a; } .dim.nether { background: #8a1f1f; } .dim.end { background: #5a2a8a; }
 .vazio-msg { color: #555; }
 
-/* como entrar, novidades e ranking */
+/* como entrar e novidades */
 .entrar code { display: block; margin: 6px 0; padding: 6px 8px; background: #1e1e1e; color: var(--verde); border: 2px solid #000; overflow-x: auto; white-space: pre; font: inherit; font-size: 16px; }
 .entrar .end { font-size: 22px; color: var(--texto); }
 .novidades { margin: 8px 0 0; padding: 8px 10px; background: #1e1e1e; border: 2px solid #000; color: var(--branco); text-shadow: 2px 2px 0 #000; max-height: 280px; overflow-y: auto; font-size: 16px; }
 .novidades h3 { margin: 8px 0 2px; font-size: 17px; color: var(--amarelo); font-weight: 600; }
 .novidades ul { margin: 2px 0 6px; padding-left: 20px; }
 .novidades p { margin: 2px 0; }
-.ranking { width: 100%; border-collapse: collapse; color: var(--branco); text-shadow: 2px 2px 0 #000; background: #1e1e1e; }
-.ranking th, .ranking td { padding: 6px 8px; border: 2px solid #000; text-align: right; }
-.ranking th:first-child, .ranking td:first-child { text-align: left; }
-.ranking th { background: #727272; cursor: pointer; font-weight: 400; user-select: none; }
-.ranking th[aria-sort] { background: #5d8a3a; }
-.ranking td.nick { display: flex; align-items: center; gap: 8px; }
-.ranking td.nick img { width: 32px; height: 32px; }
-.ranking-rolagem { overflow-x: auto; }
 </style>
 </head>
 <body>
@@ -186,19 +178,8 @@ h2 { margin: 0 0 12px; font-size: 22px; font-weight: 600; color: var(--texto); }
   </div>
 
   <section class="painel entrar">
-    <h2>Como entrar</h2>
-    <div>Endereço do servidor: <span class="end" id="entrar-end">minezada.dpdns.org</span></div>
-    <p class="nota" id="entrar-estado"></p>
+    <div>Endereço: <span class="end" id="entrar-end">minezada.dpdns.org</span> <button class="botao" id="copiar">Copiar</button></div>
     <p class="nota">Primeira vez? Rode o comando de instalação do <a href="https://github.com/EnzoFerroni/minezada#readme">README</a> uma vez. Depois é só abrir o atalho Minezada.</p>
-    <h2 style="margin-top:14px">Novidades <span id="novidades-versao" class="nota" style="margin:0"></span></h2>
-    <div class="novidades" id="novidades">Carregando…</div>
-    <p class="nota"><a href="https://github.com/EnzoFerroni/minezada/releases">Todas as versões</a></p>
-  </section>
-
-  <section class="painel" id="ranking-painel" hidden>
-    <h2>Ranking de jogadores</h2>
-    <div class="ranking-rolagem"><table class="ranking" id="ranking"></table></div>
-    <p class="nota">Clique no título de uma coluna para ordenar.</p>
   </section>
 
   <section class="painel">
@@ -214,10 +195,14 @@ h2 { margin: 0 0 12px; font-size: 22px; font-weight: 600; color: var(--texto); }
   </section>
 
   <section class="painel">
-    <h2>Horas ligado por dia</h2>
-    <div id="grafico" class="slot"><canvas id="barras"></canvas></div>
-    <div class="eixo"><span id="eixo-ini"></span><span id="eixo-fim"></span></div>
-    <p class="nota" id="hist-nota"></p>
+    <h2>Jogadores</h2>
+    <div class="conquistas" id="conquistas"></div>
+    <div class="jogadores" id="jogadores"></div>
+  </section>
+
+  <section class="painel" id="bichos-painel" hidden>
+    <h2>Bichos da galera</h2>
+    <div class="conquistas" id="bichos"></div>
   </section>
 
   <section class="painel" id="diario-painel" hidden>
@@ -226,15 +211,17 @@ h2 { margin: 0 0 12px; font-size: 22px; font-weight: 600; color: var(--texto); }
     <button class="botao" id="diario-mais" hidden>Ver tudo</button>
   </section>
 
-  <section class="painel" id="bichos-painel" hidden>
-    <h2>Bichos da galera</h2>
-    <div class="conquistas" id="bichos"></div>
+  <section class="painel">
+    <h2>Horas ligado por dia</h2>
+    <div id="grafico" class="slot"><canvas id="barras"></canvas></div>
+    <div class="eixo"><span id="eixo-ini"></span><span id="eixo-fim"></span></div>
+    <p class="nota" id="hist-nota"></p>
   </section>
 
   <section class="painel">
-    <h2>Conquistas</h2>
-    <div class="conquistas" id="conquistas"></div>
-    <div class="jogadores" id="jogadores"></div>
+    <h2>Novidades <span id="novidades-versao" class="nota" style="margin:0"></span></h2>
+    <div class="novidades" id="novidades">Carregando…</div>
+    <p class="nota"><a href="https://github.com/EnzoFerroni/minezada/releases">Todas as versões</a></p>
   </section>
 
   <section class="painel">
@@ -1029,31 +1016,10 @@ async function mapa() {
   addEventListener("resize", centra);
 }
 
-// Ranking ordenavel a partir do placar.json (horas, minerados, mortes, km_total).
-const colunasRanking = [["horas", "Tempo jogado", v => `${num(v)} h`], ["minerados", "Blocos minerados", num], ["mortes", "Mortes", num], ["km_total", "Distância", v => `${num(v)} km`]];
-function ranking(p) {
-  const js = p ? p.jogadores.filter(j => j.horas > 0) : [];
-  if (!js.length) return;
-  document.getElementById("ranking-painel").hidden = false;
-  const tb = document.getElementById("ranking");
-  let chave = "horas";
-  const desenha = () => {
-    const ord = [...js].sort((a, b) => (b[chave] || 0) - (a[chave] || 0));
-    tb.innerHTML = `<tr><th>Jogador</th>${colunasRanking.map(([c, t]) => `<th data-c="${c}"${c === chave ? ' aria-sort="descending"' : ""}>${t}</th>`).join("")}</tr>` +
-      ord.map(j => `<tr><td class="nick"><img src="${cabeca(j.nick)}" alt="" loading="lazy"><span>${esc(j.nick || j.uuid.slice(0, 8))}</span></td>${colunasRanking.map(([c, , f]) => `<td>${esc(f(j[c] || 0))}</td>`).join("")}</tr>`).join("");
-    // jogador sem original: a cabeca nao existe no servico, cai na do Steve
-    tb.querySelectorAll("img").forEach(i => { i.onerror = () => { i.onerror = null; i.src = cabeca(""); }; });
-    tb.querySelectorAll("th[data-c]").forEach(th => { th.onclick = () => { chave = th.dataset.c; desenha(); }; });
-  };
-  desenha();
-}
-
-// Estado do servidor e notas da ultima Release (API publica, buscada no navegador).
-function entrar(h) {
-  const el = document.getElementById("entrar-estado");
-  pega(doStatus("status.json")).then(s => {
-    el.textContent = s && s.online ? `Ligado agora, ${s.jogadores}/${s.max} jogando.` : "Desligado agora. Ele liga quando alguém hospeda.";
-  });
+// Botao de copiar o endereco e notas da ultima Release (API publica, buscada no navegador).
+function entrar() {
+  const b = document.getElementById("copiar");
+  b.onclick = () => navigator.clipboard.writeText(document.getElementById("entrar-end").textContent).then(() => { b.textContent = "Copiado"; });
 }
 function novidades() {
   const box = document.getElementById("novidades");
@@ -1061,7 +1027,7 @@ function novidades() {
     if (!r || !r.body) { box.textContent = "Não foi possível carregar as novidades agora."; return; }
     document.getElementById("novidades-versao").textContent = `${r.name || r.tag_name}`;
     let h = "", lista = false;
-    for (const l of r.body.split(/\r?\n/)) {
+    for (const l of r.body.split(/^## Mods desde/m)[0].split(/\r?\n/)) {
       const li = /^\s*[-*] (.*)/.exec(l);
       if (li && !lista) { h += "<ul>"; lista = true; }
       if (!li && lista) { h += "</ul>"; lista = false; }
@@ -1080,7 +1046,6 @@ Promise.all([dadosPlacar, pega("estado.json")]).then(([p, e]) => {
   ceu(e, fundos(tema), tema);
   mapaSpawn = e;
   placar(p);
-  ranking(p);
 });
 pega(doStatus("historico.json")).then(h => { servidor(h); historico(h); setInterval(() => servidor(h), 60000); });
 pega("conquistas.json").then(diario);
