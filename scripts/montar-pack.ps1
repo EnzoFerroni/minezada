@@ -62,7 +62,9 @@ $rpLigados = @('fast-better-grass', 'simple-grass-flowers', 'better-leaves',
 # servidor de abrir; a avulsa tem prioridade sobre a embutida.
 # CustomSkinLoader 14.21.1-ForgeV3: testado no NeoForge 1.21.1; a Universal 15.x derruba o jogo (MCCustomSkinLoader#387).
 # Structory e Towers: as versoes 26.x vem marcadas para 1.21.1 no Modrinth, mas o jogo recusa o jar.
-$presas = @{ 'accessories' = 'Fb55Fgjz'; 'customskinloader' = '9B1Mb9IZ'; 'structory' = 'MXU49bpN'; 'structory-towers' = 'lefqbuOP' }
+# Sodium 0.8.13: a 0.8.15 declara incompatible com o veil 4.3.2 do Sable. Create Better FPS, Reese's
+# Sodium Options e Sodium Extra presos nas versoes que aceitam a 0.8.13.
+$presas = @{ 'accessories' = 'Fb55Fgjz'; 'customskinloader' = '9B1Mb9IZ'; 'structory' = 'MXU49bpN'; 'structory-towers' = 'lefqbuOP'; 'sodium' = 'uMOpc5uV'; 'createbetterfps' = 'dxmPYimo'; 'reeses-sodium-options' = 'nRS0RBpc'; 'sodium-extra' = 'T819dLGI' }
 # Dependencias que o jar exige mas a versao no Modrinth nao declara (ids de projeto do Modrinth).
 # Hamster 3.7.0: architectury, geckolib, fzzy-config, patchouli e accessories (ver acima).
 $depsExtras = @{ 'create-railways-navigator' = @('sbIsGaOV'); 'adorable-hamster-pets' = @('lhGA9TYQ', '8BmcQJ2H', 'hYykXjDp', 'nU0bVIaL', 'jtmvUHXj') ; 'emotecraft' = @('gedNE4y2'); 'lets-do-vinery' = @('fUmGbGfK') }  # playerAnimator: o Modrinth marca como embutido, o jar exige
@@ -153,6 +155,15 @@ while ($cfFila.Count) {
         pasta = 'mods'; deps = @(); cliente = $true; servidor = $true }
     Write-Host ('{0,-30} {1} (CurseForge)' -f $m.slug, $cf.displayName)
 }
+# Jar fixo de fora do Modrinth e do CurseForge (slug, nome, versao, url, sha1, tamanho); o avulso vence o embutido.
+# Ponder 1.0.92: o 1.0.82 embutido no Create 6.0.10 derruba a abertura as vezes (ConcurrentModificationException
+# em StitchedSprite quando addons do Create montam em paralelo); o 1.0.92 usa ConcurrentHashMap.
+$jarsFixos = @(, @('ponder', 'Ponder', '1.0.92+mc1.21.1', 'https://maven.createmod.net/net/createmod/ponder/ponder-neoforge/1.0.92+mc1.21.1/ponder-neoforge-1.0.92+mc1.21.1.jar', 'ff593fa654f793bbfcf17e5a29f5c5d84a95b716', 822405))
+foreach ($j in $jarsFixos) {
+    $projs["url:$($j[0])"] = [pscustomobject]@{ p = [pscustomobject]@{ slug = $j[0]; title = $j[1]; link = 'https://github.com/Creators-of-Create/Ponder' }
+        v = [pscustomobject]@{ version_number = $j[2] }; f = [pscustomobject]@{ filename = Split-Path $j[3] -Leaf; url = $j[3]; hashes = @{ sha1 = $j[4] }; size = $j[5] }
+        pasta = 'mods'; deps = @(); cliente = $true; servidor = $true }
+}
 
 # Dependencia vai para todo lado onde algum mod que precisa dela esta: o Modrinth marca algumas como
 # "so servidor" (ex: Lithostitched) mesmo quando o mod que depende delas tambem roda no cliente.
@@ -219,6 +230,9 @@ if (Test-Path $soltos) {
     # Ordem ordinal: no Linux (CI) o Get-ChildItem lista em outra ordem e o hash do index mudaria.
     $origem = @{}
     Get-ChildItem $soltos -Recurse -File | ForEach-Object { $origem[$_.FullName.Substring($soltos.Length + 1).Replace('\', '/')] = $_.FullName }
+    # Arquivo ignorado no .gitignore nao vai: o CI nao tem ele e o packwiz falharia ao baixar.
+    # Caminhos como argumento: pelo pipe o PS 5.1 poe BOM e o git nao reconhece nada.
+    @(git -C $root check-ignore -- @($origem.Keys | ForEach-Object { "modpack/arquivos/$_" })) | ForEach-Object { $origem.Remove($_.Substring(17)) }
     # Livro de missoes tambem no jogo: no mundo sozinho o servidor integrado le config/ftbquests/quests da instancia.
     $livro = Join-Path $root 'server-config/config/ftbquests/quests'
     Get-ChildItem $livro -Recurse -File | ForEach-Object { $origem['config/ftbquests/quests/' + $_.FullName.Substring($livro.Length + 1).Replace('\', '/')] = $_.FullName }
