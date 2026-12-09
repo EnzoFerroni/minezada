@@ -85,7 +85,7 @@ public class MapaBlueMap {
         int nv = 0;
         while (mv.find()) {
             nv++;
-            vilas.put("vila-" + nv, marcador("poi", mv.group(1), "64", mv.group(2), "Vila", "Sino da vila", true));
+            vilas.put("vila-" + nv, marcador("poi", mv.group(1), "64", mv.group(2), "Vila", "Sino da vila", true, "vila"));
         }
         if (marcas.containsKey(idOverworld)) marcas.get(idOverworld).put("vilas", vilas);
 
@@ -101,7 +101,7 @@ public class MapaBlueMap {
                 while (mp.find()) {
                     np++;
                     portais.put("portal-" + np, marcador("poi", mp.group(1), mp.group(2), mp.group(3), "Portal do Nether",
-                        "Portal do Nether", true));
+                        "Portal do Nether", true, "portal"));
                 }
                 marcas.get("nether").put("portais", portais);
             }
@@ -124,7 +124,7 @@ public class MapaBlueMap {
                     n++;
                     marcas.get(m.id()).computeIfAbsent("waystones", k -> new LinkedHashMap<>()).put(
                         "waystone-" + n, marcador("poi", "" + pos[0], "" + pos[1], "" + pos[2], rotulo,
-                            "Origem: " + w.get("Origin") + (dono.isEmpty() ? "" : " | dono: " + dono), true));
+                            "Origem: " + w.get("Origin") + (dono.isEmpty() ? "" : " | dono: " + dono), true, "waystone"));
                 }
             }
 
@@ -236,9 +236,11 @@ public class MapaBlueMap {
         return sb.append("}").toString();
     }
 
-    static String marcador(String tipo, String x, String y, String z, String rotulo, String detalhe, boolean lista) {
+    // icone: um dos svg de site/icones (32 px, ponta embaixo no meio). O mapa fica em /mapa/, os icones em /icones/.
+    static String marcador(String tipo, String x, String y, String z, String rotulo, String detalhe, boolean lista, String icone) {
         return "{ type: \"" + tipo + "\", position: { x: " + x + ", y: " + y + ", z: " + z + " }, label: \""
-            + escapa(rotulo) + "\", detail: \"" + escapa(detalhe) + "\", listed: " + lista + " }";
+            + escapa(rotulo) + "\", detail: \"" + escapa(detalhe) + "\", listed: " + lista
+            + ", icon: \"../icones/" + icone + ".svg\", anchor: { x: 16, y: 16 } }";
     }
 
     // Um chunk de 16 x 16 blocos, desenhado no chao (y 64) com o nome do dono.
