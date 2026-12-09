@@ -83,9 +83,8 @@ h2 { margin: 0 0 12px; font-size: 22px; font-weight: 600; color: var(--texto); }
 .sinal.on i { background: var(--verde); }
 
 /* mapa */
-#mapa { position: relative; height: 62vh; min-height: 320px; overflow: hidden; background: #22262b; cursor: grab; touch-action: none; }
-#mapa.arrastando { cursor: grabbing; }
-#mapa canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+#mapa { position: relative; height: 62vh; min-height: 320px; overflow: hidden; background: #22262b; }
+#mapa iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 #f3 {
   position: absolute; left: 8px; top: 8px; padding: 2px 6px; background: rgba(80, 80, 80, .55);
   color: #e0e0e0; text-shadow: 2px 2px 0 #333; font-size: 16px; pointer-events: none; white-space: pre;
@@ -184,14 +183,8 @@ h2 { margin: 0 0 12px; font-size: 22px; font-weight: 600; color: var(--texto); }
 
   <section class="painel">
     <h2>Mapa do mundo</h2>
-    <div id="mapa" class="slot"><canvas id="tela"></canvas><div id="f3"></div></div>
-    <div class="controles">
-      <button class="botao" id="mais">Aproximar</button>
-      <button class="botao" id="menos">Afastar</button>
-      <button class="botao" id="centro">Ver tudo</button>
-      <button class="botao" id="chunks" aria-pressed="false">Bordas dos chunks</button>
-    </div>
-    <p class="nota" id="mapa-nota">Arraste para mover; roda do mouse ou dois dedos para aproximar.</p>
+    <div id="mapa" class="slot"><iframe src="mapa/" title="Mapa do mundo (BlueMap)" loading="lazy"></iframe></div>
+    <p class="nota">Arraste para mover; roda do mouse ou dois dedos para aproximar. <a href="mapa/">Abrir em tela cheia</a>.</p>
   </section>
 
   <section class="painel">
@@ -240,7 +233,6 @@ const paleta = {
 };
 const icones = {
   relogio: ["....kkkk....", "..kkyyyykk..", ".kyyyyyyyyk.", ".kyyyykyyyk.", "kyyyyykyyyyk", "kyyyyykyyyyk", "kyyyyykkkyyk", "kyyyyyyyyyyk", ".kyyyyyyyyk.", ".kYyyyyyyYk.", "..kkYYYYkk..", "....kkkk...."],
-  caveira: ["..kkkkkkkk..", ".kwwwwwwwwk.", "kwwwwwwwwwwk", "kwwwwwwwwwwk", "kwkkkwwkkkwk", "kwkkkwwkkkwk", "kwwwwkkwwwwk", ".kwwwwwwwwk.", "..kwkwkwkk..", "..kwkwkwk...", "...kkkkk....", "............"],
   espada: ["..........kk", ".........ksk", "........kssk", ".......kssk.", "......kssk..", ".k...kssk...", "..k.kssk....", "...kssk.....", "...bkk......", "..bBk.k.....", ".bBk........", "kkk........."],
   picareta: ["..kkkkkkk...", ".kssssssk...", "kSk...kbsk..", "k.....kbSk..", "......kbk.k.", ".....kbk..k.", "....kbk.....", "...kbk......", "..kbk.......", ".kbk........", "kbk.........", "kk.........."],
   diamante: ["............", "...kkkkkk...", "..kcwcccck..", ".kcwccccCCk.", "kccccccCCCCk", ".kCccccCCCk.", "..kCcccCCk..", "...kCcCCk...", "....kCCk....", ".....kk.....", "............", "............"],
@@ -250,20 +242,11 @@ const icones = {
   mesa: ["kkkkkkkkkkkk", "kttttttttttk", "khtkhtkhtkhk", "kttttttttttk", "kkkkkkkkkkkk", "kbtbbbbbbtbk", "kbtbbbbbbtbk", "kbkbbbbbbkbk", "kbtbbbbbbtbk", "kbtbbbbbbtbk", "kBkBBBBBBkBk", "kkkkkkkkkkkk"],
   pena: ["........kkk.", ".......kwwk.", "......kwwwk.", ".....kwwgk..", "....kwwgk...", "...kwwgk....", "..kwwgk.....", "..kwgk......", ".kgkk.......", ".kk.........", "k...........", "............"],
   coracao: ["............", ".kkk...kkk..", "krrrk.krrrk.", "krwrrkrrrrk.", "krrrrrrrrRk.", "krrrrrrrrRk.", ".krrrrrrRk..", "..krrrrRk...", "...krrRk....", "....kRk.....", ".....k......", "............"],
-  cama: ["............", "............", "kk..........", "kbk.........", "kbkkkkkkkkk.", "kbwwwrrrrrrk", "kbwwwrrrrrrk", "kbkkkkkkkkkk", "kbtttttttttk", "kbk......kbk", "kk.......kk.", "............"],
   bau: ["kkkkkkkkkkkk", "khhhhhhhhhhk", "khttttttttkk", "khtttttttthk", "kkkkkggkkkkk", "kttttgSkttttk".slice(0, 12), "khtttttttthk", "khtttttttthk", "khtttttttthk", "khtttttttthk", "kBBBBBBBBBBk", "kkkkkkkkkkkk"],
   coracaoVazio: ["............", ".kkk...kkk..", "kGGGk.kGGGk.", "kGggGkGgggk.", "kGgggggggGk.", "kGgggggggGk.", ".kGggggggk..", "..kGgggGk...", "...kGgGk....", "....kGk.....", ".....k......", "............"],
   coxa: ["............", ".......kkk..", "......kooOk.", ".....kooooOk", "....koooooOk", "...kooooooOk", "..koooooOOk.", ".kwkOOOOOk..", "kwwkkkkkk...", "kwk.........", ".k..........", "............"],
   coxaVazia: ["............", ".......kkk..", "......kGGGk.", ".....kGgggGk", "....kGggggGk", "...kGgggggGk", "..kGggggGGk.", ".kGkGGGGGk..", "kGGkkkkkk...", "kGk.........", ".k..........", "............"],
-  sino: ["....kkkk....", "...kyyyyk...", "..kyyyyyYk..", "..kyyyyyYk..", "..kyyyyyYk..", ".kyyyyyyyYk.", ".kyyyyyyyYk.", "kyyyyyyyyyYk", "kkkkkkkkkkkk", ".....kk.....", ".....kk.....", "............"],
-  portal: ["kkkkkkkkkkkk", "kppPPpPPpppk", "kpPPpPPpPPpk", "kPPpPPpPpPPk", "kpPpPPpPPpPk", "kPpPPpPPpPPk", "kpPPpPpPPpPk", "kPPpPPpPpPPk", "kpPpPPpPPpPk", "kPpPPpPPpPPk", "kpPPpPpPPpPk", "kkkkkkkkkkkk"],
-  piramide: ["............", ".....kk.....", "....khhk....", "...khhhhk...", "...kkkkkk...", "..khhhhhhk..", "..khhkkhhk..", ".kkkkkkkkkk.", ".khhhkkhhhk.", "khhhhkkhhhhk", "kkkkkkkkkkkk", "............"],
   barco: ["......k.....", "......kw....", "......kww...", "......kwww..", "......kwwww.", "......k.....", "kkkkkkkkkkkk", "kbbbbbbbbbbk", ".kbbbbbbbbk.", "..kBBBBBBk..", "...kkkkkk...", "............"],
-  coroa: ["............", "............", "k....kk....k", "kk..kyyk..kk", "kyk.kyyk.kyk", "kyykyyyykyyk", "kyyyyryyyyyk", "kyyyrrryyyyk", "kyyyyryyyyyk", "kYYYYYYYYYYk", "kkkkkkkkkkkk", "............"],
-  torre: ["kk.kk.kk.kk.", "kgkkgkkgkkgk", "kggggggggggk", "kkkkkkkkkkkk", ".kggggggggk.", ".kgGggggGgk.", ".kggggggggk.", ".kgggkkgggk.", ".kggkRRkggk.", ".kggkRRkggk.", ".kkkkkkkkkk.", "............"],
-  bandeira: ["kk..........", "kkkkkkkkkk..", "kkwwwwwwwk..", "kkwwGGGwwk..", "kkwGwwwGwk..", "kkwwGGGwwk..", "kkwwwGwwwk..", "kkwwwwwwwk..", "kkkkkkkkkk..", "kk..........", "kk..........", "kk.........."],
-  iglu: ["............", "............", "....kkkk....", "..kkwwwwkk..", ".kwwswwswwk.", ".kwwwwwwwwk.", "kwswwwwwswwk", "kwwwkkkkwwwk", "kwswkkkkwswk", "kwwwkkkkwwwk", "kkkkkkkkkkkk", "............"],
-  ruina: ["............", ".kkk........", ".kgk....kkk.", ".kgk....kgk.", ".kgk.kk.kgk.", ".kGk.kk.kgk.", ".kgk.kgkkGk.", ".kgk.kgkkgk.", ".kGkkkGkkgk.", "kkkkkkkkkkkk", "kggGggggGggk", "kkkkkkkkkkkk"],
   pata: ["............", ".kk..kk..kk.", "kbbkkbbkkbbk", "kbbkkbbkkbbk", ".kk..kk..kk.", "....kkkk....", "...kbbbbk...", "..kbbbbbbk..", "..kbbbbbbk..", "...kbbbbk...", "....kkkk....", "............"],
   grama: ["llllllllllll", "lLllllLlllll", "lLlLllLllLll", "bLbLbbLbbLbb", "bbbLbbbbbbBb", "bBbbbbbBbbbb", "bbbbBbbbbbbb", "bbbbbbbbBbbb", "bBbbbbbbbbBb", "bbbbbBbbbbbb", "bbBbbbbbbBbb", "bbbbbbbbbbbb"]
 };
@@ -582,21 +565,6 @@ function placar(p) {
   }
 }
 
-let mapaSpawn = null;
-const cama = new Image(); cama.src = svg("cama");
-
-// Mapa num canvas sem suavizacao: cada bloco e um quadrado nitido em qualquer zoom e em qualquer navegador.
-// Uma aba por dimensao que ja tem mapa; o Nether e o End so aparecem depois que alguem andou por la.
-// As dimensoes dos mods que ja tem mapa entram depois, de dimensoes.json, com o nome daqui.
-const nomesDeDimensao = {
-  "aether:the_aether": "Aether", "undergarden:undergarden": "Undergarden",
-  "ad_astra:moon": "Lua", "ad_astra:mars": "Marte", "ad_astra:venus": "Vênus", "ad_astra:mercury": "Mercúrio",
-  "ad_astra:glacio": "Glacio", "ad_astra:earth_orbit": "Órbita da Terra", "ad_astra:moon_orbit": "Órbita da Lua",
-  "ad_astra:mars_orbit": "Órbita de Marte", "ad_astra:venus_orbit": "Órbita de Vênus",
-  "ad_astra:mercury_orbit": "Órbita de Mercúrio", "ad_astra:glacio_orbit": "Órbita de Glacio",
-};
-const nomeDaDimensao = id => nomesDeDimensao[id] || id.split(":").pop().replace(/_/g, " ").replace(/^./, c => c.toUpperCase());
-const dimensoes = [["mapa", "Superfície", "minecraft:overworld"], ["nether", "Nether", "minecraft:the_nether"], ["end", "End", "minecraft:the_end"]];
 // O que cada conquista conta, numa frase minha depois do nick ("Fulano entrou no Nether"). As do jogo e as dos mods
 // do pack que ja apareceram; conquista fora daqui nao entra no diario. As marcadas com ! sao desafios.
 const feitos = {
@@ -757,36 +725,6 @@ function diario(d) {
   document.getElementById("diario-painel").hidden = false;
 }
 
-// As estruturas que vao para o mapa: a primeira regra que casa com o id decide o nome e o icone; nome vazio fica
-// de fora. Vilas ja tem o sino; tesouro enterrado entregaria o bau; fosseis, arcos e placas sao enfeite; as
-// debaixo da terra (masmorras, camaras, cidades antigas, a fortaleza do portal do End) entregariam onde estao,
-// porque o chunk carrega sem ninguem ter descido. "dungeon" so depois do ":": dungeons_arise e o nome do mod.
-const tiposDeEstrutura = [
-  [/village|buried_treasure|fossil|aquamirae:surface|road_sign|oil_well|terralith:underground|black_spiral|mineshaft/, ""],
-  [/:.*dungeon|trial_chambers|wrought_chamber|ancient_city|stronghold/, ""],
-  [/mowziesmobs:frostmaw/, "Covil do Frostmaw", "coroa"],
-  [/fortress/, "Fortaleza do Nether", "torre"],
-  [/bastion/, "Bastião", "torre"],
-  [/end_city/, "Cidade do End", "torre"],
-  [/mansion/, "Mansão", "torre"],
-  [/watchtower/, "Torre de vigia", "torre"],
-  [/pirate_outpost|pirate_shelter/, "Esconderijo pirata", "bandeira"],
-  [/pillager_outpost/, "Posto de saqueadores", "bandeira"],
-  [/undead_pirate_ship/, "Navio pirata assombrado", "barco"],
-  [/blimp/, "Dirigível", "barco"],
-  [/shipwreck|wreckage/, "Navio naufragado", "barco"],
-  [/desert_pyramid|desert_temple/, "Templo do deserto", "piramide"],
-  [/jungle_pyramid|jungle_temple/, "Templo da selva", "piramide"],
-  [/bathhouse/, "Casa de banhos", "piramide"],
-  [/monument/, "Monumento do oceano", "piramide"],
-  [/ruined_portal/, "Portal em ruínas", "ruina"],
-  [/ocean_ruin/, "Ruína submersa", "ruina"],
-  [/igloo/, "Iglu", "iglu"],
-  [/swamp_hut|witch/, "Cabana de bruxa", "ruina"],
-  [/quartz_kitchen/, "Cozinha de quartzo", "ruina"],
-  [/ruined_lab/, "Laboratório em ruínas", "ruina"],
-];
-const tipoDe = id => { const t = tiposDeEstrutura.find(([re]) => re.test(id)); return t && t[1] ? t : null; };
 
 // O nome de cada especie que alguem pode domesticar; o resto sai do id ("minecraft:snow_fox" -> "snow fox").
 const especies = {
@@ -798,7 +736,6 @@ const especies = {
 const especie = t => especies[t] || t.split(":").pop().replace(/_/g, " ");
 // O CustomName vem em JSON: "\"Rex\"" ou {"text": "Rex"}.
 const nomeDoBicho = n => { try { const v = JSON.parse(n); return typeof v === "string" ? v : (v.text || ""); } catch { return ""; } };
-const nomeCompleto = b => { const n = nomeDoBicho(b.nome); return n ? `${n}, ${especie(b.tipo)} de ${b.dono}` : `${especie(b.tipo)} de ${b.dono}`; };
 
 function bichos(d) {
   const lista = (d || {}).bichos || [];
@@ -826,195 +763,6 @@ const ha = ms => {
 };
 // 75 -> "1 h 15 min"
 const tempo = m => m < 60 ? `${m} min` : `${Math.floor(m / 60)} h${m % 60 ? ` ${m % 60} min` : ""}`;
-async function mapa() {
-  const box = document.getElementById("mapa"), cv = document.getElementById("tela"), f3 = document.getElementById("f3");
-  for (const d of (await pega("dimensoes.json")) || []) dimensoes.push([d.arquivo, nomeDaDimensao(d.id), d.id]);
-  const prontos = (await Promise.all(dimensoes.map(async d => [d, await pega(`${d[0]}.json`)]))).filter(([, i]) => i);
-  if (!prontos.length) { box.style.display = "none"; document.getElementById("mapa-nota").textContent = "O mapa ainda não foi gerado."; return; }
-  let [dim, info] = prontos[0];
-  // Os .json vem sem cache, mas a imagem o navegador guarda por 10 minutos: com o nome do mundo no endereco, cada
-  // mundo novo e uma imagem nova, e o desenho nunca sai com as medidas de um mundo e a imagem do outro.
-  const versao = await fetch("mundo.txt", { cache: "no-store" }).then(r => r.ok ? r.text() : "").catch(() => "");
-  const png = d => `${d[0]}.png?m=${encodeURIComponent(versao.trim())}`;
-  let img = new Image(); img.src = png(dim);
-  await img.decode().catch(() => {});
-  let s = 1, ox = 0, oy = 0, chunks = false, rato = null;
-  // As imagens abaixo pedem desenho ao carregar, e uma pode chegar enquanto a funcao ainda espera os dados: ate o
-  // primeiro desenho, o pedido fica para ele.
-  let pronto = false;
-  const redesenha = () => { if (pronto) desenha(); };
-  // Antes das imagens abaixo, que pedem desenho ao carregar. Quanto tempo cada chunk teve gente por perto, em minutos ([x, z, min] em chunks). So vem com as posicoes ligadas.
-  const calor = {};
-  for (const [d] of prontos) {
-    const lista = ((await pega(`${d[0]}-calor.json`)) || {}).chunks || [];
-    calor[d[0]] = { lista, max: Math.max(1, ...lista.map(c => c[2])), onde: new Map(lista.map(c => [`${c[0]},${c[1]}`, c[2]])) };
-  }
-  let quente = false;
-  // As estruturas de cada dimensao que estao na tabela, com o icone de cada tipo.
-  const desenhos = {}, estruturas = {};
-  for (const [d] of prontos) {
-    estruturas[d[0]] = (((await pega(`${d[0]}-estruturas.json`)) || {}).estruturas || []).map(e => [e, tipoDe(e.id)]).filter(([, t]) => t)
-      .map(([e, t]) => { if (!desenhos[t[2]]) { desenhos[t[2]] = new Image(); desenhos[t[2]].src = svg(t[2]); desenhos[t[2]].onload = () => redesenha(); } return { x: e.x, z: e.z, img: desenhos[t[2]], nome: t[1] }; });
-  }
-  let comEstruturas = false;
-  // Os bichos com posicao (so vem com as posicoes ligadas), marcados com uma pata.
-  const pata = new Image(); pata.src = svg("pata"); pata.onload = () => redesenha();
-  const bichosNoMapa = (((await dadosBichos) || {}).bichos || []).filter(b => b.x != null)
-    .map(b => ({ x: b.x, z: b.z, dim: b.dimensao, img: pata, nome: nomeCompleto(b) }));
-  // Onde cada um morreu (o mod Corpse guarda), tambem so com as posicoes ligadas.
-  const obitos = ((await pega("mortes.json")) || {}).mortes || [];
-  let caveiras = false;
-  const p = await dadosPlacar;
-  const todas = (p ? p.jogadores : []).filter(j => j.saiu && j.saiu.x != null)
-    .map(j => { const img = new Image(); img.crossOrigin = "anonymous"; img.src = cabeca(j.nick); img.onload = () => redesenha(); return { x: j.saiu.x, z: j.saiu.z, dim: j.saiu.dimensao, nick: j.nick || j.uuid.slice(0, 8), img }; });
-  let cabecas = todas.filter(c => c.dim === dim[2]);
-  // Vilas (um sino cada) e portais acesos de cada dimensao, quando a Action gerou.
-  const marcas = {};
-  for (const [d] of prontos) marcas[d[0]] = await pega(`${d[0]}-pontos.json`) || {};
-  const sino = new Image(); sino.src = svg("sino"); sino.onload = () => redesenha();
-  const portal = new Image(); portal.src = svg("portal"); portal.onload = () => redesenha();
-  const pontos = () => [...(marcas[dim[0]].vilas || []).map(v => ({ ...v, img: sino, nome: "Vila" })),
-    ...(marcas[dim[0]].portais || []).map(v => ({ ...v, img: portal, nome: `Portal do Nether (y ${v.y})` })),
-    ...(comEstruturas ? estruturas[dim[0]] : []), ...bichosNoMapa.filter(b => b.dim === dim[2])];
-  const caveira = new Image(); caveira.src = svg("caveira"); caveira.onload = () => redesenha();
-  const mortesAqui = () => obitos.filter(o => o.dimensao === dim[2]);
-  const ctx = cv.getContext("2d");
-  const desenha = () => {
-    const dpr = devicePixelRatio || 1, W = box.clientWidth, H = box.clientHeight;
-    if (cv.width !== Math.round(W * dpr)) { cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); }
-    ctx.setTransform(1, 0, 0, 1, 0, 0);
-    ctx.fillStyle = "#22262b"; ctx.fillRect(0, 0, cv.width, cv.height);
-    ctx.imageSmoothingEnabled = false;
-    ctx.setTransform(s * dpr, 0, 0, s * dpr, ox * dpr, oy * dpr);
-    ctx.drawImage(img, 0, 0);
-    ctx.setTransform(1, 0, 0, 1, 0, 0);
-    const px = s * dpr;
-    // Bloco a bloco quando cada um ja tem 10 pixels de tela; bordas dos chunks (16 blocos) se ligadas.
-    const linhas = (passo, cor, larg) => {
-      ctx.strokeStyle = cor; ctx.lineWidth = larg; ctx.beginPath();
-      const a = Math.ceil(-ox / s / passo) * passo, b = (W - ox) / s;
-      for (let gx = a - ((info.x % passo) + passo) % passo; gx <= b; gx += passo) { const X = Math.round((ox + gx * s) * dpr) + .5; ctx.moveTo(X, 0); ctx.lineTo(X, cv.height); }
-      const c = Math.ceil(-oy / s / passo) * passo, d = (H - oy) / s;
-      for (let gz = c - ((info.z % passo) + passo) % passo; gz <= d; gz += passo) { const Y = Math.round((oy + gz * s) * dpr) + .5; ctx.moveTo(0, Y); ctx.lineTo(cv.width, Y); }
-      ctx.stroke();
-    };
-    if (px >= 10) linhas(1, "rgba(0,0,0,.18)", 1);
-    if (quente) {
-      // O mapa escurece e cada chunk visitado acende, de amarelo (pouco tempo) a vermelho (o mais visitado). Escala
-      // de log: senao a base de 40 minutos apaga o resto.
-      const c = calor[dim[0]], l = 16 * s * dpr;
-      ctx.fillStyle = "rgba(10,12,20,.55)"; ctx.fillRect(0, 0, cv.width, cv.height);
-      for (const [x, z, m] of c.lista) {
-        const t = Math.log1p(m) / Math.log1p(c.max);
-        ctx.fillStyle = `rgba(${255 - 35 * t | 0},${220 - 190 * t | 0},${60 - 40 * t | 0},${.45 + .45 * t})`;
-        ctx.fillRect((ox + (x * 16 - info.x) * s) * dpr, (oy + (z * 16 - info.z) * s) * dpr, l, l);
-      }
-    }
-    if (caveiras && caveira.complete) {
-      for (const o of mortesAqui()) {
-        const mx = (ox + (o.x - info.x + .5) * s) * dpr, mz = (oy + (o.z - info.z + .5) * s) * dpr, l = 14 * dpr;
-        ctx.fillStyle = "rgba(0,0,0,.6)"; ctx.fillRect(mx - l / 2 - dpr, mz - l / 2 - dpr, l + 2 * dpr, l + 2 * dpr);
-        ctx.drawImage(caveira, mx - l / 2, mz - l / 2, l, l);
-      }
-    }
-    for (const m of pontos()) {
-      if (!m.img.complete) continue;
-      const mx = (ox + (m.x - info.x + .5) * s) * dpr, mz = (oy + (m.z - info.z + .5) * s) * dpr, l = 20 * dpr;
-      ctx.fillStyle = "rgba(0,0,0,.6)"; ctx.fillRect(mx - l / 2 - 2 * dpr, mz - l / 2 - 2 * dpr, l + 4 * dpr, l + 4 * dpr);
-      ctx.drawImage(m.img, mx - l / 2, mz - l / 2, l, l);
-    }
-    for (const c of cabecas) {
-      if (!c.img.complete || !c.img.naturalWidth) continue;
-      const cx = (ox + (c.x - info.x + .5) * s) * dpr, cz = (oy + (c.z - info.z + .5) * s) * dpr, l = 22 * dpr;
-      ctx.fillStyle = "#000"; ctx.fillRect(cx - l / 2 - 2 * dpr, cz - l / 2 - 2 * dpr, l + 4 * dpr, l + 4 * dpr);
-      ctx.drawImage(c.img, cx - l / 2, cz - l / 2, l, l);
-    }
-    if (mapaSpawn && cama.complete && dim[0] === "mapa") {
-      const sx = (ox + (mapaSpawn.spawn_x - info.x + .5) * s) * dpr, sz = (oy + (mapaSpawn.spawn_z - info.z + .5) * s) * dpr, l = 24 * dpr;
-      ctx.fillStyle = "rgba(0,0,0,.55)"; ctx.fillRect(sx - l / 2 - 3 * dpr, sz - l / 2 - 3 * dpr, l + 6 * dpr, l + 6 * dpr);
-      ctx.drawImage(cama, sx - l / 2, sz - l / 2, l, l);
-    }
-    if (chunks) linhas(16, "rgba(255,230,60,.75)", Math.max(1, dpr));
-    if (rato) {
-      const bx = Math.floor((rato.x - ox) / s) + info.x, bz = Math.floor((rato.y - oy) / s) + info.z;
-      const raio = 12 / s + 1, ali = c => Math.abs(c.x - bx) <= raio && Math.abs(c.z - bz) <= raio;
-      const perto = cabecas.find(ali), marca = pontos().find(ali), aqui = caveiras ? mortesAqui().filter(ali) : [];
-      const morte = aqui.length === 1 ? `\n${aqui[0].nick} morreu aqui ${ha(aqui[0].quando_ms)}`
-        : aqui.length ? `\n${aqui.length} mortes aqui (${[...new Set(aqui.map(o => o.nick))].join(", ")})` : "";
-      const min = quente ? calor[dim[0]].onde.get(`${Math.floor(bx / 16)},${Math.floor(bz / 16)}`) : null;
-      f3.textContent = `XZ: ${bx} / ${bz}\nChunk: ${Math.floor(bx / 16)} ${Math.floor(bz / 16)}${min ? `\n${tempo(min)} com gente por perto` : ""}${perto ? `\n${perto.nick} saiu aqui` : ""}${marca ? `\n${marca.nome}` : ""}${morte}`;
-    } else if (caveiras) f3.textContent = mortesAqui().length === 1 ? "1 morte nesta dimensão" : `${mortesAqui().length} mortes nesta dimensão`;
-    else if (quente) f3.textContent = `${num(calor[dim[0]].lista.length)} chunks com gente por perto\no mais visitado: ${tempo(calor[dim[0]].max)}`;
-    else f3.textContent = info.chunks === 1 ? "1 chunk explorado" : `${num(info.chunks)} chunks explorados`;
-  };
-  const centra = () => {
-    s = Math.min(box.clientWidth / info.largura, box.clientHeight / info.altura) * 0.95;
-    ox = (box.clientWidth - info.largura * s) / 2; oy = (box.clientHeight - info.altura * s) / 2; desenha();
-  };
-  const zoom = (f, cx, cy) => {
-    const n = Math.min(40, Math.max(0.1, s * f));
-    ox = cx - (cx - ox) * (n / s); oy = cy - (cy - oy) * (n / s); s = n; desenha();
-  };
-  pronto = true;
-  centra();
-  if (prontos.length > 1) {
-    const ctl = document.querySelector(".controles"), abas = [];
-    for (const [d, i] of prontos) {
-      const b = document.createElement("button");
-      b.className = "botao"; b.textContent = d[1]; b.setAttribute("aria-pressed", d === dim);
-      b.onclick = async () => {
-        const novo = new Image(); novo.src = png(d); await novo.decode().catch(() => {});
-        dim = d; info = i; img = novo; cabecas = todas.filter(c => c.dim === dim[2]);
-        abas.forEach(a => a.setAttribute("aria-pressed", a === b)); centra();
-      };
-      abas.push(b);
-    }
-    ctl.prepend(...abas);
-  }
-  document.getElementById("mais").onclick = () => zoom(2, box.clientWidth / 2, box.clientHeight / 2);
-  document.getElementById("menos").onclick = () => zoom(.5, box.clientWidth / 2, box.clientHeight / 2);
-  document.getElementById("centro").onclick = centra;
-  const bt = document.getElementById("chunks");
-  bt.onclick = () => { chunks = !chunks; bt.setAttribute("aria-pressed", chunks); desenha(); };
-  if (Object.values(calor).some(c => c.lista.length)) {
-    const bc = document.createElement("button");
-    bc.className = "botao"; bc.textContent = "Onde o pessoal fica"; bc.setAttribute("aria-pressed", "false");
-    bc.onclick = () => { quente = !quente; bc.setAttribute("aria-pressed", quente); desenha(); };
-    bt.after(bc);
-  }
-  if (Object.values(estruturas).some(l => l.length)) {
-    const be = document.createElement("button");
-    be.className = "botao"; be.textContent = "Estruturas"; be.setAttribute("aria-pressed", "false");
-    be.onclick = () => { comEstruturas = !comEstruturas; be.setAttribute("aria-pressed", comEstruturas); desenha(); };
-    document.querySelector(".controles").append(be);
-  }
-  if (obitos.length) {
-    const bm = document.createElement("button");
-    bm.className = "botao"; bm.textContent = "Mortes"; bm.setAttribute("aria-pressed", "false");
-    bm.onclick = () => { caveiras = !caveiras; bm.setAttribute("aria-pressed", caveiras); desenha(); };
-    document.querySelector(".controles").append(bm);
-  }
-  box.addEventListener("wheel", e => { e.preventDefault(); const r = box.getBoundingClientRect(); zoom(e.deltaY < 0 ? 1.25 : 0.8, e.clientX - r.left, e.clientY - r.top); }, { passive: false });
-  const toques = new Map(); let dist = 0;
-  box.addEventListener("pointerdown", e => { box.setPointerCapture(e.pointerId); toques.set(e.pointerId, e); box.classList.add("arrastando"); });
-  box.addEventListener("pointermove", e => {
-    const r = box.getBoundingClientRect();
-    rato = { x: e.clientX - r.left, y: e.clientY - r.top };
-    const antes = toques.get(e.pointerId);
-    if (antes && toques.size === 1) { ox += e.clientX - antes.clientX; oy += e.clientY - antes.clientY; }
-    if (antes) toques.set(e.pointerId, e);
-    if (toques.size === 2) {
-      const [a, b] = [...toques.values()], d = Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY);
-      if (dist) zoom(d / dist, (a.clientX + b.clientX) / 2 - r.left, (a.clientY + b.clientY) / 2 - r.top);
-      dist = d;
-    }
-    desenha();
-  });
-  const solta = e => { toques.delete(e.pointerId); dist = 0; if (!toques.size) box.classList.remove("arrastando"); };
-  box.addEventListener("pointerup", solta); box.addEventListener("pointercancel", solta);
-  box.addEventListener("pointerleave", () => { rato = null; if (!toques.size) desenha(); });
-  addEventListener("resize", centra);
-}
 
 // Botao de copiar o endereco e notas da ultima Release (API publica, buscada no navegador).
 function entrar() {
@@ -1044,14 +792,12 @@ const dadosBichos = pega("bichos.json");
 Promise.all([dadosPlacar, pega("estado.json")]).then(([p, e]) => {
   const tema = temaDe(p);
   ceu(e, fundos(tema), tema);
-  mapaSpawn = e;
   placar(p);
 });
 pega(doStatus("historico.json")).then(h => { servidor(h); historico(h); setInterval(() => servidor(h), 60000); });
 pega("conquistas.json").then(diario);
 dadosBichos.then(bichos);
 novidades(); entrar();
-mapa();
 </script>
 </body>
 </html>
