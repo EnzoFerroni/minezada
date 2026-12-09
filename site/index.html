@@ -88,6 +88,7 @@ h2 { margin: 0 0 12px; font-size: 22px; font-weight: 600; color: var(--texto); }
 #mapa { position: relative; height: 62vh; min-height: 320px; overflow: hidden; background: #22262b; }
 #mapa iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 #mundos, #camadas { margin: 8px 0; }
+img[src^="icones/"] { image-rendering: pixelated; }
 #camadas .botao img { width: 16px; height: 16px; vertical-align: -3px; margin-right: 4px; image-rendering: pixelated; }
 .botao[aria-pressed="false"] { opacity: .55; }
 #f3 {
@@ -229,42 +230,12 @@ h2 { margin: 0 0 12px; font-size: 22px; font-weight: 600; color: var(--texto); }
     <p class="nota" style="margin:0 0 12px">O que tem no jogo, com foto e explicação de cada mod.</p>
     <a class="botao" href="mods.html" style="text-decoration:none">Ver a lista de mods</a>
   </section>
+  <p class="nota" style="text-align:center">Ícones: <a href="https://github.com/Athemis/PixelPerfectionCE">Pixel Perfection CE</a> (CC BY-SA 4.0). Mapa: <a href="https://bluemap.bluecolored.de/">BlueMap</a>.</p>
 </main>
 <div id="tooltip"></div>
 <script>
-// Pixel art: cada letra e uma cor; "." e transparente. Tudo desenhado aqui, nada copiado do jogo.
-const paleta = {
-  k: "#1b1b1b", w: "#f2f0ea", g: "#9a9a9a", G: "#5e5e5e", y: "#f6cf4b", Y: "#b8861b", c: "#6fe8e0", C: "#2a9d9a",
-  e: "#3fd06a", E: "#1d7a3a", b: "#8a5a2b", B: "#5a3a1a", r: "#d23a3a", R: "#7d1616", s: "#c8d2dc", S: "#6c7a86",
-  o: "#e08a3a", O: "#9a5420", u: "#4a7fd4", U: "#2a4f94", p: "#b04bf0", P: "#6a1fb0", l: "#7cc243", L: "#4c8a24", t: "#b88a5a", h: "#d9b07a", a: "#fff2a8", n: "#3a2410", x: "#ff9a9a", q: "#c9f4ff", m: "#ffd0a0"
-};
-const icones = {
-  relogio: [".....kkkkkk.....", "...kkaYYYYakk...", "..kayyyyyyyyak..", ".kayyyykkyyyyak.", ".kyyyyykkyyyyyk.", "kayyyyykkyyyyyak", "kyyyyyykkyyyyyYk", "kyyyyyykkkkkyyYk", "kyyyyyyyyyyyyyYk", "kYyyyyyyyyyyyyYk", ".kYyyyyyyyyyyYk.", ".kYYyyyyyyyyYYk.", "..kYYYyyyyYYYk..", "...kkYYYYYYkk...", ".....kkkkkk.....", "................"],
-  caveira: ["....kkkkkkkk....", "..kkwwwwwwwwkk..", ".kwwwwwwwwwwwwk.", ".kwwwwwwwwwwwgk.", "kwwwwwwwwwwwwwgk", "kwwkkkwwwwkkkwgk", "kwwkkkwwwwkkkwgk", "kwwkkkwwwwkkkwgk", "kwwwwwwkkwwwwwgk", ".kwwwwkkkkwwwgk.", "..kgwwwwwwwwgk..", "...kwkwkwkwgk...", "...kwkwkwkwgk...", "....kkkkkkkk....", "................", "................"],
-  espada: [".............kkk", "............kssk", "...........ksssk", "..........ksssk.", ".........ksssk..", "........ksssk...", "..k....ksssk....", "..kk..ksssk.....", "...kkksssk......", "....kSssk.......", "....kbSk........", "...kbbkkk.......", "..kbBk..k.......", ".kbBk...........", "kkBk............", "kkk............."],
-  picareta: ["....kkkkkkkk....", "..kkssssssssk...", ".ksssSSSSSssk...", "kssk.....kbssk..", "ksk.....kbbkssk.", "kk.....kbbk.ksk.", "......kbbk...kk.", ".....kbbk.......", "....kbbk........", "...kbbk.........", "..kbbk..........", ".kbBk...........", "kbBk............", "kBk.............", "kk..............", "................"],
-  diamante: ["................", "....kkkkkkkk....", "...kqqcwcccck...", "..kqwcccccccCk..", ".kqwccccccccCCk.", "kccccccccccCCCCk", ".kcccccccccCCCk.", "..kCcccccccCCk..", "...kCccccccCk...", "....kCcccccCk...", ".....kCcccCk....", "......kCcCk.....", ".......kCk......", "........k.......", "................", "................"],
-  bota: ["....kkkkkk......", "....kbbbbBk.....", "....kbhbbBk.....", "....kbbbbBk.....", "....kbhbbBk.....", "....kbbbbBk.....", "....kbbbbBk.....", "....kbbbbBkkkk..", "...kbbbbbbbbbBk.", "...kbbhbbbbbbBk.", "...kbbbbbbbbbbBk", "...kBBBBBBBBBBBk", "...knnnnnnnnnnnk", "...kkkkkkkkkkkkk", "................", "................"],
-  peixe: ["................", "................", ".......kkkk.....", ".....kkuuuukk...", "k...kuuuuuuuuk..", "kk.kuuuuuuuukuk.", "kukuuuuuuuuuuuk.", "kuuuuuuuuuuuuuuk", "kuUuuUuuUuuuuuuk", "kUkUUUUUUUUUUUk.", "kk.kUUUUUUUUUk..", "k...kkUUUUUkk...", "......kkkkk.....", "................", "................", "................"],
-  esmeralda: ["......kkkk......", ".....kleelk.....", "....klleeeEk....", "...kleeeeeeEk...", "..kleeeeeeeeEk..", "..keeeeeeeeeEk..", ".kleeeeeeeeeeEk.", ".keeeeeeeeeeeEk.", ".keeeeeeeeeeeEk.", ".kEeeeeeeeeeEEk.", "..kEeeeeeeeeEk..", "..kEEeeeeeeEEk..", "...kEEeeeeEEk...", "....kEEEEEEk....", ".....kkkkkk.....", "................"],
-  mesa: ["kkkkkkkkkkkkkkkk", "khhhhhhhhhhhhhhk", "khtttkttttktttbk", "khtttkttttktttbk", "khkkkkkkkkkkkkbk", "kbBBBBBBBBBBBBBk", "kbtbbtbbbbtbbtBk", "kbtbbtbbbbtbbtBk", "kbbbbbbbbbbbbbBk", "kbbBkkkkkkkkbbBk", "kbbBkgsgsgskbbBk", "kbbBkgsgsgskbbBk", "kbbBkkkkkkkkbbBk", "kbbbbbbbbbbbbbBk", "kBBBBBBBBBBBBBBk", "kkkkkkkkkkkkkkkk"],
-  pena: ["............kkk.", "...........kwwk.", "..........kwwgk.", ".........kwwwgk.", "........kwwwgk..", ".......kwwwgk...", "......kwwwgk....", ".....kwwwgk.....", "....kwwwgk......", "...kwwwgk.......", "...kwwgk........", "..kgggk.........", "..kbkk..........", ".kbk............", "kbk.............", "kk.............."],
-  coracao: ["................", "..kkkk....kkkk..", ".kxxrrk..kxrrrk.", "kxwxrrrkkrrrrrRk", "kxxrrrrrrrrrrrRk", "krrrrrrrrrrrrrRk", "krrrrrrrrrrrrRRk", ".krrrrrrrrrrRRk.", "..krrrrrrrrRRk..", "...krrrrrrRRk...", "....krrrrRRk....", ".....krrRRk.....", "......kRRk......", ".......kk.......", "................", "................"],
-  coracaoVazio: ["................", "..kkkk....kkkk..", ".kGGGGk..kGGGGk.", "kGgggGGkkGGgggGk", "kGggggGGGGgggGGk", "kGgggggggggggGGk", "kGgggggggggggGGk", ".kGgggggggggGGk.", "..kGgggggggGGk..", "...kGgggggGGk...", "....kGgggGGk....", ".....kGgGGk.....", "......kGGk......", ".......kk.......", "................", "................"],
-  bau: ["kkkkkkkkkkkkkkkk", "khhhhhhhhhhhhhhk", "khttttttttttttbk", "khttttttttttttbk", "khttttttttttttbk", "kBBBBBBkkBBBBBBk", "kkkkkkksskkkkkkk", "khhhhhksskhhhhhk", "khttttkGGktttbbk", "khttttttttttttbk", "khttttttttttttbk", "khttttttttttttbk", "khttttttttttttbk", "kbBBBBBBBBBBBBBk", "kkkkkkkkkkkkkkkk", "................"],
-  coxa: ["................", ".........kkkk...", "........kmooOk..", ".......kmoooOOk.", "......kmooooOOk.", ".....kmooooOOOk.", "....kmooooOOOk..", "....kooooOOOk...", "...kkoOOOOOkk...", "..kwwkkOOkkk....", ".kwwk..kk.......", "kwwk............", "kwk.............", "kk..............", "................", "................"],
-  coxaVazia: ["................", ".........kkkk...", "........kgggGk..", ".......kggggGGk.", "......kgggggGGk.", ".....kgggggGGGk.", "....kgggggGGGk..", "....kggggGGGk...", "...kkgGGGGGkk...", "..kGGkkGGkkk....", ".kGGk..kk.......", "kGGk............", "kGk.............", "kk..............", "................", "................"],
-  barco: [".......k........", ".......kk.......", ".......kwk......", ".......kwwk.....", ".......kwwwk....", ".......kwwwwk...", ".......kwwwwwk..", ".......kkkkkkkk.", ".......k........", "kkkkkkkkkkkkkkkk", "khhhhhhhhhhhhhbk", ".kbbbbbbbbbbbbk.", "..kBBBBBBBBBBk..", "...kkkkkkkkkk...", "uuuUuuuuUuuuuUuu", "UUuuuUUuuuUUuuuU"],
-  cama: ["................", "................", "................", "kk..............", "kbk.............", "kbkwwwwkkkkkkkkk", "kbkwwwwrrrrrrrrk", "kbkwwwwrrrrrrrRk", "kbkkkkkkkkkkkkRk", "kbbbbbbbbbbbbbbk", "kbkkkkkkkkkkkkbk", "kbk..........kbk", "kkk..........kkk", "................", "................", "................"],
-  pata: ["................", "...kkk....kkk...", "..kbbbk..kbbbk..", "..kbbbk..kbbbk..", "...kkk....kkk...", "kkk..........kkk", "kbbk........kbbk", "kbbk..kkkk..kbbk", ".kk..kbbbbk..kk.", "....kbbbbbbk....", "...kbbbbbbbbk...", "...kbbbbbbbbk...", "...kbbBBBBbbk...", "....kkkkkkkk....", "................", "................"],
-  grama: ["llllllllllllllll", "lLllllLlllllLlll", "LlLlLlLlLlLLlLlL", "bLbLbbLbbLbbbLbb", "bbbbbbbbbbbbbbbb", "bBbbbbbBbbbbbBbb", "bbbbBbbbbbBbbbbb", "bbbbbbbbbbbbbbbb", "bBbbbbbbBbbbbbBb", "bbbbbBbbbbbbbbbb", "bbbbbbbbbBbbbbbb", "bbBbbbbbbbbbBbbb", "bbbbbbbBbbbbbbbb", "bbbbbbbbbbbbbbbb", "bBbbbbbbbbbBbbbb", "bbbbbbBbbbbbbbbb"],
-};
-const svg = nome => {
-  const g = icones[nome];
-  let r = "";
-  g.forEach((linha, y) => [...linha].forEach((ch, x) => { if (paleta[ch]) r += `<rect x="${x}" y="${y}" width="1.02" height="1.02" fill="${paleta[ch]}"/>`; }));
-  return "data:image/svg+xml," + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${g[0].length} ${g.length}" shape-rendering="crispEdges">${r}</svg>`);
-};
+// Icones em site/icones/ (pacote Pixel Perfection CE, CC BY-SA 4.0).
+const svg = nome => `icones/${nome}.png`;
 
 // Texturas de terra e grama geradas com um sorteio fixo: saem sempre iguais.
 function sorteio(semente) { let a = semente; return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
@@ -798,9 +769,9 @@ function novidades() {
 
 // Botoes do mapa fora do menu do BlueMap: trocam o mundo e ligam/desligam cada grupo de marcadores.
 // O BlueMap roda no iframe da mesma origem e expoe window.bluemap.
-const gruposDoMapa = [["jogadores", "Jogadores", "https://mc-heads.net/avatar/MHF_Steve/16"], ["vilas", "Vilas", "icones/vila.svg"],
-  ["waystones", "Waystones", "icones/waystone.svg"], ["bichos", "Bichos", "icones/pata.svg"], ["estruturas", "Estruturas", "icones/torre.svg"],
-  ["mortes", "Mortes", "icones/caveira.svg"], ["calor", "Onde mais jogam", ""], ["terrenos", "Terrenos", ""], ["portais", "Portais", "icones/portal.svg"]];
+const gruposDoMapa = [["jogadores", "Jogadores", "https://mc-heads.net/avatar/MHF_Steve/16"], ["vilas", "Vilas", "icones/vila.png"],
+  ["waystones", "Waystones", "icones/waystone.png"], ["bichos", "Bichos", "icones/pata.png"], ["estruturas", "Estruturas", "icones/torre.png"],
+  ["mortes", "Mortes", "icones/caveira.png"], ["calor", "Onde mais jogam", ""], ["terrenos", "Terrenos", ""], ["portais", "Portais", "icones/portal.png"]];
 function botoesDoMapa() {
   const frame = document.getElementById("mapa-frame"), mundos = document.getElementById("mundos"), camadas = document.getElementById("camadas");
   const app = () => frame.contentWindow && frame.contentWindow.bluemap;
