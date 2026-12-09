@@ -541,7 +541,7 @@ finally {
     if ($sync -and (Test-Path (Join-Path $sync 'dispatch.txt'))) {
         & $cfg.JAVA (Join-Path $PSScriptRoot 'Selo.java') $sync 'desligou' | ForEach-Object { Write-Host $_ }
     }
-    # Logs da sessao no Drive (logs/AAAAMMDD-HHMM): latest.log, crashes e erros.txt so com WARN/ERROR. Guarda as 20 ultimas.
+    # Logs da sessao no Drive (logs/AAAAMMDD-HHMM): latest.log, logs da virada do dia (.log.gz), crashes e erros.txt so com WARN/ERROR. Guarda as 20 ultimas.
     if ($sync) {
         try {
             $desde = if ($inicio) { $inicio } else { (Get-Date).AddHours(-12) }
@@ -552,7 +552,7 @@ finally {
                 Copy-Item $ll $dl
                 Select-String -Path $ll -Pattern '/(WARN|ERROR|FATAL)\]' | ForEach-Object Line | Set-Content (Join-Path $dl 'erros.txt')
             }
-            @(Get-ChildItem (Join-Path $server 'crash-reports') -ErrorAction SilentlyContinue) + @(Get-ChildItem $server -Filter 'hs_err_pid*.log') |
+            @(Get-ChildItem (Join-Path $server 'crash-reports') -ErrorAction SilentlyContinue) + @(Get-ChildItem $server -Filter 'hs_err_pid*.log') + @(Get-ChildItem (Join-Path $server 'logs') -Filter '*.log.gz' -ErrorAction SilentlyContinue) |
                 Where-Object { $_ -and $_.LastWriteTime -ge $desde } | Copy-Item -Destination $dl
             Get-ChildItem (Join-Path $sync 'logs') -Directory | Sort-Object Name -Descending | Select-Object -Skip 20 | Remove-Item -Recurse -Force
             Write-Host "Logs da sessao em $dl"
