@@ -156,7 +156,8 @@ jobs:
           curl -fsSL --retry 5 --retry-all-errors -o bluemap-cli.jar \
             "https://github.com/BlueMap-Minecraft/BlueMap/releases/download/v5.31/bluemap-5.31-cli.jar"
           echo "e9aae0fbd58ab739e1e4e1f3f80fd26034d49ea5e807eddf5626cbe14651fa67  bluemap-cli.jar" | sha256sum -c -
-          java -jar bluemap-cli.jar -c config > /dev/null
+          # Sai com codigo 1 depois de gerar as configs: o que vale e o core.conf existir.
+          java -jar bluemap-cli.jar -c config > /dev/null || test -f config/core.conf
           sed -i "s/accept-download: false/accept-download: true/; s/render-thread-count: .*/render-thread-count: $(nproc)/" config/core.conf
           sed -i "s/default-to-flat-view: false/default-to-flat-view: true/" config/webapp.conf
           cd ..
