@@ -133,6 +133,7 @@ while ($fila.Count) {
 $cfNoModrinth = @{ '419699' = 'lhGA9TYQ'; '531761' = 'MBAkmtvl'; '570073' = 'G1hIVOrD' }  # Architectury API, Balm, Resourceful Lib
 # Mods que o autor bloqueia para outros programas, mas liberou para este pack por mensagem (id do CurseForge).
 $cfPermitidos = @{ '1834655' = 'liberado pelo autor em 2026-12-09' }
+$cfPedidos += @($cfPermitidos.Keys | ForEach-Object { "cf:$_" } | Where-Object { $_ -notin $cfPedidos })
 $cfIds = @($cfPedidos | ForEach-Object { $_.Substring(3) }) + @($cfNoModrinth.Keys | Where-Object { $projs[$cfNoModrinth[$_]] })
 $cfFila = New-Object System.Collections.Queue
 $cfPedidos | ForEach-Object { $cfFila.Enqueue($_) }
@@ -349,8 +350,7 @@ $cartoes = @(); $site = @(); $catAtual = ''
 $fechar = { if ($cartoes) { $script:md += '<table>'; for ($k = 0; $k -lt $cartoes.Count; $k += 3) { $script:md += '<tr>' + (($cartoes[$k..([Math]::Min($k + 2, $cartoes.Count - 1))]) -join '') + '</tr>' }; $script:md += '</table>' }; $script:cartoes = @() }
 foreach ($l in $linhasOrd) {
     if ($l -match '^## (.+)') { & $fechar; $md += '', "## $($matches[1])", '' }
-    # Descricao com [surpresa] entra no pack, mas fica fora da vitrine e do site.
-    elseif ($l -match '^\s*((?:cf:)?[a-z0-9_-]+)\s*\|\s*(.+)$' -and $matches[2] -notmatch '^\s*\[surpresa\]') {
+    elseif ($l -match '^\s*((?:cf:)?[a-z0-9_-]+)\s*\|\s*(.+)$') {
         $slug = $matches[1]; $desc = $matches[2].Trim(); $i = $info[$slug]
         $p = $desc.IndexOf('. ')
         $resumo = if ($p -gt 0) { $desc.Substring(0, $p) } else { $desc.TrimEnd('.') }
