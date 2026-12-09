@@ -2,3 +2,6 @@ server/
 tools/
 config.env
 sword/bin/
+
+# Gerado pelo Xaero ao abrir o jogo; nao vai para o pack
+modpack/arquivos/config/xaero/minimap/profiles/

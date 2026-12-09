@@ -1,8 +1,8 @@
 name = "Construction Sticks"
-filename = "ConstructionSticks-1.21.1-1.5.0.jar"
+filename = "ConstructionSticks-1.21.1-1.5.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ooyjDLZt/versions/5dwDOCYP/ConstructionSticks-1.21.1-1.5.0.jar"
+url = "https://cdn.modrinth.com/data/ooyjDLZt/versions/HVUkpyhj/ConstructionSticks-1.21.1-1.5.1.jar"
 hash-format = "sha1"
-hash = "4d3c031094441d35b54baad1727ae118200bcd2b"
+hash = "2c36ba5ec085ea7f65466063739093ca8fadf6cf"
