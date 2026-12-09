@@ -1,0 +1,4 @@
+{
+  "entity_model_features.config.sodium_vertex_writer": "Escrita rápida de vértices do Sodium",
+  "entity_model_features.config.sodium_vertex_writer.tooltip": "Grava os cubos de modelos personalizados direto nos buffers de vértices do Sodium,\no que é mais rápido que o caminho padrão do jogo que o EMF usaria.\nSó tem efeito com o Sodium (ou o Embeddium na 1.20.1) instalado.\nSempre ignorado durante o recarregamento de recursos.\nA propriedade de sistema JVM 'emf.sodiumVertexWriter' substitui esta opção, se definida."
+}

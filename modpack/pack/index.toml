@@ -1946,7 +1946,7 @@ hash = "6ff0a7532087f82275e869219b74d914627c1d3d19785f92bca5079a0b5471e8"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/distanthorizons/lang/pt_br.json"
-hash = "f97a81c1f99cb1a87cfef5742efa3ee45ee769bffe8977958877bfa609be5dff"
+hash = "973d7ca7f24909bc0fd96dcd593924a84fb1dc1ac732a72fe4c4b77d2124bcd8"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/dndesires/lang/pt_br.json"
@@ -1965,6 +1965,10 @@ file = "resourcepacks/minezada-pt-br/assets/ends_delight/lang/pt_br.json"
 hash = "bce532e6b85cb69742856a97d7a1d9f35d78ce853f09b6138bae3e7d9ab1f183"
 
 [[files]]
+file = "resourcepacks/minezada-pt-br/assets/entity_model_features/lang/pt_br.json"
+hash = "7eb92b2ea7e534ea058ef0485591b4f88632e7b079dfb2bc5b208979c39dd787"
+
+[[files]]
 file = "resourcepacks/minezada-pt-br/assets/ftbfiltersystem/lang/pt_br.json"
 hash = "6151e57d2052994b2f66d44b3df8c2c2338e3c06ddbed7eae57451c5a32f7c89"
 
@@ -1974,7 +1978,7 @@ hash = "74bd887b83ed04b502fbdaac6642291e35c7a94ae4eafcd7ac2b37eba1a2d929"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/ftbquests/lang/pt_br.json"
-hash = "4a582272249de0a78ac89f8e1cb77dd4d7208f15c04a530ff5024a9b0e8fd4c7"
+hash = "149935345c029dc75eacb779d8be01bc612f5bb3f706d659bf00f87d2ea522e7"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/galosphere/lang/pt_br.json"
@@ -2002,11 +2006,15 @@ hash = "1eff448d62b419469dd51fec343a0b1b5a5c94d7616869752ea06567bc929c9b"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/jei/lang/pt_br.json"
-hash = "ca478355ee8d939781d72ae39941957da6c8189f1cb0a016ee076b778f53e21f"
+hash = "36420ee8b1fe8f97904e290c9af67fd147d4e4ab5930ad7abacd12708f512cff"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/just_enough_beacons/lang/pt_br.json"
 hash = "cbace3c317c72532e3791a31f4e7efb371388fb9946fe0a6350e85c016684cce"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/lanvexpigeon/lang/pt_br.json"
+hash = "9cc5f2f6927118ec45158ab831fe05bd5b5112a3a4f788b0c34861bd202127d9"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/macos_input_fixes/lang/pt_br.json"
@@ -2017,12 +2025,24 @@ file = "resourcepacks/minezada-pt-br/assets/map_atlases/lang/pt_br.json"
 hash = "ab497d9212e930d0eb266e0cad22653e7b82eeecdcfccf7614ab9e9362fbbeba"
 
 [[files]]
+file = "resourcepacks/minezada-pt-br/assets/mes/lang/pt_br.json"
+hash = "70be53294f83944fef5a48c29ca7de36fbee3e068fd4b15c3a219dae7c7e67bf"
+
+[[files]]
 file = "resourcepacks/minezada-pt-br/assets/modflared/lang/pt_br.json"
 hash = "e42c93e03c10dd936562da095f4bfa75c2efbb269697b446ecea2477c3f9cf27"
 
 [[files]]
+file = "resourcepacks/minezada-pt-br/assets/mvs/lang/pt_br.json"
+hash = "e1ef90aa06653c3f7856c5fdeec63829e4f118cce3c6d63140351622120f79c7"
+
+[[files]]
 file = "resourcepacks/minezada-pt-br/assets/naturalist/lang/pt_br.json"
 hash = "b5e16c957c61b333a03f061cee861ac476c27de579c4e984a1923621db719576"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/notenoughanimations/lang/pt_br.json"
+hash = "042458ad02cb4ad15fd94a995aaf3aa2f9111a57936d8065524f82a30f73d7a3"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/openpartiesandclaims/lang/pt_br.json"
@@ -2039,6 +2059,10 @@ hash = "ac410544f83c3e12c00162b27f8c74ac055d2a73346b59ce936a322b52b50b57"
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/smokingpipe/lang/pt_br.json"
 hash = "2003d168af18d50d4e8a7b4008a1d0796b72d15bf98d216d41aeeffb736a12da"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/sophisticatedbackpacks/lang/pt_br.json"
+hash = "10a96716cef8e9a8734646fe249b0d873c7ad0dfad3c52ae98e73bd439025cd7"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/supplementaries/lang/pt_br.json"

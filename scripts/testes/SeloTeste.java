@@ -22,11 +22,12 @@ public class SeloTeste {
         base = "http://127.0.0.1:" + srv.getAddress().getPort();
         Path drive = Files.createTempDirectory("minezada-drive");
 
-        // Sem dispatch.txt: nao faz nada.
+        // Sem segredos/dispatch.txt: nao faz nada.
         int s = roda(drive, "ligou");
-        if (s != 0 || !pedidos.isEmpty()) erros.add("sem dispatch.txt: saiu com " + s + " e fez " + pedidos);
+        if (s != 0 || !pedidos.isEmpty()) erros.add("sem segredos/dispatch.txt: saiu com " + s + " e fez " + pedidos);
 
-        Files.writeString(drive.resolve("dispatch.txt"), "﻿token-de-teste\nalguem/pack\n");
+        Files.createDirectories(drive.resolve("segredos"));
+        Files.writeString(drive.resolve("segredos/dispatch.txt"), "﻿token-de-teste\nalguem/pack\n");
         for (String m : List.of("ligou", "ligado", "desligou")) {
             s = roda(drive, m);
             if (s != 0) erros.add(m + ": saiu com " + s);

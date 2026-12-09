@@ -12,5 +12,12 @@
   "ftbquests.gui.resize_hint_cancel": "Esc: cancelar",
   "ftbquests.gui.dependency_line_visibility": "Visibilidade das linhas de dependência",
   "ftbquests.task.ftbquests.custom.recipe_focus": "Item de receita em foco",
-  "ftbquests.task.ftbquests.custom.recipe_focus.tooltip": "Se preenchido, mostra as receitas deste item no visualizador de receitas ao clicar na tarefa\nPode ser útil quando há um item ligado a esta tarefa personalizada"
+  "ftbquests.task.ftbquests.custom.recipe_focus.tooltip": "Se preenchido, mostra as receitas deste item no visualizador de receitas ao clicar na tarefa\nPode ser útil quando há um item ligado a esta tarefa personalizada",
+  "ftbquests.dependents": "Dependentes",
+  "ftbquests.dependencies.show.all": "Todas (%s)",
+  "ftbquests.dependencies.show.completed": "Concluídas (%s)",
+  "ftbquests.dependencies.show.uncompleted": "Não concluídas (%s)",
+  "ftbquests.pinned.pinned_quests_scale.tooltip": "Escala da fonte do painel de missões fixadas no jogo (com a tela de missões fechada)",
+  "ftbquests.pinned.pinned_quests_scale_widget": "Escala do painel de missões fixadas (tela de missões)",
+  "ftbquests.pinned.pinned_quests_scale_widget.tooltip": "Escala da fonte do painel de missões fixadas com a tela de missões aberta"
 }
