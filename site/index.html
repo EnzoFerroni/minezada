@@ -191,7 +191,7 @@ img[src^="icones/"] { image-rendering: pixelated; }
     <h2>Mapa do mundo</h2>
     <div class="controles" id="mundos"></div>
     <div id="mapa" class="slot"><iframe id="mapa-frame" src="mapa/" title="Mapa do mundo (BlueMap)"></iframe></div>
-    <p id="mapa-vivo" hidden style="text-align:center"><a class="botao" href="https://mapa.minezada.dpdns.org/" target="_blank" rel="noopener">Ver em 3D ao vivo</a> <span class="nota">só com o servidor ligado</span></p>
+    <p id="mapa-3d" hidden style="text-align:center"><a class="botao" href="https://mapa.minezada.dpdns.org/" target="_blank" rel="noopener">Ver em 3D em tempo real</a> <span class="nota">só com o servidor ligado</span></p>
     <div class="controles" id="camadas"></div>
     <p class="nota">Arraste para mover; roda do mouse ou dois dedos para aproximar. Os botões ligam e desligam o que aparece. <a href="mapa/">Abrir em tela cheia</a>.</p>
   </section>
@@ -418,7 +418,7 @@ async function servidor(h) {
   const s = await pega(doStatus("status.json"));
   const jog = document.getElementById("servidor-jog"), motd = document.getElementById("servidor-motd"), extra = document.getElementById("servidor-extra");
   if (s && s.online) {
-    document.getElementById("mapa-vivo").hidden = false;
+    document.getElementById("mapa-3d").hidden = false;
     jog.textContent = `${s.jogadores}/${s.max}`;
     document.getElementById("sinal").classList.add("on");
     motd.textContent = s.motd || "Ligado";
