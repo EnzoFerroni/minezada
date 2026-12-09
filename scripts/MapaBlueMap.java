@@ -20,6 +20,8 @@ import java.util.zip.GZIPInputStream;
 // A pasta do mundo tem world/ e whitelist.json (como o mundo.tar.gz). Vilas e portais vem do pontos (sword).
 // Waystones, terrenos do OPAC e portais mostram a base de cada um: so com --posicoes (MOSTRAR_POSICOES = sim).
 public class MapaBlueMap {
+    // Nick (so letras, numeros e _) e onde saiu, de cada jogador do placar.json.
+    static final Pattern JOGADOR = Pattern.compile("\\{\"nick\":\"([A-Za-z0-9_]{1,16})\"[^{]*?(?:\\{[^}]*\\}[^{]*?)*?\"saiu\":\\{\"dimensao\":\"([a-z0-9_.:/-]+)\"[^}]*?\"x\":(-?\\d+),\"y\":(-?\\d+),\"z\":(-?\\d+)");
     static final Pattern VILA = Pattern.compile("\\{\"x\":(-?\\d+),\"z\":(-?\\d+)\\}");
     static final Pattern PORTAL = Pattern.compile("\\{\"x\":(-?\\d+),\"y\":(-?\\d+),\"z\":(-?\\d+)\\}");
     static final Pattern NOME_JSON = Pattern.compile("\"text\"\\s*:\\s*\"([^\"]*)\"");
@@ -128,6 +130,21 @@ public class MapaBlueMap {
                 }
             }
 
+            // Onde cada um saiu do jogo, com a cabeca (placar.json que o passo anterior gravou em _site/).
+            Path placar = Path.of("_site/placar.json");
+            if (Files.exists(placar)) {
+                Matcher mj = JOGADOR.matcher(Files.readString(placar, StandardCharsets.UTF_8));
+                while (mj.find()) {
+                    String nick = mj.group(1), dim = mj.group(2);
+                    Mapa m = ativos.stream().filter(x -> x.dimensao().equals(dim)).findFirst().orElse(null);
+                    if (m == null || nick.isEmpty()) continue;
+                    String mk = "{ type: \"poi\", position: { x: " + mj.group(3) + ", y: " + mj.group(4) + ", z: " + mj.group(5)
+                        + " }, label: \"" + escapa(nick) + "\", detail: \"" + escapa(nick + ": saiu do jogo aqui") + "\", listed: true"
+                        + ", icon: \"https://mc-heads.net/avatar/" + nick + "/32\", anchor: { x: 16, y: 16 } }";
+                    marcas.get(m.id()).computeIfAbsent("jogadores", k -> new LinkedHashMap<>()).put("jogador-" + nick, mk);
+                }
+            }
+
             // Terrenos do Open Parties and Claims: uma marca por chunk reivindicado, com o dono.
             Path claims = world.resolve("data/openpartiesandclaims/player-claims");
             if (Files.isDirectory(claims)) {
@@ -224,6 +241,7 @@ public class MapaBlueMap {
                 case "vilas" -> "Vilas";
                 case "waystones" -> "Waystones";
                 case "portais" -> "Portais do Nether";
+                case "jogadores" -> "Jogadores";
                 default -> "Terrenos do OPAC";
             };
             sb.append("  \"").append(c.getKey()).append("\": {\n    label: \"").append(rotulo)
