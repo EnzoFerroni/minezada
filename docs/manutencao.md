@@ -5,7 +5,8 @@ Configuração feita uma vez só, ou quando um token vence. Quem hospeda não pr
 ## Túneis
 
 - **Cloudflare:** conta do dono, domínio grátis `minezada.dpdns.org` (DigitalPlat), túnel `minezada` com a rota
-  `mc.minezada.dpdns.org` → `tcp://localhost:25565`. Perdeu o token? Painel → Tunnels → `minezada` → gerar de novo
+  `mc.minezada.dpdns.org` → `tcp://localhost:25565` e a rota do mapa em tempo real (BlueMap) `mapa.minezada.dpdns.org` →
+  `http://localhost:8100`. Perdeu o token? Painel → Tunnels → `minezada` → gerar de novo
   e salvar em `segredos/cloudflare.txt` na pasta do Drive.
 - **playit:** perdeu o segredo? `playit claim generate`, `playit claim url <código>`, aprove no site e
   `playit claim exchange <código>`: a última linha da saída é o segredo novo. Salve em `segredos/playit.txt` na pasta do Drive.
