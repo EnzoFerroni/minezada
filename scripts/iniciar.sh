@@ -315,7 +315,7 @@ foto_do_mundo() {
   "${JAVA:-java}" "$(dirname "${BASH_SOURCE[0]}")/MundoGithub.java" "$foto" "$SYNC_DIR" > /dev/null || true
 }
 
-# Logs da sessao no Drive: latest.log, erros.txt, crash reports e hs_err da sessao (sem inicio: ultimas 12 h).
+# Logs da sessao no Drive: latest.log, erros.txt, logs da virada do dia (.log.gz), crash reports e hs_err da sessao (sem inicio: ultimas 12 h).
 guardar_logs() {
   local destino f
   destino="$SYNC_DIR/logs/$(date +%Y%m%d-%H%M)"
@@ -325,7 +325,7 @@ guardar_logs() {
     cp "$server/logs/latest.log" "$destino/" || true
     grep -E '/(WARN|ERROR|FATAL)\]' "$server/logs/latest.log" > "$destino/erros.txt" || true
   fi
-  find "$server/crash-reports" "$server" -maxdepth 1 -type f \( -path "$server/crash-reports/*" -o -name 'hs_err_pid*.log' \) "${novo[@]}" 2>/dev/null |
+  find "$server/crash-reports" "$server" "$server/logs" -maxdepth 1 -type f \( -path "$server/crash-reports/*" -o -name 'hs_err_pid*.log' -o -path "$server/logs/*.log.gz" \) "${novo[@]}" 2>/dev/null |
     while read -r f; do cp "$f" "$destino/" || true; done
   ls -1d "$SYNC_DIR"/logs/*/ 2>/dev/null | sort -r | tail -n +21 | while read -r f; do rm -rf "$f"; done
   return 0

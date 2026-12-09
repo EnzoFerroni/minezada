@@ -1046,6 +1046,11 @@ hash = "2452dafc089f5f56a8cd71d6a1f12d5b4fa7893b1d8c79947f98271871cedb74"
 metafile = true
 
 [[files]]
+file = "mods/pigeon-java.pw.toml"
+hash = "19d6b702fd35450d40f1ae79c75cfccc324300c80c18ecd0e0c84dc61a5bcd69"
+metafile = true
+
+[[files]]
 file = "mods/ping-wheel.pw.toml"
 hash = "1d529ffc3a155e666ed26f4b5196bb32e0df8b001e670982cb455e83b8c9f126"
 metafile = true
@@ -2214,7 +2219,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "18c77b328ea158cf883d6e8ba4f631a21127a2d60467c93087edc9a803daca34"
+hash = "f56a80c2325754483955b3c612271691604a047a48b128677eaa0b2242a5e0c0"
 
 [[files]]
 file = "servers.dat"

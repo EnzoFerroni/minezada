@@ -1,0 +1,12 @@
+name = "Pigeon (Java)"
+filename = "Pigeon-neoforge-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9984/215/Pigeon-neoforge-1.21.1-1.0.0.jar"
+hash-format = "sha1"
+hash = "43423ecfaf5f6895883aea1d8b78ae7d2907b772"
+
+[update.curseforge]
+project-id = 1834655
+file-id = 9984215

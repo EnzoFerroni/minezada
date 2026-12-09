@@ -130,6 +130,7 @@ critters-and-companions | Bichinhos novos para o mundo.
 lets-do-wildernature | Animais selvagens, caça, recompensas e troféus.
 archies-dinosaurs | Dinossauros pelo mundo, de herbívoros grandes a predadores.
 ribbits | Vilas de sapos nos pântanos, com sapos músicos.
+cf:1834655 | Pigeon: pombos pelo mundo.
 naturalist | Dezenas de animais realistas (urso, cervo, leão, elefante, borboletas, cobras) pelo mundo.
 mowzies-mobs | Mobs e mini-chefes únicos e bem animados, com recompensas ótimas.
 aquamirae | Aventura no oceano congelado: navios, mobs aquáticos, chefe e armaduras.
