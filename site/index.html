@@ -87,6 +87,9 @@ h2 { margin: 0 0 12px; font-size: 22px; font-weight: 600; color: var(--texto); }
 /* mapa */
 #mapa { position: relative; height: 62vh; min-height: 320px; overflow: hidden; background: #22262b; }
 #mapa iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+#mundos, #camadas { margin: 8px 0; }
+#camadas .botao img { width: 16px; height: 16px; vertical-align: -3px; margin-right: 4px; image-rendering: pixelated; }
+.botao[aria-pressed="false"] { opacity: .55; }
 #f3 {
   position: absolute; left: 8px; top: 8px; padding: 2px 6px; background: rgba(80, 80, 80, .55);
   color: #e0e0e0; text-shadow: 2px 2px 0 #333; font-size: 16px; pointer-events: none; white-space: pre;
@@ -185,8 +188,10 @@ h2 { margin: 0 0 12px; font-size: 22px; font-weight: 600; color: var(--texto); }
 
   <section class="painel">
     <h2>Mapa do mundo</h2>
-    <div id="mapa" class="slot"><iframe src="mapa/" title="Mapa do mundo (BlueMap)" loading="lazy"></iframe></div>
-    <p class="nota">Arraste para mover; roda do mouse ou dois dedos para aproximar. <a href="mapa/">Abrir em tela cheia</a>.</p>
+    <div class="controles" id="mundos"></div>
+    <div id="mapa" class="slot"><iframe id="mapa-frame" src="mapa/" title="Mapa do mundo (BlueMap)"></iframe></div>
+    <div class="controles" id="camadas"></div>
+    <p class="nota">Arraste para mover; roda do mouse ou dois dedos para aproximar. Os botões ligam e desligam o que aparece. <a href="mapa/">Abrir em tela cheia</a>.</p>
   </section>
 
   <section class="painel">
@@ -791,6 +796,47 @@ function novidades() {
   });
 }
 
+// Botoes do mapa fora do menu do BlueMap: trocam o mundo e ligam/desligam cada grupo de marcadores.
+// O BlueMap roda no iframe da mesma origem e expoe window.bluemap.
+const gruposDoMapa = [["jogadores", "Jogadores", "https://mc-heads.net/avatar/MHF_Steve/16"], ["vilas", "Vilas", "icones/vila.svg"],
+  ["waystones", "Waystones", "icones/waystone.svg"], ["bichos", "Bichos", "icones/pata.svg"], ["estruturas", "Estruturas", "icones/torre.svg"],
+  ["mortes", "Mortes", "icones/caveira.svg"], ["calor", "Onde mais jogam", ""], ["terrenos", "Terrenos", ""], ["portais", "Portais", "icones/portal.svg"]];
+function botoesDoMapa() {
+  const frame = document.getElementById("mapa-frame"), mundos = document.getElementById("mundos"), camadas = document.getElementById("camadas");
+  const app = () => frame.contentWindow && frame.contentWindow.bluemap;
+  const conjuntos = () => { const a = app(); return a && a.mapViewer && a.mapViewer.markers ? a.mapViewer.markers.data.markerSets : []; };
+  const desenha = () => {
+    const a = app();
+    if (!a || !a.maps || !a.maps.length) return;
+    const atual = a.mapViewer.map && a.mapViewer.map.data.id;
+    mundos.innerHTML = "";
+    for (const m of a.maps) {
+      const b = document.createElement("button");
+      b.className = "botao"; b.textContent = m.data.name; b.setAttribute("aria-pressed", String(m.data.id === atual));
+      b.onclick = () => a.switchMap(m.data.id).then(desenha);
+      mundos.append(b);
+    }
+    camadas.innerHTML = "";
+    const sets = conjuntos();
+    for (const [id, nome, ico] of gruposDoMapa) {
+      const c = sets.find(x => x.id === id);
+      if (!c) continue;
+      const b = document.createElement("button");
+      b.className = "botao"; b.setAttribute("aria-pressed", String(c.visible));
+      b.innerHTML = (ico ? `<img src="${ico}" alt="">` : "") + esc(nome);
+      b.onclick = () => { c.visible = !c.visible; if (c.saveState) c.saveState(); b.setAttribute("aria-pressed", String(c.visible)); };
+      camadas.append(b);
+    }
+  };
+  // Espera o BlueMap carregar os mapas e os marcadores; depois redesenha quando trocar de mundo.
+  let ultimo = "";
+  setInterval(() => {
+    const a = app();
+    const chave = a && a.mapViewer && a.mapViewer.map ? a.mapViewer.map.data.id + ":" + conjuntos().length : "";
+    if (chave && chave !== ultimo) { ultimo = chave; desenha(); }
+  }, 1000);
+}
+
 const dadosPlacar = pega("placar.json");
 const dadosBichos = pega("bichos.json");
 Promise.all([dadosPlacar, pega("estado.json")]).then(([p, e]) => {
@@ -801,7 +847,7 @@ Promise.all([dadosPlacar, pega("estado.json")]).then(([p, e]) => {
 pega(doStatus("historico.json")).then(h => { servidor(h); historico(h); setInterval(() => servidor(h), 60000); });
 pega("conquistas.json").then(diario);
 dadosBichos.then(bichos);
-novidades(); entrar();
+novidades(); entrar(); botoesDoMapa();
 </script>
 </body>
 </html>
