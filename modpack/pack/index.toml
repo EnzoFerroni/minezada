@@ -176,6 +176,11 @@ hash = "a87d279e84e6abc8b7d682ce806235c3338b1a8c459bc219178051c99b748571"
 metafile = true
 
 [[files]]
+file = "mods/bluemap.pw.toml"
+hash = "d36aea2559def1ae648e8758493d0a5babc74c60e8bbff26e344293c56159d68"
+metafile = true
+
+[[files]]
 file = "mods/bookshelf-lib.pw.toml"
 hash = "d0b56c7588c26a7c9210670b09553d2e005566d3fa2b7eead4e8d4c43a5df895"
 metafile = true
@@ -2243,7 +2248,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "f56a80c2325754483955b3c612271691604a047a48b128677eaa0b2242a5e0c0"
+hash = "3cd3a545c696f0deaf00081531dfc04d563e6056bd884dac3dbf9b61c863afd1"
 
 [[files]]
 file = "servers.dat"

@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-38 capitulos, 807 missoes. Mods: 155 ok, 0 abaixo da meta, 0 faltando, 102 sem necessidade de missao. Traducao: 0 mods abaixo de 100% em pt-BR.
+38 capitulos, 807 missoes. Mods: 155 ok, 0 abaixo da meta, 0 faltando, 103 sem necessidade de missao. Traducao: 0 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -192,6 +192,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Qualidade de vida | Emotecraft (`emotecraft`) | 0 | 1/1 | ok | 100% | Jogar junto |
 | Qualidade de vida | Trade Cycling (`trade-cycling`) | 0 | 1/1 | ok | 100% | Utilidades |
 | Qualidade de vida | Visual Workbench (`visual-workbench`) | 0 | 1/1 | ok | 100% | Utilidades |
+| Servidor e login | BlueMap (`bluemap`) | 0 | 0/1 | nao precisa (servidor, login ou skin) | - |  |
 | Servidor e login | Crash Assistant (`crash-assistant`) | 0 | 0/1 | nao precisa (servidor, login ou skin) | - |  |
 | Servidor e login | CustomSkinLoader (`customskinloader`) | 0 | 0/1 | nao precisa (servidor, login ou skin) | - |  |
 | Servidor e login | Hardcore Revival (`hardcore-revival`) | 0 | 1/1 | ok | 100% | Jogar junto |
