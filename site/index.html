@@ -152,6 +152,22 @@ h2 { margin: 0 0 12px; font-size: 22px; font-weight: 600; color: var(--texto); }
 .dim { font-size: 15px; padding: 1px 6px; border: 2px solid #000; color: #fff; text-shadow: 1px 1px 0 #000; }
 .dim.superficie { background: #4f8a2a; } .dim.nether { background: #8a1f1f; } .dim.end { background: #5a2a8a; }
 .vazio-msg { color: #555; }
+
+/* como entrar, novidades e ranking */
+.entrar code { display: block; margin: 6px 0; padding: 6px 8px; background: #1e1e1e; color: var(--verde); border: 2px solid #000; overflow-x: auto; white-space: pre; font: inherit; font-size: 16px; }
+.entrar .end { font-size: 22px; color: var(--texto); }
+.novidades { margin: 8px 0 0; padding: 8px 10px; background: #1e1e1e; border: 2px solid #000; color: var(--branco); text-shadow: 2px 2px 0 #000; max-height: 280px; overflow-y: auto; font-size: 16px; }
+.novidades h3 { margin: 8px 0 2px; font-size: 17px; color: var(--amarelo); font-weight: 600; }
+.novidades ul { margin: 2px 0 6px; padding-left: 20px; }
+.novidades p { margin: 2px 0; }
+.ranking { width: 100%; border-collapse: collapse; color: var(--branco); text-shadow: 2px 2px 0 #000; background: #1e1e1e; }
+.ranking th, .ranking td { padding: 6px 8px; border: 2px solid #000; text-align: right; }
+.ranking th:first-child, .ranking td:first-child { text-align: left; }
+.ranking th { background: #727272; cursor: pointer; font-weight: 400; user-select: none; }
+.ranking th[aria-sort] { background: #5d8a3a; }
+.ranking td.nick { display: flex; align-items: center; gap: 8px; }
+.ranking td.nick img { width: 32px; height: 32px; }
+.ranking-rolagem { overflow-x: auto; }
 </style>
 </head>
 <body>
@@ -168,6 +184,22 @@ h2 { margin: 0 0 12px; font-size: 22px; font-weight: 600; color: var(--texto); }
     <div class="motd" id="servidor-motd">Consultando…</div>
     <div class="extra" id="servidor-extra"></div>
   </div>
+
+  <section class="painel entrar">
+    <h2>Como entrar</h2>
+    <div>Endereço do servidor: <span class="end" id="entrar-end">minezada.dpdns.org</span></div>
+    <p class="nota" id="entrar-estado"></p>
+    <p class="nota">Primeira vez? Rode o comando de instalação do <a href="https://github.com/EnzoFerroni/minezada#readme">README</a> uma vez. Depois é só abrir o atalho Minezada.</p>
+    <h2 style="margin-top:14px">Novidades <span id="novidades-versao" class="nota" style="margin:0"></span></h2>
+    <div class="novidades" id="novidades">Carregando…</div>
+    <p class="nota"><a href="https://github.com/EnzoFerroni/minezada/releases">Todas as versões</a></p>
+  </section>
+
+  <section class="painel" id="ranking-painel" hidden>
+    <h2>Ranking de jogadores</h2>
+    <div class="ranking-rolagem"><table class="ranking" id="ranking"></table></div>
+    <p class="nota">Clique no título de uma coluna para ordenar.</p>
+  </section>
 
   <section class="painel">
     <h2>Mapa do mundo</h2>
@@ -997,6 +1029,50 @@ async function mapa() {
   addEventListener("resize", centra);
 }
 
+// Ranking ordenavel a partir do placar.json (horas, minerados, mortes, km_total).
+const colunasRanking = [["horas", "Tempo jogado", v => `${num(v)} h`], ["minerados", "Blocos minerados", num], ["mortes", "Mortes", num], ["km_total", "Distância", v => `${num(v)} km`]];
+function ranking(p) {
+  const js = p ? p.jogadores.filter(j => j.horas > 0) : [];
+  if (!js.length) return;
+  document.getElementById("ranking-painel").hidden = false;
+  const tb = document.getElementById("ranking");
+  let chave = "horas";
+  const desenha = () => {
+    const ord = [...js].sort((a, b) => (b[chave] || 0) - (a[chave] || 0));
+    tb.innerHTML = `<tr><th>Jogador</th>${colunasRanking.map(([c, t]) => `<th data-c="${c}"${c === chave ? ' aria-sort="descending"' : ""}>${t}</th>`).join("")}</tr>` +
+      ord.map(j => `<tr><td class="nick"><img src="${cabeca(j.nick)}" alt="" loading="lazy"><span>${esc(j.nick || j.uuid.slice(0, 8))}</span></td>${colunasRanking.map(([c, , f]) => `<td>${esc(f(j[c] || 0))}</td>`).join("")}</tr>`).join("");
+    // jogador sem original: a cabeca nao existe no servico, cai na do Steve
+    tb.querySelectorAll("img").forEach(i => { i.onerror = () => { i.onerror = null; i.src = cabeca(""); }; });
+    tb.querySelectorAll("th[data-c]").forEach(th => { th.onclick = () => { chave = th.dataset.c; desenha(); }; });
+  };
+  desenha();
+}
+
+// Estado do servidor e notas da ultima Release (API publica, buscada no navegador).
+function entrar(h) {
+  const el = document.getElementById("entrar-estado");
+  pega(doStatus("status.json")).then(s => {
+    el.textContent = s && s.online ? `Ligado agora, ${s.jogadores}/${s.max} jogando.` : "Desligado agora. Ele liga quando alguém hospeda.";
+  });
+}
+function novidades() {
+  const box = document.getElementById("novidades");
+  pega("https://api.github.com/repos/EnzoFerroni/minezada/releases/latest").then(r => {
+    if (!r || !r.body) { box.textContent = "Não foi possível carregar as novidades agora."; return; }
+    document.getElementById("novidades-versao").textContent = `${r.name || r.tag_name}`;
+    let h = "", lista = false;
+    for (const l of r.body.split(/\r?\n/)) {
+      const li = /^\s*[-*] (.*)/.exec(l);
+      if (li && !lista) { h += "<ul>"; lista = true; }
+      if (!li && lista) { h += "</ul>"; lista = false; }
+      if (li) h += `<li>${esc(li[1])}</li>`;
+      else if (/^#+ /.test(l)) h += `<h3>${esc(l.replace(/^#+ /, ""))}</h3>`;
+      else if (l.trim()) h += `<p>${esc(l)}</p>`;
+    }
+    box.innerHTML = h + (lista ? "</ul>" : "");
+  });
+}
+
 const dadosPlacar = pega("placar.json");
 const dadosBichos = pega("bichos.json");
 Promise.all([dadosPlacar, pega("estado.json")]).then(([p, e]) => {
@@ -1004,10 +1080,12 @@ Promise.all([dadosPlacar, pega("estado.json")]).then(([p, e]) => {
   ceu(e, fundos(tema), tema);
   mapaSpawn = e;
   placar(p);
+  ranking(p);
 });
 pega(doStatus("historico.json")).then(h => { servidor(h); historico(h); setInterval(() => servidor(h), 60000); });
 pega("conquistas.json").then(diario);
 dadosBichos.then(bichos);
+novidades(); entrar();
 mapa();
 </script>
 </body>

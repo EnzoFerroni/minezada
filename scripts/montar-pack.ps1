@@ -14,7 +14,7 @@ $root = Split-Path $PSScriptRoot -Parent
 $api = 'https://api.modrinth.com/v2'
 $packUrl = 'https://raw.githubusercontent.com/EnzoFerroni/minezada/main/modpack/pack/pack.toml'
 $servidor = 'minezada.dpdns.org'  # tunel da Cloudflare: o TXT do dominio manda o Modflared para mc.minezada.dpdns.org
-$tunel = 'molecule-spindle.tun.ply.gg'  # playit: endereco fixo do tunel (playit-endereco.txt no Drive)
+$tunel = 'molecule-spindle.tun.ply.gg'  # playit: endereco fixo do tunel (segredos/playit-endereco.txt no Drive)
 $h = @{ 'User-Agent' = 'minezada-modpack-builder/1.0' }
 
 # Downloads com novas tentativas: o Modrinth corta por limite (429) e o GitHub as vezes trava no CI.
@@ -73,14 +73,14 @@ $pedidos = foreach ($l in $linhas) { if ($l -match '^\s*((?:cf:)?[a-z0-9_-]+)\s*
 
 # Mods do CurseForge ("cf:<id>" no mods.txt): so entram se o autor libera download por outros programas
 # (allowModDistribution), para o packwiz baixar sozinho como os do Modrinth. Dependencias obrigatorias deles
-# precisam estar no mods.txt (o script avisa). Chave da API: CURSEFORGE_KEY ou curseforge.txt na pasta do Drive.
+# precisam estar no mods.txt (o script avisa). Chave da API: CURSEFORGE_KEY ou segredos/curseforge.txt na pasta do Drive.
 $cfPedidos = @($pedidos | Where-Object { $_ -like 'cf:*' }); $pedidos = @($pedidos | Where-Object { $_ -notlike 'cf:*' })
 function Get-Cf($path) {
     if (-not $script:cfKey) {
         $script:cfKey = $env:CURSEFORGE_KEY
         $sync = if (Test-Path (Join-Path $root 'config.env')) { (Select-String (Join-Path $root 'config.env') -Pattern '^SYNC_DIR="?(.*?)"?\s*$' | Select-Object -First 1).Matches.Groups[1].Value }
-        if (-not $script:cfKey -and $sync -and (Test-Path (Join-Path $sync 'curseforge.txt'))) { $script:cfKey = (Get-Content (Join-Path $sync 'curseforge.txt') -Raw).Trim() }
-        if (-not $script:cfKey) { throw 'Mod do CurseForge no mods.txt e sem chave da API (CURSEFORGE_KEY ou curseforge.txt no Drive)' }
+        if (-not $script:cfKey -and $sync -and (Test-Path (Join-Path $sync 'segredos/curseforge.txt'))) { $script:cfKey = (Get-Content (Join-Path $sync 'segredos/curseforge.txt') -Raw).Trim() }
+        if (-not $script:cfKey) { throw 'Mod do CurseForge no mods.txt e sem chave da API (CURSEFORGE_KEY ou segredos/curseforge.txt no Drive)' }
     }
     $r = Tentar { Invoke-WebRequest "https://api.curseforge.com/v1/$path" -Headers @{ 'x-api-key' = $script:cfKey; 'User-Agent' = $h['User-Agent'] } -UseBasicParsing }
     ([Text.Encoding]::UTF8.GetString($r.RawContentStream.ToArray()) | ConvertFrom-Json).data
@@ -131,6 +131,8 @@ while ($fila.Count) {
 }
 # Dependencia do CurseForge que o pack ja traz pelo Modrinth (id do CurseForge = id do Modrinth).
 $cfNoModrinth = @{ '419699' = 'lhGA9TYQ'; '531761' = 'MBAkmtvl'; '570073' = 'G1hIVOrD' }  # Architectury API, Balm, Resourceful Lib
+# Mods que o autor bloqueia para outros programas, mas liberou para este pack por mensagem (id do CurseForge).
+$cfPermitidos = @{ '1834655' = 'liberado pelo autor em 2026-12-09' }
 $cfIds = @($cfPedidos | ForEach-Object { $_.Substring(3) }) + @($cfNoModrinth.Keys | Where-Object { $projs[$cfNoModrinth[$_]] })
 $cfFila = New-Object System.Collections.Queue
 $cfPedidos | ForEach-Object { $cfFila.Enqueue($_) }
@@ -139,7 +141,7 @@ while ($cfFila.Count) {
     if ($projs[$chave]) { continue }
     $m = Get-Cf "mods/$cid"
     if (@($projs.Values | Where-Object { $_.p.slug -eq $m.slug -and -not $_.p.chave })) { throw "$($m.name) (cf:$cid) ja vem pelo Modrinth: coloque em `$cfNoModrinth" }
-    if (-not $m.allowModDistribution) { throw "$($m.name) (cf:$cid): o autor nao libera download por outros programas; cada jogador teria que baixar na mao" }
+    if (-not $m.allowModDistribution -and -not $cfPermitidos[$cid]) { throw "$($m.name) (cf:$cid): o autor nao libera download por outros programas; cada jogador teria que baixar na mao" }
     $cf = if ($fixas[$chave] -and -not $Atualizar) { Get-Cf "mods/$cid/files/$($fixas[$chave])" }
         else {
             # Release primeiro; beta so quando o mod nao tem release (Framework do MrCrayfish).
@@ -256,7 +258,7 @@ Escrever (Join-Path $pw 'config/bcc-common.toml') "[general]`nmodpackProjectID =
 $idx += "`n[[files]]`nfile = `"config/bcc-common.toml`"`nhash = `"$(Sha256 (Join-Path $pw 'config/bcc-common.toml'))`"`n"
 # servers.dat (NBT sem compressao): os enderecos do servidor ja na lista do Multiplayer. Vai pelo packwiz
 # sem preserve, entao todo mundo recebe a lista nova a cada abertura (servidor adicionado a mao some).
-# Principal: Cloudflare (HTTPS na 443, passa em rede de faculdade). Reserva: playit (playit-endereco.txt no Drive).
+# Principal: Cloudflare (HTTPS na 443, passa em rede de faculdade). Reserva: playit (segredos/playit-endereco.txt no Drive).
 function NbtStr($ms, $s) { $b = [Text.Encoding]::UTF8.GetBytes($s); $ms.WriteByte($b.Length -shr 8); $ms.WriteByte($b.Length -band 255); $ms.Write($b, 0, $b.Length) }
 $entradas = @(@('Minezada - principal (passa em rede bloqueada)', $servidor), @('Minezada - reserva (mais rapido, casa)', $tunel), @('Minezada - so quem hospeda', '127.0.0.1'))
 $ms = New-Object IO.MemoryStream

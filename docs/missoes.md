@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-38 capitulos, 807 missoes. Mods: 155 ok, 0 abaixo da meta, 0 faltando, 102 sem necessidade de missao. Traducao: 8 mods abaixo de 100% em pt-BR.
+38 capitulos, 807 missoes. Mods: 155 ok, 0 abaixo da meta, 0 faltando, 103 sem necessidade de missao. Traducao: 0 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -21,7 +21,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | Fast IP Ping (`fast-ip-ping`) | 0 | 0/1 | nao precisa (ajuda no JEI) | - |  |
 | Aprender e guias | FTB Filter System (`cf:943925`) | 1 | 0/3 | nao precisa (biblioteca) | 100% |  |
 | Aprender e guias | FTB Library (NeoForge) (`cf:404465`) | 2 | 0/3 | nao precisa (biblioteca) | 100% |  |
-| Aprender e guias | FTB Quests (NeoForge) (`cf:289412`) | 18 | 0/3 | nao precisa (o proprio livro) | 99% |  |
+| Aprender e guias | FTB Quests (NeoForge) (`cf:289412`) | 18 | 0/3 | nao precisa (o proprio livro) | 100% |  |
 | Aprender e guias | FTB Teams (NeoForge) (`cf:404468`) | 0 | 0/1 | nao precisa (biblioteca) | 100% |  |
 | Aprender e guias | FTB XMod Compat (`cf:889915`) | 0 | 5/1 | ok | - | Explorar, Primeiros passos |
 | Aprender e guias | Jade Addons (Neo/Forge) (`jade-addons-forge`) | 0 | 1/1 | ok | 100% | Primeiros passos |
@@ -31,7 +31,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | Just Enough Beacons Reforged (`just-enough-beacons-reforged`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Breeding (JEBr) (`justenoughbreeding`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Effect Descriptions (JEED) (`just-enough-effect-descriptions-jeed`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
-| Aprender e guias | Just Enough Items (JEI) (`jei`) | 0 | 1/1 | ok | 98% | Primeiros passos |
+| Aprender e guias | Just Enough Items (JEI) (`jei`) | 0 | 1/1 | ok | 100% | Primeiros passos |
 | Aprender e guias | Just Enough Mekanism Multiblocks (`just-enough-mekanism-multiblocks`) | 0 | 30/1 | ok | 100% | Mekanism 1: começo, Mekanism 2: minérios, Mekanism 3: avançado |
 | Aprender e guias | Just Enough Professions (JEP) (`just-enough-professions-jep`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Resources (JER) (`just-enough-resources-jer`) | 0 | 1/1 | ok | 100% | Utilidades |
@@ -46,7 +46,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aventura e chefes | Lootr (`lootr`) | 9 | 3/3 | ok | 100% | Masmorras e tesouros |
 | Aventura e chefes | When Dungeons Arise (`when-dungeons-arise`) | 0 | 16/1 | ok | 100% | Grandes estruturas |
 | Baús e armazenamento | Iron Chests (`cf:228756`) | 21 | 3/3 | ok | 100% | Mochila e baús |
-| Baús e armazenamento | Sophisticated Backpacks (`sophisticated-backpacks`) | 80 | 11/5 | ok | 94% | Mochila e baús, Primeiros passos |
+| Baús e armazenamento | Sophisticated Backpacks (`sophisticated-backpacks`) | 80 | 11/5 | ok | 100% | Mochila e baús, Primeiros passos |
 | Baús e armazenamento | Sophisticated Storage (`sophisticated-storage`) | 146 | 17/6 | ok | 100% | Mochila e baús, Primeiros passos |
 | Baús e armazenamento | Tom's Simple Storage Mod (`toms-storage`) | 22 | 10/3 | ok | 100% | Mochila e baús |
 | Biomas, terreno e cavernas | Biomes O' Plenty (`biomes-o-plenty`) | 460 | 11/6 | ok | 100% | Cozinha e fazenda, Volta ao mundo |
@@ -124,9 +124,9 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Estruturas | Dungeons and Taverns (`dungeons-and-taverns`) | 26 | 6/3 | ok | 100% | Caçador de chefes, Masmorras e tesouros, Nether e End, Pelo mundo |
 | Estruturas | Explorify (`explorify`) | 0 | 2/1 | ok | - | Pelo mundo |
 | Estruturas | Formations Nether (`formations-nether`) | 0 | 1/1 | ok | - | Nether e End |
-| Estruturas | MES - Moog's End Structures (`mes-moogs-end-structures`) | 0 | 1/1 | ok | 25% | Nether e End |
+| Estruturas | MES - Moog's End Structures (`mes-moogs-end-structures`) | 0 | 1/1 | ok | 100% | Nether e End |
 | Estruturas | MNS - Moog's Nether Structures (`mns-moogs-nether-structures`) | 0 | 1/1 | ok | 100% | Nether e End |
-| Estruturas | MVS - Moog's Voyager Structures (`moogs-voyager-structures`) | 0 | 1/1 | ok | 22% | Pelo mundo |
+| Estruturas | MVS - Moog's Voyager Structures (`moogs-voyager-structures`) | 0 | 1/1 | ok | 100% | Pelo mundo |
 | Estruturas | Repurposed Structures - Neoforge/Forge (`repurposed-structures-forge`) | 0 | 1/1 | ok | 100% | Nether e End |
 | Estruturas | Structory (`structory`) | 0 | 2/1 | ok | - | Pelo mundo |
 | Estruturas | Structory: Towers (`structory-towers`) | 0 | 1/1 | ok | - | Pelo mundo |
@@ -205,12 +205,12 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Tecnologia | Iron Furnaces (`iron-furnaces`) | 44 | 7/5 | ok | 100% | Fornalhas, Utilidades |
 | Tecnologia | Mekanism (`cf:268560`) | 368 | 30/10 | ok | 100% | Mekanism 1: começo, Mekanism 2: minérios, Mekanism 3: avançado |
 | Visual e ambiente | 3D Skin Layers (`3dskinlayers`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
-| Visual e ambiente | [EMF] Entity Model Features (`entity-model-features`) | 0 | 0/1 | nao precisa (visual ou som) | 99% |  |
+| Visual e ambiente | [EMF] Entity Model Features (`entity-model-features`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
 | Visual e ambiente | AmbientSounds (`ambientsounds`) | 0 | 0/1 | nao precisa (visual ou som) | - |  |
-| Visual e ambiente | Distant Horizons (`distanthorizons`) | 0 | 1/1 | ok | 98% | Configurar o jogo |
+| Visual e ambiente | Distant Horizons (`distanthorizons`) | 0 | 1/1 | ok | 100% | Configurar o jogo |
 | Visual e ambiente | Dynamic Lights (`dynamic-torches`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | - |  |
 | Visual e ambiente | Fresh Animations (`fresh-animations`) | 0 | 1/1 | ok | - | Configurar o jogo |
 | Visual e ambiente | Hats Renewed (`hats-renewed`) | 1 | 3/3 | ok | 100% | Explorar |
-| Visual e ambiente | Not Enough Animations (`not-enough-animations`) | 0 | 0/1 | nao precisa (visual ou som) | 98% |  |
+| Visual e ambiente | Not Enough Animations (`not-enough-animations`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
 | Visual e ambiente | Sound Physics Remastered (`sound-physics-remastered`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
 | Visual e ambiente | Traveler's Titles (`travelers-titles`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |

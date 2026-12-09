@@ -53,10 +53,10 @@ function Esperar-Entrega($sync, $pedir, $limite = 1200) {
 $driveUrl = 'https://drive.google.com/drive/folders/1Kw45U0B-b906dnDsUH8bLy9nDg7HfWzh'
 
 # Tunel playit.gg: segunda entrada (o jogador entra por ele se a Cloudflare falhar). Sem porta aberta no
-# roteador e sem expor o IP do host. O segredo do agente fica em playit.txt na pasta do Drive: todo host usa
-# o mesmo tunel e endereco (anotado em playit-endereco.txt). Devolve o processo do agente ja conectado, ou $null.
+# roteador e sem expor o IP do host. O segredo do agente fica em segredos/playit.txt na pasta do Drive: todo host usa
+# o mesmo tunel e endereco (anotado em segredos/playit-endereco.txt). Devolve o processo do agente ja conectado, ou $null.
 function Iniciar-Tunel($pasta) {
-    $seg = if ($pasta) { Join-Path $pasta 'playit.txt' }
+    $seg = if ($pasta) { Join-Path $pasta 'segredos/playit.txt' }
     if (-not ($seg -and (Test-Path $seg))) {
         Write-Host 'Sem tunel playit.gg (precisa da pasta do Drive): so quem esta nesta rede consegue entrar.'
         return $null
@@ -88,17 +88,17 @@ function Iniciar-Tunel($pasta) {
         Write-Warning "O tunel playit.gg nao conectou (detalhes em $log)."
         return $null
     }
-    $end = Join-Path $pasta 'playit-endereco.txt'
+    $end = Join-Path $pasta 'segredos/playit-endereco.txt'
     Write-Host "Endereco do servidor (tunel): $(if (Test-Path $end) { (Get-Content $end -Raw).Trim() } else { 'veja no painel do playit.gg' })"
     $p
 }
 
 # Tunel da Cloudflare: endereco principal (minezada.dpdns.org). O jogador conecta como HTTPS na 443 (o mod
 # Modflared liga o cloudflared nele), entao passa em rede de faculdade e Wi-Fi publico. O host so faz conexao
-# de saida (porta 7844). O token fica em cloudflare.txt na pasta do Drive. Devolve o processo conectado, ou $null.
+# de saida (porta 7844). O token fica em segredos/cloudflare.txt na pasta do Drive. Devolve o processo conectado, ou $null.
 function Iniciar-Cloudflare($pasta) {
-    $tok = if ($pasta) { Join-Path $pasta 'cloudflare.txt' }
-    if (-not ($tok -and (Test-Path $tok))) { Write-Host 'Sem tunel da Cloudflare (precisa de cloudflare.txt na pasta do Drive).'; return $null }
+    $tok = if ($pasta) { Join-Path $pasta 'segredos/cloudflare.txt' }
+    if (-not ($tok -and (Test-Path $tok))) { Write-Host 'Sem tunel da Cloudflare (precisa de segredos/cloudflare.txt na pasta do Drive).'; return $null }
     $dir = Join-Path $tools 'cloudflared'
     $exe = Join-Path $dir 'cloudflared.exe'
     # Versao fixa com o SHA-256 do release oficial. Atualizar: trocar a versao e o hash (campo digest da API).
@@ -379,22 +379,22 @@ if (-not $Rodar) {
 Add-Type -Name Energia -Namespace Minezada -MemberDefinition '[DllImport("kernel32.dll")] public static extern uint SetThreadExecutionState(uint f);'
 [void][Minezada.Energia]::SetThreadExecutionState(2147483649)  # 0x80000001 = ES_CONTINUOUS | ES_SYSTEM_REQUIRED (hex vira negativo no PS 5.1)
 
-# Pede a consulta do selo agora (scripts/Selo.java), sem esperar o horario do GitHub. Sem dispatch.txt no Drive, nada.
+# Pede a consulta do selo agora (scripts/Selo.java), sem esperar o horario do GitHub. Sem segredos/dispatch.txt no Drive, nada.
 function Avisar-Selo($motivo) {
-    if (-not $sync -or -not (Test-Path (Join-Path $sync 'dispatch.txt'))) { return }
+    if (-not $sync -or -not (Test-Path (Join-Path $sync 'segredos/dispatch.txt'))) { return }
     Start-Process -WindowStyle Hidden -FilePath $cfg.JAVA -ArgumentList @("`"$(Join-Path $PSScriptRoot 'Selo.java')`"", "`"$sync`"", $motivo)
 }
 
 # Copia do mundo com o servidor ligado, para a pagina (o do Drive so muda no stop). save-off para o jogo nao gravar
 # no meio da copia, save-all flush para o que esta na memoria ir para o disco; sem "Saved the game" em um minuto,
-# desiste. Anda um passo a cada volta do laco (30 s) e o tar roda escondido: o laco nao para. Sem github.txt, nada.
+# desiste. Anda um passo a cada volta do laco (30 s) e o tar roda escondido: o laco nao para. Sem segredos/github.txt, nada.
 $foto = @{ Fase = ''; Antes = 0; Volta = 0; Tar = $null }
 function Foto-Passo([switch]$Comecar) {
     $wlog = Join-Path $server 'logs\latest.log'
     $arq = Join-Path $server 'logs\mundo-agora.tar.gz'
     $salvos = @(Select-String -SimpleMatch 'Saved the game' $wlog -ErrorAction SilentlyContinue).Count
     if ($Comecar) {
-        if ($foto.Fase -or -not $sync -or -not (Test-Path (Join-Path $sync 'github.txt'))) { return }
+        if ($foto.Fase -or -not $sync -or -not (Test-Path (Join-Path $sync 'segredos/github.txt'))) { return }
         try { $proc.StandardInput.WriteLine('save-off'); $proc.StandardInput.WriteLine('save-all flush') } catch { return }
         $foto.Fase = 'salvando'; $foto.Antes = $salvos; $foto.Volta = $voltas
         return
@@ -424,13 +424,7 @@ function Foto-Passo([switch]$Comecar) {
     $foto.Fase = ''
     if ($foto.Tar.ExitCode) { Remove-Item -Force "$arq.tmp" -ErrorAction SilentlyContinue; return }
     Move-Item -Force "$arq.tmp" $arq
-    # Copia de seguranca no Drive (backups\sessao-atual.tar.gz): se o PC cair, outro host ainda tem a sessao. O
-    # mundo.tar.gz e a trava continuam so do stop.
-    try {
-        $bk = Join-Path $sync 'backups'
-        New-Item -ItemType Directory -Force $bk | Out-Null
-        Copy-Item -Force $arq (Join-Path $bk 'sessao-atual.tar.gz')
-    } catch { Write-Warning "Nao copiei a sessao para o Drive: $($_.Exception.Message)" }
+    # So para o GitHub: copias de 500 MB no Drive enchiam a lixeira dele. Se o PC cair, o proximo host baixa de la.
     Start-Process -WindowStyle Hidden -FilePath $cfg.JAVA -ArgumentList @("`"$(Join-Path $PSScriptRoot 'MundoGithub.java')`"", "`"$arq`"", "`"$sync`"")
 }
 
@@ -538,10 +532,10 @@ finally {
     Pop-Location
     [void][Minezada.Energia]::SetThreadExecutionState(2147483648)  # 0x80000000 = volta ao normal
     foreach ($t in $cf, $tunel) { if ($t) { Stop-Process -Id $t.Id -Force -ErrorAction SilentlyContinue } }
-    if ($sync -and (Test-Path (Join-Path $sync 'dispatch.txt'))) {
+    if ($sync -and (Test-Path (Join-Path $sync 'segredos/dispatch.txt'))) {
         & $cfg.JAVA (Join-Path $PSScriptRoot 'Selo.java') $sync 'desligou' | ForEach-Object { Write-Host $_ }
     }
-    # Logs da sessao no Drive (logs/AAAAMMDD-HHMM): latest.log, crashes e erros.txt so com WARN/ERROR. Guarda as 20 ultimas.
+    # Logs da sessao no Drive (logs/AAAAMMDD-HHMM): latest.log, logs da virada do dia (.log.gz), crashes e erros.txt so com WARN/ERROR. Guarda as 20 ultimas.
     if ($sync) {
         try {
             $desde = if ($inicio) { $inicio } else { (Get-Date).AddHours(-12) }
@@ -552,7 +546,7 @@ finally {
                 Copy-Item $ll $dl
                 Select-String -Path $ll -Pattern '/(WARN|ERROR|FATAL)\]' | ForEach-Object Line | Set-Content (Join-Path $dl 'erros.txt')
             }
-            @(Get-ChildItem (Join-Path $server 'crash-reports') -ErrorAction SilentlyContinue) + @(Get-ChildItem $server -Filter 'hs_err_pid*.log') |
+            @(Get-ChildItem (Join-Path $server 'crash-reports') -ErrorAction SilentlyContinue) + @(Get-ChildItem $server -Filter 'hs_err_pid*.log') + @(Get-ChildItem (Join-Path $server 'logs') -Filter '*.log.gz' -ErrorAction SilentlyContinue) |
                 Where-Object { $_ -and $_.LastWriteTime -ge $desde } | Copy-Item -Destination $dl
             Get-ChildItem (Join-Path $sync 'logs') -Directory | Sort-Object Name -Descending | Select-Object -Skip 20 | Remove-Item -Recurse -Force
             Write-Host "Logs da sessao em $dl"
@@ -570,14 +564,16 @@ finally {
         else {
             Move-Item -Force "$estado.tmp" $estado
             Set-Content (Join-Path $sync 'mundo.sha256') (Get-FileHash $estado).Hash
-            # Guarda os 5 ultimos mundos com data, caso um envio saia corrompido.
+            # Guarda os 3 ultimos mundos com data, caso um envio saia corrompido (o GitHub guarda mais 6).
+            # Apaga a sessao-atual que versoes antigas do script deixavam no Drive (a foto de 30 min agora so vai ao GitHub).
             $bk = Join-Path $sync 'backups'
             New-Item -ItemType Directory -Force $bk | Out-Null
             Copy-Item $estado (Join-Path $bk "mundo-$(Get-Date -Format yyyyMMdd-HHmm).tar.gz")
-            Get-ChildItem $bk -Filter 'mundo-*.tar.gz' | Sort-Object Name -Descending | Select-Object -Skip 5 | Remove-Item
+            Get-ChildItem $bk -Filter 'mundo-*.tar.gz' | Sort-Object Name -Descending | Select-Object -Skip 3 | Remove-Item
+            Remove-Item (Join-Path $bk 'sessao-atual.tar.gz') -ErrorAction SilentlyContinue
             Remove-Item $lock
             Write-Host 'Pronto. Outro host ja pode iniciar.'
-            # Depois da trava: um envio lento ao GitHub nao segura o proximo host. Sem github.txt, nao faz nada.
+            # Depois da trava: um envio lento ao GitHub nao segura o proximo host. Sem segredos/github.txt, nao faz nada.
             & $cfg.JAVA (Join-Path $PSScriptRoot 'MundoGithub.java') $estado $sync | ForEach-Object { Write-Host $_ }
         }
     }

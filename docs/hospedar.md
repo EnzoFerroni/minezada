@@ -19,7 +19,7 @@ sobe o servidor. Das próximas vezes, clique no atalho (ou em `iniciar.bat` / `i
 
 **Desligar: feche a janela do servidor ou digite `stop` nela.** No Windows é a janela "Minecraft server" (a do
 `iniciar` pode ser fechada depois que o servidor abre); no Mac é a do Terminal, e Ctrl+C também serve. O servidor
-salva, o mundo volta para o Drive (com backup dos 5 últimos) e a trava é liberada. Registro da rede e do envio:
+salva, o mundo volta para o Drive (com backup dos 3 últimos) e a trava é liberada. Registro da rede e do envio:
 `server/logs/iniciar.log` (no Mac, o que acontece depois de fechar a janela).
 
 ## Do que precisa
@@ -95,12 +95,12 @@ Modflared (no pack) lê o registro TXT do domínio (`cloudflared-route=mc.mineza
 `cloudflared` oficial (confere o hash) e conecta como HTTPS comum na porta 443. Por isso passa em
 rede de faculdade, empresa e Wi-Fi público, até nas que inspecionam o tráfego. No host, o `iniciar`
 baixa o `cloudflared` (versão fixa, SHA-256) para `tools/cloudflared` e liga o túnel com o token de
-`cloudflare.txt` na pasta do Drive (`--token-file`, o token não aparece na lista de processos). O host
+`segredos/cloudflare.txt` na pasta do Drive (`--token-file`, o token não aparece na lista de processos). O host
 precisa de saída na porta 7844 (UDP ou TCP), livre em casa.
 
 **2. `molecule-spindle.tun.ply.gg` (túnel playit.gg).** Ligado junto, para quem não conseguir pela
 Cloudflare (entrada **Minezada (playit)**). Usa outra porta, então não passa em rede que só libera
-80/443. O segredo do agente fica em `playit.txt` e o endereço em `playit-endereco.txt`, na pasta do
+80/443. O segredo do agente fica em `segredos/playit.txt` e o endereço em `segredos/playit-endereco.txt`, na pasta do
 Drive. Plano grátis: a rota não é garantida para quem está longe.
 
 **Mesma casa.** O host entra por **Minezada (neste computador)** (`127.0.0.1`). Outro computador da mesma
@@ -141,9 +141,9 @@ A [página](https://enzoferroni.github.io/minezada/) mostra o mapa, o placar e q
 mundo para ela sozinho a cada 30 minutos e no `stop`. Quem hospeda não precisa fazer nada; a configuração única
 está em [manutencao.md](manutencao.md).
 
-A cada 30 minutos com o servidor ligado, a cópia do mundo vai também para `backups/sessao-atual.tar.gz` no Drive
-(segurança se o host cair). Se essa cópia for mais nova que o `mundo.tar.gz` (o último host caiu antes do `stop`),
-o próximo `iniciar` usa ela sozinho.
+Se o host cair antes do `stop`, o próximo `iniciar` usa a cópia de 30 minutos do GitHub quando ela é mais nova que o
+`mundo.tar.gz`. Essa cópia não vai para o Drive: cada arquivo substituído lá vai para a lixeira, que conta na cota por
+30 dias. Com o Drive cheio, esvazie a lixeira em drive.google.com/drive/trash.
 
 ## Drive cheio ou sem sincronizar
 
