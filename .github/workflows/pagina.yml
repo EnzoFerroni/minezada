@@ -169,7 +169,8 @@ jobs:
           # Sai com codigo 1 depois de gerar as configs: o que vale e o core.conf existir.
           java -jar bluemap-cli.jar -c config > /dev/null || test -f config/core.conf
           sed -i "s/accept-download: false/accept-download: true/; s/render-thread-count: .*/render-thread-count: $(nproc)/" config/core.conf
-          # Abre em perspectiva (3D); menos detalhe de longe para carregar mais rapido.
+          sed -i "s/default-to-flat-view: false/default-to-flat-view: true/" config/webapp.conf
+          # Menos detalhe de longe para carregar mais rapido.
           sed -i "s/^#* *hires-slider-default: .*/hires-slider-default: 60/; s/^#* *lowres-slider-default: .*/lowres-slider-default: 1500/" config/webapp.conf
           # GitHub Pages nao manda os .gz com Content-Encoding: o navegador descompacta os tiles sozinho.
           if grep -q 'client-decompression:' config/webapp.conf; then
