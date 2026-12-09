@@ -131,6 +131,8 @@ while ($fila.Count) {
 }
 # Dependencia do CurseForge que o pack ja traz pelo Modrinth (id do CurseForge = id do Modrinth).
 $cfNoModrinth = @{ '419699' = 'lhGA9TYQ'; '531761' = 'MBAkmtvl'; '570073' = 'G1hIVOrD' }  # Architectury API, Balm, Resourceful Lib
+# Mods que o autor bloqueia para outros programas, mas liberou para este pack por mensagem (id do CurseForge).
+$cfPermitidos = @{ '1834655' = 'Pigeon (Java), liberado pelo autor em 2026-12-09' }
 $cfIds = @($cfPedidos | ForEach-Object { $_.Substring(3) }) + @($cfNoModrinth.Keys | Where-Object { $projs[$cfNoModrinth[$_]] })
 $cfFila = New-Object System.Collections.Queue
 $cfPedidos | ForEach-Object { $cfFila.Enqueue($_) }
@@ -139,7 +141,7 @@ while ($cfFila.Count) {
     if ($projs[$chave]) { continue }
     $m = Get-Cf "mods/$cid"
     if (@($projs.Values | Where-Object { $_.p.slug -eq $m.slug -and -not $_.p.chave })) { throw "$($m.name) (cf:$cid) ja vem pelo Modrinth: coloque em `$cfNoModrinth" }
-    if (-not $m.allowModDistribution) { throw "$($m.name) (cf:$cid): o autor nao libera download por outros programas; cada jogador teria que baixar na mao" }
+    if (-not $m.allowModDistribution -and -not $cfPermitidos[$cid]) { throw "$($m.name) (cf:$cid): o autor nao libera download por outros programas; cada jogador teria que baixar na mao" }
     $cf = if ($fixas[$chave] -and -not $Atualizar) { Get-Cf "mods/$cid/files/$($fixas[$chave])" }
         else {
             # Release primeiro; beta so quando o mod nao tem release (Framework do MrCrayfish).
