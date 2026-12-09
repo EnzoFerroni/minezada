@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-38 capitulos, 807 missoes. Mods: 155 ok, 0 abaixo da meta, 0 faltando, 103 sem necessidade de missao. Traducao: 0 mods abaixo de 100% em pt-BR.
+38 capitulos, 807 missoes. Mods: 155 ok, 0 abaixo da meta, 0 faltando, 102 sem necessidade de missao. Traducao: 0 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -177,7 +177,6 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Mobs e animais | Mowzie's Mobs (`mowzies-mobs`) | 57 | 6/5 | ok | 100% | Bichos do mundo, Caçador de chefes |
 | Mobs e animais | Naturalist (`naturalist`) | 151 | 14/10 | ok | 100% | Animais, Bichos do mundo |
 | Mobs e animais | Nyf's Spiders (`nyfs-spiders`) | 0 | 1/1 | ok | - | Bichos do mundo |
-| Mobs e animais | Pigeon (Java) (`cf:1834655`) | 1 | 0/3 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Mobs e animais | Ribbits (`ribbits`) | 20 | 13/3 | ok | 100% | Animais, Bichos do mundo, Pelo mundo |
 | Mobs e animais | Vanilla Backport (`vanillabackport`) | 310 | 11/10 | ok | 100% | Explorar |
 | Mobs e animais | Variants&Ventures (`variants-and-ventures`) | 4 | 3/3 | ok | 100% | Bichos do mundo |
