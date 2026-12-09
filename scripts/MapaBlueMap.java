@@ -346,7 +346,7 @@ static final Pattern ESTRUTURA = Pattern.compile("\\{\"id\":\"([^\"]+)\",\"x\":(
         int x0 = cx * 16, z0 = cz * 16, x1 = x0 + 16, z1 = z0 + 16;
         String forma = "[ { x: " + x0 + ", z: " + z0 + " }, { x: " + x0 + ", z: " + z1 + " }, { x: " + x1
             + ", z: " + z1 + " }, { x: " + x1 + ", z: " + z0 + " } ]";
-        return "{ type: \"shape\", shape: " + forma + ", shape-y: 64, label: \"Terreno de " + escapa(dono)
+        return "{ type: \"shape\", shape: " + forma + ", shape-y: 64, depth-test: false, label: \"Terreno de " + escapa(dono)
             + "\", detail: \"" + escapa("Dono: " + dono + " | 1 chunk (256 blocos)") + "\", line-color: { r: 255, g: 200, b: 0, a: 1.0 }, fill-color: { r: 255, g: 200, b: 0, a: 0.25 }, listed: true }";
     }
 
@@ -358,7 +358,7 @@ static final Pattern ESTRUTURA = Pattern.compile("\\{\"id\":\"([^\"]+)\",\"x\":(
         String forma = "[ { x: " + x0 + ", z: " + z0 + " }, { x: " + x0 + ", z: " + z1 + " }, { x: " + x1
             + ", z: " + z1 + " }, { x: " + x1 + ", z: " + z0 + " } ]";
         String t = minutos >= 60 ? (minutos / 60) + " h " + (minutos % 60) + " min" : minutos + " min";
-        return "{ type: \"shape\", shape: " + forma + ", shape-y: 64, label: \"" + t + " de gente por perto\", line-width: 0"
+        return "{ type: \"shape\", shape: " + forma + ", shape-y: 64, depth-test: false, label: \"" + t + " de gente por perto\", line-width: 0"
             + ", line-color: { r: 255, g: 60, b: 0, a: 0 }, fill-color: { r: 255, g: 60, b: 0, a: " + String.format(java.util.Locale.ROOT, "%.2f", alfa)
             + " }, listed: false }";
     }
