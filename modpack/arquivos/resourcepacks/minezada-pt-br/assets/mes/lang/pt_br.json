@@ -1,0 +1,23 @@
+{
+  "filled_map.mes.enderkeep_courtyard_map": "Mapa do Pátio da Enderkeep",
+  "filled_map.mes.phantom_citadel_map": "Mapa da Cidadela Fantasma",
+  "filled_map.mes.mystical_archway_map": "Mapa do Arco Místico",
+  "filled_map.mes.mega_ship_map": "Mapa da Mega Nave",
+  "filled_map.mes.enderskog_map": "Mapa da Enderskog",
+  "filled_map.mes.starlight_voyager_map": "Mapa do Viajante da Luz Estelar",
+  "filled_map.mes.mythic_garden_map": "Mapa do Jardim Mítico",
+  "advancements.mes.root.title": "Estruturas do End do Moog",
+  "advancements.mes.root.description": "Descubra uma das Estruturas do End do Moog",
+  "advancements.mes.mega_ship.title": "Em ótima forma",
+  "advancements.mes.mega_ship.description": "Embarque em uma Mega Nave",
+  "advancements.mes.crashed_ship.title": "Pouso forçado",
+  "advancements.mes.crashed_ship.description": "Encontre uma Mega Nave que caiu feio",
+  "advancements.mes.ship_treasure.title": "Tesouro a bordo",
+  "advancements.mes.ship_treasure.description": "Saqueie o baú do tesouro de uma Mega Nave",
+  "advancements.mes.phantom_citadel.title": "Ameaça fantasma",
+  "advancements.mes.phantom_citadel.description": "Descubra a Cidadela Fantasma",
+  "advancements.mes.enderskog.title": "Na árvore certa",
+  "advancements.mes.enderskog.description": "Encontre a Enderskog, o bosque mais raro do End",
+  "advancements.mes.all_landmarks.title": "De ponta a ponta",
+  "advancements.mes.all_landmarks.description": "Encontre o Pátio da Enderkeep, a Cidadela Fantasma, o Arco Místico, uma Mega Nave, a Enderskog, o Viajante da Luz Estelar e o Jardim Mítico"
+}
