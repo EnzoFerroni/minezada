@@ -310,8 +310,7 @@ foto_do_mundo() {
   fi
   echo "save-on" >&4 2>/dev/null || true
   [ $ok -eq 0 ] && mv -f "$foto.tmp" "$foto" || { rm -f "$foto.tmp"; return 0; }
-  # Copia de seguranca no Drive (backups/sessao-atual.tar.gz): se a maquina cair, outro host ainda tem a sessao.
-  mkdir -p "$SYNC_DIR/backups" && cp -f "$foto" "$SYNC_DIR/backups/sessao-atual.tar.gz" || echo "Nao copiei a sessao para o Drive." >&2
+  # So para o GitHub: copias de 500 MB no Drive enchiam a lixeira dele. Se a maquina cair, o proximo host baixa de la.
   "${JAVA:-java}" "$(dirname "${BASH_SOURCE[0]}")/MundoGithub.java" "$foto" "$SYNC_DIR" > /dev/null || true
 }
 
@@ -406,7 +405,7 @@ enviar_mundo() {
     mv -f "$estado.tmp" "$estado"
     sha256 "$estado" > "$SYNC_DIR/mundo.sha256"
     # Guarda os 3 ultimos mundos com data, caso um envio saia corrompido (o GitHub guarda mais 6).
-    # A sessao-atual so serve para host que caiu sem stop: depois de um stop que deu certo, sai.
+    # Apaga a sessao-atual que versoes antigas do script deixavam no Drive (a foto de 30 min agora so vai ao GitHub).
     mkdir -p "$SYNC_DIR/backups"
     cp "$estado" "$SYNC_DIR/backups/mundo-$(date +%Y%m%d-%H%M).tar.gz"
     ls -1 "$SYNC_DIR"/backups/mundo-*.tar.gz | sort -r | tail -n +4 | while read -r f; do rm -f "$f"; done
