@@ -160,6 +160,10 @@ jobs:
           java -jar bluemap-cli.jar -c config > /dev/null || test -f config/core.conf
           sed -i "s/accept-download: false/accept-download: true/; s/render-thread-count: .*/render-thread-count: $(nproc)/" config/core.conf
           sed -i "s/default-to-flat-view: false/default-to-flat-view: true/" config/webapp.conf
+          # GitHub Pages nao manda os .gz com Content-Encoding: o navegador descompacta os tiles sozinho.
+          if grep -q 'client-decompression:' config/webapp.conf; then
+            sed -i "s/client-decompression: .*/client-decompression: true/" config/webapp.conf
+          else echo "client-decompression: true" >> config/webapp.conf; fi
           cd ..
           if [ "$POSICOES" = sim ]; then pos=--posicoes; else pos=; fi
           java scripts/MapaBlueMap.java "$RUNNER_TEMP/mundo" bluemap/config "$RUNNER_TEMP/marcas/mapa-pontos.json" \
