@@ -2877,7 +2877,7 @@ if (Test-Path $jarsDir) {
     foreach ($l in [IO.File]::ReadAllLines((Join-Path $root 'modpack/mods.txt'))) {
         if ($l -match '^## (.+)') { $cat = $matches[1]; continue }
         if ($cat -match '^(Pacotes de recursos|Shaders|Desempenho)') { $resumo.nao++; continue }
-        if ($l -match '^\s*(#|$)') { continue }
+        if ($l -match '^\s*(#|$)' -or $l -match '\|\s*\[surpresa\]') { continue }
         $slug, $desc = $l -split '\s*\|\s*', 2; $slug = $slug.Trim()
         $sha = if ($slug -like 'cf:*') { $porCf[$slug] } else { $porSlug[$slug] }
         # Namespace usado por outro mod do pack (ex.: create) so conta para o dono do jar.
