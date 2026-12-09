@@ -1,0 +1,4 @@
+{
+  "text.nea.enable.holdupLockToFP": "Prender o gesto de erguer à primeira pessoa",
+  "text.nea.enable.holdupLockToFP.tooltip": "Prende o efeito de erguer à visão em primeira pessoa, excluindo qualquer visão em terceira pessoa."
+}

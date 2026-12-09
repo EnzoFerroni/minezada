@@ -487,5 +487,13 @@
   "distanthorizons.config.enum.EDhApiGrassSideRendering.AS_DIRT": "Como terra",
   "distanthorizons.config.enum.EDhApiRenderingEngine.AUTO": "Automático",
   "distanthorizons.config.enum.EDhApiRenderingEngine.OPEN_GL": "OpenGL",
-  "distanthorizons.config.enum.EDhApiRenderingEngine.BLAZE_3D": "Blaze3D"
+  "distanthorizons.config.enum.EDhApiRenderingEngine.BLAZE_3D": "Blaze3D",
+  "distanthorizons.config.client.advanced.graphics.model": "Modelos de LOD",
+  "distanthorizons.config.client.advanced.graphics.model.enableBlockModels": "Ativar modelos de LOD",
+  "distanthorizons.config.client.advanced.graphics.model.enableBlockModels.@tooltip": "Se ativado, os LODs próximos mostram os blocos com o formato real \nem vez de cubos inteiros. \nSe desativado, todos os LODs são cubos inteiros. \n\nSó vale para os LODs de maior detalhe.",
+  "distanthorizons.config.client.advanced.graphics.model.enableNonCollidingBlockModels": "Mostrar modelos sem colisão",
+  "distanthorizons.config.client.advanced.graphics.model.enableNonCollidingBlockModels.@tooltip": "Se ativado, blocos sem colisão (plantas, flores) \ntambém aparecem com o modelo do bloco. \n\nFica desligado quando os modelos de bloco dos LODs estão desligados.",
+  "distanthorizons.config.client.advanced.graphics.model.blocksDontRenderModelCsv": "Blocos sem modelo",
+  "distanthorizons.config.client.advanced.graphics.model.blocksDontRenderModelCsv.@tooltip": "Uma lista, separada por vírgulas, de localizações de blocos \nque o DH não mostra com o modelo. \nLocalizações parciais ou incompletas também valem. \n\nExemplo: \"minecraft:oak_fence,stairs\" \n\nMudanças exigem reiniciar.",
+  "distanthorizons.config.enum.EDhApiGrassSideRendering.GRASS_TOP_BLOCK": "Bloco de grama no topo"
 }
