@@ -185,6 +185,7 @@ public class MapaBlueMap {
         String mascara = m.nether()
             ? "render-mask: [ { }, { subtract: true, min-y: 90, max-y: 127 } ]"
             : "render-mask: [ { } ]";
+        // Barra invertida do Windows vira escape no HOCON.
         return """
             world: "%s"
             dimension: "%s"
@@ -210,7 +211,7 @@ public class MapaBlueMap {
             storage: "file"
             ignore-missing-light-data: false
             marker-sets: %s
-            """.formatted(mundo.resolve("world").toString(), m.dimensao(), m.nome(), m.ordem(), cor, vazio,
+            """.formatted(mundo.resolve("world").toString().replace('\\', '/'), m.dimensao(), m.nome(), m.ordem(), cor, vazio,
                 luz, cavernas, mascara, marcas);
     }
 
