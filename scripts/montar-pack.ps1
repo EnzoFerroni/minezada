@@ -133,6 +133,7 @@ while ($fila.Count) {
 $cfNoModrinth = @{ '419699' = 'lhGA9TYQ'; '531761' = 'MBAkmtvl'; '570073' = 'G1hIVOrD' }  # Architectury API, Balm, Resourceful Lib
 # Mods que o autor bloqueia para outros programas, mas liberou para este pack por mensagem (id do CurseForge).
 $cfPermitidos = @{ '1834655' = 'liberado pelo autor em 2026-12-09' }
+$cfPedidos += @($cfPermitidos.Keys | ForEach-Object { "cf:$_" } | Where-Object { $_ -notin $cfPedidos })
 $cfIds = @($cfPedidos | ForEach-Object { $_.Substring(3) }) + @($cfNoModrinth.Keys | Where-Object { $projs[$cfNoModrinth[$_]] })
 $cfFila = New-Object System.Collections.Queue
 $cfPedidos | ForEach-Object { $cfFila.Enqueue($_) }

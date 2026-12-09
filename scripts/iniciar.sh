@@ -302,6 +302,8 @@ foto_do_mundo() {
   { echo "save-off"; echo "save-all flush"; } >&4 2>/dev/null || return 0
   for _ in $(seq 1 60); do
     [ "$(grep -c 'Saved the game' "$log" 2>/dev/null)" -gt "${antes:-0}" ] && { ok=0; break; }
+    # stop no meio da foto: o servidor fechou e nao vai salvar de novo; o envio do mundo nao espera 60 s.
+    kill -0 "${java_pid:-x}" 2>/dev/null || return 0
     sleep 1
   done
   if [ $ok -eq 0 ]; then
