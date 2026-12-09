@@ -21,7 +21,7 @@ import java.util.Map;
 // O iniciar.sh e o iniciar.ps1 rodam depois de enviar o mundo para o Drive, com o Java do servidor:
 //   java scripts/MundoGithub.java MUNDO.TAR.GZ PASTA_DO_DRIVE
 // segredos/github.txt na pasta do Drive: na primeira linha o token (fine-grained, Contents: read and write so no
-// repositorio do mundo); numa segunda linha opcional, outro repositorio no lugar de PedroTessaro/minezada-mundo.
+// repositorio do mundo); numa segunda linha opcional, outro repositorio no lugar de EnzoFerroni/minezada-mundo.
 // Sem segredos/github.txt nao faz nada. Cada envio vira um arquivo mundo-AAAAMMDD-HHMMSS.tar.gz (data do arquivo, UTC)
 // no release "mundo"; os seis mais novos ficam e o resto e apagado. Tambem e a reserva do Drive: se o envio de um
 // host para o Drive nao sobe (Drive cheio), o proximo host baixa a copia mais nova daqui:
@@ -29,7 +29,7 @@ import java.util.Map;
 // DESTINO so aparece se houver copia mais de 2 minutos mais nova que DEPOIS_DE (segundos desde 1970).
 // Qualquer falha aqui so avisa.
 public class MundoGithub {
-    static final String REPO = "PedroTessaro/minezada-mundo";
+    static final String REPO = "EnzoFerroni/minezada-mundo";
     static final String TAG = "mundo";
     static final int FICAM = 6;
     static final DateTimeFormatter DATA = DateTimeFormatter.ofPattern("yyyyMMdd-HHmmss").withZone(ZoneOffset.UTC);
