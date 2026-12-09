@@ -162,7 +162,7 @@ jobs:
           sed -i "s/default-to-flat-view: false/default-to-flat-view: true/" config/webapp.conf
           # GitHub Pages nao manda os .gz com Content-Encoding: o navegador descompacta os tiles sozinho.
           if grep -q 'client-decompression:' config/webapp.conf; then
-            sed -i "s/client-decompression: .*/client-decompression: true/" config/webapp.conf
+            sed -i "s/^#* *client-decompression: .*/client-decompression: true/" config/webapp.conf
           else echo "client-decompression: true" >> config/webapp.conf; fi
           cd ..
           if [ "$POSICOES" = sim ]; then pos=--posicoes; else pos=; fi
@@ -172,6 +172,9 @@ jobs:
           java -Xmx6G -jar bluemap-cli.jar -c config -v 1.21.1 -n servidor/mods -g -r -s
           cd ..
           mkdir -p _site/mapa && cp -R bluemap/web/. _site/mapa/ && rm -f _site/mapa/sql.php
+          # Garante no arquivo que o navegador le (a linha do webapp.conf pode vir comentada).
+          sed -i 's/"clientDecompression":false/"clientDecompression":true/' _site/mapa/settings.json
+          grep -q '"clientDecompression":true' _site/mapa/settings.json
           # O GitHub Pages aceita ~1 GB por site: mapa maior que isso sai, com aviso, e a pagina segue sem ele.
           tamanho="$(du -sk _site/mapa | cut -f1)"
           echo "Mapa: ${tamanho} KB"
