@@ -22,7 +22,11 @@ import java.util.zip.GZIPInputStream;
 public class MapaBlueMap {
     // Nick (so letras, numeros e _) e onde saiu, de cada jogador do placar.json.
     static final Pattern JOGADOR = Pattern.compile("\\{\"nick\":\"([A-Za-z0-9_]{1,16})\"[^{]*?(?:\\{[^}]*\\}[^{]*?)*?\"saiu\":\\{\"dimensao\":\"([a-z0-9_.:/-]+)\"[^}]*?\"x\":(-?\\d+),\"y\":(-?\\d+),\"z\":(-?\\d+)");
-    static final Pattern VILA = Pattern.compile("\\{\"x\":(-?\\d+),\"z\":(-?\\d+)\\}");
+static final Pattern ESTRUTURA = Pattern.compile("\\{\"id\":\"([^\"]+)\",\"x\":(-?\\d+),\"z\":(-?\\d+)\\}");
+    static final Pattern BICHO = Pattern.compile("\\{\"tipo\":\"([^\"]+)\",\"nome\":\"((?:[^\"\\\\]|\\\\.)*)\",\"dono\":\"([^\"]*)\",\"dimensao\":\"([^\"]+)\",\"x\":(-?\\d+),\"y\":(-?\\d+),\"z\":(-?\\d+)");
+    static final Pattern MORTE = Pattern.compile("\\{\"nick\":\"([^\"]*)\",\"dimensao\":\"([^\"]+)\",\"x\":(-?[\\d.]+),\"y\":(-?[\\d.]+),\"z\":(-?[\\d.]+),\"quando_ms\":(\\d+)");
+    static final Pattern CHUNK = Pattern.compile("\\[(-?\\d+),\\s*(-?\\d+),\\s*(\\d+)\\]");
+        static final Pattern VILA = Pattern.compile("\\{\"x\":(-?\\d+),\"z\":(-?\\d+)\\}");
     static final Pattern PORTAL = Pattern.compile("\\{\"x\":(-?\\d+),\"y\":(-?\\d+),\"z\":(-?\\d+)\\}");
     static final Pattern NOME_JSON = Pattern.compile("\"text\"\\s*:\\s*\"([^\"]*)\"");
     static final Pattern UUID_ARQ = Pattern.compile("([0-9a-f-]{36})\\.nbt");
@@ -91,6 +95,22 @@ public class MapaBlueMap {
         }
         if (marcas.containsKey(idOverworld)) marcas.get(idOverworld).put("vilas", vilas);
 
+        // Estruturas que ja apareceram (sword estruturas), com nome e icone pela tabela TIPOS.
+        Path pasta = pontos.getParent();
+        for (Mapa m : ativos) {
+            Path arq = pasta.resolve(m.id() + "-estruturas.json");
+            if (!Files.exists(arq)) continue;
+            Matcher me = ESTRUTURA.matcher(Files.readString(arq, StandardCharsets.UTF_8));
+            int n = 0;
+            while (me.find()) {
+                String[] t = tipo(me.group(1));
+                if (t == null) continue;
+                n++;
+                marcas.get(m.id()).computeIfAbsent("estruturas", k -> new LinkedHashMap<>()).put("estrutura-" + n,
+                    marcador("poi", me.group(2), "64", me.group(3), t[0], t[0] + " (" + me.group(1) + ")", true, t[1]));
+            }
+        }
+
         // Nicks da whitelist (UUID -> nome), como o placar faz.
         Map<String, String> nicks = nicks(mundo.resolve("whitelist.json"));
 
@@ -142,6 +162,60 @@ public class MapaBlueMap {
                         + " }, label: \"" + escapa(nick) + "\", detail: \"" + escapa(nick + ": saiu do jogo aqui") + "\", listed: true"
                         + ", icon: \"https://mc-heads.net/avatar/" + nick + "/32\", anchor: { x: 16, y: 16 } }";
                     marcas.get(m.id()).computeIfAbsent("jogadores", k -> new LinkedHashMap<>()).put("jogador-" + nick, mk);
+                }
+            }
+
+            // Bichos domesticados (bichos.json da pagina), com o dono.
+            Path bichos = Path.of("_site/bichos.json");
+            if (Files.exists(bichos)) {
+                Matcher mb = BICHO.matcher(Files.readString(bichos, StandardCharsets.UTF_8));
+                int n = 0;
+                while (mb.find()) {
+                    String dim = mb.group(4);
+                    Mapa m = ativos.stream().filter(x -> x.dimensao().equals(dim)).findFirst().orElse(null);
+                    if (m == null) continue;
+                    n++;
+                    String especie = especie(mb.group(1)), nome = nomeDoBicho(mb.group(2));
+                    String rotulo = (nome.isEmpty() ? especie : nome + " (" + especie + ")") + " de " + mb.group(3);
+                    marcas.get(m.id()).computeIfAbsent("bichos", k -> new LinkedHashMap<>()).put("bicho-" + n,
+                        marcador("poi", mb.group(5), mb.group(6), mb.group(7), rotulo, rotulo, true, "pata"));
+                }
+            }
+
+            // Onde cada um morreu (sword mortes, do mod Corpse).
+            Path mortes = pasta.resolve("mortes.json");
+            if (Files.exists(mortes)) {
+                Matcher mm = MORTE.matcher(Files.readString(mortes, StandardCharsets.UTF_8));
+                int n = 0;
+                while (mm.find()) {
+                    String dim = mm.group(2);
+                    Mapa m = ativos.stream().filter(x -> x.dimensao().equals(dim)).findFirst().orElse(null);
+                    if (m == null) continue;
+                    n++;
+                    String quando = java.time.Instant.ofEpochMilli(Long.parseLong(mm.group(6)))
+                        .atZone(java.time.ZoneId.of("America/Sao_Paulo")).format(java.time.format.DateTimeFormatter.ofPattern("dd/MM HH:mm"));
+                    marcas.get(m.id()).computeIfAbsent("mortes", k -> new LinkedHashMap<>()).put("morte-" + n,
+                        marcador("poi", mm.group(3), mm.group(4), mm.group(5), "Morte de " + mm.group(1),
+                            mm.group(1) + " morreu aqui em " + quando, true, "caveira"));
+                }
+            }
+
+            // Calor: os chunks onde o pessoal mais fica (sword calor), os 400 mais visitados, mais forte = mais tempo.
+            for (Mapa m : ativos) {
+                Path arq = pasta.resolve(m.id() + "-calor.json");
+                if (!Files.exists(arq)) continue;
+                List<long[]> cs = new ArrayList<>();
+                Matcher mc = CHUNK.matcher(Files.readString(arq, StandardCharsets.UTF_8));
+                while (mc.find()) cs.add(new long[] { Long.parseLong(mc.group(1)), Long.parseLong(mc.group(2)), Long.parseLong(mc.group(3)) });
+                cs.sort((x, y) -> Long.compare(y[2], x[2]));
+                if (cs.size() > 400) cs = cs.subList(0, 400);
+                double max = cs.isEmpty() ? 1 : Math.max(1, cs.get(0)[2]);
+                int n = 0;
+                for (long[] c : cs) {
+                    n++;
+                    double f = Math.sqrt(c[2] / max);
+                    marcas.get(m.id()).computeIfAbsent("calor", k -> new LinkedHashMap<>()).put("calor-" + n,
+                        calor((int) c[0], (int) c[1], c[2], 0.15 + 0.55 * f));
                 }
             }
 
@@ -220,10 +294,10 @@ public class MapaBlueMap {
             %s
             render-edges: true
             edge-light-strength: 8
-            # So a visao plana: a 3D (perspectiva e voo livre) faz o mapa passar de 1 GB, o limite do GitHub Pages.
-            enable-perspective-view: false
+            # Os tiles sao os mesmos nas tres visoes: perspectiva e voo livre so mudam a camera.
+            enable-perspective-view: true
             enable-flat-view: true
-            enable-free-flight-view: false
+            enable-free-flight-view: true
             enable-hires: true
             storage: "file"
             ignore-missing-light-data: false
@@ -242,10 +316,15 @@ public class MapaBlueMap {
                 case "waystones" -> "Waystones";
                 case "portais" -> "Portais do Nether";
                 case "jogadores" -> "Jogadores";
+                case "estruturas" -> "Estruturas";
+                case "bichos" -> "Bichos";
+                case "mortes" -> "Mortes";
+                case "calor" -> "Calor";
                 default -> "Terrenos do OPAC";
             };
             sb.append("  \"").append(c.getKey()).append("\": {\n    label: \"").append(rotulo)
-              .append("\"\n    toggleable: true\n    default-hidden: false\n    markers: {\n");
+              .append("\"\n    toggleable: true\n    default-hidden: ").append(ESCONDIDOS.contains(c.getKey()))
+              .append("\n    markers: {\n");
             for (var mk : c.getValue().entrySet()) {
                 sb.append("      \"").append(mk.getKey()).append("\": ").append(mk.getValue()).append('\n');
             }
@@ -268,6 +347,68 @@ public class MapaBlueMap {
             + ", z: " + z1 + " }, { x: " + x1 + ", z: " + z0 + " } ]";
         return "{ type: \"shape\", shape: " + forma + ", shape-y: 64, label: \"Terreno de " + escapa(dono)
             + "\", detail: \"" + escapa("Dono: " + dono + " | 1 chunk (256 blocos)") + "\", line-color: { r: 255, g: 200, b: 0, a: 1.0 }, fill-color: { r: 255, g: 200, b: 0, a: 0.25 }, listed: true }";
+    }
+
+    // Grupos que comecam desligados (a pagina tem botoes para ligar).
+    static final java.util.Set<String> ESCONDIDOS = java.util.Set.of("estruturas", "bichos", "mortes", "calor", "terrenos", "portais");
+
+    static String calor(int cx, int cz, long minutos, double alfa) {
+        int x0 = cx * 16, z0 = cz * 16, x1 = x0 + 16, z1 = z0 + 16;
+        String forma = "[ { x: " + x0 + ", z: " + z0 + " }, { x: " + x0 + ", z: " + z1 + " }, { x: " + x1
+            + ", z: " + z1 + " }, { x: " + x1 + ", z: " + z0 + " } ]";
+        String t = minutos >= 60 ? (minutos / 60) + " h " + (minutos % 60) + " min" : minutos + " min";
+        return "{ type: \"shape\", shape: " + forma + ", shape-y: 64, label: \"" + t + " de gente por perto\", line-width: 0"
+            + ", line-color: { r: 255, g: 60, b: 0, a: 0 }, fill-color: { r: 255, g: 60, b: 0, a: " + String.format(java.util.Locale.ROOT, "%.2f", alfa)
+            + " }, listed: false }";
+    }
+
+    // A primeira regra que casa com o id decide nome e icone; nome vazio fica de fora (enfeite, ou entregaria onde fica).
+    static final String[][] TIPOS = {
+        { "village|buried_treasure|fossil|aquamirae:surface|road_sign|oil_well|terralith:underground|black_spiral|mineshaft", "", "" },
+        { ":.*dungeon|trial_chambers|wrought_chamber|ancient_city|stronghold", "", "" },
+        { "mowziesmobs:frostmaw", "Covil do Frostmaw", "torre" },
+        { "fortress", "Fortaleza do Nether", "torre" },
+        { "bastion", "Bastiao", "torre" },
+        { "end_city", "Cidade do End", "torre" },
+        { "mansion", "Mansao", "torre" },
+        { "watchtower", "Torre de vigia", "torre" },
+        { "pirate_outpost|pirate_shelter", "Esconderijo pirata", "bandeira" },
+        { "pillager_outpost", "Posto de saqueadores", "bandeira" },
+        { "undead_pirate_ship|blimp|shipwreck|wreckage", "Navio", "navio" },
+        { "desert_pyramid|desert_temple", "Templo do deserto", "templo" },
+        { "jungle_pyramid|jungle_temple", "Templo da selva", "templo" },
+        { "bathhouse", "Casa de banhos", "templo" },
+        { "monument", "Monumento do oceano", "templo" },
+        { "ruined_portal", "Portal em ruinas", "ruina" },
+        { "ocean_ruin", "Ruina submersa", "ruina" },
+        { "igloo", "Iglu", "ruina" },
+        { "swamp_hut|witch", "Cabana de bruxa", "ruina" },
+        { "quartz_kitchen", "Cozinha de quartzo", "ruina" },
+        { "ruined_lab", "Laboratorio em ruinas", "ruina" },
+    };
+
+    static String[] tipo(String id) {
+        for (String[] t : TIPOS) {
+            if (Pattern.compile(t[0]).matcher(id).find()) return t[1].isEmpty() ? null : new String[] { t[1], t[2] };
+        }
+        return null;
+    }
+
+    static final Map<String, String> ESPECIES = Map.ofEntries(
+        Map.entry("minecraft:wolf", "lobo"), Map.entry("minecraft:cat", "gato"), Map.entry("minecraft:parrot", "papagaio"),
+        Map.entry("minecraft:horse", "cavalo"), Map.entry("minecraft:donkey", "burro"), Map.entry("minecraft:mule", "mula"),
+        Map.entry("minecraft:llama", "lhama"), Map.entry("minecraft:trader_llama", "lhama"), Map.entry("minecraft:camel", "camelo"),
+        Map.entry("minecraft:skeleton_horse", "cavalo esqueleto"), Map.entry("minecraft:zombie_horse", "cavalo zumbi"),
+        Map.entry("adorablehamsterpets:hamster", "hamster"));
+
+    static String especie(String t) {
+        return ESPECIES.getOrDefault(t, t.substring(t.indexOf(':') + 1).replace('_', ' '));
+    }
+
+    // O CustomName vem em JSON escapado dentro do JSON: \"Rex\" ou {\"text\":\"Rex\"}.
+    static String nomeDoBicho(String n) {
+        Matcher m = Pattern.compile("(?:\\\\\"text\\\\\":)?\\\\\"([^\\\\\"]*)\\\\\"").matcher(n);
+        return m.find() ? m.group(1) : "";
     }
 
     static String escapa(String s) {
