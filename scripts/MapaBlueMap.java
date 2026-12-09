@@ -338,7 +338,7 @@ static final Pattern ESTRUTURA = Pattern.compile("\\{\"id\":\"([^\"]+)\",\"x\":(
     static String marcador(String tipo, String x, String y, String z, String rotulo, String detalhe, boolean lista, String icone) {
         return "{ type: \"" + tipo + "\", position: { x: " + x + ", y: " + y + ", z: " + z + " }, label: \""
             + escapa(rotulo) + "\", detail: \"" + escapa(detalhe) + "\", listed: " + lista
-            + ", icon: \"../icones/mapa/" + icone + ".png\", anchor: { x: 16, y: 16 } }";
+            + ", icon: \"../icones/mapa/" + icone + ".png\", anchor: { x: 18, y: 18 } }";
     }
 
     // Um chunk de 16 x 16 blocos, desenhado no chao (y 64) com o nome do dono.

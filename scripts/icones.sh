@@ -41,7 +41,8 @@ torre|item/crossbow_standby
 vila|item/bell
 waystone|block/lodestone_top
 L
-# Marcadores do mapa em 32 px, sem borrar.
+# Marcadores do mapa: icone de 24 px em um circulo escuro com borda clara, para nao sumir no terreno.
 for n in bandeira caveira navio pata portal ruina templo torre vila waystone; do
-  convert "$saida/$n.png" -filter point -resize 32x32 "$saida/mapa/$n.png"
+  convert -size 36x36 xc:none -fill '#000000cc' -stroke '#ffffff' -strokewidth 2 -draw 'circle 18,18 18,2' \
+    \( "$saida/$n.png" -filter point -resize 24x24 \) -gravity center -composite "$saida/mapa/$n.png"
 done
