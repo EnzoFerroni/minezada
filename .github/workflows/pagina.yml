@@ -1,4 +1,4 @@
-# Pagina (GitHub Pages): o site de site/ com o mapa do mundo, o placar e o ceu do ultimo salvamento.
+# Pagina (GitHub Pages): o site de site/ com o mapa do mundo (BlueMap), o placar e o ceu do ultimo salvamento.
 # O mundo vem do repositorio privado do mundo (MUNDO_REPO, por padrao EnzoFerroni/minezada-mundo), onde o
 # iniciar sobe o mundo.tar.gz a cada stop (scripts/MundoGithub.java). O segredo MUNDO_TOKEN le esse
 # repositorio. A cada meia hora olha se chegou mundo novo; so desenha e publica de novo quando chegou, ou quando site/ ou sword/ mudam.
@@ -11,7 +11,7 @@ on:
     - cron: '7,37 * * * *'
   push:
     branches: [main]
-    paths: ['site/**', 'sword/**', '.github/workflows/pagina.yml']
+    paths: ['site/**', 'sword/**', 'scripts/MapaBlueMap.java', '.github/workflows/pagina.yml']
   workflow_dispatch:
 
 permissions:
@@ -30,7 +30,7 @@ jobs:
   montar:
     runs-on: ubuntu-latest
     environment: producao # segredos so no main
-    timeout-minutes: 20
+    timeout-minutes: 60
     outputs:
       pular: ${{ steps.mundo.outputs.pular }}
     steps:
@@ -86,7 +86,7 @@ jobs:
           make -C "$HOME/sword" -j"$(nproc)" SWORD_NO_TLS=1
           cd sword
           mkdir -p bin
-          for p in mapa placar estado pontos calor mortes conquistas estruturas bichos; do "$HOME/sword/shield" "$p" -o "bin/$p"; done
+          for p in placar estado pontos conquistas bichos; do "$HOME/sword/shield" "$p" -o "bin/$p"; done
       # O mundo baixado fica so nesta maquina: o que vai para a pagina e o que os programas tiram dele.
       - name: Desenhar
         if: steps.mundo.outputs.pular != 'true'
@@ -97,7 +97,7 @@ jobs:
           POSICOES: ${{ vars.MOSTRAR_POSICOES }}
         run: |
           set -x
-          mkdir -p _site
+          mkdir -p _site "$RUNNER_TEMP/marcas"
           cp -R site/. _site/
           if [ -n "$ID" ]; then
             # O link de download leva ao armazenamento do GitHub; o curl nao repassa o token para outro endereco.
@@ -105,56 +105,75 @@ jobs:
               "https://api.github.com/repos/$MUNDO_REPO/releases/assets/$ID" -o "$RUNNER_TEMP/mundo.tar.gz"
             mkdir -p "$RUNNER_TEMP/mundo"
             tar -xzf "$RUNNER_TEMP/mundo.tar.gz" -C "$RUNNER_TEMP/mundo"
-            sword/bin/mapa "$RUNNER_TEMP/mundo/world" _site/mapa.png _site/mapa.json
-            # Nether e End so quando alguem ja foi: sem regiao, a pagina nao mostra a aba. No Nether cada coluna e
-            # lida de y 118 para baixo, por baixo do teto de bedrock.
-            if ls "$RUNNER_TEMP"/mundo/world/DIM-1/region/r.*.mca >/dev/null 2>&1; then
-              sword/bin/mapa "$RUNNER_TEMP/mundo/world/DIM-1" _site/nether.png _site/nether.json --teto 118
-            fi
-            if ls "$RUNNER_TEMP"/mundo/world/DIM1/region/r.*.mca >/dev/null 2>&1; then
-              sword/bin/mapa "$RUNNER_TEMP/mundo/world/DIM1" _site/end.png _site/end.json
-            fi
-            # Onde cada um saiu do jogo so vai para o mapa com a variavel MOSTRAR_POSICOES = sim: mostra a base de cada um.
+            # Onde cada um saiu do jogo so vai para a pagina com a variavel MOSTRAR_POSICOES = sim: mostra a base de cada um.
             if [ "$POSICOES" = sim ]; then pos=--posicoes; portais=--portais; else pos=; portais=; fi
             sword/bin/placar "$RUNNER_TEMP/mundo" _site/placar.json $pos
-            # Vilas sempre; portais so com as posicoes, porque o de quem joga costuma ficar na base.
-            sword/bin/pontos "$RUNNER_TEMP/mundo/world" _site/mapa-pontos.json $portais
-            sword/bin/pontos "$RUNNER_TEMP/mundo/world/DIM-1" _site/nether-pontos.json $portais
-            sword/bin/pontos "$RUNNER_TEMP/mundo/world/DIM1" _site/end-pontos.json $portais
-            # Onde o pessoal passa o tempo e onde morreu mostram as bases tambem: so com MOSTRAR_POSICOES.
-            if [ "$POSICOES" = sim ]; then
-              sword/bin/calor "$RUNNER_TEMP/mundo/world" _site/mapa-calor.json
-              sword/bin/calor "$RUNNER_TEMP/mundo/world/DIM-1" _site/nether-calor.json
-              sword/bin/calor "$RUNNER_TEMP/mundo/world/DIM1" _site/end-calor.json
-              sword/bin/mortes "$RUNNER_TEMP/mundo/world" _site/mortes.json
-            fi
+            # Vilas e portais do Nether vao para os marcadores do BlueMap (um arquivo cada, fora da pagina).
+            sword/bin/pontos "$RUNNER_TEMP/mundo/world" "$RUNNER_TEMP/marcas/mapa-pontos.json"
+            sword/bin/pontos "$RUNNER_TEMP/mundo/world/DIM-1" "$RUNNER_TEMP/marcas/nether-pontos.json" $portais
             sword/bin/estado "$RUNNER_TEMP/mundo/world" _site/estado.json
             sword/bin/conquistas "$RUNNER_TEMP/mundo" _site/conquistas.json
             # Os bichos sempre; onde cada um esta, so com as posicoes.
             sword/bin/bichos "$RUNNER_TEMP/mundo" _site/bichos.json $pos
-            # Estruturas so dos chunks ja explorados: nao entregam nada que ninguem viu.
-            sword/bin/estruturas "$RUNNER_TEMP/mundo/world" _site/mapa-estruturas.json
-            sword/bin/estruturas "$RUNNER_TEMP/mundo/world/DIM-1" _site/nether-estruturas.json
-            sword/bin/estruturas "$RUNNER_TEMP/mundo/world/DIM1" _site/end-estruturas.json
-            # As dimensoes dos mods (o Aether, os planetas do Ad Astra, o Undergarden), cada uma em
-            # world/dimensions/<mod>/<nome>, so quando alguem ja foi. dimensoes.json diz a pagina quais tem mapa. O
-            # Undergarden e uma caverna com teto, como o Nether: lido por baixo dele.
-            lista=; for d in "$RUNNER_TEMP"/mundo/world/dimensions/*/*/; do
-              ls "$d"region/r.*.mca >/dev/null 2>&1 || continue
-              ns="$(basename "$(dirname "$d")")"; nome="$(basename "$d")"
-              case "$ns$nome" in *[!a-z0-9_.-]*) continue ;; esac
-              arq="dim-$ns-$nome"; teto=
-              [ "$ns:$nome" != undergarden:undergarden ] || teto="--teto 250"
-              sword/bin/mapa "$d" "_site/$arq.png" "_site/$arq.json" $teto || true
-              [ -f "_site/$arq.json" ] || continue
-              sword/bin/pontos "$d" "_site/$arq-pontos.json" $portais
-              sword/bin/estruturas "$d" "_site/$arq-estruturas.json"
-              [ "$POSICOES" != sim ] || sword/bin/calor "$d" "_site/$arq-calor.json"
-              lista="$lista${lista:+,}{\"arquivo\":\"$arq\",\"id\":\"$ns:$nome\"}"
-            done
-            echo "[$lista]" > _site/dimensoes.json
           fi
           echo "$NOME" > _site/mundo.txt
+      # Mapa do mundo com BlueMap 5.31 (Java): renderiza as dimensoes com regiao em partes, com zoom. Os blocos
+      # vem dos jars do servidor (packwiz -s server, como o servidor.yml) e as texturas do cliente 1.21.1 que o
+      # BlueMap baixa da Mojang. Vai para _site/mapa/.
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        if: steps.mundo.outputs.pular != 'true' && steps.mundo.outputs.id != ''
+        with:
+          distribution: temurin
+          java-version: '25'
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        if: steps.mundo.outputs.pular != 'true' && steps.mundo.outputs.id != ''
+        id: jars
+        with:
+          path: bluemap/servidor/mods
+          key: bluemap-mods-${{ hashFiles('modpack/pack/**') }}
+      - name: Jars dos mods para o BlueMap
+        if: steps.mundo.outputs.pular != 'true' && steps.mundo.outputs.id != '' && steps.jars.outputs.cache-hit != 'true'
+        run: |
+          # Numa pasta propria: o packwiz grava config/ e mods/ no lugar onde roda.
+          mkdir -p bluemap/servidor && cd bluemap/servidor
+          unzip -o -q ../../modpack/minezada-prism.zip .minecraft/packwiz-installer-bootstrap.jar .minecraft/packwiz-installer.jar -d .
+          mv .minecraft/*.jar .
+          # Ate 3 tentativas, como o servidor.yml: o packwiz continua de onde parou.
+          for i in 1 2 3; do
+            java -jar packwiz-installer-bootstrap.jar --bootstrap-no-update --bootstrap-main-jar packwiz-installer.jar \
+              -g -s server "file://$GITHUB_WORKSPACE/modpack/pack/pack.toml" && break
+            [ "$i" = 3 ] && exit 1; sleep 30
+          done
+      - name: Mapa do mundo (BlueMap)
+        if: steps.mundo.outputs.pular != 'true' && steps.mundo.outputs.id != ''
+        env:
+          POSICOES: ${{ vars.MOSTRAR_POSICOES }}
+        run: |
+          set -x
+          cd bluemap
+          # BlueMap 5.31 fixado pelo sha256. A primeira execucao so gera as configs; depois o aceite do download
+          # da Mojang e as threads de render (uma por CPU) entram no core.conf.
+          curl -fsSL --retry 5 --retry-all-errors -o bluemap-cli.jar \
+            "https://github.com/BlueMap-Minecraft/BlueMap/releases/download/v5.31/bluemap-5.31-cli.jar"
+          echo "e9aae0fbd58ab739e1e4e1f3f80fd26034d49ea5e807eddf5626cbe14651fa67  bluemap-cli.jar" | sha256sum -c -
+          java -jar bluemap-cli.jar -c config > /dev/null
+          sed -i "s/accept-download: false/accept-download: true/; s/render-thread-count: .*/render-thread-count: $(nproc)/" config/core.conf
+          sed -i "s/default-to-flat-view: false/default-to-flat-view: true/" config/webapp.conf
+          cd ..
+          if [ "$POSICOES" = sim ]; then pos=--posicoes; else pos=; fi
+          java scripts/MapaBlueMap.java "$RUNNER_TEMP/mundo" bluemap/config "$RUNNER_TEMP/marcas/mapa-pontos.json" \
+            "$RUNNER_TEMP/marcas/nether-pontos.json" $pos
+          cd bluemap
+          java -Xmx6G -jar bluemap-cli.jar -c config -v 1.21.1 -n servidor/mods -g -r -s
+          cd ..
+          mkdir -p _site/mapa && cp -R bluemap/web/. _site/mapa/ && rm -f _site/mapa/sql.php
+          # O GitHub Pages aceita ~1 GB por site: mapa maior que isso sai, com aviso, e a pagina segue sem ele.
+          tamanho="$(du -sk _site/mapa | cut -f1)"
+          echo "Mapa: ${tamanho} KB"
+          if [ "$tamanho" -gt 900000 ]; then
+            echo "::error::Mapa com ${tamanho} KB passa do limite do GitHub Pages: fica de fora."
+            rm -rf _site/mapa
+          fi
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         if: steps.mundo.outputs.pular != 'true'
         with:
