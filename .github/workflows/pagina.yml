@@ -1,5 +1,5 @@
 # Pagina (GitHub Pages): o site de site/ com o mapa do mundo, o placar e o ceu do ultimo salvamento.
-# O mundo vem do repositorio privado do mundo (MUNDO_REPO, por padrao PedroTessaro/minezada-mundo), onde o
+# O mundo vem do repositorio privado do mundo (MUNDO_REPO, por padrao EnzoFerroni/minezada-mundo), onde o
 # iniciar sobe o mundo.tar.gz a cada stop (scripts/MundoGithub.java). O segredo MUNDO_TOKEN le esse
 # repositorio. A cada meia hora olha se chegou mundo novo; so desenha e publica de novo quando chegou, ou quando site/ ou sword/ mudam.
 # O estado e o historico do servidor a pagina le direto do branch status, entao andam sem publicar de novo.
@@ -24,7 +24,7 @@ concurrency:
 env:
   # Sword 0.4.4, fixado por commit como as Actions.
   SWORD: 2ff3160055bb2e02f133228924ed04e04ec53d75
-  MUNDO_REPO: ${{ vars.MUNDO_REPO || 'PedroTessaro/minezada-mundo' }}
+  MUNDO_REPO: ${{ vars.MUNDO_REPO || 'EnzoFerroni/minezada-mundo' }}
 
 jobs:
   montar:
