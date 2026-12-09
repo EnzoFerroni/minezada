@@ -13,16 +13,16 @@ import java.util.List;
 // quando quer (ja passou horas sem rodar), e um pedido feito assim ele atende em segundos.
 // O iniciar.sh e o iniciar.ps1 chamam ao ligar o servidor, a cada 10 minutos com ele ligado e depois do stop:
 //   java scripts/Selo.java PASTA_DO_DRIVE ligou|ligado|desligou
-// dispatch.txt na pasta do Drive: na primeira linha o token (fine-grained, so Actions: read and write no
+// segredos/dispatch.txt na pasta do Drive: na primeira linha o token (fine-grained, so Actions: read and write no
 // repositorio do pack; ele pede rodadas, nao mexe em arquivo); numa segunda linha opcional, outro repositorio no
-// lugar de EnzoFerroni/minezada. Sem dispatch.txt nao faz nada. Falha so avisa: o horario do GitHub continua.
+// lugar de EnzoFerroni/minezada. Sem segredos/dispatch.txt nao faz nada. Falha so avisa: o horario do GitHub continua.
 public class Selo {
     static final String REPO = "EnzoFerroni/minezada";
     // MINEZADA_API: so para o teste, que troca o GitHub por um servidor falso.
     static final String API = System.getenv().getOrDefault("MINEZADA_API", "https://api.github.com");
 
     public static void main(String[] args) throws Exception {
-        Path conf = Path.of(args[0]).resolve("dispatch.txt");
+        Path conf = Path.of(args[0]).resolve("segredos/dispatch.txt");
         String motivo = args[1];
         if (!motivo.matches("ligou|ligado|desligou")) {
             System.out.println("AVISO: motivo do selo desconhecido: " + motivo);
@@ -34,9 +34,9 @@ public class Selo {
             l = l.replace("﻿", "").trim();
             if (!l.isEmpty()) linhas.add(l);
         }
-        if (linhas.isEmpty()) falha("dispatch.txt vazio.");
+        if (linhas.isEmpty()) falha("segredos/dispatch.txt vazio.");
         String repo = linhas.size() > 1 ? linhas.get(1) : REPO;
-        if (!repo.matches("[\\w.-]+/[\\w.-]+")) falha("repositorio invalido em dispatch.txt: " + repo);
+        if (!repo.matches("[\\w.-]+/[\\w.-]+")) falha("repositorio invalido em segredos/dispatch.txt: " + repo);
         HttpClient http = HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(10)).build();
         HttpRequest pedido = HttpRequest.newBuilder(URI.create(API + "/repos/" + repo + "/actions/workflows/status.yml/dispatches"))
             .timeout(Duration.ofSeconds(20))
@@ -53,8 +53,8 @@ public class Selo {
             falha("sem conexao com o GitHub (" + e.getMessage() + ").");
             return;
         }
-        if (r.statusCode() == 401) falha("o token de dispatch.txt nao vale mais (expirou ou foi apagado).");
-        if (r.statusCode() == 403 || r.statusCode() == 404) falha("o token de dispatch.txt nao pode rodar Actions em " + repo + " (HTTP " + r.statusCode() + ").");
+        if (r.statusCode() == 401) falha("o token de segredos/dispatch.txt nao vale mais (expirou ou foi apagado).");
+        if (r.statusCode() == 403 || r.statusCode() == 404) falha("o token de segredos/dispatch.txt nao pode rodar Actions em " + repo + " (HTTP " + r.statusCode() + ").");
         if (r.statusCode() != 204) falha("o GitHub respondeu HTTP " + r.statusCode() + ".");
         if (!motivo.equals("ligado")) System.out.println("Selo avisado: " + motivo + " (muda em poucos minutos).");
     }

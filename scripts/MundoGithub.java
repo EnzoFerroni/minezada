@@ -20,9 +20,9 @@ import java.util.Map;
 // Sobe o mundo para o repositorio do mundo no GitHub, de onde a Action da pagina tira o mapa e o placar.
 // O iniciar.sh e o iniciar.ps1 rodam depois de enviar o mundo para o Drive, com o Java do servidor:
 //   java scripts/MundoGithub.java MUNDO.TAR.GZ PASTA_DO_DRIVE
-// github.txt na pasta do Drive: na primeira linha o token (fine-grained, Contents: read and write so no
+// segredos/github.txt na pasta do Drive: na primeira linha o token (fine-grained, Contents: read and write so no
 // repositorio do mundo); numa segunda linha opcional, outro repositorio no lugar de PedroTessaro/minezada-mundo.
-// Sem github.txt nao faz nada. Cada envio vira um arquivo mundo-AAAAMMDD-HHMMSS.tar.gz (data do arquivo, UTC)
+// Sem segredos/github.txt nao faz nada. Cada envio vira um arquivo mundo-AAAAMMDD-HHMMSS.tar.gz (data do arquivo, UTC)
 // no release "mundo"; os seis mais novos ficam e o resto e apagado. Tambem e a reserva do Drive: se o envio de um
 // host para o Drive nao sobe (Drive cheio), o proximo host baixa a copia mais nova daqui:
 //   java scripts/MundoGithub.java --baixar PASTA_DO_DRIVE DESTINO DEPOIS_DE
@@ -41,17 +41,17 @@ public class MundoGithub {
 
     public static void main(String[] args) throws Exception {
         boolean baixar = args[0].equals("--baixar");
-        Path arquivo = Path.of(args[baixar ? 2 : 0]), conf = Path.of(args[1]).resolve("github.txt");
+        Path arquivo = Path.of(args[baixar ? 2 : 0]), conf = Path.of(args[1]).resolve("segredos/github.txt");
         if (!Files.exists(conf)) return;
         List<String> linhas = new ArrayList<>();
         for (String l : Files.readAllLines(conf, StandardCharsets.UTF_8)) {
             l = l.replace("﻿", "").trim();
             if (!l.isEmpty()) linhas.add(l);
         }
-        if (linhas.isEmpty()) falha("github.txt vazio.");
+        if (linhas.isEmpty()) falha("segredos/github.txt vazio.");
         token = linhas.get(0);
         String repo = linhas.size() > 1 ? linhas.get(1) : REPO;
-        if (!repo.matches("[\\w.-]+/[\\w.-]+")) falha("repositorio invalido em github.txt: " + repo);
+        if (!repo.matches("[\\w.-]+/[\\w.-]+")) falha("repositorio invalido em segredos/github.txt: " + repo);
 
         if (baixar) { baixar(repo, arquivo, Long.parseLong(args[3])); return; }
 
@@ -73,7 +73,7 @@ public class MundoGithub {
             if (d.statusCode() != 204) System.out.println("AVISO: nao consegui apagar " + a.get("name") + " (HTTP " + d.statusCode() + ").");
         }
         System.out.println("Mundo no GitHub: " + nome + ".");
-        avisarPagina(Path.of(args[1]).resolve("dispatch.txt"));
+        avisarPagina(Path.of(args[1]).resolve("segredos/dispatch.txt"));
     }
 
     // Copias do mundo no release, as mais novas primeiro: o nome tem a data.
@@ -113,12 +113,12 @@ public class MundoGithub {
         Files.setLastModifiedTime(destino, FileTime.from(data));
     }
 
-    // Pede a Action da pagina agora (o cron dela o GitHub atrasa por horas). Usa o dispatch.txt do selo, porque o token
-    // daqui nao enxerga as Actions do repositorio do pack. Sem dispatch.txt ou com qualquer falha, a pagina so
+    // Pede a Action da pagina agora (o cron dela o GitHub atrasa por horas). Usa o segredos/dispatch.txt do selo, porque o token
+    // daqui nao enxerga as Actions do repositorio do pack. Sem segredos/dispatch.txt ou com qualquer falha, a pagina so
     // atualiza no proximo horario do GitHub.
     static void avisarPagina(Path conf) {
         try {
-            if (!Files.exists(conf)) { System.out.println("A pagina atualiza no proximo horario do GitHub (sem dispatch.txt)."); return; }
+            if (!Files.exists(conf)) { System.out.println("A pagina atualiza no proximo horario do GitHub (sem segredos/dispatch.txt)."); return; }
             List<String> l = new ArrayList<>();
             for (String s : Files.readAllLines(conf, StandardCharsets.UTF_8)) if (!(s = s.replace("﻿", "").trim()).isEmpty()) l.add(s);
             String repo = l.size() > 1 ? l.get(1) : "EnzoFerroni/minezada";
@@ -145,7 +145,7 @@ public class MundoGithub {
             if (r.statusCode() == 422) falha("o repositorio " + repo + " esta vazio: crie ele com um README.");
             if (r.statusCode() != 201) falha("nao consegui criar o release (HTTP " + r.statusCode() + "): " + curto(r.body()));
         } else if (r.statusCode() != 200) {
-            falha(r.statusCode() == 401 ? "o token de github.txt nao vale mais (expirou ou foi apagado)."
+            falha(r.statusCode() == 401 ? "o token de segredos/github.txt nao vale mais (expirou ou foi apagado)."
                 : "o GitHub respondeu HTTP " + r.statusCode() + ": " + curto(r.body()));
         }
         @SuppressWarnings("unchecked") Map<String, Object> m = (Map<String, Object>) json(r.body());

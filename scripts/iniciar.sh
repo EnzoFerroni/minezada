@@ -98,7 +98,7 @@ main() {
   # 5. Mundo da pasta sincronizada, com trava para so um host por vez.
   if [ -n "$SYNC_DIR" ]; then
     [ -d "$SYNC_DIR" ] || die "SYNC_DIR nao existe: $SYNC_DIR"
-    # Drive fechado: a pasta off-line continua no disco com a copia velha (mundo, trava, dispatch.txt), e o
+    # Drive fechado: a pasta off-line continua no disco com a copia velha (mundo, trava, segredos/dispatch.txt), e o
     # servidor abriria o mundo antigo e depois o enviaria por cima do bom.
     case "$SYNC_DIR" in
       */CloudStorage/GoogleDrive-*)
@@ -286,17 +286,17 @@ conferir_vazio() {
   fi
 }
 
-# Pede a consulta do selo agora (scripts/Selo.java). Sem dispatch.txt no Drive, nada.
+# Pede a consulta do selo agora (scripts/Selo.java). Sem segredos/dispatch.txt no Drive, nada.
 avisar_selo() {
-  [ -n "${SYNC_DIR:-}" ] && [ -f "$SYNC_DIR/dispatch.txt" ] || return 0
+  [ -n "${SYNC_DIR:-}" ] && [ -f "$SYNC_DIR/segredos/dispatch.txt" ] || return 0
   "${JAVA:-java}" "$(dirname "${BASH_SOURCE[0]}")/Selo.java" "$SYNC_DIR" "$1" || true
 }
 
 # Copia do mundo com o servidor ligado, para a pagina (o do Drive so muda no stop). save-off para o jogo nao
 # gravar no meio da copia, save-all flush para o que esta na memoria ir para o disco; sem a confirmacao
-# "Saved the game" em um minuto, desiste. Sem github.txt no Drive, nada.
+# "Saved the game" em um minuto, desiste. Sem segredos/github.txt no Drive, nada.
 foto_do_mundo() {
-  [ -n "${SYNC_DIR:-}" ] && [ -f "$SYNC_DIR/github.txt" ] || return 0
+  [ -n "${SYNC_DIR:-}" ] && [ -f "$SYNC_DIR/segredos/github.txt" ] || return 0
   local log="$server/logs/latest.log" foto="$server/logs/mundo-agora.tar.gz" antes f itens=() ok=1
   antes="$(grep -c 'Saved the game' "$log" 2>/dev/null)" || true
   { echo "save-off"; echo "save-all flush"; } >&4 2>/dev/null || return 0
@@ -394,7 +394,7 @@ escolher_mundo() {
   [ ! -f "$gh" ] || origem="$gh"
 }
 
-# Envia o mundo para a pasta sincronizada, guarda os 5 ultimos e libera a trava.
+# Envia o mundo para a pasta sincronizada, guarda os 3 ultimos e libera a trava.
 enviar_mundo() {
   local estado="$SYNC_DIR/mundo.tar.gz" f itens
   itens=()
@@ -405,13 +405,15 @@ enviar_mundo() {
   if COPYFILE_DISABLE=1 tar -czf "$estado.tmp" -C "$server" "${itens[@]}"; then
     mv -f "$estado.tmp" "$estado"
     sha256 "$estado" > "$SYNC_DIR/mundo.sha256"
-    # Guarda os 5 ultimos mundos com data, caso um envio saia corrompido.
+    # Guarda os 3 ultimos mundos com data, caso um envio saia corrompido (o GitHub guarda mais 6).
+    # A sessao-atual so serve para host que caiu sem stop: depois de um stop que deu certo, sai.
     mkdir -p "$SYNC_DIR/backups"
     cp "$estado" "$SYNC_DIR/backups/mundo-$(date +%Y%m%d-%H%M).tar.gz"
-    ls -1 "$SYNC_DIR"/backups/mundo-*.tar.gz | sort -r | tail -n +6 | while read -r f; do rm -f "$f"; done
+    ls -1 "$SYNC_DIR"/backups/mundo-*.tar.gz | sort -r | tail -n +4 | while read -r f; do rm -f "$f"; done
+    rm -f "$SYNC_DIR/backups/sessao-atual.tar.gz"
     rm -f "$SYNC_DIR/host.lock"
     echo "Pronto. Outro host ja pode iniciar."
-    # Depois da trava: um envio lento ao GitHub nao segura o proximo host. Sem github.txt, nao faz nada.
+    # Depois da trava: um envio lento ao GitHub nao segura o proximo host. Sem segredos/github.txt, nao faz nada.
     "${JAVA:-java}" "$(dirname "${BASH_SOURCE[0]}")/MundoGithub.java" "$estado" "$SYNC_DIR" || true
   else
     echo "AVISO: falha ao enviar o mundo. Trava mantida em $eu; rode de novo nesta maquina." >&2
@@ -420,10 +422,10 @@ enviar_mundo() {
 
 # Tunel da Cloudflare: endereco principal (minezada.dpdns.org). O jogador conecta como HTTPS na 443 (o mod
 # Modflared liga o cloudflared nele), entao passa em rede de faculdade e Wi-Fi publico. O host so faz conexao
-# de saida (porta 7844). O token fica em cloudflare.txt na pasta do Drive. Preenche cf_pid; falha (1) se nao conectar.
+# de saida (porta 7844). O token fica em segredos/cloudflare.txt na pasta do Drive. Preenche cf_pid; falha (1) se nao conectar.
 iniciar_cloudflare() {
-  local tok="$SYNC_DIR/cloudflare.txt" dir="$tools/cloudflared" log="$server/logs/cloudflared.log" arq sha
-  if [ -z "$SYNC_DIR" ] || [ ! -f "$tok" ]; then echo "Sem tunel da Cloudflare (precisa de cloudflare.txt na pasta do Drive)."; return 1; fi
+  local tok="$SYNC_DIR/segredos/cloudflare.txt" dir="$tools/cloudflared" log="$server/logs/cloudflared.log" arq sha
+  if [ -z "$SYNC_DIR" ] || [ ! -f "$tok" ]; then echo "Sem tunel da Cloudflare (precisa de segredos/cloudflare.txt na pasta do Drive)."; return 1; fi
   # Versao fixa com o SHA-256 do release oficial. Atualizar: trocar a versao e os hashes (campo digest da API).
   # Mac: .tgz; Linux: o binario direto.
   case "$(uname -s)-$(uname -m)" in
@@ -461,10 +463,10 @@ iniciar_cloudflare() {
 }
 
 # Tunel playit.gg: segunda entrada (o jogador entra por ele se a Cloudflare falhar). Sem porta aberta no roteador
-# e sem expor o IP do host. O segredo do agente fica em playit.txt na pasta do Drive: todo host usa o
-# mesmo tunel e endereco (anotado em playit-endereco.txt). Preenche tunel_pid; falha (1) se nao conectar.
+# e sem expor o IP do host. O segredo do agente fica em segredos/playit.txt na pasta do Drive: todo host usa o
+# mesmo tunel e endereco (anotado em segredos/playit-endereco.txt). Preenche tunel_pid; falha (1) se nao conectar.
 iniciar_tunel() {
-  local seg="$SYNC_DIR/playit.txt" dir="$tools/playit" tgz log="$server/logs/playit.log"
+  local seg="$SYNC_DIR/segredos/playit.txt" dir="$tools/playit" tgz log="$server/logs/playit.log"
   if [ -z "$SYNC_DIR" ] || [ ! -f "$seg" ]; then
     echo "Sem tunel playit.gg (precisa da pasta do Drive)."
     return 1
@@ -502,7 +504,7 @@ iniciar_tunel() {
     echo "AVISO: o tunel playit.gg nao conectou (detalhes em $log)." >&2
     return 1
   fi
-  echo "Endereco do servidor (tunel): $(cat "$SYNC_DIR/playit-endereco.txt" 2>/dev/null || echo 'veja no painel do playit.gg')"
+  echo "Endereco do servidor (tunel): $(cat "$SYNC_DIR/segredos/playit-endereco.txt" 2>/dev/null || echo 'veja no painel do playit.gg')"
 }
 
 # Link da pasta minezada no Drive: quem nao tem acesso ve o botao "Solicitar acesso".

@@ -34,12 +34,13 @@ public class MundoGithubTeste {
         for (int i = 0; i < conteudo.length; i++) conteudo[i] = (byte) (i * 31);
         Files.write(mundo, conteudo);
 
-        // Sem github.txt: nao faz nada e nao chama o GitHub.
+        // Sem segredos/github.txt: nao faz nada e nao chama o GitHub.
         int s = roda(mundo, drive);
-        if (s != 0 || pedidos != 0) erros.add("sem github.txt: saiu com " + s + " e fez " + pedidos + " pedidos");
+        if (s != 0 || pedidos != 0) erros.add("sem segredos/github.txt: saiu com " + s + " e fez " + pedidos + " pedidos");
 
         // Primeira vez: cria o release, sobe o arquivo e apaga os antigos, deixando os dois mais novos.
-        Files.writeString(drive.resolve("github.txt"), "﻿token-de-teste\nalguem/mundo-teste\n");
+        Files.createDirectories(drive.resolve("segredos"));
+        Files.writeString(drive.resolve("segredos/github.txt"), "﻿token-de-teste\nalguem/mundo-teste\n");
         assets.put(1, "mundo-20260101-100000.tar.gz");
         assets.put(2, "mundo-20260301-100000.tar.gz");
         assets.put(3, "outra-coisa.zip");
@@ -52,9 +53,9 @@ public class MundoGithubTeste {
         if (!apagados.equals(List.of(4, 1))) erros.add("envio: apagou " + apagados + ", esperado [4, 1]");
         if (!assets.containsKey(3) || assets.size() != 7) erros.add("envio: ficaram " + assets.values());
 
-        // Sem dispatch.txt a pagina nao e avisada; com ele, o envio pede a Action pagina.yml do repositorio dele.
-        if (paginas != 0) erros.add("aviso da pagina sem dispatch.txt");
-        Files.writeString(drive.resolve("dispatch.txt"), "token-de-teste\nalguem/pack-teste\n");
+        // Sem segredos/dispatch.txt a pagina nao e avisada; com ele, o envio pede a Action pagina.yml do repositorio dele.
+        if (paginas != 0) erros.add("aviso da pagina sem segredos/dispatch.txt");
+        Files.writeString(drive.resolve("segredos/dispatch.txt"), "token-de-teste\nalguem/pack-teste\n");
         s = roda(mundo, drive);
         if (s != 0 || paginas != 1) erros.add("aviso da pagina: saiu com " + s + " e avisou " + paginas + " vez(es)");
 
