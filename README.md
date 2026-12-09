@@ -79,11 +79,11 @@ curl -fsSL https://raw.githubusercontent.com/EnzoFerroni/minezada/main/logs.sh |
 <!-- requisitos:inicio -->
 | | Quanto |
 |---|---|
-| Download dos mods, pacotes de recursos e shaders | 912 MB (279 arquivos) |
+| Download dos mods, pacotes de recursos e shaders | 918 MB (279 arquivos) |
 | Espaço no disco depois de instalado | cerca de 3 GB (com Minecraft, Java e o Prism; medido em 28/11/2026) |
 | RAM do computador | 8 GB no mínimo (apertado), 16 GB recomendado. Detalhes e testes em [docs/requisitos.md](docs/requisitos.md) |
 | RAM que o jogo usa | 3 GB em computador com menos de 12 GB, 4 GB de 12 a 15 GB, 6 GB com 16 GB ou mais |
-| Download do servidor (para quem hospeda) | 783 MB de mods |
+| Download do servidor (para quem hospeda) | 789 MB de mods |
 <!-- requisitos:fim -->
 
 PC de 8 GB fechando por falta de memória: em **Configurações avançadas do sistema** > **Desempenho** > **Memória virtual**, marque **Gerenciar automaticamente**.
