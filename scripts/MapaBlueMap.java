@@ -294,10 +294,11 @@ static final Pattern ESTRUTURA = Pattern.compile("\\{\"id\":\"([^\"]+)\",\"x\":(
             %s
             render-edges: true
             edge-light-strength: 8
-            # Os tiles sao os mesmos nas tres visoes: perspectiva e voo livre so mudam a camera.
-            enable-perspective-view: true
+            # So a visao plana: com perspectiva e voo livre o mapa foi de 258 MB a 1,15 GB (medido em 09/12/2026),
+            # acima do limite de 1 GB do GitHub Pages.
+            enable-perspective-view: false
             enable-flat-view: true
-            enable-free-flight-view: true
+            enable-free-flight-view: false
             enable-hires: true
             storage: "file"
             ignore-missing-light-data: false
@@ -337,7 +338,7 @@ static final Pattern ESTRUTURA = Pattern.compile("\\{\"id\":\"([^\"]+)\",\"x\":(
     static String marcador(String tipo, String x, String y, String z, String rotulo, String detalhe, boolean lista, String icone) {
         return "{ type: \"" + tipo + "\", position: { x: " + x + ", y: " + y + ", z: " + z + " }, label: \""
             + escapa(rotulo) + "\", detail: \"" + escapa(detalhe) + "\", listed: " + lista
-            + ", icon: \"../icones/" + icone + ".svg\", anchor: { x: 16, y: 16 } }";
+            + ", icon: \"../icones/mapa/" + icone + ".png\", anchor: { x: 16, y: 16 } }";
     }
 
     // Um chunk de 16 x 16 blocos, desenhado no chao (y 64) com o nome do dono.
