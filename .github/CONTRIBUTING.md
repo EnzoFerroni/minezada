@@ -32,8 +32,9 @@
   - `docs/`: `hospedar.md` (quem hospeda), `manutencao.md` (configuração única do dono: túneis, página, selo),
     `decisoes.md` (por que cada coisa é assim) e `mods.md` (gerado).
 - **Testes**: `scripts/testes/` (desligar o servidor por stop, Ctrl+C e janela fechada; whitelist, que é um arquivo
-  só para Windows e Mac: `scripts/Whitelist.java`). A Action **Testes dos scripts** roda tudo no macOS, Linux e
-  Windows a cada push que mexe nos scripts. Mudou o `rodar_servidor`/`enviar_mundo` do `iniciar.sh` ou a whitelist?
+  só para Windows e Mac: `scripts/Whitelist.java`). A Action **Testes dos scripts** roda no Linux e no Windows a cada
+  push que mexe nos scripts; o macOS so na semanal (a fila de Mac do GitHub trava). Mexeu em `.sh`? Rode os testes
+  de `scripts/testes/*.sh` em um Mac antes do merge. Mudou o `rodar_servidor`/`enviar_mundo` do `iniciar.sh` ou a whitelist?
   Rode `scripts/testes/desligar.sh` e `java scripts/testes/WhitelistTeste.java` antes do push.
 
 Commits sem dados pessoais: autor com o e-mail `noreply` do GitHub
