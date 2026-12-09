@@ -424,13 +424,7 @@ function Foto-Passo([switch]$Comecar) {
     $foto.Fase = ''
     if ($foto.Tar.ExitCode) { Remove-Item -Force "$arq.tmp" -ErrorAction SilentlyContinue; return }
     Move-Item -Force "$arq.tmp" $arq
-    # Copia de seguranca no Drive (backups\sessao-atual.tar.gz): se o PC cair, outro host ainda tem a sessao. O
-    # mundo.tar.gz e a trava continuam so do stop.
-    try {
-        $bk = Join-Path $sync 'backups'
-        New-Item -ItemType Directory -Force $bk | Out-Null
-        Copy-Item -Force $arq (Join-Path $bk 'sessao-atual.tar.gz')
-    } catch { Write-Warning "Nao copiei a sessao para o Drive: $($_.Exception.Message)" }
+    # So para o GitHub: copias de 500 MB no Drive enchiam a lixeira dele. Se o PC cair, o proximo host baixa de la.
     Start-Process -WindowStyle Hidden -FilePath $cfg.JAVA -ArgumentList @("`"$(Join-Path $PSScriptRoot 'MundoGithub.java')`"", "`"$arq`"", "`"$sync`"")
 }
 
@@ -571,7 +565,7 @@ finally {
             Move-Item -Force "$estado.tmp" $estado
             Set-Content (Join-Path $sync 'mundo.sha256') (Get-FileHash $estado).Hash
             # Guarda os 3 ultimos mundos com data, caso um envio saia corrompido (o GitHub guarda mais 6).
-            # A sessao-atual so serve para host que caiu sem stop: depois de um stop que deu certo, sai.
+            # Apaga a sessao-atual que versoes antigas do script deixavam no Drive (a foto de 30 min agora so vai ao GitHub).
             $bk = Join-Path $sync 'backups'
             New-Item -ItemType Directory -Force $bk | Out-Null
             Copy-Item $estado (Join-Path $bk "mundo-$(Get-Date -Format yyyyMMdd-HHmm).tar.gz")

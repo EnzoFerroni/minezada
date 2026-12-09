@@ -141,9 +141,9 @@ A [página](https://enzoferroni.github.io/minezada/) mostra o mapa, o placar e q
 mundo para ela sozinho a cada 30 minutos e no `stop`. Quem hospeda não precisa fazer nada; a configuração única
 está em [manutencao.md](manutencao.md).
 
-A cada 30 minutos com o servidor ligado, a cópia do mundo vai também para `backups/sessao-atual.tar.gz` no Drive
-(segurança se o host cair). Se essa cópia for mais nova que o `mundo.tar.gz` (o último host caiu antes do `stop`),
-o próximo `iniciar` usa ela sozinho.
+Se o host cair antes do `stop`, o próximo `iniciar` usa a cópia de 30 minutos do GitHub quando ela é mais nova que o
+`mundo.tar.gz`. Essa cópia não vai para o Drive: cada arquivo substituído lá vai para a lixeira, que conta na cota por
+30 dias. Com o Drive cheio, esvazie a lixeira em drive.google.com/drive/trash.
 
 ## Drive cheio ou sem sincronizar
 
