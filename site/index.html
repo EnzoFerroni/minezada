@@ -418,7 +418,6 @@ async function servidor(h) {
   const s = await pega(doStatus("status.json"));
   const jog = document.getElementById("servidor-jog"), motd = document.getElementById("servidor-motd"), extra = document.getElementById("servidor-extra");
   if (s && s.online) {
-    mapa3d();
     jog.textContent = `${s.jogadores}/${s.max}`;
     document.getElementById("sinal").classList.add("on");
     motd.textContent = s.motd || "Ligado";
@@ -783,7 +782,7 @@ function mapa3d() {
     document.getElementById("mundos").hidden = document.getElementById("camadas").hidden = em3d;
   };
   real.onclick = () => mostra(true); marcas.onclick = () => mostra(false);
-  // O estado do servidor atrasa ate 10 min: so troca se o mapa do servidor responder agora.
+  // Nao depende do estado do servidor (atrasa ate 10 min): so troca se o mapa do servidor responder agora.
   const sonda = new Image();
   sonda.onload = () => { document.getElementById("mapa-3d").hidden = false; mostra(true); };
   sonda.src = "https://mapa.minezada.dpdns.org/assets/steve.png?t=" + Date.now();
@@ -826,6 +825,7 @@ function botoesDoMapa() {
   }, 1000);
 }
 
+mapa3d();
 const dadosPlacar = pega("placar.json");
 const dadosBichos = pega("bichos.json");
 Promise.all([dadosPlacar, pega("estado.json")]).then(([p, e]) => {
