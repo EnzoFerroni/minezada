@@ -777,7 +777,8 @@ const gruposDoMapa = [["jogadores", "Jogadores", "https://mc-heads.net/avatar/MH
 function mapa3d() {
   const frame = document.getElementById("mapa-frame"), real = document.getElementById("ver-3d"), marcas = document.getElementById("ver-marcas");
   const mostra = em3d => {
-    frame.src = em3d ? "https://mapa.minezada.dpdns.org/" : "mapa/";
+    // Abre no Overworld, em perspectiva, perto da base (mapa:x:y:z:distancia:rotacao:angulo:inclinacao:orto:modo).
+    frame.src = em3d ? "https://mapa.minezada.dpdns.org/#world:-300:80:430:350:0:0.9:0:0:perspective" : "mapa/";
     real.setAttribute("aria-pressed", String(em3d)); marcas.setAttribute("aria-pressed", String(!em3d));
     document.getElementById("mundos").hidden = document.getElementById("camadas").hidden = em3d;
   };
