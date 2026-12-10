@@ -191,7 +191,7 @@ img[src^="icones/"] { image-rendering: pixelated; }
     <h2>Mapa do mundo</h2>
     <div class="controles" id="mundos"></div>
     <div id="mapa" class="slot"><iframe id="mapa-frame" src="mapa/" title="Mapa do mundo (BlueMap)"></iframe></div>
-    <p id="mapa-3d" hidden style="text-align:center"><a class="botao" href="https://mapa.minezada.dpdns.org/" target="_blank" rel="noopener">Ver em 3D em tempo real</a> <span class="nota">só com o servidor ligado</span></p>
+    <p id="mapa-3d" hidden style="text-align:center"><button class="botao" id="ver-3d" aria-pressed="true">3D em tempo real</button> <button class="botao" id="ver-marcas" aria-pressed="false">Mapa com marcadores</button> <a class="nota" href="https://mapa.minezada.dpdns.org/" target="_blank" rel="noopener">abrir em tela cheia</a></p>
     <div class="controles" id="camadas"></div>
     <p class="nota">Arraste para mover; roda do mouse ou dois dedos para aproximar. Os botões ligam e desligam o que aparece. <a href="mapa/">Abrir em tela cheia</a>.</p>
   </section>
@@ -418,7 +418,7 @@ async function servidor(h) {
   const s = await pega(doStatus("status.json"));
   const jog = document.getElementById("servidor-jog"), motd = document.getElementById("servidor-motd"), extra = document.getElementById("servidor-extra");
   if (s && s.online) {
-    document.getElementById("mapa-3d").hidden = false;
+    mapa3d();
     jog.textContent = `${s.jogadores}/${s.max}`;
     document.getElementById("sinal").classList.add("on");
     motd.textContent = s.motd || "Ligado";
@@ -774,9 +774,22 @@ function novidades() {
 const gruposDoMapa = [["jogadores", "Jogadores", "https://mc-heads.net/avatar/MHF_Steve/16"], ["vilas", "Vilas", "icones/vila.png"],
   ["waystones", "Waystones", "icones/waystone.png"], ["bichos", "Bichos", "icones/pata.png"], ["estruturas", "Estruturas", "icones/torre.png"],
   ["mortes", "Mortes", "icones/caveira.png"], ["calor", "Onde mais jogam", ""], ["terrenos", "Terrenos", ""], ["portais", "Portais", "icones/portal.png"]];
+// Servidor ligado: o mapa abre no 3D em tempo real do servidor; o botao volta ao mapa com marcadores.
+function mapa3d() {
+  const frame = document.getElementById("mapa-frame"), real = document.getElementById("ver-3d"), marcas = document.getElementById("ver-marcas");
+  const mostra = em3d => {
+    frame.src = em3d ? "https://mapa.minezada.dpdns.org/" : "mapa/";
+    real.setAttribute("aria-pressed", String(em3d)); marcas.setAttribute("aria-pressed", String(!em3d));
+    document.getElementById("mundos").hidden = document.getElementById("camadas").hidden = em3d;
+  };
+  real.onclick = () => mostra(true); marcas.onclick = () => mostra(false);
+  document.getElementById("mapa-3d").hidden = false;
+  mostra(true);
+}
 function botoesDoMapa() {
   const frame = document.getElementById("mapa-frame"), mundos = document.getElementById("mundos"), camadas = document.getElementById("camadas");
-  const app = () => frame.contentWindow && frame.contentWindow.bluemap;
+  // Com o mapa em tempo real (outro site) o navegador bloqueia o acesso: fica sem botoes.
+  const app = () => { try { return frame.contentWindow && frame.contentWindow.bluemap; } catch { return null; } };
   const conjuntos = () => { const a = app(); return a && a.mapViewer && a.mapViewer.markers ? a.mapViewer.markers.data.markerSets : []; };
   const desenha = () => {
     const a = app();
@@ -806,7 +819,8 @@ function botoesDoMapa() {
   setInterval(() => {
     const a = app();
     const chave = a && a.mapViewer && a.mapViewer.map ? a.mapViewer.map.data.id + ":" + conjuntos().length : "";
-    if (chave && chave !== ultimo) { ultimo = chave; desenha(); }
+    if (!chave) ultimo = "";
+    else if (chave !== ultimo) { ultimo = chave; desenha(); }
   }, 1000);
 }
 
