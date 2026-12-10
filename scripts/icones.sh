@@ -15,9 +15,7 @@ while IFS='|' read -r nome tex; do
 done <<'L'
 bandeira|item/map
 barco|item/oak_boat
-bau|block/barrel_side
 bota|item/iron_boots
-cama|block/red_wool
 caveira|item/bone
 coracao|gui/sprites/hud/heart/full
 coracaoVazio|gui/sprites/hud/heart/container
@@ -41,8 +39,19 @@ torre|item/crossbow_standby
 vila|item/bell
 waystone|block/lodestone_top
 L
-# Marcadores do mapa: icone de 24 px em um circulo escuro com borda clara, para nao sumir no terreno.
+# Bau e cama no jogo sao modelos 3D: monta a frente do bau e a cama de lado com as texturas deles.
+e="$t/entity"
+convert \( "$e/chest/normal.png" -crop 14x5+42+14 +repage \) \( "$e/chest/normal.png" -crop 14x10+42+33 +repage \) -append \
+  \( "$e/chest/normal.png" -crop 2x4+1+1 +repage \) -geometry +6+2 -composite -background none -gravity center -extent 16x16 "$saida/bau.png"
+convert \( "$e/bed/red.png" -crop 16x16+6+6 +repage \) \( "$e/bed/red.png" -crop 16x16+6+28 +repage \) -append -rotate -90 \
+  -filter point -resize '16x7!' "$tmp/topo.png"
+convert -size 16x16 xc:none "$tmp/topo.png" -geometry +0+3 -composite \
+  \( "$e/bed/red.png" -crop 16x3+22+22 +repage \) -geometry +0+10 -composite \
+  \( "$e/bed/red.png" -crop 2x3+50+3 +repage \) -geometry +0+13 -composite \
+  \( "$e/bed/red.png" -crop 2x3+50+3 +repage \) -geometry +14+13 -composite "$saida/cama.png"
+# Marcadores do mapa: icone de 32 px em um circulo escuro com borda dourada e sombra, para nao sumir no terreno.
 for n in bandeira caveira navio pata portal ruina templo torre vila waystone; do
-  convert -size 36x36 xc:none -fill '#000000cc' -stroke '#ffffff' -strokewidth 2 -draw 'circle 18,18 18,2' \
-    \( "$saida/$n.png" -filter point -resize 24x24 \) -gravity center -composite "$saida/mapa/$n.png"
+  convert -size 48x48 xc:none -fill '#00000066' -draw 'circle 25,26 25,5' -blur 0x1.5 \
+    -fill '#1e1e1e' -stroke '#ffd84a' -strokewidth 3 -draw 'circle 24,24 24,4' \
+    \( "$saida/$n.png" -filter point -resize 32x32 \) -gravity center -composite "$saida/mapa/$n.png"
 done
