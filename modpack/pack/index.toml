@@ -741,6 +741,11 @@ hash = "7718617b38c1d0985a6d701b7247357e9860d6d8495d83a72bfd68105200db62"
 metafile = true
 
 [[files]]
+file = "mods/jei-crafting-tree.pw.toml"
+hash = "a9f20cd74c21e970580973b04620daf2339dee602ca4dbe3c305e9c624f92351"
+metafile = true
+
+[[files]]
 file = "mods/jonns-trophies.pw.toml"
 hash = "8fd0004b842f5627a597c1a0e5f02b712565dcf93ea98a3c5bad58e609b8867b"
 metafile = true
@@ -2014,6 +2019,10 @@ file = "resourcepacks/minezada-pt-br/assets/jei/lang/pt_br.json"
 hash = "36420ee8b1fe8f97904e290c9af67fd147d4e4ab5930ad7abacd12708f512cff"
 
 [[files]]
+file = "resourcepacks/minezada-pt-br/assets/jeict/lang/pt_br.json"
+hash = "9222e24f9051f59cf759503f194a1434950aa0daaa22eb2692e5bd69bb4fd701"
+
+[[files]]
 file = "resourcepacks/minezada-pt-br/assets/just_enough_beacons/lang/pt_br.json"
 hash = "cbace3c317c72532e3791a31f4e7efb371388fb9946fe0a6350e85c016684cce"
 
@@ -2248,7 +2257,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "3cd3a545c696f0deaf00081531dfc04d563e6056bd884dac3dbf9b61c863afd1"
+hash = "f74cb717dc0fc6663f4ee3f8a75ead5be648559a772b7aec8c90dd50e0981990"
 
 [[files]]
 file = "servers.dat"

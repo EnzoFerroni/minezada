@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-38 capitulos, 807 missoes. Mods: 155 ok, 0 abaixo da meta, 0 faltando, 103 sem necessidade de missao. Traducao: 0 mods abaixo de 100% em pt-BR.
+38 capitulos, 807 missoes. Mods: 155 ok, 0 abaixo da meta, 0 faltando, 104 sem necessidade de missao. Traducao: 0 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -26,6 +26,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | FTB XMod Compat (`cf:889915`) | 0 | 5/1 | ok | - | Explorar, Primeiros passos |
 | Aprender e guias | Jade Addons (Neo/Forge) (`jade-addons-forge`) | 0 | 1/1 | ok | 100% | Primeiros passos |
 | Aprender e guias | Jade 🔍 (`jade`) | 0 | 1/1 | ok | 100% | Primeiros passos |
+| Aprender e guias | JEI Crafting Tree (`jei-crafting-tree`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Advancements (JEA) (`jea`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Archaeology (`just-enough-archaeology`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Beacons Reforged (`just-enough-beacons-reforged`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
