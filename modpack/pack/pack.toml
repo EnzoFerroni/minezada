@@ -1,19 +1,11 @@
 name = "Minezada"
-<<<<<<< HEAD
-version = "2026.12.13.4"
-=======
 version = "2026.12.13.5"
->>>>>>> a934ef8 (feat: mods de desempenho do servidor e de encantamento)
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-<<<<<<< HEAD
-hash = "8ed39da9284fc0530192079167e085ce4a23e2989aa072eacaa447581aaed3fe"
-=======
-hash = "67c34adc6bc7ca193c241a4f5687027218360bdc5384874535f139d5ff92973c"
->>>>>>> a934ef8 (feat: mods de desempenho do servidor e de encantamento)
+hash = "55546c38c602c26b67c2f2ccbed9ca7eb2da07d121828dcca7a39f7fddcd294b"
 
 [versions]
 minecraft = "1.21.1"

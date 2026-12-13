@@ -76,6 +76,8 @@ rechiseled | Cinzel que transforma blocos comuns em versões decoradas.
 twigs | Blocos de construção no estilo do jogo: pedrinhas, gravetos, colunas e lajotas.
 
 ## Comida e fazenda
+lets-do-herbalbrews | Chás e café: plante, seque e prepare bebidas com efeitos.
+lets-do-camping | Barraca, mochila e churrasqueira para acampar.
 farmers-delight | Culinária: plantações, panela, tábua de corte e dezenas de comidas novas.
 cultural-delights | Addon do Farmer's Delight: comidas de vários lugares do mundo.
 twilight-delight | Addon do Farmer's Delight: comidas e sobremesas da Twilight Forest.
@@ -172,6 +174,8 @@ jonns-trophies | Troféus de mobs para colecionar e enfeitar a base.
 better-archeology | Fósseis, artefatos e mais coisas para escavar com o pincel.
 
 ## Estruturas
+mmv-moogs-missing-villages | Vilas novas na selva e no pântano.
+mp-moogs-paths | Caminhos com cara de vanilla ligando as vilas e estruturas.
 dungeons-and-taverns | Tavernas, masmorras, casas de bruxa e mapas de tesouro vendidos por aldeões, no estilo vanilla.
 moogs-voyager-structures | Mais de 130 estruturas pequenas no estilo vanilla espalhadas pelo mundo.
 structory | Ruínas, acampamentos e construções abandonadas com clima e um pouco de história.
@@ -221,7 +225,19 @@ carry-on | Pegue baús e animais no colo (Shift + botão direito com as mãos va
 clumps | Junta as bolinhas de XP em uma só: menos lag.
 comforts | Saco de dormir e rede: dormir sem mudar o ponto de renascimento.
 trade-cycling | Botão para trocar as ofertas de um aldeão que ainda não negociou.
-easy-magic | A mesa de encantamento mostra exatamente quais encantamentos vai dar, deixa trocar as opções e guarda o item e o lápis-lazúli.
+inventory-profiles-next | Organiza o inventário e os baús com um botão e move itens em massa.
+shoulder-surfing-reloaded | Câmera em terceira pessoa (F5) por cima do ombro; segure o botão lateral do mouse para olhar em volta andando.
+legendary-tooltips | Descrição dos itens com moldura bonita conforme a raridade.
+item-borders | Borda colorida no slot conforme a raridade do item.
+advancement-plaques | Aviso de conquista mais bonito no topo da tela.
+better-stats | Tela de estatísticas mais completa e fácil de ler.
+better-beds | Camas mais leves e bonitas.
+leaves-be-gone | As folhas somem logo depois de cortar a árvore.
+boat-break-fix | Corrige o barco que quebra ao cair de certas alturas.
+reach-behind | O clique atravessa grama, flores e tochas e acerta o bloco de trás.
+new-health-bars | Barra de vida em cima dos mobs.
+death-finder | Ao morrer, mostra onde ficaram os seus itens.
+easy-magic |A mesa de encantamento mostra exatamente quais encantamentos vai dar, deixa trocar as opções e guarda o item e o lápis-lazúli.
 grind-enchantments | No rebolo: tire os encantamentos de um item para um livro, para passar a outro item.
 enchantment-transfer | Na bigorna: passe um encantamento escolhido de um item para um livro.
 enchanted-book-redesign | Livros encantados com cores diferentes conforme onde servem (arma, armadura, ferramenta).
@@ -291,7 +307,6 @@ moreculling | Deixa de desenhar faces de blocos que você não vê (folhas, vidr
 chunky | Pré-gera o mundo no servidor para não travar ao explorar terreno novo.
 lmd | Let Me Despawn: mob que pegou um item some normalmente (devolve o item no chão), menos mobs acumulados.
 servercore | Servidor mais leve: otimiza o tick de mobs, itens e o spawn.
-structure-layout-optimizer | Gera estruturas (vilas, torres, ruínas) mais rápido ao explorar terreno novo.
 spark | Mede o desempenho do servidor e do jogo para achar o que pesa.
 cf:1091339 | AllTheLeaks: conserta vazamentos de memória do jogo e dos mods (sessões longas sem encher a RAM).
 sodium | Deixa o jogo muito mais leve e com mais FPS.
