@@ -1,0 +1,94 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create_dreams_and_desires"
+	group: "75C4FBF5BDDE1148"
+	icon: { id: "dndesires:freezing_sail" }
+	id: "04C95C2C32D64E3D"
+	order_index: 38
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6BF5B515A5AC73B0"
+			rewards: [{ id: "16E7771185A1EC34", type: "xp", xp: 300 }, { id: "1AEB3784DD407259", table_id: 3468338482626281376L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "33A73BD642052E1B", item: { count: 1, id: "dndesires:freezing_sail" }, type: "item" }]
+			x: 0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["6BF5B515A5AC73B0"]
+			id: "0B59C7DC2E9813A8"
+			rewards: [{ id: "6D83A002504C845E", type: "xp", xp: 60 }]
+			tasks: [{ id: "533CCA66ED56BFC1", item: { count: 1, id: "dndesires:sanding_sail" }, type: "item" }]
+			x: 2d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0B59C7DC2E9813A8"]
+			id: "5686ED379A90752F"
+			rewards: [{ id: "7AF451DA2EE15D0C", type: "xp", xp: 60 }]
+			optional: true
+			tasks: [{ id: "1F0F7A9E45E89AF8", item: { count: 1, id: "dndesires:seething_sail" }, type: "item" }]
+			x: 4d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6BF5B515A5AC73B0"]
+			id: "10CF6C86C566D85F"
+			rewards: [{ id: "2138CB2B44631EA9", type: "xp", xp: 300 }, { id: "33F0CDDCD51A9C82", table_id: 3468338482626281376L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "1AC26B8F348A29B1", item: { count: 1, id: "dndesires:hydraulic_press" }, type: "item" }]
+			x: 2d
+			y: 3d
+		}
+		{
+			dependencies: ["10CF6C86C566D85F"]
+			id: "6BFDBDBBF6A983E6"
+			rewards: [{ id: "4FE1D375F69D0281", type: "xp", xp: 60 }]
+			optional: true
+			tasks: [{ id: "58D8E90FCB17CA14", item: { count: 1, id: "dndesires:industrial_fan" }, type: "item" }]
+			x: 4d
+			y: 3d
+		}
+		{
+			dependencies: ["6BF5B515A5AC73B0"]
+			id: "50325B791736CE73"
+			rewards: [{ id: "4D33146E391D53A9", type: "xp", xp: 300 }, { id: "7E70E27E51F2A07F", table_id: 3468338482626281376L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "40C5197DB5359022", item: { count: 1, id: "dndesires:stirling_engine" }, type: "item" }]
+			x: 2d
+			y: 4.5d
+		}
+		{
+			dependencies: ["50325B791736CE73"]
+			id: "1709E39D77CC194C"
+			rewards: [{ id: "648A156C8A613641", type: "xp", xp: 60 }]
+			tasks: [{ id: "45B8E49C32C092DE", item: { count: 1, id: "dndesires:handheld_drill" }, type: "item" }]
+			x: 4d
+			y: 4.5d
+		}
+		{
+			dependencies: ["1709E39D77CC194C"]
+			id: "594B418F25EE8551"
+			rewards: [{ id: "0C9F5A99B0AE0C1E", type: "xp", xp: 60 }]
+			optional: true
+			tasks: [{ id: "7777CD8771317A55", item: { count: 1, id: "dndesires:handheld_saw" }, type: "item" }]
+			x: 6d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6BF5B515A5AC73B0"]
+			id: "0A058744BB36E323"
+			rewards: [{ id: "4A924BF924BF7235", type: "xp", xp: 300 }, { id: "505A8E87E5E64DB2", table_id: 3468338482626281376L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "69C23778C3ECA845", item: { count: 1, id: "dndesires:vanilla_milkshake" }, type: "item" }]
+			x: 2d
+			y: 0d
+		}
+	]
+}

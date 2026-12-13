@@ -1,0 +1,138 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "nunca_joguei_minecraft"
+	group: "2A64FDD2182C23F1"
+	icon: { id: "minecraft:grass_block" }
+	id: "3E9DF1CCD991257B"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "29FDFF49B2FBA205"
+			rewards: [{ id: "4BDC8D2B63F46E8F", type: "xp", xp: 75 }, { id: "0C5F64ED3F0BDDB1", table_id: 5197494948713895702L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "5535A9FDEA198C7E", type: "checkmark" }]
+			x: 0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["29FDFF49B2FBA205"]
+			id: "4BEA78BC01600BFD"
+			rewards: [{ id: "79625F765AF95915", type: "xp", xp: 15 }]
+			tasks: [{ id: "737FD11293F3CB71", type: "checkmark" }]
+			x: 2d
+			y: 3d
+		}
+		{
+			dependencies: ["4BEA78BC01600BFD"]
+			id: "1C0EA22B9F002733"
+			rewards: [{ id: "768F6E357C13359A", type: "xp", xp: 15 }]
+			min_width: 220
+			tasks: [{ id: "76D270D26EB21DFE", type: "checkmark" }]
+			x: 4d
+			y: 3d
+		}
+		{
+			dependencies: ["1C0EA22B9F002733"]
+			id: "0924D953C1F5F8ED"
+			rewards: [{ id: "4AAF0E19C802DC44", type: "xp", xp: 15 }]
+			tasks: [{ id: "0C9615D394F2A22B", item: { count: 4, id: "minecraft:stick" }, type: "item" }]
+			x: 6d
+			y: 3d
+		}
+		{
+			dependencies: ["0924D953C1F5F8ED"]
+			id: "7E01E42C9A46FDAE"
+			rewards: [{ id: "502CA781C0554ACC", type: "xp", xp: 15 }]
+			tasks: [{ id: "3FB593BD1F4C86F9", item: { count: 1, id: "minecraft:crafting_table" }, type: "item" }]
+			x: 8d
+			y: 3d
+		}
+		{
+			dependencies: ["7E01E42C9A46FDAE"]
+			id: "666C329FC40FBBCF"
+			rewards: [{ id: "7946126FF3D57CED", type: "xp", xp: 15 }, { id: "6DFE0B86B6B7CB6C", item: { count: 4, id: "minecraft:stick" }, type: "item" }]
+			tasks: [{ id: "2D1B8FBE31053B01", item: { count: 1, id: "minecraft:wooden_pickaxe" }, type: "item" }]
+			x: 10d
+			y: 3.75d
+		}
+		{
+			dependencies: ["666C329FC40FBBCF"]
+			id: "328911F1307CE659"
+			rewards: [{ id: "2888A7FE46E96F6A", type: "xp", xp: 15 }]
+			tasks: [{ id: "0E8E5469AC671726", item: { count: 16, id: "minecraft:cobblestone" }, type: "item" }]
+			x: 12d
+			y: 3.75d
+		}
+		{
+			dependencies: ["328911F1307CE659"]
+			id: "3778D861B0A78464"
+			rewards: [{ id: "209D71AF815D6802", type: "xp", xp: 15 }]
+			tasks: [{ id: "226B49AC1C1C6AF1", item: { count: 1, id: "minecraft:stone_pickaxe" }, type: "item" }]
+			x: 14d
+			y: 3d
+		}
+		{
+			dependencies: ["328911F1307CE659"]
+			id: "6870EFBC745808BA"
+			rewards: [{ id: "450E7DB0CF934B76", type: "xp", xp: 15 }]
+			tasks: [{ id: "61FF9F13FC28FE50", item: { count: 1, id: "minecraft:furnace" }, type: "item" }]
+			x: 14d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6870EFBC745808BA"]
+			id: "5770D4CC48C8D1F0"
+			rewards: [{ id: "0BE58E36C28157A0", type: "xp", xp: 15 }]
+			tasks: [{ id: "0BC6A32BEA3D0153", item: { count: 16, id: "minecraft:torch" }, type: "item" }]
+			x: 16d
+			y: 4.5d
+		}
+		{
+			dependencies: ["29FDFF49B2FBA205"]
+			id: "75C6A942B9834C37"
+			rewards: [{ id: "717388920D6C7951", type: "xp", xp: 15 }]
+			tasks: [{ id: "79B1015A0C2DDCBD", type: "checkmark" }]
+			x: 2d
+			y: 0d
+		}
+		{
+			dependencies: ["7E01E42C9A46FDAE"]
+			id: "66525CADB258159E"
+			rewards: [{ id: "4A371078E2475D08", type: "xp", xp: 15 }]
+			tasks: [{ id: "49CC57B39CE34B37", item: { count: 1, id: "minecraft:chest" }, type: "item" }]
+			x: 10d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5770D4CC48C8D1F0"]
+			id: "40F5CB853E71DE80"
+			rewards: [{ id: "3870A64C554C863A", type: "xp", xp: 75 }, { id: "5930901338049A0C", item: { count: 8, id: "minecraft:bread" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ advancement: "minecraft:adventure/sleep_in_bed", criterion: "", id: "50A5F80EF18625A8", type: "advancement" }]
+			x: 18d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3778D861B0A78464"]
+			id: "5A556840CE58898C"
+			rewards: [{ id: "61DC2A366E7ED5D4", type: "xp", xp: 15 }]
+			tasks: [{ id: "6F328976C28EF59F", item: { count: 8, id: "minecraft:iron_ingot" }, type: "item" }]
+			x: 16d
+			y: 3d
+		}
+		{
+			dependencies: ["5A556840CE58898C", "40F5CB853E71DE80"]
+			id: "23116AB6A77D8ADF"
+			rewards: [{ id: "50B9611198E3C18D", type: "xp", xp: 75 }, { id: "0F86C8FDD55F4330", item: { count: 1, id: "minecraft:shield" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "02DEDE43A89A053E", item: { count: 1, id: "minecraft:iron_pickaxe" }, type: "item" }]
+			x: 20d
+			y: 3d
+		}
+	]
+}
