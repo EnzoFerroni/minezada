@@ -1006,6 +1006,11 @@ hash = "cc3d5c916ed434b7fffb21a68fd379df07aa6bd130aaab96a3dcdc135d9f456a"
 metafile = true
 
 [[files]]
+file = "mods/notimeout.pw.toml"
+hash = "bd0d320a97e64b161968187953f5cb1be8dcc0c5412f304bd588050f07457dbd"
+metafile = true
+
+[[files]]
 file = "mods/nullscape.pw.toml"
 hash = "07e7b871ed4aeefbb72793dd94ac9cfb75001b78434dee69f8f02d960c640f85"
 metafile = true
@@ -2270,7 +2275,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "ea828cf9e01e8a47f55abf90813813e8ce3d4583e1939a7041dfb169fe0a3390"
+hash = "1e486747c4bcf64349a82df7b883c6eba03f618c74d9d4ab85640a21622408e1"
 
 [[files]]
 file = "servers.dat"
