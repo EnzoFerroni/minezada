@@ -2328,6 +2328,10 @@ file = "resourcepacks/minezada-pt-br/assets/hats/lang/pt_br.json"
 hash = "72c54d5600a5c19a61d7af52dd70ac9bec43ae5629e4173972fadb3c63bd4dc2"
 
 [[files]]
+file = "resourcepacks/minezada-pt-br/assets/item_descriptions/lang/pt_br.json"
+hash = "af7bd0d4ec92b1e8ecd523cb7760c0724916e01121edc370dee88bcf8fe183d9"
+
+[[files]]
 file = "resourcepacks/minezada-pt-br/assets/jea/lang/pt_br.json"
 hash = "34e71e32ff85b355daa24eb574e46720f4afc44825b9c9ad48541c10ce68382e"
 
@@ -2582,7 +2586,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "32f51a55e34750f26e3c87d44f673895d48ed3fee72442c4558573cde34a999e"
+hash = "f183d57df4024c8205a13804ff8060acf740e79a90580b6a84b23eebcc86719f"
 
 [[files]]
 file = "servers.dat"
