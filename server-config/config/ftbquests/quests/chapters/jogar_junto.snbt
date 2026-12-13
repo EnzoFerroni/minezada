@@ -20,7 +20,9 @@
 		{
 			dependencies: ["7D21D0370D9584DF"]
 			id: "71065BAEE6AA8765"
-			rewards: [{ id: "6B3E42FC80AC7F9C", type: "xp", xp: 15 }]
+			rewards: [{ id: "6B3E42FC80AC7F9C", type: "xp", xp: 75 }, { id: "71AF7BEECB530297", table_id: 5197494948713895702L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
 			tasks: [{ id: "2F254D3BF54F421B", type: "checkmark" }]
 			x: 2d
 			y: 1.5d
@@ -28,7 +30,9 @@
 		{
 			dependencies: ["71065BAEE6AA8765"]
 			id: "4C66431652609E42"
-			rewards: [{ id: "08E358109C29D199", type: "xp", xp: 15 }]
+			rewards: [{ id: "08E358109C29D199", type: "xp", xp: 75 }, { id: "43744674BC22307D", table_id: 5197494948713895702L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
 			tasks: [{ id: "41D9422F66648E3C", type: "checkmark" }]
 			x: 4d
 			y: 1.5d
@@ -36,7 +40,9 @@
 		{
 			dependencies: ["7D21D0370D9584DF"]
 			id: "4B170B6D1700B73F"
-			rewards: [{ id: "1F7493D83E1A9050", type: "xp", xp: 15 }]
+			rewards: [{ id: "1F7493D83E1A9050", type: "xp", xp: 75 }, { id: "49098D710FEDA513", table_id: 5197494948713895702L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
 			tasks: [{ id: "65D81552CAEE1316", type: "checkmark" }]
 			x: 2d
 			y: 0.0d

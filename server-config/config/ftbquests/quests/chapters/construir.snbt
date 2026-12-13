@@ -47,7 +47,9 @@
 		{
 			dependencies: ["24EE59817D3CC496"]
 			id: "28C9F0C287082F70"
-			rewards: [{ id: "7A8FA86D1DDDD9C1", type: "xp", xp: 15 }]
+			rewards: [{ id: "7A8FA86D1DDDD9C1", type: "xp", xp: 75 }, { id: "434B5B7A9752F686", table_id: 5197494948713895702L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
 			tasks: [{ id: "288D9ABDDC2D2DDF", item: { count: 8, id: "mcwroofs:oak_roof" }, type: "item" }]
 			x: 2d
 			y: 0.0d
@@ -94,7 +96,9 @@
 		{
 			dependencies: ["24EE59817D3CC496"]
 			id: "2273EE0F20F897A0"
-			rewards: [{ id: "7AB0814D7E83EAA7", type: "xp", xp: 15 }]
+			rewards: [{ id: "7AB0814D7E83EAA7", type: "xp", xp: 75 }, { id: "1E02257021E32662", table_id: 5197494948713895702L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
 			tasks: [{ id: "2AB1C2282E1068A9", item: { count: 1, id: "mcwfurnitures:oak_chair" }, type: "item" }]
 			x: 2d
 			y: 8d
@@ -139,7 +143,9 @@
 		{
 			dependencies: ["24EE59817D3CC496"]
 			id: "0ABD29E83E16B4DF"
-			rewards: [{ id: "788373D0BB3AB4B3", type: "xp", xp: 15 }]
+			rewards: [{ id: "788373D0BB3AB4B3", type: "xp", xp: 75 }, { id: "44DFEF72C3BBD9E9", table_id: 5197494948713895702L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
 			tasks: [{ id: "4ED876AA81943680", item: { count: 1, id: "supplementaries:jar" }, type: "item" }]
 			x: 2d
 			y: 12.25d
@@ -233,7 +239,9 @@
 		{
 			dependencies: ["24EE59817D3CC496"]
 			id: "5F3D4845387E1C5B"
-			rewards: [{ id: "75F060763C7ADD13", type: "xp", xp: 15 }]
+			rewards: [{ id: "75F060763C7ADD13", type: "xp", xp: 75 }, { id: "6FCD6B4DD542393D", table_id: 5197494948713895702L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
 			tasks: [{ id: "0AC59E4EAE2629B8", type: "checkmark" }]
 			x: 2d
 			y: 17d
@@ -250,7 +258,9 @@
 		{
 			dependencies: ["24EE59817D3CC496"]
 			id: "75FBB2A448E5B748"
-			rewards: [{ id: "10127980F1D8293C", type: "xp", xp: 15 }]
+			rewards: [{ id: "10127980F1D8293C", type: "xp", xp: 75 }, { id: "05B2060C777B2B4E", table_id: 5197494948713895702L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
 			tasks: [{ id: "4253346757D329FB", item: { count: 1, id: "twigs:twig" }, type: "item" }]
 			x: 14d
 			y: 3.0d

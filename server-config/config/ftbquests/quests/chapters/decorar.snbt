@@ -13,6 +13,7 @@
 			rewards: [{ id: "0AA6B77EC140821A", type: "xp", xp: 75 }, { id: "159BA7F68C215A25", table_id: 5197494948713895702L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "1329054A5524CC1F", type: "checkmark" }]
 			x: 0d
 			y: 0d
@@ -20,7 +21,9 @@
 		{
 			dependencies: ["3A96F0EDB3B0AC47"]
 			id: "79F414218E7B00ED"
-			rewards: [{ id: "063E0113B2E724E5", type: "xp", xp: 15 }]
+			rewards: [{ id: "063E0113B2E724E5", type: "xp", xp: 75 }, { id: "08B9FB861BBB8B5F", table_id: 5197494948713895702L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
 			tasks: [{ id: "5C9F610D85768A95", item: { count: 8, id: "mcwroofs:oak_roof" }, type: "item" }]
 			x: 2d
 			y: 3.75d
@@ -106,7 +109,9 @@
 		{
 			dependencies: ["3A96F0EDB3B0AC47"]
 			id: "5098BD8F697EC7AD"
-			rewards: [{ id: "5E7D50F6B3955DBD", type: "xp", xp: 15 }]
+			rewards: [{ id: "5E7D50F6B3955DBD", type: "xp", xp: 75 }, { id: "52563567C04FB909", table_id: 5197494948713895702L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
 			tasks: [{ id: "203C3D43B5098109", item: { count: 1, id: "mcwfurnitures:oak_wardrobe" }, type: "item" }]
 			x: 2d
 			y: 11.75d
@@ -185,7 +190,9 @@
 		{
 			dependencies: ["3A96F0EDB3B0AC47"]
 			id: "47808FABC0689684"
-			rewards: [{ id: "10A59440A33A2F7A", type: "xp", xp: 15 }]
+			rewards: [{ id: "10A59440A33A2F7A", type: "xp", xp: 75 }, { id: "0B4192DC7818B271", table_id: 5197494948713895702L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
 			tasks: [{ id: "08AB5B25B1883AB9", item: { count: 4, id: "mcwwindows:oak_window" }, type: "item" }]
 			x: 14d
 			y: 2.25d
@@ -508,7 +515,9 @@
 		{
 			dependencies: ["3A96F0EDB3B0AC47"]
 			id: "15691675E696E283"
-			rewards: [{ id: "091A1B9A4A271E33", type: "xp", xp: 15 }]
+			rewards: [{ id: "091A1B9A4A271E33", type: "xp", xp: 75 }, { id: "5A22AA49912344AD", table_id: 5197494948713895702L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
 			tasks: [{ id: "5628C2DA7131DEB4", item: { count: 1, id: "handcrafted:oak_couch" }, type: "item" }]
 			x: 26d
 			y: 9.25d
@@ -639,7 +648,9 @@
 		{
 			dependencies: ["3A96F0EDB3B0AC47"]
 			id: "75C374BE2B147B58"
-			rewards: [{ id: "2D3879D3219F03D9", type: "xp", xp: 15 }]
+			rewards: [{ id: "2D3879D3219F03D9", type: "xp", xp: 75 }, { id: "1026A764888D5B99", table_id: 5197494948713895702L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
 			tasks: [{ id: "080F537ED9CBA002", item: { count: 1, id: "buildinggadgets2:gadget_building" }, type: "item" }]
 			x: 26d
 			y: 14.0d
@@ -677,7 +688,9 @@
 		{
 			dependencies: ["3A96F0EDB3B0AC47"]
 			id: "20EF887D3EB46825"
-			rewards: [{ id: "5F06F0B4BBA1F1FF", type: "xp", xp: 15 }]
+			rewards: [{ id: "5F06F0B4BBA1F1FF", type: "xp", xp: 75 }, { id: "030F74F4E2A80FDE", table_id: 5197494948713895702L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
 			tasks: [{ id: "4A6F9CCA3E16BDC4", item: { count: 1, id: "mcwlights:classic_street_lamp" }, type: "item" }]
 			x: 38d
 			y: 1.5d

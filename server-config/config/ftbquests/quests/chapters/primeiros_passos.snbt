@@ -21,7 +21,10 @@
 		{
 			dependencies: ["692EB052F9F3B141"]
 			id: "283402502454BC29"
-			rewards: [{ id: "368781D8DA3337FD", type: "xp", xp: 15 }]
+			rewards: [{ id: "368781D8DA3337FD", type: "xp", xp: 75 }, { id: "04BAB9FD1060D3D1", table_id: 5197494948713895702L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "435DBB4E0ECAEC0E", type: "checkmark" }]
 			x: 2d
 			y: 0.0d
@@ -47,7 +50,10 @@
 		{
 			dependencies: ["692EB052F9F3B141"]
 			id: "0E19EE28A91186E6"
-			rewards: [{ id: "41050A6348AB36FB", type: "xp", xp: 15 }]
+			rewards: [{ id: "41050A6348AB36FB", type: "xp", xp: 75 }, { id: "45214A98099DCEFD", table_id: 5197494948713895702L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "2C05ACA0A5904912", type: "checkmark" }]
 			x: 2d
 			y: 4.5d
@@ -65,6 +71,7 @@
 			dependencies: ["0003CE0F6AE91DC0"]
 			id: "50A4703D190E18DE"
 			rewards: [{ id: "7E4D018A3C00BDB3", type: "xp", xp: 15 }, { id: "69B5EFC819B2DF1C", item: { count: 2, id: "minecraft:ender_pearl" }, type: "item" }]
+			min_width: 220
 			tasks: [{ id: "776F6F755B0BB8E1", item: { count: 1, id: "waystones:waystone" }, type: "item" }]
 			x: 5.5d
 			y: 3d
@@ -74,6 +81,7 @@
 			dependencies: ["692EB052F9F3B141"]
 			id: "712E2F6300ED0812"
 			rewards: [{ id: "7726141B4AA4ED63", type: "xp", xp: 15 }]
+			min_width: 220
 			tasks: [{ id: "4726B4A82CC579C6", type: "checkmark" }]
 			x: 5d
 			y: 0d
@@ -83,6 +91,7 @@
 			dependencies: ["0003CE0F6AE91DC0"]
 			id: "3772DD21EE451560"
 			rewards: [{ id: "0CB58CB6D329182C", type: "xp", xp: 15 }, { id: "0F1AFD786C6AAB8E", item: { count: 4, id: "minecraft:golden_carrot" }, type: "item" }]
+			min_width: 220
 			tasks: [{ id: "4EF0CFA010AAF91C", item: { count: 1, id: "farmersdelight:cooking_pot" }, type: "item" }]
 			x: 7d
 			y: 3d
@@ -111,6 +120,7 @@
 			dependencies: ["692EB052F9F3B141"]
 			id: "35B5A51B8EC8B211"
 			rewards: [{ id: "63C3FEB8714FBD50", type: "xp", xp: 15 }]
+			min_width: 220
 			optional: true
 			tasks: [{ id: "7BC69337705E367E", type: "checkmark" }]
 			x: 2d
@@ -130,7 +140,9 @@
 		{
 			dependencies: ["692EB052F9F3B141"]
 			id: "5E170B5BFD87255E"
-			rewards: [{ id: "7E3DB6EBC1D1D602", type: "xp", xp: 15 }]
+			rewards: [{ id: "7E3DB6EBC1D1D602", type: "xp", xp: 75 }, { id: "175755DEF9018DCD", table_id: 5197494948713895702L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
 			tasks: [{ id: "7FC70E0E659F2F45", type: "checkmark" }]
 			x: 2d
 			y: 6d

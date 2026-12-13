@@ -13,6 +13,7 @@
 			rewards: [{ id: "2F410F8F67BAE189", type: "xp", xp: 300 }, { id: "03E7F83AB7B59EFD", item: { count: 16, id: "mysticalagriculture:inferium_essence" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "24C067FFFE2F9B56", item: { count: 16, id: "mysticalagriculture:inferium_essence" }, type: "item" }]
 			x: 0d
 			y: 4.5d
@@ -40,6 +41,7 @@
 			rewards: [{ id: "4E949F20B42E76A5", type: "xp", xp: 300 }, { id: "2E691BC6DD82F550", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "59550852641C6C34", item: { count: 1, id: "mysticalagriculture:infusion_crystal" }, type: "item" }]
 			x: 4d
 			y: 5.25d

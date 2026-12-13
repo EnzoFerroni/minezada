@@ -13,6 +13,7 @@
 			rewards: [{ id: "42BE9E4D32CF8684", type: "xp", xp: 75 }, { id: "55BB61E765319B50", table_id: 5197494948713895702L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "3B07504926A50E03", type: "checkmark" }]
 			x: 0d
 			y: 0d
@@ -33,7 +34,7 @@
 			rewards: [{ id: "3AE060897B2F7A35", type: "xp", xp: 15 }, { id: "67F48A3EF33D6A06", item: { count: 8, id: "farmersdelight:straw" }, type: "item" }]
 			tasks: [{ id: "7B5220A577D226F5", item: { count: 1, id: "farmersdelight:flint_knife" }, type: "item" }]
 			x: 2d
-			y: 2.25d
+			y: 3d
 			hide_dependency_lines: true
 		}
 		{
@@ -42,7 +43,7 @@
 			rewards: [{ id: "66F5411B8F2B909E", type: "xp", xp: 15 }, { id: "242B4E4877813D77", item: { count: 1, id: "farmersdelight:iron_knife" }, type: "item" }]
 			tasks: [{ id: "66CB2E589BAC3C01", item: { count: 1, id: "farmersdelight:cutting_board" }, type: "item" }]
 			x: 4d
-			y: 3d
+			y: 2.25d
 		}
 		{
 			dependencies: ["1A06C261319C8017"]
@@ -50,16 +51,19 @@
 			rewards: [{ id: "393304E977D17968", type: "xp", xp: 15 }, { id: "76D7CDCBF42624E6", item: { count: 8, id: "minecraft:coal" }, type: "item" }]
 			tasks: [{ id: "290CBBBD201757DB", item: { count: 1, id: "farmersdelight:stove" }, type: "item" }]
 			x: 2d
-			y: 9.5d
+			y: 11.75d
 			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["2E7513D1359CBC3D"]
 			id: "0A7828646B97BEF9"
-			rewards: [{ id: "7731ECEDF85B0E9A", type: "xp", xp: 15 }, { id: "3D0C3748FEFFFCCF", item: { count: 8, id: "minecraft:bowl" }, type: "item" }]
+			rewards: [{ id: "7731ECEDF85B0E9A", type: "xp", xp: 75 }, { id: "3D0C3748FEFFFCCF", item: { count: 8, id: "minecraft:bowl" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "261622CC4B640C0E", item: { count: 1, id: "farmersdelight:cooking_pot" }, type: "item" }]
 			x: 4d
-			y: 10.25d
+			y: 12.5d
 		}
 		{
 			dependencies: ["2E7513D1359CBC3D"]
@@ -67,7 +71,7 @@
 			rewards: [{ id: "56FA3EE4FAE7E9C6", type: "xp", xp: 15 }, { id: "5D6FB448B6C1A409", item: { count: 2, id: "farmersdelight:bacon_and_eggs" }, type: "item" }]
 			tasks: [{ id: "6F1653F1827549CA", item: { count: 1, id: "farmersdelight:skillet" }, type: "item" }]
 			x: 4d
-			y: 5d
+			y: 6.5d
 		}
 		{
 			dependencies: ["0A7828646B97BEF9"]
@@ -76,7 +80,7 @@
 			optional: true
 			tasks: [{ id: "2A3E960E354D3286", item: { count: 1, id: "farmersdelight:roast_chicken_block" }, type: "item" }]
 			x: 6d
-			y: 6.5d
+			y: 8d
 		}
 		{
 			dependencies: ["1A06C261319C8017"]
@@ -102,7 +106,15 @@
 			rewards: [{ id: "270F1EBBB4AB1711", type: "xp", xp: 15 }, { id: "472308F563F90D46", item: { count: 8, id: "farmersdelight:rope" }, type: "item" }]
 			tasks: [{ id: "71F998EADADC8ADD", item: { count: 4, id: "farmersdelight:rice" }, type: "item" }]
 			x: 4d
-			y: 1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["14EA467B6FBF8668"]
+			id: "6D670C80EE92F848"
+			rewards: [{ id: "15845B7ED3F55A50", type: "xp", xp: 15 }]
+			tasks: [{ id: "7E01B8CFAF0C78CE", type: "checkmark" }]
+			x: 6d
+			y: 4.5d
 		}
 		{
 			dependencies: ["1A06C261319C8017"]
@@ -129,6 +141,7 @@
 			dependencies: ["1A06C261319C8017"]
 			id: "4EBD5BC9FC0C21E4"
 			rewards: [{ id: "547A636B406F0DC2", type: "xp", xp: 15 }, { id: "2B7FA843CE9D7450", item: { count: 1, id: "croptopia:cooking_pot" }, type: "item" }]
+			min_width: 220
 			tasks: [{ id: "5069FCC23DAD0CFD", item: { count: 4, id: "croptopia:salt" }, type: "item" }]
 			x: 14d
 			y: 10d
@@ -158,7 +171,7 @@
 			optional: true
 			tasks: [{ id: "3538CCFFD3E8F01B", item: { count: 1, id: "storagedelight:oak_drawer" }, type: "item" }]
 			x: 6d
-			y: 9.5d
+			y: 11d
 		}
 		{
 			dependencies: ["0A7828646B97BEF9"]
@@ -166,9 +179,10 @@
 			rewards: [{ id: "2371AFDDBBCC56F6", type: "xp", xp: 75 }, { id: "1474E2E3175256EF", item: { count: 1, id: "cookingforblockheads:white_fridge" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "6F98832948D3BE0A", item: { count: 1, id: "cookingforblockheads:cooking_table" }, type: "item" }]
 			x: 6d
-			y: 12.5d
+			y: 14.75d
 		}
 		{
 			dependencies: ["4B167245EDBCA310"]
@@ -176,7 +190,7 @@
 			rewards: [{ id: "710FD11B9B39031E", type: "xp", xp: 15 }, { id: "061486DCA7BB94A6", item: { count: 1, id: "cookingforblockheads:milk_jar" }, type: "item" }]
 			tasks: [{ id: "00D5C8026044816B", item: { count: 1, id: "cookingforblockheads:sink" }, type: "item" }]
 			x: 8d
-			y: 11d
+			y: 12.5d
 		}
 		{
 			dependencies: ["4B167245EDBCA310"]
@@ -185,12 +199,13 @@
 			optional: true
 			tasks: [{ id: "45DDC7A08EEFE977", item: { count: 1, id: "cookingforblockheads:ice_unit" }, type: "item" }]
 			x: 8d
-			y: 12.5d
+			y: 14d
 		}
 		{
 			dependencies: ["5FD2BAC2E30B4AA8"]
 			id: "560E86939E9F32B8"
 			rewards: [{ id: "1BC34C7BC73741C8", type: "xp", xp: 15 }, { id: "73097042F4C31443", item: { count: 2, id: "farmersdelight:rich_soil" }, type: "item" }]
+			min_width: 220
 			tasks: [{ id: "14184BD8CFE7DA54", item: { count: 1, id: "botanypots:terracotta_botany_pot" }, type: "item" }]
 			x: 16d
 			y: 4.5d
@@ -209,10 +224,11 @@
 			dependencies: ["0A7828646B97BEF9"]
 			id: "1FF26F89EA731135"
 			rewards: [{ id: "0BF058B5966A9388", type: "xp", xp: 15 }]
+			min_width: 220
 			optional: true
 			tasks: [{ id: "56B1233ABA33A8E4", item: { count: 1, id: "oceansdelight:squid_rings" }, type: "item" }]
 			x: 6d
-			y: 8d
+			y: 9.5d
 		}
 		{
 			dependencies: ["76DC6C83A5F3D648"]
@@ -221,7 +237,16 @@
 			optional: true
 			tasks: [{ id: "5E17A7BDACA45930", item: { count: 1, id: "sliceanddice:slicer" }, type: "item" }]
 			x: 6d
-			y: 3d
+			y: 2.25d
+		}
+		{
+			dependencies: ["7CE52A154AEA62ED"]
+			id: "1F62223CE0EDAEE2"
+			rewards: [{ id: "30A8EB607E95202D", type: "xp", xp: 15 }]
+			optional: true
+			tasks: [{ id: "5D21C28132802B26", item: { count: 1, id: "sliceanddice:sprinkler" }, type: "item" }]
+			x: 8d
+			y: 1.5d
 		}
 		{
 			dependencies: ["7CE52A154AEA62ED"]
@@ -292,7 +317,16 @@
 			rewards: [{ id: "1BB722CEA0D56370", type: "xp", xp: 15 }, { id: "6AD2E180B53E9CE8", item: { count: 1, id: "cookingforblockheads:toaster" }, type: "item" }]
 			tasks: [{ id: "75249F8E3279097D", item: { count: 1, id: "cookingforblockheads:counter" }, type: "item" }]
 			x: 8d
-			y: 14d
+			y: 16.25d
+		}
+		{
+			dependencies: ["7ACBD6C0402F56E2"]
+			id: "22007A0E0BAD5BE3"
+			rewards: [{ id: "67705DB3EA1F1173", type: "xp", xp: 15 }]
+			optional: true
+			tasks: [{ id: "7E4B3EA5E7C38F9C", item: { count: 1, id: "cookingforblockheads:toaster" }, type: "item" }]
+			x: 10d
+			y: 15.5d
 		}
 		{
 			dependencies: ["7ACBD6C0402F56E2"]
@@ -301,7 +335,7 @@
 			optional: true
 			tasks: [{ id: "399407BF964C952D", item: { count: 1, id: "cookingforblockheads:spice_rack" }, type: "item" }]
 			x: 10d
-			y: 14d
+			y: 17d
 		}
 		{
 			dependencies: ["230395E0CA029A36"]
@@ -309,7 +343,7 @@
 			rewards: [{ id: "5C2475F573D47746", type: "xp", xp: 15 }]
 			tasks: [{ id: "1E32DCE9890F8F36", item: { count: 1, id: "storagedelight:oak_drawer_with_door" }, type: "item" }]
 			x: 8d
-			y: 9.5d
+			y: 11d
 		}
 		{
 			dependencies: ["53F6268AC93A55DA"]
@@ -318,7 +352,7 @@
 			optional: true
 			tasks: [{ id: "520FDB4B7787BE66", item: { count: 1, id: "storagedelight:oak_bookshelf_with_door" }, type: "item" }]
 			x: 10d
-			y: 9.5d
+			y: 11d
 		}
 		{
 			dependencies: ["560E86939E9F32B8"]

@@ -20,7 +20,9 @@
 		{
 			dependencies: ["57D6F9512FCCBCB1"]
 			id: "445AEC5920F30E30"
-			rewards: [{ id: "469F6EBCEFFB0959", type: "xp", xp: 30 }]
+			rewards: [{ id: "469F6EBCEFFB0959", type: "xp", xp: 150 }, { id: "0C02693DF5163D7D", table_id: 2055784547218021831L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
 			tasks: [{ id: "0ECC0C35B19BC9B2", item: { count: 1, id: "easy_villagers:villager" }, type: "item" }]
 			x: 2d
 			y: 2.25d
@@ -76,7 +78,9 @@
 		{
 			dependencies: ["57D6F9512FCCBCB1"]
 			id: "087EBF8973E9E5DB"
-			rewards: [{ id: "3D80D02344B404E7", type: "xp", xp: 30 }]
+			rewards: [{ id: "3D80D02344B404E7", type: "xp", xp: 150 }, { id: "34A2012A4D8DE0AD", table_id: 2055784547218021831L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
 			tasks: [{ id: "69B277D3F0109A66", item: { count: 1, id: "mobcapturingtool:mob_capturing_tool" }, type: "item" }]
 			x: 2d
 			y: 0d

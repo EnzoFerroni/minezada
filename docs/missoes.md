@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-42 capitulos, 887 missoes. Mods: 178 ok, 0 abaixo da meta, 0 faltando, 111 sem necessidade de missao. Traducao: 15 mods abaixo de 100% em pt-BR.
+42 capitulos, 890 missoes. Mods: 178 ok, 0 abaixo da meta, 0 faltando, 111 sem necessidade de missao. Traducao: 15 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -68,7 +68,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Comida e fazenda | [Let's Do] HerbalBrews (`lets-do-herbalbrews`) | 45 | 10/5 | ok | 0% | Cozinha e fazenda, Primeiros passos |
 | Comida e fazenda | [Let's Do] Vinery (`lets-do-vinery`) | 182 | 10/10 | ok | 100% | Cozinha e fazenda |
 | Comida e fazenda | Botany Pots (`botany-pots`) | 183 | 4/4 | ok | 100% | Cozinha e fazenda |
-| Comida e fazenda | Cooking for Blockheads (`cf:231484`) | 146 | 5/5 | ok | 100% | Cozinha e fazenda |
+| Comida e fazenda | Cooking for Blockheads (`cf:231484`) | 146 | 6/5 | ok | 100% | Cozinha e fazenda |
 | Comida e fazenda | Croptopia (`cf:415438`) | 537 | 8/8 | ok | 100% | Cozinha e fazenda, Volta ao mundo |
 | Comida e fazenda | Cultural Delights (`cultural-delights`) | 179 | 16/10 | ok | 100% | Construir, Cozinha e fazenda, Primeiros passos |
 | Comida e fazenda | Display Delight (`display-delight`) | 399 | 10/10 | ok | 100% | Cozinha e fazenda, Primeiros passos |
@@ -114,7 +114,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Create: addons | Create Jetpack (`create-jetpack`) | 6 | 3/3 | ok | 100% | Create: addons |
 | Create: addons | Create Ore Excavation (`create-ore-excavation`) | 14 | 3/3 | ok | 100% | Create: addons |
 | Create: addons | Create Railways Navigator (`create-railways-navigator`) | 11 | 3/3 | ok | 100% | Create: addons |
-| Create: addons | Create Slice & Dice (`slice-and-dice`) | 4 | 7/3 | ok | 100% | Cozinha e fazenda, Create: addons |
+| Create: addons | Create Slice & Dice (`slice-and-dice`) | 4 | 8/3 | ok | 100% | Cozinha e fazenda, Create: addons |
 | Create: addons | Create: Central Kitchen (`create-central-kitchen`) | 0 | 13/1 | ok | 100% | Cozinha e fazenda, Create: addons, Primeiros passos |
 | Create: addons | Create: Connected (`create-connected`) | 121 | 10/5 | ok | 100% | Create: addons |
 | Create: addons | Create: Copycats+ (`copycats`) | 48 | 2/2 | ok | 100% | Create: addons |

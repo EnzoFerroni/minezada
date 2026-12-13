@@ -30,7 +30,9 @@
 		{
 			dependencies: ["709A1A630889A48A"]
 			id: "4ADAEBCD1EB47A95"
-			rewards: [{ id: "6A8DF806CAEE5CE3", type: "xp", xp: 15 }, { id: "1D67E840CBA48E5A", item: { count: 8, id: "adorablehamsterpets:sliced_cucumber" }, type: "item" }]
+			rewards: [{ id: "6A8DF806CAEE5CE3", type: "xp", xp: 75 }, { id: "1D67E840CBA48E5A", item: { count: 8, id: "adorablehamsterpets:sliced_cucumber" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
 			tasks: [{ advancement: "adorablehamsterpets:husbandry/tame_hamster", criterion: "", id: "189ADEBE60CE4380", type: "advancement" }]
 			x: 2d
 			y: 3.75d
@@ -112,7 +114,9 @@
 		{
 			dependencies: ["709A1A630889A48A"]
 			id: "0A838F3BD45A0086"
-			rewards: [{ id: "6D363F96114148C4", type: "xp", xp: 15 }]
+			rewards: [{ id: "6D363F96114148C4", type: "xp", xp: 75 }, { id: "6751465B23DF85D4", table_id: 5197494948713895702L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
 			tasks: [{ id: "76C1451F34634EFB", item: { count: 1, id: "naturalist:capture_net" }, type: "item" }]
 			x: 2d
 			y: 10.75d
@@ -139,7 +143,9 @@
 		{
 			dependencies: ["709A1A630889A48A"]
 			id: "1BC70B92D74B0EE0"
-			rewards: [{ id: "13015A2454F1D269", type: "xp", xp: 15 }]
+			rewards: [{ id: "13015A2454F1D269", type: "xp", xp: 75 }, { id: "05B8FCA753E28DC8", table_id: 5197494948713895702L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
 			tasks: [{ advancement: "friendsandfoes:adventure/summon_copper_golem", criterion: "", id: "17C7D4EF87054972", type: "advancement" }]
 			x: 2d
 			y: 14.25d
