@@ -968,6 +968,42 @@
 	quest.72ED106D1CF93B4F.title: "Domar um dragão"
 	quest.72ED106D1CF93B4F.quest_subtitle: "Dragon Mounts"
 	quest.72ED106D1CF93B4F.quest_desc: ["Dragão adulto se doma dando &epeixe&r até aparecerem corações.", "", "Coloque uma &esela&r e monte: &eespaço&r sobe, &eShift&r desce. O &eapito&r chama o dragão de longe."]
+	chapter.35C8E53E2B59B9B9.title: "Bichos em um bloco"
+	chapter.35C8E53E2B59B9B9.chapter_subtitle: ["Aldeões, golens e fazendas sem bicho solto"]
+	quest.57D6F9512FCCBCB1.title: "Fazenda sem bagunça"
+	quest.57D6F9512FCCBCB1.quest_subtitle: "Leia antes"
+	quest.57D6F9512FCCBCB1.quest_desc: ["Fazendas de bicho normais precisam de muito espaço e deixam o servidor lento.", "", "Aqui você guarda o &ebicho dentro de um bloco&r: o aldeão vira item, o golem trabalha em uma caixa, a vaca dá leite e carne dentro de uma máquina.", "", "Quando terminar de ler, clique em &aConcluir&r."]
+	quest.445AEC5920F30E30.title: "Aldeão no bolso"
+	quest.445AEC5920F30E30.quest_subtitle: "Easy Villagers"
+	quest.445AEC5920F30E30.quest_desc: ["Agache (&eShift&r) e clique com o botão direito em um &ealdeão&r: ele vira um item. Clique no chão para soltar.", "", "Objetivo: pegar um aldeão."]
+	quest.7984EC01842FD988.title: "Troca segura"
+	quest.7984EC01842FD988.quest_desc: ["O &ebloco de troca&r guarda o aldeão: ele não foge, não leva dano e repõe as trocas sozinho.", "", "Ponha o aldeão dentro e uma estação de trabalho (ex.: mesa de cartografia) para dar a profissão.", "", "Objetivo: fazer o bloco de troca."]
+	quest.02B76E4A9AF2D879.title: "Troca automática"
+	quest.02B76E4A9AF2D879.quest_desc: ["O &etrocador automático&r faz a troca sozinho. Ponha os itens por cima com um funil e tire o resultado por baixo."]
+	quest.237EE5A970D34D1B.title: "Golem em uma caixa"
+	quest.237EE5A970D34D1B.quest_subtitle: "Ferro sem fim"
+	quest.237EE5A970D34D1B.quest_desc: ["A &efazenda de ferro&r tem um aldeão e um zumbi dentro: o aldeão chama um golem e o golem solta &eferro&r.", "", "Ponha um funil e um baú embaixo para juntar o ferro.", "", "Objetivo: fazer a fazenda de ferro."]
+	quest.2EF2A98548B159AF.title: "Horta com aldeão"
+	quest.2EF2A98548B159AF.quest_desc: ["O &efazendeiro&r em um bloco: um aldeão planta e colhe dentro dele."]
+	quest.7683E87C1DCD2894.title: "Mais aldeões"
+	quest.7683E87C1DCD2894.quest_desc: ["O &ecriadouro&r faz bebês com dois aldeões e comida. O &eincubador&r faz o bebê crescer."]
+	quest.087EBF8973E9E5DB.title: "Ferramenta de captura"
+	quest.087EBF8973E9E5DB.quest_subtitle: "Mob Capturing Tool"
+	quest.087EBF8973E9E5DB.quest_desc: ["Clique em quase qualquer bicho com a &eferramenta de captura&r: ele fica guardado dentro. Clique em um bloco para soltar.", "", "Chefes não entram. Bom para levar pets e animais para casa.", "", "Objetivo: fazer a ferramenta de captura."]
+	quest.4DAA4A66F9CCA59B.title: "Rede de captura"
+	quest.4DAA4A66F9CCA59B.quest_subtitle: "Easy Mob Farm"
+	quest.4DAA4A66F9CCA59B.quest_desc: ["A &erede de captura&r pega um bicho e guarda em um &ecartão&r para a fazenda. Bicho forte precisa estar fraco antes (bata nele primeiro).", "", "Tem redes melhores para bichos maiores: gaiola de ferro, cristal e corrente. Veja no JEI.", "", "Objetivo: fazer a rede de captura."]
+	quest.0060BB7EDAC1BDCF.title: "Primeiro bicho capturado"
+	quest.0060BB7EDAC1BDCF.quest_desc: ["Clique em um bicho com a rede. Ele vira um &ecartão com o bicho&r.", "", "Capturou? Clique em &aConcluir&r."]
+	quest.77693C5EABE4B5C0.title: "Fazenda de bicho"
+	quest.77693C5EABE4B5C0.quest_subtitle: "Drops sem bicho solto"
+	quest.77693C5EABE4B5C0.quest_desc: ["Ponha o cartão na &efazenda&r. Ela produz os drops do bicho sem ele existir no mundo.", "", "Cada fazenda dá bônus para um tipo: a das planícies para vaca, porco, ovelha e galinha; a da caverna para monstros comuns; tem de deserto, selva, oceano, Nether e End. Veja todas no JEI.", "", "Objetivo: fazer a fazenda das planícies."]
+	quest.5B4BEAE764529F66.title: "Fazenda de monstros"
+	quest.5B4BEAE764529F66.quest_desc: ["A &efazenda de caverna&r recebe zumbi, esqueleto, aranha e outros monstros comuns: osso, flecha, linha e pólvora sem sair de casa."]
+	quest.26D706CA18886782.title: "Melhorias da fazenda"
+	quest.26D706CA18886782.quest_desc: ["As &emelhorias&r vão nos espaços da fazenda: velocidade, experiência, sorte e outras. Passe o mouse para ver o que cada uma faz."]
+	quest.37D0F9CF8FE3DEEC.title: "Fichário de cartões"
+	quest.37D0F9CF8FE3DEEC.quest_desc: ["O &efichário&r guarda muitos cartões em um espaço só, com busca."]
 	chapter.5032C0A113D33DAD.title: "Bichos do mundo"
 	chapter.5032C0A113D33DAD.chapter_subtitle: ["Mais bichos para achar, domar e enfrentar"]
 	quest.52B47CC5963D1FCD.title: "Safári"

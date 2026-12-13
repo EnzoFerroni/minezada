@@ -1418,6 +1418,78 @@ $capitulos = @(
             'Coloque uma &esela&r e monte: &eespaço&r sobe, &eShift&r desce. O &eapito&r chama o dragão de longe.'
         ); conquista = 'dmr:tame_dragon'; p = 'minecraft:saddle' }
     ) }
+    @{ t = 'Bichos em um bloco'; g = 'Começo'; icone = 'easy_villagers:iron_farm'; sub = 'Aldeões, golens e fazendas sem bicho solto'; m = @(
+        @{ t = 'Fazenda sem bagunça'; marco = $true; sub = 'Leia antes'; mod = @('easy-villagers', 'easy-mob-farm'); d = @(
+            'Fazendas de bicho normais precisam de muito espaço e deixam o servidor lento.'
+            ''
+            'Aqui você guarda o &ebicho dentro de um bloco&r: o aldeão vira item, o golem trabalha em uma caixa, a vaca dá leite e carne dentro de uma máquina.'
+            ''
+            'Quando terminar de ler, clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Aldeão no bolso'; depois = 'Fazenda sem bagunça'; sub = 'Easy Villagers'; d = @(
+            'Agache (&eShift&r) e clique com o botão direito em um &ealdeão&r: ele vira um item. Clique no chão para soltar.'
+            ''
+            'Objetivo: pegar um aldeão.'
+        ); item = 'easy_villagers:villager' }
+        @{ t = 'Troca segura'; depois = 'Aldeão no bolso'; d = @(
+            'O &ebloco de troca&r guarda o aldeão: ele não foge, não leva dano e repõe as trocas sozinho.'
+            ''
+            'Ponha o aldeão dentro e uma estação de trabalho (ex.: mesa de cartografia) para dar a profissão.'
+            ''
+            'Objetivo: fazer o bloco de troca.'
+        ); item = 'easy_villagers:trader' }
+        @{ t = 'Troca automática'; depois = 'Troca segura'; opcional = $true; d = @(
+            'O &etrocador automático&r faz a troca sozinho. Ponha os itens por cima com um funil e tire o resultado por baixo.'
+        ); item = 'easy_villagers:auto_trader' }
+        @{ t = 'Golem em uma caixa'; depois = 'Aldeão no bolso'; marco = $true; sub = 'Ferro sem fim'; d = @(
+            'A &efazenda de ferro&r tem um aldeão e um zumbi dentro: o aldeão chama um golem e o golem solta &eferro&r.'
+            ''
+            'Ponha um funil e um baú embaixo para juntar o ferro.'
+            ''
+            'Objetivo: fazer a fazenda de ferro.'
+        ); item = 'easy_villagers:iron_farm'; p = 'minecraft:hopper' }
+        @{ t = 'Horta com aldeão'; depois = 'Aldeão no bolso'; opcional = $true; d = @(
+            'O &efazendeiro&r em um bloco: um aldeão planta e colhe dentro dele.'
+        ); item = 'easy_villagers:farmer' }
+        @{ t = 'Mais aldeões'; depois = 'Aldeão no bolso'; opcional = $true; d = @(
+            'O &ecriadouro&r faz bebês com dois aldeões e comida. O &eincubador&r faz o bebê crescer.'
+        ); item = 'easy_villagers:breeder' }
+        @{ t = 'Ferramenta de captura'; depois = 'Fazenda sem bagunça'; sub = 'Mob Capturing Tool'; d = @(
+            'Clique em quase qualquer bicho com a &eferramenta de captura&r: ele fica guardado dentro. Clique em um bloco para soltar.'
+            ''
+            'Chefes não entram. Bom para levar pets e animais para casa.'
+            ''
+            'Objetivo: fazer a ferramenta de captura.'
+        ); item = 'mobcapturingtool:mob_capturing_tool' }
+        @{ t = 'Rede de captura'; depois = 'Fazenda sem bagunça'; sub = 'Easy Mob Farm'; d = @(
+            'A &erede de captura&r pega um bicho e guarda em um &ecartão&r para a fazenda. Bicho forte precisa estar fraco antes (bata nele primeiro).'
+            ''
+            'Tem redes melhores para bichos maiores: gaiola de ferro, cristal e corrente. Veja no JEI.'
+            ''
+            'Objetivo: fazer a rede de captura.'
+        ); item = 'easy_mob_farm:enduring_capture_net' }
+        @{ t = 'Primeiro bicho capturado'; depois = 'Rede de captura'; d = @(
+            'Clique em um bicho com a rede. Ele vira um &ecartão com o bicho&r.'
+            ''
+            'Capturou? Clique em &aConcluir&r.'
+        ); mod = @('easy-mob-farm') }
+        @{ t = 'Fazenda de bicho'; depois = 'Primeiro bicho capturado'; marco = $true; sub = 'Drops sem bicho solto'; d = @(
+            'Ponha o cartão na &efazenda&r. Ela produz os drops do bicho sem ele existir no mundo.'
+            ''
+            'Cada fazenda dá bônus para um tipo: a das planícies para vaca, porco, ovelha e galinha; a da caverna para monstros comuns; tem de deserto, selva, oceano, Nether e End. Veja todas no JEI.'
+            ''
+            'Objetivo: fazer a fazenda das planícies.'
+        ); item = 'easy_mob_farm:animal_plains_farm' }
+        @{ t = 'Fazenda de monstros'; depois = 'Fazenda de bicho'; d = @(
+            'A &efazenda de caverna&r recebe zumbi, esqueleto, aranha e outros monstros comuns: osso, flecha, linha e pólvora sem sair de casa.'
+        ); item = 'easy_mob_farm:monster_plains_cave_farm' }
+        @{ t = 'Melhorias da fazenda'; depois = 'Fazenda de bicho'; opcional = $true; d = @(
+            'As &emelhorias&r vão nos espaços da fazenda: velocidade, experiência, sorte e outras. Passe o mouse para ver o que cada uma faz.'
+        ); item = 'easy_mob_farm:experience_enhancement' }
+        @{ t = 'Fichário de cartões'; depois = 'Primeiro bicho capturado'; opcional = $true; d = @(
+            'O &efichário&r guarda muitos cartões em um espaço só, com busca.'
+        ); item = 'easy_mob_farm:card_binder' }
+    ) }
     @{ t = 'Bichos do mundo'; g = 'Começo'; icone = 'crittersandcompanions:koi_fish'; sub = 'Mais bichos para achar, domar e enfrentar'; m = @(
         @{ t = 'Safári'; marco = $true; sub = 'Comece por aqui'; d = @(
             'Além do capítulo &eAnimais&r, vários mods colocam bichos pelo mundo: insetos, peixes, dinossauros, monstros do mar e chefes.'
@@ -2758,7 +2830,7 @@ if (Test-Path $jarsDir) {
     $usados = New-Object 'Collections.Generic.HashSet[string]'
     $compDe = @{}; $semComp = New-Object 'Collections.Generic.HashSet[string]'
     # Itens reais que nenhum arquivo de dados cita (balde com bicho), conferidos no jogo.
-    $semDados = @('crittersandcompanions:koi_fish_bucket', 'crittersandcompanions:sea_bunny_bucket')
+    $semDados = @('crittersandcompanions:koi_fish_bucket', 'crittersandcompanions:sea_bunny_bucket', 'easy_villagers:villager')
     foreach ($j in Get-ChildItem $jarsDir -Filter *.jar) {
         try { $z = [IO.Compression.ZipFile]::OpenRead($j.FullName) } catch { continue }
         foreach ($e in $z.Entries) {
@@ -2989,13 +3061,13 @@ $semMissao = @{
     'desempenho' = 'sodium', 'lithium', 'ferrite-core', 'modernfix', 'immediatelyfast', 'entityculling', 'moreculling', 'createbetterfps', 'cf:1091339', 'clumps', 'yeetus-experimentus', 'c2me-neoforge', 'noisium'
     'visual ou som' = 'iris', 'distanthorizons', 'fresh-animations', 'entity-model-features', 'entity-texture-features', '3dskinlayers', 'ambientsounds', 'sound-physics-remastered', 'not-enough-animations', 'cubes-without-borders', 'chat-heads', 'pick-up-notifier'
     'servidor, login ou skin' = 'modflared', 'mixauth', 'skinrestorer', 'customskinloader', 'crash-assistant', 'bluemap'
-    'biblioteca' = 'cf:404465', 'cf:404468', 'cf:885449', 'cf:943925', 'cf:889915'
+    'biblioteca' = 'guideme', 'modonomicon', 'cf:404465', 'cf:404468', 'cf:885449', 'cf:943925', 'cf:889915'
     'o proprio livro' = 'cf:289412'
-    'funciona sozinho ou so muda a tela' = 'bettersearch', 'appleskin', 'better-advancements', 'yungs-menu-tweaks', 'polymorph', 'travelers-titles', 'dynamic-torches', 'tectonic', 'yungs-bridges', 'yungs-extras', 'easy-anvils', 'mac-input-fixes-neoforged', 'double-doors', 'cf:1834655'
+    'funciona sozinho ou so muda a tela' = 'guide-shelf', 'bettersearch', 'appleskin', 'better-advancements', 'yungs-menu-tweaks', 'polymorph', 'travelers-titles', 'dynamic-torches', 'tectonic', 'yungs-bridges', 'yungs-extras', 'easy-anvils', 'mac-input-fixes-neoforged', 'double-doors', 'cf:1834655'
     'ajuda no JEI' = 'just-enough-effect-descriptions-jeed', 'justenoughbreeding', 'advanced-loot-info', 'just-enough-professions-jep', 'just-enough-archaeology', 'just-enough-beacons-reforged', 'just-enough-mekanism-multiblocks', 'jea', 'jei-crafting-tree', 'cf:1733311', 'durability-tooltip', 'tips', 'more-overlays-updated', 'betterf3', 'searchables', 'trashslot', 'netherportalfix', 'fast-ip-ping', 'packet-fixer', 'ksyxis', 'reeses-sodium-options'
 }
 # Meta fixa para mod com muitas variantes (madeira, cor) que inflam a contagem de itens.
-$metaFixa = @{ 'storage-delight' = 3; 'botany-pots' = 4; 'cf:415438' = 8; 'macaws-furniture' = 4; 'macaws-roofs' = 2; 'macaws-windows' = 2; 'macaws-doors' = 2; 'macaws-bridges' = 2; 'macaws-fences-and-walls' = 2; 'handcrafted' = 4; 'sophisticated-storage' = 6; 'createdeco' = 3; 'create-deco' = 3; 'copycats' = 2; 'advanced-netherite' = 3; 'interiors' = 2; 'biomes-o-plenty' = 6; 'galosphere' = 6; 'cf:896915' = 4; 'cf:386134' = 2; 'underlay' = 1; 'akashic-tome' = 1; 'item-descriptions' = 1; 'macaws-holidays' = 4; 'macaws-paths-and-pavings' = 4; 'rechiseled' = 2; 'twigs' = 5 }
+$metaFixa = @{ 'storage-delight' = 3; 'botany-pots' = 4; 'cf:415438' = 8; 'macaws-furniture' = 4; 'macaws-roofs' = 2; 'macaws-windows' = 2; 'macaws-doors' = 2; 'macaws-bridges' = 2; 'macaws-fences-and-walls' = 2; 'handcrafted' = 4; 'sophisticated-storage' = 6; 'createdeco' = 3; 'create-deco' = 3; 'copycats' = 2; 'advanced-netherite' = 3; 'interiors' = 2; 'biomes-o-plenty' = 6; 'galosphere' = 6; 'cf:896915' = 4; 'cf:386134' = 2; 'underlay' = 1; 'akashic-tome' = 1; 'cf:630272' = 1; 'easy-villagers' = 3; 'easy-mob-farm' = 4; 'item-descriptions' = 1; 'macaws-holidays' = 4; 'macaws-paths-and-pavings' = 4; 'rechiseled' = 2; 'twigs' = 5 }
 $motivo = @{}; foreach ($k in $semMissao.Keys) { foreach ($s in $semMissao[$k]) { $motivo[$s] = $k } }
 if (Test-Path $jarsDir) {
     # slug -> jar (sha1 do .pw.toml) -> modIds do neoforge.mods.toml (com os mods embutidos).

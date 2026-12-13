@@ -1,0 +1,30 @@
+{
+  "blacklisted_entities": [
+    "aether:slider",
+    "aether:sun_spirit",
+    "aether:valkyrie_queen",
+    "deep_aether:eots_controller",
+    "deep_aether:eots_segment",
+    "ec_ad:sculksaur",
+    "minecraft:elder_guardian",
+    "minecraft:ender_dragon",
+    "minecraft:warden",
+    "minecraft:wither",
+    "mowziesmobs:ferrous_wroughtnaut",
+    "mowziesmobs:frostmaw",
+    "mowziesmobs:sculptor",
+    "mowziesmobs:umvuthi",
+    "twilightforest:alpha_yeti",
+    "twilightforest:hydra",
+    "twilightforest:knight_phantom",
+    "twilightforest:lich",
+    "twilightforest:minoshroom",
+    "twilightforest:naga",
+    "twilightforest:plateau_boss",
+    "twilightforest:snow_queen",
+    "twilightforest:ur_ghast",
+    "undergarden:forgotten_guardian"
+  ],
+  "blacklisted_mods": [],
+  "enable_dispenser_behaviour": true
+}

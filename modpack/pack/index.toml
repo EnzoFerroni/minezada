@@ -511,6 +511,16 @@ hash = "9b825405ec04b3b440f657cb1f7ec28875643528f376a6071673792a33c77194"
 metafile = true
 
 [[files]]
+file = "mods/easy-mob-farm.pw.toml"
+hash = "c837f1e857e78d628b03b27bbec6d7e8bf54b9c9c4bc7b9db85573af3a3bf3f9"
+metafile = true
+
+[[files]]
+file = "mods/easy-villagers.pw.toml"
+hash = "1ab8bc3dead77815bceaded8aca6bcb18d26189f14195bb34cac0d771968e509"
+metafile = true
+
+[[files]]
 file = "mods/emotecraft.pw.toml"
 hash = "8435a15db9ac6b1a2e2107b72cbf74405b18c4ae20ffdf61d49abf9007f5446c"
 metafile = true
@@ -678,6 +688,16 @@ metafile = true
 [[files]]
 file = "mods/guard-villagers.pw.toml"
 hash = "46ac6616fd8ef885b6aeacbd916d1f85006ae9ae392915fd8cc4c1b59bebdd6a"
+metafile = true
+
+[[files]]
+file = "mods/guide-shelf.pw.toml"
+hash = "0e106fe3802fea3031648c5ea06ec392caf8083879677cdb6d75891d0ffd9d2a"
+metafile = true
+
+[[files]]
+file = "mods/guideme.pw.toml"
+hash = "9ffb4fa57443ffef4d9f425efcb5cf84bcd36f87003d11e96f3511630a636e52"
 metafile = true
 
 [[files]]
@@ -946,6 +966,11 @@ hash = "fc9a267ee7d0f01174473c1da071a0934d409b7ff3fd174650ef4d839342574a"
 metafile = true
 
 [[files]]
+file = "mods/mob-capturing-tool.pw.toml"
+hash = "a1c28b85b5e722f9f776275b147c549e79beea225ae1f78f969b2da223cf7c76"
+metafile = true
+
+[[files]]
 file = "mods/modelfix.pw.toml"
 hash = "c930b33b8fdfba31eec3292769a24a9daa9b19b33736de7f03f25f96af39d421"
 metafile = true
@@ -958,6 +983,11 @@ metafile = true
 [[files]]
 file = "mods/modflared.pw.toml"
 hash = "8093c6fa9f1ef586787cc114924876f2f990ffc0ab7a400685ed801c18a7250c"
+metafile = true
+
+[[files]]
+file = "mods/modonomicon.pw.toml"
+hash = "1692b1124fed789ec83965e443c6af4fc8a89061ef266c044c4b39e471dd1aec"
 metafile = true
 
 [[files]]
@@ -1610,7 +1640,7 @@ hash = "43b24c8b874ff928091dcd4035519a9e898e60b7889cfedf0e1e3ca05fcf06bc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/aether.snbt"
-hash = "43b8398081170ee8283620128b73508c4475086596a244cb097f0a85eacfa36d"
+hash = "03963428128dd4334132c8e0d19fd4a318626b512a6692b5dc4a303e06a0459e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/agricultura_mistica.snbt"
@@ -1622,15 +1652,19 @@ hash = "133254d5e7a055311049ea2d948489ea9c2f35dd9b1169bc38a4d41dee4b5685"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bichos_do_mundo.snbt"
-hash = "b143e891a8bf787b24c0a3a9d07110355f36a59fbf4dec7174c4e380ea086989"
+hash = "283d851a8454e0e117ec36045696a0947606e47d5c40439dd41c7ef35bdf50c1"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/bichos_em_um_bloco.snbt"
+hash = "f0e34c0abecf04e2f5c01057340f98f3acfa9df8e204e8feb503600a4708aea9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/cacador_de_chefes.snbt"
-hash = "c7d84763505a34675fe4decf263af91cc0dd990034ba24b64fc0bddc4924d491"
+hash = "b42d835bb0ad6d0d068227129da793a6748685e5072a95374e6dee320906c5b4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/colecionador.snbt"
-hash = "0e7bc0442ebc850a20a3771b85ad9674492e4a84f2c6780a456b387b13b2da9c"
+hash = "84439c6f3a36ba161e0519216fe25a0eb254f9bb2ee57fd720708f6107223165"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/configurar_o_jogo.snbt"
@@ -1670,11 +1704,11 @@ hash = "2975797127e00cf551e732fbf1a268f9be22001ae553ab46bb379a7787c314a5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_addons.snbt"
-hash = "0983462ae59ce01dbb138861a9ed8a8a86cd06e1fa78f481c8fbe077600c3ec0"
+hash = "ff9531c7324b34b881108eeb2fcedb84e593bc4896e972bb281b26eb41c3aab5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_energia.snbt"
-hash = "865f596edfd7dcbe416838339073e305dc60a8d34503e8ecc143b2a82a0d26b0"
+hash = "6fde7348cb28b84528504d3e9e1de3a718880c4cc894b0959eff6f30a3f89dfb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_ferramentas.snbt"
@@ -1686,11 +1720,11 @@ hash = "f9f359a1eda8b55062fc337ca80854270f6f348c21d5e145eb97a36b7e0ead50"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dimensoes.snbt"
-hash = "43b6ae043052329fa382f4a660c2de52b5414f5a973507426d34a240788c632b"
+hash = "b63b6341c537a355f3fd8d8824bbf205eef98d3108e7e7c63ba0bf21a313c4d5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/espaco.snbt"
-hash = "e95e9af48389a5271bb159a68a69728227fc038c9f980ecba6803996e8f6c112"
+hash = "a25ba0a42a1bfa4c79a461a41cc86a28b86675d620ebb625b6decd6aff701592"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/estrela_da_minezada.snbt"
@@ -1698,15 +1732,15 @@ hash = "e06e649ab2967c4d47456fdd5ab4ad278c381e8903350a19328492a27fcb6fba"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/explorar.snbt"
-hash = "e8f6bddf6449b3daf98df7d5442eb94edb178a09c46058a2437208c7b7517228"
+hash = "97ab76d9a0510f5c39040084056889ddafb1097c2a95eb48c35beb13c049cda4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/fornalhas.snbt"
-hash = "b6ec7964f0b8ceb1ef8e00f78fdb547d8157fd24907eaef566d312978a16f5cb"
+hash = "8de0ad44b6d91e4616ece4bc594bcb7522ec2730183857ad7b7e9b0225918482"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/grandes_estruturas.snbt"
-hash = "39748d7a13aa8dfd3a8d9242353fab8e3ec9c8a16b9a7e67bfa2ac89a115a61a"
+hash = "d0dbed73f9aba23523edf6cd499ae190173d250dc2a38398262e9fb4414ef594"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/jogar_junto.snbt"
@@ -1718,23 +1752,23 @@ hash = "56f12e2587ebcd30b6933792bb4e153f8dd2e3d8edbcd3e86eb436f8a6ffeea6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/masmorras_e_tesouros.snbt"
-hash = "3590aa03fd13fa4c9bc3358731bc0a7d96f1168dfc04c4cd180de8438ae2d1fc"
+hash = "086dc6dd21cdd58b903d0b61b2acff672f8e48dc3e0730a22e30a2868f16a866"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism_1_comeco.snbt"
-hash = "bf0db4595f2b239c8f40ca086a1446eecba41c3ee6cd214c144cbebf1149fd34"
+hash = "1492b93c51fa2fb2c9cf39432bde9720407500ff6b75e4267a6dd36f2f9e841d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism_2_processar_minerio.snbt"
-hash = "0206bf16e0f0eafc230ba7407357fcebe49a00a2551736312145b25a5325b358"
+hash = "8704881872a74389d5960685c45e0011db5e14c505f0ee97c610a7ba0b36be32"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism_3_avancado.snbt"
-hash = "45d355477868e34dfbc8d36ed94c9452f78dca4cbbd279393b5c0cb2241e6ccd"
+hash = "bad3e7e17359b42bcce78f5e1524ad5a5144aa6a1d3db5ccdfe228c9582fe3e0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism_4_geradores.snbt"
-hash = "492079165252ed664e65181d6c5150c2d5b7718c422162476e6af4add4bda6ec"
+hash = "a241b468fd13462e677bde2b060572d66800536abefc0fb6c5ff3312a0b7f75d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mochila_e_baus.snbt"
@@ -1742,11 +1776,11 @@ hash = "e5fd266a0630c25d2aa630787a8fa726039de741daccc20ff134ac2dd9de0c8c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nether_e_end.snbt"
-hash = "d1c8f94c5806a2e4270f254d25c838cf46df9bf808f2e4727a82ce91fe34e059"
+hash = "1a6ea2100aeb4801d586a769657ff279ce4496ad1f09f5575fa11593e2535a63"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pelo_mundo.snbt"
-hash = "4239c12669d5797131bf38ad3e3f14f51431a96d26d307598b95f7099c4abb84"
+hash = "2db29f5ef74c4d390dac170cfbd4de452a804cacea98ec66e6ae8b8c5b7c88b1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/primeiros_passos.snbt"
@@ -1754,19 +1788,19 @@ hash = "dfc19e74130a8b38e6ca91fec3df293587cf52edb6c9ac0f27b867a4aea1cd6f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/twilight_forest.snbt"
-hash = "7d927581b2abf9421be73df60d1a3cc96cb69474e19a2a38b17abd03e24119ae"
+hash = "da65407fff819f1c564af17966e96559329f2039dfe20c51d72dd79da2653ffc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/undergarden.snbt"
-hash = "db8f7a335e6a8a8b771030af725631cd8a330a44eb14bb5f916c4ac3f044a434"
+hash = "7a1aaa7a40f771d02e52c18ca2c04c2b4dd975c6ccc9746d362dc6d03254e45b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/utilidades.snbt"
-hash = "cc1fa9b83e10ad015b1ca9c383d5f7cddd40c266ba1497b1d83b2b586c81b531"
+hash = "d522490b8f45ac4cc95c3b17f98a1ec15d942b280c5d0cfe35de22cac90875a8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/volta_ao_mundo.snbt"
-hash = "626239a798ae51e539f28a657b64b60ec642f171f525b006e554a706290ad38f"
+hash = "c6c3bd443a5d9e1c57a2670fdaa87618cf4596ee50e771c65a3a35189d289dc6"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -1774,15 +1808,20 @@ hash = "40cb38f1c2de90f472336b09a86505c35737cc95a2c14540a32e82bcdb9ce136"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "e8040b642fc283a592855a952f86394469662e64c1963e5d247d151bb5840e17"
+hash = "67d2c94eee6a8aa53eed9b53fd2c14069fd7090241e4a859bdf14b93f5597f15"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "e8040b642fc283a592855a952f86394469662e64c1963e5d247d151bb5840e17"
+hash = "67d2c94eee6a8aa53eed9b53fd2c14069fd7090241e4a859bdf14b93f5597f15"
 
 [[files]]
 file = "config/ftbultimine-client.snbt"
 hash = "be7c33310e76343c99c9b43c2c092467c59b66b1bf269fd3b3ee3b8b563c790e"
+
+[[files]]
+file = "config/mobcapturingtool.json"
+hash = "ac53539ba5478f1836d627f989724338d8eed9054dd9d67356e07ec68bc296ff"
+preserve = true
 
 [[files]]
 file = "config/sodium-extra-options.json"
@@ -1806,6 +1845,106 @@ hash = "e98f7549fc182d7dbb50e6ea34185286eee1e528cf61ea155bb35f15e8791ff5"
 file = "modflared/forced_tunnels.json"
 hash = "8a13467bbf686a8cb225d9adecbe040d935fd8521cc162cf9600fa32d7177dda"
 preserve = true
+
+[[files]]
+file = "moonlight-global-datapacks/minezada-domar/data/justenoughbreeding/recipe/taming/alexsmobs/bald_eagle.json"
+hash = "ae83328f4ad3a8e647b5fb26b7b0ca5dc2d8e4f27fb551f685e4be89047b9cd4"
+
+[[files]]
+file = "moonlight-global-datapacks/minezada-domar/data/justenoughbreeding/recipe/taming/alexsmobs/capuchin_monkey.json"
+hash = "47e72440487c819850100da71e8c26abdce92eae7d8464554db24018da873caa"
+
+[[files]]
+file = "moonlight-global-datapacks/minezada-domar/data/justenoughbreeding/recipe/taming/alexsmobs/cosmaw.json"
+hash = "cd1144c44d1951c10a1ce16e062b53ce74ece1298c66e0bca7f0318fb558e5b3"
+
+[[files]]
+file = "moonlight-global-datapacks/minezada-domar/data/justenoughbreeding/recipe/taming/alexsmobs/crow.json"
+hash = "9524ac90d71f076ccd694b0c66250b997c4dc3f3f62e42f5bee915710d23beab"
+
+[[files]]
+file = "moonlight-global-datapacks/minezada-domar/data/justenoughbreeding/recipe/taming/alexsmobs/elephant.json"
+hash = "8917e8ad0535118b84de2984e10aa24df3ca872cef60f2d025e6f690d96995e4"
+
+[[files]]
+file = "moonlight-global-datapacks/minezada-domar/data/justenoughbreeding/recipe/taming/alexsmobs/flutter.json"
+hash = "8dc15081354293c938ff8d121e707174f85dc2a5ad4eb32e9499add1b05d2f56"
+
+[[files]]
+file = "moonlight-global-datapacks/minezada-domar/data/justenoughbreeding/recipe/taming/alexsmobs/gorilla.json"
+hash = "6ec6adf2de7562b7438e06191e0ad8b18a353843d9aa12f6b55005e8294f044f"
+
+[[files]]
+file = "moonlight-global-datapacks/minezada-domar/data/justenoughbreeding/recipe/taming/alexsmobs/grizzly_bear.json"
+hash = "2c08731534535b69eaf29be3410e742de9fb84bfe0d3ae9fce20e788c7f4e49e"
+
+[[files]]
+file = "moonlight-global-datapacks/minezada-domar/data/justenoughbreeding/recipe/taming/alexsmobs/kangaroo.json"
+hash = "d4dc4a0a9253f28aaad5c4d13541131c6e3c823c8494119d41008a4d3debc801"
+
+[[files]]
+file = "moonlight-global-datapacks/minezada-domar/data/justenoughbreeding/recipe/taming/alexsmobs/komodo_dragon.json"
+hash = "75da916ee5dba894a7e72f662a51bebec095824a986549326647517d911c7bf3"
+
+[[files]]
+file = "moonlight-global-datapacks/minezada-domar/data/justenoughbreeding/recipe/taming/alexsmobs/mantis_shrimp.json"
+hash = "304dbf3408f30f821e9514241fe5e8d9dbb2616a63799d5dc88d9afbd42761c1"
+
+[[files]]
+file = "moonlight-global-datapacks/minezada-domar/data/justenoughbreeding/recipe/taming/alexsmobs/mimic_octopus.json"
+hash = "fd1ec324f93735c38b95af780cea382ae06ebafb0f0a94765236f060027ce93f"
+
+[[files]]
+file = "moonlight-global-datapacks/minezada-domar/data/justenoughbreeding/recipe/taming/alexsmobs/mudskipper.json"
+hash = "e639a0cff065b79efcea0b966264391a066fef7f29c466bee1ff90ef1eb246a4"
+
+[[files]]
+file = "moonlight-global-datapacks/minezada-domar/data/justenoughbreeding/recipe/taming/alexsmobs/raccoon.json"
+hash = "8214b827e6554f9b7629299cae26555cb95e234439c65c1daea1e251791f9c6d"
+
+[[files]]
+file = "moonlight-global-datapacks/minezada-domar/data/justenoughbreeding/recipe/taming/alexsmobs/sugar_glider.json"
+hash = "cafeeb54b242fc6d40e7aad59d68c0c8f82af560ffbcc4a1597fa8b268be3de2"
+
+[[files]]
+file = "moonlight-global-datapacks/minezada-domar/data/justenoughbreeding/recipe/taming/alexsmobs/tarantula_hawk.json"
+hash = "2308c621ff7a57cb3cbbb3c99cd6b846f8bb308be1144f09960aaaff0f29c9c0"
+
+[[files]]
+file = "moonlight-global-datapacks/minezada-domar/data/justenoughbreeding/recipe/taming/alexsmobs/warped_toad.json"
+hash = "23e818492abc6600de7c9d724c1fbae1e0039d5cd331ef63af6fe3727917f64f"
+
+[[files]]
+file = "moonlight-global-datapacks/minezada-domar/data/minezada/recipe/taming/adorablehamsterpets/hamster.json"
+hash = "b4232aa5746175c489246bdf1950a57a0821bd426d27167ff0c2081a18f484c4"
+
+[[files]]
+file = "moonlight-global-datapacks/minezada-domar/data/minezada/recipe/taming/crittersandcompanions/ladybug.json"
+hash = "5bb1d21621f54acdb4f9644ffab4f795b76c43b44e4b2153d7adb51e43ae6d35"
+
+[[files]]
+file = "moonlight-global-datapacks/minezada-domar/data/minezada/recipe/taming/crittersandcompanions/roly_poly.json"
+hash = "1f6b6ae1aece66665562012f67ae66ff28d99f99c824be693ecf22c55d167817"
+
+[[files]]
+file = "moonlight-global-datapacks/minezada-domar/data/minezada/recipe/taming/crittersandcompanions/snail.json"
+hash = "4a5035b5cf8ff121570fb23213601463e68e0439f94225f6c2747ec428a34fae"
+
+[[files]]
+file = "moonlight-global-datapacks/minezada-domar/data/minezada/recipe/taming/crittersandcompanions/stag_beetle.json"
+hash = "741d679dd4546dcf0a8c7acd3527eaffcf93c4294257486e0b0521ef4d5c1492"
+
+[[files]]
+file = "moonlight-global-datapacks/minezada-domar/data/minezada/recipe/taming/crittersandcompanions/stick_bug.json"
+hash = "337325c3ab1bd57c198489e967341db7f6c3fdfba37575970ca33a3509b7470f"
+
+[[files]]
+file = "moonlight-global-datapacks/minezada-domar/data/minezada/recipe/taming/crittersandcompanions/weevil.json"
+hash = "931c5b66b7fd955d770149b6ffde5d1434ab086b3b76a45efecc58fa069010d4"
+
+[[files]]
+file = "moonlight-global-datapacks/minezada-domar/pack.mcmeta"
+hash = "8944640804ace5ea1306dfdf1eceaa97e150b773f2dc64c3c4f8848fbda32890"
 
 [[files]]
 file = "mundo-id.txt"
@@ -2083,6 +2222,10 @@ hash = "ab497d9212e930d0eb266e0cad22653e7b82eeecdcfccf7614ab9e9362fbbeba"
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/mes/lang/pt_br.json"
 hash = "70be53294f83944fef5a48c29ca7de36fbee3e068fd4b15c3a219dae7c7e67bf"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/minezada/lang/pt_br.json"
+hash = "078c1da20280fe12161a1c3e1e772879b5a916ad81db726885cdcc49db5c6069"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/modflared/lang/pt_br.json"

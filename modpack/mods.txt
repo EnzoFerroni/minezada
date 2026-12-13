@@ -25,6 +25,9 @@ cf:1733311 | Best in Pack: aperte Alt+I para ver a lista do melhor item do pack 
 durability-tooltip | Mostra a durabilidade exata de ferramentas e armaduras ao passar o mouse.
 tips | Dicas do jogo e dos mods na tela de carregamento.
 akashic-tome | Livro + estante fazem o Tomo Akáshico: junte nele os livros de guia dos mods (na mesa de trabalho) e leve todos em um espaço só.
+guideme | Biblioteca de livros de guia (com cenas 3D) usada por alguns mods.
+modonomicon | Biblioteca de livros de guia usada por alguns mods.
+guide-shelf | Botão no inventário para abrir os livros de guia dos mods sem carregar o livro.
 item-descriptions | Segure Ctrl com o mouse em um item, bloco ou bicho e veja uma explicação curta do que ele faz.
 more-overlays-updated | Por tecla, marca no chão onde monstros podem nascer (lugar escuro) e mostra as bordas dos chunks.
 betterf3 | Tela do F3 organizada e colorida, mais fácil de ler.
@@ -138,6 +141,9 @@ ribbits | Vilas de sapos nos pântanos, com sapos músicos.
 naturalist | Dezenas de animais realistas (urso, cervo, leão, elefante, borboletas, cobras) pelo mundo.
 mowzies-mobs | Mobs e mini-chefes únicos e bem animados, com recompensas ótimas.
 aquamirae | Aventura no oceano congelado: navios, mobs aquáticos, chefe e armaduras.
+easy-villagers | Pegue o aldeão como item (Shift + clique direito) e use blocos de troca, fazenda e golem de ferro em um bloco só.
+easy-mob-farm | Fazenda de bicho em um bloco: guarde o bicho dentro e ela produz os drops sem bicho solto.
+cf:630272 | Mob Capturing Tool: clique em um bicho para guardar dentro da ferramenta e solte em outro lugar (chefes não).
 adorable-hamster-pets | Hamsters fofos. Domestique com pepino fatiado, carregue até três nos ombros (eles farejam creeper e diamante) e aperte G para arremessar. Tem livro guia no jogo.
 aquaculture | Peixes diferentes em cada bioma, varas, iscas e caixas de pesca novas.
 creeper-overhaul | Creepers com visual e golpes diferentes em cada bioma.

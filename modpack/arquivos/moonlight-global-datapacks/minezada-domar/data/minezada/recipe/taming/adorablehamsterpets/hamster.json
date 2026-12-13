@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "adorablehamsterpets"
+    }
+  ],
+  "type": "justenoughbreeding:taming",
+  "mod": "adorablehamsterpets",
+  "input_entity": "adorablehamsterpets:hamster",
+  "inputs": [
+    {
+      "item": "adorablehamsterpets:sliced_cucumber"
+    }
+  ]
+}

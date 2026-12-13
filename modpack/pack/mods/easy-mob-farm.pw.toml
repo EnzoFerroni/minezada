@@ -1,0 +1,8 @@
+name = "Easy Mob Farm"
+filename = "easy_mob_farm-neoforge-1.21.1-11.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/crxsDbEo/versions/kD2icdGb/easy_mob_farm-neoforge-1.21.1-11.2.0.jar"
+hash-format = "sha1"
+hash = "dea23def3e8e9c2f96b2018367993b651ea50b42"

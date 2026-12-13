@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-40 capitulos, 840 missoes. Mods: 157 ok, 0 abaixo da meta, 1 faltando, 106 sem necessidade de missao. Traducao: 2 mods abaixo de 100% em pt-BR.
+41 capitulos, 854 missoes. Mods: 160 ok, 0 abaixo da meta, 1 faltando, 109 sem necessidade de missao. Traducao: 5 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -27,6 +27,8 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | FTB Quests (NeoForge) (`cf:289412`) | 18 | 0/3 | nao precisa (o proprio livro) | 100% |  |
 | Aprender e guias | FTB Teams (NeoForge) (`cf:404468`) | 0 | 0/1 | nao precisa (biblioteca) | 100% |  |
 | Aprender e guias | FTB XMod Compat (`cf:889915`) | 0 | 5/1 | ok | - | Explorar, Primeiros passos |
+| Aprender e guias | Guide Shelf (`guide-shelf`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
+| Aprender e guias | GuideME (`guideme`) | 1 | 0/3 | nao precisa (biblioteca) | 100% |  |
 | Aprender e guias | Item Descriptions (`item-descriptions`) | 1 | 1/1 | ok | 0% | Primeiros passos |
 | Aprender e guias | Jade Addons (Neo/Forge) (`jade-addons-forge`) | 0 | 1/1 | ok | 100% | Primeiros passos |
 | Aprender e guias | Jade 🔍 (`jade`) | 0 | 1/1 | ok | 100% | Primeiros passos |
@@ -40,6 +42,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | Just Enough Mekanism Multiblocks (`just-enough-mekanism-multiblocks`) | 0 | 38/1 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado |
 | Aprender e guias | Just Enough Professions (JEP) (`just-enough-professions-jep`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Resources (JER) (`just-enough-resources-jer`) | 0 | 1/1 | ok | 100% | Utilidades |
+| Aprender e guias | Modonomicon (`modonomicon`) | 1 | 0/3 | nao precisa (biblioteca) | 99% |  |
 | Aprender e guias | More Overlays Updated (`more-overlays-updated`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | NetherPortalFix (`netherportalfix`) | 0 | 0/1 | nao precisa (ajuda no JEI) | - |  |
 | Aprender e guias | Searchables (`searchables`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
@@ -176,8 +179,11 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Mobs e animais | Creeper Overhaul (`creeper-overhaul`) | 18 | 3/3 | ok | 100% | Bichos do mundo |
 | Mobs e animais | Critters and Companions (`critters-and-companions`) | 39 | 6/5 | ok | 100% | Animais, Bichos do mundo |
 | Mobs e animais | Dragon Mounts Remastered (`dmr`) | 2 | 4/3 | ok | 100% | Animais, Bichos do mundo |
+| Mobs e animais | Easy Mob Farm (`easy-mob-farm`) | 67 | 7/4 | ok | 68% | Bichos em um bloco |
+| Mobs e animais | Easy Villagers (`easy-villagers`) | 10 | 7/3 | ok | 100% | Bichos em um bloco |
 | Mobs e animais | Friends&Foes (Forge/NeoForge) (`cf:602059`) | 83 | 6/5 | ok | 100% | Animais, Bichos do mundo |
 | Mobs e animais | Guard Villagers (`guard-villagers`) | 4 | 3/3 | ok | 100% | Utilidades |
+| Mobs e animais | Mob Capturing Tool (`cf:630272`) | 1 | 1/1 | ok | 0% | Bichos em um bloco |
 | Mobs e animais | Mowzie's Mobs (`mowzies-mobs`) | 57 | 6/5 | ok | 100% | Bichos do mundo, Caçador de chefes |
 | Mobs e animais | Naturalist (`naturalist`) | 151 | 15/10 | ok | 100% | Animais, Bichos do mundo, Estrela da Minezada |
 | Mobs e animais | Nyf's Spiders (`nyfs-spiders`) | 0 | 1/1 | ok | - | Bichos do mundo |
