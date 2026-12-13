@@ -265,6 +265,7 @@ immersive-melodies | Instrumentos com músicas para tocar junto com os amigos.
 
 ## Desempenho
 packet-fixer | Evita a desconexão por pacote grande demais, comum em pack com muitos mods.
+notimeout | Servidor espera mais antes de derrubar quem tem internet instável (60 s em vez de 15 s sem resposta).
 ksyxis | O mundo abre mais rápido (não carrega os chunks do spawn antes de entrar).
 reeses-sodium-options | Tela de vídeo do Sodium organizada em abas e com busca.
 badoptimizations | Otimiza cálculos fora da renderização (luz, céu, mapa).
