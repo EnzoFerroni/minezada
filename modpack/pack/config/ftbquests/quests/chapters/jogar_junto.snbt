@@ -5,12 +5,12 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "minecraft:player_head" }
 	id: "20F9F115F234992C"
-	order_index: 5
+	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{
 			id: "7D21D0370D9584DF"
-			rewards: [{ id: "03263C07C17CD1CA", type: "xp", xp: 75 }, { id: "3CE9442F704AC4BE", table_id: 5197494948713895702L, type: "choice" }]
+			rewards: [{ id: "03263C07C17CD1CA", type: "xp", xp: 100 }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "5F62CB5646AAEFFE", type: "checkmark" }]
@@ -20,7 +20,7 @@
 		{
 			dependencies: ["7D21D0370D9584DF"]
 			id: "71065BAEE6AA8765"
-			rewards: [{ id: "6B3E42FC80AC7F9C", type: "xp", xp: 15 }]
+			rewards: [{ id: "6B3E42FC80AC7F9C", type: "xp", xp: 20 }]
 			tasks: [{ id: "2F254D3BF54F421B", type: "checkmark" }]
 			x: 2d
 			y: 1.5d
@@ -28,7 +28,7 @@
 		{
 			dependencies: ["71065BAEE6AA8765"]
 			id: "4C66431652609E42"
-			rewards: [{ id: "08E358109C29D199", type: "xp", xp: 15 }]
+			rewards: [{ id: "08E358109C29D199", type: "xp", xp: 20 }]
 			tasks: [{ id: "41D9422F66648E3C", type: "checkmark" }]
 			x: 4d
 			y: 1.5d
@@ -36,7 +36,7 @@
 		{
 			dependencies: ["7D21D0370D9584DF"]
 			id: "4B170B6D1700B73F"
-			rewards: [{ id: "1F7493D83E1A9050", type: "xp", xp: 15 }]
+			rewards: [{ id: "1F7493D83E1A9050", type: "xp", xp: 20 }]
 			tasks: [{ id: "65D81552CAEE1316", type: "checkmark" }]
 			x: 2d
 			y: 0.0d
@@ -45,7 +45,7 @@
 		{
 			dependencies: ["7D21D0370D9584DF"]
 			id: "0548AD0433996E56"
-			rewards: [{ id: "2CB88F74908D5023", type: "xp", xp: 15 }]
+			rewards: [{ id: "2CB88F74908D5023", type: "xp", xp: 20 }]
 			optional: true
 			tasks: [{ id: "72D7E68C5CC07816", type: "checkmark" }]
 			x: 3.5d
@@ -55,7 +55,7 @@
 		{
 			dependencies: ["7D21D0370D9584DF"]
 			id: "5441376D6D4E0E30"
-			rewards: [{ id: "59EBE8E714CB3D6C", type: "xp", xp: 15 }]
+			rewards: [{ id: "59EBE8E714CB3D6C", type: "xp", xp: 20 }]
 			tasks: [{ id: "2E2E91569C8B49DB", type: "checkmark" }]
 			x: 5d
 			y: 0d
