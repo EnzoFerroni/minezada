@@ -40,6 +40,12 @@
 	quest.1C9212BF4A3DD9BC.title: "Achar uma tecla"
 	quest.1C9212BF4A3DD9BC.quest_subtitle: "Controles"
 	quest.1C9212BF4A3DD9BC.quest_desc: ["Em &eOpções > Controles > Teclas&r tem uma &abusca&r: digite o nome da ação (ou do mod) para ver e trocar a tecla.", "", "Tecla em vermelho está em conflito com outra."]
+	quest.5E170B5BFD87255E.title: "Para que serve?"
+	quest.5E170B5BFD87255E.quest_subtitle: "Item Descriptions"
+	quest.5E170B5BFD87255E.quest_desc: ["Achou um item, bloco ou bicho e não sabe para que serve? Passe o mouse nele e segure &eCtrl&r: aparece uma explicação curta.", "", "Para a receita, aperte &eR&r no mesmo item (JEI)."]
+	quest.5AD89A5124C6673F.title: "Um livro para todos"
+	quest.5AD89A5124C6673F.quest_subtitle: "Tomo Akáshico"
+	quest.5AD89A5124C6673F.quest_desc: ["Muitos mods têm um &elivro de guia&r. Em vez de carregar todos, faça o &eTomo Akáshico&r (livro + estante) e junte os livros nele na mesa de trabalho.", "", "Objetivo: fazer o Tomo Akáshico."]
 	chapter.5653E9459E205A64.title: "Jornada"
 	chapter.5653E9459E205A64.chapter_subtitle: ["Um caminho sugerido pelo pack inteiro"]
 	quest.6063A19F9B00AC8A.title: "O caminho"
@@ -75,6 +81,38 @@
 	quest.229D4FDE43BE5067.title: "Lenda do Minezada"
 	quest.229D4FDE43BE5067.quest_subtitle: "Fim da Jornada"
 	quest.229D4FDE43BE5067.quest_desc: ["Derrote o &5dragão do End&r. Você atravessou todas as eras!", "", "Agora é escolher um capítulo e ir até o fim dele. Boa sorte."]
+	chapter.15438B854388751E.title: "Estrela da Minezada"
+	chapter.15438B854388751E.chapter_subtitle: ["A meta do livro: um item-chave de cada caminho"]
+	quest.1022CE03F88EBDD1.title: "A Estrela"
+	quest.1022CE03F88EBDD1.quest_subtitle: "Leia antes"
+	quest.1022CE03F88EBDD1.quest_desc: ["A &eEstrela da Minezada&r é a meta final do livro. Para ganhar, junte &eum item-chave de cada caminho&r: tecnologia, animais, dimensões e aventura.", "", "São três trilhas: tecnologia, dimensões e aventura. Cada item diz de qual capítulo ele vem. Faça os capítulos na ordem que quiser e volte aqui para entregar.", "", "Jogando em grupo, cada amigo pode buscar uma parte.", "", "Quando terminar de ler, clique em &aConcluir&r."]
+	quest.06B497AE73804946.title: "Mecanismo de precisão"
+	quest.06B497AE73804946.quest_desc: ["Vem do capítulo &aCreate 3: era do latão&r."]
+	quest.37A4CA71E3BC1D24.title: "Cronograma de trem"
+	quest.37A4CA71E3BC1D24.quest_desc: ["Vem do capítulo &aCreate 5: trens&r."]
+	quest.1185BC5B3C99459B.title: "Câmara de injeção"
+	quest.1185BC5B3C99459B.quest_desc: ["Vem do capítulo &aMekanism 2: processar minério&r."]
+	quest.472F7BB9C5CBB6E0.title: "Parte da tecnologia"
+	quest.472F7BB9C5CBB6E0.quest_desc: ["Os três itens desta parte estão entregues.", "", "Clique em &aConcluir&r."]
+	quest.6953A3C28FC60BF3.title: "Martelo do Aether"
+	quest.6953A3C28FC60BF3.quest_desc: ["Vem do capítulo &aAether&r."]
+	quest.21803ECD3F3ED64D.title: "Mesa de desfazer"
+	quest.21803ECD3F3ED64D.quest_desc: ["Vem do capítulo &aTwilight Forest&r."]
+	quest.0DAED73F09083492.title: "Infusor do Undergarden"
+	quest.0DAED73F09083492.quest_desc: ["Vem do capítulo &aUndergarden&r."]
+	quest.2C2C259A0596D5FB.title: "Parte das dimensões"
+	quest.2C2C259A0596D5FB.quest_desc: ["Os três itens desta parte estão entregues.", "", "Clique em &aConcluir&r."]
+	quest.0AB493C19D298D5F.title: "Livro dos bichos"
+	quest.0AB493C19D298D5F.quest_desc: ["Vem do capítulo &aAnimais&r."]
+	quest.189BC7BC2A037577.title: "Asas do End"
+	quest.189BC7BC2A037577.quest_desc: ["Vem do capítulo &aNether e End&r."]
+	quest.24BB677EC9B4690E.title: "Traje espacial"
+	quest.24BB677EC9B4690E.quest_desc: ["Vem do capítulo &aEspaço&r."]
+	quest.637C391FCB7706A9.title: "Parte da aventura"
+	quest.637C391FCB7706A9.quest_desc: ["Os três itens desta parte estão entregues.", "", "Clique em &aConcluir&r."]
+	quest.5CBA709ACA38C9D1.title: "Estrela da Minezada"
+	quest.5CBA709ACA38C9D1.quest_subtitle: "Você zerou o Minezada"
+	quest.5CBA709ACA38C9D1.quest_desc: ["Você passou por todos os caminhos do pack. Parabéns!", "", "Clique em &aConcluir&r para receber a estrela."]
 	chapter.418DA1DC5D9E60E8.title: "Configurar o jogo"
 	chapter.418DA1DC5D9E60E8.chapter_subtitle: ["Deixe o jogo do seu jeito: gráfico, mapa, teclas e pacotes"]
 	quest.04D10938AF8DA8FC.title: "Do seu jeito"
@@ -1052,28 +1090,45 @@
 	quest.1E86B4A3822DC922.quest_desc: ["O &einstalador de nível&r vira uma máquina comum em &efábrica&r: processa vários itens de uma vez."]
 	quest.2D989FEEE5DE2106.title: "Baú pessoal"
 	quest.2D989FEEE5DE2106.quest_desc: ["O &ebaú pessoal&r só abre para você. Bom no servidor."]
-	chapter.3526DABF48583D2E.title: "Mekanism 2: minérios"
-	chapter.3526DABF48583D2E.chapter_subtitle: ["De 2 a 5 lingotes por minério"]
-	quest.2B65985BF8D201F8.title: "Câmara de enriquecimento"
-	quest.2B65985BF8D201F8.quest_subtitle: "2 lingotes por minério"
-	quest.2B65985BF8D201F8.quest_desc: ["A &ecâmara de enriquecimento&r transforma um minério em &edois pós&r. Derreta os pós: dobro de lingotes."]
-	quest.34FAAE7C0F9575C4.title: "Separador eletrolítico"
-	quest.34FAAE7C0F9575C4.quest_desc: ["O &eseparador eletrolítico&r quebra &eágua&r em &ehidrogênio&r e &eoxigênio&r. Os gases andam em &etubos pressurizados&r.", "Use a &ebomba elétrica&r para puxar água."]
-	quest.6B96979CA1D74CB2.title: "Câmara de purificação"
-	quest.6B96979CA1D74CB2.quest_subtitle: "3 lingotes por minério"
-	quest.6B96979CA1D74CB2.quest_desc: ["Com &eoxigênio&r, a &ecâmara de purificação&r faz &etrês pedaços&r por minério. Os pedaços seguem para o triturador e a câmara de enriquecimento."]
-	quest.74ECEA16D810B7DF.title: "Câmara de injeção"
-	quest.74ECEA16D810B7DF.quest_subtitle: "4 lingotes por minério"
-	quest.74ECEA16D810B7DF.quest_desc: ["Com &ecloreto de hidrogênio&r (feito no infusor químico com hidrogênio e cloro), a &ecâmara de injeção química&r faz &equatro fragmentos&r por minério.", "Veja a cadeia toda no JEI."]
-	quest.7EDD328A579FD00B.title: "Dissolução e cristais"
-	quest.7EDD328A579FD00B.quest_subtitle: "5 lingotes por minério"
-	quest.7EDD328A579FD00B.quest_desc: ["O último nível: &ecâmara de dissolução&r, &elavador químico&r e &ecristalizador&r. Cinco lingotes por minério.", "Precisa de ácido sulfúrico e água limpa. Veja tudo no JEI."]
-	quest.3737A64BDB012287.title: "Transportador"
-	quest.3737A64BDB012287.quest_desc: ["O &etransportador logístico&r leva itens entre máquinas. Com o configurador escolha a cor e a ordem."]
-	quest.39BB94768DA38BB5.title: "Cano mecânico"
-	quest.39BB94768DA38BB5.quest_desc: ["O &ecano mecânico&r leva líquidos."]
-	quest.1E5094BED947C9F3.title: "Leitor sísmico"
-	quest.1E5094BED947C9F3.quest_desc: ["O &evibrador sísmico&r com o &eleitor sísmico&r mostra os minérios de baixo da terra, até o fundo."]
+	chapter.5706583A28DC2AD5.title: "Mekanism 2: processar minério"
+	chapter.5706583A28DC2AD5.chapter_subtitle: ["De 1 para até 5 lingotes por minério"]
+	quest.398096F2C4654F15.title: "Por que processar minério"
+	quest.398096F2C4654F15.quest_subtitle: "Leia antes"
+	quest.398096F2C4654F15.quest_desc: ["Na fornalha, &eum minério vira um lingote&r. Com as máquinas do Mekanism, o mesmo minério rende &e2, 3, 4 e até 5 lingotes&r.", "", "Cada nível usa uma máquina nova e a máquina do nível anterior. Você não joga nada fora: só acrescenta peças na linha.", "", "Dica: guarde os &eblocos de minério&r (e o minério bruto) em vez de derreter. Eles valem mais depois.", "", "Quando terminar de ler, clique em &aConcluir&r."]
+	quest.78DE4BEFFC4A7372.title: "Energia ligada"
+	quest.78DE4BEFFC4A7372.quest_desc: ["Toda máquina do Mekanism precisa de &eenergia&r. Sem energia, a barra vermelha do lado esquerdo da máquina fica vazia e nada acontece.", "", "Ligue um gerador (capítulo &aMekanism 4: geradores&r) ou o alternador do Create na máquina com &ecabos universais&r.", "", "Objetivo: ter 8 cabos universais."]
+	quest.40D58A3138AF2C53.title: "Nível 1: dobrar"
+	quest.40D58A3138AF2C53.quest_subtitle: "2 lingotes por minério"
+	quest.40D58A3138AF2C53.quest_desc: ["{image:mekanism:textures/block/enrichment_chamber/front.png width:48 height:48 align:center}", "A &ecâmara de enriquecimento&r esmaga um bloco de minério em &edois pós&r.", "", "Ponha o minério no espaço da esquerda. O pó sai na direita. Leve o pó para a fornalha: cada pó vira um lingote.", "", "Objetivo: fazer a câmara de enriquecimento."]
+	quest.7966F2EA3B4D7D13.title: "Pó de ferro"
+	quest.7966F2EA3B4D7D13.quest_desc: ["{image:mekanism:textures/item/dust_iron.png width:32 height:32 align:center}", "Teste a câmara: ponha minério de ferro e espere o &epó de ferro&r sair.", "", "Objetivo: 16 pós de ferro."]
+	quest.608558A2D00C24C6.title: "Água e bomba"
+	quest.608558A2D00C24C6.quest_desc: ["Os próximos níveis usam &egases&r. O primeiro gás vem da &eágua&r.", "", "A &ebomba elétrica&r, em cima de uma fonte de água, puxa água sem acabar (uma piscina de 3x3 de fontes basta).", "", "Objetivo: fazer a bomba elétrica."]
+	quest.529B838AFEE25ED9.title: "Oxigênio"
+	quest.529B838AFEE25ED9.quest_desc: ["O &eseparador eletrolítico&r quebra água em &ehidrogênio&r (sai de um lado) e &eoxigênio&r (sai do outro).", "", "Gás anda em &etubos pressurizados&r, não em cabos. Use o configurador para ver a cor de cada saída.", "", "Objetivo: fazer o separador eletrolítico."]
+	quest.0DBBD8DCA47CD8D1.title: "Nível 2: triplicar"
+	quest.0DBBD8DCA47CD8D1.quest_subtitle: "3 lingotes por minério"
+	quest.0DBBD8DCA47CD8D1.quest_desc: ["{image:mekanism:textures/item/clump_iron.png width:32 height:32 align:center}", "A &ecâmara de purificação&r usa &eoxigênio&r e transforma um minério em &etrês pedaços&r (clumps).", "", "Os pedaços vão para o &etriturador&r (viram pó sujo) e depois para a câmara de enriquecimento (viram pó). Pó na fornalha: lingote.", "", "Objetivo: fazer a câmara de purificação."]
+	quest.3FFF88986B3D1304.title: "Pedaços de ferro"
+	quest.3FFF88986B3D1304.quest_desc: ["Ligue o tubo de oxigênio na câmara de purificação e ponha minério de ferro.", "", "Objetivo: 12 pedaços de ferro."]
+	quest.025939F2E9D95283.title: "Pó sujo"
+	quest.025939F2E9D95283.quest_desc: ["{image:mekanism:textures/item/dirty_dust_iron.png width:32 height:32 align:center}", "O &etriturador&r transforma os pedaços em &epó sujo&r. A câmara de enriquecimento limpa o pó sujo.", "", "Objetivo: 12 pós sujos de ferro."]
+	quest.1782A4D3DD51DD51.title: "Nível 3: quadruplicar"
+	quest.1782A4D3DD51DD51.quest_subtitle: "4 lingotes por minério"
+	quest.1782A4D3DD51DD51.quest_desc: ["{image:mekanism:textures/item/shard_iron.png width:32 height:32 align:center}", "A &ecâmara de injeção química&r usa &ecloreto de hidrogênio&r e faz &equatro fragmentos&r por minério. Os fragmentos seguem para a purificação e o resto da linha.", "", "O cloreto de hidrogênio sai do &einfusor químico&r com hidrogênio e cloro. O caminho do cloro (salmoura) está no JEI: aperte &eR&r no cloro.", "", "Objetivo: fazer a câmara de injeção química."]
+	quest.4ED2479EDA725088.title: "Fragmentos de ferro"
+	quest.4ED2479EDA725088.quest_desc: ["Objetivo: 16 fragmentos de ferro."]
+	quest.6C798E84B1C7EAB5.title: "Nível 4: quintuplicar"
+	quest.6C798E84B1C7EAB5.quest_subtitle: "5 lingotes por minério"
+	quest.6C798E84B1C7EAB5.quest_desc: ["{image:mekanism:textures/item/crystal_iron.png width:32 height:32 align:center}", "O último nível dissolve o minério em ácido: &ecâmara de dissolução química&r, &elavador químico&r e &ecristalizador químico&r. Cinco cristais por minério.", "", "Precisa de &eácido sulfúrico&r e muita energia. É projeto de base grande: veja a cadeia no JEI.", "", "Objetivo: fazer o cristalizador químico."]
+	quest.347B5BB4691227ED.title: "Cristais de ferro"
+	quest.347B5BB4691227ED.quest_desc: ["Objetivo: 20 cristais de ferro."]
+	quest.525A9AA96E94DF43.title: "Linha automática"
+	quest.525A9AA96E94DF43.quest_desc: ["Em vez de carregar itens na mão, o &etransportador logístico&r leva de uma máquina para a outra.", "", "Na aba de lados da máquina (ou com o configurador), escolha que lado recebe e que lado entrega.", "", "Objetivo: 16 transportadores."]
+	quest.358568BAAEA9B4D6.title: "Fábrica de enriquecimento"
+	quest.358568BAAEA9B4D6.quest_desc: ["O &einstalador de nível&r transforma a câmara em &efábrica&r: vários minérios ao mesmo tempo."]
+	quest.1297FB6C582F60AB.title: "Leitor sísmico"
+	quest.1297FB6C582F60AB.quest_desc: ["O &evibrador sísmico&r com o &eleitor sísmico&r mostra os minérios de baixo da terra, até o fundo. Bom para achar ferro e ósmio."]
 	chapter.60A767B2A79ABA0E.title: "Mekanism 3: avançado"
 	chapter.60A767B2A79ABA0E.chapter_subtitle: ["Mineradora, teletransporte e armadura"]
 	quest.40C43BD34032ECE6.title: "Circuito avançado"

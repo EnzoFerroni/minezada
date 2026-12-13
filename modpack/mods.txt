@@ -24,6 +24,8 @@ jei-crafting-tree | No JEI, mostra a árvore completa de um item e o total de re
 cf:1733311 | Best in Pack: aperte Alt+I para ver a lista do melhor item do pack em comida, armadura, arma, ferramenta e combustível.
 durability-tooltip | Mostra a durabilidade exata de ferramentas e armaduras ao passar o mouse.
 tips | Dicas do jogo e dos mods na tela de carregamento.
+akashic-tome | Livro + estante fazem o Tomo Akáshico: junte nele os livros de guia dos mods (na mesa de trabalho) e leve todos em um espaço só.
+item-descriptions | Segure Ctrl com o mouse em um item, bloco ou bicho e veja uma explicação curta do que ele faz.
 more-overlays-updated | Por tecla, marca no chão onde monstros podem nascer (lugar escuro) e mostra as bordas dos chunks.
 betterf3 | Tela do F3 organizada e colorida, mais fácil de ler.
 bocchud | Mostra na tela coordenadas, direção, bioma, velocidade e outras informações que você escolher (versão do MiniHUD). Aperte H para ligar e H+C para escolher o que aparece.
