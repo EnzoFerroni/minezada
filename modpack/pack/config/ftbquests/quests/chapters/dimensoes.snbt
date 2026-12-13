@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "36676C6CCD56E1A0"
-			rewards: [{ id: "1B939D13CA9D1AD4", type: "xp", xp: 300 }, { id: "2DC2213A4A0C66C5", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "1B939D13CA9D1AD4", type: "xp", xp: 300 }, { id: "2DC2213A4A0C66C5", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "393D878BD4665930", type: "checkmark" }]
@@ -73,7 +73,7 @@
 		{
 			dependencies: ["29026A4FF6CEB946"]
 			id: "78BEFEA816B93AB6"
-			rewards: [{ id: "10DCDE46FAE283B0", type: "xp", xp: 300 }, { id: "7C84862963CAC3A0", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "10DCDE46FAE283B0", type: "xp", xp: 300 }, { id: "7C84862963CAC3A0", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ dimension: "minecraft:the_end", id: "0A665287FE2C907B", type: "dimension" }]

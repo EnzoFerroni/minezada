@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "493065C7669E9089"
-			rewards: [{ id: "20F1AA4BF0F684B2", type: "xp", xp: 150 }, { id: "4E0DBC541C4FDD01", item: { count: 8, id: "minecraft:iron_ingot" }, type: "item" }]
+			rewards: [{ id: "20F1AA4BF0F684B2", type: "xp", xp: 150 }, { id: "4E0DBC541C4FDD01", table_id: 2055784547218021831L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "187A5B13C1AE7DBA", type: "checkmark" }]
@@ -156,7 +156,7 @@
 		{
 			dependencies: ["1596C6927B92A5F7"]
 			id: "4BB47944D1A879F4"
-			rewards: [{ id: "415117559DB18F6A", type: "xp", xp: 150 }, { id: "6B3B13E4A4C8B9DD", item: { count: 8, id: "minecraft:iron_ingot" }, type: "item" }]
+			rewards: [{ id: "415117559DB18F6A", type: "xp", xp: 150 }, { id: "6B3B13E4A4C8B9DD", table_id: 2055784547218021831L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			optional: true

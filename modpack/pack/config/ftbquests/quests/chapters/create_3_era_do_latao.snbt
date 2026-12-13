@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "0600E8BC2C175FA0"
-			rewards: [{ id: "48BED07A8B0F7127", type: "xp", xp: 300 }, { id: "08ACE186AA605247", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "48BED07A8B0F7127", type: "xp", xp: 300 }, { id: "08ACE186AA605247", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "13484565F060D517", item: { count: 1, id: "create:basin" }, type: "item" }]
@@ -37,7 +37,7 @@
 		{
 			dependencies: ["13D65DA105B6DC8C"]
 			id: "35CF7E0EF578B3D8"
-			rewards: [{ id: "1D5D36F30DB21B5A", type: "xp", xp: 300 }, { id: "6C506EC47196E918", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "1D5D36F30DB21B5A", type: "xp", xp: 300 }, { id: "6C506EC47196E918", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "527710B7FF045108", item: { count: 1, id: "create:blaze_burner" }, type: "item" }]
@@ -81,7 +81,7 @@
 		{
 			dependencies: ["39C529A3EA719B53"]
 			id: "5D8954105C424FBC"
-			rewards: [{ id: "502D99716CF60CEC", type: "xp", xp: 300 }, { id: "1179EF81EA06F673", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "502D99716CF60CEC", type: "xp", xp: 300 }, { id: "1179EF81EA06F673", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "0987070ADA5DA452", item: { count: 1, id: "create:deployer" }, type: "item" }]
@@ -118,7 +118,7 @@
 		{
 			dependencies: ["7C28ABE1AD660519", "7BC3C4803FA3464F"]
 			id: "7B3661BA7ABA28FD"
-			rewards: [{ id: "5A549124A516CBEC", type: "xp", xp: 300 }, { id: "0E0E07B8BD25B111", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "5A549124A516CBEC", type: "xp", xp: 300 }, { id: "0E0E07B8BD25B111", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "75A74A35BDCA5C5B", item: { count: 1, id: "create:mechanical_arm" }, type: "item" }]
@@ -136,7 +136,7 @@
 		{
 			dependencies: ["396A729DC1F49665"]
 			id: "23F4045B66346133"
-			rewards: [{ id: "6C3AE0FCB032B666", type: "xp", xp: 300 }, { id: "432F65FA06C0243C", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "6C3AE0FCB032B666", type: "xp", xp: 300 }, { id: "432F65FA06C0243C", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "06CB3310024CDC0F", item: { count: 2, id: "create:crushing_wheel" }, type: "item" }]

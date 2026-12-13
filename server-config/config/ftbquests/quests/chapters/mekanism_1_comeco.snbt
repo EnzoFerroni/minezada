@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "0AC3BC569A4CB669"
-			rewards: [{ id: "5DA97554B3EDCF07", type: "xp", xp: 300 }, { id: "68376C52142D6BCC", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "5DA97554B3EDCF07", type: "xp", xp: 300 }, { id: "68376C52142D6BCC", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "3CBE4609D9CD03DA", type: "checkmark" }]
@@ -28,7 +28,7 @@
 		{
 			dependencies: ["17E79A6A49696078"]
 			id: "1B8D10C9945D8D0E"
-			rewards: [{ id: "658CF409B32D1AC4", type: "xp", xp: 300 }, { id: "127E2343C2177918", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "658CF409B32D1AC4", type: "xp", xp: 300 }, { id: "127E2343C2177918", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "4A36A8A0859AF88B", item: { count: 1, id: "mekanism:metallurgic_infuser" }, type: "item" }]

@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "7A313F079B7BFBE4"
-			rewards: [{ id: "0B6D1DA1774BE70C", type: "xp", xp: 150 }, { id: "7D8A7B8FE333F81B", item: { count: 8, id: "minecraft:iron_ingot" }, type: "item" }]
+			rewards: [{ id: "0B6D1DA1774BE70C", type: "xp", xp: 150 }, { id: "7D8A7B8FE333F81B", table_id: 2055784547218021831L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "342F866FA3E23D8D", item: { count: 1, id: "ironfurnaces:iron_furnace" }, type: "item" }]

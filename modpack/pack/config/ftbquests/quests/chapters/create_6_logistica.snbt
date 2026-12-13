@@ -35,7 +35,7 @@
 		{
 			dependencies: ["59BFFC947AD5A0F2"]
 			id: "6BC401F628D4F294"
-			rewards: [{ id: "7DD0D011CF346ED6", type: "xp", xp: 500 }, { id: "6D11F5705B77899A", item: { count: 1, id: "minecraft:netherite_scrap" }, type: "item" }]
+			rewards: [{ id: "7DD0D011CF346ED6", type: "xp", xp: 500 }, { id: "6D11F5705B77899A", table_id: 4641684571452036406L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "1DF1807742F85E78", item: { count: 1, id: "create:packager" }, type: "item" }]

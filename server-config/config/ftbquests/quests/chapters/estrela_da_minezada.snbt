@@ -10,9 +10,10 @@
 	quests: [
 		{
 			id: "1022CE03F88EBDD1"
-			rewards: [{ id: "067D76EB56624F42", type: "xp", xp: 750 }, { id: "2F307E84C864B281", item: { count: 6, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "067D76EB56624F42", type: "xp", xp: 750 }, { id: "2F307E84C864B281", table_id: 809148773807556139L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "4E021D928E19A5F7", type: "checkmark" }]
 			x: 0d
 			y: 1.5d

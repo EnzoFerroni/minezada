@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "4A95AE35C356C0E0"
-			rewards: [{ id: "7F857FC1D3D7C393", type: "xp", xp: 500 }, { id: "37FC24A8930FF40D", item: { count: 1, id: "minecraft:netherite_scrap" }, type: "item" }]
+			rewards: [{ id: "7F857FC1D3D7C393", type: "xp", xp: 500 }, { id: "37FC24A8930FF40D", table_id: 4641684571452036406L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "39ACF0D4FCB45C41", type: "checkmark" }]

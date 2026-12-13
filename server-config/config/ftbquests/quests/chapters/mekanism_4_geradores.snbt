@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "3AADFE4559F5E323"
-			rewards: [{ id: "658E3617CFE6458C", type: "xp", xp: 500 }, { id: "197F6714D9BB6E90", item: { count: 1, id: "minecraft:netherite_scrap" }, type: "item" }]
+			rewards: [{ id: "658E3617CFE6458C", type: "xp", xp: 500 }, { id: "197F6714D9BB6E90", table_id: 4641684571452036406L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "2433E0ECDB71199A", item: { count: 1, id: "mekanismgenerators:heat_generator" }, type: "item" }]
@@ -54,7 +54,7 @@
 		{
 			dependencies: ["3AADFE4559F5E323"]
 			id: "618F2BABEE0CBF21"
-			rewards: [{ id: "079179F27070D3E3", type: "xp", xp: 500 }, { id: "0961F5132214B469", item: { count: 1, id: "minecraft:netherite_scrap" }, type: "item" }]
+			rewards: [{ id: "079179F27070D3E3", type: "xp", xp: 500 }, { id: "0961F5132214B469", table_id: 4641684571452036406L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "08030B11178765DF", item: { count: 1, id: "mekanismgenerators:gas_burning_generator" }, type: "item" }]
@@ -84,7 +84,7 @@
 		{
 			dependencies: ["7ED123215A0BCAB6"]
 			id: "12287DB23E8EF41A"
-			rewards: [{ id: "347858263C1AE178", type: "xp", xp: 500 }, { id: "6DD04FC7373E931B", item: { count: 1, id: "minecraft:netherite_scrap" }, type: "item" }]
+			rewards: [{ id: "347858263C1AE178", type: "xp", xp: 500 }, { id: "6DD04FC7373E931B", table_id: 4641684571452036406L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			optional: true

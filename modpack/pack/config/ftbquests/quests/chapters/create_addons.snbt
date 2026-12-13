@@ -27,7 +27,7 @@
 		}
 		{
 			id: "0AE0A49C20D90610"
-			rewards: [{ id: "70570B91598BD793", type: "xp", xp: 300 }, { id: "20D43D02164B574C", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "70570B91598BD793", type: "xp", xp: 300 }, { id: "20D43D02164B574C", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "4BEF768D7595A52A", item: { count: 1, id: "create_enchantment_industry:blaze_enchanter" }, type: "item" }]
@@ -65,7 +65,7 @@
 		}
 		{
 			id: "5FB760C9763FC50F"
-			rewards: [{ id: "183EC943AF915DA2", type: "xp", xp: 300 }, { id: "7DA4590E8CCEA52A", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "183EC943AF915DA2", type: "xp", xp: 300 }, { id: "7DA4590E8CCEA52A", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "7F975AC37DEF64B7", item: { count: 1, id: "createoreexcavation:vein_finder" }, type: "item" }]
@@ -200,7 +200,7 @@
 		}
 		{
 			id: "21DADBE9E1F368A9"
-			rewards: [{ id: "6043CB4A6A7B277D", type: "xp", xp: 300 }, { id: "44C0E40E106A1639", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "6043CB4A6A7B277D", type: "xp", xp: 300 }, { id: "44C0E40E106A1639", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "1675DBFFC58FDA77", type: "checkmark" }]

@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "1ABACF903EF89C9A"
-			rewards: [{ id: "2069332149B1F994", type: "xp", xp: 500 }, { id: "402DC7E37E64C1F3", item: { count: 1, id: "minecraft:netherite_scrap" }, type: "item" }]
+			rewards: [{ id: "2069332149B1F994", type: "xp", xp: 500 }, { id: "402DC7E37E64C1F3", table_id: 4641684571452036406L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "4C51D99046311B58", structure: "betterfortresses:fortress", type: "structure" }]
@@ -91,7 +91,7 @@
 		{
 			dependencies: ["5F71455E1E5953AA"]
 			id: "750817A51867C739"
-			rewards: [{ id: "617B8D220F3C8B1F", type: "xp", xp: 500 }, { id: "662A095DC8FBD594", item: { count: 1, id: "minecraft:netherite_scrap" }, type: "item" }]
+			rewards: [{ id: "617B8D220F3C8B1F", type: "xp", xp: 500 }, { id: "662A095DC8FBD594", table_id: 4641684571452036406L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "24A46CBB177D0DEC", item: { count: 1, id: "minecraft:elytra" }, type: "item" }]

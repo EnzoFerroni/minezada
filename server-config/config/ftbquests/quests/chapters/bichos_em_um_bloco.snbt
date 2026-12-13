@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "57D6F9512FCCBCB1"
-			rewards: [{ id: "2E16EF93726D409A", type: "xp", xp: 150 }, { id: "65D108FB789ADC50", item: { count: 8, id: "minecraft:iron_ingot" }, type: "item" }]
+			rewards: [{ id: "2E16EF93726D409A", type: "xp", xp: 150 }, { id: "65D108FB789ADC50", table_id: 2055784547218021831L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "266989EF8405F826", type: "checkmark" }]
@@ -100,7 +100,7 @@
 		{
 			dependencies: ["0060BB7EDAC1BDCF"]
 			id: "77693C5EABE4B5C0"
-			rewards: [{ id: "0D1B6D9797034D54", type: "xp", xp: 150 }, { id: "585527D56F0F8A95", item: { count: 8, id: "minecraft:iron_ingot" }, type: "item" }]
+			rewards: [{ id: "0D1B6D9797034D54", type: "xp", xp: 150 }, { id: "585527D56F0F8A95", table_id: 2055784547218021831L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "7DE6739F67443AE8", item: { count: 1, components: {"easy_mob_farm:mob_farm_data":{"tierLevel":"tier_0"},"minecraft:custom_model_data":0}, id: "easy_mob_farm:animal_plains_farm" }, match_components: "none", type: "item" }]

@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "743F2D5CC50C160E"
-			rewards: [{ id: "04650F2724A30601", type: "xp", xp: 150 }, { id: "5765FFA0A4D747CA", item: { count: 8, id: "minecraft:iron_ingot" }, type: "item" }]
+			rewards: [{ id: "04650F2724A30601", type: "xp", xp: 150 }, { id: "5765FFA0A4D747CA", table_id: 2055784547218021831L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "0F5541D489B10BE6", type: "checkmark" }]
@@ -112,7 +112,7 @@
 		{
 			dependencies: ["07DF67DB2ED1D8B5"]
 			id: "40E31D6C06C810D7"
-			rewards: [{ id: "5654D34BF0ADD3FA", type: "xp", xp: 150 }, { id: "3061BB2D3D66E097", item: { count: 8, id: "minecraft:iron_ingot" }, type: "item" }]
+			rewards: [{ id: "5654D34BF0ADD3FA", type: "xp", xp: 150 }, { id: "3061BB2D3D66E097", table_id: 2055784547218021831L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "21973C319A04113C", item: { count: 1, id: "create:stressometer" }, type: "item" }]

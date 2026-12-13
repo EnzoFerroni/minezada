@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "6B1A452EC3CA1779"
-			rewards: [{ id: "24983C16DA13C501", type: "xp", xp: 300 }, { id: "078B5678B4C285CE", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "24983C16DA13C501", type: "xp", xp: 300 }, { id: "078B5678B4C285CE", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ dimension: "aether:the_aether", id: "7AC37A600BEC78B5", type: "dimension" }]
@@ -113,7 +113,7 @@
 		{
 			dependencies: ["45F2948DC467A190"]
 			id: "5B24BEC0B570ADC2"
-			rewards: [{ id: "07370B00E4D3D548", type: "xp", xp: 300 }, { id: "487A840588196D7A", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "07370B00E4D3D548", type: "xp", xp: 300 }, { id: "487A840588196D7A", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ advancement: "aether:bronze_dungeon", criterion: "", id: "5E78B51807AEFF6A", type: "advancement" }]
@@ -132,7 +132,7 @@
 		{
 			dependencies: ["5B24BEC0B570ADC2"]
 			id: "42E0EBD20C241D12"
-			rewards: [{ id: "5BD5A67B643B1F5A", type: "xp", xp: 300 }, { id: "4CF467E3FB01324F", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "5BD5A67B643B1F5A", type: "xp", xp: 300 }, { id: "4CF467E3FB01324F", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ advancement: "aether:silver_dungeon", criterion: "", id: "57270CF507BFF78E", type: "advancement" }]
@@ -142,7 +142,7 @@
 		{
 			dependencies: ["42E0EBD20C241D12"]
 			id: "12F7B2FDB6EBBA4D"
-			rewards: [{ id: "792250EAA340CB57", type: "xp", xp: 300 }, { id: "1C296530D6A1F2B1", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "792250EAA340CB57", type: "xp", xp: 300 }, { id: "1C296530D6A1F2B1", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ advancement: "aether:gold_dungeon", criterion: "", id: "070F4AE929E83EF6", type: "advancement" }]

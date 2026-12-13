@@ -28,7 +28,7 @@
 		{
 			dependencies: ["10B7A297094D9CEF"]
 			id: "4CB7357FE91F7DAB"
-			rewards: [{ id: "3CDBF882A8A604D1", type: "xp", xp: 300 }, { id: "3661E90D4BEFCC87", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "3CDBF882A8A604D1", type: "xp", xp: 300 }, { id: "3661E90D4BEFCC87", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "25C8708ED534D405", item: { count: 1, id: "create:track_station" }, type: "item" }]
@@ -46,7 +46,7 @@
 		{
 			dependencies: ["37FFAEDF18523630"]
 			id: "5D0F1F80F49C538F"
-			rewards: [{ id: "78A2144F9C5F21DD", type: "xp", xp: 300 }, { id: "485266B02889AAB2", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "78A2144F9C5F21DD", type: "xp", xp: 300 }, { id: "485266B02889AAB2", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "18EE597FF22DDE9F", type: "checkmark" }]

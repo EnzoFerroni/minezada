@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "047025B1EE2634F3"
-			rewards: [{ id: "68F991D5730F1E2E", type: "xp", xp: 300 }, { id: "74A66D84B97E6B2B", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "68F991D5730F1E2E", type: "xp", xp: 300 }, { id: "74A66D84B97E6B2B", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "468B036B889EADB8", item: { count: 1, id: "createaddition:alternator" }, type: "item" }]
@@ -52,7 +52,7 @@
 		{
 			dependencies: ["36F7808BC93DAC16"]
 			id: "23FB7B97FAF4EC21"
-			rewards: [{ id: "7A282AE01A4AE0FD", type: "xp", xp: 300 }, { id: "088FFF003E303C7B", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "7A282AE01A4AE0FD", type: "xp", xp: 300 }, { id: "088FFF003E303C7B", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "28375931C350D770", item: { count: 1, id: "createaddition:electric_motor" }, type: "item" }]

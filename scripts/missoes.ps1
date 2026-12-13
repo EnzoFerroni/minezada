@@ -28,9 +28,17 @@ $grupos = @(
 )
 
 # Premio por era do capitulo (1 madeira, 2 ferro, 3 diamante, 4 Nether, 5 End). Missao comum ganha o XP da era;
-# marco ganha 5x o XP e, se nao tiver p proprio, o item da era. Todo capitulo precisa estar na lista.
+# marco ganha 5x o XP e, se nao tiver p proprio, escolhe um dos itens da era ($eraEscolha). Todo capitulo precisa estar na lista.
 $eraXp = @{ 1 = 15; 2 = 30; 3 = 60; 4 = 100; 5 = 150 }
-$eraItem = @{ 1 = @('minecraft:bread', 8); 2 = @('minecraft:iron_ingot', 8); 3 = @('minecraft:diamond', 2); 4 = @('minecraft:netherite_scrap', 1); 5 = @('minecraft:diamond', 6) }
+# Marco sem p proprio: o jogador escolhe 1 de 3 itens da era (premio "choice" do FTB Quests, tabela em reward_tables/).
+$eraEscolha = @{
+    1 = @(@('minecraft:bread', 16), @('minecraft:torch', 32), @('minecraft:leather', 8))
+    2 = @(@('minecraft:iron_ingot', 8), @('minecraft:golden_carrot', 8), @('minecraft:experience_bottle', 8))
+    3 = @(@('minecraft:diamond', 2), @('minecraft:ender_pearl', 4), @('minecraft:golden_apple', 2))
+    4 = @(@('minecraft:netherite_scrap', 1), @('minecraft:blaze_rod', 6), @('minecraft:diamond', 4))
+    5 = @(@('minecraft:diamond', 6), @('minecraft:totem_of_undying', 1), @('minecraft:enchanted_golden_apple', 1))
+}
+$eraNome = @{ 1 = 'Era da madeira'; 2 = 'Era do ferro'; 3 = 'Era do diamante'; 4 = 'Era do Nether'; 5 = 'Era do End' }
 $eraDe = @{
     'Nunca joguei Minecraft' = 1; 'Primeiros passos' = 1; 'Jornada' = 1; 'Configurar o jogo' = 1; 'Jogar junto' = 1; 'Mochila e baús' = 1
     'Cozinha e fazenda' = 1; 'Construir' = 1; 'Decorar' = 1; 'Animais' = 1; 'Bichos do mundo' = 1; 'Utilidades' = 2; 'Explorar' = 1
@@ -3006,7 +3014,7 @@ if (Test-Path $jarsDir) {
     $faltam = @(foreach ($c in $capitulos) {
         foreach ($id in @($c.icone) + @($c.m | ForEach-Object { $_['item']; $_['p'] })) {
             if ($id -and $id -notlike 'minecraft:*' -and -not $(if ($comNome.Contains($id.Split(':')[0])) { $nomes.Contains($id) -and $existe.Contains($id) } else { $existe.Contains($id) })) { "$($c.t): $id" } }
-        foreach ($id in @($c.m | ForEach-Object { $_['dim']; $_['mata']; $_['estrutura']; $_['bioma']; $_['conquista'] })) {
+        foreach ($id in @($c.m | ForEach-Object { $_['dim']; $_['mata']; $_['estrutura']; $_['bioma']; $_['conquista']; $_['olhaBicho'] })) {
             if ($id -and $id -notlike 'minecraft:*' -and -not $existe.Contains($id)) { "$($c.t): $id" } } })
     $faltam += @(foreach ($c in $capitulos) {
         foreach ($id in @($c.icone) + @($c.m | ForEach-Object { $_['item']; $_['p'] })) {
@@ -3072,15 +3080,19 @@ foreach ($c in $capitulos) {
             elseif ($m['estrutura']) { "{ id: `"$(Id "tarefa/$qid")`", structure: `"$($m['estrutura'])`", type: `"structure`" }" }
             elseif ($m['bioma']) { "{ biome: `"$($m['bioma'])`", id: `"$(Id "tarefa/$qid")`", type: `"biome`" }" }
             elseif ($m['conquista']) { "{ advancement: `"$($m['conquista'])`", criterion: `"`", id: `"$(Id "tarefa/$qid")`", type: `"advancement`" }" }
+            elseif ($m['observa']) { "{ id: `"$(Id "tarefa/$qid")`", observe_type: 0, timer: 20L, to_observe: `"$($m['observa'])`", type: `"observation`" }" }
+            elseif ($m['olhaBicho']) { "{ id: `"$(Id "tarefa/$qid")`", observe_type: 5, timer: 20L, to_observe: `"$($m['olhaBicho'])`", type: `"observation`" }" }
             elseif ($m['dim']) { "{ dimension: `"$($m['dim'])`", id: `"$(Id "tarefa/$qid")`", type: `"dimension`" }" }
             else { "{ id: `"$(Id "tarefa/$qid")`", type: `"checkmark`" }" }
         $era = if ($eraDe.ContainsKey($c.t)) { $eraDe[$c.t] } else { 2 }
         $xp = if ($m['xp']) { $m['xp'] } elseif ($m['marco']) { 5 * $eraXp[$era] } else { $eraXp[$era] }
         $premios = @("{ id: `"$(Id "xp/$qid")`", type: `"xp`", xp: $xp }")
-        if ($m['marco'] -and -not $m['p'] -and -not $m['link']) { $premios += "{ id: `"$(Id "premio/$qid")`", item: { count: $($eraItem[$era][1]), id: `"$($eraItem[$era][0])`" }, type: `"item`" }" }
+        if ($m['marco'] -and -not $m['p'] -and -not $m['link']) { $premios += "{ id: `"$(Id "premio/$qid")`", table_id: $([Convert]::ToInt64((Id "tabela/era/$era"), 16))L, type: `"choice`" }" }
         if ($m['p']) { $premios += "{ id: `"$(Id "premio/$qid")`", item: { count: $(if ($m['n']) { $m['n'] } else { 1 })$(if ($m['livro']) { ', components: { "patchouli:book": "' + $m['livro'] + '" }' }), id: `"$($m['p'])`" }, type: `"item`" }" }
         $extra = "`n`t`t`trewards: [$($premios -join ', ')]"
-        if ($m['marco']) { $extra += "`n`t`t`tshape: `"gear`"`n`t`t`tsize: 1.5d" }
+        if ($m['marco']) { $extra += "`n`t`t`tshape: `"$(if ($m['forma']) { $m['forma'] } else { 'gear' })`"`n`t`t`tsize: 1.5d" }
+        elseif ($m['forma']) { $extra += "`n`t`t`tshape: `"$($m['forma'])`"" }
+        if (@($m.d).Count -gt 6) { $extra += "`n`t`t`tmin_width: 220" }
         if ($m['opcional']) { $extra += "`n`t`t`toptional: true" }
         $pais = if ($m.ContainsKey('depois')) { @(@($m['depois']) | Where-Object { $_ }) } elseif ($m['solta'] -or -not $antT) { @() } else { @($antT) }
         $pais = @($pais)  # um pai so viraria texto, e $pais[0] seria a primeira letra
@@ -3192,6 +3204,12 @@ foreach ($c in $capitulos) {
 }
 if ($erros) { throw "Livro com problemas:`n$($erros -join "`n")" }
 # pt_br para o jogo em portugues; en_us igual, para quem trocou o idioma nao ver chaves no lugar do texto.
+New-Item -ItemType Directory -Force (Join-Path $destino 'reward_tables') | Out-Null
+foreach ($e in 1..5) {
+    $tid = Id "tabela/era/$e"; $lang += "`treward_table.$tid.title: $(Txt $eraNome[$e])"
+    $rs = foreach ($it in $eraEscolha[$e]) { "`t`t{ count: $($it[1]), id: `"$(Id "tabela/era/$e/$($it[0])")`", item: { count: 1, id: `"$($it[0])`" } }" }
+    [IO.File]::WriteAllText((Join-Path $destino "reward_tables/$tid.snbt"), "{`n`tid: `"$tid`"`n`tloot_size: 1`n`torder_index: $e`n`trewards: [`n$($rs -join "`n")`n`t]`n}`n", $utf8)
+}
 foreach ($l in 'pt_br', 'en_us') { [IO.File]::WriteAllText((Join-Path $destino "lang/$l.snbt"), "{`n$($lang -join "`n")`n}`n", $utf8) }
 Write-Host "$($capitulos.Count) capitulos, $(@($capitulos | ForEach-Object { $_.m }).Count) missoes -> $destino"
 
@@ -3271,7 +3289,7 @@ if (Test-Path $jarsDir) {
         if ($slug -ne 'create') { $ns = @($ns | Where-Object { $_ -ne 'create' }) }
         $caps = @{}; $n = 0
         foreach ($c in $capitulos) { foreach ($m in $c.m) {
-            $ids = @($m['item'], $m['mata'], $m['estrutura'], $m['bioma'], $m['dim'], $m['conquista']) | Where-Object { $_ }
+            $ids = @($m['item'], $m['mata'], $m['estrutura'], $m['bioma'], $m['dim'], $m['conquista'], $m['observa'], $m['olhaBicho']) | Where-Object { $_ }
             if (@($m['mod']) -contains $slug -or @($ids | Where-Object { $ns -contains $_.Split(':')[0] }).Count) { $n++; $caps[$c.t] = 1 } } }
         # Meta pelo tamanho do mod: itens com nome no idioma do jar.
         $qi = if ($sha) { [int]$itens[$sha] } else { 0 }

@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "24EE59817D3CC496"
-			rewards: [{ id: "7221C1842952EBD7", type: "xp", xp: 75 }, { id: "124CBDC01F76D8BA", item: { count: 8, id: "minecraft:bread" }, type: "item" }]
+			rewards: [{ id: "7221C1842952EBD7", type: "xp", xp: 75 }, { id: "124CBDC01F76D8BA", table_id: 5197494948713895702L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "619193594B7B9D2A", item: { count: 1, id: "constructionstick:wooden_stick" }, type: "item" }]
@@ -120,7 +120,7 @@
 		{
 			dependencies: ["2273EE0F20F897A0"]
 			id: "02065EF22CBA3472"
-			rewards: [{ id: "29DCE1D714701641", type: "xp", xp: 75 }, { id: "1B218C8D08888C71", item: { count: 8, id: "minecraft:bread" }, type: "item" }]
+			rewards: [{ id: "29DCE1D714701641", type: "xp", xp: 75 }, { id: "1B218C8D08888C71", table_id: 5197494948713895702L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "2343BF8997B02A28", item: { count: 1, id: "refurbished_furniture:light_fridge" }, type: "item" }]

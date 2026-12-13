@@ -10,9 +10,10 @@
 	quests: [
 		{
 			id: "398096F2C4654F15"
-			rewards: [{ id: "7D440E3A02D23F1F", type: "xp", xp: 300 }, { id: "592C43DE675ECA60", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "7D440E3A02D23F1F", type: "xp", xp: 300 }, { id: "592C43DE675ECA60", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "1E07F455BD29771F", type: "checkmark" }]
 			x: 0d
 			y: 1.5d
@@ -62,7 +63,7 @@
 		{
 			dependencies: ["529B838AFEE25ED9"]
 			id: "0DBBD8DCA47CD8D1"
-			rewards: [{ id: "71892F242D0855AB", type: "xp", xp: 300 }, { id: "6AA59F92FCBBF453", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "71892F242D0855AB", type: "xp", xp: 300 }, { id: "6AA59F92FCBBF453", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "1ABE190A58A581A6", item: { count: 1, id: "mekanism:purification_chamber" }, type: "item" }]
@@ -88,7 +89,7 @@
 		{
 			dependencies: ["025939F2E9D95283"]
 			id: "1782A4D3DD51DD51"
-			rewards: [{ id: "5E801DADB1CAD532", type: "xp", xp: 300 }, { id: "72FF0308C55BB6AE", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "5E801DADB1CAD532", type: "xp", xp: 300 }, { id: "72FF0308C55BB6AE", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "7805E1A5AC5778A8", item: { count: 1, id: "mekanism:chemical_injection_chamber" }, type: "item" }]
@@ -106,7 +107,7 @@
 		{
 			dependencies: ["4ED2479EDA725088"]
 			id: "6C798E84B1C7EAB5"
-			rewards: [{ id: "49D6FE7F24F0C7A7", type: "xp", xp: 300 }, { id: "5F6F0D1B5E425370", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "49D6FE7F24F0C7A7", type: "xp", xp: 300 }, { id: "5F6F0D1B5E425370", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			optional: true

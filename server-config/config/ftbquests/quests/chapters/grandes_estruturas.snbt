@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "33993A261AD763B4"
-			rewards: [{ id: "214FFF32D4422DCB", type: "xp", xp: 300 }, { id: "092AB0EC6EC82863", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "214FFF32D4422DCB", type: "xp", xp: 300 }, { id: "092AB0EC6EC82863", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "4484555566BC8AC3", type: "checkmark" }]
@@ -152,7 +152,7 @@
 		{
 			dependencies: ["17E12284F9388CD2"]
 			id: "3944647F91250922"
-			rewards: [{ id: "09C543A3128B5A1B", type: "xp", xp: 300 }, { id: "6F2F748DF5AC89C1", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "09C543A3128B5A1B", type: "xp", xp: 300 }, { id: "6F2F748DF5AC89C1", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "07C9C15BC4775D61", structure: "dungeons_arise:plague_asylum", type: "structure" }]

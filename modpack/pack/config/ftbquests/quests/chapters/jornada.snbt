@@ -43,9 +43,10 @@
 	quests: [
 		{
 			id: "6063A19F9B00AC8A"
-			rewards: [{ id: "79901F58BC139F0B", type: "xp", xp: 75 }, { id: "42B49621CE1F2744", item: { count: 8, id: "minecraft:bread" }, type: "item" }]
+			rewards: [{ id: "79901F58BC139F0B", type: "xp", xp: 75 }, { id: "42B49621CE1F2744", table_id: 5197494948713895702L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "5F2D24E0E500FB97", type: "checkmark" }]
 			x: 0d
 			y: 6.75d

@@ -18,7 +18,7 @@
 		{
 			dependencies: ["29A5D1D83610A227"]
 			id: "7DF410A08F8BAAB0"
-			rewards: [{ id: "26EDA2365CEDACA2", type: "xp", xp: 300 }, { id: "636867C9029B815D", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "26EDA2365CEDACA2", type: "xp", xp: 300 }, { id: "636867C9029B815D", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "106B46DA7A0D5DBF", item: { count: 1, id: "create:mechanical_pump" }, type: "item" }]

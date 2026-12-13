@@ -37,7 +37,7 @@
 		{
 			dependencies: ["0795287AFA07A7F3"]
 			id: "3E70F75BC8D4CC9A"
-			rewards: [{ id: "4E949F20B42E76A5", type: "xp", xp: 300 }, { id: "2E691BC6DD82F550", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "4E949F20B42E76A5", type: "xp", xp: 300 }, { id: "2E691BC6DD82F550", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "59550852641C6C34", item: { count: 1, id: "mysticalagriculture:infusion_crystal" }, type: "item" }]
@@ -65,7 +65,7 @@
 		{
 			dependencies: ["205FBAC55E572EB9"]
 			id: "64A1CBD6FB1C171D"
-			rewards: [{ id: "67F0057F9E0BC5CB", type: "xp", xp: 300 }, { id: "5C65881589D9743E", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "67F0057F9E0BC5CB", type: "xp", xp: 300 }, { id: "5C65881589D9743E", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "75864864DE0DBED2", type: "checkmark" }]
@@ -168,7 +168,7 @@
 		{
 			dependencies: ["4684EB204EC58BEB"]
 			id: "65C46D5EE9D2F700"
-			rewards: [{ id: "0DED577E14B77D9B", type: "xp", xp: 300 }, { id: "673017C4654AE95A", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "0DED577E14B77D9B", type: "xp", xp: 300 }, { id: "673017C4654AE95A", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			optional: true

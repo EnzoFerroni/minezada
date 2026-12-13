@@ -2038,4 +2038,9 @@
 	quest.1D6864C2EF09DA59.title: "Catálogo de itens"
 	quest.1D6864C2EF09DA59.quest_subtitle: "Completionist's Index"
 	quest.1D6864C2EF09DA59.quest_desc: ["O &ecatálogo&r mostra todos os itens do jogo e dos mods, separados por mod, com uma barra de quanto você já pegou.", "Abra pelo &ebotão no inventário&r ou no &emenu de pausa&r. Tem busca.", "", "&7Clique em Concluir quando abrir o catálogo."]
+	reward_table.4821361E4BFA9716.title: "Era da madeira"
+	reward_table.1C879D2757AADDC7.title: "Era do ferro"
+	reward_table.3022037951C1BFA0.title: "Era do diamante"
+	reward_table.406A938668CF5536.title: "Era do Nether"
+	reward_table.0B3AAC85D13E062B.title: "Era do End"
 }

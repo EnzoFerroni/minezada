@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "49ABA829AA40AE05"
-			rewards: [{ id: "54E4949900FAFB7A", type: "xp", xp: 300 }, { id: "4E674F78EDCD3EF5", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "54E4949900FAFB7A", type: "xp", xp: 300 }, { id: "4E674F78EDCD3EF5", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "404890C13610814D", item: { count: 1, id: "undergarden:catalyst" }, type: "item" }]
@@ -108,7 +108,7 @@
 		{
 			dependencies: ["1A74A41A0FAFB4B3"]
 			id: "376BE10134E82C88"
-			rewards: [{ id: "16A979F9745C0D9C", type: "xp", xp: 300 }, { id: "33132A0C489F6493", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "16A979F9745C0D9C", type: "xp", xp: 300 }, { id: "33132A0C489F6493", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ advancement: "undergarden:undergarden/kill_forgotten_guardian", criterion: "", id: "0991500C3D320ED1", type: "advancement" }]
@@ -126,7 +126,7 @@
 		{
 			dependencies: ["5D4FF225B4A82584"]
 			id: "76E24874DA092A32"
-			rewards: [{ id: "01078F5382318AB3", type: "xp", xp: 300 }, { id: "4F9830A693F29629", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "01078F5382318AB3", type: "xp", xp: 300 }, { id: "4F9830A693F29629", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ advancement: "undergarden:undergarden/enter_depths", criterion: "", id: "411C68B6A84AD29C", type: "advancement" }]

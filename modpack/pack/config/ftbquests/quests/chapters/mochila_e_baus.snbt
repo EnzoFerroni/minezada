@@ -11,6 +11,7 @@
 		{
 			id: "585BC78BCC23604E"
 			rewards: [{ id: "30DCDB8987A1CF0E", type: "xp", xp: 15 }]
+			min_width: 220
 			tasks: [{ id: "25061777982C8672", type: "checkmark" }]
 			x: 0d
 			y: 0d
@@ -102,7 +103,7 @@
 		{
 			dependencies: ["7D754D469A6B4CB2"]
 			id: "29DEC27A9BCA7414"
-			rewards: [{ id: "003B8ABF67FD58B6", type: "xp", xp: 75 }, { id: "6927505B14382D38", item: { count: 8, id: "minecraft:bread" }, type: "item" }]
+			rewards: [{ id: "003B8ABF67FD58B6", type: "xp", xp: 75 }, { id: "6927505B14382D38", table_id: 5197494948713895702L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "3776C8285BFBB028", item: { count: 1, id: "sophisticatedbackpacks:diamond_backpack" }, type: "item" }]
@@ -206,7 +207,7 @@
 		{
 			dependencies: ["1B1BEDBFE4FA66B9"]
 			id: "7C9F822A0A6B37E5"
-			rewards: [{ id: "701E9628CDA01C70", type: "xp", xp: 75 }, { id: "2AC03B879F6FA9C9", item: { count: 8, id: "minecraft:bread" }, type: "item" }]
+			rewards: [{ id: "701E9628CDA01C70", type: "xp", xp: 75 }, { id: "2AC03B879F6FA9C9", table_id: 5197494948713895702L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "39CDBD373A1CF85E", item: { count: 1, id: "sophisticatedstorage:controller" }, type: "item" }]

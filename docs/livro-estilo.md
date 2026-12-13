@@ -54,13 +54,16 @@ Nunca usar `&` fora de código de cor: escrever "e".
 | Visitar um bioma | `bioma` |
 | Algo que o jogo já marca (domar, dormir) | `conquista` |
 | Item que nenhuma receita ou loot cita (bicho em item) | `item` + exceção em `$semDados` |
+| Olhar um bloco (aprender a reconhecer, sem pedir item) | `observa` (id do bloco) |
+| Olhar um bicho | `olhaBicho` (id do bicho) |
 
 `link` aponta para missão de outro capítulo ("Capítulo > Missão"). Missão de link é sempre folha.
 
 ## Formas e tamanhos
 
 - Marco (`marco = $true`): engrenagem grande. Usar no começo do capítulo, no começo de cada ramo e em cada nível. 3 a 7 por capítulo.
-- Missão comum: forma padrão.
+- Missão comum: forma padrão. `forma` troca a forma: `diamond` para chefe, `heart` para vida e comida.
+- Texto com mais de 6 linhas ganha caixa mais larga sozinho (`min_width: 220`).
 - `opcional = $true`: desvio que não conta para completar o capítulo. No máximo um terço do capítulo.
 - O desenho é automático (árvore). Se o script reclamar de linha cruzando, encadear as missões (sem `depois`) em vez de pendurar muitas no mesmo pai.
 
@@ -75,7 +78,7 @@ Nunca usar `&` fora de código de cor: escrever "e".
 ## Prêmios
 
 - XP vem da era do capítulo (`$eraDe`): 1 madeira 15, 2 ferro 30, 3 diamante 60, 4 Nether 100, 5 End 150.
-- Marco ganha 5x o XP e o item da era (pão, ferro, diamante, sucata de netherita, diamantes), a menos que tenha `p` próprio.
+- Marco ganha 5x o XP e o jogador **escolhe 1 de 3 itens da era** (`$eraEscolha`, prêmio `choice`), a menos que tenha `p` próprio.
 - `p`/`n` só quando o item ajuda na próxima missão (cabos antes da máquina, couro antes da mochila). Não dar item raro fora de marco.
 - `xp` fixo só em fim de capítulo ou chefe.
 

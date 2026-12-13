@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "32D94C7A6E9E47F3"
-			rewards: [{ id: "0DD3EE6039AB85C9", type: "xp", xp: 150 }, { id: "6DE02E18A634A91C", item: { count: 8, id: "minecraft:iron_ingot" }, type: "item" }]
+			rewards: [{ id: "0DD3EE6039AB85C9", type: "xp", xp: 150 }, { id: "6DE02E18A634A91C", table_id: 2055784547218021831L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ advancement: "lootr:1chest", criterion: "", id: "55C28CFFE55A2896", type: "advancement" }]
@@ -93,7 +93,7 @@
 		{
 			dependencies: ["32D94C7A6E9E47F3"]
 			id: "78C7BB77263FD95E"
-			rewards: [{ id: "14D8A041928E775E", type: "xp", xp: 150 }, { id: "2B1B9FB028660A08", item: { count: 8, id: "minecraft:iron_ingot" }, type: "item" }]
+			rewards: [{ id: "14D8A041928E775E", type: "xp", xp: 150 }, { id: "2B1B9FB028660A08", table_id: 2055784547218021831L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "115205D43E93F02C", item: { count: 1, id: "artifacts:cloud_in_a_bottle" }, type: "item" }]

@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "1A06C261319C8017"
-			rewards: [{ id: "42BE9E4D32CF8684", type: "xp", xp: 75 }, { id: "55BB61E765319B50", item: { count: 8, id: "minecraft:bread" }, type: "item" }]
+			rewards: [{ id: "42BE9E4D32CF8684", type: "xp", xp: 75 }, { id: "55BB61E765319B50", table_id: 5197494948713895702L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "3B07504926A50E03", type: "checkmark" }]
@@ -110,6 +110,7 @@
 			rewards: [{ id: "4F6E4C9F6999BA90", type: "xp", xp: 75 }, { id: "704CD2A4D1BBCCCF", item: { count: 16, id: "minecraft:glass" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "626E1611AFC0CCB6", item: { count: 1, id: "sereneseasons:calendar" }, type: "item" }]
 			x: 14d
 			y: 8d
@@ -252,7 +253,7 @@
 		{
 			dependencies: ["5D5FDA3F71806D9B"]
 			id: "318DEE7044BAC077"
-			rewards: [{ id: "0E1F5041BAC7BAEC", type: "xp", xp: 75 }, { id: "332173778856F696", item: { count: 8, id: "minecraft:bread" }, type: "item" }]
+			rewards: [{ id: "0E1F5041BAC7BAEC", type: "xp", xp: 75 }, { id: "332173778856F696", table_id: 5197494948713895702L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "18703E6713A39FF8", type: "checkmark" }]
@@ -398,7 +399,7 @@
 		{
 			dependencies: ["412871AC5DD4EDAD"]
 			id: "0AEB649D650A688B"
-			rewards: [{ id: "420A5BDCEE04B235", type: "xp", xp: 75 }, { id: "365578E963881442", item: { count: 8, id: "minecraft:bread" }, type: "item" }]
+			rewards: [{ id: "420A5BDCEE04B235", type: "xp", xp: 75 }, { id: "365578E963881442", table_id: 5197494948713895702L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "30FB9798A8B2AC4F", item: { count: 1, id: "vinery:red_wine" }, type: "item" }]
