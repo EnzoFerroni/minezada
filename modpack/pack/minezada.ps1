@@ -28,6 +28,7 @@ $teclas = @(
     @('key_key.ad_astra.open_radio', 'key.keyboard.r', 'key.keyboard.r:ALT'),
     @('key_iris.keybind.reload', 'key.keyboard.r', 'key.keyboard.unknown'),
     @('key_supplementaries.keybind.quiver', 'key.keyboard.v', 'key.keyboard.v:ALT'),
+    @('key_key.bestinpack.open', 'key.keyboard.b', 'key.keyboard.i:ALT'),
     @('key_key.ad_astra.toggle_suit_flight', 'key.keyboard.v', 'key.keyboard.v:SHIFT'),
     @('key_key.aether.invisibility_toggle.desc', 'key.keyboard.v', 'key.keyboard.j'),
     @('key_key.deep_aether.toggle_skyjade_transparency', 'key.keyboard.v', 'key.keyboard.unknown'),

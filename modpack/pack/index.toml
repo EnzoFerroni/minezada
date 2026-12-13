@@ -141,6 +141,11 @@ hash = "af509fb90d3bc5230dc5f03cd48fbf63b69e463581270df50bede99d3f51034f"
 metafile = true
 
 [[files]]
+file = "mods/best-in-pack.pw.toml"
+hash = "d914aa1de3120e15ecfbe37050147b56f90eb50b4f9c3c2efd71882c81eead0f"
+metafile = true
+
+[[files]]
 file = "mods/better-advancements.pw.toml"
 hash = "e16bdf33e5506ac979b25ca3bada43b67a810a96e2a51c43981ee4042e05d7bb"
 metafile = true
@@ -1758,11 +1763,11 @@ preserve = true
 
 [[files]]
 file = "minezada.ps1"
-hash = "33dfabc0c243b224a85aa749b80d8f9ea8a254597b54b01116974e05c3a6275d"
+hash = "a45c95ab66c4379316940da3576fd4560dd702ea470b8939bf70a211b002f8cb"
 
 [[files]]
 file = "minezada.sh"
-hash = "f9061048176c40f4d707892b46bf872ef0398eb75d5b3aec650601e32e0f249d"
+hash = "0cb9ce5045bb956c3177fdb6b79fded39f90dc609273294488c8d282c59bc4d4"
 
 [[files]]
 file = "modflared/forced_tunnels.json"
@@ -1905,6 +1910,10 @@ hash = "047aecd6a256134e2e01d5e941f6fbb22f6138b28d4bef83d8bcbfd019d3b5b9"
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/beautify/lang/pt_br.json"
 hash = "36fe509e2883ad97395eecb98beceb3f951c467d6fde0757f974add2ae6c858c"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/bestinpack/lang/pt_br.json"
+hash = "e3a4ce0bb23b1145e43d2826e7e740d7d7574ebc30b0e0ea59712050ab3dd11f"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/completionistsindex/lang/pt_br.json"
