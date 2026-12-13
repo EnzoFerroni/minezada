@@ -6,7 +6,7 @@
 # tarefa (itens ou abates). p = premio (id do item) e n = quantidade. Cada missao depende da anterior
 # do mesmo capitulo, a menos que solta = $true. Ids conferidos nos jars do pack (26/11).
 # Extras: capitulo g = grupo (da lista $grupos) e sub = subtitulo; missao sub = subtitulo, marco = $true
-# (engrenagem maior, mais XP), opcional = $true (nao conta para completar o capitulo), xp = XP do premio
+# (engrenagem maior, 5x o XP da era e o item da era, ver $eraDe), opcional = $true (nao conta para completar o capitulo), xp = XP do premio
 # (padrao 20, marco 100). depois = titulo (ou lista de titulos) de que a missao depende; sem depois, ela depende
 # da anterior. O livro e desenhado em arvore a partir disso. Texto aceita cores do jogo (&e amarelo, &a verde, &b azul, &c vermelho, &l negrito,
 # &r volta ao normal) e "{@pagebreak}" sozinho em uma linha para comecar outra pagina. mod = slug (ou lista) do mods.txt que a missao
@@ -26,6 +26,22 @@ $grupos = @(
     @{ t = 'Dimensões'; icone = 'minecraft:ender_eye' }
     @{ t = 'Aventura'; icone = 'minecraft:iron_sword' }
 )
+
+# Premio por era do capitulo (1 madeira, 2 ferro, 3 diamante, 4 Nether, 5 End). Missao comum ganha o XP da era;
+# marco ganha 5x o XP e, se nao tiver p proprio, o item da era. Todo capitulo precisa estar na lista.
+$eraXp = @{ 1 = 15; 2 = 30; 3 = 60; 4 = 100; 5 = 150 }
+$eraItem = @{ 1 = @('minecraft:bread', 8); 2 = @('minecraft:iron_ingot', 8); 3 = @('minecraft:diamond', 2); 4 = @('minecraft:netherite_scrap', 1); 5 = @('minecraft:diamond', 6) }
+$eraDe = @{
+    'Nunca joguei Minecraft' = 1; 'Primeiros passos' = 1; 'Jornada' = 1; 'Configurar o jogo' = 1; 'Jogar junto' = 1; 'Mochila e baús' = 1
+    'Cozinha e fazenda' = 1; 'Construir' = 1; 'Decorar' = 1; 'Animais' = 1; 'Bichos do mundo' = 1; 'Utilidades' = 2; 'Explorar' = 1
+    'Create 1: o básico' = 2; 'Create 2: primeiras máquinas' = 2; 'Create 3: era do latão' = 3; 'Create 4: fluidos e vapor' = 3
+    'Create 5: trens' = 3; 'Create 6: logística' = 4; 'Create: ferramentas' = 3; 'Create: energia' = 3; 'Create: addons' = 3
+    'Mekanism 1: começo' = 3; 'Mekanism 2: processar minério' = 3; 'Mekanism 3: avançado' = 4; 'Mekanism 4: geradores' = 4
+    'Agricultura mística' = 3; 'Bichos em um bloco' = 2; 'Fornalhas' = 2
+    'Dimensões' = 3; 'Aether' = 3; 'Twilight Forest' = 3; 'Undergarden' = 3; 'Espaço' = 5
+    'Masmorras e tesouros' = 2; 'Pelo mundo' = 2; 'Grandes estruturas' = 3; 'Nether e End' = 4; 'Caçador de chefes' = 4
+    'Volta ao mundo' = 3; 'Colecionador' = 4; 'Estrela da Minezada' = 5
+}
 
 $capitulos = @(
     @{ t = 'Nunca joguei Minecraft'; g = 'Começo'; icone = 'minecraft:grass_block'; sub = 'O básico do zero: andar, quebrar, fazer e sobreviver à primeira noite'; m = @(
@@ -2272,6 +2288,20 @@ $capitulos = @(
             ''
             'A bigorna não tem mais o limite de "Caro demais" (&eEasy Anvils&r).'
         ) }
+        @{ t = 'Encantar sem surpresa'; mod = @('easy-magic', 'enchanted-book-redesign'); depois = 'Encantamentos explicados'; sub = 'Easy Magic'; d = @(
+            'Na &emesa de encantamento&r, passe o mouse nas 3 opções: ela mostra &atodos os encantamentos&r que vão sair, não só o primeiro.'
+            ''
+            'Não gostou? O botão ao lado &etroca as opções&r. O item e o lápis-lazúli ficam guardados na mesa.'
+            ''
+            'Cada &elivro encantado&r tem uma cor conforme onde serve: arma, armadura ou ferramenta.'
+        ) }
+        @{ t = 'Tirar e passar encantamentos'; mod = @('grind-enchantments', 'enchantment-transfer'); depois = 'Encantar sem surpresa'; sub = 'Grind Enchantments'; d = @(
+            'Ponha um item encantado e um &elivro comum&r no &erebolo&r: os encantamentos saem do item para o livro.'
+            ''
+            'Quer só um? Na &ebigorna&r, ponha o item e um livro comum: escolha &aqual encantamento&r passar.'
+            ''
+            'Depois junte o livro com outro item na bigorna.'
+        ) }
         @{ t = 'Saco de dormir'; depois = 'Minerar em bloco'; sub = 'Comforts'; d = @(
             'O &esaco de dormir&r passa a noite sem mudar o seu ponto de renascimento. Perfeito para viagens.'
             ''
@@ -3019,6 +3049,8 @@ foreach ($c in $capitulos) {
 # Ligacao entre capitulos: 'Capitulo > Missao' em depois (dependencia de outro capitulo, sem linha no desenho)
 # ou em link (no que mostra a missao do outro capitulo e abre ela ao clicar; sempre folha).
 $todas = @{}; foreach ($c in $capitulos) { foreach ($m in $c.m) { if (-not $m['link']) { $todas["$($c.t) > $($m.t)"] = Id "missao/$($c.t)/$($m.t)" } } }
+foreach ($c in $capitulos) { if (-not $eraDe.ContainsKey($c.t)) { throw "Capitulo $($c.t) sem era em `$eraDe" } }
+foreach ($k in $eraDe.Keys) { if (-not ($capitulos | Where-Object { $_.t -eq $k })) { throw "`$eraDe tem '$k', que nao e capitulo" } }
 $ordem = 0
 foreach ($c in $capitulos) {
     $cid = Id "capitulo/$($c.t)"; $nome = ((Sem $c.t).ToLower() -replace '[^a-z0-9]+', '_').Trim('_')
@@ -3042,8 +3074,10 @@ foreach ($c in $capitulos) {
             elseif ($m['conquista']) { "{ advancement: `"$($m['conquista'])`", criterion: `"`", id: `"$(Id "tarefa/$qid")`", type: `"advancement`" }" }
             elseif ($m['dim']) { "{ dimension: `"$($m['dim'])`", id: `"$(Id "tarefa/$qid")`", type: `"dimension`" }" }
             else { "{ id: `"$(Id "tarefa/$qid")`", type: `"checkmark`" }" }
-        $xp = if ($m['xp']) { $m['xp'] } elseif ($m['marco']) { 100 } else { 20 }
+        $era = if ($eraDe.ContainsKey($c.t)) { $eraDe[$c.t] } else { 2 }
+        $xp = if ($m['xp']) { $m['xp'] } elseif ($m['marco']) { 5 * $eraXp[$era] } else { $eraXp[$era] }
         $premios = @("{ id: `"$(Id "xp/$qid")`", type: `"xp`", xp: $xp }")
+        if ($m['marco'] -and -not $m['p'] -and -not $m['link']) { $premios += "{ id: `"$(Id "premio/$qid")`", item: { count: $($eraItem[$era][1]), id: `"$($eraItem[$era][0])`" }, type: `"item`" }" }
         if ($m['p']) { $premios += "{ id: `"$(Id "premio/$qid")`", item: { count: $(if ($m['n']) { $m['n'] } else { 1 })$(if ($m['livro']) { ', components: { "patchouli:book": "' + $m['livro'] + '" }' }), id: `"$($m['p'])`" }, type: `"item`" }" }
         $extra = "`n`t`t`trewards: [$($premios -join ', ')]"
         if ($m['marco']) { $extra += "`n`t`t`tshape: `"gear`"`n`t`t`tsize: 1.5d" }

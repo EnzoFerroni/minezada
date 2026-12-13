@@ -42,7 +42,7 @@
 	chapter.7219E05592DE0419.chapter_subtitle: ["O que muda neste Minecraft e as teclas que ajudam"]
 	quest.692EB052F9F3B141.title: "Bem-vindo ao Minezada"
 	quest.692EB052F9F3B141.quest_subtitle: "Comece por aqui"
-	quest.692EB052F9F3B141.quest_desc: ["Este é o &elivro de missões&r. Ele mostra o que fazer, explica cada mod e dá prêmios: toda missão dá &aXP&r e algumas dão itens.", "", "Abra quando quiser pelo &ebotão do livro&r no canto do inventário (tecla &eE&r).", "", "Cada bolinha é uma missão. Clique nela para ler. Quando você cumpre o pedido, ela fica verde e o prêmio aparece para pegar.", "{@pagebreak}", "Os capítulos ficam na &eesquerda&r, em grupos: &aComeço&r, &aTecnologia&r, &aDimensões&r e &aAventura&r.", "", "Não precisa seguir na ordem. Quer só construir e explorar? Tudo bem. As missões são um guia, não uma obrigação.", "", "&7Clique em &fConcluir&7 para marcar esta como lida."]
+	quest.692EB052F9F3B141.quest_desc: ["Este é o &elivro de missões&r. Ele mostra o que fazer, explica cada mod e dá prêmios: toda missão dá &aXP&r e algumas dão itens.", "", "Abra quando quiser pelo &ebotão do livro&r no canto do inventário (tecla &eE&r).", "", "&eNunca jogou Minecraft?&r Comece pelo capítulo &aNunca joguei Minecraft&r, logo acima deste na lista.", "", "Cada bolinha é uma missão. Clique nela para ler. Quando você cumpre o pedido, ela fica verde e o prêmio aparece para pegar.", "{@pagebreak}", "Os capítulos ficam na &eesquerda&r, em grupos: &aComeço&r, &aTecnologia&r, &aDimensões&r e &aAventura&r.", "", "Não precisa seguir na ordem. Quer só construir e explorar? Tudo bem. As missões são um guia, não uma obrigação.", "", "&7Clique em &fConcluir&7 para marcar esta como lida."]
 	quest.283402502454BC29.title: "Receitas: R e U"
 	quest.283402502454BC29.quest_subtitle: "A tecla mais importante"
 	quest.283402502454BC29.quest_desc: ["O pack tem centenas de itens novos. Ninguém decora receita: use o &eJEI&r, a lista de itens na direita do inventário.", "", "&eR&r com o mouse em cima de um item: mostra &acomo fazer&r.", "&eU&r com o mouse em cima de um item: mostra &aonde ele é usado&r.", "", "A barra de busca embaixo da lista aceita nome em português ou inglês, e entende erro de digitação. Comece o texto com &e@&r para ver os itens de um mod (exemplo: &e@create&r)."]
@@ -1494,6 +1494,12 @@
 	quest.1486A30A2C662DEA.title: "Encantamentos explicados"
 	quest.1486A30A2C662DEA.quest_subtitle: "Enchantment Descriptions"
 	quest.1486A30A2C662DEA.quest_desc: ["Passe o mouse em um livro encantado: aparece o que &ecada encantamento faz&r.", "", "A bigorna não tem mais o limite de \"Caro demais\" (&eEasy Anvils&r)."]
+	quest.13F461A43F86ABF6.title: "Encantar sem surpresa"
+	quest.13F461A43F86ABF6.quest_subtitle: "Easy Magic"
+	quest.13F461A43F86ABF6.quest_desc: ["Na &emesa de encantamento&r, passe o mouse nas 3 opções: ela mostra &atodos os encantamentos&r que vão sair, não só o primeiro.", "", "Não gostou? O botão ao lado &etroca as opções&r. O item e o lápis-lazúli ficam guardados na mesa.", "", "Cada &elivro encantado&r tem uma cor conforme onde serve: arma, armadura ou ferramenta."]
+	quest.75C49B79D4A6A1E8.title: "Tirar e passar encantamentos"
+	quest.75C49B79D4A6A1E8.quest_subtitle: "Grind Enchantments"
+	quest.75C49B79D4A6A1E8.quest_desc: ["Ponha um item encantado e um &elivro comum&r no &erebolo&r: os encantamentos saem do item para o livro.", "", "Quer só um? Na &ebigorna&r, ponha o item e um livro comum: escolha &aqual encantamento&r passar.", "", "Depois junte o livro com outro item na bigorna."]
 	quest.1DF15A7537E1459C.title: "Saco de dormir"
 	quest.1DF15A7537E1459C.quest_subtitle: "Comforts"
 	quest.1DF15A7537E1459C.quest_desc: ["O &esaco de dormir&r passa a noite sem mudar o seu ponto de renascimento. Perfeito para viagens.", "", "A &erede&r faz o contrário: dorme de dia."]

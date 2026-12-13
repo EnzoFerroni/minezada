@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-42 capitulos, 869 missoes. Mods: 160 ok, 0 abaixo da meta, 1 faltando, 109 sem necessidade de missao. Traducao: 5 mods abaixo de 100% em pt-BR.
+42 capitulos, 871 missoes. Mods: 165 ok, 0 abaixo da meta, 16 faltando, 111 sem necessidade de missao. Traducao: 17 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -64,6 +64,8 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Biomas, terreno e cavernas | Tectonic (`tectonic`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Biomas, terreno e cavernas | Terralith (`terralith`) | 0 | 10/1 | ok | 100% | Cozinha e fazenda, Volta ao mundo |
 | Biomas, terreno e cavernas | YUNG's Cave Biomes (`yungs-cave-biomes`) | 32 | 5/5 | ok | 100% | Volta ao mundo |
+| Comida e fazenda | [Let's Do] Camping (`lets-do-camping`) | 48 | 0/5 | **falta** | 0% |  |
+| Comida e fazenda | [Let's Do] HerbalBrews (`lets-do-herbalbrews`) | 45 | 10/5 | ok | 0% | Cozinha e fazenda, Primeiros passos |
 | Comida e fazenda | [Let's Do] Vinery (`lets-do-vinery`) | 182 | 10/10 | ok | 100% | Cozinha e fazenda |
 | Comida e fazenda | Botany Pots (`botany-pots`) | 183 | 4/4 | ok | 100% | Cozinha e fazenda |
 | Comida e fazenda | Cooking for Blockheads (`cf:231484`) | 146 | 5/5 | ok | 100% | Cozinha e fazenda |
@@ -133,7 +135,9 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Estruturas | Explorify (`explorify`) | 0 | 2/1 | ok | - | Pelo mundo |
 | Estruturas | Formations Nether (`formations-nether`) | 0 | 1/1 | ok | - | Nether e End |
 | Estruturas | MES - Moog's End Structures (`mes-moogs-end-structures`) | 0 | 1/1 | ok | 100% | Nether e End |
+| Estruturas | MMV - Moog's Missing Villages (`mmv-moogs-missing-villages`) | 0 | 0/1 | **falta** | 31% |  |
 | Estruturas | MNS - Moog's Nether Structures (`mns-moogs-nether-structures`) | 0 | 1/1 | ok | 100% | Nether e End |
+| Estruturas | MP - Moog's Paths (`mp-moogs-paths`) | 0 | 0/1 | **falta** | 0% |  |
 | Estruturas | MVS - Moog's Voyager Structures (`moogs-voyager-structures`) | 0 | 1/1 | ok | 100% | Pelo mundo |
 | Estruturas | Repurposed Structures - Neoforge/Forge (`repurposed-structures-forge`) | 0 | 1/1 | ok | 100% | Nether e End |
 | Estruturas | Structory (`structory`) | 0 | 2/1 | ok | - | Pelo mundo |
@@ -191,15 +195,31 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Mobs e animais | Vanilla Backport (`vanillabackport`) | 310 | 11/10 | ok | 100% | Explorar |
 | Mobs e animais | Variants&Ventures (`variants-and-ventures`) | 4 | 3/3 | ok | 100% | Bichos do mundo |
 | Mobs e animais | VillagersPlus (`villagersplus`) | 18 | 3/3 | ok | 100% | Utilidades |
+| Qualidade de vida | Advancement Plaques (`advancement-plaques`) | 0 | 0/1 | **falta** | - |  |
 | Qualidade de vida | Bartering Station (`bartering-station`) | 1 | 3/3 | ok | 100% | Utilidades |
+| Qualidade de vida | Better Beds (`better-beds`) | 0 | 0/1 | **falta** | - |  |
+| Qualidade de vida | Better Statistics Screen (`better-stats`) | 0 | 0/1 | **falta** | 38% |  |
+| Qualidade de vida | Boat Break Fix (`boat-break-fix`) | 0 | 0/1 | **falta** | - |  |
 | Qualidade de vida | Carry On (`carry-on`) | 0 | 1/1 | ok | 100% | Primeiros passos |
 | Qualidade de vida | Clumps (`clumps`) | 0 | 0/1 | nao precisa (desempenho) | - |  |
 | Qualidade de vida | Comforts (`comforts`) | 34 | 5/5 | ok | 100% | Explorar, Utilidades |
 | Qualidade de vida | Corpse (`corpse`) | 0 | 1/1 | ok | 100% | Primeiros passos |
 | Qualidade de vida | Cut Through (`cut-through`) | 0 | 1/1 | ok | - | Utilidades |
+| Qualidade de vida | Death Finder (`death-finder`) | 0 | 0/1 | **falta** | 0% |  |
 | Qualidade de vida | Double Doors (`double-doors`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | - |  |
 | Qualidade de vida | Easy Anvils (`easy-anvils`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
+| Qualidade de vida | Easy Magic (`easy-magic`) | 0 | 1/1 | ok | 100% | Utilidades |
 | Qualidade de vida | Emotecraft (`emotecraft`) | 0 | 1/1 | ok | 100% | Jogar junto |
+| Qualidade de vida | Enchanted Book Redesign (`enchanted-book-redesign`) | 0 | 1/1 | ok | - | Utilidades |
+| Qualidade de vida | Enchantment Transfer (`enchantment-transfer`) | 0 | 1/1 | ok | 0% | Utilidades |
+| Qualidade de vida | Grind enchantments (`grind-enchantments`) | 0 | 1/1 | ok | - | Utilidades |
+| Qualidade de vida | Health Bars (`new-health-bars`) | 0 | 0/1 | **falta** | 0% |  |
+| Qualidade de vida | Inventory Profiles Next (`inventory-profiles-next`) | 0 | 0/1 | **falta** | 65% |  |
+| Qualidade de vida | Item Borders (`item-borders`) | 0 | 0/1 | **falta** | - |  |
+| Qualidade de vida | Leaves Be Gone (`leaves-be-gone`) | 0 | 0/1 | **falta** | - |  |
+| Qualidade de vida | Legendary Tooltips (`legendary-tooltips`) | 0 | 0/1 | **falta** | 0% |  |
+| Qualidade de vida | Reach Behind (`reach-behind`) | 0 | 0/1 | **falta** | 0% |  |
+| Qualidade de vida | Shoulder Surfing Reloaded (`shoulder-surfing-reloaded`) | 0 | 0/1 | **falta** | 0% |  |
 | Qualidade de vida | Trade Cycling (`trade-cycling`) | 0 | 1/1 | ok | 100% | Utilidades |
 | Qualidade de vida | Visual Workbench (`visual-workbench`) | 0 | 1/1 | ok | 100% | Utilidades |
 | Servidor e login | BlueMap (`bluemap`) | 0 | 0/1 | nao precisa (servidor, login ou skin) | - |  |
