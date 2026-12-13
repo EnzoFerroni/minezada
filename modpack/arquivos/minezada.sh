@@ -54,6 +54,11 @@ key_key.corpse.death_history key.keyboard.u key.keyboard.u:ALT
 key_iris.keybind.toggleShaders key.keyboard.k:ALT key.keyboard.k
 key_key.emotecraft.fastchoose key.keyboard.b key.keyboard.period
 key_gui.xaero_pac_key_open_menu key.keyboard.apostrophe key.keyboard.comma
+key_key.mekanism.chest_mode key.keyboard.g key.keyboard.g:SHIFT
+key_gui.xaero_pac_key_open_party_screen key.keyboard.g key.keyboard.comma:SHIFT
+key_key.adorablehamsterpets.throw_hamster key.keyboard.g key.keyboard.semicolon
+key_key.buildinggadgets2.settings_menu key.keyboard.g key.keyboard.y:SHIFT
+key_aperture_innovations.portal_gun.pick_up key.keyboard.g key.keyboard.o:SHIFT
 FIM
   # Padroes recomendados, uma vez so por jogador (marcador): brilho no maximo, sem pulo automatico, dica avancada nos itens.
   # Depois disso o jogador muda e fica como ele deixou.
