@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "ironfurnaces:iron_furnace" }
 	id: "64FBC3AE633D0A83"
-	order_index: 25
+	order_index: 26
 	quest_links: [ ]
 	quests: [
 		{
@@ -15,7 +15,7 @@
 			size: 1.5d
 			tasks: [{ id: "342F866FA3E23D8D", item: { count: 1, id: "ironfurnaces:iron_furnace" }, type: "item" }]
 			x: 0d
-			y: 0.75d
+			y: 1.5d
 		}
 		{
 			dependencies: ["7A313F079B7BFBE4"]
@@ -27,37 +27,109 @@
 		}
 		{
 			dependencies: ["7E7C87AB3D5FE39B"]
-			id: "1797F477107C810E"
-			rewards: [{ id: "040805B9F69D97D8", type: "xp", xp: 30 }]
-			tasks: [{ id: "409554ADAE60D4AC", item: { count: 1, id: "ironfurnaces:diamond_furnace" }, type: "item" }]
+			id: "57AB008B581380CE"
+			rewards: [{ id: "385628E4B89554F1", type: "xp", xp: 30 }]
+			tasks: [{ id: "57A3B517C3E4034B", item: { count: 1, id: "ironfurnaces:gold_furnace" }, type: "item" }]
 			x: 4d
+			y: 0d
+		}
+		{
+			dependencies: ["57AB008B581380CE"]
+			id: "1797F477107C810E"
+			rewards: [{ id: "040805B9F69D97D8", type: "xp", xp: 150 }, { id: "78A7D7D1024CDE6B", table_id: 2055784547218021831L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "409554ADAE60D4AC", item: { count: 1, id: "ironfurnaces:diamond_furnace" }, type: "item" }]
+			x: 6d
+			y: 0d
+		}
+		{
+			dependencies: ["1797F477107C810E"]
+			id: "60195517A39E7F17"
+			rewards: [{ id: "0DA2AF5C0D6BDF3B", type: "xp", xp: 30 }]
+			tasks: [{ id: "39CCD147C9269565", item: { count: 1, id: "ironfurnaces:emerald_furnace" }, type: "item" }]
+			x: 8d
+			y: 0d
+		}
+		{
+			dependencies: ["60195517A39E7F17"]
+			id: "5AECC3560F242D59"
+			rewards: [{ id: "6B22EDAC6F96A9DA", type: "xp", xp: 30 }]
+			optional: true
+			tasks: [{ id: "7C687BF18BB053E8", item: { count: 1, id: "ironfurnaces:obsidian_furnace" }, type: "item" }]
+			x: 10d
+			y: 0d
+		}
+		{
+			dependencies: ["5AECC3560F242D59"]
+			id: "795D4ECE49370EDC"
+			rewards: [{ id: "0FB67781D8097B18", type: "xp", xp: 150 }, { id: "2D7237E93C9CBF1E", table_id: 2055784547218021831L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
+			optional: true
+			tasks: [{ id: "6A6EDF853BF9EB0A", item: { count: 1, id: "ironfurnaces:netherite_furnace" }, type: "item" }]
+			x: 12d
 			y: 0d
 		}
 		{
 			dependencies: ["7A313F079B7BFBE4"]
 			id: "690670CB60C03628"
-			rewards: [{ id: "5C7D1989F9D0C24B", type: "xp", xp: 30 }]
+			rewards: [{ id: "5C7D1989F9D0C24B", type: "xp", xp: 150 }, { id: "74DC042E50283914", table_id: 2055784547218021831L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
 			tasks: [{ id: "108C06F73A847E32", item: { count: 1, id: "ironfurnaces:augment_speed" }, type: "item" }]
 			x: 2d
-			y: 1.5d
+			y: 2.25d
 		}
 		{
 			dependencies: ["690670CB60C03628"]
+			id: "57A800E68AEB1FFF"
+			rewards: [{ id: "15EAFD2E34A20F49", type: "xp", xp: 30 }]
+			tasks: [{ id: "0662B3B67F022E54", item: { count: 1, id: "ironfurnaces:augment_fuel" }, type: "item" }]
+			x: 4d
+			y: 3d
+		}
+		{
+			dependencies: ["57A800E68AEB1FFF"]
+			id: "646169474E5D5FBF"
+			rewards: [{ id: "3A7E061042AA56FA", type: "xp", xp: 30 }]
+			tasks: [{ id: "2F1B8C4B3EACD085", item: { count: 1, id: "ironfurnaces:augment_blasting" }, type: "item" }]
+			x: 6d
+			y: 3d
+		}
+		{
+			dependencies: ["646169474E5D5FBF"]
+			id: "66EC22311C4BA53E"
+			rewards: [{ id: "1AAF21E43E9A6C3C", type: "xp", xp: 30 }]
+			tasks: [{ id: "0FC0A29B05970915", item: { count: 1, id: "ironfurnaces:augment_smoking" }, type: "item" }]
+			x: 8d
+			y: 3d
+		}
+		{
+			dependencies: ["66EC22311C4BA53E"]
+			id: "75B2018A312275DF"
+			rewards: [{ id: "23B09B3602297317", type: "xp", xp: 30 }]
+			tasks: [{ id: "1AFD91FC55EA716E", item: { count: 1, id: "ironfurnaces:augment_factory" }, type: "item" }]
+			x: 10d
+			y: 3d
+		}
+		{
+			dependencies: ["75B2018A312275DF"]
 			id: "35D036201CA7771D"
 			rewards: [{ id: "414A83764998A03D", type: "xp", xp: 30 }]
 			optional: true
 			tasks: [{ id: "3A2C2C18A6930E82", item: { count: 1, id: "ironfurnaces:augment_generator" }, type: "item" }]
-			x: 4d
-			y: 1.5d
+			x: 12d
+			y: 3d
 		}
 		{
-			dependencies: ["1797F477107C810E"]
-			id: "795D4ECE49370EDC"
-			rewards: [{ id: "0FB67781D8097B18", type: "xp", xp: 30 }]
+			dependencies: ["690670CB60C03628"]
+			id: "4C4FF3629928EDFC"
+			rewards: [{ id: "46EFBC2A44F77FA6", type: "xp", xp: 30 }]
 			optional: true
-			tasks: [{ id: "6A6EDF853BF9EB0A", item: { count: 1, id: "ironfurnaces:netherite_furnace" }, type: "item" }]
-			x: 6d
-			y: 0d
+			tasks: [{ id: "57D989E626E98EAF", item: { count: 1, id: "ironfurnaces:item_copy" }, type: "item" }]
+			x: 4d
+			y: 1.5d
 		}
 	]
 }

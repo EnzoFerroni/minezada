@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-42 capitulos, 890 missoes. Mods: 178 ok, 0 abaixo da meta, 0 faltando, 111 sem necessidade de missao. Traducao: 14 mods abaixo de 100% em pt-BR.
+50 capitulos, 979 missoes. Mods: 178 ok, 0 abaixo da meta, 0 faltando, 111 sem necessidade de missao. Traducao: 14 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -39,7 +39,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | Just Enough Breeding (JEBr) (`justenoughbreeding`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Effect Descriptions (JEED) (`just-enough-effect-descriptions-jeed`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Items (JEI) (`jei`) | 0 | 1/1 | ok | 100% | Primeiros passos |
-| Aprender e guias | Just Enough Mekanism Multiblocks (`just-enough-mekanism-multiblocks`) | 0 | 38/1 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado |
+| Aprender e guias | Just Enough Mekanism Multiblocks (`just-enough-mekanism-multiblocks`) | 0 | 53/1 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |
 | Aprender e guias | Just Enough Professions (JEP) (`just-enough-professions-jep`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Resources (JER) (`just-enough-resources-jer`) | 0 | 1/1 | ok | 100% | Utilidades |
 | Aprender e guias | Modonomicon (`modonomicon`) | 1 | 0/3 | nao precisa (biblioteca) | 99% |  |
@@ -74,7 +74,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Comida e fazenda | Display Delight (`display-delight`) | 399 | 10/10 | ok | 100% | Cozinha e fazenda, Primeiros passos |
 | Comida e fazenda | End's Delight (`ends-delight`) | 63 | 10/5 | ok | 100% | Cozinha e fazenda, Primeiros passos |
 | Comida e fazenda | EpheroLib (`cf:885449`) | 0 | 0/1 | nao precisa (biblioteca) | - |  |
-| Comida e fazenda | Farmer's Delight (`farmers-delight`) | 227 | 22/10 | ok | 100% | Cozinha e fazenda, Create: energia, Primeiros passos, Volta ao mundo |
+| Comida e fazenda | Farmer's Delight (`farmers-delight`) | 227 | 25/10 | ok | 100% | Cozinha e fazenda, Create: energia, Primeiros passos, Volta ao mundo |
 | Comida e fazenda | Farming for Blockheads (`farming-for-blockheads`) | 11 | 52/3 | ok | 100% | Construir, Cozinha e fazenda, Dimensões, Estrela da Minezada, Primeiros passos, Twilight Forest, Volta ao mundo |
 | Comida e fazenda | Mystical Agriculture (`mystical-agriculture`) | 248 | 18/10 | ok | 100% | Agricultura mística, Cozinha e fazenda |
 | Comida e fazenda | Ocean's Delight (`oceans-delight`) | 25 | 11/3 | ok | 100% | Cozinha e fazenda, Primeiros passos |
@@ -106,30 +106,30 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Construção e decoração | Supplementaries Squared (`supplementaries-squared`) | 55 | 15/5 | ok | 100% | Construir, Cozinha e fazenda, Primeiros passos |
 | Construção e decoração | Twigs (`twigs`) | 260 | 5/5 | ok | 100% | Construir |
 | Construção e decoração | Underlay (`underlay`) | 1 | 1/1 | ok | 100% | Construir |
-| Create: addons | Create Aeronautics (`create-aeronautics`) | 0 | 1/1 | ok | - | Create: addons |
-| Create: addons | Create Contraption Terminals (`create-contraption-terminals`) | 0 | 5/1 | ok | 100% | Create: addons, Mochila e baús |
-| Create: addons | Create Crafts & Additions (`createaddition`) | 56 | 19/5 | ok | 100% | Cozinha e fazenda, Create: energia, Primeiros passos |
-| Create: addons | Create Deco (`create-deco`) | 409 | 3/3 | ok | 100% | Create: addons |
+| Create: addons | Create Aeronautics (`create-aeronautics`) | 0 | 3/1 | ok | - | Create: Aeronautics |
+| Create: addons | Create Contraption Terminals (`create-contraption-terminals`) | 0 | 5/1 | ok | 100% | Create: trens extras, Mochila e baús |
+| Create: addons | Create Crafts & Additions (`createaddition`) | 56 | 25/5 | ok | 100% | Cozinha e fazenda, Create: energia, Primeiros passos |
+| Create: addons | Create Deco (`create-deco`) | 409 | 3/3 | ok | 100% | Create: decoração |
 | Create: addons | Create Goggles (`create-goggles`) | 27 | 3/3 | ok | 100% | Create: addons |
-| Create: addons | Create Jetpack (`create-jetpack`) | 6 | 3/3 | ok | 100% | Create: addons |
-| Create: addons | Create Ore Excavation (`create-ore-excavation`) | 14 | 3/3 | ok | 100% | Create: addons |
-| Create: addons | Create Railways Navigator (`create-railways-navigator`) | 11 | 3/3 | ok | 100% | Create: addons |
-| Create: addons | Create Slice & Dice (`slice-and-dice`) | 4 | 8/3 | ok | 100% | Cozinha e fazenda, Create: addons |
+| Create: addons | Create Jetpack (`create-jetpack`) | 6 | 4/3 | ok | 100% | Create: addons |
+| Create: addons | Create Ore Excavation (`create-ore-excavation`) | 14 | 6/3 | ok | 100% | Create: minério |
+| Create: addons | Create Railways Navigator (`create-railways-navigator`) | 11 | 3/3 | ok | 100% | Create: trens extras |
+| Create: addons | Create Slice & Dice (`slice-and-dice`) | 4 | 9/3 | ok | 100% | Cozinha e fazenda, Create: addons, Create: encantamento |
 | Create: addons | Create: Central Kitchen (`create-central-kitchen`) | 0 | 13/1 | ok | 100% | Cozinha e fazenda, Create: addons, Primeiros passos |
-| Create: addons | Create: Connected (`create-connected`) | 121 | 10/5 | ok | 100% | Create: addons |
-| Create: addons | Create: Copycats+ (`copycats`) | 48 | 2/2 | ok | 100% | Create: addons |
-| Create: addons | Create: Dreams & Desires (`create-dreams-and-desires`) | 105 | 5/5 | ok | 100% | Create: addons |
-| Create: addons | Create: Enchantment Industry (`create-enchantment-industry`) | 34 | 5/5 | ok | 100% | Create: addons |
-| Create: addons | Create: Interiors (`interiors`) | 53 | 2/2 | ok | 100% | Construir, Create: addons |
+| Create: addons | Create: Connected (`create-connected`) | 121 | 18/5 | ok | 100% | Create: Connected, Create: decoração, Create: Dreams and Desires |
+| Create: addons | Create: Copycats+ (`copycats`) | 48 | 3/2 | ok | 100% | Create: decoração |
+| Create: addons | Create: Dreams & Desires (`create-dreams-and-desires`) | 105 | 9/5 | ok | 100% | Create: Dreams and Desires |
+| Create: addons | Create: Enchantment Industry (`create-enchantment-industry`) | 34 | 5/5 | ok | 100% | Create: encantamento |
+| Create: addons | Create: Interiors (`interiors`) | 53 | 3/2 | ok | 100% | Construir, Create: decoração |
 | Create: addons | CreateBetterFps (`createbetterfps`) | 0 | 0/1 | nao precisa (desempenho) | - |  |
-| Dimensões | Ad Astra (`ad-astra`) | 416 | 62/10 | ok | 100% | Dimensões, Espaço, Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado |
+| Dimensões | Ad Astra (`ad-astra`) | 416 | 77/10 | ok | 100% | Dimensões, Espaço, Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |
 | Dimensões | Aether Villages (`aether-villages`) | 0 | 1/1 | ok | - | Aether |
 | Dimensões | Deep Aether (`deep-aether`) | 448 | 22/10 | ok | 100% | Aether, Dimensões, Estrela da Minezada, Jornada |
-| Dimensões | Deeper and Darker (`deeperdarker`) | 231 | 61/10 | ok | 100% | Animais, Bichos do mundo, Construir, Cozinha e fazenda, Create: energia, Dimensões, Espaço, Estrela da Minezada, Primeiros passos |
+| Dimensões | Deeper and Darker (`deeperdarker`) | 231 | 64/10 | ok | 100% | Animais, Bichos do mundo, Construir, Cozinha e fazenda, Create: energia, Dimensões, Espaço, Estrela da Minezada, Primeiros passos |
 | Dimensões | Incendium Legacy (`incendium`) | 0 | 4/1 | ok | - | Nether e End, Volta ao mundo |
 | Dimensões | Nullscape (`nullscape`) | 0 | 1/1 | ok | - | Nether e End |
 | Dimensões | The Aether (`aether`) | 287 | 24/10 | ok | 100% | Aether, Construir, Dimensões, Estrela da Minezada, Jornada |
-| Dimensões | The Twilight Forest (`cf:227639`) | 765 | 66/10 | ok | 100% | Aether, Cozinha e fazenda, Create: energia, Dimensões, Estrela da Minezada, Jornada, Masmorras e tesouros, Primeiros passos, Twilight Forest |
+| Dimensões | The Twilight Forest (`cf:227639`) | 765 | 69/10 | ok | 100% | Aether, Cozinha e fazenda, Create: energia, Dimensões, Estrela da Minezada, Jornada, Masmorras e tesouros, Primeiros passos, Twilight Forest |
 | Dimensões | The Undergarden (`the-undergarden`) | 350 | 18/10 | ok | 100% | Dimensões, Estrela da Minezada, Undergarden |
 | Estruturas | Dungeons and Taverns (`dungeons-and-taverns`) | 26 | 6/3 | ok | 100% | Caçador de chefes, Masmorras e tesouros, Nether e End, Pelo mundo |
 | Estruturas | Explorify (`explorify`) | 0 | 2/1 | ok | - | Pelo mundo |
@@ -229,10 +229,10 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Servidor e login | Open Parties and Claims (`open-parties-and-claims`) | 0 | 2/1 | ok | 100% | Jogar junto |
 | Servidor e login | Skin Restorer (`skinrestorer`) | 0 | 0/1 | nao precisa (servidor, login ou skin) | 100% |  |
 | Servidor e login | Yeetus Experimentus (`yeetus-experimentus`) | 0 | 0/1 | nao precisa (desempenho) | - |  |
-| Tecnologia | Create (`create`) | 742 | 86/10 | ok | 100% | Create 1: o básico, Create 2: primeiras máquinas, Create 3: era do latão, Create 4: fluidos e vapor, Create 5: trens, Create 6: logística, Create: ferramentas, Estrela da Minezada, Jornada |
-| Tecnologia | Iron Furnaces (`iron-furnaces`) | 44 | 7/5 | ok | 100% | Fornalhas, Utilidades |
-| Tecnologia | Mekanism (`cf:268560`) | 368 | 38/10 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado |
-| Tecnologia | Mekanism Generators (`cf:268566`) | 35 | 47/5 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores |
+| Tecnologia | Create (`create`) | 742 | 97/10 | ok | 100% | Create 1: o básico, Create 2: primeiras máquinas, Create 3: era do latão, Create 4: fluidos e vapor, Create 5: trens, Create 6: logística, Create: addons, Create: ferramentas, Estrela da Minezada, Jornada |
+| Tecnologia | Iron Furnaces (`iron-furnaces`) | 44 | 15/5 | ok | 100% | Fornalhas, Utilidades |
+| Tecnologia | Mekanism (`cf:268560`) | 368 | 53/10 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |
+| Tecnologia | Mekanism Generators (`cf:268566`) | 35 | 75/5 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |
 | Visual e ambiente | 3D Skin Layers (`3dskinlayers`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
 | Visual e ambiente | [EMF] Entity Model Features (`entity-model-features`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
 | Visual e ambiente | AmbientSounds (`ambientsounds`) | 0 | 0/1 | nao precisa (visual ou som) | - |  |
