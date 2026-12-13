@@ -276,6 +276,7 @@ sodium-extra | Mais opções de vídeo (contador de FPS, neblina, animações) p
 dynamic-fps | Baixa o FPS quando o jogo está minimizado ou em segundo plano: menos calor e bateria.
 moreculling | Deixa de desenhar faces de blocos que você não vê (folhas, vidro): mais FPS.
 chunky | Pré-gera o mundo no servidor para não travar ao explorar terreno novo.
+c2me-neoforge | Gera e carrega o terreno usando vários núcleos do processador: menos lag quando alguém explora longe.
 spark | Mede o desempenho do servidor e do jogo para achar o que pesa.
 cf:1091339 | AllTheLeaks: conserta vazamentos de memória do jogo e dos mods (sessões longas sem encher a RAM).
 sodium | Deixa o jogo muito mais leve e com mais FPS.
