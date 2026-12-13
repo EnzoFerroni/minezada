@@ -44,7 +44,7 @@ $eraDe = @{
     'Cozinha e fazenda' = 1; 'Construir' = 1; 'Decorar' = 1; 'Animais' = 1; 'Bichos do mundo' = 1; 'Utilidades' = 2; 'Explorar' = 1
     'Create 1: o básico' = 2; 'Create 2: primeiras máquinas' = 2; 'Create 3: era do latão' = 3; 'Create 4: fluidos e vapor' = 3
     'Create 5: trens' = 3; 'Create 6: logística' = 4; 'Create: ferramentas' = 3; 'Create: energia' = 3; 'Create: addons' = 3
-    'Mekanism 1: começo' = 3; 'Mekanism 2: processar minério' = 3; 'Mekanism 3: avançado' = 4; 'Mekanism 4: geradores' = 4
+    'Mekanism 1: começo' = 3; 'Mekanism 2: processar minério' = 3; 'Mekanism 3: avançado' = 4; 'Mekanism 4: geradores' = 4; 'Mekanism 5: reatores' = 4; 'Create: encantamento' = 3; 'Create: minério' = 3; 'Create: Connected' = 3; 'Create: Dreams and Desires' = 3; 'Create: decoração' = 2; 'Create: trens extras' = 3; 'Create: Aeronautics' = 4
     'Agricultura mística' = 3; 'Bichos em um bloco' = 2; 'Fornalhas' = 2
     'Dimensões' = 3; 'Aether' = 3; 'Twilight Forest' = 3; 'Undergarden' = 3; 'Espaço' = 5
     'Masmorras e tesouros' = 2; 'Pelo mundo' = 2; 'Grandes estruturas' = 3; 'Nether e End' = 4; 'Caçador de chefes' = 4
@@ -645,313 +645,601 @@ $capitulos = @(
     ) }
     @{ t = 'Create 1: o básico'; g = 'Tecnologia'; icone = 'create:cogwheel'; sub = 'Máquinas que funcionam com rotação'; m = @(
         @{ t = 'O que é o Create'; marco = $true; sub = 'Comece por aqui'; d = @(
-            'O &eCreate&r é um mod de máquinas que funcionam com &erotação&r, como um moinho de verdade.'
-            'Algo gira (água, vento, vapor), &eeixos&r e &eengrenagens&r levam o giro e as máquinas trabalham sozinhas.'
+            'O &eCreate&r é um mod de máquinas movidas por &erotação&r, como um moinho de verdade. Algo gira (água, vento, vapor), &eeixos&r e &eengrenagens&r levam o giro, e as máquinas trabalham sozinhas.'
             ''
-            'Dica de ouro: segure &eW&r com o mouse em cima de qualquer item do Create. Abre o &aPonder&r, uma animação que mostra como ele funciona.'
+            'Ele entra na &eera do ferro&r. Este capítulo ensina a gerar e levar o giro. Os próximos usam esse giro para fazer máquinas.'
             ''
-            '&7Clique em Concluir quando tiver aberto um Ponder.'
+            'Quando terminar de ler, clique em &aConcluir&r.'
         ) }
-        @{ t = 'Zinco'; depois = 'O que é o Create'; d = @(
-            'O &ezinco&r é o minério novo do Create. Aparece em cavernas, mais fundo, como blocos verde-claros.'
-            'Derreta o minério bruto na fornalha para ter lingotes.'
+        @{ t = 'Ponder'; depois = 'O que é o Create'; d = @(
+            'Todo item do Create tem uma animação que mostra como ele funciona: o &aPonder&r. Ponha o mouse em cima de um item do Create na lista do JEI e aperte &eW&r.'
+            ''
+            'Use o Ponder sempre que uma missão deixar uma dúvida. É a melhor aula do mod.'
+            ''
+            'Objetivo: abrir um Ponder e clicar em &aConcluir&r.'
+        ) }
+        @{ t = 'Zinco'; depois = 'Ponder'; d = @(
+            'O &ezinco&r é o minério novo do Create. Aparece em cavernas, mais fundo, como blocos verde-claros. Derreta o minério bruto na fornalha.'
+            ''
+            'Você só vai usar zinco na era do latão, mas é bom guardar já.'
+            ''
+            'Objetivo: 4 lingotes de zinco.'
         ); item = 'create:zinc_ingot'; q = 4 }
-        @{ t = 'Liga de andesito'; depois = 'O que é o Create'; marco = $true; d = @(
-            'A &eliga de andesito&r é o material de quase tudo no começo.'
-            'Feita com &eandesito&r e &epepitas de ferro&r (ou de zinco). Veja a receita no JEI com &eR&r.'
+        @{ t = 'Liga de andesito'; depois = 'Ponder'; marco = $true; sub = 'O material de quase tudo'; d = @(
+            'A &eliga de andesito&r está na receita de quase todas as peças do começo. Aperte &eR&r no item para ver como fazer.'
+            ''
+            'Faça bastante: eixos, engrenagens e revestimentos gastam muita.'
+            ''
+            'Objetivo: 16 ligas de andesito.'
         ); item = 'create:andesite_alloy'; q = 16; p = 'create:andesite_alloy'; n = 16 }
         @{ t = 'Chave inglesa'; depois = 'Liga de andesito'; d = @(
-            'A &echave inglesa&r é a ferramenta do Create.'
-            '&eBotão direito&r: gira o bloco. &eShift + botão direito&r: pega a máquina de volta na hora, sem quebrar.'
+            'A &echave inglesa&r é a ferramenta do Create. &eBotão direito&r gira o bloco para o outro lado.'
+            ''
+            '&eShift + botão direito&r em uma máquina pega ela de volta na hora, sem quebrar nem perder o que está dentro.'
+            ''
+            'Objetivo: fazer a chave inglesa.'
         ); item = 'create:wrench' }
         @{ t = 'Revestimento de andesito'; depois = 'Liga de andesito'; d = @(
-            'Clique com a liga de andesito em um &etronco descascado&r. Ele vira &erevestimento&r, a base de várias máquinas.'
+            'O &erevestimento de andesito&r é a carcaça de várias máquinas. Ele sai de um tronco descascado com a liga: aperte &eR&r no item para ver o passo a passo.'
+            ''
+            'Objetivo: 4 revestimentos de andesito.'
         ); item = 'create:andesite_casing'; q = 4 }
         @{ t = 'Eixos'; depois = 'Liga de andesito'; d = @(
-            'O &eeixo&r leva a rotação em linha reta. Encaixe um atrás do outro.'
+            'O &eeixo&r leva a rotação em linha reta. Encaixe um atrás do outro, na mesma direção.'
+            ''
+            'Dá para colocar eixo ao lado de máquina: ela recebe o giro por ele.'
+            ''
+            'Objetivo: 8 eixos.'
         ); item = 'create:shaft'; q = 8 }
         @{ t = 'Engrenagens'; depois = 'Eixos'; d = @(
-            '&eEngrenagens&r passam o giro para os lados. Duas encostadas giram em sentidos opostos.'
+            'A &eengrenagem&r passa o giro para os lados. Duas encostadas giram em &esentidos opostos&r.'
             ''
-            'Engrenagem &egrande&r com a &epequena&r muda a velocidade: da pequena para a grande &adiminui&r, da grande para a pequena &aaumenta&r.'
+            'Ponha uma no meio de um eixo: o eixo gira junto com ela.'
+            ''
+            'Objetivo: 4 engrenagens.'
         ); item = 'create:cogwheel'; q = 4 }
         @{ t = 'Engrenagem grande'; depois = 'Engrenagens'; d = @(
-            'Faz curvas e muda a velocidade junto com a pequena.'
+            'A &eengrenagem grande&r faz curvas e muda a velocidade junto com a pequena. Da grande para a pequena &aaumenta&r a velocidade, da pequena para a grande &adiminui&r.'
+            ''
+            'Objetivo: 2 engrenagens grandes.'
         ); item = 'create:large_cogwheel'; q = 2 }
         @{ t = 'Caixa de engrenagens'; depois = 'Engrenagens'; d = @(
-            'A &ecaixa de engrenagens&r faz curvas de 90 graus em pouco espaço.'
+            'A &ecaixa de engrenagens&r faz curvas de 90 graus em pouco espaço e pode dividir um giro em até quatro saídas.'
+            ''
+            'Objetivo: fazer uma caixa de engrenagens.'
         ); item = 'create:gearbox' }
         @{ t = 'Manivela'; depois = 'Eixos'; d = @(
-            'A &emanivela&r gira as máquinas com a mão. Boa para testar. Cansa: gasta fome.'
+            'A &emanivela&r gira as máquinas com a mão: segure o botão direito. Boa para testar. Cansa: gasta fome.'
+            ''
+            'Objetivo: fazer uma manivela.'
         ); item = 'create:hand_crank' }
         @{ t = 'Roda d''água'; depois = 'Eixos'; marco = $true; sub = 'Primeira fonte de força'; d = @(
-            'Coloque a &eroda d''água&r encostada em &eágua corrente&r: a água empurra a roda e ela gira o eixo.'
+            'Coloque a &eroda d''água&r encostada em &eágua corrente&r: a água empurra a roda e ela gira o eixo. Ela funciona sem combustível, para sempre.'
+            ''
             'Mais rodas no mesmo eixo, mais força. A &eroda d''água grande&r dá ainda mais.'
-        ); item = 'create:water_wheel'; p = 'create:shaft'; n = 8 }
+            ''
+            'Objetivo: fazer uma roda d''água.'
+        ); item = 'create:water_wheel' }
         @{ t = 'Óculos de engenheiro'; depois = 'Roda d''água'; d = @(
-            'Com os &eóculos&r na cabeça você olha uma máquina e vê a &evelocidade&r e o &eesforço&r dela.'
+            'Com os &eóculos&r na cabeça, olhe para uma máquina: aparecem a &evelocidade&r e o &eesforço&r dela.'
+            ''
+            'Objetivo: fazer os óculos de engenheiro.'
         ); item = 'create:goggles' }
         @{ t = 'Stress'; depois = 'Óculos de engenheiro'; marco = $true; sub = 'Por que a máquina parou?'; d = @(
-            'Cada máquina gasta &eesforço&r (SU). Cada fonte de giro aguenta um tanto de SU.'
-            'Passou do limite, &ctudo para&r. Coloque mais fontes ou baixe a velocidade.'
+            '{image:create:textures/item/goggles.png width:32 height:32 align:center}'
+            'Cada máquina gasta &eesforço&r (SU) e cada fonte de giro aguenta um tanto de SU. Passou do limite, &ctudo para&r.'
             ''
-            'O &emedidor de stress&r mostra quanto da rede está em uso; o &evelocímetro&r mostra a velocidade.'
+            'Ponha mais fontes de giro ou baixe a velocidade. O &emedidor de stress&r mostra quanto da rede está em uso.'
+            ''
+            'Objetivo: fazer um medidor de stress.'
         ); item = 'create:stressometer' }
-        @{ t = 'Embreagem e câmbio'; depois = 'Stress'; opcional = $true; d = @(
-            '&eEmbreagem&r: com sinal de redstone, corta o giro.'
-            '&eCâmbio&r: com sinal de redstone, inverte o sentido.'
+        @{ t = 'Velocímetro'; depois = 'Stress'; d = @(
+            'O &evelocímetro&r mostra a velocidade do giro em RPM. Coloque em um eixo da rede e olhe com os óculos.'
+            ''
+            'Objetivo: fazer um velocímetro.'
+        ); item = 'create:speedometer' }
+        @{ t = 'Embreagem'; depois = 'Stress'; opcional = $true; d = @(
+            'A &eembreagem&r corta o giro quando recebe sinal de redstone. Serve para ligar e desligar uma parte da rede.'
+            ''
+            'Objetivo: fazer uma embreagem.'
         ); item = 'create:clutch' }
+        @{ t = 'Câmbio'; depois = 'Embreagem'; opcional = $true; d = @(
+            'O &ecâmbio&r inverte o sentido do giro quando recebe sinal de redstone. Bom para portas e elevadores que sobem e descem.'
+            ''
+            'Objetivo: fazer um câmbio.'
+        ); item = 'create:gearshift' }
         @{ t = 'Correia'; depois = 'Stress'; opcional = $true; d = @(
             'A &ecaixa de correia&r leva o giro para os lados sem engrenagem. A versão ajustável muda a velocidade com redstone.'
+            ''
+            'Objetivo: 2 caixas de correia.'
         ); item = 'create:encased_chain_drive'; q = 2 }
     ) }
     @{ t = 'Create 2: primeiras máquinas'; g = 'Tecnologia'; icone = 'create:mechanical_press'; sub = 'Esteiras, prensa, moedor e ventilador'; m = @(
-        @{ t = 'Depósito'; d = @(
-            'O &edepósito&r segura itens embaixo das máquinas, como uma mesa. Clique para pôr e tirar.'
+        @{ t = 'Primeiras máquinas'; marco = $true; sub = 'Comece por aqui'; d = @(
+            'Com o giro pronto, é hora das &emáquinas&r. Aqui você vai amassar, moer, cortar, mover itens e até fazer uma fazenda que se colhe sozinha.'
+            ''
+            'Todas precisam de giro. Se uma máquina não funcionar, confira a rede com os óculos (capítulo &aCreate 1&r).'
+            ''
+            'Quando terminar de ler, clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Depósito'; depois = 'Primeiras máquinas'; d = @(
+            'O &edepósito&r segura itens embaixo das máquinas, como uma mesa. Clique com um item para pôr e com a mão vazia para tirar.'
+            ''
+            'Objetivo: fazer um depósito.'
         ); item = 'create:depot' }
-        @{ t = 'Prensa'; depois = 'Depósito'; marco = $true; d = @(
-            'A &eprensa&r em cima de um depósito (ou esteira) amassa &elingotes em chapas&r.'
-            'Precisa de giro. Chapas aparecem em muitas receitas.'
+        @{ t = 'Prensa'; depois = 'Depósito'; marco = $true; sub = 'Lingotes em chapas'; d = @(
+            'A &eprensa&r fica em cima de um depósito (ou esteira) e amassa &elingotes em chapas&r. Precisa de giro. Chapas aparecem em muitas receitas.'
+            ''
+            'Aperte &eW&r na prensa para ver o Ponder.'
+            ''
+            'Objetivo: fazer uma prensa.'
         ); item = 'create:mechanical_press' }
         @{ t = 'Chapa de ferro'; depois = 'Prensa'; d = @(
-            'Faça suas primeiras &echapas de ferro&r com a prensa.'
+            'Jogue um lingote de ferro no depósito sob a prensa. Faça bastante: as chapas são a base do Create.'
+            ''
+            'Objetivo: 16 chapas de ferro.'
         ); item = 'create:iron_sheet'; q = 16; p = 'minecraft:iron_ingot'; n = 16 }
         @{ t = 'Chapa de ouro'; depois = 'Chapa de ferro'; opcional = $true; d = @(
             'A chapa de ouro serve no &emecanismo de precisão&r, lá na era do latão.'
+            ''
+            'Objetivo: 4 chapas de ouro.'
         ); item = 'create:golden_sheet'; q = 4 }
-        @{ t = 'Esteira'; depois = 'Depósito'; marco = $true; d = @(
-            'A &eesteira&r é feita de &ealga seca&r. Clique em um eixo e depois em outro, na mesma linha: a esteira liga os dois.'
-            'Ela leva itens de uma máquina para outra e também passa o giro.'
+        @{ t = 'Esteira'; depois = 'Depósito'; marco = $true; sub = 'Mover itens'; d = @(
+            'A &eesteira&r leva itens de uma máquina para outra e também passa o giro. Clique em um eixo e depois em outro, na mesma linha: a esteira liga os dois.'
+            ''
+            'Ela é feita de &ealga seca&r. Veja a receita no JEI com &eR&r.'
+            ''
+            'Objetivo: 4 esteiras.'
         ); item = 'create:belt_connector'; q = 4 }
-        @{ t = 'Funil e calha'; depois = 'Esteira'; d = @(
-            'O &efunil&r põe e tira itens de esteiras e baús.'
-            'A &ecalha&r é um cano de itens para cima e para baixo.'
+        @{ t = 'Funil'; depois = 'Esteira'; d = @(
+            'O &efunil&r põe itens em esteiras e baús e tira de volta. Ponha ele ao lado de um baú, olhando para a esteira.'
+            ''
+            'Objetivo: 2 funis.'
         ); item = 'create:andesite_funnel'; q = 2 }
+        @{ t = 'Calha'; depois = 'Funil'; d = @(
+            'A &ecalha&r é um cano de itens: leva para baixo e, com giro, também para cima.'
+            ''
+            'Objetivo: 4 calhas.'
+        ); item = 'create:chute'; q = 4 }
+        @{ t = 'Serra'; depois = 'Esteira'; d = @(
+            'A &eserra&r corta tronco em tábuas no caminho da esteira. Em uma estrutura que anda, ela derruba árvores.'
+            ''
+            'Objetivo: fazer uma serra.'
+        ); item = 'create:mechanical_saw' }
         @{ t = 'Moedor'; depois = 'Prensa'; d = @(
-            'O &emoedor&r faz farinha de trigo, cascalho de pedregulho, corante de flores.'
-            'Ponha itens por cima, pegue o resultado com a mão ou com um funil.'
+            'O &emoedor&r faz farinha de trigo, cascalho de pedregulho e corante de flores. Ponha itens por cima e pegue o resultado com a mão ou com um funil.'
+            ''
+            'Objetivo: fazer um moedor.'
         ); item = 'create:millstone' }
         @{ t = 'Ventilador'; depois = 'Moedor'; marco = $true; sub = 'Cozinhar, assar e lavar em massa'; d = @(
-            'O &eventilador&r sopra itens. O que estiver no vento passa por um processo:'
-            '&eágua&r na frente: lava (cascalho dá pepitas, minério moído dá extra).'
-            '&efogo&r ou fogueira: cozinha comida.'
-            '&elava&r: derrete, como uma fornalha.'
-            '&efogo de alma&r: assombra (itens novos, veja no JEI).'
+            'O &eventilador&r sopra itens. O que estiver no vento passa por um processo, de acordo com o que está na frente dele:'
+            '&eágua&r lava (cascalho dá pepitas), &efogo&r cozinha, &elava&r derrete e &efogo de alma&r assombra.'
+            ''
+            'Veja cada receita no JEI, aba &eVentilador&r.'
+            ''
+            'Objetivo: fazer um ventilador.'
         ); item = 'create:encased_fan' }
         @{ t = 'Massa e pão'; depois = 'Ventilador'; opcional = $true; d = @(
-            'Farinha do moedor com água dá &emassa&r. O ventilador com fogo vira pão. Uma fazenda de pão sem tocar em nada.'
+            'Farinha do moedor com água dá &emassa&r. O ventilador com fogo assa a massa e vira pão: uma fazenda de pão sem tocar em nada.'
+            ''
+            'Objetivo: 8 massas.'
         ); item = 'create:dough'; q = 8 }
-        @{ t = 'Serra'; depois = 'Esteira'; d = @(
-            'A &eserra&r corta tronco em tábuas no caminho da esteira. Em uma estrutura que anda, derruba árvores.'
-        ); item = 'create:mechanical_saw' }
         @{ t = 'Broca'; depois = 'Prensa'; d = @(
             'A &ebroca&r quebra o bloco da frente. Junto de rolamentos e pistões vira uma máquina de minerar.'
+            ''
+            'Objetivo: fazer uma broca.'
         ); item = 'create:mechanical_drill' }
         @{ t = 'Moinho de vento'; depois = 'Prensa'; marco = $true; sub = 'Força sem água'; d = @(
-            'O &erolamento de moinho&r com &evelas&r (ou lã) colados nele gira sem água.'
-            'Mais velas, mais força. Clique no rolamento com a mão vazia para montar.'
+            'O &erolamento de moinho&r com &evelas&r (ou lã) coladas nele gira sem água. Mais velas, mais força. Clique no rolamento com a mão vazia para montar.'
+            ''
+            'Longe de rios, essa é a sua fonte de giro.'
+            ''
+            'Objetivo: fazer um rolamento de moinho.'
         ); item = 'create:windmill_bearing'; p = 'create:white_sail'; n = 16 }
         @{ t = 'Cola'; depois = 'Moinho de vento'; d = @(
             'A &esuper cola&r junta blocos para eles se moverem juntos. Clique em dois cantos para colar a área.'
+            ''
+            'Objetivo: fazer uma super cola.'
         ); item = 'create:super_glue' }
         @{ t = 'Pistão mecânico'; depois = 'Cola'; d = @(
-            'Empurra uma estrutura inteira para a frente e para trás. Use &eextensões de pistão&r para ir mais longe.'
+            'O &epistão mecânico&r empurra uma estrutura inteira para a frente e para trás. Use &eextensões de pistão&r para ir mais longe.'
+            ''
+            'Objetivo: fazer um pistão mecânico.'
         ); item = 'create:mechanical_piston' }
         @{ t = 'Rolamento mecânico'; depois = 'Cola'; d = @(
-            'Gira uma estrutura inteira: roda-gigante, porta, ponte levadiça.'
+            'O &erolamento mecânico&r gira uma estrutura inteira: roda-gigante, porta, ponte levadiça.'
+            ''
+            'Objetivo: fazer um rolamento mecânico.'
         ); item = 'create:mechanical_bearing' }
         @{ t = 'Colheitadeira'; depois = 'Rolamento mecânico'; d = @(
-            'A &ecolheitadeira&r em uma estrutura que anda colhe plantações e replanta.'
-            'Faça uma fazenda que se colhe sozinha com um pistão ou rolamento.'
+            'A &ecolheitadeira&r em uma estrutura que anda colhe plantações e replanta. Com um pistão ou rolamento, a fazenda se colhe sozinha.'
+            ''
+            'Objetivo: fazer uma colheitadeira.'
         ); item = 'create:mechanical_harvester' }
         @{ t = 'Arado'; depois = 'Colheitadeira'; opcional = $true; d = @(
-            'O &earado&r ara a terra e quebra grama e plantas na frente da estrutura.'
+            'O &earado&r ara a terra e quebra grama e plantas na frente da estrutura. Combina com a colheitadeira.'
+            ''
+            'Objetivo: fazer um arado.'
         ); item = 'create:mechanical_plough' }
         @{ t = 'Polia de corda'; depois = 'Cola'; opcional = $true; d = @(
-            'Desce e sobe uma estrutura pela corda. Boa para elevador e para minerar para baixo.'
+            'A &epolia de corda&r desce e sobe uma estrutura pela corda. Boa para elevador e para minerar para baixo.'
+            ''
+            'Objetivo: fazer uma polia de corda.'
         ); item = 'create:rope_pulley' }
     ) }
     @{ t = 'Create 3: era do latão'; g = 'Tecnologia'; icone = 'create:brass_ingot'; sub = 'Misturar, aquecer e montar peças'; m = @(
-        @{ t = 'Bacia'; marco = $true; d = @(
-            'A &ebacia&r guarda ingredientes para o misturador e a prensa trabalharem.'
+        @{ t = 'Latão e precisão'; marco = $true; sub = 'Comece por aqui'; d = @(
+            'Nesta era você mistura materiais em uma &ebacia&r, aquece com &equeimadores de blaze&r e faz o &elatão&r. Com ele vêm os &edeployers&r, o &ebraço mecânico&r e a automação de verdade.'
+            ''
+            'Precisa de zinco (capítulo &aCreate 1&r) e de uma viagem ao Nether por um blaze.'
+            ''
+            'Quando terminar de ler, clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Bacia'; depois = 'Latão e precisão'; d = @(
+            'A &ebacia&r guarda ingredientes para o misturador e a prensa trabalharem. Ela recebe e solta itens pelos lados e por cima.'
+            ''
+            'Objetivo: fazer uma bacia.'
         ); item = 'create:basin' }
         @{ t = 'Misturador'; depois = 'Bacia'; d = @(
             'O &emisturador&r fica &edois blocos acima da bacia&r (um de espaço). Ele mistura o que está na bacia.'
+            ''
+            'Aperte &eW&r no item para ver o posicionamento no Ponder.'
+            ''
+            'Objetivo: fazer um misturador.'
         ); item = 'create:mechanical_mixer' }
         @{ t = 'Compactar'; depois = 'Bacia'; opcional = $true; d = @(
-            'A &eprensa em cima da bacia&r compacta: 9 itens viram um bloco, e algumas receitas novas (veja no JEI).'
+            'A &eprensa em cima da bacia&r compacta: 9 itens viram um bloco, e há receitas novas (veja no JEI).'
+            ''
+            'Objetivo: compactar algo e clicar em &aConcluir&r.'
         ) }
-        @{ t = 'Queimador de blaze'; depois = 'Misturador'; marco = $true; d = @(
-            'Faça o &equeimador vazio&r e clique com ele em um &eblaze&r (no Nether).'
-            'Embaixo da bacia ele &aaquece&r as receitas. Alimente com carvão ou madeira.'
-            'Com &ebolo de blaze&r ele fica &esuperaquecido&r, para receitas difíceis.'
+        @{ t = 'Queimador vazio'; depois = 'Misturador'; d = @(
+            'O &equeimador vazio&r ainda não tem fogo. Ele precisa de um &eblaze&r preso, no Nether (fortaleza).'
+            ''
+            'Objetivo: fazer um queimador vazio.'
+        ); item = 'create:empty_blaze_burner' }
+        @{ t = 'Queimador de blaze'; depois = 'Queimador vazio'; marco = $true; sub = 'Calor para a bacia'; d = @(
+            'Clique com o queimador vazio em um &eblaze&r para prendê-lo dentro. Debaixo da bacia, o queimador &aaquece&r as receitas. Alimente com carvão ou madeira.'
+            ''
+            'Objetivo: ter um queimador de blaze.'
         ); item = 'create:blaze_burner' }
-        @{ t = 'Latão'; depois = 'Queimador de blaze'; marco = $true; d = @(
-            '&eCobre&r e &ezinco&r na bacia aquecida, com o misturador: viram &elatão&r.'
+        @{ t = 'Superaquecido'; depois = 'Queimador de blaze'; opcional = $true; d = @(
+            'Com &ebolo de blaze&r o queimador fica &csuperaquecido&r, para receitas difíceis. O bolo sai do creme de magma com açúcar e ovo (veja no JEI).'
+            ''
+            'Objetivo: ter um bolo de blaze.'
+        ); item = 'create:blaze_cake' }
+        @{ t = 'Latão'; depois = 'Queimador de blaze'; marco = $true; sub = 'O metal da automação'; d = @(
+            'Ponha &ecobre&r e &ezinco&r na bacia aquecida e ligue o misturador: saem lingotes de &elatão&r. Receita no JEI com &eR&r.'
+            ''
+            'Objetivo: 16 lingotes de latão.'
         ); item = 'create:brass_ingot'; q = 16; p = 'create:brass_ingot'; n = 8 }
         @{ t = 'Revestimento de latão'; depois = 'Latão'; d = @(
-            'Latão em tronco descascado. Base das máquinas avançadas.'
+            'O &erevestimento de latão&r é a carcaça das máquinas avançadas. Sai do mesmo jeito que o de andesito, mas com latão.'
+            ''
+            'Objetivo: 4 revestimentos de latão.'
         ); item = 'create:brass_casing'; q = 4 }
         @{ t = 'Quartzo rosa'; depois = 'Bacia'; d = @(
-            'O &equartzo rosa&r é quartzo com redstone. Lixe com a &elixa&r para ficar polido.'
+            'O &equartzo rosa&r nasce de quartzo com redstone. Lixe com a &elixa&r para deixar polido.'
+            ''
+            'Objetivo: 4 quartzos rosa polidos.'
         ); item = 'create:polished_rose_quartz'; q = 4 }
         @{ t = 'Tubo de elétrons'; depois = 'Quartzo rosa'; d = @(
-            'O &etubo de elétrons&r é a peça eletrônica do Create: quartzo rosa polido com chapa de ferro.'
+            'O &etubo de elétrons&r é a peça eletrônica do Create. Usa o quartzo rosa polido e a chapa de ferro.'
+            ''
+            'Objetivo: 4 tubos de elétrons.'
         ); item = 'create:electron_tube'; q = 4 }
-        @{ t = 'Deployer'; depois = 'Tubo de elétrons'; marco = $true; d = @(
-            'O &edeployer&r usa o item da mão dele no bloco da frente, como um jogador.'
-            'Põe blocos, usa ferramentas, até ataca. É a base da montagem automática.'
+        @{ t = 'Deployer'; depois = 'Tubo de elétrons'; marco = $true; sub = 'Uma mão de máquina'; d = @(
+            'O &edeployer&r usa o item da mão dele no bloco da frente, como um jogador. Põe blocos, usa ferramentas, até ataca.'
+            ''
+            'É a base da montagem automática.'
+            ''
+            'Objetivo: fazer um deployer.'
         ); item = 'create:deployer' }
         @{ t = 'Mecanismo de precisão'; depois = @('Deployer', 'Latão'); marco = $true; sub = 'Montagem em sequência'; d = @(
-            'Feito em várias etapas em uma esteira com deployers e prensa: a &emontagem em sequência&r.'
-            'Veja o passo a passo no JEI. Algumas peças saem quebradas: é normal, recicle.'
-        ); item = 'create:precision_mechanism'; p = 'create:precision_mechanism'; n = 2 }
+            'Esta peça sai de uma &emontagem em sequência&r: uma esteira passa o item por vários deployers e uma prensa. Aperte &eR&r no item e veja as etapas no JEI.'
+            ''
+            'Algumas peças saem quebradas: é normal, recicle.'
+            ''
+            'Objetivo: 2 mecanismos de precisão.'
+        ); item = 'create:precision_mechanism'; q = 2; p = 'create:precision_mechanism'; n = 2 }
         @{ t = 'Funil de latão'; depois = 'Revestimento de latão'; d = @(
             'O &efunil de latão&r tem &efiltro&r: escolha qual item passa. Também tira a quantidade exata.'
+            ''
+            'Objetivo: 2 funis de latão.'
         ); item = 'create:brass_funnel'; q = 2 }
         @{ t = 'Túnel de latão'; depois = 'Funil de latão'; d = @(
             'O &etúnel de latão&r em cima da esteira divide os itens entre várias saídas, com filtro.'
+            ''
+            'Objetivo: 2 túneis de latão.'
         ); item = 'create:brass_tunnel'; q = 2 }
-        @{ t = 'Braço mecânico'; depois = @('Mecanismo de precisão', 'Funil de latão'); marco = $true; d = @(
-            'O &ebraço mecânico&r pega de um lugar e põe em outro.'
-            'Segure o braço e clique nos lugares de entrada (azul) e saída (laranja) antes de colocar.'
+        @{ t = 'Braço mecânico'; depois = @('Mecanismo de precisão', 'Funil de latão'); marco = $true; sub = 'Pega de um lugar, põe em outro'; d = @(
+            'O &ebraço mecânico&r move itens entre baús, bacias, esteiras e máquinas.'
+            ''
+            'Segure o braço e clique nos lugares de entrada (azul) e de saída (laranja) antes de colocar.'
+            ''
+            'Objetivo: fazer um braço mecânico.'
         ); item = 'create:mechanical_arm' }
         @{ t = 'Crafter mecânico'; depois = 'Latão'; d = @(
             'Vários &ecrafters&r juntos fazem receitas grandes sozinhos. Use a chave inglesa para virar as setas.'
+            ''
+            'Objetivo: 9 crafters mecânicos.'
         ); item = 'create:mechanical_crafter'; q = 9 }
         @{ t = 'Britadores'; depois = 'Latão'; marco = $true; sub = 'Mais minério por minério'; d = @(
             'Duas &erodas trituradoras&r girando para dentro moem minério e dão &aminério moído&r e extras.'
+            ''
             'Lave o minério moído com o ventilador e água para ganhar pepitas a mais.'
+            ''
+            'Objetivo: 2 rodas trituradoras.'
         ); item = 'create:crushing_wheel'; q = 2 }
         @{ t = 'Cofre'; depois = 'Revestimento de latão'; d = @(
-            'O &ecofre&r guarda muito item. Vários juntos viram um cofre grande.'
+            'O &ecofre&r guarda muito item. Vários juntos viram um cofre grande, e funis e braços tiram e põem itens nele.'
+            ''
+            'Objetivo: 4 cofres.'
         ); item = 'create:item_vault'; q = 4 }
         @{ t = 'Calha inteligente'; depois = 'Funil de latão'; opcional = $true; d = @(
-            'Uma calha com filtro, que também controla quantos itens descem por vez.'
+            'A &ecalha inteligente&r é uma calha com filtro, que também controla quantos itens descem por vez.'
+            ''
+            'Objetivo: fazer uma calha inteligente.'
         ); item = 'create:smart_chute' }
         @{ t = 'Lançador'; depois = 'Funil de latão'; opcional = $true; d = @(
             'O &elançador&r joga itens (ou você) até um alvo. Segure e clique no destino antes de colocar.'
+            ''
+            'Objetivo: fazer um lançador.'
         ); item = 'create:weighted_ejector' }
     ) }
     @{ t = 'Create 4: fluidos e vapor'; g = 'Tecnologia'; icone = 'create:steam_engine'; sub = 'Canos, tanques e muita força'; m = @(
-        @{ t = 'Canos'; d = @(
-            'Os &ecanos&r levam líquidos. Sozinhos não empurram nada: precisam de bomba.'
+        @{ t = 'Líquidos e vapor'; marco = $true; sub = 'Comece por aqui'; d = @(
+            'O Create também move &bfluidos&r: água, lava, leite, mel e outros. Você vai ligar tanques com canos, encher itens e, no fim, fazer vapor, a fonte de giro mais forte do mod.'
+            ''
+            'Quando terminar de ler, clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Canos'; depois = 'Líquidos e vapor'; d = @(
+            'Os &ecanos&r levam líquidos de um lugar a outro. Sozinhos não empurram nada: precisam de bomba.'
+            ''
+            'Objetivo: 8 canos.'
         ); item = 'create:fluid_pipe'; q = 8 }
-        @{ t = 'Bomba'; depois = 'Canos'; marco = $true; d = @(
-            'A &ebomba&r gira e empurra o líquido. Gire a bomba com a chave para inverter o sentido.'
+        @{ t = 'Bomba'; depois = 'Canos'; marco = $true; sub = 'Empurrar o líquido'; d = @(
+            'A &ebomba&r gira e empurra o líquido pelo cano, no sentido das setas. Gire a bomba com a chave inglesa para inverter.'
+            ''
+            'Objetivo: fazer uma bomba.'
         ); item = 'create:mechanical_pump' }
         @{ t = 'Tanque'; depois = 'Canos'; d = @(
-            'O &etanque&r guarda líquido. Vários juntos viram um tanque grande.'
+            'O &etanque&r guarda líquido. Vários tanques juntos viram um tanque grande, com mais espaço.'
+            ''
+            'Objetivo: 4 tanques.'
         ); item = 'create:fluid_tank'; q = 4 }
         @{ t = 'Bico'; depois = 'Bomba'; d = @(
-            'O &ebico&r enche itens com líquido: garrafas, baldes, e receitas especiais no depósito.'
+            'O &ebico&r enche itens com líquido: garrafas, baldes e receitas especiais no depósito.'
+            ''
+            'Objetivo: fazer um bico.'
         ); item = 'create:spout' }
         @{ t = 'Ralo'; depois = 'Bomba'; d = @(
             'O &eralo&r esvazia itens com líquido (baldes, poções) jogados nele.'
+            ''
+            'Objetivo: fazer um ralo.'
         ); item = 'create:item_drain' }
-        @{ t = 'Mangueira'; depois = 'Bomba'; d = @(
+        @{ t = 'Mangueira'; depois = 'Bomba'; marco = $true; sub = 'Água que nunca acaba'; d = @(
             'A &epolia de mangueira&r tira ou põe líquido em uma área. Em um lago bem grande, a água &anunca acaba&r.'
+            ''
+            'Objetivo: fazer uma polia de mangueira.'
         ); item = 'create:hose_pulley' }
         @{ t = 'Válvula'; depois = 'Canos'; opcional = $true; d = @(
             'A &eválvula&r abre e fecha o cano com giro. O &ecano inteligente&r tem filtro de líquido.'
-        ); item = 'create:fluid_valve' }
-        @{ t = 'Motor a vapor'; depois = @('Tanque', 'Bomba'); marco = $true; sub = 'A fonte de força mais forte'; d = @(
-            'Um &etanque&r com &equeimadores de blaze&r embaixo vira caldeira. Bombeie &eágua&r para dentro.'
-            'Coloque o &emotor a vapor&r na lateral do tanque e um eixo nele.'
             ''
-            'Mais queimadores e mais tanque, mais motores. Olhe a caldeira com os óculos: ela diz o que falta.'
+            'Objetivo: fazer uma válvula.'
+        ); item = 'create:fluid_valve' }
+        @{ t = 'Caldeira'; depois = @('Tanque', 'Bomba'); d = @(
+            'Uma &ecaldeira&r é um tanque com um &equeimador de blaze&r embaixo. Bombeie &eágua&r para dentro e ela vira vapor.'
+            ''
+            'Olhe a caldeira com os óculos: ela diz quanto calor falta.'
+            ''
+            'Objetivo: montar uma caldeira com água e clicar em &aConcluir&r.'
+        ) }
+        @{ t = 'Motor a vapor'; depois = 'Caldeira'; marco = $true; sub = 'A fonte de força mais forte'; d = @(
+            'Coloque o &emotor a vapor&r na lateral do tanque e um eixo nele. Mais queimadores e mais tanque, mais motores.'
+            ''
+            'Veja o Ponder (&eW&r) para o posicionamento certo.'
+            ''
+            'Objetivo: fazer um motor a vapor.'
         ); item = 'create:steam_engine'; p = 'minecraft:coal_block'; n = 8 }
         @{ t = 'Apito'; depois = 'Motor a vapor'; opcional = $true; d = @(
-            'O &eapito&r na caldeira toca com redstone. Empilhe para mudar a nota.'
+            'O &eapito&r na caldeira toca com redstone. Empilhe vários para mudar a nota.'
+            ''
+            'Objetivo: fazer um apito de vapor.'
         ); item = 'create:steam_whistle' }
         @{ t = 'Chocolate e mel'; depois = 'Bico'; opcional = $true; d = @(
             'O Create tem &echocolate&r e &emel&r líquidos. O bico cobre doces com eles: veja no JEI.'
+            ''
+            'Objetivo: 4 barras de chocolate.'
         ); item = 'create:bar_of_chocolate'; q = 4 }
     ) }
     @{ t = 'Create 5: trens'; g = 'Tecnologia'; icone = 'create:track_station'; sub = 'Linhas de trem entre as bases'; m = @(
-        @{ t = 'Trilhos'; marco = $true; d = @(
-            'Os &etrilhos do Create&r fazem curvas grandes e subidas. Clique em um ponto e depois no outro para fazer a curva.'
+        @{ t = 'Linhas de trem'; marco = $true; sub = 'Comece por aqui'; d = @(
+            'Com o Create você faz trens de verdade: trilhos que fazem curvas, estações com nome e vagões que você monta do jeito que quiser.'
+            ''
+            'É a melhor forma de ligar duas bases distantes. Mande o trem sozinho entre as estações.'
+            ''
+            'Quando terminar de ler, clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Trilhos'; depois = 'Linhas de trem'; d = @(
+            'Os &etrilhos do Create&r fazem curvas grandes e subidas. Clique em um ponto e depois no outro para a curva aparecer.'
+            ''
+            'Objetivo: 32 trilhos.'
         ); item = 'create:track'; q = 32; p = 'create:track'; n = 32 }
         @{ t = 'Revestimento de trem'; depois = 'Trilhos'; d = @(
-            'O &erevestimento de trem&r vem da chapa reforçada (feita com o ventilador e lava, veja no JEI).'
+            'O &erevestimento de trem&r vem da chapa reforçada (feita com o ventilador e lava). Aperte &eR&r no item para ver.'
+            ''
+            'Objetivo: 4 revestimentos de trem.'
         ); item = 'create:railway_casing'; q = 4 }
-        @{ t = 'Estação'; depois = 'Revestimento de trem'; marco = $true; d = @(
+        @{ t = 'Truque'; depois = 'Revestimento de trem'; d = @(
+            'O &etruque&r (bogie) são as rodas do trem. Todo vagão precisa de pelo menos um, apoiado no trilho.'
+            ''
+            'Clique com o &erevestimento de trem&r em um trilho: o truque aparece. Em outros cliques ele troca de tamanho.'
+            ''
+            'Objetivo: colocar um truque em um trilho e clicar em &aConcluir&r.'
+        ) }
+        @{ t = 'Estação'; depois = 'Truque'; marco = $true; sub = 'Onde o trem para'; d = @(
             'A &eestação&r fica ao lado do trilho. É onde o trem para e onde ele é montado.'
-            'Clique nela para dar nome e entrar no modo de montar.'
+            ''
+            'Clique nela para dar um nome. Nomes diferentes deixam cada parada fácil de achar.'
+            ''
+            'Objetivo: fazer uma estação.'
         ); item = 'create:track_station' }
         @{ t = 'Controles'; depois = 'Estação'; d = @(
-            'Os &econtroles&r são o volante do trem. Sem eles, o trem não anda.'
+            'Os &econtroles&r são o volante do trem. Sem eles, o trem não anda. Sente neles e use &eW A S D&r.'
+            ''
+            'Objetivo: fazer os controles.'
         ); item = 'create:controls' }
         @{ t = 'Montar um trem'; depois = 'Controles'; marco = $true; sub = 'Seu primeiro trem'; d = @(
-            'No modo de montar da estação, ponha &etruques&r (clique com revestimento de trem no trilho) e blocos em cima.'
-            'Cole tudo com &esuper cola&r, ponha os controles e clique em &eMontar&r.'
+            'Na estação, clique em &eMontar&r para entrar no modo de montagem. Ponha os truques no trilho e construa os blocos em cima.'
             ''
-            '&7Clique em Concluir quando o trem andar.'
+            'Cole tudo com &esuper cola&r, ponha os controles e clique em &eMontar&r de novo.'
+            ''
+            'Objetivo: ver o trem andar e clicar em &aConcluir&r.'
         ) }
-        @{ t = 'Horário'; depois = 'Montar um trem'; d = @(
-            'Com um &ehorário&r na mão, clique em quem está nos controles (pode ser um bicho sentado). O trem anda sozinho entre estações.'
+        @{ t = 'Horário'; depois = 'Montar um trem'; marco = $true; sub = 'Trem que anda sozinho'; d = @(
+            'Com um &ehorário&r na mão, clique em quem está nos controles (pode ser um bicho sentado). O trem anda sozinho entre as estações da lista.'
+            ''
+            'Objetivo: fazer um horário.'
         ); item = 'create:schedule' }
         @{ t = 'Sinais'; depois = 'Montar um trem'; d = @(
             'Os &esinais&r dividem a linha em partes. Dois trens nunca ficam na mesma parte: &asem batida&r.'
+            ''
+            'Objetivo: 2 sinais de trilho.'
         ); item = 'create:track_signal'; q = 2 }
         @{ t = 'Observador de trilho'; depois = 'Sinais'; opcional = $true; d = @(
-            'Dá sinal de redstone quando um trem passa. Bom para cancelas e luzes.'
+            'O &eobservador de trilho&r dá sinal de redstone quando um trem passa. Bom para cancelas e luzes.'
+            ''
+            'Objetivo: fazer um observador de trilho.'
         ); item = 'create:track_observer' }
         @{ t = 'Porta de trem'; depois = 'Montar um trem'; opcional = $true; d = @(
             'A &eporta de trem&r abre sozinha quando o trem para na estação.'
+            ''
+            'Objetivo: fazer uma porta de trem.'
         ); item = 'create:train_door' }
     ) }
     @{ t = 'Create 6: logística'; g = 'Tecnologia'; icone = 'create:packager'; sub = 'Pacotes, estoque e entregas'; m = @(
-        @{ t = 'Ligação de redstone'; d = @(
+        @{ t = 'Logística'; marco = $true; sub = 'Comece por aqui'; d = @(
+            'Aqui o Create vira uma central de entregas: itens viajam em &epacotes&r, o estoque fica à vista e o jogo pede o que falta, sozinho.'
+            ''
+            'Você precisa de uma boa rede de baús, esteiras e braços (capítulo &aCreate 3&r).'
+            ''
+            'Quando terminar de ler, clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Ligação de redstone'; depois = 'Logística'; marco = $true; sub = 'Sinal sem fio'; d = @(
             'A &eligação de redstone&r manda sinal sem fio. Ponha dois itens nas casas dela: só ligações com os mesmos itens conversam.'
+            ''
+            'Objetivo: 2 ligações de redstone.'
         ); item = 'create:redstone_link'; q = 2 }
         @{ t = 'Painel e link'; depois = 'Ligação de redstone'; d = @(
             'O &elink de display&r lê uma máquina, baú ou trem e escreve no &epainel&r, em placas ou em tubos nixie.'
+            ''
             'Mostre o estoque do armazém ou o horário do trem.'
+            ''
+            'Objetivo: fazer um link de display.'
         ); item = 'create:display_link'; p = 'create:display_board'; n = 6 }
         @{ t = 'Prancheta'; depois = 'Ligação de redstone'; opcional = $true; d = @(
             'Anote listas na &eprancheta&r. Clique em uma máquina para copiar a configuração dela e em outra para colar.'
+            ''
+            'Objetivo: fazer uma prancheta.'
         ); item = 'create:clipboard' }
         @{ t = 'Empacotador'; depois = 'Ligação de redstone'; marco = $true; sub = 'Itens em caixas'; d = @(
-            'O &eempacotador&r encostado em um baú põe os itens em &epacotes de papelão&r.'
-            'Pacote com &eendereço&r vai sozinho pelas esteiras e é aberto no lugar certo. Veja o Ponder (&eW&r).'
+            '{image:create:textures/block/packager_frame.png width:32 height:32 align:center}'
+            'O &eempacotador&r encostado em um baú põe os itens em &epacotes de papelão&r. Um pacote com &eendereço&r vai sozinho pelas esteiras e é aberto no lugar certo.'
+            ''
+            'Aperte &eW&r no item para ver o Ponder.'
+            ''
+            'Objetivo: fazer um empacotador.'
         ); item = 'create:packager' }
+        @{ t = 'Reempacotador'; depois = 'Empacotador'; opcional = $true; d = @(
+            'O &ereempacotador&r junta pacotes que chegam aos pedaços em um só, antes de entregar.'
+            ''
+            'Objetivo: fazer um reempacotador.'
+        ); item = 'create:repackager' }
         @{ t = 'Sapo-porto'; depois = 'Empacotador'; d = @(
             'O &esapo-porto&r pega e entrega pacotes pelas &ecorrentes transportadoras&r, mesmo longe.'
+            ''
+            'Objetivo: fazer um sapo-porto.'
         ); item = 'create:package_frogport' }
         @{ t = 'Corrente transportadora'; depois = 'Sapo-porto'; d = @(
-            'Ligue duas engrenagens com a corrente: pacotes viajam pendurados nela.'
+            'Ligue duas engrenagens com a corrente: pacotes viajam pendurados nela. Dá para ligar vários pontos em rede.'
+            ''
+            'Objetivo: 2 correntes transportadoras.'
         ); item = 'create:chain_conveyor'; q = 2 }
-        @{ t = 'Painel de estoque'; depois = 'Empacotador'; marco = $true; d = @(
-            'O &elink de estoque&r junta os baús em uma rede. O &epainel de estoque&r mostra tudo e &apede itens&r: eles chegam empacotados.'
-        ); item = 'create:stock_ticker'; p = 'create:stock_link'; n = 2 }
+        @{ t = 'Link de estoque'; depois = 'Empacotador'; d = @(
+            'O &elink de estoque&r junta os baús e máquinas ao redor em uma rede de estoque. Ponha um em cada baú que você quer enxergar.'
+            ''
+            'Objetivo: 2 links de estoque.'
+        ); item = 'create:stock_link'; q = 2 }
+        @{ t = 'Painel de estoque'; depois = 'Link de estoque'; marco = $true; sub = 'Todo o armazém na tela'; d = @(
+            '{image:create:textures/block/stock_ticker.png width:32 height:32 align:center}'
+            'O &epainel de estoque&r (botão direito) mostra tudo da rede e &apede itens&r: eles chegam empacotados até você.'
+            ''
+            'Objetivo: fazer um painel de estoque.'
+        ); item = 'create:stock_ticker' }
         @{ t = 'Medidor de fábrica'; depois = 'Painel de estoque'; opcional = $true; d = @(
             'O &emedidor de fábrica&r pede ingredientes sozinho quando falta algo e manda produzir. Uma fábrica que se gerencia.'
+            ''
+            'Objetivo: fazer um medidor de fábrica.'
         ); item = 'create:factory_gauge' }
     ) }
     @{ t = 'Create: ferramentas'; g = 'Tecnologia'; icone = 'create:copper_backtank'; sub = 'Equipamentos e construções prontas'; m = @(
-        @{ t = 'Tanque de ar'; marco = $true; d = @(
+        @{ t = 'Ferramentas do Create'; marco = $true; sub = 'Comece por aqui'; d = @(
+            'Além das máquinas, o Create tem &eequipamentos&r para você usar (ar comprimido, mergulho, alcance) e uma forma de &econstruir casas inteiras&r de arquivos prontos.'
+            ''
+            'Quando terminar de ler, clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Tanque de ar'; depois = 'Ferramentas do Create'; marco = $true; sub = 'Equipamento'; d = @(
+            '{image:create:textures/block/copper_backtank.png width:32 height:32 align:center}'
             'O &etanque de ar&r nas costas guarda ar comprimido. Encha colocando ele no chão ligado a um giro.'
+            ''
+            'Objetivo: fazer um tanque de ar.'
         ); item = 'create:copper_backtank' }
         @{ t = 'Capacete de mergulho'; depois = 'Tanque de ar'; d = @(
             'Com o tanque nas costas, o &ecapacete de mergulho&r deixa respirar embaixo da água.'
+            ''
+            'Objetivo: fazer o capacete de mergulho.'
         ); item = 'create:copper_diving_helmet' }
+        @{ t = 'Botas de mergulho'; depois = 'Capacete de mergulho'; d = @(
+            'As &ebotas de mergulho&r deixam andar no fundo da água sem boiar e sem lentidão.'
+            ''
+            'Objetivo: fazer as botas de mergulho.'
+        ); item = 'create:copper_diving_boots' }
         @{ t = 'Canhão de batata'; depois = 'Tanque de ar'; opcional = $true; d = @(
             'O &ecanhão de batata&r atira comida e outros itens usando o ar do tanque.'
+            ''
+            'Objetivo: fazer um canhão de batata.'
         ); item = 'create:potato_cannon' }
         @{ t = 'Braço extensor'; depois = 'Tanque de ar'; d = @(
             'Com o &ebraço extensor&r em uma mão, você alcança blocos bem mais longe.'
+            ''
+            'Objetivo: fazer um braço extensor.'
         ); item = 'create:extendo_grip' }
-        @{ t = 'Varinha de simetria'; solta = $true; opcional = $true; d = @(
+        @{ t = 'Caixa de ferramentas'; depois = 'Ferramentas do Create'; opcional = $true; d = @(
+            'A &ecaixa de ferramentas&r guarda itens em 8 compartimentos. Clique com o botão direito para abrir e guarde ali o que você usa junto.'
+            ''
+            'Objetivo: fazer uma caixa de ferramentas.'
+        ); item = 'create:white_toolbox' }
+        @{ t = 'Varinha de simetria'; depois = 'Ferramentas do Create'; opcional = $true; d = @(
             'Construa um lado e a &evarinha de simetria&r copia do outro lado. Ótima para castelos.'
+            ''
+            'Objetivo: fazer uma varinha de simetria.'
         ); item = 'create:wand_of_symmetry' }
-        @{ t = 'Mesa de esquemas'; solta = $true; marco = $true; sub = 'Construções prontas'; d = @(
-            'A &emesa de esquemas&r carrega construções prontas (.nbt). Ponha os arquivos na pasta &eschematics&r do jogo; há muitas no site createmod.com.'
-            'Grave as suas com o &eesquema e pena&r.'
+        @{ t = 'Mesa de esquemas'; depois = 'Ferramentas do Create'; marco = $true; sub = 'Construções prontas'; d = @(
+            '{image:create:textures/item/schematic.png width:32 height:32 align:center}'
+            'A &emesa de esquemas&r carrega construções prontas (arquivos .nbt). Ponha os arquivos na pasta &eschematics&r do jogo. Há muitas no site createmod.com.'
+            ''
+            'Objetivo: fazer uma mesa de esquemas.'
         ); item = 'create:schematic_table' }
-        @{ t = 'Canhão de esquemas'; depois = 'Mesa de esquemas'; marco = $true; d = @(
-            'O &ecanhão de esquemas&r constrói o esquema inteiro sozinho, usando os blocos de um baú ao lado.'
-        ); item = 'create:schematicannon'; p = 'create:empty_schematic'; n = 4 }
+        @{ t = 'Esquema e pena'; depois = 'Mesa de esquemas'; opcional = $true; d = @(
+            'Com o &eesquema e pena&r você grava uma construção sua: marque dois cantos e salve. Depois dá para usar em outro mundo.'
+            ''
+            'Objetivo: fazer um esquema e pena.'
+        ); item = 'create:schematic_and_quill' }
+        @{ t = 'Canhão de esquemas'; depois = 'Mesa de esquemas'; marco = $true; sub = 'Construir sozinho'; d = @(
+            'O &ecanhão de esquemas&r constrói o esquema inteiro sozinho, usando os blocos de um baú ao lado dele.'
+            ''
+            'Objetivo: fazer um canhão de esquemas.'
+        ); item = 'create:schematicannon' }
     ) }
     @{ t = 'Mochila e baús'; g = 'Começo'; icone = 'sophisticatedbackpacks:backpack'; sub = 'Guardar muito e achar tudo rápido'; m = @(
         @{ t = 'Arrumar o inventário'; marco = $true; mod = @('mouse-tweaks', 'inventory-essentials'); sub = 'Mouse Tweaks e Inventory Essentials'; d = @(
@@ -2672,103 +2960,160 @@ $capitulos = @(
         ) }
     ) }
     @{ t = 'Mekanism 1: começo'; g = 'Tecnologia'; icone = 'mekanism:metallurgic_infuser'; sub = 'Máquinas elétricas e aço'; m = @(
-        @{ t = 'O que é o Mekanism'; marco = $true; sub = 'Comece por aqui'; d = @(
-            'O &eMekanism&r tem máquinas elétricas que processam minério, gases e muito mais.'
-            'É mais complexo que o Create. A &eenergia&r vem dos geradores do Mekanism (capítulo Mekanism 4: geradores) ou do &ealternador&r do Create.'
+        @{ t = 'O que é o Mekanism'; marco = $true; sub = 'Comece por aqui'; mod = 'mekanism'; d = @(
+            'O &eMekanism&r é um mod de máquinas elétricas. Ele rende mais lingotes por minério, usa gases e fluidos e chega até teletransporte e armadura de ficção científica.'
             ''
-            'Dica: no JEI (&eU&r em um item) você vê em qual máquina ele é usado.'
-        ) }
-        @{ t = 'Ósmio'; depois = 'O que é o Mekanism'; d = @(
-            'O &eósmio&r é o metal do Mekanism. O minério azulado aparece em cavernas.'
-        ); item = 'mekanism:ingot_osmium'; q = 8 }
-        @{ t = 'Infusor metalúrgico'; depois = 'Ósmio'; marco = $true; d = @(
-            'O &einfusor metalúrgico&r junta um item com outro material: ferro com &ecarvão&r vira ferro enriquecido e depois &eaço&r; com &eredstone&r vira liga infundida.'
-            'Precisa de energia ligada nele.'
-        ); item = 'mekanism:metallurgic_infuser' }
-        @{ t = 'Aço'; depois = 'Infusor metalúrgico'; d = @(
-            'Pó de aço (do infusor) derretido na fornalha vira &elingote de aço&r.'
-        ); item = 'mekanism:ingot_steel'; q = 8 }
-        @{ t = 'Revestimento de aço'; depois = 'Aço'; marco = $true; d = @(
-            'O &erevestimento de aço&r é a base de quase toda máquina do Mekanism.'
-        ); item = 'mekanism:steel_casing'; p = 'mekanism:ingot_steel'; n = 8 }
-        @{ t = 'Circuito básico'; depois = 'Infusor metalúrgico'; d = @(
-            'O &ecircuito de controle&r vai em muitas receitas. Ósmio com liga infundida.'
-        ); item = 'mekanism:basic_control_circuit'; q = 4 }
-        @{ t = 'Cabo universal'; depois = 'Revestimento de aço'; d = @(
-            'O &ecabo universal&r leva energia entre máquinas. Ligue nele um gerador ou o alternador do Create.'
-        ); item = 'mekanism:basic_universal_cable'; q = 8 }
-        @{ t = 'Cubo de energia'; depois = 'Cabo universal'; d = @(
-            'O &ecubo de energia&r guarda energia. Dá para subir de nível depois.'
-        ); item = 'mekanism:basic_energy_cube' }
-        @{ t = 'Configurador'; depois = 'Revestimento de aço'; d = @(
-            'O &econfigurador&r escolhe o que entra e sai em cada lado da máquina. Na própria máquina, a aba de lados faz o mesmo.'
-        ); item = 'mekanism:configurator' }
-        @{ t = 'Fornalha elétrica'; depois = 'Revestimento de aço'; d = @(
-            'A &efornalha energizada&r cozinha rápido, sem carvão, só com energia.'
-        ); item = 'mekanism:energized_smelter' }
-        @{ t = 'Triturador'; depois = 'Revestimento de aço'; opcional = $true; d = @(
-            'O &etriturador&r mói lingotes em pó e pedra em cascalho e areia.'
-        ); item = 'mekanism:crusher' }
-        @{ t = 'Melhorias'; depois = 'Revestimento de aço'; d = @(
-            'As &emelhorias&r de velocidade e energia vão na aba de melhorias da máquina.'
-        ); item = 'mekanism:upgrade_speed' }
-        @{ t = 'Fábrica'; depois = 'Melhorias'; opcional = $true; d = @(
-            'O &einstalador de nível&r vira uma máquina comum em &efábrica&r: processa vários itens de uma vez.'
-        ); item = 'mekanism:basic_smelting_factory' }
-        @{ t = 'Baú pessoal'; depois = 'Revestimento de aço'; opcional = $true; d = @(
-            'O &ebaú pessoal&r só abre para você. Bom no servidor.'
-        ); item = 'mekanism:personal_chest' }
-    ) }
-    @{ t = 'Mekanism 2: processar minério'; g = 'Tecnologia'; icone = 'mekanism:enrichment_chamber'; sub = 'De 1 para até 5 lingotes por minério'; m = @(
-        @{ t = 'Por que processar minério'; marco = $true; sub = 'Leia antes'; d = @(
-            'Na fornalha, &eum minério vira um lingote&r. Com as máquinas do Mekanism, o mesmo minério rende &e2, 3, 4 e até 5 lingotes&r.'
+            'Tudo anda com &benergia&r. É mais complexo que o Create, então vá com calma: este capítulo faz o básico e os próximos mostram o resto.'
             ''
-            'Cada nível usa uma máquina nova e a máquina do nível anterior. Você não joga nada fora: só acrescenta peças na linha.'
-            ''
-            'Dica: guarde os &eblocos de minério&r (e o minério bruto) em vez de derreter. Eles valem mais depois.'
+            'Dica: com o mouse em cima de qualquer item, aperte &eR&r para ver a receita e &eU&r para ver onde ele é usado (JEI).'
             ''
             'Quando terminar de ler, clique em &aConcluir&r.'
-        ); mod = 'mekanism' }
-        @{ t = 'Energia ligada'; depois = 'Por que processar minério'; d = @(
-            'Toda máquina do Mekanism precisa de &eenergia&r. Sem energia, a barra vermelha do lado esquerdo da máquina fica vazia e nada acontece.'
+        ) }
+        @{ t = 'Ósmio'; depois = 'O que é o Mekanism'; d = @(
+            'O &eósmio&r é o metal do Mekanism. O &eminério de ósmio&r aparece dentro de cavernas, com pintas azuladas na pedra.'
             ''
-            'Ligue um gerador (capítulo &aMekanism 4: geradores&r) ou o alternador do Create na máquina com &ecabos universais&r.'
+            'Quebre com picareta de ferro ou melhor e derreta o minério bruto na fornalha.'
+            ''
+            'Objetivo: 8 lingotes de ósmio.'
+        ); item = 'mekanism:ingot_osmium'; q = 8 }
+        @{ t = 'Cabo universal'; depois = 'Ósmio'; marco = $true; sub = 'Energia nos fios'; d = @(
+            'Toda máquina do Mekanism precisa de &benergia&r. O &ecabo universal&r leva essa energia de onde ela é feita até onde ela é gasta.'
+            ''
+            'Sem energia, a barra vermelha ao lado da máquina fica vazia e nada acontece.'
+            ''
+            'Objetivo: 8 cabos universais.'
+        ); item = 'mekanism:basic_universal_cable'; q = 8 }
+        @{ t = 'Cubo de energia'; depois = 'Cabo universal'; d = @(
+            'O &ecubo de energia&r guarda &benergia&r, como uma bateria grande. Máquinas e cabos puxam dele quando falta.'
+            ''
+            'Mais para a frente ele sobe de nível com instaladores.'
+            ''
+            'Objetivo: fazer um cubo de energia.'
+        ); item = 'mekanism:basic_energy_cube' }
+        @{ t = '> Ligar uma fonte'; link = 'Mekanism 4: geradores > Gerador de calor'; depois = 'Cubo de energia' }
+        @{ t = 'Infusor metalúrgico'; depois = 'Cubo de energia'; marco = $true; sub = 'Misturar materiais'; d = @(
+            'O &einfusor metalúrgico&r junta um item com um material que fica ao lado, como &ecarvão&r ou &eredstone&r. É com ele que você faz o &eaço&r.'
+            ''
+            'Ligue a &benergia&r nele com um cabo.'
+            ''
+            'Objetivo: fazer o infusor metalúrgico.'
+        ); item = 'mekanism:metallurgic_infuser' }
+        @{ t = 'Ferro enriquecido'; depois = 'Infusor metalúrgico'; d = @(
+            'Ponha um lingote de ferro no infusor e carvão no espaço de material. O resultado é o &eferro enriquecido&r, o primeiro passo do aço.'
+            ''
+            'Objetivo: 8 ferros enriquecidos.'
+        ); item = 'mekanism:enriched_iron'; q = 8 }
+        @{ t = 'Pó de aço'; depois = 'Ferro enriquecido'; d = @(
+            'Ferro enriquecido com mais carvão no infusor vira &epó de aço&r.'
+            ''
+            'Objetivo: 8 pós de aço.'
+        ); item = 'mekanism:dust_steel'; q = 8 }
+        @{ t = 'Aço'; depois = 'Pó de aço'; d = @(
+            'Leve o pó de aço para a fornalha comum: sai o &elingote de aço&r, o metal das máquinas.'
+            ''
+            'Objetivo: 8 lingotes de aço.'
+        ); item = 'mekanism:ingot_steel'; q = 8 }
+        @{ t = 'Revestimento de aço'; depois = 'Aço'; marco = $true; sub = 'Base das máquinas'; d = @(
+            '{image:mekanism:textures/block/steel_casing.png width:32 height:32 align:center}'
+            'O &erevestimento de aço&r é a base de quase todas as máquinas do Mekanism. Aperte &eR&r nele para ver o que leva.'
+            ''
+            'Objetivo: fazer o revestimento de aço.'
+        ); item = 'mekanism:steel_casing'; p = 'mekanism:ingot_steel'; n = 8 }
+        @{ t = 'Fornalha elétrica'; depois = 'Revestimento de aço'; d = @(
+            'A &efornalha energizada&r cozinha sem carvão, só com &benergia&r, e mais rápido que a comum.'
+            ''
+            'Ligue um cabo nela, ponha o item em cima e veja o resultado sair.'
+            ''
+            'Objetivo: fazer a fornalha energizada.'
+        ); item = 'mekanism:energized_smelter' }
+        @{ t = 'Triturador'; depois = 'Fornalha elétrica'; opcional = $true; d = @(
+            'O &etriturador&r mói lingotes e minérios em pó e quebra pedra em cascalho. Os próximos capítulos usam muito.'
+            ''
+            'Objetivo: fazer o triturador.'
+        ); item = 'mekanism:crusher' }
+        @{ t = 'Circuito básico'; depois = 'Revestimento de aço'; d = @(
+            'O &ecircuito de controle básico&r entra em muitas receitas do Mekanism, de máquinas a melhorias.'
+            ''
+            'Objetivo: 4 circuitos básicos.'
+        ); item = 'mekanism:basic_control_circuit'; q = 4 }
+        @{ t = 'Baú pessoal'; depois = 'Revestimento de aço'; opcional = $true; d = @(
+            'O &ebaú pessoal&r só abre para quem o colocou. Bom no servidor, para guardar o que é seu.'
+            ''
+            'Objetivo: fazer um baú pessoal.'
+        ); item = 'mekanism:personal_chest' }
+        @{ t = 'Configurador'; depois = 'Revestimento de aço'; d = @(
+            'O &econfigurador&r escolhe, lado por lado, o que entra e o que sai de uma máquina. Clique com ele na máquina e troque o modo com &eShift&r + clique direito.'
+            ''
+            'Objetivo: fazer um configurador.'
+        ); item = 'mekanism:configurator' }
+        @{ t = 'Melhorias'; depois = 'Configurador'; d = @(
+            'As &emelhorias&r de velocidade e de &benergia&r vão na aba de melhorias da máquina e deixam ela mais rápida.'
+            ''
+            'Objetivo: fazer uma melhoria de velocidade.'
+        ); item = 'mekanism:upgrade_speed' }
+        @{ t = 'Instalador de nível'; depois = 'Melhorias'; opcional = $true; d = @(
+            'O &einstalador de nível básico&r sobe uma máquina um nível: uma máquina comum vira &efábrica&r. Clique com ele na máquina.'
+            ''
+            'Objetivo: fazer o instalador de nível básico.'
+        ); item = 'mekanism:basic_tier_installer' }
+        @{ t = 'Fábrica'; depois = 'Instalador de nível'; marco = $true; opcional = $true; sub = 'Várias de uma vez'; d = @(
+            'A &efábrica de fundição&r processa vários itens ao mesmo tempo. Fica ainda melhor com melhorias de velocidade.'
+            ''
+            'Objetivo: fazer a fábrica de fundição básica.'
+        ); item = 'mekanism:basic_smelting_factory' }
+    ) }
+    @{ t = 'Mekanism 2: processar minério'; g = 'Tecnologia'; icone = 'mekanism:enrichment_chamber'; sub = 'De 1 para até 5 lingotes por minério'; m = @(
+        @{ t = 'Por que processar minério'; marco = $true; sub = 'Leia antes'; mod = 'mekanism'; d = @(
+            'Na fornalha, &eum minério vira um lingote&r. Com as máquinas do Mekanism, o mesmo minério rende &e2, 3, 4 e até 5 lingotes&r.'
+            ''
+            'Cada nível usa uma máquina nova mais a do nível anterior. Você não joga nada fora: só acrescenta peças na linha.'
+            ''
+            'Dica: guarde os blocos de minério em vez de derreter. Eles valem mais depois.'
+            ''
+            'Quando terminar de ler, clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Energia ligada'; depois = 'Por que processar minério'; d = @(
+            'Sem &benergia&r, nenhuma máquina do Mekanism trabalha. Ligue um gerador (capítulo &aMekanism 4: geradores&r) ou o alternador do Create na máquina com &ecabos universais&r.'
             ''
             'Objetivo: ter 8 cabos universais.'
         ); item = 'mekanism:basic_universal_cable'; q = 8 }
         @{ t = 'Nível 1: dobrar'; depois = 'Energia ligada'; marco = $true; sub = '2 lingotes por minério'; d = @(
             '{image:mekanism:textures/block/enrichment_chamber/front.png width:48 height:48 align:center}'
-            'A &ecâmara de enriquecimento&r esmaga um bloco de minério em &edois pós&r.'
+            'A &ecâmara de enriquecimento&r esmaga um minério em &edois pós&r.'
             ''
             'Ponha o minério no espaço da esquerda. O pó sai na direita. Leve o pó para a fornalha: cada pó vira um lingote.'
             ''
             'Objetivo: fazer a câmara de enriquecimento.'
         ); item = 'mekanism:enrichment_chamber'; p = 'mekanism:basic_universal_cable'; n = 8 }
         @{ t = 'Pó de ferro'; depois = 'Nível 1: dobrar'; d = @(
-            '{image:mekanism:textures/item/dust_iron.png width:32 height:32 align:center}'
-            'Teste a câmara: ponha minério de ferro e espere o &epó de ferro&r sair.'
+            'Teste a câmara: ponha minério de ferro bruto e espere o &epó de ferro&r sair.'
             ''
             'Objetivo: 16 pós de ferro.'
         ); item = 'mekanism:dust_iron'; q = 16 }
-        @{ t = 'Água e bomba'; depois = 'Pó de ferro'; d = @(
-            'Os próximos níveis usam &egases&r. O primeiro gás vem da &eágua&r.'
+        @{ t = 'Leitor sísmico'; depois = 'Pó de ferro'; opcional = $true; d = @(
+            'O &evibrador sísmico&r junto com o &eleitor sísmico&r mostra os minérios debaixo da terra, até o fundo. Bom para achar ferro e ósmio.'
             ''
-            'A &ebomba elétrica&r, em cima de uma fonte de água, puxa água sem acabar (uma piscina de 3x3 de fontes basta).'
+            'Objetivo: fazer o leitor sísmico.'
+        ); item = 'mekanism:seismic_reader' }
+        @{ t = 'Água e bomba'; depois = 'Pó de ferro'; d = @(
+            'Os próximos níveis usam &bgás&r. O primeiro gás vem da &bágua&r.'
+            ''
+            'A &ebomba elétrica&r, em cima de uma fonte de água, puxa água sem acabar. Uma piscina de 3x3 de fontes basta.'
             ''
             'Objetivo: fazer a bomba elétrica.'
         ); item = 'mekanism:electric_pump' }
         @{ t = 'Oxigênio'; depois = 'Água e bomba'; d = @(
-            'O &eseparador eletrolítico&r quebra água em &ehidrogênio&r (sai de um lado) e &eoxigênio&r (sai do outro).'
+            'O &eseparador eletrolítico&r quebra &bágua&r em &bhidrogênio&r (sai de um lado) e &boxigênio&r (sai do outro).'
             ''
             'Gás anda em &etubos pressurizados&r, não em cabos. Use o configurador para ver a cor de cada saída.'
             ''
             'Objetivo: fazer o separador eletrolítico.'
         ); item = 'mekanism:electrolytic_separator'; p = 'mekanism:basic_pressurized_tube'; n = 16 }
         @{ t = 'Nível 2: triplicar'; depois = 'Oxigênio'; marco = $true; sub = '3 lingotes por minério'; d = @(
-            '{image:mekanism:textures/item/clump_iron.png width:32 height:32 align:center}'
-            'A &ecâmara de purificação&r usa &eoxigênio&r e transforma um minério em &etrês pedaços&r (clumps).'
+            '{image:mekanism:textures/block/purification_chamber/front.png width:48 height:48 align:center}'
+            'A &ecâmara de purificação&r usa &boxigênio&r e transforma um minério em &etrês pedaços&r (clumps).'
             ''
-            'Os pedaços vão para o &etriturador&r (viram pó sujo) e depois para a câmara de enriquecimento (viram pó). Pó na fornalha: lingote.'
+            'Os pedaços vão para o triturador (viram pó sujo) e depois para a câmara de enriquecimento (viram pó). O pó na fornalha vira lingote.'
             ''
             'Objetivo: fazer a câmara de purificação.'
         ); item = 'mekanism:purification_chamber' }
@@ -2778,132 +3123,388 @@ $capitulos = @(
             'Objetivo: 12 pedaços de ferro.'
         ); item = 'mekanism:clump_iron'; q = 12 }
         @{ t = 'Pó sujo'; depois = 'Pedaços de ferro'; d = @(
-            '{image:mekanism:textures/item/dirty_dust_iron.png width:32 height:32 align:center}'
-            'O &etriturador&r transforma os pedaços em &epó sujo&r. A câmara de enriquecimento limpa o pó sujo.'
+            'O &etriturador&r transforma os pedaços em &epó sujo&r. Depois a câmara de enriquecimento limpa o pó sujo.'
             ''
             'Objetivo: 12 pós sujos de ferro.'
         ); item = 'mekanism:dirty_dust_iron'; q = 12 }
-        @{ t = 'Nível 3: quadruplicar'; depois = 'Pó sujo'; marco = $true; sub = '4 lingotes por minério'; d = @(
-            '{image:mekanism:textures/item/shard_iron.png width:32 height:32 align:center}'
-            'A &ecâmara de injeção química&r usa &ecloreto de hidrogênio&r e faz &equatro fragmentos&r por minério. Os fragmentos seguem para a purificação e o resto da linha.'
+        @{ t = 'Linha automática'; depois = 'Nível 2: triplicar'; d = @(
+            'Em vez de carregar itens na mão, o &etransportador logístico&r leva de uma máquina para a outra.'
             ''
-            'O cloreto de hidrogênio sai do &einfusor químico&r com hidrogênio e cloro. O caminho do cloro (salmoura) está no JEI: aperte &eR&r no cloro.'
+            'Na aba de lados da máquina (ou com o configurador), escolha que lado recebe e que lado entrega.'
+            ''
+            'Objetivo: 16 transportadores logísticos.'
+        ); item = 'mekanism:basic_logistical_transporter'; q = 16 }
+        @{ t = 'Infusor químico'; depois = 'Pó sujo'; d = @(
+            'O &einfusor químico&r mistura dois gases em um terceiro. Com &bhidrogênio&r e &bcloro&r ele faz o &bcloreto de hidrogênio&r, que o próximo nível pede.'
+            ''
+            'Objetivo: fazer o infusor químico.'
+        ); item = 'mekanism:chemical_infuser' }
+        @{ t = 'Nível 3: quadruplicar'; depois = 'Infusor químico'; marco = $true; sub = '4 lingotes por minério'; d = @(
+            '{image:mekanism:textures/block/chemical_injection_chamber/front.png width:48 height:48 align:center}'
+            'A &ecâmara de injeção química&r usa &bcloreto de hidrogênio&r e faz &equatro fragmentos&r por minério. Os fragmentos seguem para a purificação e o resto da linha.'
+            ''
+            'O caminho do cloro (salmoura) está no JEI: aperte &eR&r no cloro.'
             ''
             'Objetivo: fazer a câmara de injeção química.'
         ); item = 'mekanism:chemical_injection_chamber' }
         @{ t = 'Fragmentos de ferro'; depois = 'Nível 3: quadruplicar'; d = @(
+            'Ponha minério de ferro na câmara de injeção e ligue o gás. Saem &efragmentos&r em vez de pedaços.'
+            ''
             'Objetivo: 16 fragmentos de ferro.'
         ); item = 'mekanism:shard_iron'; q = 16 }
         @{ t = 'Nível 4: quintuplicar'; depois = 'Fragmentos de ferro'; marco = $true; opcional = $true; sub = '5 lingotes por minério'; d = @(
             '{image:mekanism:textures/item/crystal_iron.png width:32 height:32 align:center}'
             'O último nível dissolve o minério em ácido: &ecâmara de dissolução química&r, &elavador químico&r e &ecristalizador químico&r. Cinco cristais por minério.'
             ''
-            'Precisa de &eácido sulfúrico&r e muita energia. É projeto de base grande: veja a cadeia no JEI.'
+            'Precisa de &bácido sulfúrico&r e muita &benergia&r. É projeto de base grande: veja a cadeia no JEI.'
             ''
             'Objetivo: fazer o cristalizador químico.'
         ); item = 'mekanism:chemical_crystallizer' }
         @{ t = 'Cristais de ferro'; depois = 'Nível 4: quintuplicar'; opcional = $true; d = @(
+            'Cada cristal vai à fornalha ou ao triturador e vira lingote. É o melhor rendimento do Mekanism.'
+            ''
             'Objetivo: 20 cristais de ferro.'
         ); item = 'mekanism:crystal_iron'; q = 20 }
-        @{ t = 'Linha automática'; depois = 'Nível 2: triplicar'; d = @(
-            'Em vez de carregar itens na mão, o &etransportador logístico&r leva de uma máquina para a outra.'
-            ''
-            'Na aba de lados da máquina (ou com o configurador), escolha que lado recebe e que lado entrega.'
-            ''
-            'Objetivo: 16 transportadores.'
-        ); item = 'mekanism:basic_logistical_transporter'; q = 16 }
         @{ t = 'Fábrica de enriquecimento'; depois = 'Linha automática'; opcional = $true; d = @(
             'O &einstalador de nível&r transforma a câmara em &efábrica&r: vários minérios ao mesmo tempo.'
+            ''
+            'Objetivo: fazer a fábrica de enriquecimento básica.'
         ); item = 'mekanism:basic_enriching_factory' }
-        @{ t = 'Leitor sísmico'; depois = 'Nível 1: dobrar'; opcional = $true; d = @(
-            'O &evibrador sísmico&r com o &eleitor sísmico&r mostra os minérios de baixo da terra, até o fundo. Bom para achar ferro e ósmio.'
-        ); item = 'mekanism:seismic_reader' }
     ) }
     @{ t = 'Mekanism 3: avançado'; g = 'Tecnologia'; icone = 'mekanism:digital_miner'; sub = 'Mineradora, teletransporte e armadura'; m = @(
-        @{ t = 'Circuito avançado'; marco = $true; d = @(
-            'Os circuitos sobem de nível: &eavançado&r, &eelite&r, &eultimate&r. Cada um usa uma liga melhor do infusor.'
+        @{ t = 'Circuito avançado'; marco = $true; sub = 'Comece por aqui'; d = @(
+            '{image:mekanism:textures/item/advanced_control_circuit.png width:32 height:32 align:center}'
+            'Os &ecircuitos de controle&r têm quatro níveis: básico, &eavançado&r, &eelite&r e &esupremo&r. Cada um pede uma liga melhor e abre máquinas mais fortes.'
+            ''
+            'O avançado é o primeiro deste capítulo.'
+            ''
+            'Objetivo: 2 circuitos avançados.'
         ); item = 'mekanism:advanced_control_circuit'; q = 2 }
         @{ t = 'Liga reforçada'; depois = 'Circuito avançado'; d = @(
-            'Liga infundida com &ediamante&r no infusor vira &eliga reforçada&r.'
+            'No infusor metalúrgico, a &eliga infundida&r com &ediamante&r no espaço de material vira &eliga reforçada&r.'
+            ''
+            'Objetivo: 4 ligas reforçadas.'
         ); item = 'mekanism:alloy_reinforced'; q = 4 }
         @{ t = 'Mineradora digital'; depois = 'Liga reforçada'; marco = $true; sub = 'Minera sozinha'; d = @(
-            'A &emineradora digital&r tira só os blocos que você filtrar (ex.: todos os minérios) em uma área grande.'
-            'Gasta muita energia. Ponha um baú atrás dela.'
+            'A &emineradora digital&r quebra sozinha uma área grande. Você escolhe o que ela pega com filtros, por exemplo só minérios.'
+            ''
+            'Gasta muita &benergia&r. Ponha um baú atrás dela para receber os itens.'
+            ''
+            'Objetivo: fazer a mineradora digital.'
         ); item = 'mekanism:digital_miner' }
-        @{ t = 'Desintegrador atômico'; depois = 'Circuito avançado'; d = @(
-            'O &edesintegrador atômico&r é picareta, pá, machado e espada em um, carregado com energia.'
-        ); item = 'mekanism:atomic_disassembler' }
-        @{ t = 'Jetpack de hidrogênio'; depois = 'Circuito avançado'; d = @(
-            'O &ejetpack&r do Mekanism voa com &ehidrogênio&r. Encha no separador eletrolítico.'
-        ); item = 'mekanism:jetpack' }
-        @{ t = 'Teletransporte'; depois = 'Liga reforçada'; marco = $true; d = @(
-            'O &eteletransportador&r leva você entre bases. Monte a moldura (veja no JEI) e dê a mesma frequência aos dois.'
-            'O &eteletransportador portátil&r vai no bolso.'
+        @{ t = 'Classificador logístico'; depois = 'Mineradora digital'; d = @(
+            'O &eclassificador logístico&r tira de um baú só os itens que você filtrar e coloca nos transportadores.'
+            ''
+            'Ele fecha a automação da mineradora: tudo cai no baú e só o que você quer segue adiante.'
+            ''
+            'Objetivo: fazer um classificador logístico.'
+        ); item = 'mekanism:logistical_sorter' }
+        @{ t = 'Teletransporte'; depois = 'Liga reforçada'; marco = $true; sub = 'Entre bases'; d = @(
+            'O &eteletransportador&r leva você de uma base para outra. Monte a moldura de blocos (aperte &eR&r no item) e dê a mesma &efrequência&r aos dois lados.'
+            ''
+            'Objetivo: fazer o teletransportador.'
         ); item = 'mekanism:teleporter' }
-        @{ t = 'Armazenamento QIO'; depois = 'Liga reforçada'; d = @(
-            'O &eQIO&r guarda itens em discos e mostra tudo em um painel, até de longe.'
+        @{ t = 'Teletransportador portátil'; depois = 'Teletransporte'; d = @(
+            'O &eteletransportador portátil&r cabe no bolso e leva você para um teletransportador da mesma frequência.'
+            ''
+            'Objetivo: fazer o teletransportador portátil.'
+        ); item = 'mekanism:portable_teleporter' }
+        @{ t = 'Armazenamento QIO'; depois = 'Liga reforçada'; marco = $true; sub = 'Armazém gigante'; d = @(
+            '{image:mekanism:textures/block/qio_drive_array/front.png width:48 height:48 align:center}'
+            'O &eQIO&r guarda itens em discos e mostra tudo em um painel, até de longe. Tudo começa pela &ematriz de discos&r.'
+            ''
+            'Objetivo: fazer a matriz de discos QIO.'
         ); item = 'mekanism:qio_drive_array' }
-        @{ t = 'Liga atômica'; depois = 'Liga reforçada'; d = @(
-            'Liga reforçada com &eobsidiana refinada&r vira &eliga atômica&r, para as coisas mais fortes.'
+        @{ t = 'Painel QIO'; depois = 'Armazenamento QIO'; d = @(
+            'O &epainel QIO&r mostra tudo que está nos discos, como um baú gigante com busca. Dê a ele a mesma frequência da matriz.'
+            ''
+            'Objetivo: fazer o painel QIO.'
+        ); item = 'mekanism:qio_dashboard' }
+        @{ t = 'Circuito de elite'; depois = 'Liga reforçada'; d = @(
+            'O &ecircuito de elite&r usa a liga reforçada e entra nas máquinas de nível mais alto.'
+            ''
+            'Objetivo: 2 circuitos de elite.'
+        ); item = 'mekanism:elite_control_circuit'; q = 2 }
+        @{ t = 'Liga atômica'; depois = 'Circuito de elite'; d = @(
+            'No infusor metalúrgico, a liga reforçada com &eobsidiana refinada&r vira &eliga atômica&r, para as coisas mais fortes.'
+            ''
+            'Objetivo: 4 ligas atômicas.'
         ); item = 'mekanism:alloy_atomic'; q = 4 }
-        @{ t = 'MekaSuit'; depois = 'Liga atômica'; marco = $true; opcional = $true; sub = 'O fim do Mekanism'; d = @(
-            'A &eMekaSuit&r é a armadura mais forte do Mekanism, com módulos (voar, visão noturna, mais vida).'
-            'Feita no &eformulário&r com muita energia. Projeto para o fim do jogo.'
+        @{ t = 'Circuito supremo'; depois = 'Liga atômica'; d = @(
+            'O &ecircuito supremo&r é o último nível e usa a liga atômica.'
+            ''
+            'Objetivo: 2 circuitos supremos.'
+        ); item = 'mekanism:ultimate_control_circuit'; q = 2 }
+        @{ t = 'MekaSuit'; depois = 'Circuito supremo'; marco = $true; opcional = $true; sub = 'O fim do Mekanism'; d = @(
+            '{image:mekanism:textures/item/mekasuit_helmet.png width:32 height:32 align:center}'
+            'A &eMekaSuit&r é a armadura mais forte do Mekanism, com módulos como voar e visão noturna. Gasta muita &benergia&r.'
+            ''
+            'É projeto para o fim do jogo. Aperte &eR&r no capacete para ver o que ele pede.'
+            ''
+            'Objetivo: fazer o capacete da MekaSuit.'
         ); item = 'mekanism:mekasuit_helmet' }
+        @{ t = 'Desintegrador atômico'; depois = 'Circuito avançado'; d = @(
+            'O &edesintegrador atômico&r é picareta, pá, machado e espada em uma ferramenta só, movida a &benergia&r. Carregue no cubo de energia.'
+            ''
+            'Objetivo: fazer o desintegrador atômico.'
+        ); item = 'mekanism:atomic_disassembler' }
+        @{ t = 'Jetpack de hidrogênio'; depois = 'Desintegrador atômico'; d = @(
+            'O &ejetpack&r voa com &bhidrogênio&r. Encha perto do separador eletrolítico e segure &eEspaço&r no ar para subir.'
+            ''
+            'Objetivo: fazer o jetpack.'
+        ); item = 'mekanism:jetpack' }
+        @{ t = 'Botas de corrida'; depois = 'Jetpack de hidrogênio'; opcional = $true; d = @(
+            'As &ebotas de corrida&r (Free Runners) diminuem o dano de queda. Usam &benergia&r da própria bota.'
+            ''
+            'Objetivo: fazer as botas de corrida.'
+        ); item = 'mekanism:free_runners' }
+        @{ t = 'Matriz de indução'; depois = 'Circuito avançado'; marco = $true; sub = 'Bateria gigante'; d = @(
+            'A &ematriz de indução&r é uma bateria enorme feita de blocos: carcaça, células e provedores. Guarda muita &benergia&r para a base inteira.'
+            ''
+            'Monte com o JEI aberto: aperte &eR&r na carcaça.'
+            ''
+            'Objetivo: fazer a carcaça da matriz de indução.'
+        ); item = 'mekanism:induction_casing' }
+        @{ t = 'Célula de indução'; depois = 'Matriz de indução'; d = @(
+            'A &ecélula de indução&r guarda a &benergia&r. Quanto mais células, mais a matriz guarda.'
+            ''
+            'Objetivo: fazer a célula de indução básica.'
+        ); item = 'mekanism:basic_induction_cell' }
+        @{ t = 'Provedor de indução'; depois = 'Célula de indução'; d = @(
+            'O &eprovedor de indução&r controla quanta &benergia&r sai da matriz por segundo. Quanto mais provedores, mais rápido ela entrega.'
+            ''
+            'Objetivo: fazer o provedor de indução básico.'
+        ); item = 'mekanism:basic_induction_provider' }
     ) }
-    @{ t = 'Mekanism 4: geradores'; g = 'Tecnologia'; icone = 'mekanismgenerators:wind_generator'; sub = 'Energia do calor à fusão'; m = @(
-        @{ t = 'Gerador de calor'; marco = $true; sub = 'Comece por aqui'; d = @(
-            'O &egerador de calor&r queima carvão ou madeira e também esquenta com &elava&r encostada nele.'
-            'É a primeira energia do Mekanism. Ligue com o cabo universal.'
+    @{ t = 'Mekanism 4: geradores'; g = 'Tecnologia'; icone = 'mekanismgenerators:wind_generator'; sub = 'Energia do calor à turbina'; m = @(
+        @{ t = 'Geradores do Mekanism'; marco = $true; sub = 'Comece por aqui'; mod = 'mekanism'; d = @(
+            'O &eMekanism Generators&r traz geradores de &benergia&r para as máquinas do Mekanism. Cada um serve para um momento do jogo: do carvão no começo até a turbina e os reatores no fim.'
+            ''
+            'Neste capítulo você vê os geradores e a turbina. Os reatores têm capítulo próprio, o &aMekanism 5: reatores&r.'
+            ''
+            'Quando terminar de ler, clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Gerador de calor'; depois = 'Geradores do Mekanism'; sub = 'Primeira energia'; d = @(
+            'O &egerador de calor&r queima combustível sólido, como carvão, e também funciona com &elava&r. É a primeira fonte de &benergia&r do Mekanism.'
+            ''
+            'Ligue com um cabo universal na máquina.'
+            ''
+            'Objetivo: fazer o gerador de calor.'
         ); item = 'mekanismgenerators:heat_generator' }
         @{ t = 'Gerador solar'; depois = 'Gerador de calor'; d = @(
-            'O &egerador solar&r faz energia de dia, sem gastar nada. Precisa de céu aberto.'
+            'O &egerador solar&r faz &benergia&r de dia, sem gastar nada. Precisa de céu aberto em cima.'
+            ''
+            'Objetivo: fazer o gerador solar.'
         ); item = 'mekanismgenerators:solar_generator' }
+        @{ t = 'Solar avançado'; depois = 'Gerador solar'; opcional = $true; d = @(
+            'O &egerador solar avançado&r ocupa mais espaço e faz bem mais &benergia&r.'
+            ''
+            'Objetivo: fazer o gerador solar avançado.'
+        ); item = 'mekanismgenerators:advanced_solar_generator' }
         @{ t = 'Gerador eólico'; depois = 'Gerador de calor'; d = @(
-            'O &egerador eólico&r gira com o vento. Quanto mais alto, mais energia.'
+            'O &egerador eólico&r gira com o vento: quanto mais alto, mais &benergia&r. Precisa de espaço livre em volta.'
+            ''
+            'Objetivo: fazer o gerador eólico.'
         ); item = 'mekanismgenerators:wind_generator' }
         @{ t = 'Gerador a biocombustível'; depois = 'Gerador de calor'; opcional = $true; d = @(
-            'O &egerador a biocombustível&r queima &ebioetanol&r, feito de plantas no triturador e no infusor.'
+            'O &egerador a biocombustível&r queima &ebiocombustível&r, que sai de plantas.'
+            ''
+            'Objetivo: fazer o gerador a biocombustível.'
         ); item = 'mekanismgenerators:bio_generator' }
-        @{ t = 'Solar avançado'; depois = 'Gerador solar'; opcional = $true; d = @(
-            'O &egerador solar avançado&r ocupa mais espaço e faz bem mais energia.'
-        ); item = 'mekanismgenerators:advanced_solar_generator' }
         @{ t = 'Gerador a gás'; depois = 'Gerador de calor'; marco = $true; sub = 'Hidrogênio ou etileno'; d = @(
-            'O &egerador a gás&r queima &ehidrogênio&r (do separador eletrolítico) ou &eetileno&r, que rende muito mais.'
-            'Cuidado: o separador gasta mais energia do que o hidrogênio devolve. Use etileno para lucrar.'
+            'O &egerador a gás&r queima &bhidrogênio&r (do separador eletrolítico) ou &betileno&r, que rende muito mais.'
+            ''
+            'Cuidado: separar a água gasta mais &benergia&r do que o hidrogênio devolve. O etileno vale a pena.'
+            ''
+            'Objetivo: fazer o gerador a gás.'
         ); item = 'mekanismgenerators:gas_burning_generator' }
-        @{ t = 'Turbina industrial'; depois = 'Gerador a gás'; marco = $true; sub = 'Vapor vira energia'; d = @(
-            'A &eturbina industrial&r é uma estrutura grande: carcaça, rotor, pás, bobinas e condensador.'
-            'Recebe &evapor&r (de uma caldeira ou do reator) e faz muita energia. Monte com o JEI aberto.'
-        ); item = 'mekanismgenerators:turbine_casing'; p = 'mekanismgenerators:turbine_blade'; n = 4 }
-        @{ t = 'Reator de fissão'; depois = 'Turbina industrial'; marco = $true; sub = 'Muito cuidado'; d = @(
-            'O &ereator de fissão&r queima combustível nuclear e esquenta água em vapor para a turbina.'
-            'Se esquentar demais, &cexplode e deixa radiação&r. Use o adaptador lógico para desligar sozinho.'
-        ); item = 'mekanismgenerators:fission_reactor_casing'; p = 'mekanismgenerators:fission_fuel_assembly'; n = 1 }
-        @{ t = 'Reator de fusão'; depois = 'Reator de fissão'; marco = $true; opcional = $true; sub = 'O fim da energia'; d = @(
-            'O &ereator de fusão&r usa &edeutério&r e &etrítio&r e é a maior fonte de energia do Mekanism.'
-            'Liga com um laser forte no &ehohlraum&r. Projeto para o fim do jogo.'
+        @{ t = 'Caldeira'; depois = 'Gerador a gás'; d = @(
+            'A &ecaldeira&r esquenta &bágua&r e faz &bvapor&r, que gira a turbina. Ela é feita de blocos: carcaça, válvula e elementos de superaquecimento.'
+            ''
+            'Objetivo: fazer a carcaça da caldeira.'
+        ); item = 'mekanism:boiler_casing' }
+        @{ t = 'Turbina industrial'; depois = 'Caldeira'; marco = $true; sub = 'Vapor vira energia'; d = @(
+            '{image:mekanismgenerators:textures/block/turbine_casing.png width:32 height:32 align:center}'
+            'A &eturbina industrial&r é uma estrutura grande de blocos que gira com &bvapor&r e faz muita &benergia&r.'
+            ''
+            'Ela se monta peça por peça: as próximas missões mostram cada uma. Aperte &eR&r no bloco para abrir a receita.'
+            ''
+            'Objetivo: fazer a carcaça da turbina.'
+        ); item = 'mekanismgenerators:turbine_casing' }
+        @{ t = 'Pás da turbina'; depois = 'Turbina industrial'; d = @(
+            'As &epás&r ficam penduradas no rotor e é nelas que o vapor empurra. Mais pás, mais &benergia&r.'
+            ''
+            'Objetivo: 4 pás da turbina.'
+        ); item = 'mekanismgenerators:turbine_blade'; q = 4 }
+        @{ t = 'Rotor da turbina'; depois = 'Pás da turbina'; d = @(
+            'O &erotor&r é o eixo que sobe no meio da turbina e segura as pás.'
+            ''
+            'Objetivo: 2 rotores da turbina.'
+        ); item = 'mekanismgenerators:turbine_rotor'; q = 2 }
+        @{ t = 'Complexo rotacional'; depois = 'Rotor da turbina'; d = @(
+            'O &ecomplexo rotacional&r prende as pás no rotor, no meio da turbina.'
+            ''
+            'Objetivo: fazer o complexo rotacional.'
+        ); item = 'mekanismgenerators:rotational_complex' }
+        @{ t = 'Bobina eletromagnética'; depois = 'Complexo rotacional'; d = @(
+            'A &ebobina eletromagnética&r transforma o giro em &benergia&r. Fica ao redor do rotor.'
+            ''
+            'Objetivo: 4 bobinas eletromagnéticas.'
+        ); item = 'mekanismgenerators:electromagnetic_coil'; q = 4 }
+        @{ t = 'Válvula da turbina'; depois = 'Bobina eletromagnética'; d = @(
+            'A &eválvula&r deixa o &bvapor&r entrar na turbina e a &benergia&r sair para o cabo.'
+            ''
+            'Objetivo: fazer a válvula da turbina.'
+        ); item = 'mekanismgenerators:turbine_valve' }
+        @{ t = 'Respiro da turbina'; depois = 'Válvula da turbina'; d = @(
+            'O &erespiro&r solta o vapor que já foi usado. Sem ele a turbina não esvazia.'
+            ''
+            'Objetivo: fazer o respiro da turbina.'
+        ); item = 'mekanismgenerators:turbine_vent' }
+        @{ t = 'Condensador saturante'; depois = 'Respiro da turbina'; d = @(
+            'O &econdensador saturante&r vira o vapor usado de novo em &bágua&r, para voltar à caldeira.'
+            ''
+            'Objetivo: fazer o condensador saturante.'
+        ); item = 'mekanismgenerators:saturating_condenser' }
+        @{ t = '> Reatores'; link = 'Mekanism 5: reatores > Energia nuclear'; depois = 'Condensador saturante' }
+    ) }
+    @{ t = 'Mekanism 5: reatores'; g = 'Tecnologia'; icone = 'mekanismgenerators:fission_reactor_casing'; sub = 'Energia nuclear, com muito cuidado'; m = @(
+        @{ t = 'Energia nuclear'; marco = $true; sub = 'Leia antes'; mod = 'mekanism'; d = @(
+            'Os reatores fazem muito mais &benergia&r que qualquer outro gerador, mas são perigosos. Um reator de fissão que esquenta demais &cexplode e deixa radiação&r.'
+            ''
+            'Monte sempre com o JEI aberto, ligue o &eadaptador lógico&r e só então ponha combustível.'
+            ''
+            'Quando terminar de ler, clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Reator de fissão'; depois = 'Energia nuclear'; marco = $true; sub = 'Esquenta água em vapor'; d = @(
+            '{image:mekanismgenerators:textures/block/fission_reactor_casing.png width:32 height:32 align:center}'
+            'O &ereator de fissão&r queima combustível nuclear e esquenta &bágua&r até virar &bvapor&r para a turbina.'
+            ''
+            'A estrutura começa pela &ecarcaça&r. Aperte &eR&r no bloco para ver o formato.'
+            ''
+            'Objetivo: fazer a carcaça do reator de fissão.'
+        ); item = 'mekanismgenerators:fission_reactor_casing' }
+        @{ t = 'Porta do reator'; depois = 'Reator de fissão'; d = @(
+            'A &eporta&r deixa entrar combustível e água e sair vapor e resíduo. Use o configurador para escolher o modo de cada porta.'
+            ''
+            'Objetivo: fazer a porta do reator de fissão.'
+        ); item = 'mekanismgenerators:fission_reactor_port' }
+        @{ t = 'Vidro do reator'; depois = 'Porta do reator'; d = @(
+            'O &evidro do reator&r deixa você ver por dentro e vale como parede da estrutura.'
+            ''
+            'Objetivo: fazer o vidro do reator.'
+        ); item = 'mekanismgenerators:reactor_glass' }
+        @{ t = 'Adaptador lógico'; depois = 'Vidro do reator'; d = @(
+            'O &eadaptador lógico&r liga o reator à redstone. Com ele, o reator desliga sozinho quando esquentar demais.'
+            ''
+            'Segurança primeiro: faça antes do combustível.'
+            ''
+            'Objetivo: fazer o adaptador lógico do reator de fissão.'
+        ); item = 'mekanismgenerators:fission_reactor_logic_adapter' }
+        @{ t = 'Barras de controle'; depois = 'Adaptador lógico'; d = @(
+            'As &ebarras de controle&r descem entre o combustível e deixam o reator mais frio.'
+            ''
+            'Objetivo: fazer o conjunto de barras de controle.'
+        ); item = 'mekanismgenerators:control_rod_assembly' }
+        @{ t = 'Combustível nuclear'; depois = 'Barras de controle'; d = @(
+            'O &econjunto de combustível&r vai no centro do reator e leva o combustível. Só coloque depois de conferir tudo.'
+            ''
+            'Objetivo: fazer o conjunto de combustível de fissão.'
+        ); item = 'mekanismgenerators:fission_fuel_assembly' }
+        @{ t = 'Reator de fusão'; depois = 'Combustível nuclear'; marco = $true; opcional = $true; sub = 'O fim da energia'; d = @(
+            '{image:mekanismgenerators:textures/block/reactor_controller.png width:32 height:32 align:center}'
+            'O &ereator de fusão&r usa &bdeutério&r e &btrítio&r e é a maior fonte de &benergia&r do Mekanism. Projeto para o fim do jogo.'
+            ''
+            'Ele precisa de uma moldura, de uma matriz de foco para o laser e de um laser forte.'
+            ''
+            'Objetivo: fazer o controlador do reator de fusão.'
         ); item = 'mekanismgenerators:fusion_reactor_controller' }
+        @{ t = 'Laser'; depois = 'Reator de fusão'; opcional = $true; d = @(
+            'O &elaser&r aquece o combustível da fusão até começar a reação. Gasta muita &benergia&r de uma vez.'
+            ''
+            'Objetivo: fazer um laser.'
+        ); item = 'mekanism:laser' }
+        @{ t = 'Hohlraum'; depois = 'Laser'; opcional = $true; d = @(
+            'O &ehohlraum&r é a cápsula que o laser acende para dar a partida no reator de fusão.'
+            ''
+            'Objetivo: fazer o hohlraum.'
+        ); item = 'mekanismgenerators:hohlraum' }
     ) }
     @{ t = 'Fornalhas'; g = 'Tecnologia'; icone = 'ironfurnaces:iron_furnace'; sub = 'Iron Furnaces: cozinhar mais rápido'; m = @(
-        @{ t = 'Fornalha de ferro'; marco = $true; d = @(
-            'A &efornalha de ferro&r cozinha mais rápido que a comum. As de ouro, diamante e acima são ainda mais rápidas.'
+        @{ t = 'Fornalha de ferro'; marco = $true; sub = 'Iron Furnaces'; d = @(
+            'As fornalhas do &eIron Furnaces&r cozinham e derretem mais rápido que a comum e sobem de nível: ferro, ouro, diamante e mais.'
+            ''
+            'A primeira usa uma melhoria de ferro em uma fornalha de pedra. Aperte &eR&r no item para ver como.'
+            ''
+            'Objetivo: fazer a fornalha de ferro.'
         ); item = 'ironfurnaces:iron_furnace' }
         @{ t = 'Melhorar sem quebrar'; depois = 'Fornalha de ferro'; d = @(
-            'Clique com a &emelhoria&r na fornalha já colocada: ela sobe de nível sem perder o que está dentro.'
+            'Clique com a &emelhoria&r direto na fornalha já colocada: ela sobe de nível sem perder o que está dentro.'
+            ''
+            'Objetivo: fazer a melhoria de ferro para ouro.'
         ); item = 'ironfurnaces:upgrade_gold' }
-        @{ t = 'Fornalha de diamante'; depois = 'Melhorar sem quebrar'; d = @(
-            'Mais rápida ainda. Vale para quem cozinha muito.'
+        @{ t = 'Fornalha de ouro'; depois = 'Melhorar sem quebrar'; d = @(
+            'A &efornalha dourada&r é mais rápida que a de ferro e cozinha mais com o mesmo combustível.'
+            ''
+            'Objetivo: fazer a fornalha dourada.'
+        ); item = 'ironfurnaces:gold_furnace' }
+        @{ t = 'Fornalha de diamante'; depois = 'Fornalha de ouro'; marco = $true; sub = 'Alta velocidade'; d = @(
+            'A &efornalha de diamante&r é mais rápida ainda. Vale para quem cozinha muito.'
+            ''
+            'Objetivo: fazer a fornalha de diamante.'
         ); item = 'ironfurnaces:diamond_furnace' }
-        @{ t = 'Aumentos'; depois = 'Fornalha de ferro'; d = @(
-            'Os &eaumentos&r dão poderes à fornalha: &evelocidade&r, &eeconomia de combustível&r, &ealto-forno&r ou &edefumador&r.'
-        ); item = 'ironfurnaces:augment_speed' }
-        @{ t = 'Fornalha geradora'; depois = 'Aumentos'; opcional = $true; d = @(
-            'O &eaumento gerador&r faz a fornalha queimar combustível para gerar energia. Veja no JEI.'
-        ); item = 'ironfurnaces:augment_generator' }
-        @{ t = 'Fornalha de netherita'; depois = 'Fornalha de diamante'; opcional = $true; d = @(
-            'A mais rápida de todas. Projeto para quem já tem netherita sobrando.'
+        @{ t = 'Fornalha de esmeralda'; depois = 'Fornalha de diamante'; d = @(
+            'A &efornalha de esmeralda&r é o próximo degrau depois do diamante.'
+            ''
+            'Objetivo: fazer a fornalha de esmeralda.'
+        ); item = 'ironfurnaces:emerald_furnace' }
+        @{ t = 'Fornalha de obsidiana'; depois = 'Fornalha de esmeralda'; opcional = $true; d = @(
+            'A &efornalha de obsidiana&r é muito resistente e rápida.'
+            ''
+            'Objetivo: fazer a fornalha de obsidiana.'
+        ); item = 'ironfurnaces:obsidian_furnace' }
+        @{ t = 'Fornalha de netherita'; depois = 'Fornalha de obsidiana'; marco = $true; opcional = $true; sub = 'A mais rápida'; d = @(
+            'A &efornalha de netherita&r é a mais rápida de todas. Projeto para quem já tem netherita sobrando.'
+            ''
+            'Objetivo: fazer a fornalha de netherita.'
         ); item = 'ironfurnaces:netherite_furnace' }
+        @{ t = 'Aumentos'; depois = 'Fornalha de ferro'; marco = $true; sub = 'Poderes extras'; d = @(
+            'Os &eaumentos&r dão poderes à fornalha: velocidade, economia de combustível, alto-forno, defumador e mais.'
+            ''
+            'Coloque o aumento no espaço dele na tela da fornalha. Comece pelo de velocidade.'
+            ''
+            'Objetivo: fazer o aumento de velocidade.'
+        ); item = 'ironfurnaces:augment_speed' }
+        @{ t = 'Economia de combustível'; depois = 'Aumentos'; d = @(
+            'O aumento de &eeconomia&r faz a fornalha gastar menos combustível para cozinhar a mesma coisa.'
+            ''
+            'Objetivo: fazer o aumento de economia de combustível.'
+        ); item = 'ironfurnaces:augment_fuel' }
+        @{ t = 'Alto-forno'; depois = 'Economia de combustível'; d = @(
+            'O aumento de &ealto-forno&r derrete minérios mais rápido, como o alto-forno do jogo.'
+            ''
+            'Objetivo: fazer o aumento de alto-forno.'
+        ); item = 'ironfurnaces:augment_blasting' }
+        @{ t = 'Defumador'; depois = 'Alto-forno'; d = @(
+            'O aumento de &edefumador&r cozinha comida mais rápido, como o defumador do jogo.'
+            ''
+            'Objetivo: fazer o aumento de defumador.'
+        ); item = 'ironfurnaces:augment_smoking' }
+        @{ t = 'Fábrica de fornalha'; depois = 'Defumador'; d = @(
+            'O aumento de &efábrica&r deixa a fornalha trabalhar com vários itens de uma vez. Veja os detalhes no JEI.'
+            ''
+            'Objetivo: fazer o aumento de fábrica.'
+        ); item = 'ironfurnaces:augment_factory' }
+        @{ t = 'Fornalha geradora'; depois = 'Fábrica de fornalha'; opcional = $true; d = @(
+            'O &eaumento gerador&r faz a fornalha queimar combustível para gerar &benergia&r. Veja no JEI.'
+            ''
+            'Objetivo: fazer o aumento gerador.'
+        ); item = 'ironfurnaces:augment_generator' }
+        @{ t = 'Copiador de ajustes'; depois = 'Aumentos'; opcional = $true; d = @(
+            'O &ecopiador de ajustes&r copia os lados e os ajustes de uma fornalha para outra, sem refazer tudo.'
+            ''
+            'Objetivo: fazer o copiador de ajustes.'
+        ); item = 'ironfurnaces:item_copy' }
     ) }
     @{ t = 'Dimensões'; g = 'Dimensões'; icone = 'minecraft:ender_eye'; sub = 'Outros mundos para visitar'; m = @(
         @{ t = 'Além do mundo normal'; marco = $true; sub = 'Comece por aqui'; d = @(
@@ -3525,156 +4126,412 @@ $capitulos = @(
         ) }
     ) }
     @{ t = 'Create: energia'; g = 'Tecnologia'; icone = 'createaddition:electric_motor'; sub = 'Create Crafts and Additions: eletricidade'; m = @(
-        @{ t = 'Giro vira energia'; marco = $true; sub = 'Alternador'; d = @(
-            'O &ealternador&r recebe giro do Create e faz &eenergia elétrica&r (FE).'
-            'É a energia que as máquinas do Mekanism e de outros mods usam.'
-        ); item = 'createaddition:alternator' }
+        @{ t = 'Giro vira energia'; marco = $true; mod = @('createaddition'); sub = 'Comece por aqui'; d = @(
+            'O &eCreate Crafts and Additions&r liga o Create à &eenergia elétrica&r (FE), a mesma que as máquinas de outros mods usam.'
+            ''
+            'O giro vira energia no &ealternador&r. A energia anda por &efio&r e vira giro de novo no &emotor elétrico&r. Assim uma fábrica longe recebe força sem eixos.'
+            ''
+            'Quando terminar de ler, clique em &aConcluir&r.'
+        ) }
+        @{ t = '> Create 1'; link = 'Create 1: o básico > O que é o Create'; depois = 'Giro vira energia' }
         @{ t = 'Laminador'; depois = 'Giro vira energia'; d = @(
-            'O &elaminador&r gira e transforma lingotes em &ehastes&r e chapas em &efios&r.'
+            'O &elaminador&r é uma máquina do Create que gira e achata lingotes em chapas ou estica em &efios&r. Ele precisa de força de giro.'
+            ''
+            'Veja no Ponder (&eW&r no item) como encaixar o laminador.'
+            ''
+            'Objetivo: fazer o laminador.'
         ); item = 'createaddition:rolling_mill' }
         @{ t = 'Fio de cobre'; depois = 'Laminador'; d = @(
-            'O &efio de cobre&r enrolado no &ecarretel&r liga os conectores e leva energia.'
+            'Com o laminador girando, jogue um &elingote de cobre&r nele: sai &efio de cobre&r.'
+            ''
+            'Objetivo: 8 fios de cobre.'
+        ); item = 'createaddition:copper_wire'; q = 8 }
+        @{ t = 'Carretel'; depois = 'Fio de cobre'; d = @(
+            'O &ecarretel&r guarda o fio. Sem ele você não consegue ligar um conector ao outro.'
+            ''
+            'Não sabe a receita? Aperte &eR&r no item, no JEI.'
+            ''
+            'Objetivo: 2 carretéis de cobre.'
         ); item = 'createaddition:copper_spool'; q = 2 }
-        @{ t = 'Conectores'; depois = 'Fio de cobre'; d = @(
-            'Ponha um &econector&r em cada máquina. Clique com o carretel em um e depois no outro: o fio liga os dois.'
-            'O &econector grande&r leva mais energia e mais longe.'
-        ); item = 'createaddition:connector'; q = 4 }
-        @{ t = 'Acumulador'; depois = 'Conectores'; d = @(
-            'O &eacumulador&r é uma bateria grande. Guarda energia para a noite e para quando o giro para.'
-        ); item = 'createaddition:modular_accumulator' }
-        @{ t = 'Motor elétrico'; depois = 'Conectores'; marco = $true; d = @(
-            'O &emotor elétrico&r faz o contrário: energia vira giro. Dá para escolher a velocidade.'
-            'Assim uma fábrica longe recebe força só por fio.'
+        @{ t = 'Alternador'; depois = 'Carretel'; marco = $true; sub = 'Gerar energia'; d = @(
+            'O &ealternador&r recebe giro e faz &benergia elétrica&r. Quanto mais forte o giro, mais energia.'
+            ''
+            'Ligue o alternador em uma roda d''água, em um moinho de vento ou em outra fonte de força do Create.'
+            ''
+            'Objetivo: fazer o alternador.'
+        ); item = 'createaddition:alternator' }
+        @{ t = 'Conectores'; depois = 'Alternador'; d = @(
+            'Cada máquina precisa de um &econector&r. O conector é a tomada: a energia entra e sai por ele.'
+            ''
+            'Objetivo: 2 conectores.'
+        ); item = 'createaddition:connector'; q = 2 }
+        @{ t = 'Ligar o fio'; depois = 'Conectores'; mod = @('createaddition'); d = @(
+            'Ponha um conector junto do alternador e outro junto da máquina que vai usar a energia.'
+            ''
+            'Clique com o &ecarretel&r em um conector e depois no outro: o fio liga os dois.'
+            ''
+            'Objetivo: ligar dois conectores e clicar em &aConcluir&r.'
+        ) }
+        @{ t = 'Motor elétrico'; depois = 'Ligar o fio'; marco = $true; sub = 'Energia vira giro'; d = @(
+            'O &emotor elétrico&r faz o contrário do alternador: &benergia&r vira giro. Dá para escolher a velocidade.'
+            ''
+            'Com ele, uma máquina do Create funciona longe da fonte, só com um fio.'
+            ''
+            'Objetivo: fazer o motor elétrico.'
         ); item = 'createaddition:electric_motor' }
-        @{ t = 'Bobina de Tesla'; depois = 'Acumulador'; opcional = $true; d = @(
-            'A &ebobina de Tesla&r carrega itens com energia que passam embaixo dela.'
-        ); item = 'createaddition:tesla_coil' }
-        @{ t = 'Biocombustível'; depois = 'Giro vira energia'; opcional = $true; d = @(
-            'Sementes na prensa dão &eóleo de sementes&r; misturado vira &ebiocombustível&r.'
-            'Com o &equeimador com canudo&r, o queimador de blaze é alimentado por líquido. Veja tudo no JEI.'
-        ); item = 'createaddition:straw' }
-        @{ t = 'Electrum'; depois = 'Laminador'; opcional = $true; d = @(
-            'Ouro e prata no misturador viram &eelectrum&r, um fio melhor para levar energia.'
+        @{ t = 'Acumulador'; depois = 'Ligar o fio'; marco = $true; sub = 'Guardar energia'; d = @(
+            'O &eacumulador&r é uma bateria grande. Guarda energia para a noite e para quando o giro para.'
+            ''
+            'Objetivo: fazer o acumulador.'
+        ); item = 'createaddition:modular_accumulator' }
+        @{ t = 'Energia portátil'; depois = 'Acumulador'; opcional = $true; d = @(
+            'A &einterface de energia portátil&r passa energia entre uma construção que se move (trem, veículo) e a sua base.'
+            ''
+            'Veja no Ponder (&eW&r no item) como ligar.'
+            ''
+            'Objetivo: fazer a interface de energia portátil.'
+        ); item = 'createaddition:portable_energy_interface' }
+        @{ t = 'Electrum'; depois = 'Motor elétrico'; marco = $true; sub = 'Fio melhor'; d = @(
+            'O &eelectrum&r é uma liga que leva energia melhor que o cobre. Misture os metais no misturador do Create.'
+            ''
+            'Aperte &eR&r no lingote, no JEI, para ver a mistura.'
+            ''
+            'Objetivo: 4 lingotes de electrum.'
         ); item = 'createaddition:electrum_ingot'; q = 4 }
+        @{ t = 'Conector grande'; depois = 'Electrum'; d = @(
+            'O &econector grande&r leva mais energia e mais longe. Use-o nos fios principais da base.'
+            ''
+            'Objetivo: 2 conectores grandes.'
+        ); item = 'createaddition:large_connector'; q = 2 }
+        @{ t = 'Bobina de Tesla'; depois = 'Conector grande'; opcional = $true; d = @(
+            'A &ebobina de Tesla&r carrega com energia os itens que passam embaixo dela e dá choque nos bichos.'
+            ''
+            'Objetivo: fazer a bobina de Tesla.'
+        ); item = 'createaddition:tesla_coil' }
+        @{ t = 'Combustível líquido'; depois = 'Ligar o fio'; marco = $true; mod = @('createaddition'); sub = 'Biocombustível'; d = @(
+            'Sementes na prensa dão &eóleo de sementes&r. Misturado, o óleo vira &ebiocombustível&r, um líquido que queima.'
+            ''
+            'Líquidos andam por canos: veja o capítulo de fluidos.'
+            ''
+            'Quando terminar de ler, clique em &aConcluir&r.'
+        ) }
+        @{ t = '> Create 4'; link = 'Create 4: fluidos e vapor > Canos'; depois = 'Combustível líquido' }
+        @{ t = 'Canudo'; depois = 'Combustível líquido'; opcional = $true; d = @(
+            'O &ecanudo&r deixa o queimador de blaze usar combustível líquido em vez de itens.'
+            ''
+            'Objetivo: fazer um canudo.'
+        ); item = 'createaddition:straw' }
     ) }
-    @{ t = 'Create: addons'; g = 'Tecnologia'; icone = 'create_jetpack:jetpack'; sub = 'Mais máquinas, encantos e equipamentos'; m = @(
-        @{ t = 'Jetpack'; marco = $true; sub = 'Create Jetpack'; d = @(
-            'O &ejetpack&r usa o ar do tanque de ar para &avoar&r. Feito a partir do tanque de ar de cobre.'
-            'Encha de ar como o tanque normal. A versão de netherita aguenta mais.'
-        ); item = 'create_jetpack:jetpack'; p = 'minecraft:copper_ingot'; n = 8 }
-        @{ t = 'Capacete com óculos'; sub = 'Create Goggles'; depois = 'Jetpack'; d = @(
-            'Junte os &eóculos de engenheiro&r com um capacete e use os dois de uma vez.'
-            'Os &etanques de ar&r de ferro, ouro e diamante protegem como peitoral.'
-        ); item = 'creategoggles:goggle_iron_helmet' }
-        @{ t = 'Encantar com máquinas'; marco = $true; sub = 'Create Enchantment Industry'; solta = $true; d = @(
-            'O &eencantador de blaze&r encanta itens sozinho, usando &eXP líquido&r.'
-            'Veja no JEI e no Ponder (&eW&r) como juntar XP líquido e montar a linha.'
-        ); item = 'create_enchantment_industry:blaze_enchanter' }
-        @{ t = 'Esmeril mecânico'; depois = 'Encantar com máquinas'; d = @(
-            'O &eesmeril mecânico&r tira encantos de itens e devolve o XP.'
-        ); item = 'create_enchantment_industry:mechanical_grindstone' }
-        @{ t = 'Impressora'; depois = 'Encantar com máquinas'; opcional = $true; d = @(
-            'A &eimpressora&r copia livros encantados e livros escritos usando XP líquido.'
-        ); item = 'create_enchantment_industry:printer' }
-        @{ t = 'Lanterna de XP'; depois = 'Encantar com máquinas'; opcional = $true; d = @(
-            'A &elanterna de experiência&r ilumina e guarda XP. Bonita na base.'
-        ); item = 'create_enchantment_industry:experience_lantern' }
-        @{ t = 'Minério infinito'; marco = $true; sub = 'Create Ore Excavation'; solta = $true; d = @(
-            'Há &everos de minério&r escondidos embaixo dos chunks. O &elocalizador de veios&r diz o que tem no chunk.'
-        ); item = 'createoreexcavation:vein_finder' }
-        @{ t = 'Perfuratriz'; depois = 'Minério infinito'; d = @(
-            'A &eperfuratriz&r em cima de um veio, com uma &ebroca&r e giro, tira minério &asem acabar&r.'
-            'Veja no Ponder (&eW&r) como montar.'
-        ); item = 'createoreexcavation:drilling_machine'; p = 'createoreexcavation:drill'; n = 1 }
-        @{ t = 'Atlas de veios'; depois = 'Minério infinito'; opcional = $true; d = @(
-            'O &eatlas&r guarda os veios que você já achou.'
-        ); item = 'createoreexcavation:vein_atlas' }
-        @{ t = 'Bateria cinética'; sub = 'Create Connected'; solta = $true; d = @(
-            'O Create Connected traz peças que faltam: &ebateria cinética&r (guarda giro), freio, embreagens e caixas novas.'
-        ); item = 'create_connected:kinetic_battery' }
-        @{ t = 'Silo de itens'; depois = 'Bateria cinética'; opcional = $true; d = @(
-            'O &esilo&r guarda muito item, empilhando em altura. O &evaso de fluido&r faz o mesmo com líquidos.'
-        ); item = 'create_connected:item_silo' }
-        @{ t = 'Caixa de 6 lados'; depois = 'Bateria cinética'; opcional = $true; d = @(
-            'A &ecaixa de engrenagens de 6 lados&r leva o giro para todas as direções.'
-        ); item = 'create_connected:six_way_gearbox' }
-        @{ t = 'Cortadora'; sub = 'Slice and Dice'; solta = $true; d = @(
-            'A &ecortadora&r segura uma faca e corta comida no depósito: as receitas da tábua do Farmer''s Delight sozinhas.'
-            'O &eregador&r molha a plantação e faz crescer mais rápido.'
-        ); item = 'sliceanddice:slicer' }
-        @{ t = 'Cozinha automática'; mod = @('create-central-kitchen'); sub = 'Create Central Kitchen'; depois = 'Cortadora'; opcional = $true; d = @(
-            'Com o Central Kitchen, &ebicos&r, &ebraços&r e &edeployers&r cozinham as receitas da panela e da frigideira dos mods de comida.'
-            '&7Clique em Concluir quando montar algo.'
+    @{ t = 'Create: addons'; g = 'Tecnologia'; icone = 'create_jetpack:jetpack'; sub = 'Equipamentos de ar e cozinha automática'; m = @(
+        @{ t = 'Equipamentos do Create'; marco = $true; mod = @('create-jetpack'); sub = 'Comece por aqui'; d = @(
+            'Os &eaddons&r do Create são mods pequenos que acrescentam máquinas e equipamentos. Este capítulo trata do jetpack, dos óculos e da cozinha.'
+            ''
+            'Os outros addons têm capítulo próprio: &aencantamento&r, &aminério&r, &aConnected&r, &aDreams and Desires&r, &adecoração&r, &atrens extras&r e &aAeronautics&r.'
+            ''
+            'Quando terminar de ler, clique em &aConcluir&r.'
         ) }
-        @{ t = 'Velas especiais'; sub = 'Dreams and Desires'; solta = $true; d = @(
-            'As &evelas catalisadoras&r dão processos novos ao vento do ventilador: congelar, lixar, ferver e mais.'
-            'Veja no Ponder (&eW&r).'
-        ); item = 'dndesires:freezing_sail' }
-        @{ t = 'Prensa hidráulica'; depois = 'Velas especiais'; opcional = $true; d = @(
-            'A &eprensa hidráulica&r e o &eventilador industrial&r são versões mais fortes das máquinas do Create.'
-        ); item = 'dndesires:hydraulic_press' }
-        @{ t = 'Milk-shake'; depois = 'Velas especiais'; opcional = $true; d = @(
-            'O Dreams and Desires tem &emilk-shakes&r. Misture no misturador e encha com o bico.'
-        ); item = 'dndesires:vanilla_milkshake' }
-        @{ t = 'Blocos que copiam'; sub = 'Copycats+'; solta = $true; d = @(
-            'Os blocos &ecopycat&r copiam a textura de qualquer bloco: clique neles com o bloco na mão.'
-            'Degraus, rampas, portas e cercas de qualquer material.'
-        ); item = 'copycats:copycat_slope'; q = 4 }
-        @{ t = 'Decoração industrial'; sub = 'Create Deco'; depois = 'Blocos que copiam'; d = @(
-            'Passarelas, grades, janelas e chapas no estilo do Create. Veja tudo no JEI.'
-        ); item = 'createdeco:andesite_catwalk'; q = 8 }
-        @{ t = 'Cadeiras'; sub = 'Interiors'; depois = 'Blocos que copiam'; opcional = $true; d = @(
-            'Cadeiras e sofás no estilo do Create. Funcionam também dentro de trens.'
-        ); item = 'interiors:kelp_chair' }
-        @{ t = 'Navegador'; sub = 'Create Railways Navigator'; solta = $true; opcional = $true; d = @(
-            'O &enavegador&r acha a rota de trem entre duas estações, com horários.'
-        ); item = 'createrailwaysnavigator:navigator' }
-        @{ t = 'Terminal no trem'; mod = @('create-contraption-terminals'); sub = 'Contraption Terminals'; depois = 'Navegador'; opcional = $true; d = @(
-            'O terminal do &eTom''s Storage&r funciona dentro de trens e máquinas que andam.'
-            '&7Clique em Concluir quando testar.'
-        ) }
-        @{ t = 'Dirigíveis'; mod = @('create-aeronautics'); sub = 'Create Aeronautics'; solta = $true; marco = $true; d = @(
-            'Com o Aeronautics, construções do Create &avoam&r: dirigíveis, aviões, barcos e carros.'
-            'Veja os blocos novos no JEI e o Ponder (&eW&r) de cada um.'
-            '&7Clique em Concluir quando montar seu primeiro veículo.'
+        @{ t = 'Tanque de ar'; depois = 'Equipamentos do Create'; d = @(
+            'O &etanque de ar de cobre&r é uma mochila do Create que guarda ar. Os equipamentos deste capítulo usam esse ar.'
+            ''
+            'Objetivo: fazer o tanque de ar de cobre.'
+        ); item = 'create:copper_backtank' }
+        @{ t = 'Jetpack'; depois = 'Tanque de ar'; marco = $true; sub = 'Create Jetpack'; d = @(
+            'O &ejetpack&r usa o ar do tanque para você &avoar&r. Ele é feito a partir do tanque de ar de cobre.'
+            ''
+            'Encha o jetpack de ar como o tanque normal. Aperte &eR&r no item, no JEI, para ver a receita.'
+            ''
+            'Objetivo: fazer o jetpack.'
+        ); item = 'create_jetpack:jetpack' }
+        @{ t = 'Voar com o jetpack'; depois = 'Jetpack'; mod = @('create-jetpack'); d = @(
+            'Com o jetpack cheio no peito, segure &eEspaço&r no ar para subir.'
+            ''
+            'Veja em &eControles&r a tecla do modo pairar.'
+            ''
+            'Objetivo: voar e clicar em &aConcluir&r.'
         ) }
         @{ t = 'Jetpack de netherita'; depois = 'Jetpack'; opcional = $true; d = @(
-            'Aguenta mais ar e protege como peitoral de netherita.'
+            'A versão de netherita aguenta mais ar e protege como o peitoral de netherita.'
+            ''
+            'Objetivo: fazer o jetpack de netherita.'
         ); item = 'create_jetpack:netherite_jetpack' }
-        @{ t = 'Voar com o jetpack'; mod = @('create-jetpack'); depois = 'Jetpack'; d = @(
-            'Com o jetpack cheio no peito, segure &epular&r no ar para subir. Veja em &eControles&r a tecla do modo pairar.'
-            '&7Clique em Concluir quando voar.'
-        ) }
+        @{ t = 'Capacete com óculos'; depois = 'Tanque de ar'; marco = $true; sub = 'Create Goggles'; d = @(
+            'Os &eóculos de engenheiro&r do Create mostram a velocidade e o esforço das máquinas. Aqui eles vêm embutidos em um capacete.'
+            ''
+            'Aperte &eR&r no item, no JEI, para ver a receita.'
+            ''
+            'Objetivo: fazer o capacete de ferro com óculos.'
+        ); item = 'creategoggles:goggle_iron_helmet' }
         @{ t = 'Tanque de diamante'; depois = 'Capacete com óculos'; d = @(
-            'O &etanque de ar de diamante&r protege como peitoral de diamante e guarda ar.'
+            'Os tanques de ar de ferro, ouro e diamante protegem como peitoral. O &etanque de diamante&r é o mais forte e guarda ar.'
+            ''
+            'Objetivo: fazer o tanque de ar de diamante.'
         ); item = 'creategoggles:diamond_backtank' }
         @{ t = 'Mergulho com óculos'; depois = 'Capacete com óculos'; opcional = $true; d = @(
-            'O &ecapacete de mergulho com óculos&r: respira na água e mostra as máquinas.'
+            'O &ecapacete de mergulho com óculos&r deixa respirar na água e mostra as máquinas.'
+            ''
+            'Objetivo: fazer o capacete de mergulho com óculos.'
         ); item = 'creategoggles:goggle_diving_helmet' }
+        @{ t = 'Cortadora'; depois = 'Equipamentos do Create'; marco = $true; sub = 'Slice and Dice'; d = @(
+            'A &ecortadora&r segura uma faca e corta comida no depósito: as receitas da tábua do Farmer''s Delight, sozinhas.'
+            ''
+            'Veja no Ponder (&eW&r no item) como montar.'
+            ''
+            'Objetivo: fazer a cortadora.'
+        ); item = 'sliceanddice:slicer' }
+        @{ t = 'Regador'; depois = 'Cortadora'; d = @(
+            'O &eregador&r molha a plantação em volta e faz as plantas crescerem mais rápido.'
+            ''
+            'Objetivo: fazer o regador.'
+        ); item = 'sliceanddice:sprinkler' }
+        @{ t = 'Cozinha automática'; depois = 'Cortadora'; marco = $true; mod = @('create-central-kitchen'); sub = 'Create Central Kitchen'; d = @(
+            'Com o Central Kitchen, &ebicos&r, &ebraços&r e &edeployers&r cozinham as receitas da panela e da frigideira dos mods de comida.'
+            ''
+            'Objetivo: montar uma cozinha que prepare um prato e clicar em &aConcluir&r.'
+        ) }
+    ) }
+    @{ t = 'Create: encantamento'; g = 'Tecnologia'; icone = 'create_enchantment_industry:blaze_enchanter'; sub = 'Create Enchantment Industry: encantar com XP líquido'; m = @(
+        @{ t = 'Encantar com máquinas'; marco = $true; sub = 'Comece por aqui'; d = @(
+            'O &eencantador de blaze&r encanta itens sozinho, usando &eXP líquido&r no lugar da mesa de encantamento.'
+            ''
+            'Veja no JEI e no Ponder (&eW&r no item) como juntar o XP líquido e montar a linha.'
+            ''
+            'Objetivo: fazer o encantador de blaze.'
+        ); item = 'create_enchantment_industry:blaze_enchanter' }
+        @{ t = '> Create 4'; link = 'Create 4: fluidos e vapor > Canos'; depois = 'Encantar com máquinas' }
+        @{ t = 'Esmeril mecânico'; depois = 'Encantar com máquinas'; d = @(
+            'O &eesmeril mecânico&r tira os encantos de um item e devolve o XP em líquido.'
+            ''
+            'Objetivo: fazer o esmeril mecânico.'
+        ); item = 'create_enchantment_industry:mechanical_grindstone' }
         @{ t = 'Forja de blaze'; depois = 'Encantar com máquinas'; opcional = $true; d = @(
-            'A &eforja de blaze&r junta encantos e faz receitas especiais com XP líquido. Veja no JEI.'
+            'A &eforja de blaze&r junta encantos e faz receitas especiais com XP líquido. Veja no JEI (&eR&r no item).'
+            ''
+            'Objetivo: fazer a forja de blaze.'
         ); item = 'create_enchantment_industry:blaze_forger' }
-        @{ t = 'Relógio de estação'; depois = 'Navegador'; opcional = $true; d = @(
-            'O &erelógio de estação&r e os &epainéis avançados&r mostram horários e destinos dos trens.'
+        @{ t = 'Impressora'; depois = 'Encantar com máquinas'; opcional = $true; d = @(
+            'A &eimpressora&r copia livros encantados e livros escritos usando XP líquido.'
+            ''
+            'Objetivo: fazer a impressora.'
+        ); item = 'create_enchantment_industry:printer' }
+        @{ t = 'Lanterna de XP'; depois = 'Encantar com máquinas'; opcional = $true; d = @(
+            'A &elanterna de experiência&r ilumina e guarda XP. Fica bonita na base.'
+            ''
+            'Objetivo: fazer a lanterna de experiência.'
+        ); item = 'create_enchantment_industry:experience_lantern' }
+    ) }
+    @{ t = 'Create: minério'; g = 'Tecnologia'; icone = 'createoreexcavation:drilling_machine'; sub = 'Create Ore Excavation: veios de minério sem fim'; m = @(
+        @{ t = 'Minério infinito'; marco = $true; sub = 'Comece por aqui'; d = @(
+            'Há &everos de minério&r escondidos embaixo dos chunks. O &elocalizador de veios&r diz o que tem no chunk onde você está.'
+            ''
+            'Depois de achar um veio, uma máquina tira minério dele &asem acabar&r.'
+            ''
+            'Objetivo: fazer o localizador de veios.'
+        ); item = 'createoreexcavation:vein_finder' }
+        @{ t = 'Broca'; depois = 'Minério infinito'; d = @(
+            'A &ebroca&r é a peça que gasta e fura o veio. Quanto melhor o material, mais ela dura.'
+            ''
+            'Objetivo: fazer uma broca.'
+        ); item = 'createoreexcavation:drill' }
+        @{ t = 'Perfuratriz'; depois = 'Broca'; marco = $true; sub = 'Tirar minério'; d = @(
+            'A &eperfuratriz&r fica em cima de um veio. Com uma broca e giro, ela tira minério sem acabar.'
+            ''
+            'Veja no Ponder (&eW&r no item) como montar.'
+            ''
+            'Objetivo: fazer a perfuratriz.'
+        ); item = 'createoreexcavation:drilling_machine' }
+        @{ t = 'Ligar o giro'; depois = 'Perfuratriz'; mod = @('create-ore-excavation'); d = @(
+            'A perfuratriz precisa de força de giro, como as outras máquinas do Create. Ligue um eixo na entrada dela.'
+            ''
+            'Objetivo: ligar a perfuratriz e clicar em &aConcluir&r.'
+        ) }
+        @{ t = 'Broca de diamante'; depois = 'Broca'; opcional = $true; d = @(
+            'A &ebroca de diamante&r é uma broca melhor, para quem já tem diamante de sobra.'
+            ''
+            'Objetivo: fazer a broca de diamante.'
+        ); item = 'createoreexcavation:diamond_drill' }
+        @{ t = 'Atlas de veios'; depois = 'Minério infinito'; opcional = $true; d = @(
+            'O &eatlas&r guarda os veios que você já achou, para não perder o lugar.'
+            ''
+            'Objetivo: fazer o atlas de veios.'
+        ); item = 'createoreexcavation:vein_atlas' }
+    ) }
+    @{ t = 'Create: Connected'; g = 'Tecnologia'; icone = 'create_connected:kinetic_battery'; sub = 'Create Connected: as peças que faltam'; m = @(
+        @{ t = 'Bateria cinética'; marco = $true; sub = 'Guardar giro'; d = @(
+            'O &eCreate Connected&r traz peças que faltam no Create. A &ebateria cinética&r guarda giro e solta quando você precisa.'
+            ''
+            'Objetivo: fazer a bateria cinética.'
+        ); item = 'create_connected:kinetic_battery' }
+        @{ t = 'Freio'; depois = 'Bateria cinética'; d = @(
+            'O &efreio&r segura o giro de uma máquina quando recebe redstone.'
+            ''
+            'Objetivo: fazer o freio.'
+        ); item = 'create_connected:brake' }
+        @{ t = 'Embreagem de sobrecarga'; depois = 'Bateria cinética'; d = @(
+            'A &eembreagem de sobrecarga&r protege a rede: ela desliga quando a força passa do limite.'
+            ''
+            'Objetivo: fazer a embreagem de sobrecarga.'
+        ); item = 'create_connected:overstress_clutch' }
+        @{ t = 'Caixa de 6 lados'; depois = 'Bateria cinética'; d = @(
+            'A &ecaixa de engrenagens de 6 lados&r leva o giro para todas as direções ao mesmo tempo.'
+            ''
+            'Objetivo: fazer a caixa de 6 lados.'
+        ); item = 'create_connected:six_way_gearbox' }
+        @{ t = 'Guardar muito'; depois = 'Bateria cinética'; marco = $true; sub = 'Silo e vaso'; d = @(
+            'O &esilo&r guarda muito item, empilhando em altura. O &evaso de fluido&r faz o mesmo com líquidos.'
+            ''
+            'Aperte &eR&r no item para ver a receita.'
+            ''
+            'Objetivo: fazer o silo de itens.'
+        ); item = 'create_connected:item_silo' }
+        @{ t = 'Vaso de fluido'; depois = 'Guardar muito'; opcional = $true; d = @(
+            'O &evaso de fluido&r guarda líquidos em grande quantidade.'
+            ''
+            'Objetivo: fazer o vaso de fluido.'
+        ); item = 'create_connected:fluid_vessel' }
+        @{ t = 'Controle sem fio'; depois = 'Guardar muito'; marco = $true; sub = 'Alavanca ligada'; d = @(
+            'A &ealavanca ligada&r funciona sem fio, como a ligação de redstone do Create: ela liga e desliga o que estiver na mesma frequência.'
+            ''
+            'Aperte &eR&r no item para ver como fazer. Clique em &aConcluir&r.'
+        ) }
+        @{ t = '> Create 6'; link = 'Create 6: logística > Ligação de redstone'; depois = 'Controle sem fio' }
+    ) }
+    @{ t = 'Create: Dreams and Desires'; g = 'Tecnologia'; icone = 'dndesires:freezing_sail'; sub = 'Velas, máquinas e milk-shakes'; m = @(
+        @{ t = 'Velas especiais'; marco = $true; sub = 'Dreams and Desires'; d = @(
+            'As &evelas catalisadoras&r dão processos novos ao vento do ventilador: congelar, lixar, ferver e mais.'
+            ''
+            'Veja no Ponder (&eW&r no item) como usar.'
+            ''
+            'Objetivo: fazer a vela de congelar.'
+        ); item = 'dndesires:freezing_sail' }
+        @{ t = 'Vela de lixar'; depois = 'Velas especiais'; d = @(
+            'A &evela de lixar&r faz o vento do ventilador lixar os itens que passam por ele.'
+            ''
+            'Objetivo: fazer a vela de lixar.'
+        ); item = 'dndesires:sanding_sail' }
+        @{ t = 'Vela de ferver'; depois = 'Vela de lixar'; opcional = $true; d = @(
+            'A &evela de ferver&r faz o vento ferver o que passa por ele.'
+            ''
+            'Objetivo: fazer a vela de ferver.'
+        ); item = 'dndesires:seething_sail' }
+        @{ t = 'Prensa hidráulica'; depois = 'Velas especiais'; marco = $true; sub = 'Máquinas mais fortes'; d = @(
+            'A &eprensa hidráulica&r e o &eventilador industrial&r são versões mais fortes das máquinas do Create.'
+            ''
+            'Objetivo: fazer a prensa hidráulica.'
+        ); item = 'dndesires:hydraulic_press' }
+        @{ t = 'Ventilador industrial'; depois = 'Prensa hidráulica'; opcional = $true; d = @(
+            'O &eventilador industrial&r sopra mais forte que o ventilador comum.'
+            ''
+            'Objetivo: fazer o ventilador industrial.'
+        ); item = 'dndesires:industrial_fan' }
+        @{ t = 'Motor Stirling'; depois = 'Velas especiais'; marco = $true; sub = 'Força e ferramentas'; d = @(
+            'O &emotor Stirling&r gira com calor. É uma fonte de força pequena e simples.'
+            ''
+            'Objetivo: fazer o motor Stirling.'
+        ); item = 'dndesires:stirling_engine' }
+        @{ t = 'Furadeira de mão'; depois = 'Motor Stirling'; d = @(
+            'A &efuradeira de mão&r quebra blocos rápido usando a força do Create.'
+            ''
+            'Objetivo: fazer a furadeira de mão.'
+        ); item = 'dndesires:handheld_drill' }
+        @{ t = 'Serra de mão'; depois = 'Furadeira de mão'; opcional = $true; d = @(
+            'A &eserra de mão&r corta madeira rápido, no mesmo estilo da furadeira.'
+            ''
+            'Objetivo: fazer a serra de mão.'
+        ); item = 'dndesires:handheld_saw' }
+        @{ t = 'Milk-shake'; depois = 'Velas especiais'; marco = $true; sub = 'Comida'; d = @(
+            'O Dreams and Desires tem &emilk-shakes&r. Misture no misturador e encha com o bico.'
+            ''
+            'Objetivo: fazer um milk-shake de baunilha.'
+        ); item = 'dndesires:vanilla_milkshake' }
+    ) }
+    @{ t = 'Create: decoração'; g = 'Tecnologia'; icone = 'copycats:copycat_slope'; sub = 'Copycats+, Create Deco e Interiors'; m = @(
+        @{ t = 'Blocos que copiam'; marco = $true; sub = 'Copycats+'; d = @(
+            'Os blocos &ecopycat&r copiam a textura de qualquer bloco. Segure o bloco que você quer copiar e clique com o botão direito no copycat.'
+            ''
+            'Dá para ter degraus, rampas, portas e cercas de qualquer material.'
+            ''
+            'Objetivo: 4 rampas copycat.'
+        ); item = 'copycats:copycat_slope'; q = 4 }
+        @{ t = 'Porta que copia'; depois = 'Blocos que copiam'; d = @(
+            'Portas e alçapões copycat ficam com a textura do bloco que você escolher.'
+            ''
+            'Objetivo: fazer uma porta copycat.'
+        ); item = 'copycats:copycat_door' }
+        @{ t = 'Cerca que copia'; depois = 'Porta que copia'; opcional = $true; d = @(
+            'A &ecerca copycat&r combina com a parede ou a fachada da sua casa.'
+            ''
+            'Objetivo: fazer uma cerca copycat.'
+        ); item = 'copycats:copycat_fence' }
+        @{ t = 'Decoração industrial'; depois = 'Blocos que copiam'; marco = $true; sub = 'Create Deco'; d = @(
+            'O Create Deco traz passarelas, grades, janelas e chapas no estilo do Create. Veja tudo no JEI.'
+            ''
+            'Objetivo: 8 passarelas de andesito.'
+        ); item = 'createdeco:andesite_catwalk'; q = 8 }
+        @{ t = 'Grades e janelas'; depois = 'Decoração industrial'; d = @(
+            'Grades de andesito e janelas de latão deixam a fábrica mais bonita.'
+            ''
+            'Objetivo: 4 janelas de latão.'
+        ); item = 'createdeco:brass_window'; q = 4 }
+        @{ t = 'Barras'; depois = 'Grades e janelas'; opcional = $true; d = @(
+            'Barras de metal em vários materiais, para jaulas e cercas.'
+            ''
+            'Objetivo: 8 barras de andesito.'
+        ); item = 'createdeco:andesite_bars'; q = 8 }
+        @{ t = 'Cadeiras'; depois = 'Blocos que copiam'; marco = $true; sub = 'Interiors'; d = @(
+            'O Interiors traz cadeiras e sofás no estilo do Create. Funcionam também dentro de trens.'
+            ''
+            'Objetivo: fazer uma cadeira de alga.'
+        ); item = 'interiors:kelp_chair' }
+        @{ t = 'Mesa de parede'; depois = 'Cadeiras'; opcional = $true; d = @(
+            'A &emesa de parede&r ocupa pouco espaço e serve de apoio na cozinha ou na sala.'
+            ''
+            'Objetivo: fazer uma mesa de parede.'
+        ); item = 'interiors:wall_mounted_table' }
+    ) }
+    @{ t = 'Create: trens extras'; g = 'Tecnologia'; icone = 'createrailwaysnavigator:navigator'; sub = 'Navegador, painéis e terminal'; m = @(
+        @{ t = 'Navegador'; marco = $true; sub = 'Create Railways Navigator'; d = @(
+            'O &enavegador&r acha a rota de trem entre duas estações, com horários.'
+            ''
+            'Ele precisa de uma rede de trilhos pronta: veja o capítulo de trens.'
+            ''
+            'Objetivo: fazer o navegador.'
+        ); item = 'createrailwaysnavigator:navigator' }
+        @{ t = '> Create 5'; link = 'Create 5: trens > Trilhos'; depois = 'Navegador' }
+        @{ t = 'Relógio de estação'; depois = 'Navegador'; d = @(
+            'O &erelógio de estação&r mostra os horários e destinos dos trens.'
+            ''
+            'Objetivo: fazer o relógio de estação.'
         ); item = 'createrailwaysnavigator:train_station_clock' }
         @{ t = 'Painel avançado'; depois = 'Relógio de estação'; opcional = $true; d = @(
             'Monte um painel de partidas igual ao de estação de verdade.'
+            ''
+            'Objetivo: fazer o painel avançado.'
         ); item = 'createrailwaysnavigator:advanced_display' }
-        @{ t = 'Porta que copia'; depois = 'Blocos que copiam'; opcional = $true; d = @(
-            'Portas e alçapões copycat ficam com a textura do bloco que você escolher.'
-        ); item = 'copycats:copycat_door' }
-        @{ t = 'Grades e janelas'; depois = 'Decoração industrial'; opcional = $true; d = @(
-            'Grades de andesito e janelas de latão do Create Deco para fábricas bonitas.'
-        ); item = 'createdeco:brass_window'; q = 4 }
-        @{ t = 'Barras'; depois = 'Grades e janelas'; opcional = $true; d = @(
-            'Barras de metal em vários materiais.'
-        ); item = 'createdeco:andesite_bars'; q = 8 }
-        @{ t = 'Motor Stirling'; depois = 'Velas especiais'; opcional = $true; d = @(
-            'O &emotor Stirling&r gira com calor. Uma fonte de força pequena e simples.'
-        ); item = 'dndesires:stirling_engine' }
-        @{ t = 'Furadeira de mão'; depois = 'Velas especiais'; opcional = $true; d = @(
-            'A &efuradeira&r e a &eserra de mão&r quebram blocos rápido com a força do Create.'
-        ); item = 'dndesires:handheld_drill' }
+        @{ t = 'Terminal no trem'; depois = 'Navegador'; opcional = $true; mod = @('create-contraption-terminals'); sub = 'Contraption Terminals'; d = @(
+            'O terminal do &eTom''s Storage&r funciona dentro de trens e máquinas que andam.'
+            ''
+            'Objetivo: usar um terminal dentro de um trem e clicar em &aConcluir&r.'
+        ) }
+    ) }
+    @{ t = 'Create: Aeronautics'; g = 'Tecnologia'; icone = 'create:white_sail'; sub = 'Dirigíveis, aviões, barcos e carros'; m = @(
+        @{ t = 'Dirigíveis'; marco = $true; mod = @('create-aeronautics'); sub = 'Create Aeronautics'; d = @(
+            'Com o &eAeronautics&r, construções do Create &avoam&r: dirigíveis, aviões, barcos e carros.'
+            ''
+            'Você monta o veículo com blocos e ele anda sozinho, do jeito do Create.'
+            ''
+            'Quando terminar de ler, clique em &aConcluir&r.'
+        ) }
+        @{ t = '> Create 1'; link = 'Create 1: o básico > O que é o Create'; depois = 'Dirigíveis' }
+        @{ t = 'Blocos novos'; depois = 'Dirigíveis'; mod = @('create-aeronautics'); d = @(
+            'Procure os blocos do Aeronautics no JEI (&eR&r no item) e veja o Ponder (&eW&r) de cada um.'
+            ''
+            'Objetivo: abrir o Ponder de um bloco do Aeronautics e clicar em &aConcluir&r.'
+        ) }
+        @{ t = 'Primeiro veículo'; depois = 'Blocos novos'; mod = @('create-aeronautics'); d = @(
+            'Monte um veículo pequeno seguindo o Ponder. Teste em campo aberto, longe de construções.'
+            ''
+            'Objetivo: montar o primeiro veículo e clicar em &aConcluir&r.'
+        ) }
     ) }
     @{ t = 'Explorar'; g = 'Aventura'; icone = 'naturescompass:naturescompass'; sub = 'Ferramentas para achar tudo pelo mundo'; m = @(
         @{ t = 'Pé na estrada'; marco = $true; sub = 'Comece por aqui'; d = @(
