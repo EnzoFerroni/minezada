@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-41 capitulos, 856 missoes. Mods: 165 ok, 0 abaixo da meta, 16 faltando, 111 sem necessidade de missao. Traducao: 17 mods abaixo de 100% em pt-BR.
+41 capitulos, 856 missoes. Mods: 165 ok, 0 abaixo da meta, 13 faltando, 111 sem necessidade de missao. Traducao: 15 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -195,7 +195,6 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Mobs e animais | Vanilla Backport (`vanillabackport`) | 310 | 11/10 | ok | 100% | Explorar |
 | Mobs e animais | Variants&Ventures (`variants-and-ventures`) | 4 | 3/3 | ok | 100% | Bichos do mundo |
 | Mobs e animais | VillagersPlus (`villagersplus`) | 18 | 3/3 | ok | 100% | Utilidades |
-| Qualidade de vida | Advancement Plaques (`advancement-plaques`) | 0 | 0/1 | **falta** | - |  |
 | Qualidade de vida | Bartering Station (`bartering-station`) | 1 | 3/3 | ok | 100% | Utilidades |
 | Qualidade de vida | Better Beds (`better-beds`) | 0 | 0/1 | **falta** | - |  |
 | Qualidade de vida | Better Statistics Screen (`better-stats`) | 0 | 0/1 | **falta** | 38% |  |
@@ -213,8 +212,6 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Qualidade de vida | Enchanted Book Redesign (`enchanted-book-redesign`) | 0 | 1/1 | ok | - | Utilidades |
 | Qualidade de vida | Enchantment Transfer (`enchantment-transfer`) | 0 | 1/1 | ok | 0% | Utilidades |
 | Qualidade de vida | Grind enchantments (`grind-enchantments`) | 0 | 1/1 | ok | - | Utilidades |
-| Qualidade de vida | Health Bars (`new-health-bars`) | 0 | 0/1 | **falta** | 0% |  |
-| Qualidade de vida | Inventory Profiles Next (`inventory-profiles-next`) | 0 | 0/1 | **falta** | 65% |  |
 | Qualidade de vida | Item Borders (`item-borders`) | 0 | 0/1 | **falta** | - |  |
 | Qualidade de vida | Leaves Be Gone (`leaves-be-gone`) | 0 | 0/1 | **falta** | - |  |
 | Qualidade de vida | Legendary Tooltips (`legendary-tooltips`) | 0 | 0/1 | **falta** | 0% |  |
