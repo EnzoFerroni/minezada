@@ -215,6 +215,7 @@ trade-cycling | Botão para trocar as ofertas de um aldeão que ainda não negoc
 easy-anvils | Bigorna sem o limite de "Caro demais" e com nomes coloridos.
 corpse | Ao morrer, seus itens ficam guardados num corpo no lugar da morte, sem sumir.
 emotecraft | Emotes e dancinhas: abra a roda de emotes pela tecla e escolha um (todo mundo no servidor vê).
+simple-voice-chat | Bate-papo de voz no jogo: segure Caps Lock para falar com quem está perto. Shift+M abre o menu da voz. Na primeira vez o Mac pede acesso ao microfone.
 visual-workbench | Os itens aparecem em cima da bancada de trabalho enquanto você monta.
 cut-through | Acerte o mob através da grama alta e das flores.
 bartering-station | Bloco para trocar ouro com os piglins sem chegar perto deles.

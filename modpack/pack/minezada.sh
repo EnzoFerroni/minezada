@@ -36,6 +36,11 @@ if [ -f options.txt ]; then
     fi
   done <<'FIM'
 key_key.pingwheel.ping_location key.mouse.5 key.mouse.middle
+key_key.voice_chat key.keyboard.v key.keyboard.m:SHIFT
+key_key.mute_microphone key.keyboard.m key.keyboard.n:ALT
+key_key.disable_voice_chat key.keyboard.n key.keyboard.unknown
+key_key.hide_icons key.keyboard.h key.keyboard.unknown
+key_key.voice_chat_group key.keyboard.g key.keyboard.unknown
 key_key.pickItem key.mouse.middle key.mouse.5
 key_gui.xaero_new_waypoint key.keyboard.b key.keyboard.n
 key_key.toms_storage.open_terminal key.keyboard.b key.keyboard.b:ALT

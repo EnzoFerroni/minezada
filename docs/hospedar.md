@@ -103,6 +103,11 @@ Cloudflare (entrada **Minezada (playit)**). Usa outra porta, então não passa e
 80/443. O segredo do agente fica em `segredos/playit.txt` e o endereço em `segredos/playit-endereco.txt`, na pasta do
 Drive. Plano grátis: a rota não é garantida para quem está longe.
 
+**Voz (Simple Voice Chat).** A voz usa UDP, que a Cloudflare não leva. O mesmo agente do playit tem
+um segundo túnel, `minezada-voz` (UDP, `cheerleader-gilbert.tun.ply.gg:5744`, para a porta 24454 do host), e
+`server-config/config/voicechat/voicechat-server.properties` manda todo jogador falar por ele, não importa
+por onde entrou. Rede que bloqueia UDP (algumas faculdades) joga normal, mas sem voz.
+
 **Mesma casa.** O host entra por **Minezada (neste computador)** (`127.0.0.1`). Outro computador da mesma
 casa entra pelo túnel, como todo mundo (**Minezada**).
 

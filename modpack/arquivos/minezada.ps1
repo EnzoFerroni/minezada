@@ -16,6 +16,11 @@ foreach ($p in $antigos) {
 # shortcut: quem escolher de volta um padrao do mod perde a escolha na abertura seguinte; marcar a troca se alguem reclamar.
 $teclas = @(
     @('key_key.pingwheel.ping_location', 'key.mouse.5', 'key.mouse.middle'),
+    @('key_key.voice_chat', 'key.keyboard.v', 'key.keyboard.m:SHIFT'),
+    @('key_key.mute_microphone', 'key.keyboard.m', 'key.keyboard.n:ALT'),
+    @('key_key.disable_voice_chat', 'key.keyboard.n', 'key.keyboard.unknown'),
+    @('key_key.hide_icons', 'key.keyboard.h', 'key.keyboard.unknown'),
+    @('key_key.voice_chat_group', 'key.keyboard.g', 'key.keyboard.unknown'),
     @('key_key.pickItem', 'key.mouse.middle', 'key.mouse.5'),
     # Teclas com varias acoes dos mods: a mais usada fica sozinha, as outras vao para Alt ou Shift
     # (Ctrl no Mac vira Cmd, e Cmd+H e Cmd+M escondem a janela).

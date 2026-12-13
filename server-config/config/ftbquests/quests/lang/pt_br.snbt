@@ -128,6 +128,9 @@
 	quest.4B170B6D1700B73F.title: "Emotes"
 	quest.4B170B6D1700B73F.quest_subtitle: "Emotecraft"
 	quest.4B170B6D1700B73F.quest_desc: ["Tecla &e.&r (ponto) abre a roda de emotes: acenar, dançar, comemorar. Todo mundo por perto vê.", "", "Em &eOpções > Emotecraft&r dá para escolher quais emotes ficam na roda."]
+	quest.54E211F89A861704.title: "Falar com a voz"
+	quest.54E211F89A861704.quest_subtitle: "Simple Voice Chat"
+	quest.54E211F89A861704.quest_desc: ["Segure &eCaps Lock&r para falar: quem está perto de você no jogo ouve, mais alto quanto mais perto.", "", "&eShift+M&r abre o menu da voz: microfone, volume e grupos para falar com os amigos de longe. &eAlt+N&r silencia o microfone.", "No Mac, aceite o pedido de acesso ao microfone na primeira vez."]
 	quest.0548AD0433996E56.title: "Marcar um lugar"
 	quest.0548AD0433996E56.quest_desc: ["Clique com o &ebotão do meio&r do mouse para marcar um ponto na tela de todos: bom para mostrar minério, bicho ou caminho."]
 	quest.5441376D6D4E0E30.title: "Desmaiado, não morto"

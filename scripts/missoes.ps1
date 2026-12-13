@@ -295,6 +295,12 @@ $capitulos = @(
             ''
             'Em &eOpções > Emotecraft&r dá para escolher quais emotes ficam na roda.'
         ) }
+        @{ t = 'Falar com a voz'; mod = @('simple-voice-chat'); depois = 'Servidor de amigos'; sub = 'Simple Voice Chat'; d = @(
+            'Segure &eCaps Lock&r para falar: quem está perto de você no jogo ouve, mais alto quanto mais perto.'
+            ''
+            '&eShift+M&r abre o menu da voz: microfone, volume e grupos para falar com os amigos de longe. &eAlt+N&r silencia o microfone.'
+            'No Mac, aceite o pedido de acesso ao microfone na primeira vez.'
+        ) }
         @{ t = 'Marcar um lugar'; mod = @('ping-wheel'); depois = 'Servidor de amigos'; opcional = $true; d = @(
             'Clique com o &ebotão do meio&r do mouse para marcar um ponto na tela de todos: bom para mostrar minério, bicho ou caminho.'
         ) }

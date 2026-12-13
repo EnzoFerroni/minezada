@@ -1171,6 +1171,11 @@ hash = "e4972ded85f2a78a55745b561faecc966458c184c5989f800725d64a3da329d6"
 metafile = true
 
 [[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "ed11a12b43d75b5852fa01451b5e66b9b8073eb3c8dd1a3d4f9afdeaf95ea100"
+metafile = true
+
+[[files]]
 file = "mods/skinrestorer.pw.toml"
 hash = "7130772974f1b27e3638182e59cd09773f1fa9a1348d570016a08663260664e2"
 metafile = true
@@ -1767,11 +1772,11 @@ preserve = true
 
 [[files]]
 file = "minezada.ps1"
-hash = "25e8cf77d09e6a301a655b75921cf26031de5a8edc9b485ca221bc46f661f690"
+hash = "0e9a30dd7a5b97b57c71d6cb5e1f10111bc53de14db58da956ec3394f9f5aae7"
 
 [[files]]
 file = "minezada.sh"
-hash = "c9191379d72f1b65a9f39632b2a2d0ed53a2350e85be78ccc09670791d414348"
+hash = "18413908d5237b84107420747105e64075bd9bc5d61a99c9bd01cdee1addf4d1"
 
 [[files]]
 file = "modflared/forced_tunnels.json"
@@ -2270,7 +2275,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "ea828cf9e01e8a47f55abf90813813e8ce3d4583e1939a7041dfb169fe0a3390"
+hash = "4a9e1d270f99cf170df32ceaad96893e106a189dff39a6a612bbcabbf5eec615"
 
 [[files]]
 file = "servers.dat"
