@@ -46,9 +46,9 @@ $datapacks = @('bubblellaneous')
 # So de servidor mesmo que o Modrinth aceite no cliente: o Chunky no jogo faz o Distant Horizons chamar a
 # API dele sem servidor rodando (crash ao entrar no mundo).
 $soServidor = @('chunky')
-# Opcional no servidor pelo Modrinth, mas fica so no jogo: no servidor o Distant Horizons geraria terreno
+# Opcional no servidor pelo Modrinth (ou mod do CurseForge), mas fica so no jogo: no servidor o Distant Horizons geraria terreno
 # distante para todos (pesado com Terralith/Tectonic num PC de casa).
-$soCliente = @('distanthorizons')
+$soCliente = @('distanthorizons', 'best-in-pack')  # best-in-pack: so de jogo (o CurseForge nao diz o lado)
 # Opcionais: o packwiz mostra uma janela na primeira abertura para cada um marcar (vem desmarcado). O Iris
 # reserva as texturas do Distant Horizons so por ele estar instalado, e no Mac (16 texturas) o shader nao abre.
 $opcionais = @{ 'distanthorizons' = 'Ver muito mais longe (montanhas no horizonte). Funciona junto com shader. No Mac ele fica desligado.' }
@@ -155,7 +155,7 @@ while ($cfFila.Count) {
     $url = if ($cf.downloadUrl) { $cf.downloadUrl } else { "https://edge.forgecdn.net/files/$([math]::Floor($cf.id / 1000))/$($cf.id % 1000)/$([uri]::EscapeDataString($cf.fileName))" }
     $projs[$chave] = [pscustomobject]@{ p = [pscustomobject]@{ slug = $m.slug; title = $m.name; icon_url = $m.logo.thumbnailUrl; chave = $chave; link = $m.links.websiteUrl; cf = "$cid $($cf.id)" }
         v = [pscustomobject]@{ version_number = $cf.displayName }; f = [pscustomobject]@{ filename = $cf.fileName; url = $url; hashes = @{ sha1 = ($cf.hashes | Where-Object algo -eq 1).value }; size = $cf.fileLength }
-        pasta = 'mods'; deps = @(); cliente = $true; servidor = $true }
+        pasta = 'mods'; deps = @(); cliente = $true; servidor = $m.slug -notin $soCliente }
     Write-Host ('{0,-30} {1} (CurseForge)' -f $m.slug, $cf.displayName)
 }
 # Jar fixo de fora do Modrinth e do CurseForge (slug, nome, versao, url, sha1, tamanho); o avulso vence o embutido.

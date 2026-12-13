@@ -20,6 +20,8 @@ just-enough-archaeology | No JEI, mostra o que sai de cada areia e cascalho susp
 just-enough-beacons-reforged | No JEI, mostra os blocos e os efeitos do sinalizador.
 just-enough-mekanism-multiblocks | No JEI, mostra e calcula os blocos das máquinas grandes do Mekanism.
 jea | No JEI, busca conquistas e mostra como conseguir cada uma.
+jei-crafting-tree | No JEI, mostra a árvore completa de um item e o total de recursos para fazer ele.
+cf:1733311 | Best in Pack: aperte Alt+I para ver a lista do melhor item do pack em comida, armadura, arma, ferramenta e combustível.
 durability-tooltip | Mostra a durabilidade exata de ferramentas e armaduras ao passar o mouse.
 tips | Dicas do jogo e dos mods na tela de carregamento.
 more-overlays-updated | Por tecla, marca no chão onde monstros podem nascer (lugar escuro) e mostra as bordas dos chunks.
