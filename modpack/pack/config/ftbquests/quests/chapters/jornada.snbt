@@ -26,7 +26,7 @@
 		{ id: "0D6D1CCCD9E4599A", linked_quest: "36676C6CCD56E1A0", x: 13.5d, y: 6.0d }
 		{ id: "263AF7A2F9F8305C", linked_quest: "33993A261AD763B4", x: 15d, y: 6.0d }
 		{ id: "1276E4506CEAE633", linked_quest: "1ABACF903EF89C9A", x: 14d, y: 7.5d }
-		{ id: "48E25EAA003F6271", linked_quest: "2B65985BF8D201F8", x: 15.5d, y: 7.5d }
+		{ id: "48E25EAA003F6271", linked_quest: "40D58A3138AF2C53", x: 15.5d, y: 7.5d }
 		{ id: "706517BB01F51B1B", linked_quest: "29A5D1D83610A227", x: 17d, y: 7.5d }
 		{ id: "7D0F94F8660C861B", linked_quest: "6B1A452EC3CA1779", x: 16d, y: 9.0d }
 		{ id: "23FD87992AABFD1C", linked_quest: "7F94D60B33668C50", x: 17.5d, y: 9.0d }

@@ -15,7 +15,7 @@
 			size: 1.5d
 			tasks: [{ id: "6C0DB349B0CAD7CB", type: "checkmark" }]
 			x: 0d
-			y: 2.25d
+			y: 3d
 		}
 		{
 			dependencies: ["692EB052F9F3B141"]
@@ -125,6 +125,23 @@
 			x: 3.5d
 			y: 1.5d
 			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["692EB052F9F3B141"]
+			id: "5E170B5BFD87255E"
+			rewards: [{ id: "7E3DB6EBC1D1D602", type: "xp", xp: 20 }]
+			tasks: [{ id: "7FC70E0E659F2F45", type: "checkmark" }]
+			x: 2d
+			y: 6d
+		}
+		{
+			dependencies: ["5E170B5BFD87255E"]
+			id: "5AD89A5124C6673F"
+			rewards: [{ id: "1C8EDAE117707A04", type: "xp", xp: 20 }]
+			optional: true
+			tasks: [{ id: "032E8A83F6D1A810", item: { count: 1, id: "akashictome:tome" }, type: "item" }]
+			x: 4d
+			y: 6d
 		}
 	]
 }
