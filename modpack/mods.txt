@@ -39,7 +39,6 @@ cf:943925 | FTB Filter System: missões que aceitam qualquer madeira, qualquer c
 ## Mapas e viagem
 xaeros-minimap | Minimapa no canto da tela, com marcadores (waypoints) e marcação de onde você morreu.
 xaeros-world-map | Mapa do mundo inteiro que você já explorou. Tecla M.
-xaeros-minimap-world-map-waystones-compatibility-forge | Ao ativar uma waystone, ela vira um marcador (waypoint) no minimapa e no mapa do Xaero.
 waystones | Pedras de teleporte: ative nas suas bases e em vilas e viaje entre elas.
 map-atlases-forge | Atlas que junta seus mapas de papel em um livro. Receita: mapa preenchido, livro e slime ou garrafa de mel. Na hotbar ou na mão secundária, mostra os mapas como minimapa.
 natures-compass | Bússola que encontra qualquer bioma (ótimo com os biomas novos do Terralith).

@@ -1391,11 +1391,6 @@ hash = "a93b96d65478a332d8bab75b92669eedfc600193523285d9a73e83480132279d"
 metafile = true
 
 [[files]]
-file = "mods/xaeros-minimap-world-map-waystones-compatibility-forge.pw.toml"
-hash = "2eeb1649c85b60118b58f103ccdedb9c48c26e4344bf22ad7ea33b2d03a8aa43"
-metafile = true
-
-[[files]]
 file = "mods/xaeros-world-map.pw.toml"
 hash = "2e7e52e225c672dc318036f0f87c7452c68a78b2753a6e90ffb36b2bb71d4b64"
 metafile = true
@@ -1763,11 +1758,11 @@ preserve = true
 
 [[files]]
 file = "minezada.ps1"
-hash = "a45c95ab66c4379316940da3576fd4560dd702ea470b8939bf70a211b002f8cb"
+hash = "25e8cf77d09e6a301a655b75921cf26031de5a8edc9b485ca221bc46f661f690"
 
 [[files]]
 file = "minezada.sh"
-hash = "0cb9ce5045bb956c3177fdb6b79fded39f90dc609273294488c8d282c59bc4d4"
+hash = "c9191379d72f1b65a9f39632b2a2d0ed53a2350e85be78ccc09670791d414348"
 
 [[files]]
 file = "modflared/forced_tunnels.json"
@@ -2266,7 +2261,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "f74cb717dc0fc6663f4ee3f8a75ead5be648559a772b7aec8c90dd50e0981990"
+hash = "3a9068e51212640d8626f5dbb3ca60ac29bcafd93c6cec2f51272ac1e4ebada3"
 
 [[files]]
 file = "servers.dat"

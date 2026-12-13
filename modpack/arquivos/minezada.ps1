@@ -100,15 +100,27 @@ $ajustes = @(
     @('config/xaero/world-map/client.cfg', 'update_notifications', 'false'),
     @('config/xaero/minimap/client.cfg', 'differentiate_by_server_address', 'false'),
     @('config/xaero/world-map/client.cfg', 'differentiate_by_server_address', 'false'),
-    # Waystones: o mod de compatibilidade ja marca; o marcador proprio do Xaero aparecia em dobro.
-    @('config/xaero/minimap/profiles/default.cfg', 'discovered_waystone_waypoints', 'false'),
-    @('config/xaero/minimap/profiles/default.cfg', 'other_waystone_waypoints', 'false')
+    # Waystones: marcador proprio do Xaero (dimensao certa, sem repetir). O mod de compatibilidade saiu: mandava sem dimensao e duplicava.
+    @('config/xaero/minimap/profiles/default.cfg', 'discovered_waystone_waypoints', 'true'),
+    @('config/xaero/minimap/profiles/default.cfg', 'other_waystone_waypoints', 'true')
 )
 # Xaero sem separar por endereco: mapa e pontos iguais pelo Cloudflare, playit ou IP local (pasta "Multiplayer_Any Address";
-# cada mundo continua separado la dentro). Na primeira vez, comeca com o que o jogador ja tinha pelo endereco principal.
-foreach ($d in 'minimap', 'world-map') {
-    $velho = "xaero/$d/Multiplayer_minezada.dpdns.org"
-    if ((Test-Path $velho) -and -not (Test-Path "xaero/$d/Multiplayer_Any Address")) { Copy-Item $velho "xaero/$d/Multiplayer_Any Address" -Recurse }
+# cada mundo continua separado la dentro). Uma vez por jogador, junta la o que ele tinha por qualquer endereco antigo,
+# sem sobrescrever o que ja existe (quem entrou pelo playit ou IP local perdia o mapa).
+if (-not (Test-Path .minezada-xaero-2)) {
+    foreach ($d in 'minimap', 'world-map') {
+        $novo = "xaero/$d/Multiplayer_Any Address"
+        foreach ($velho in Get-ChildItem "xaero/$d" -Directory -Filter 'Multiplayer_*' -ErrorAction SilentlyContinue) {
+            if ($velho.Name -eq 'Multiplayer_Any Address') { continue }
+            foreach ($f in Get-ChildItem $velho.FullName -Recurse -File) {
+                $destino = Join-Path $novo $f.FullName.Substring($velho.FullName.Length + 1)
+                if (Test-Path -LiteralPath $destino) { continue }
+                New-Item -ItemType Directory -Force (Split-Path $destino) | Out-Null
+                Copy-Item -LiteralPath $f.FullName $destino
+            }
+        }
+    }
+    New-Item -ItemType File .minezada-xaero-2 | Out-Null
 }
 foreach ($a in $ajustes) {
     if (-not (Test-Path $a[0])) { continue }
