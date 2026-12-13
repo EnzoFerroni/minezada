@@ -92,6 +92,7 @@ lets-do-vinery | Vinhedos, uvas, vinho e decoração rústica.
 ## Tecnologia
 create | Engrenagens, esteiras, moinhos e máquinas que automatizam fazendas e fábricas. Segure W com o mouse em cima de qualquer item do Create para ver um tutorial animado de como ele funciona.
 cf:268560 | Mekanism: tecnologia com máquinas, energia e processamento de minérios. Mais complexo que o Create.
+cf:268566 | Mekanism Generators: geradores de energia para o Mekanism (calor, solar, vento, gás, turbina, fissão e fusão).
 iron-furnaces | Fornalhas de ferro, ouro, diamante e mais: cozinham e derretem mais rápido.
 
 ## Create: addons

@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-38 capitulos, 807 missoes. Mods: 154 ok, 0 abaixo da meta, 0 faltando, 105 sem necessidade de missao. Traducao: 0 mods abaixo de 100% em pt-BR.
+39 capitulos, 816 missoes. Mods: 155 ok, 0 abaixo da meta, 0 faltando, 105 sem necessidade de missao. Traducao: 0 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -206,6 +206,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Tecnologia | Create (`create`) | 742 | 84/10 | ok | 100% | Create 1: o básico, Create 2: primeiras máquinas, Create 3: era do latão, Create 4: fluidos e vapor, Create 5: trens, Create 6: logística, Create: ferramentas, Jornada |
 | Tecnologia | Iron Furnaces (`iron-furnaces`) | 44 | 7/5 | ok | 100% | Fornalhas, Utilidades |
 | Tecnologia | Mekanism (`cf:268560`) | 368 | 30/10 | ok | 100% | Mekanism 1: começo, Mekanism 2: minérios, Mekanism 3: avançado |
+| Tecnologia | Mekanism Generators (`cf:268566`) | 35 | 39/5 | ok | 100% | Mekanism 1: começo, Mekanism 2: minérios, Mekanism 3: avançado, Mekanism 4: geradores |
 | Visual e ambiente | 3D Skin Layers (`3dskinlayers`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
 | Visual e ambiente | [EMF] Entity Model Features (`entity-model-features`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
 | Visual e ambiente | AmbientSounds (`ambientsounds`) | 0 | 0/1 | nao precisa (visual ou som) | - |  |
