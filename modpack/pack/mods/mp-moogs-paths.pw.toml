@@ -1,0 +1,8 @@
+name = "MP - Moog's Paths"
+filename = "MoogsPaths-neoforge-1.21.1-1.2.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/HDB8pnki/versions/l6smqCyi/MoogsPaths-neoforge-1.21.1-1.2.1.jar"
+hash-format = "sha1"
+hash = "7f426452936dda2c7fe635c99411f543bf01e962"

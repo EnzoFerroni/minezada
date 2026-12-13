@@ -1,0 +1,8 @@
+name = "Better Statistics Screen"
+filename = "betterstats-3.13.9+neoforge-1.21.1-rev.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/n6PXGAoM/versions/L2K41Cw5/betterstats-3.13.9%2Bneoforge-1.21.1-rev.1.jar"
+hash-format = "sha1"
+hash = "64e72552383ab58a36f081e22ed9f56672333307"

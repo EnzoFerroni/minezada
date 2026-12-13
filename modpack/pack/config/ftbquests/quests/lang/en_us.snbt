@@ -1459,6 +1459,12 @@
 	quest.1486A30A2C662DEA.title: "Encantamentos explicados"
 	quest.1486A30A2C662DEA.quest_subtitle: "Enchantment Descriptions"
 	quest.1486A30A2C662DEA.quest_desc: ["Passe o mouse em um livro encantado: aparece o que &ecada encantamento faz&r.", "", "A bigorna não tem mais o limite de \"Caro demais\" (&eEasy Anvils&r)."]
+	quest.13F461A43F86ABF6.title: "Encantar sem surpresa"
+	quest.13F461A43F86ABF6.quest_subtitle: "Easy Magic"
+	quest.13F461A43F86ABF6.quest_desc: ["Na &emesa de encantamento&r, passe o mouse nas 3 opções: ela mostra &atodos os encantamentos&r que vão sair, não só o primeiro.", "", "Não gostou? O botão ao lado &etroca as opções&r. O item e o lápis-lazúli ficam guardados na mesa.", "", "Cada &elivro encantado&r tem uma cor conforme onde serve: arma, armadura ou ferramenta."]
+	quest.75C49B79D4A6A1E8.title: "Tirar e passar encantamentos"
+	quest.75C49B79D4A6A1E8.quest_subtitle: "Grind Enchantments"
+	quest.75C49B79D4A6A1E8.quest_desc: ["Ponha um item encantado e um &elivro comum&r no &erebolo&r: os encantamentos saem do item para o livro.", "", "Quer só um? Na &ebigorna&r, ponha o item e um livro comum: escolha &aqual encantamento&r passar.", "", "Depois junte o livro com outro item na bigorna."]
 	quest.1DF15A7537E1459C.title: "Saco de dormir"
 	quest.1DF15A7537E1459C.quest_subtitle: "Comforts"
 	quest.1DF15A7537E1459C.quest_desc: ["O &esaco de dormir&r passa a noite sem mudar o seu ponto de renascimento. Perfeito para viagens.", "", "A &erede&r faz o contrário: dorme de dia."]

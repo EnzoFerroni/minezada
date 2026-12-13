@@ -1,0 +1,8 @@
+name = "Enchantment Transfer"
+filename = "enchantmenttransfer-neoforge-1.21.1-0.0.8.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/VLBJHtK0/versions/9Pjt3c15/enchantmenttransfer-neoforge-1.21.1-0.0.8.jar"
+hash-format = "sha1"
+hash = "31b7867768e473e4dff906b07bbdae23537ce8cf"
