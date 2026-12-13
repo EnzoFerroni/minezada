@@ -188,6 +188,18 @@
 	quest.1178F8EBA7F42E61.title: "Mundo sozinho"
 	quest.1178F8EBA7F42E61.quest_subtitle: "Treinar sem o servidor"
 	quest.1178F8EBA7F42E61.quest_desc: ["Este livro também funciona em &emundo sozinho&r (Um jogador). O progresso é de cada mundo: o do servidor não mistura com o seu.", "", "Bom para testar uma máquina antes de construir no servidor."]
+	quest.5C6CE0818FCB2627.title: "Informações na tela"
+	quest.5C6CE0818FCB2627.quest_subtitle: "BoccHUD"
+	quest.5C6CE0818FCB2627.quest_desc: ["O &eBoccHUD&r escreve no canto da tela coordenadas, direção, bioma, hora e o que mais você quiser.", "", "Aperte &eH&r para ligar e desligar. Segure &eH&r e aperte &eC&r para escolher o que aparece.", "", "Objetivo: ligar as informações e escolher pelo menos uma. Clique em &aConcluir&r."]
+	quest.6A77CD4E9A116D45.title: "Câmera no ombro"
+	quest.6A77CD4E9A116D45.quest_subtitle: "Shoulder Surfing"
+	quest.6A77CD4E9A116D45.quest_desc: ["Aperte &eF5&r: a câmera em terceira pessoa fica &apor cima do ombro&r, boa para construir e lutar.", "", "Segure o &ebotão lateral do mouse&r para olhar em volta enquanto anda.", "", "Objetivo: testar a câmera. Clique em &aConcluir&r."]
+	quest.3BB4E147310AB93E.title: "Descrição dos itens"
+	quest.3BB4E147310AB93E.quest_subtitle: "Cor da raridade"
+	quest.3BB4E147310AB93E.quest_desc: ["Passe o mouse em um item: a moldura da descrição e a borda do espaço no inventário mudam de cor conforme a &araridade&r.", "", "Branco é comum, amarelo é incomum, azul é raro e roxo é épico.", "", "Objetivo: achar um item de borda colorida. Clique em &aConcluir&r."]
+	quest.25EFC3F24F871763.title: "Estatísticas"
+	quest.25EFC3F24F871763.quest_subtitle: "Better Stats"
+	quest.25EFC3F24F871763.quest_desc: ["Na pausa (&eEsc&r), o botão &eEstatísticas&r abre uma tela mais completa: blocos quebrados, bichos mortos, distância andada e muito mais.", "", "Tem busca e filtro para achar o número que você quer.", "", "Objetivo: abrir a tela de estatísticas. Clique em &aConcluir&r."]
 	chapter.20F9F115F234992C.title: "Jogar junto"
 	chapter.20F9F115F234992C.chapter_subtitle: ["Terreno protegido, grupo com os amigos e emotes"]
 	quest.7D21D0370D9584DF.title: "Servidor de amigos"
@@ -1590,6 +1602,18 @@
 	quest.1688BCE995719CF1.quest_desc: ["Agache e clique com o botão direito em um aldeão sem profissão segurando uma &eespada&r: ele vira guarda."]
 	quest.434662E9600256AA.title: "Guarda ferido"
 	quest.434662E9600256AA.quest_desc: ["Os &eclérigos&r curam os guardas e os ferreiros consertam o equipamento deles."]
+	quest.4CF4EFC79D85E908.title: "Folhas somem"
+	quest.4CF4EFC79D85E908.quest_subtitle: "Leaves Be Gone"
+	quest.4CF4EFC79D85E908.quest_desc: ["Corte o tronco de uma árvore: as &efolhas&r somem logo depois, e as mudas e maçãs caem no chão.", "", "Objetivo: cortar uma árvore inteira. Clique em &aConcluir&r."]
+	quest.1AD5C2AA96CE775A.title: "Clique através da grama"
+	quest.1AD5C2AA96CE775A.quest_subtitle: "Reach Behind"
+	quest.1AD5C2AA96CE775A.quest_desc: ["Grama alta, flores e tochas não atrapalham mais: o clique &aatravessa&r e acerta o bloco ou o bicho de trás.", "", "Objetivo: quebrar um bloco atrás de grama alta. Clique em &aConcluir&r."]
+	quest.13A0BFF7FA066122.title: "Onde eu morri"
+	quest.13A0BFF7FA066122.quest_subtitle: "Death Finder"
+	quest.13A0BFF7FA066122.quest_desc: ["Quando você morre, o jogo mostra as &ecoordenadas&r de onde ficaram os seus itens.", "", "Os itens somem depois de 5 minutos no chão: volte rápido.", "", "&7O mapa grande (&eM&7) também marca o lugar.", "", "Clique em &aConcluir&r."]
+	quest.471FEAF5F258228D.title: "Barco e cama"
+	quest.471FEAF5F258228D.quest_subtitle: "Correções pequenas"
+	quest.471FEAF5F258228D.quest_desc: ["O &ebarco&r não quebra mais ao cair de certas alturas, e as &ecamas&r ficam mais leves e bonitas.", "", "Nada para fazer: só saber. Clique em &aConcluir&r."]
 	chapter.4336DF8ADFC764BF.title: "Create: energia"
 	chapter.4336DF8ADFC764BF.chapter_subtitle: ["Create Crafts and Additions: eletricidade"]
 	quest.047025B1EE2634F3.title: "Giro vira energia"
@@ -1779,6 +1803,24 @@
 	quest.7F73BF0CBE7A3444.quest_desc: ["As &efolhas caídas&r enfeitam o chão da floresta."]
 	quest.3897AC80E01AB795.title: "Ghast seco"
 	quest.3897AC80E01AB795.quest_desc: ["Ache um &eghast seco&r no Nether e ponha na água: ele vira um &eghast feliz&r, que você pode montar."]
+	quest.0605C375A867947E.title: "Vilas e caminhos"
+	quest.0605C375A867947E.quest_subtitle: "Moog"
+	quest.0605C375A867947E.quest_desc: ["Agora tem &evilas na selva e no pântano&r, e &ecaminhos de terra&r ligam vilas e estruturas.", "", "Perdido? Siga um caminho: ele leva a algum lugar.", "", "Objetivo: achar uma vila. Clique em &aConcluir&r quando achar."]
+	quest.6FDDBF122D241828.title: "Acampar"
+	quest.6FDDBF122D241828.quest_subtitle: "Let's Do Camping"
+	quest.6FDDBF122D241828.quest_desc: ["{image:camping:textures/item/marshmallow.png width:32 height:32 align:center}", "Barraca, mochila e churrasqueira para viagens longas. Aperte &eR&r em cada item para ver a receita.", "", "Clique em &aConcluir&r."]
+	quest.0FD4E7D03AD04BBB.title: "Barraca"
+	quest.0FD4E7D03AD04BBB.quest_desc: ["A &ebarraca&r é uma cama grande que você monta longe de casa.", "", "Objetivo: 1 barraca de qualquer cor."]
+	quest.3FC69846534798A1.title: "Mochila pequena"
+	quest.3FC69846534798A1.quest_desc: ["A &emochila pequena&r guarda itens extras. Coloque no chão ou carregue nas costas.", "", "Objetivo: 1 mochila pequena."]
+	quest.6DFE71A9DE3F6AD8.title: "Mochila de trilha"
+	quest.6DFE71A9DE3F6AD8.quest_desc: ["A &emochila de trilha&r guarda bem mais.", "", "Objetivo: 1 mochila de trilha."]
+	quest.143DB82EF358383A.title: "Churrasqueira"
+	quest.143DB82EF358383A.quest_desc: ["A &echurrasqueira&r assa comida sobre o carvão.", "", "Objetivo: 1 churrasqueira."]
+	quest.6F241118CAB08E0D.title: "Marshmallow assado"
+	quest.6F241118CAB08E0D.quest_desc: ["Espete um &emarshmallow&r em um graveto e segure perto do fogo.", "", "Objetivo: 1 marshmallow assado."]
+	quest.178B75253596F1FE.title: "Repelente"
+	quest.178B75253596F1FE.quest_desc: ["No pântano aparecem &cnuvens de mosquitos&r. O &erepelente&r espanta eles.", "", "Objetivo: 1 repelente."]
 	chapter.27715EDF11C7BB0D.title: "Masmorras e tesouros"
 	chapter.27715EDF11C7BB0D.chapter_subtitle: ["Masmorras, templos e minas reformulados"]
 	quest.32D94C7A6E9E47F3.title: "Baú só seu"

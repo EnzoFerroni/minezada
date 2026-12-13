@@ -474,6 +474,34 @@ $capitulos = @(
             ''
             'Bom para testar uma máquina antes de construir no servidor.'
         ) }
+        @{ t = 'Informações na tela'; mod = @('bocchud'); depois = 'Do seu jeito'; sub = 'BoccHUD'; d = @(
+            'O &eBoccHUD&r escreve no canto da tela coordenadas, direção, bioma, hora e o que mais você quiser.'
+            ''
+            'Aperte &eH&r para ligar e desligar. Segure &eH&r e aperte &eC&r para escolher o que aparece.'
+            ''
+            'Objetivo: ligar as informações e escolher pelo menos uma. Clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Câmera no ombro'; mod = @('shoulder-surfing-reloaded'); depois = 'Do seu jeito'; sub = 'Shoulder Surfing'; d = @(
+            'Aperte &eF5&r: a câmera em terceira pessoa fica &apor cima do ombro&r, boa para construir e lutar.'
+            ''
+            'Segure o &ebotão lateral do mouse&r para olhar em volta enquanto anda.'
+            ''
+            'Objetivo: testar a câmera. Clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Descrição dos itens'; mod = @('legendary-tooltips', 'item-borders'); depois = 'Do seu jeito'; sub = 'Cor da raridade'; d = @(
+            'Passe o mouse em um item: a moldura da descrição e a borda do espaço no inventário mudam de cor conforme a &araridade&r.'
+            ''
+            'Branco é comum, amarelo é incomum, azul é raro e roxo é épico.'
+            ''
+            'Objetivo: achar um item de borda colorida. Clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Estatísticas'; mod = @('better-stats'); depois = 'Do seu jeito'; sub = 'Better Stats'; d = @(
+            'Na pausa (&eEsc&r), o botão &eEstatísticas&r abre uma tela mais completa: blocos quebrados, bichos mortos, distância andada e muito mais.'
+            ''
+            'Tem busca e filtro para achar o número que você quer.'
+            ''
+            'Objetivo: abrir a tela de estatísticas. Clique em &aConcluir&r.'
+        ) }
     ) }
     @{ t = 'Jogar junto'; g = 'Começo'; icone = 'minecraft:player_head'; sub = 'Terreno protegido, grupo com os amigos e emotes'; m = @(
         @{ t = 'Servidor de amigos'; marco = $true; sub = 'Comece por aqui'; d = @(
@@ -2417,6 +2445,30 @@ $capitulos = @(
         ) }
         @{ t = 'Armar um guarda'; depois = 'Guardas da vila'; mod = @('guard-villagers'); d = @('Agache e clique com o botão direito em um aldeão sem profissão segurando uma &eespada&r: ele vira guarda.'); item = 'minecraft:iron_sword' }
         @{ t = 'Guarda ferido'; depois = 'Armar um guarda'; opcional = $true; mod = @('guard-villagers'); d = @('Os &eclérigos&r curam os guardas e os ferreiros consertam o equipamento deles.') }
+        @{ t = 'Folhas somem'; mod = @('leaves-be-gone'); depois = 'Minerar em bloco'; sub = 'Leaves Be Gone'; d = @(
+            'Corte o tronco de uma árvore: as &efolhas&r somem logo depois, e as mudas e maçãs caem no chão.'
+            ''
+            'Objetivo: cortar uma árvore inteira. Clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Clique através da grama'; mod = @('reach-behind'); depois = 'Minerar em bloco'; sub = 'Reach Behind'; d = @(
+            'Grama alta, flores e tochas não atrapalham mais: o clique &aatravessa&r e acerta o bloco ou o bicho de trás.'
+            ''
+            'Objetivo: quebrar um bloco atrás de grama alta. Clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Onde eu morri'; mod = @('death-finder'); depois = 'Minerar em bloco'; sub = 'Death Finder'; d = @(
+            'Quando você morre, o jogo mostra as &ecoordenadas&r de onde ficaram os seus itens.'
+            ''
+            'Os itens somem depois de 5 minutos no chão: volte rápido.'
+            ''
+            '&7O mapa grande (&eM&7) também marca o lugar.'
+            ''
+            'Clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Barco e cama'; mod = @('boat-break-fix', 'better-beds'); depois = 'Minerar em bloco'; opcional = $true; sub = 'Correções pequenas'; d = @(
+            'O &ebarco&r não quebra mais ao cair de certas alturas, e as &ecamas&r ficam mais leves e bonitas.'
+            ''
+            'Nada para fazer: só saber. Clique em &aConcluir&r.'
+        ) }
     ) }
     @{ t = 'Create: energia'; g = 'Tecnologia'; icone = 'createaddition:electric_motor'; sub = 'Create Crafts and Additions: eletricidade'; m = @(
         @{ t = 'Giro vira energia'; marco = $true; sub = 'Alternador'; d = @(
@@ -2640,6 +2692,49 @@ $capitulos = @(
         @{ t = 'Prateleira nova'; depois = 'Minecraft mais novo'; mod = @('vanillabackport'); d = @('A &eprateleira&r mostra até três itens.'); item = 'minecraft:oak_shelf' }
         @{ t = 'Folhas caídas'; depois = 'Prateleira nova'; opcional = $true; mod = @('vanillabackport'); d = @('As &efolhas caídas&r enfeitam o chão da floresta.'); item = 'minecraft:leaf_litter'; q = 8 }
         @{ t = 'Ghast seco'; depois = 'Minecraft mais novo'; mod = @('vanillabackport'); d = @('Ache um &eghast seco&r no Nether e ponha na água: ele vira um &eghast feliz&r, que você pode montar.'); item = 'minecraft:dried_ghast' }
+        @{ t = 'Vilas e caminhos'; mod = @('mmv-moogs-missing-villages', 'mp-moogs-paths'); depois = 'Pé na estrada'; sub = 'Moog'; d = @(
+            'Agora tem &evilas na selva e no pântano&r, e &ecaminhos de terra&r ligam vilas e estruturas.'
+            ''
+            'Perdido? Siga um caminho: ele leva a algum lugar.'
+            ''
+            'Objetivo: achar uma vila. Clique em &aConcluir&r quando achar.'
+        ) }
+        @{ t = 'Acampar'; mod = @('lets-do-camping'); depois = 'Pé na estrada'; marco = $true; sub = "Let's Do Camping"; d = @(
+            '{image:camping:textures/item/marshmallow.png width:32 height:32 align:center}'
+            'Barraca, mochila e churrasqueira para viagens longas. Aperte &eR&r em cada item para ver a receita.'
+            ''
+            'Clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Barraca'; depois = 'Acampar'; d = @(
+            'A &ebarraca&r é uma cama grande que você monta longe de casa.'
+            ''
+            'Objetivo: 1 barraca de qualquer cor.'
+        ); item = 'camping:tent_white' }
+        @{ t = 'Mochila pequena'; depois = 'Barraca'; d = @(
+            'A &emochila pequena&r guarda itens extras. Coloque no chão ou carregue nas costas.'
+            ''
+            'Objetivo: 1 mochila pequena.'
+        ); item = 'camping:small_backpack' }
+        @{ t = 'Mochila de trilha'; depois = 'Mochila pequena'; d = @(
+            'A &emochila de trilha&r guarda bem mais.'
+            ''
+            'Objetivo: 1 mochila de trilha.'
+        ); item = 'camping:large_backpack' }
+        @{ t = 'Churrasqueira'; depois = 'Acampar'; d = @(
+            'A &echurrasqueira&r assa comida sobre o carvão.'
+            ''
+            'Objetivo: 1 churrasqueira.'
+        ); item = 'camping:grill' }
+        @{ t = 'Marshmallow assado'; depois = 'Churrasqueira'; forma = 'heart'; d = @(
+            'Espete um &emarshmallow&r em um graveto e segure perto do fogo.'
+            ''
+            'Objetivo: 1 marshmallow assado.'
+        ); item = 'camping:roasted_marshmallow' }
+        @{ t = 'Repelente'; depois = 'Acampar'; opcional = $true; d = @(
+            'No pântano aparecem &cnuvens de mosquitos&r. O &erepelente&r espanta eles.'
+            ''
+            'Objetivo: 1 repelente.'
+        ); item = 'camping:mosquito_repellent' }
     ) }
     @{ t = 'Masmorras e tesouros'; g = 'Aventura'; icone = 'artifacts:cloud_in_a_bottle'; sub = 'Masmorras, templos e minas reformulados'; m = @(
         @{ t = 'Baú só seu'; marco = $true; d = @(
