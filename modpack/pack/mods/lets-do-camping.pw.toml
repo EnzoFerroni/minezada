@@ -1,0 +1,8 @@
+name = "[Let's Do] Camping"
+filename = "letsdo-camping-neoforge-2.1.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/uJXTNuf0/versions/E6IomKUw/letsdo-camping-neoforge-2.1.7.jar"
+hash-format = "sha1"
+hash = "083a132482146d1c689cc5e7b7af1bbe6c945616"
