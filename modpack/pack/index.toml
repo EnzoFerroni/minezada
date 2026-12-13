@@ -36,11 +36,6 @@ hash = "f779495a23d9fa1c80a941d6790db86f7cabedaca1b8e3331b4d6235cfcf1209"
 metafile = true
 
 [[files]]
-file = "mods/advancement-plaques.pw.toml"
-hash = "7352928127d6c2ee173cea3bd2933cc34762550c8903dcb2763b092f800b20d7"
-metafile = true
-
-[[files]]
 file = "mods/aether.pw.toml"
 hash = "ee0793ec5d025f9101737934684bd5a16ca64843f460df7053b05c9a5f8830cb"
 metafile = true
@@ -796,11 +791,6 @@ hash = "e355d6554d64161071d8479f1c1c26e62ea34fc63d94c61d22f7047bb087d59b"
 metafile = true
 
 [[files]]
-file = "mods/inventory-profiles-next.pw.toml"
-hash = "b6c0535ffc567842a2b26dacebbe036c61618525f9b91d4c3801373606f43248"
-metafile = true
-
-[[files]]
 file = "mods/iris.pw.toml"
 hash = "22e42f4b5a9756e24b499687ec5735479c8453b9cea53f5a83241ef967fa65a1"
 metafile = true
@@ -933,11 +923,6 @@ metafile = true
 [[files]]
 file = "mods/lets-do-wildernature.pw.toml"
 hash = "b35eda0c750b54ba871510b9d9340823d12faff678eee5ece8a3a2d843630641"
-metafile = true
-
-[[files]]
-file = "mods/libipn.pw.toml"
-hash = "27abe179f7e606bb1e1b572826de12262d6e7a3c7a89c24fdd27fd88171537d1"
 metafile = true
 
 [[files]]
@@ -1158,11 +1143,6 @@ metafile = true
 [[files]]
 file = "mods/netherportalfix.pw.toml"
 hash = "5b2e3fb3a5f2728791a1c827e6db4e9e1076779a13e56658da2fcecfa7f84d43"
-metafile = true
-
-[[files]]
-file = "mods/new-health-bars.pw.toml"
-hash = "95927f29ab45679f871b0ff742b3c591f5a7902a0eb90ec21983caac7a85b043"
 metafile = true
 
 [[files]]
@@ -2582,7 +2562,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "32f51a55e34750f26e3c87d44f673895d48ed3fee72442c4558573cde34a999e"
+hash = "f183d57df4024c8205a13804ff8060acf740e79a90580b6a84b23eebcc86719f"
 
 [[files]]
 file = "servers.dat"
