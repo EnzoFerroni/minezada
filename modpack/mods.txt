@@ -225,17 +225,14 @@ carry-on | Pegue baús e animais no colo (Shift + botão direito com as mãos va
 clumps | Junta as bolinhas de XP em uma só: menos lag.
 comforts | Saco de dormir e rede: dormir sem mudar o ponto de renascimento.
 trade-cycling | Botão para trocar as ofertas de um aldeão que ainda não negociou.
-inventory-profiles-next | Organiza o inventário e os baús com um botão e move itens em massa.
 shoulder-surfing-reloaded | Câmera em terceira pessoa (F5) por cima do ombro; segure o botão lateral do mouse para olhar em volta andando.
 legendary-tooltips | Descrição dos itens com moldura bonita conforme a raridade.
 item-borders | Borda colorida no slot conforme a raridade do item.
-advancement-plaques | Aviso de conquista mais bonito no topo da tela.
 better-stats | Tela de estatísticas mais completa e fácil de ler.
 better-beds | Camas mais leves e bonitas.
 leaves-be-gone | As folhas somem logo depois de cortar a árvore.
 boat-break-fix | Corrige o barco que quebra ao cair de certas alturas.
 reach-behind | O clique atravessa grama, flores e tochas e acerta o bloco de trás.
-new-health-bars | Barra de vida em cima dos mobs.
 death-finder | Ao morrer, mostra onde ficaram os seus itens.
 easy-magic |A mesa de encantamento mostra exatamente quais encantamentos vai dar, deixa trocar as opções e guarda o item e o lápis-lazúli.
 grind-enchantments | No rebolo: tire os encantamentos de um item para um livro, para passar a outro item.

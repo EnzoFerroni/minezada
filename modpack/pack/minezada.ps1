@@ -37,6 +37,12 @@ $teclas = @(
     @('key_iris.keybind.toggleShaders', 'key.keyboard.k:ALT', 'key.keyboard.k'),
     # Emotes e menu de terreno em teclas livres (o B dos emotes abre a mochila).
     @('key_key.emotecraft.fastchoose', 'key.keyboard.b', 'key.keyboard.period'),
+    # G: Curios fica sozinho; modo do jetpack, grupos, hamster, gadgets e portal saem.
+    @('key_key.mekanism.chest_mode', 'key.keyboard.g', 'key.keyboard.g:SHIFT'),
+    @('key_gui.xaero_pac_key_open_party_screen', 'key.keyboard.g', 'key.keyboard.comma:SHIFT'),
+    @('key_key.adorablehamsterpets.throw_hamster', 'key.keyboard.g', 'key.keyboard.semicolon'),
+    @('key_key.buildinggadgets2.settings_menu', 'key.keyboard.g', 'key.keyboard.y:SHIFT'),
+    @('key_aperture_innovations.portal_gun.pick_up', 'key.keyboard.g', 'key.keyboard.o:SHIFT'),
     @('key_gui.xaero_pac_key_open_menu', 'key.keyboard.apostrophe', 'key.keyboard.comma')
 )
 # Jogo em portugues por padrao: so quando ainda nao tem idioma (quem trocou para ingles continua em ingles).
