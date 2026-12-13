@@ -1954,6 +1954,20 @@ $capitulos = @(
             ''
             'A bigorna não tem mais o limite de "Caro demais" (&eEasy Anvils&r).'
         ) }
+        @{ t = 'Encantar sem surpresa'; mod = @('easy-magic', 'enchanted-book-redesign'); depois = 'Encantamentos explicados'; sub = 'Easy Magic'; d = @(
+            'Na &emesa de encantamento&r, passe o mouse nas 3 opções: ela mostra &atodos os encantamentos&r que vão sair, não só o primeiro.'
+            ''
+            'Não gostou? O botão ao lado &etroca as opções&r. O item e o lápis-lazúli ficam guardados na mesa.'
+            ''
+            'Cada &elivro encantado&r tem uma cor conforme onde serve: arma, armadura ou ferramenta.'
+        ) }
+        @{ t = 'Tirar e passar encantamentos'; mod = @('grind-enchantments', 'enchantment-transfer'); depois = 'Encantar sem surpresa'; sub = 'Grind Enchantments'; d = @(
+            'Ponha um item encantado e um &elivro comum&r no &erebolo&r: os encantamentos saem do item para o livro.'
+            ''
+            'Quer só um? Na &ebigorna&r, ponha o item e um livro comum: escolha &aqual encantamento&r passar.'
+            ''
+            'Depois junte o livro com outro item na bigorna.'
+        ) }
         @{ t = 'Saco de dormir'; depois = 'Minerar em bloco'; sub = 'Comforts'; d = @(
             'O &esaco de dormir&r passa a noite sem mudar o seu ponto de renascimento. Perfeito para viagens.'
             ''

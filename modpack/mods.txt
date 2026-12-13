@@ -213,7 +213,11 @@ carry-on | Pegue baús e animais no colo (Shift + botão direito com as mãos va
 clumps | Junta as bolinhas de XP em uma só: menos lag.
 comforts | Saco de dormir e rede: dormir sem mudar o ponto de renascimento.
 trade-cycling | Botão para trocar as ofertas de um aldeão que ainda não negociou.
-easy-anvils | Bigorna sem o limite de "Caro demais" e com nomes coloridos.
+easy-magic | A mesa de encantamento mostra exatamente quais encantamentos vai dar, deixa trocar as opções e guarda o item e o lápis-lazúli.
+grind-enchantments | No rebolo: tire os encantamentos de um item para um livro, para passar a outro item.
+enchantment-transfer | Na bigorna: passe um encantamento escolhido de um item para um livro.
+enchanted-book-redesign | Livros encantados com cores diferentes conforme onde servem (arma, armadura, ferramenta).
+easy-anvils |Bigorna sem o limite de "Caro demais" e com nomes coloridos.
 corpse | Ao morrer, seus itens ficam guardados num corpo no lugar da morte, sem sumir.
 emotecraft | Emotes e dancinhas: abra a roda de emotes pela tecla e escolha um (todo mundo no servidor vê).
 visual-workbench | Os itens aparecem em cima da bancada de trabalho enquanto você monta.
@@ -277,6 +281,9 @@ sodium-extra | Mais opções de vídeo (contador de FPS, neblina, animações) p
 dynamic-fps | Baixa o FPS quando o jogo está minimizado ou em segundo plano: menos calor e bateria.
 moreculling | Deixa de desenhar faces de blocos que você não vê (folhas, vidro): mais FPS.
 chunky | Pré-gera o mundo no servidor para não travar ao explorar terreno novo.
+lmd | Let Me Despawn: mob que pegou um item some normalmente (devolve o item no chão), menos mobs acumulados.
+servercore | Servidor mais leve: otimiza o tick de mobs, itens e o spawn.
+structure-layout-optimizer | Gera estruturas (vilas, torres, ruínas) mais rápido ao explorar terreno novo.
 spark | Mede o desempenho do servidor e do jogo para achar o que pesa.
 cf:1091339 | AllTheLeaks: conserta vazamentos de memória do jogo e dos mods (sessões longas sem encher a RAM).
 sodium | Deixa o jogo muito mais leve e com mais FPS.

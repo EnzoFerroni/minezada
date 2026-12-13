@@ -61,6 +61,11 @@ hash = "4342ec55ec991439eee75b1bdd359e0aa3d35b69516fe104b1b6ad2f52ba5670"
 metafile = true
 
 [[files]]
+file = "mods/almanac.pw.toml"
+hash = "dce3514e335e673902aca322ddf71f3a40a10ca4b4396f8116d4e050ce538e47"
+metafile = true
+
+[[files]]
 file = "mods/alternate-current.pw.toml"
 hash = "342b4b0a88972f244aa1d279ecf800775db2bda6a6f3a4a66a080c4c625ac949"
 metafile = true
@@ -506,13 +511,28 @@ hash = "9b825405ec04b3b440f657cb1f7ec28875643528f376a6071673792a33c77194"
 metafile = true
 
 [[files]]
+file = "mods/easy-magic.pw.toml"
+hash = "6b3e06aa895f67de4cee89699ced58d8d3af204d59a68d98594e42a670c908a4"
+metafile = true
+
+[[files]]
 file = "mods/emotecraft.pw.toml"
 hash = "8435a15db9ac6b1a2e2107b72cbf74405b18c4ae20ffdf61d49abf9007f5446c"
 metafile = true
 
 [[files]]
+file = "mods/enchanted-book-redesign.pw.toml"
+hash = "3a2070cc2da8fcf89c089f98f58761635a13a62ea7518691d9c3f8530aaad726"
+metafile = true
+
+[[files]]
 file = "mods/enchantment-descriptions.pw.toml"
 hash = "a75b45d0efec56325e866ed642e2bb12519613b3667303116760e757d70c8da0"
+metafile = true
+
+[[files]]
+file = "mods/enchantment-transfer.pw.toml"
+hash = "29de8208b821f5cf337e7102052736f5f70981680d7ae68306eb13b59b4bd9a8"
 metafile = true
 
 [[files]]
@@ -668,6 +688,11 @@ metafile = true
 [[files]]
 file = "mods/glitchcore.pw.toml"
 hash = "1dc2a4ba680137a58147d6300a12a07766213e27f35c12cf4b3e46edd48e7dc2"
+metafile = true
+
+[[files]]
+file = "mods/grind-enchantments.pw.toml"
+hash = "e9f757c21e2953e7637cda1c2d606e589e2747ddf5eb1917592f3c19087bae3c"
 metafile = true
 
 [[files]]
@@ -833,6 +858,11 @@ metafile = true
 [[files]]
 file = "mods/lithostitched.pw.toml"
 hash = "c10053de273fc248bf5ec362d9e8879f76af76eff96f352a4ea62ff47bd87525"
+metafile = true
+
+[[files]]
+file = "mods/lmd.pw.toml"
+hash = "2b9cb3277e8d1522eb473220e75ac82e35061d9f34fec89fe608ada63b14398a"
 metafile = true
 
 [[files]]
@@ -1178,6 +1208,11 @@ metafile = true
 [[files]]
 file = "mods/serene-seasons-plus.pw.toml"
 hash = "373f94cf1b9376c926d1b935901fe6c2d1aec1e4afb49d441e1bde27de081ae0"
+metafile = true
+
+[[files]]
+file = "mods/servercore.pw.toml"
+hash = "88aade48d6229c44d03388319663f4cdc0bf73617ade7aafd6abadab85bb830c"
 metafile = true
 
 [[files]]
@@ -2285,7 +2320,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "2800decd4ce42c04f42a7719bb8d978f01ee5a0db0a8b3be4cae96c845a9188c"
+hash = "32f51a55e34750f26e3c87d44f673895d48ed3fee72442c4558573cde34a999e"
 
 [[files]]
 file = "servers.dat"

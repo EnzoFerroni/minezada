@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-39 capitulos, 816 missoes. Mods: 155 ok, 0 abaixo da meta, 1 faltando, 106 sem necessidade de missao. Traducao: 1 mods abaixo de 100% em pt-BR.
+39 capitulos, 818 missoes. Mods: 159 ok, 0 abaixo da meta, 1 faltando, 109 sem necessidade de missao. Traducao: 2 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -191,7 +191,11 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Qualidade de vida | Cut Through (`cut-through`) | 0 | 1/1 | ok | - | Utilidades |
 | Qualidade de vida | Double Doors (`double-doors`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | - |  |
 | Qualidade de vida | Easy Anvils (`easy-anvils`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
+| Qualidade de vida | Easy Magic (`easy-magic`) | 0 | 1/1 | ok | 100% | Utilidades |
 | Qualidade de vida | Emotecraft (`emotecraft`) | 0 | 1/1 | ok | 100% | Jogar junto |
+| Qualidade de vida | Enchanted Book Redesign (`enchanted-book-redesign`) | 0 | 1/1 | ok | - | Utilidades |
+| Qualidade de vida | Enchantment Transfer (`enchantment-transfer`) | 0 | 1/1 | ok | 0% | Utilidades |
+| Qualidade de vida | Grind enchantments (`grind-enchantments`) | 0 | 1/1 | ok | - | Utilidades |
 | Qualidade de vida | Trade Cycling (`trade-cycling`) | 0 | 1/1 | ok | 100% | Utilidades |
 | Qualidade de vida | Visual Workbench (`visual-workbench`) | 0 | 1/1 | ok | 100% | Utilidades |
 | Servidor e login | BlueMap (`bluemap`) | 0 | 0/1 | nao precisa (servidor, login ou skin) | - |  |
