@@ -133,6 +133,15 @@ if [ ! -f .minezada-xaero-2 ]; then
   done
   : > .minezada-xaero-2
 fi
+# Uma vez por jogador: tira pontos repetidos (mesma posicao no mesmo conjunto). O mod de compatibilidade das
+# waystones, que saiu, mandava o mesmo ponto de novo a cada ativacao.
+if [ ! -f .minezada-pontos-1 ]; then
+  find xaero/minimap -name '*.txt' -path '*dim%*' 2>/dev/null | while IFS= read -r f; do
+    awk -F: '!/^waypoint:/ { print; next } { k = $4 ":" $5 ":" $6 ":" $10; if (!(k in visto)) { visto[k] = 1; print } }' "$f" > "$f.novo" \
+      && mv -f "$f.novo" "$f"
+  done
+  : > .minezada-pontos-1
+fi
 # Mac: a janela de carregamento do NeoForge deixa o jogo desenhado em 1/4 da janela (tela Retina). Sem ela fica certo.
 # Na primeira abertura o arquivo ainda nao existe: o NeoForge completa o resto das opcoes.
 if [ "$(uname -s)" = "Darwin" ]; then

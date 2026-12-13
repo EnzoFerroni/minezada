@@ -122,6 +122,21 @@ if (-not (Test-Path .minezada-xaero-2)) {
     }
     New-Item -ItemType File .minezada-xaero-2 | Out-Null
 }
+# Uma vez por jogador: tira pontos repetidos (mesma posicao no mesmo conjunto). O mod de compatibilidade das
+# waystones, que saiu, mandava o mesmo ponto de novo a cada ativacao.
+if (-not (Test-Path .minezada-pontos-1)) {
+    foreach ($f in Get-ChildItem xaero/minimap -Recurse -File -Filter '*.txt' -ErrorAction SilentlyContinue | Where-Object { $_.DirectoryName -like '*dim%*' }) {
+        $visto = @{}
+        $linhas = foreach ($l in [IO.File]::ReadAllLines($f.FullName)) {
+            if ($l -notlike 'waypoint:*') { $l; continue }
+            $c = $l.Split(':')
+            $k = "$($c[3]):$($c[4]):$($c[5]):$($c[9])"
+            if (-not $visto.ContainsKey($k)) { $visto[$k] = 1; $l }
+        }
+        [IO.File]::WriteAllLines($f.FullName, [string[]]$linhas)
+    }
+    New-Item -ItemType File .minezada-pontos-1 | Out-Null
+}
 foreach ($a in $ajustes) {
     if (-not (Test-Path $a[0])) { continue }
     $t = [IO.File]::ReadAllText("$PWD\$($a[0])")
