@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-38 capitulos, 807 missoes. Mods: 155 ok, 0 abaixo da meta, 0 faltando, 105 sem necessidade de missao. Traducao: 0 mods abaixo de 100% em pt-BR.
+38 capitulos, 807 missoes. Mods: 154 ok, 0 abaixo da meta, 0 faltando, 105 sem necessidade de missao. Traducao: 0 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -163,7 +163,6 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Mapas e viagem | Ping Wheel (`ping-wheel`) | 0 | 2/1 | ok | 100% | Jogar junto, Primeiros passos |
 | Mapas e viagem | Waystones (`waystones`) | 58 | 5/5 | ok | 100% | Explorar, Primeiros passos |
 | Mapas e viagem | Xaero's Minimap (`xaeros-minimap`) | 0 | 2/1 | ok | 100% | Configurar o jogo, Primeiros passos |
-| Mapas e viagem | Xaero's Minimap & World Map - Waystones Compatibility (`xaeros-minimap-world-map-waystones-compatibility-forge`) | 0 | 5/1 | ok | - | Explorar, Primeiros passos |
 | Mapas e viagem | Xaero's World Map (`xaeros-world-map`) | 0 | 2/1 | ok | 100% | Configurar o jogo, Primeiros passos |
 | Mobs e animais | [Let's Do] WilderNature (`lets-do-wildernature`) | 53 | 6/5 | ok | 100% | Animais, Bichos do mundo |
 | Mobs e animais | Adorable Hamster Pets (`adorable-hamster-pets`) | 54 | 19/5 | ok | 100% | Animais, Construir, Cozinha e fazenda, Volta ao mundo |
