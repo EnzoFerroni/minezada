@@ -113,6 +113,16 @@ $capitulos = @(
             ''
             'Tecla em vermelho está em conflito com outra.'
         ) }
+        @{ t = 'Para que serve?'; mod = @('item-descriptions'); depois = 'Bem-vindo ao Minezada'; sub = 'Item Descriptions'; d = @(
+            'Achou um item, bloco ou bicho e não sabe para que serve? Passe o mouse nele e segure &eCtrl&r: aparece uma explicação curta.'
+            ''
+            'Para a receita, aperte &eR&r no mesmo item (JEI).'
+        ) }
+        @{ t = 'Um livro para todos'; depois = 'Para que serve?'; sub = 'Tomo Akáshico'; opcional = $true; d = @(
+            'Muitos mods têm um &elivro de guia&r. Em vez de carregar todos, faça o &eTomo Akáshico&r (livro + estante) e junte os livros nele na mesa de trabalho.'
+            ''
+            'Objetivo: fazer o Tomo Akáshico.'
+        ); item = 'akashictome:tome' }
     ) }
     @{ t = 'Jornada'; g = 'Começo'; icone = 'minecraft:filled_map'; sub = 'Um caminho sugerido pelo pack inteiro'; m = @(
         @{ t = 'O caminho'; marco = $true; sub = 'Comece por aqui se não sabe para onde ir'; d = @(
@@ -169,7 +179,7 @@ $capitulos = @(
             'No Nether você acha blaze, quartzo e fortalezas. Vale ver &aNether e End&r, a segunda parte do &aMekanism&r (minério em dobro e em triplo) e os &afluidos do Create&r (lava e vapor).'
         ); dim = 'minecraft:the_nether' }
         @{ t = '> Nether e End'; link = 'Nether e End > Fortaleza do Nether'; depois = 'Nether' }
-        @{ t = '> Mekanism 2'; link = 'Mekanism 2: minérios > Câmara de enriquecimento'; depois = 'Nether' }
+        @{ t = '> Mekanism 2'; link = 'Mekanism 2: processar minério > Nível 1: dobrar'; depois = 'Nether' }
         @{ t = '> Create 4'; link = 'Create 4: fluidos e vapor > Canos'; depois = 'Nether' }
         @{ t = 'Outros mundos'; depois = 'Nether'; sub = 'Céu, floresta, subsolo e estrelas'; d = @(
             'O pack tem várias dimensões novas. Cada uma tem bichos, chefes e itens só dela.'
@@ -200,6 +210,64 @@ $capitulos = @(
             ''
             'Agora é escolher um capítulo e ir até o fim dele. Boa sorte.'
         ); mata = 'minecraft:ender_dragon'; p = 'minecraft:nether_star'; xp = 500 }
+    ) }
+    @{ t = 'Estrela da Minezada'; g = 'Começo'; icone = 'minecraft:nether_star'; sub = 'A meta do livro: um item-chave de cada caminho'; m = @(
+        @{ t = 'A Estrela'; marco = $true; sub = 'Leia antes'; d = @(
+            'A &eEstrela da Minezada&r é a meta final do livro. Para ganhar, junte &eum item-chave de cada caminho&r: tecnologia, animais, dimensões e aventura.'
+            ''
+            'São três trilhas: tecnologia, dimensões e aventura. Cada item diz de qual capítulo ele vem. Faça os capítulos na ordem que quiser e volte aqui para entregar.'
+            ''
+            'Jogando em grupo, cada amigo pode buscar uma parte.'
+            ''
+            'Quando terminar de ler, clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Mecanismo de precisão'; depois = 'A Estrela'; d = @(
+            'Vem do capítulo &aCreate 3: era do latão&r.'
+        ); item = 'create:precision_mechanism' }
+        @{ t = 'Cronograma de trem'; d = @(
+            'Vem do capítulo &aCreate 5: trens&r.'
+        ); item = 'create:schedule' }
+        @{ t = 'Câmara de injeção'; d = @(
+            'Vem do capítulo &aMekanism 2: processar minério&r.'
+        ); item = 'mekanism:chemical_injection_chamber' }
+        @{ t = 'Parte da tecnologia'; d = @(
+            'Os três itens desta parte estão entregues.'
+            ''
+            'Clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Martelo do Aether'; depois = 'A Estrela'; d = @(
+            'Vem do capítulo &aAether&r.'
+        ); item = 'aether:hammer_of_kingbdogz' }
+        @{ t = 'Mesa de desfazer'; d = @(
+            'Vem do capítulo &aTwilight Forest&r.'
+        ); item = 'twilightforest:uncrafting_table' }
+        @{ t = 'Infusor do Undergarden'; d = @(
+            'Vem do capítulo &aUndergarden&r.'
+        ); item = 'undergarden:infuser' }
+        @{ t = 'Parte das dimensões'; d = @(
+            'Os três itens desta parte estão entregues.'
+            ''
+            'Clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Livro dos bichos'; depois = 'A Estrela'; d = @(
+            'Vem do capítulo &aAnimais&r.'
+        ); item = 'alexsmobs:animal_dictionary' }
+        @{ t = 'Asas do End'; d = @(
+            'Vem do capítulo &aNether e End&r.'
+        ); item = 'minecraft:elytra' }
+        @{ t = 'Traje espacial'; d = @(
+            'Vem do capítulo &aEspaço&r.'
+        ); item = 'ad_astra:netherite_space_suit' }
+        @{ t = 'Parte da aventura'; d = @(
+            'Os três itens desta parte estão entregues.'
+            ''
+            'Clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Estrela da Minezada'; depois = @('Parte da tecnologia', 'Parte das dimensões', 'Parte da aventura'); marco = $true; xp = 1000; sub = 'Você zerou o Minezada'; d = @(
+            'Você passou por todos os caminhos do pack. Parabéns!'
+            ''
+            'Clique em &aConcluir&r para receber a estrela.'
+        ); p = 'minecraft:nether_star'; n = 1 }
     ) }
     @{ t = 'Configurar o jogo'; g = 'Começo'; icone = 'minecraft:comparator'; sub = 'Deixe o jogo do seu jeito: gráfico, mapa, teclas e pacotes'; m = @(
         @{ t = 'Do seu jeito'; marco = $true; sub = 'Nada aqui é obrigatório'; d = @(
@@ -1350,6 +1418,78 @@ $capitulos = @(
             'Coloque uma &esela&r e monte: &eespaço&r sobe, &eShift&r desce. O &eapito&r chama o dragão de longe.'
         ); conquista = 'dmr:tame_dragon'; p = 'minecraft:saddle' }
     ) }
+    @{ t = 'Bichos em um bloco'; g = 'Começo'; icone = 'easy_villagers:iron_farm'; sub = 'Aldeões, golens e fazendas sem bicho solto'; m = @(
+        @{ t = 'Fazenda sem bagunça'; marco = $true; sub = 'Leia antes'; mod = @('easy-villagers', 'easy-mob-farm'); d = @(
+            'Fazendas de bicho normais precisam de muito espaço e deixam o servidor lento.'
+            ''
+            'Aqui você guarda o &ebicho dentro de um bloco&r: o aldeão vira item, o golem trabalha em uma caixa, a vaca dá leite e carne dentro de uma máquina.'
+            ''
+            'Quando terminar de ler, clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Aldeão no bolso'; depois = 'Fazenda sem bagunça'; sub = 'Easy Villagers'; d = @(
+            'Agache (&eShift&r) e clique com o botão direito em um &ealdeão&r: ele vira um item. Clique no chão para soltar.'
+            ''
+            'Objetivo: pegar um aldeão.'
+        ); item = 'easy_villagers:villager' }
+        @{ t = 'Troca segura'; depois = 'Aldeão no bolso'; d = @(
+            'O &ebloco de troca&r guarda o aldeão: ele não foge, não leva dano e repõe as trocas sozinho.'
+            ''
+            'Ponha o aldeão dentro e uma estação de trabalho (ex.: mesa de cartografia) para dar a profissão.'
+            ''
+            'Objetivo: fazer o bloco de troca.'
+        ); item = 'easy_villagers:trader' }
+        @{ t = 'Troca automática'; depois = 'Troca segura'; opcional = $true; d = @(
+            'O &etrocador automático&r faz a troca sozinho. Ponha os itens por cima com um funil e tire o resultado por baixo.'
+        ); item = 'easy_villagers:auto_trader' }
+        @{ t = 'Golem em uma caixa'; depois = 'Aldeão no bolso'; marco = $true; sub = 'Ferro sem fim'; d = @(
+            'A &efazenda de ferro&r tem um aldeão e um zumbi dentro: o aldeão chama um golem e o golem solta &eferro&r.'
+            ''
+            'Ponha um funil e um baú embaixo para juntar o ferro.'
+            ''
+            'Objetivo: fazer a fazenda de ferro.'
+        ); item = 'easy_villagers:iron_farm'; p = 'minecraft:hopper' }
+        @{ t = 'Horta com aldeão'; depois = 'Aldeão no bolso'; opcional = $true; d = @(
+            'O &efazendeiro&r em um bloco: um aldeão planta e colhe dentro dele.'
+        ); item = 'easy_villagers:farmer' }
+        @{ t = 'Mais aldeões'; depois = 'Aldeão no bolso'; opcional = $true; d = @(
+            'O &ecriadouro&r faz bebês com dois aldeões e comida. O &eincubador&r faz o bebê crescer.'
+        ); item = 'easy_villagers:breeder' }
+        @{ t = 'Ferramenta de captura'; depois = 'Fazenda sem bagunça'; sub = 'Mob Capturing Tool'; d = @(
+            'Clique em quase qualquer bicho com a &eferramenta de captura&r: ele fica guardado dentro. Clique em um bloco para soltar.'
+            ''
+            'Chefes não entram. Bom para levar pets e animais para casa.'
+            ''
+            'Objetivo: fazer a ferramenta de captura.'
+        ); item = 'mobcapturingtool:mob_capturing_tool' }
+        @{ t = 'Rede de captura'; depois = 'Fazenda sem bagunça'; sub = 'Easy Mob Farm'; d = @(
+            'A &erede de captura&r pega um bicho e guarda em um &ecartão&r para a fazenda. Bicho forte precisa estar fraco antes (bata nele primeiro).'
+            ''
+            'Tem redes melhores para bichos maiores: gaiola de ferro, cristal e corrente. Veja no JEI.'
+            ''
+            'Objetivo: fazer a rede de captura.'
+        ); item = 'easy_mob_farm:enduring_capture_net' }
+        @{ t = 'Primeiro bicho capturado'; depois = 'Rede de captura'; d = @(
+            'Clique em um bicho com a rede. Ele vira um &ecartão com o bicho&r.'
+            ''
+            'Capturou? Clique em &aConcluir&r.'
+        ); mod = @('easy-mob-farm') }
+        @{ t = 'Fazenda de bicho'; depois = 'Primeiro bicho capturado'; marco = $true; sub = 'Drops sem bicho solto'; d = @(
+            'Ponha o cartão na &efazenda&r. Ela produz os drops do bicho sem ele existir no mundo.'
+            ''
+            'Cada fazenda dá bônus para um tipo: a das planícies para vaca, porco, ovelha e galinha; a da caverna para monstros comuns; tem de deserto, selva, oceano, Nether e End. Veja todas no JEI.'
+            ''
+            'Objetivo: fazer a fazenda das planícies.'
+        ); item = 'easy_mob_farm:animal_plains_farm' }
+        @{ t = 'Fazenda de monstros'; depois = 'Fazenda de bicho'; d = @(
+            'A &efazenda de caverna&r recebe zumbi, esqueleto, aranha e outros monstros comuns: osso, flecha, linha e pólvora sem sair de casa.'
+        ); item = 'easy_mob_farm:monster_plains_cave_farm' }
+        @{ t = 'Melhorias da fazenda'; depois = 'Fazenda de bicho'; opcional = $true; d = @(
+            'As &emelhorias&r vão nos espaços da fazenda: velocidade, experiência, sorte e outras. Passe o mouse para ver o que cada uma faz.'
+        ); item = 'easy_mob_farm:experience_enhancement' }
+        @{ t = 'Fichário de cartões'; depois = 'Primeiro bicho capturado'; opcional = $true; d = @(
+            'O &efichário&r guarda muitos cartões em um espaço só, com busca.'
+        ); item = 'easy_mob_farm:card_binder' }
+    ) }
     @{ t = 'Bichos do mundo'; g = 'Começo'; icone = 'crittersandcompanions:koi_fish'; sub = 'Mais bichos para achar, domar e enfrentar'; m = @(
         @{ t = 'Safári'; marco = $true; sub = 'Comece por aqui'; d = @(
             'Além do capítulo &eAnimais&r, vários mods colocam bichos pelo mundo: insetos, peixes, dinossauros, monstros do mar e chefes.'
@@ -1464,33 +1604,104 @@ $capitulos = @(
             'O &ebaú pessoal&r só abre para você. Bom no servidor.'
         ); item = 'mekanism:personal_chest' }
     ) }
-    @{ t = 'Mekanism 2: minérios'; g = 'Tecnologia'; icone = 'mekanism:enrichment_chamber'; sub = 'De 2 a 5 lingotes por minério'; m = @(
-        @{ t = 'Câmara de enriquecimento'; marco = $true; sub = '2 lingotes por minério'; d = @(
-            'A &ecâmara de enriquecimento&r transforma um minério em &edois pós&r. Derreta os pós: dobro de lingotes.'
-        ); item = 'mekanism:enrichment_chamber' }
-        @{ t = 'Separador eletrolítico'; depois = 'Câmara de enriquecimento'; d = @(
-            'O &eseparador eletrolítico&r quebra &eágua&r em &ehidrogênio&r e &eoxigênio&r. Os gases andam em &etubos pressurizados&r.'
-            'Use a &ebomba elétrica&r para puxar água.'
-        ); item = 'mekanism:electrolytic_separator'; p = 'mekanism:basic_pressurized_tube'; n = 8 }
-        @{ t = 'Câmara de purificação'; depois = 'Separador eletrolítico'; marco = $true; sub = '3 lingotes por minério'; d = @(
-            'Com &eoxigênio&r, a &ecâmara de purificação&r faz &etrês pedaços&r por minério. Os pedaços seguem para o triturador e a câmara de enriquecimento.'
+    @{ t = 'Mekanism 2: processar minério'; g = 'Tecnologia'; icone = 'mekanism:enrichment_chamber'; sub = 'De 1 para até 5 lingotes por minério'; m = @(
+        @{ t = 'Por que processar minério'; marco = $true; sub = 'Leia antes'; d = @(
+            'Na fornalha, &eum minério vira um lingote&r. Com as máquinas do Mekanism, o mesmo minério rende &e2, 3, 4 e até 5 lingotes&r.'
+            ''
+            'Cada nível usa uma máquina nova e a máquina do nível anterior. Você não joga nada fora: só acrescenta peças na linha.'
+            ''
+            'Dica: guarde os &eblocos de minério&r (e o minério bruto) em vez de derreter. Eles valem mais depois.'
+            ''
+            'Quando terminar de ler, clique em &aConcluir&r.'
+        ); mod = 'mekanism' }
+        @{ t = 'Energia ligada'; depois = 'Por que processar minério'; d = @(
+            'Toda máquina do Mekanism precisa de &eenergia&r. Sem energia, a barra vermelha do lado esquerdo da máquina fica vazia e nada acontece.'
+            ''
+            'Ligue um gerador (capítulo &aMekanism 4: geradores&r) ou o alternador do Create na máquina com &ecabos universais&r.'
+            ''
+            'Objetivo: ter 8 cabos universais.'
+        ); item = 'mekanism:basic_universal_cable'; q = 8 }
+        @{ t = 'Nível 1: dobrar'; depois = 'Energia ligada'; marco = $true; sub = '2 lingotes por minério'; d = @(
+            '{image:mekanism:textures/block/enrichment_chamber/front.png width:48 height:48 align:center}'
+            'A &ecâmara de enriquecimento&r esmaga um bloco de minério em &edois pós&r.'
+            ''
+            'Ponha o minério no espaço da esquerda. O pó sai na direita. Leve o pó para a fornalha: cada pó vira um lingote.'
+            ''
+            'Objetivo: fazer a câmara de enriquecimento.'
+        ); item = 'mekanism:enrichment_chamber'; p = 'mekanism:basic_universal_cable'; n = 8 }
+        @{ t = 'Pó de ferro'; depois = 'Nível 1: dobrar'; d = @(
+            '{image:mekanism:textures/item/dust_iron.png width:32 height:32 align:center}'
+            'Teste a câmara: ponha minério de ferro e espere o &epó de ferro&r sair.'
+            ''
+            'Objetivo: 16 pós de ferro.'
+        ); item = 'mekanism:dust_iron'; q = 16 }
+        @{ t = 'Água e bomba'; depois = 'Pó de ferro'; d = @(
+            'Os próximos níveis usam &egases&r. O primeiro gás vem da &eágua&r.'
+            ''
+            'A &ebomba elétrica&r, em cima de uma fonte de água, puxa água sem acabar (uma piscina de 3x3 de fontes basta).'
+            ''
+            'Objetivo: fazer a bomba elétrica.'
+        ); item = 'mekanism:electric_pump' }
+        @{ t = 'Oxigênio'; depois = 'Água e bomba'; d = @(
+            'O &eseparador eletrolítico&r quebra água em &ehidrogênio&r (sai de um lado) e &eoxigênio&r (sai do outro).'
+            ''
+            'Gás anda em &etubos pressurizados&r, não em cabos. Use o configurador para ver a cor de cada saída.'
+            ''
+            'Objetivo: fazer o separador eletrolítico.'
+        ); item = 'mekanism:electrolytic_separator'; p = 'mekanism:basic_pressurized_tube'; n = 16 }
+        @{ t = 'Nível 2: triplicar'; depois = 'Oxigênio'; marco = $true; sub = '3 lingotes por minério'; d = @(
+            '{image:mekanism:textures/item/clump_iron.png width:32 height:32 align:center}'
+            'A &ecâmara de purificação&r usa &eoxigênio&r e transforma um minério em &etrês pedaços&r (clumps).'
+            ''
+            'Os pedaços vão para o &etriturador&r (viram pó sujo) e depois para a câmara de enriquecimento (viram pó). Pó na fornalha: lingote.'
+            ''
+            'Objetivo: fazer a câmara de purificação.'
         ); item = 'mekanism:purification_chamber' }
-        @{ t = 'Câmara de injeção'; depois = 'Câmara de purificação'; marco = $true; sub = '4 lingotes por minério'; d = @(
-            'Com &ecloreto de hidrogênio&r (feito no infusor químico com hidrogênio e cloro), a &ecâmara de injeção química&r faz &equatro fragmentos&r por minério.'
-            'Veja a cadeia toda no JEI.'
+        @{ t = 'Pedaços de ferro'; depois = 'Nível 2: triplicar'; d = @(
+            'Ligue o tubo de oxigênio na câmara de purificação e ponha minério de ferro.'
+            ''
+            'Objetivo: 12 pedaços de ferro.'
+        ); item = 'mekanism:clump_iron'; q = 12 }
+        @{ t = 'Pó sujo'; depois = 'Pedaços de ferro'; d = @(
+            '{image:mekanism:textures/item/dirty_dust_iron.png width:32 height:32 align:center}'
+            'O &etriturador&r transforma os pedaços em &epó sujo&r. A câmara de enriquecimento limpa o pó sujo.'
+            ''
+            'Objetivo: 12 pós sujos de ferro.'
+        ); item = 'mekanism:dirty_dust_iron'; q = 12 }
+        @{ t = 'Nível 3: quadruplicar'; depois = 'Pó sujo'; marco = $true; sub = '4 lingotes por minério'; d = @(
+            '{image:mekanism:textures/item/shard_iron.png width:32 height:32 align:center}'
+            'A &ecâmara de injeção química&r usa &ecloreto de hidrogênio&r e faz &equatro fragmentos&r por minério. Os fragmentos seguem para a purificação e o resto da linha.'
+            ''
+            'O cloreto de hidrogênio sai do &einfusor químico&r com hidrogênio e cloro. O caminho do cloro (salmoura) está no JEI: aperte &eR&r no cloro.'
+            ''
+            'Objetivo: fazer a câmara de injeção química.'
         ); item = 'mekanism:chemical_injection_chamber' }
-        @{ t = 'Dissolução e cristais'; depois = 'Câmara de injeção'; marco = $true; sub = '5 lingotes por minério'; d = @(
-            'O último nível: &ecâmara de dissolução&r, &elavador químico&r e &ecristalizador&r. Cinco lingotes por minério.'
-            'Precisa de ácido sulfúrico e água limpa. Veja tudo no JEI.'
+        @{ t = 'Fragmentos de ferro'; depois = 'Nível 3: quadruplicar'; d = @(
+            'Objetivo: 16 fragmentos de ferro.'
+        ); item = 'mekanism:shard_iron'; q = 16 }
+        @{ t = 'Nível 4: quintuplicar'; depois = 'Fragmentos de ferro'; marco = $true; opcional = $true; sub = '5 lingotes por minério'; d = @(
+            '{image:mekanism:textures/item/crystal_iron.png width:32 height:32 align:center}'
+            'O último nível dissolve o minério em ácido: &ecâmara de dissolução química&r, &elavador químico&r e &ecristalizador químico&r. Cinco cristais por minério.'
+            ''
+            'Precisa de &eácido sulfúrico&r e muita energia. É projeto de base grande: veja a cadeia no JEI.'
+            ''
+            'Objetivo: fazer o cristalizador químico.'
         ); item = 'mekanism:chemical_crystallizer' }
-        @{ t = 'Transportador'; depois = 'Câmara de enriquecimento'; d = @(
-            'O &etransportador logístico&r leva itens entre máquinas. Com o configurador escolha a cor e a ordem.'
-        ); item = 'mekanism:basic_logistical_transporter'; q = 8 }
-        @{ t = 'Cano mecânico'; depois = 'Câmara de enriquecimento'; opcional = $true; d = @(
-            'O &ecano mecânico&r leva líquidos.'
-        ); item = 'mekanism:basic_mechanical_pipe'; q = 8 }
-        @{ t = 'Leitor sísmico'; depois = 'Câmara de enriquecimento'; opcional = $true; d = @(
-            'O &evibrador sísmico&r com o &eleitor sísmico&r mostra os minérios de baixo da terra, até o fundo.'
+        @{ t = 'Cristais de ferro'; depois = 'Nível 4: quintuplicar'; opcional = $true; d = @(
+            'Objetivo: 20 cristais de ferro.'
+        ); item = 'mekanism:crystal_iron'; q = 20 }
+        @{ t = 'Linha automática'; depois = 'Nível 2: triplicar'; d = @(
+            'Em vez de carregar itens na mão, o &etransportador logístico&r leva de uma máquina para a outra.'
+            ''
+            'Na aba de lados da máquina (ou com o configurador), escolha que lado recebe e que lado entrega.'
+            ''
+            'Objetivo: 16 transportadores.'
+        ); item = 'mekanism:basic_logistical_transporter'; q = 16 }
+        @{ t = 'Fábrica de enriquecimento'; depois = 'Linha automática'; opcional = $true; d = @(
+            'O &einstalador de nível&r transforma a câmara em &efábrica&r: vários minérios ao mesmo tempo.'
+        ); item = 'mekanism:basic_enriching_factory' }
+        @{ t = 'Leitor sísmico'; depois = 'Nível 1: dobrar'; opcional = $true; d = @(
+            'O &evibrador sísmico&r com o &eleitor sísmico&r mostra os minérios de baixo da terra, até o fundo. Bom para achar ferro e ósmio.'
         ); item = 'mekanism:seismic_reader' }
     ) }
     @{ t = 'Mekanism 3: avançado'; g = 'Tecnologia'; icone = 'mekanism:digital_miner'; sub = 'Mineradora, teletransporte e armadura'; m = @(
@@ -1953,6 +2164,20 @@ $capitulos = @(
             'Passe o mouse em um livro encantado: aparece o que &ecada encantamento faz&r.'
             ''
             'A bigorna não tem mais o limite de "Caro demais" (&eEasy Anvils&r).'
+        ) }
+        @{ t = 'Encantar sem surpresa'; mod = @('easy-magic', 'enchanted-book-redesign'); depois = 'Encantamentos explicados'; sub = 'Easy Magic'; d = @(
+            'Na &emesa de encantamento&r, passe o mouse nas 3 opções: ela mostra &atodos os encantamentos&r que vão sair, não só o primeiro.'
+            ''
+            'Não gostou? O botão ao lado &etroca as opções&r. O item e o lápis-lazúli ficam guardados na mesa.'
+            ''
+            'Cada &elivro encantado&r tem uma cor conforme onde serve: arma, armadura ou ferramenta.'
+        ) }
+        @{ t = 'Tirar e passar encantamentos'; mod = @('grind-enchantments', 'enchantment-transfer'); depois = 'Encantar sem surpresa'; sub = 'Grind Enchantments'; d = @(
+            'Ponha um item encantado e um &elivro comum&r no &erebolo&r: os encantamentos saem do item para o livro.'
+            ''
+            'Quer só um? Na &ebigorna&r, ponha o item e um livro comum: escolha &aqual encantamento&r passar.'
+            ''
+            'Depois junte o livro com outro item na bigorna.'
         ) }
         @{ t = 'Saco de dormir'; depois = 'Minerar em bloco'; sub = 'Comforts'; d = @(
             'O &esaco de dormir&r passa a noite sem mudar o seu ponto de renascimento. Perfeito para viagens.'
@@ -2619,7 +2844,7 @@ if (Test-Path $jarsDir) {
     $usados = New-Object 'Collections.Generic.HashSet[string]'
     $compDe = @{}; $semComp = New-Object 'Collections.Generic.HashSet[string]'
     # Itens reais que nenhum arquivo de dados cita (balde com bicho), conferidos no jogo.
-    $semDados = @('crittersandcompanions:koi_fish_bucket', 'crittersandcompanions:sea_bunny_bucket')
+    $semDados = @('crittersandcompanions:koi_fish_bucket', 'crittersandcompanions:sea_bunny_bucket', 'easy_villagers:villager')
     foreach ($j in Get-ChildItem $jarsDir -Filter *.jar) {
         try { $z = [IO.Compression.ZipFile]::OpenRead($j.FullName) } catch { continue }
         foreach ($e in $z.Entries) {
@@ -2850,13 +3075,13 @@ $semMissao = @{
     'desempenho' = 'sodium', 'lithium', 'ferrite-core', 'modernfix', 'immediatelyfast', 'entityculling', 'moreculling', 'createbetterfps', 'cf:1091339', 'clumps', 'yeetus-experimentus', 'c2me-neoforge', 'noisium'
     'visual ou som' = 'iris', 'distanthorizons', 'fresh-animations', 'entity-model-features', 'entity-texture-features', '3dskinlayers', 'ambientsounds', 'sound-physics-remastered', 'not-enough-animations', 'cubes-without-borders', 'chat-heads', 'pick-up-notifier'
     'servidor, login ou skin' = 'modflared', 'mixauth', 'skinrestorer', 'customskinloader', 'crash-assistant', 'bluemap'
-    'biblioteca' = 'cf:404465', 'cf:404468', 'cf:885449', 'cf:943925', 'cf:889915'
+    'biblioteca' = 'guideme', 'modonomicon', 'cf:404465', 'cf:404468', 'cf:885449', 'cf:943925', 'cf:889915'
     'o proprio livro' = 'cf:289412'
-    'funciona sozinho ou so muda a tela' = 'bettersearch', 'appleskin', 'better-advancements', 'yungs-menu-tweaks', 'polymorph', 'travelers-titles', 'dynamic-torches', 'tectonic', 'yungs-bridges', 'yungs-extras', 'easy-anvils', 'mac-input-fixes-neoforged', 'double-doors', 'cf:1834655'
+    'funciona sozinho ou so muda a tela' = 'guide-shelf', 'bettersearch', 'appleskin', 'better-advancements', 'yungs-menu-tweaks', 'polymorph', 'travelers-titles', 'dynamic-torches', 'tectonic', 'yungs-bridges', 'yungs-extras', 'easy-anvils', 'mac-input-fixes-neoforged', 'double-doors', 'cf:1834655'
     'ajuda no JEI' = 'just-enough-effect-descriptions-jeed', 'justenoughbreeding', 'advanced-loot-info', 'just-enough-professions-jep', 'just-enough-archaeology', 'just-enough-beacons-reforged', 'just-enough-mekanism-multiblocks', 'jea', 'jei-crafting-tree', 'cf:1733311', 'durability-tooltip', 'tips', 'more-overlays-updated', 'betterf3', 'searchables', 'trashslot', 'netherportalfix', 'fast-ip-ping', 'packet-fixer', 'ksyxis', 'reeses-sodium-options'
 }
 # Meta fixa para mod com muitas variantes (madeira, cor) que inflam a contagem de itens.
-$metaFixa = @{ 'storage-delight' = 3; 'botany-pots' = 4; 'cf:415438' = 8; 'macaws-furniture' = 4; 'macaws-roofs' = 2; 'macaws-windows' = 2; 'macaws-doors' = 2; 'macaws-bridges' = 2; 'macaws-fences-and-walls' = 2; 'handcrafted' = 4; 'sophisticated-storage' = 6; 'createdeco' = 3; 'create-deco' = 3; 'copycats' = 2; 'advanced-netherite' = 3; 'interiors' = 2; 'biomes-o-plenty' = 6; 'galosphere' = 6; 'cf:896915' = 4; 'cf:386134' = 2; 'underlay' = 1; 'macaws-holidays' = 4; 'macaws-paths-and-pavings' = 4; 'rechiseled' = 2; 'twigs' = 5 }
+$metaFixa = @{ 'storage-delight' = 3; 'botany-pots' = 4; 'cf:415438' = 8; 'macaws-furniture' = 4; 'macaws-roofs' = 2; 'macaws-windows' = 2; 'macaws-doors' = 2; 'macaws-bridges' = 2; 'macaws-fences-and-walls' = 2; 'handcrafted' = 4; 'sophisticated-storage' = 6; 'createdeco' = 3; 'create-deco' = 3; 'copycats' = 2; 'advanced-netherite' = 3; 'interiors' = 2; 'biomes-o-plenty' = 6; 'galosphere' = 6; 'cf:896915' = 4; 'cf:386134' = 2; 'underlay' = 1; 'akashic-tome' = 1; 'cf:630272' = 1; 'easy-villagers' = 3; 'easy-mob-farm' = 4; 'item-descriptions' = 1; 'macaws-holidays' = 4; 'macaws-paths-and-pavings' = 4; 'rechiseled' = 2; 'twigs' = 5 }
 $motivo = @{}; foreach ($k in $semMissao.Keys) { foreach ($s in $semMissao[$k]) { $motivo[$s] = $k } }
 if (Test-Path $jarsDir) {
     # slug -> jar (sha1 do .pw.toml) -> modIds do neoforge.mods.toml (com os mods embutidos).

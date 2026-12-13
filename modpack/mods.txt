@@ -24,6 +24,11 @@ jei-crafting-tree | No JEI, mostra a árvore completa de um item e o total de re
 cf:1733311 | Best in Pack: aperte Alt+I para ver a lista do melhor item do pack em comida, armadura, arma, ferramenta e combustível.
 durability-tooltip | Mostra a durabilidade exata de ferramentas e armaduras ao passar o mouse.
 tips | Dicas do jogo e dos mods na tela de carregamento.
+akashic-tome | Livro + estante fazem o Tomo Akáshico: junte nele os livros de guia dos mods (na mesa de trabalho) e leve todos em um espaço só.
+guideme | Biblioteca de livros de guia (com cenas 3D) usada por alguns mods.
+modonomicon | Biblioteca de livros de guia usada por alguns mods.
+guide-shelf | Botão no inventário para abrir os livros de guia dos mods sem carregar o livro.
+item-descriptions | Segure Ctrl com o mouse em um item, bloco ou bicho e veja uma explicação curta do que ele faz.
 more-overlays-updated | Por tecla, marca no chão onde monstros podem nascer (lugar escuro) e mostra as bordas dos chunks.
 betterf3 | Tela do F3 organizada e colorida, mais fácil de ler.
 bocchud | Mostra na tela coordenadas, direção, bioma, velocidade e outras informações que você escolher (versão do MiniHUD). Aperte H para ligar e H+C para escolher o que aparece.
@@ -71,6 +76,8 @@ rechiseled | Cinzel que transforma blocos comuns em versões decoradas.
 twigs | Blocos de construção no estilo do jogo: pedrinhas, gravetos, colunas e lajotas.
 
 ## Comida e fazenda
+lets-do-herbalbrews | Chás e café: plante, seque e prepare bebidas com efeitos.
+lets-do-camping | Barraca, mochila e churrasqueira para acampar.
 farmers-delight | Culinária: plantações, panela, tábua de corte e dezenas de comidas novas.
 cultural-delights | Addon do Farmer's Delight: comidas de vários lugares do mundo.
 twilight-delight | Addon do Farmer's Delight: comidas e sobremesas da Twilight Forest.
@@ -136,6 +143,9 @@ ribbits | Vilas de sapos nos pântanos, com sapos músicos.
 naturalist | Dezenas de animais realistas (urso, cervo, leão, elefante, borboletas, cobras) pelo mundo.
 mowzies-mobs | Mobs e mini-chefes únicos e bem animados, com recompensas ótimas.
 aquamirae | Aventura no oceano congelado: navios, mobs aquáticos, chefe e armaduras.
+easy-villagers | Pegue o aldeão como item (Shift + clique direito) e use blocos de troca, fazenda e golem de ferro em um bloco só.
+easy-mob-farm | Fazenda de bicho em um bloco: guarde o bicho dentro e ela produz os drops sem bicho solto.
+cf:630272 | Mob Capturing Tool: clique em um bicho para guardar dentro da ferramenta e solte em outro lugar (chefes não).
 adorable-hamster-pets | Hamsters fofos. Domestique com pepino fatiado, carregue até três nos ombros (eles farejam creeper e diamante) e aperte G para arremessar. Tem livro guia no jogo.
 aquaculture | Peixes diferentes em cada bioma, varas, iscas e caixas de pesca novas.
 creeper-overhaul | Creepers com visual e golpes diferentes em cada bioma.
@@ -164,6 +174,8 @@ jonns-trophies | Troféus de mobs para colecionar e enfeitar a base.
 better-archeology | Fósseis, artefatos e mais coisas para escavar com o pincel.
 
 ## Estruturas
+mmv-moogs-missing-villages | Vilas novas na selva e no pântano.
+mp-moogs-paths | Caminhos com cara de vanilla ligando as vilas e estruturas.
 dungeons-and-taverns | Tavernas, masmorras, casas de bruxa e mapas de tesouro vendidos por aldeões, no estilo vanilla.
 moogs-voyager-structures | Mais de 130 estruturas pequenas no estilo vanilla espalhadas pelo mundo.
 structory | Ruínas, acampamentos e construções abandonadas com clima e um pouco de história.
@@ -213,7 +225,23 @@ carry-on | Pegue baús e animais no colo (Shift + botão direito com as mãos va
 clumps | Junta as bolinhas de XP em uma só: menos lag.
 comforts | Saco de dormir e rede: dormir sem mudar o ponto de renascimento.
 trade-cycling | Botão para trocar as ofertas de um aldeão que ainda não negociou.
-easy-anvils | Bigorna sem o limite de "Caro demais" e com nomes coloridos.
+inventory-profiles-next | Organiza o inventário e os baús com um botão e move itens em massa.
+shoulder-surfing-reloaded | Câmera em terceira pessoa (F5) por cima do ombro; segure o botão lateral do mouse para olhar em volta andando.
+legendary-tooltips | Descrição dos itens com moldura bonita conforme a raridade.
+item-borders | Borda colorida no slot conforme a raridade do item.
+advancement-plaques | Aviso de conquista mais bonito no topo da tela.
+better-stats | Tela de estatísticas mais completa e fácil de ler.
+better-beds | Camas mais leves e bonitas.
+leaves-be-gone | As folhas somem logo depois de cortar a árvore.
+boat-break-fix | Corrige o barco que quebra ao cair de certas alturas.
+reach-behind | O clique atravessa grama, flores e tochas e acerta o bloco de trás.
+new-health-bars | Barra de vida em cima dos mobs.
+death-finder | Ao morrer, mostra onde ficaram os seus itens.
+easy-magic |A mesa de encantamento mostra exatamente quais encantamentos vai dar, deixa trocar as opções e guarda o item e o lápis-lazúli.
+grind-enchantments | No rebolo: tire os encantamentos de um item para um livro, para passar a outro item.
+enchantment-transfer | Na bigorna: passe um encantamento escolhido de um item para um livro.
+enchanted-book-redesign | Livros encantados com cores diferentes conforme onde servem (arma, armadura, ferramenta).
+easy-anvils |Bigorna sem o limite de "Caro demais" e com nomes coloridos.
 corpse | Ao morrer, seus itens ficam guardados num corpo no lugar da morte, sem sumir.
 emotecraft | Emotes e dancinhas: abra a roda de emotes pela tecla e escolha um (todo mundo no servidor vê).
 visual-workbench | Os itens aparecem em cima da bancada de trabalho enquanto você monta.
@@ -277,6 +305,8 @@ sodium-extra | Mais opções de vídeo (contador de FPS, neblina, animações) p
 dynamic-fps | Baixa o FPS quando o jogo está minimizado ou em segundo plano: menos calor e bateria.
 moreculling | Deixa de desenhar faces de blocos que você não vê (folhas, vidro): mais FPS.
 chunky | Pré-gera o mundo no servidor para não travar ao explorar terreno novo.
+lmd | Let Me Despawn: mob que pegou um item some normalmente (devolve o item no chão), menos mobs acumulados.
+servercore | Servidor mais leve: otimiza o tick de mobs, itens e o spawn.
 spark | Mede o desempenho do servidor e do jogo para achar o que pesa.
 cf:1091339 | AllTheLeaks: conserta vazamentos de memória do jogo e dos mods (sessões longas sem encher a RAM).
 sodium | Deixa o jogo muito mais leve e com mais FPS.

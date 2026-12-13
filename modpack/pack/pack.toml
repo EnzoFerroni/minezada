@@ -1,11 +1,11 @@
 name = "Minezada"
-version = "2026.12.13.3"
+version = "2026.12.13.5"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "9ae5dd1c36df05de634450cf47d0fae80ed774d5548fef2f583308df594ca1d6"
+hash = "55546c38c602c26b67c2f2ccbed9ca7eb2da07d121828dcca7a39f7fddcd294b"
 
 [versions]
 minecraft = "1.21.1"

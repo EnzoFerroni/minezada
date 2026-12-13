@@ -1,0 +1,12 @@
+name = "Mob Capturing Tool"
+filename = "MobCapturingTool-neoforge-1.21-4.1.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6073/136/MobCapturingTool-neoforge-1.21-4.1.0.jar"
+hash-format = "sha1"
+hash = "cfe0caf67a00ac6e426c3915fa6075d68425f19b"
+
+[update.curseforge]
+project-id = 630272
+file-id = 6073136

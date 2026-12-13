@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-39 capitulos, 816 missoes. Mods: 155 ok, 0 abaixo da meta, 1 faltando, 106 sem necessidade de missao. Traducao: 1 mods abaixo de 100% em pt-BR.
+41 capitulos, 856 missoes. Mods: 165 ok, 0 abaixo da meta, 16 faltando, 111 sem necessidade de missao. Traducao: 17 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -11,6 +11,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Categoria | Mod | Itens | Missoes/meta | Status | pt-BR | Capitulos |
 |---|---|---|---|---|---|---|
 | Aprender e guias | Advanced Loot Info (ALI) (`advanced-loot-info`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
+| Aprender e guias | Akashic Tome (`akashic-tome`) | 1 | 1/1 | ok | 100% | Primeiros passos |
 | Aprender e guias | AppleSkin (`appleskin`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Aprender e guias | Best in Pack (`cf:1733311`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Better Advancements (`better-advancements`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
@@ -26,6 +27,9 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | FTB Quests (NeoForge) (`cf:289412`) | 18 | 0/3 | nao precisa (o proprio livro) | 100% |  |
 | Aprender e guias | FTB Teams (NeoForge) (`cf:404468`) | 0 | 0/1 | nao precisa (biblioteca) | 100% |  |
 | Aprender e guias | FTB XMod Compat (`cf:889915`) | 0 | 5/1 | ok | - | Explorar, Primeiros passos |
+| Aprender e guias | Guide Shelf (`guide-shelf`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
+| Aprender e guias | GuideME (`guideme`) | 1 | 0/3 | nao precisa (biblioteca) | 100% |  |
+| Aprender e guias | Item Descriptions (`item-descriptions`) | 1 | 1/1 | ok | 0% | Primeiros passos |
 | Aprender e guias | Jade Addons (Neo/Forge) (`jade-addons-forge`) | 0 | 1/1 | ok | 100% | Primeiros passos |
 | Aprender e guias | Jade 🔍 (`jade`) | 0 | 1/1 | ok | 100% | Primeiros passos |
 | Aprender e guias | JEI Crafting Tree (`jei-crafting-tree`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
@@ -35,9 +39,10 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | Just Enough Breeding (JEBr) (`justenoughbreeding`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Effect Descriptions (JEED) (`just-enough-effect-descriptions-jeed`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Items (JEI) (`jei`) | 0 | 1/1 | ok | 100% | Primeiros passos |
-| Aprender e guias | Just Enough Mekanism Multiblocks (`just-enough-mekanism-multiblocks`) | 0 | 30/1 | ok | 100% | Mekanism 1: começo, Mekanism 2: minérios, Mekanism 3: avançado |
+| Aprender e guias | Just Enough Mekanism Multiblocks (`just-enough-mekanism-multiblocks`) | 0 | 38/1 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado |
 | Aprender e guias | Just Enough Professions (JEP) (`just-enough-professions-jep`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Resources (JER) (`just-enough-resources-jer`) | 0 | 1/1 | ok | 100% | Utilidades |
+| Aprender e guias | Modonomicon (`modonomicon`) | 1 | 0/3 | nao precisa (biblioteca) | 99% |  |
 | Aprender e guias | More Overlays Updated (`more-overlays-updated`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | NetherPortalFix (`netherportalfix`) | 0 | 0/1 | nao precisa (ajuda no JEI) | - |  |
 | Aprender e guias | Searchables (`searchables`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
@@ -59,6 +64,8 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Biomas, terreno e cavernas | Tectonic (`tectonic`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Biomas, terreno e cavernas | Terralith (`terralith`) | 0 | 10/1 | ok | 100% | Cozinha e fazenda, Volta ao mundo |
 | Biomas, terreno e cavernas | YUNG's Cave Biomes (`yungs-cave-biomes`) | 32 | 5/5 | ok | 100% | Volta ao mundo |
+| Comida e fazenda | [Let's Do] Camping (`lets-do-camping`) | 48 | 0/5 | **falta** | 0% |  |
+| Comida e fazenda | [Let's Do] HerbalBrews (`lets-do-herbalbrews`) | 45 | 10/5 | ok | 0% | Cozinha e fazenda, Primeiros passos |
 | Comida e fazenda | [Let's Do] Vinery (`lets-do-vinery`) | 182 | 10/10 | ok | 100% | Cozinha e fazenda |
 | Comida e fazenda | Botany Pots (`botany-pots`) | 183 | 4/4 | ok | 100% | Cozinha e fazenda |
 | Comida e fazenda | Cooking for Blockheads (`cf:231484`) | 146 | 5/5 | ok | 100% | Cozinha e fazenda |
@@ -68,7 +75,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Comida e fazenda | End's Delight (`ends-delight`) | 63 | 10/5 | ok | 100% | Cozinha e fazenda, Primeiros passos |
 | Comida e fazenda | EpheroLib (`cf:885449`) | 0 | 0/1 | nao precisa (biblioteca) | - |  |
 | Comida e fazenda | Farmer's Delight (`farmers-delight`) | 227 | 22/10 | ok | 100% | Cozinha e fazenda, Create: energia, Primeiros passos, Volta ao mundo |
-| Comida e fazenda | Farming for Blockheads (`farming-for-blockheads`) | 11 | 51/3 | ok | 100% | Construir, Cozinha e fazenda, Dimensões, Primeiros passos, Twilight Forest, Volta ao mundo |
+| Comida e fazenda | Farming for Blockheads (`farming-for-blockheads`) | 11 | 52/3 | ok | 100% | Construir, Cozinha e fazenda, Dimensões, Estrela da Minezada, Primeiros passos, Twilight Forest, Volta ao mundo |
 | Comida e fazenda | Mystical Agriculture (`mystical-agriculture`) | 248 | 18/10 | ok | 100% | Agricultura mística, Cozinha e fazenda |
 | Comida e fazenda | Ocean's Delight (`oceans-delight`) | 25 | 11/3 | ok | 100% | Cozinha e fazenda, Primeiros passos |
 | Comida e fazenda | Smarter Farmers (farmers replant) (`smarter-farmers-farmers-replant`) | 0 | 1/1 | ok | - | Cozinha e fazenda |
@@ -76,7 +83,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Comida e fazenda | Storage Delight (`storage-delight`) | 168 | 3/3 | ok | 100% | Cozinha e fazenda |
 | Comida e fazenda | Sushi Go Crafting (`sushigocrafting`) | 71 | 5/5 | ok | 100% | Cozinha e fazenda |
 | Comida e fazenda | Tobacconist (`cf:896915`) | 281 | 7/4 | ok | 100% | Utilidades |
-| Comida e fazenda | Twilight's Flavor & Delight (`twilight-delight`) | 252 | 32/10 | ok | 100% | Cozinha e fazenda, Dimensões, Primeiros passos, Twilight Forest |
+| Comida e fazenda | Twilight's Flavor & Delight (`twilight-delight`) | 252 | 33/10 | ok | 100% | Cozinha e fazenda, Dimensões, Estrela da Minezada, Primeiros passos, Twilight Forest |
 | Construção e decoração | Amendments (`amendments`) | 15 | 5/3 | ok | 100% | Construir |
 | Construção e decoração | Beautify! (`beautify`) | 53 | 7/5 | ok | 100% | Construir, Decorar |
 | Construção e decoração | Bubblellaneous (`bubblellaneous`) | 0 | 2/1 | ok | - | Configurar o jogo, Decorar |
@@ -115,20 +122,22 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Create: addons | Create: Enchantment Industry (`create-enchantment-industry`) | 34 | 5/5 | ok | 100% | Create: addons |
 | Create: addons | Create: Interiors (`interiors`) | 53 | 2/2 | ok | 100% | Construir, Create: addons |
 | Create: addons | CreateBetterFps (`createbetterfps`) | 0 | 0/1 | nao precisa (desempenho) | - |  |
-| Dimensões | Ad Astra (`ad-astra`) | 416 | 53/10 | ok | 100% | Dimensões, Espaço, Mekanism 1: começo, Mekanism 2: minérios, Mekanism 3: avançado |
+| Dimensões | Ad Astra (`ad-astra`) | 416 | 62/10 | ok | 100% | Dimensões, Espaço, Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado |
 | Dimensões | Aether Villages (`aether-villages`) | 0 | 1/1 | ok | - | Aether |
-| Dimensões | Deep Aether (`deep-aether`) | 448 | 21/10 | ok | 100% | Aether, Dimensões, Jornada |
-| Dimensões | Deeper and Darker (`deeperdarker`) | 231 | 59/10 | ok | 100% | Animais, Bichos do mundo, Construir, Cozinha e fazenda, Create: energia, Dimensões, Espaço, Primeiros passos |
+| Dimensões | Deep Aether (`deep-aether`) | 448 | 22/10 | ok | 100% | Aether, Dimensões, Estrela da Minezada, Jornada |
+| Dimensões | Deeper and Darker (`deeperdarker`) | 231 | 61/10 | ok | 100% | Animais, Bichos do mundo, Construir, Cozinha e fazenda, Create: energia, Dimensões, Espaço, Estrela da Minezada, Primeiros passos |
 | Dimensões | Incendium Legacy (`incendium`) | 0 | 4/1 | ok | - | Nether e End, Volta ao mundo |
 | Dimensões | Nullscape (`nullscape`) | 0 | 1/1 | ok | - | Nether e End |
-| Dimensões | The Aether (`aether`) | 287 | 23/10 | ok | 100% | Aether, Construir, Dimensões, Jornada |
-| Dimensões | The Twilight Forest (`cf:227639`) | 765 | 64/10 | ok | 100% | Aether, Cozinha e fazenda, Create: energia, Dimensões, Jornada, Masmorras e tesouros, Primeiros passos, Twilight Forest |
-| Dimensões | The Undergarden (`the-undergarden`) | 350 | 17/10 | ok | 100% | Dimensões, Undergarden |
+| Dimensões | The Aether (`aether`) | 287 | 24/10 | ok | 100% | Aether, Construir, Dimensões, Estrela da Minezada, Jornada |
+| Dimensões | The Twilight Forest (`cf:227639`) | 765 | 66/10 | ok | 100% | Aether, Cozinha e fazenda, Create: energia, Dimensões, Estrela da Minezada, Jornada, Masmorras e tesouros, Primeiros passos, Twilight Forest |
+| Dimensões | The Undergarden (`the-undergarden`) | 350 | 18/10 | ok | 100% | Dimensões, Estrela da Minezada, Undergarden |
 | Estruturas | Dungeons and Taverns (`dungeons-and-taverns`) | 26 | 6/3 | ok | 100% | Caçador de chefes, Masmorras e tesouros, Nether e End, Pelo mundo |
 | Estruturas | Explorify (`explorify`) | 0 | 2/1 | ok | - | Pelo mundo |
 | Estruturas | Formations Nether (`formations-nether`) | 0 | 1/1 | ok | - | Nether e End |
 | Estruturas | MES - Moog's End Structures (`mes-moogs-end-structures`) | 0 | 1/1 | ok | 100% | Nether e End |
+| Estruturas | MMV - Moog's Missing Villages (`mmv-moogs-missing-villages`) | 0 | 0/1 | **falta** | 31% |  |
 | Estruturas | MNS - Moog's Nether Structures (`mns-moogs-nether-structures`) | 0 | 1/1 | ok | 100% | Nether e End |
+| Estruturas | MP - Moog's Paths (`mp-moogs-paths`) | 0 | 0/1 | **falta** | 0% |  |
 | Estruturas | MVS - Moog's Voyager Structures (`moogs-voyager-structures`) | 0 | 1/1 | ok | 100% | Pelo mundo |
 | Estruturas | Repurposed Structures - Neoforge/Forge (`repurposed-structures-forge`) | 0 | 1/1 | ok | 100% | Nether e End |
 | Estruturas | Structory (`structory`) | 0 | 2/1 | ok | - | Pelo mundo |
@@ -167,31 +176,50 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Mapas e viagem | Xaero's World Map (`xaeros-world-map`) | 0 | 2/1 | ok | 100% | Configurar o jogo, Primeiros passos |
 | Mobs e animais | [Let's Do] WilderNature (`lets-do-wildernature`) | 53 | 6/5 | ok | 100% | Animais, Bichos do mundo |
 | Mobs e animais | Adorable Hamster Pets (`adorable-hamster-pets`) | 54 | 19/5 | ok | 100% | Animais, Construir, Cozinha e fazenda, Volta ao mundo |
-| Mobs e animais | Alex's Mobs Continued (`cf:1635121`) | 294 | 11/10 | ok | 100% | Animais, Bichos do mundo |
+| Mobs e animais | Alex's Mobs Continued (`cf:1635121`) | 294 | 12/10 | ok | 100% | Animais, Bichos do mundo, Estrela da Minezada |
 | Mobs e animais | Aquaculture 2 (`aquaculture`) | 129 | 5/5 | ok | 100% | Cozinha e fazenda |
 | Mobs e animais | Aquamirae (`aquamirae`) | 80 | 6/5 | ok | 100% | Bichos do mundo, Caçador de chefes |
 | Mobs e animais | Archie's Dinosaurs (`archies-dinosaurs`) | 78 | 6/5 | ok | 100% | Animais, Bichos do mundo |
 | Mobs e animais | Creeper Overhaul (`creeper-overhaul`) | 18 | 3/3 | ok | 100% | Bichos do mundo |
 | Mobs e animais | Critters and Companions (`critters-and-companions`) | 39 | 6/5 | ok | 100% | Animais, Bichos do mundo |
 | Mobs e animais | Dragon Mounts Remastered (`dmr`) | 2 | 4/3 | ok | 100% | Animais, Bichos do mundo |
+| Mobs e animais | Easy Mob Farm (`easy-mob-farm`) | 67 | 7/4 | ok | 68% | Bichos em um bloco |
+| Mobs e animais | Easy Villagers (`easy-villagers`) | 10 | 7/3 | ok | 100% | Bichos em um bloco |
 | Mobs e animais | Friends&Foes (Forge/NeoForge) (`cf:602059`) | 83 | 6/5 | ok | 100% | Animais, Bichos do mundo |
 | Mobs e animais | Guard Villagers (`guard-villagers`) | 4 | 3/3 | ok | 100% | Utilidades |
+| Mobs e animais | Mob Capturing Tool (`cf:630272`) | 1 | 1/1 | ok | 0% | Bichos em um bloco |
 | Mobs e animais | Mowzie's Mobs (`mowzies-mobs`) | 57 | 6/5 | ok | 100% | Bichos do mundo, Caçador de chefes |
-| Mobs e animais | Naturalist (`naturalist`) | 151 | 14/10 | ok | 100% | Animais, Bichos do mundo |
+| Mobs e animais | Naturalist (`naturalist`) | 151 | 15/10 | ok | 100% | Animais, Bichos do mundo, Estrela da Minezada |
 | Mobs e animais | Nyf's Spiders (`nyfs-spiders`) | 0 | 1/1 | ok | - | Bichos do mundo |
-| Mobs e animais | Ribbits (`ribbits`) | 20 | 13/3 | ok | 100% | Animais, Bichos do mundo, Pelo mundo |
+| Mobs e animais | Ribbits (`ribbits`) | 20 | 14/3 | ok | 100% | Animais, Bichos do mundo, Estrela da Minezada, Pelo mundo |
 | Mobs e animais | Vanilla Backport (`vanillabackport`) | 310 | 11/10 | ok | 100% | Explorar |
 | Mobs e animais | Variants&Ventures (`variants-and-ventures`) | 4 | 3/3 | ok | 100% | Bichos do mundo |
 | Mobs e animais | VillagersPlus (`villagersplus`) | 18 | 3/3 | ok | 100% | Utilidades |
+| Qualidade de vida | Advancement Plaques (`advancement-plaques`) | 0 | 0/1 | **falta** | - |  |
 | Qualidade de vida | Bartering Station (`bartering-station`) | 1 | 3/3 | ok | 100% | Utilidades |
+| Qualidade de vida | Better Beds (`better-beds`) | 0 | 0/1 | **falta** | - |  |
+| Qualidade de vida | Better Statistics Screen (`better-stats`) | 0 | 0/1 | **falta** | 38% |  |
+| Qualidade de vida | Boat Break Fix (`boat-break-fix`) | 0 | 0/1 | **falta** | - |  |
 | Qualidade de vida | Carry On (`carry-on`) | 0 | 1/1 | ok | 100% | Primeiros passos |
 | Qualidade de vida | Clumps (`clumps`) | 0 | 0/1 | nao precisa (desempenho) | - |  |
 | Qualidade de vida | Comforts (`comforts`) | 34 | 5/5 | ok | 100% | Explorar, Utilidades |
 | Qualidade de vida | Corpse (`corpse`) | 0 | 1/1 | ok | 100% | Primeiros passos |
 | Qualidade de vida | Cut Through (`cut-through`) | 0 | 1/1 | ok | - | Utilidades |
+| Qualidade de vida | Death Finder (`death-finder`) | 0 | 0/1 | **falta** | 0% |  |
 | Qualidade de vida | Double Doors (`double-doors`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | - |  |
 | Qualidade de vida | Easy Anvils (`easy-anvils`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
+| Qualidade de vida | Easy Magic (`easy-magic`) | 0 | 1/1 | ok | 100% | Utilidades |
 | Qualidade de vida | Emotecraft (`emotecraft`) | 0 | 1/1 | ok | 100% | Jogar junto |
+| Qualidade de vida | Enchanted Book Redesign (`enchanted-book-redesign`) | 0 | 1/1 | ok | - | Utilidades |
+| Qualidade de vida | Enchantment Transfer (`enchantment-transfer`) | 0 | 1/1 | ok | 0% | Utilidades |
+| Qualidade de vida | Grind enchantments (`grind-enchantments`) | 0 | 1/1 | ok | - | Utilidades |
+| Qualidade de vida | Health Bars (`new-health-bars`) | 0 | 0/1 | **falta** | 0% |  |
+| Qualidade de vida | Inventory Profiles Next (`inventory-profiles-next`) | 0 | 0/1 | **falta** | 65% |  |
+| Qualidade de vida | Item Borders (`item-borders`) | 0 | 0/1 | **falta** | - |  |
+| Qualidade de vida | Leaves Be Gone (`leaves-be-gone`) | 0 | 0/1 | **falta** | - |  |
+| Qualidade de vida | Legendary Tooltips (`legendary-tooltips`) | 0 | 0/1 | **falta** | 0% |  |
+| Qualidade de vida | Reach Behind (`reach-behind`) | 0 | 0/1 | **falta** | 0% |  |
+| Qualidade de vida | Shoulder Surfing Reloaded (`shoulder-surfing-reloaded`) | 0 | 0/1 | **falta** | 0% |  |
 | Qualidade de vida | Trade Cycling (`trade-cycling`) | 0 | 1/1 | ok | 100% | Utilidades |
 | Qualidade de vida | Visual Workbench (`visual-workbench`) | 0 | 1/1 | ok | 100% | Utilidades |
 | Servidor e login | BlueMap (`bluemap`) | 0 | 0/1 | nao precisa (servidor, login ou skin) | - |  |
@@ -204,10 +232,10 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Servidor e login | Open Parties and Claims (`open-parties-and-claims`) | 0 | 2/1 | ok | 100% | Jogar junto |
 | Servidor e login | Skin Restorer (`skinrestorer`) | 0 | 0/1 | nao precisa (servidor, login ou skin) | 100% |  |
 | Servidor e login | Yeetus Experimentus (`yeetus-experimentus`) | 0 | 0/1 | nao precisa (desempenho) | - |  |
-| Tecnologia | Create (`create`) | 742 | 84/10 | ok | 100% | Create 1: o básico, Create 2: primeiras máquinas, Create 3: era do latão, Create 4: fluidos e vapor, Create 5: trens, Create 6: logística, Create: ferramentas, Jornada |
+| Tecnologia | Create (`create`) | 742 | 86/10 | ok | 100% | Create 1: o básico, Create 2: primeiras máquinas, Create 3: era do latão, Create 4: fluidos e vapor, Create 5: trens, Create 6: logística, Create: ferramentas, Estrela da Minezada, Jornada |
 | Tecnologia | Iron Furnaces (`iron-furnaces`) | 44 | 7/5 | ok | 100% | Fornalhas, Utilidades |
-| Tecnologia | Mekanism (`cf:268560`) | 368 | 30/10 | ok | 100% | Mekanism 1: começo, Mekanism 2: minérios, Mekanism 3: avançado |
-| Tecnologia | Mekanism Generators (`cf:268566`) | 35 | 39/5 | ok | 100% | Mekanism 1: começo, Mekanism 2: minérios, Mekanism 3: avançado, Mekanism 4: geradores |
+| Tecnologia | Mekanism (`cf:268560`) | 368 | 38/10 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado |
+| Tecnologia | Mekanism Generators (`cf:268566`) | 35 | 47/5 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores |
 | Visual e ambiente | 3D Skin Layers (`3dskinlayers`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
 | Visual e ambiente | [EMF] Entity Model Features (`entity-model-features`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
 | Visual e ambiente | AmbientSounds (`ambientsounds`) | 0 | 0/1 | nao precisa (visual ou som) | - |  |
