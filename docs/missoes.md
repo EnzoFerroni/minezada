@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-39 capitulos, 816 missoes. Mods: 155 ok, 0 abaixo da meta, 0 faltando, 106 sem necessidade de missao. Traducao: 0 mods abaixo de 100% em pt-BR.
+39 capitulos, 816 missoes. Mods: 155 ok, 0 abaixo da meta, 1 faltando, 106 sem necessidade de missao. Traducao: 1 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -16,6 +16,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | Better Advancements (`better-advancements`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Aprender e guias | Better Search (`bettersearch`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Aprender e guias | BetterF3 (`betterf3`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
+| Aprender e guias | BoccHUD (`bocchud`) | 0 | 0/1 | **falta** | 0% |  |
 | Aprender e guias | Completionist's Index (`completionists-index`) | 0 | 2/1 | ok | 100% | Colecionador, Configurar o jogo |
 | Aprender e guias | Durability Tooltip (`durability-tooltip`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Enchantment Descriptions (`enchantment-descriptions`) | 0 | 1/1 | ok | 100% | Utilidades |

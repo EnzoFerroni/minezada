@@ -186,6 +186,11 @@ hash = "d36aea2559def1ae648e8758493d0a5babc74c60e8bbff26e344293c56159d68"
 metafile = true
 
 [[files]]
+file = "mods/bocchud.pw.toml"
+hash = "1b71ac0f8c1ad99cb68c3a71e6cc60ae0edb494a4739e75ec071b6a727831496"
+metafile = true
+
+[[files]]
 file = "mods/bookshelf-lib.pw.toml"
 hash = "d0b56c7588c26a7c9210670b09553d2e005566d3fa2b7eead4e8d4c43a5df895"
 metafile = true
@@ -888,6 +893,11 @@ metafile = true
 [[files]]
 file = "mods/macaws-windows.pw.toml"
 hash = "1bc35d254927fa1c7bc60aba3555059fb4b98efc89e42bf36cc9df79337cca21"
+metafile = true
+
+[[files]]
+file = "mods/mafglib.pw.toml"
+hash = "a1fecd3114b0a085933143b6340de30efe37a62a0f861ac49a8cafd3d80a5f80"
 metafile = true
 
 [[files]]
@@ -2275,7 +2285,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "7de7e0f181f5fc43c42dbbfbe27c4cfd316a98eb59ed7bcd9050fbef16037396"
+hash = "2800decd4ce42c04f42a7719bb8d978f01ee5a0db0a8b3be4cae96c845a9188c"
 
 [[files]]
 file = "servers.dat"
