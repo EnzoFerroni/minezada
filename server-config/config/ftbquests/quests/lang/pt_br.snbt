@@ -3,11 +3,46 @@
 	chapter_group.75C4FBF5BDDE1148.title: "Tecnologia"
 	chapter_group.0B7482EA7957301C.title: "Dimensões"
 	chapter_group.0723197381022D89.title: "Aventura"
+	chapter.3E9DF1CCD991257B.title: "Nunca joguei Minecraft"
+	chapter.3E9DF1CCD991257B.chapter_subtitle: ["O básico do zero: andar, quebrar, fazer e sobreviver à primeira noite"]
+	quest.29FDFF49B2FBA205.title: "Primeira vez?"
+	quest.29FDFF49B2FBA205.quest_subtitle: "Comece por aqui"
+	quest.29FDFF49B2FBA205.quest_desc: ["Este capítulo é para quem &enunca jogou&r. Cada missão ensina uma coisa e pede uma só.", "", "Já sabe jogar? Pule para o capítulo &aPrimeiros passos&r.", "", "Quando terminar de ler, clique em &aConcluir&r."]
+	quest.4BEA78BC01600BFD.title: "Andar e olhar"
+	quest.4BEA78BC01600BFD.quest_desc: ["&eW A S D&r andam (frente, esquerda, trás, direita). O &emouse&r vira a câmera.", "", "&eEspaço&r pula. &eShift&r agacha (assim você não cai de beiradas). &eCtrl&r corre.", "", "Ande um pouco e clique em &aConcluir&r."]
+	quest.1C0EA22B9F002733.title: "Quebrar e colocar"
+	quest.1C0EA22B9F002733.quest_desc: ["&eSegure o botão esquerdo&r do mouse em um bloco para quebrar. O bloco vira um item pequeno no chão: chegue perto e ele vai para você.", "", "&eBotão direito&r coloca o bloco que está na sua mão.", "", "A barra de baixo mostra o que você segura. Troque com os números &e1 a 9&r ou a rodinha do mouse.", "", "Clique em &aConcluir&r."]
+	quest.0924D953C1F5F8ED.title: "Socar uma árvore"
+	quest.0924D953C1F5F8ED.quest_desc: ["Tudo começa com &emadeira&r. Segure o botão esquerdo em um tronco de árvore até ele quebrar.", "", "Aperte &eE&r para abrir o &einventário&r. No quadradinho 2x2 de fabricação, ponha um tronco: vira &etábuas&r. Duas tábuas, uma em cima da outra, viram &egravetos&r.", "", "Objetivo: 4 gravetos."]
+	quest.7E01E42C9A46FDAE.title: "Mesa de trabalho"
+	quest.7E01E42C9A46FDAE.quest_desc: ["Quatro tábuas no quadradinho 2x2 fazem a &emesa de trabalho&r. Coloque no chão e clique com o botão direito: abre uma grade 3x3, com muito mais receitas.", "", "Não sabe a receita de algo? Mouse em cima do item na lista da direita e aperte &eR&r.", "", "Objetivo: fazer a mesa de trabalho."]
+	quest.666C329FC40FBBCF.title: "Primeira picareta"
+	quest.666C329FC40FBBCF.quest_desc: ["Na mesa: três tábuas em cima e dois gravetos no meio fazem a &epicareta de madeira&r.", "", "Picareta quebra pedra. Machado é melhor para madeira, pá para terra e areia.", "", "Objetivo: fazer a picareta de madeira."]
+	quest.328911F1307CE659.title: "Pedra"
+	quest.328911F1307CE659.quest_desc: ["Cave um pouco para baixo com a picareta: embaixo da terra tem &epedra&r. Quebrada, ela vira &epedregulho&r.", "", "Objetivo: 16 pedregulhos."]
+	quest.3778D861B0A78464.title: "Ferramentas de pedra"
+	quest.3778D861B0A78464.quest_desc: ["Troque as tábuas por pedregulho na receita: a &epicareta de pedra&r dura mais e quebra minério de ferro.", "", "Faça também uma &eespada&r de pedra. Ela vai ajudar à noite.", "", "Objetivo: fazer a picareta de pedra."]
+	quest.6870EFBC745808BA.title: "Fornalha"
+	quest.6870EFBC745808BA.quest_desc: ["Oito pedregulhos em volta da mesa (meio vazio) fazem a &efornalha&r. Ela cozinha comida e derrete minério.", "", "Em cima vai o que você quer cozinhar, embaixo o combustível (madeira, carvão).", "", "Objetivo: fazer a fornalha."]
+	quest.5770D4CC48C8D1F0.title: "Luz"
+	quest.5770D4CC48C8D1F0.quest_desc: ["&eCarvão&r (minério preto na pedra) mais um graveto fazem 4 &etochas&r. Sem carvão? Queime um tronco na fornalha: vira &ecarvão vegetal&r, que serve igual.", "", "Monstros nascem no &eescuro&r. Tochas em volta da casa deixam tudo mais seguro.", "", "Objetivo: 16 tochas."]
+	quest.75C6A942B9834C37.title: "Comida"
+	quest.75C6A942B9834C37.quest_desc: ["A barra de &ecoxinhas&r embaixo é a fome. Com fome zerada, você perde vida.", "", "Carne de vaca, porco e galinha, cozida na fornalha, alimenta bem. Segure o botão direito com a comida na mão para comer.", "", "Objetivo: comer algo e clicar em &aConcluir&r."]
+	quest.66525CADB258159E.title: "Um baú"
+	quest.66525CADB258159E.quest_desc: ["Oito tábuas em volta da mesa fazem um &ebaú&r. Guarde nele o que não cabe no inventário.", "", "Objetivo: fazer um baú."]
+	quest.40F5CB853E71DE80.title: "Dormir"
+	quest.40F5CB853E71DE80.quest_subtitle: "Pule a noite"
+	quest.40F5CB853E71DE80.quest_desc: ["A &ecama&r (3 lãs + 3 tábuas) pula a noite e marca onde você renasce. A lã sai das &eovelhas&r: bata nelas ou use uma tesoura.", "", "No Minezada, basta um jogador dormir para a noite passar para todos.", "", "Objetivo: dormir em uma cama."]
+	quest.5A556840CE58898C.title: "Ferro"
+	quest.5A556840CE58898C.quest_desc: ["O &eminério de ferro&r tem pintinhas cor de pêssego. Quebre com picareta de pedra e derreta o ferro bruto na fornalha.", "", "Dica: segure a tecla &eao lado do 1&r enquanto quebra um minério para tirar o veio inteiro.", "", "Objetivo: 8 lingotes de ferro."]
+	quest.23116AB6A77D8ADF.title: "Equipado"
+	quest.23116AB6A77D8ADF.quest_subtitle: "Pronto para o resto do livro"
+	quest.23116AB6A77D8ADF.quest_desc: ["Com ferro você faz &earmadura&r, &eescudo&r e ferramentas melhores. Você já sabe o básico!", "", "Agora siga o capítulo &aJornada&r: ele mostra o caminho pelas eras e os capítulos de cada mod.", "", "Objetivo: fazer uma picareta de ferro."]
 	chapter.7219E05592DE0419.title: "Primeiros passos"
 	chapter.7219E05592DE0419.chapter_subtitle: ["O que muda neste Minecraft e as teclas que ajudam"]
 	quest.692EB052F9F3B141.title: "Bem-vindo ao Minezada"
 	quest.692EB052F9F3B141.quest_subtitle: "Comece por aqui"
-	quest.692EB052F9F3B141.quest_desc: ["Este é o &elivro de missões&r. Ele mostra o que fazer, explica cada mod e dá prêmios: toda missão dá &aXP&r e algumas dão itens.", "", "Abra quando quiser pelo &ebotão do livro&r no canto do inventário (tecla &eE&r).", "", "Cada bolinha é uma missão. Clique nela para ler. Quando você cumpre o pedido, ela fica verde e o prêmio aparece para pegar.", "{@pagebreak}", "Os capítulos ficam na &eesquerda&r, em grupos: &aComeço&r, &aTecnologia&r, &aDimensões&r e &aAventura&r.", "", "Não precisa seguir na ordem. Quer só construir e explorar? Tudo bem. As missões são um guia, não uma obrigação.", "", "&7Clique em &fConcluir&7 para marcar esta como lida."]
+	quest.692EB052F9F3B141.quest_desc: ["Este é o &elivro de missões&r. Ele mostra o que fazer, explica cada mod e dá prêmios: toda missão dá &aXP&r e algumas dão itens.", "", "Abra quando quiser pelo &ebotão do livro&r no canto do inventário (tecla &eE&r).", "", "&eNunca jogou Minecraft?&r Comece pelo capítulo &aNunca joguei Minecraft&r, logo acima deste na lista.", "", "Cada bolinha é uma missão. Clique nela para ler. Quando você cumpre o pedido, ela fica verde e o prêmio aparece para pegar.", "{@pagebreak}", "Os capítulos ficam na &eesquerda&r, em grupos: &aComeço&r, &aTecnologia&r, &aDimensões&r e &aAventura&r.", "", "Não precisa seguir na ordem. Quer só construir e explorar? Tudo bem. As missões são um guia, não uma obrigação.", "", "&7Clique em &fConcluir&7 para marcar esta como lida."]
 	quest.283402502454BC29.title: "Receitas: R e U"
 	quest.283402502454BC29.quest_subtitle: "A tecla mais importante"
 	quest.283402502454BC29.quest_desc: ["O pack tem centenas de itens novos. Ninguém decora receita: use o &eJEI&r, a lista de itens na direita do inventário.", "", "&eR&r com o mouse em cima de um item: mostra &acomo fazer&r.", "&eU&r com o mouse em cima de um item: mostra &aonde ele é usado&r.", "", "A barra de busca embaixo da lista aceita nome em português ou inglês, e entende erro de digitação. Comece o texto com &e@&r para ver os itens de um mod (exemplo: &e@create&r)."]

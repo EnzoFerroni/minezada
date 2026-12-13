@@ -5,7 +5,7 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "minecraft:filled_map" }
 	id: "5653E9459E205A64"
-	order_index: 1
+	order_index: 2
 	quest_links: [
 		{ id: "7DE8EDD5D339B91E", linked_quest: "31630AB2FE4C2B11", x: 4d, y: 0.0d }
 		{ id: "5E6DCCE43B9519D7", linked_quest: "24EE59817D3CC496", x: 5.5d, y: 0d }

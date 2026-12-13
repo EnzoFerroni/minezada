@@ -5,7 +5,7 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "easy_villagers:iron_farm" }
 	id: "35C8E53E2B59B9B9"
-	order_index: 18
+	order_index: 19
 	quest_links: [ ]
 	quests: [
 		{

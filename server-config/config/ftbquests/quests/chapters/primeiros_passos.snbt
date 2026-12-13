@@ -5,7 +5,7 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "minecraft:crafting_table" }
 	id: "7219E05592DE0419"
-	order_index: 0
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
