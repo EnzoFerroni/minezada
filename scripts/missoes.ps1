@@ -4539,76 +4539,214 @@ $capitulos = @(
             ''
             'Os &ebaús de estruturas&r são de cada jogador (&eLootr&r): quem chega depois também ganha o tesouro.'
             ''
-            '&7Leve cama, comida, tochas e blocos. Marque o caminho no mapa (tecla &fM&7).'
+            '&7Leve cama, comida, tochas e blocos. Marque o caminho no mapa (tecla &eM&7).'
+            ''
+            'Quando terminar de ler, clique em &aConcluir&r.'
         ) }
         @{ t = 'Bússola de biomas'; depois = 'Pé na estrada'; d = @(
-            'A &eNature''s Compass&r aponta para o bioma que você escolher.'
+            'A &eNature''s Compass&r aponta para o bioma que você escolher. Aperte &eR&r no item para ver a receita.'
             ''
             'Clique com o botão direito para abrir a lista, escolha o bioma e siga a agulha.'
+            ''
+            'Objetivo: 1 bússola de biomas.'
         ); item = 'naturescompass:naturescompass' }
-        @{ t = 'Bússola de estruturas'; depois = 'Pé na estrada'; d = @(
+        @{ t = 'Ilha de cogumelos'; depois = 'Bússola de biomas'; mod = @('natures-compass'); d = @(
+            'Use a bússola de biomas para achar os &ecampos de cogumelo&r. Nessa ilha não nasce monstro.'
+            ''
+            'Objetivo: visitar os campos de cogumelo.'
+        ); bioma = 'minecraft:mushroom_fields' }
+        @{ t = 'Bioma raro'; depois = 'Ilha de cogumelos'; mod = @('natures-compass'); opcional = $true; d = @(
+            'Escolha na bússola um bioma que você nunca viu e vá até ele.'
+            ''
+            'Quando chegar, clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Bússola de estruturas'; depois = 'Bússola de biomas'; d = @(
             'A &eExplorer''s Compass&r faz o mesmo com &eestruturas&r: vilas, templos, masmorras e castelos.'
+            ''
+            'Aperte &eR&r no item para ver a receita.'
+            ''
+            'Objetivo: 1 bússola de estruturas.'
         ); item = 'explorerscompass:explorerscompass' }
-        @{ t = 'Atlas'; depois = 'Pé na estrada'; opcional = $true; d = @(
+        @{ t = 'Mansão da floresta'; depois = 'Bússola de estruturas'; mod = @('explorers-compass'); d = @(
+            'Use a bússola de estruturas para achar uma &emansão da floresta&r, cheia de illagers.'
+            ''
+            '&cLeve armadura e comida:&r os illagers são fortes.'
+            ''
+            'Objetivo: achar uma mansão da floresta.'
+        ); estrutura = 'minecraft:mansion' }
+        @{ t = 'Estrutura rara'; depois = 'Mansão da floresta'; mod = @('explorers-compass'); opcional = $true; d = @(
+            'Escolha na bússola uma estrutura que você nunca visitou e vá até ela.'
+            ''
+            'Quando chegar, clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Atlas'; depois = 'Bússola de estruturas'; opcional = $true; d = @(
             'O &eMap Atlases&r junta mapas de papel em um livro. Na mão secundária vira um mapa que se desenha sozinho.'
+            ''
+            'Aperte &eR&r no item para ver a receita.'
+            ''
+            'Objetivo: 1 atlas.'
         ); item = 'map_atlases:atlas' }
-        @{ t = 'Pergaminho de volta'; depois = 'Pé na estrada'; d = @(
-            'O &epergaminho de retorno&r leva de volta para a última waystone ou cama. Bom para voltar de uma viagem longa.'
-        ); item = 'waystones:return_scroll' }
-        @{ t = 'Waystone'; depois = 'Pé na estrada'; sub = 'Waystones'; d = @(
+        @{ t = 'Atlas na mão secundária'; depois = 'Atlas'; mod = @('map-atlases-forge'); opcional = $true; d = @(
+            'Segure o atlas na &emão secundária&r (a tecla &eF&r troca de mão) para ver o mapa na tela enquanto anda.'
+            ''
+            'Clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Atlas em outra dimensão'; depois = 'Atlas na mão secundária'; mod = @('map-atlases-forge'); opcional = $true; d = @(
+            'Leve o atlas para o &eNether&r ou o &eEnd&r e faça mapas lá também. O desenho do atlas muda conforme a dimensão.'
+            ''
+            'Clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Waystone'; depois = 'Pé na estrada'; marco = $true; sub = 'Waystones'; d = @(
             'As &ewaystones&r são pedras de teletransporte. Ache uma em uma vila ou faça a sua, e clique nela para ativar.'
             ''
             'Depois é só abrir qualquer waystone ativada e escolher para onde ir.'
+            ''
+            'Objetivo: 1 waystone.'
         ); item = 'waystones:waystone' }
-        @{ t = 'Pedra de teleporte'; depois = 'Waystone'; d = @('A &epedra de teleporte&r abre a lista de waystones de qualquer lugar.'); item = 'waystones:warp_stone' }
-        @{ t = 'Placa de teleporte'; depois = 'Waystone'; opcional = $true; d = @('A &eplaca de teleporte&r liga dois pontos: pise em uma e saia na outra.'); item = 'waystones:warp_plate' }
-        @{ t = 'Atlas na mão secundária'; depois = 'Atlas'; mod = @('map-atlases-forge'); opcional = $true; d = @('Segure o atlas na &emão secundária&r (tecla &eF&r troca de mão) para ver o mapa na tela enquanto anda.') }
-        @{ t = 'Atlas em outra dimensão'; depois = 'Atlas'; mod = @('map-atlases-forge'); opcional = $true; d = @('Leve o atlas para o &eNether&r ou o &eEnd&r e faça mapas lá também. O desenho do atlas muda conforme a dimensão.') }
-        @{ t = 'Ilha de cogumelos'; depois = 'Bússola de biomas'; mod = @('natures-compass'); d = @('Use a bússola de biomas para achar os &ecampos de cogumelo&r, onde não nasce monstro.'); bioma = 'minecraft:mushroom_fields' }
-        @{ t = 'Bioma raro'; depois = 'Bússola de biomas'; mod = @('natures-compass'); opcional = $true; d = @('Escolha na bússola um bioma que você nunca viu e vá até ele.') }
-        @{ t = 'Mansão da floresta'; depois = 'Bússola de estruturas'; mod = @('explorers-compass'); d = @('Use a bússola de estruturas para achar uma &emansão da floresta&r, cheia de illagers.'); estrutura = 'minecraft:mansion' }
-        @{ t = 'Estrutura rara'; depois = 'Bússola de estruturas'; mod = @('explorers-compass'); opcional = $true; d = @('Escolha na bússola uma estrutura que você nunca visitou e vá até ela.') }
-        @{ t = 'Saco de dormir'; depois = 'Pé na estrada'; sub = 'Comforts'; d = @(
+        @{ t = 'Pergaminho de volta'; depois = 'Waystone'; d = @(
+            'O &epergaminho de retorno&r leva de volta para a última waystone ou cama. Bom para voltar de uma viagem longa.'
+            ''
+            'Objetivo: 1 pergaminho de retorno.'
+        ); item = 'waystones:return_scroll' }
+        @{ t = 'Pedra de teleporte'; depois = 'Waystone'; d = @(
+            'A &epedra de teleporte&r abre a lista de waystones de qualquer lugar, sem precisar estar perto de uma.'
+            ''
+            'Objetivo: 1 pedra de teleporte.'
+        ); item = 'waystones:warp_stone' }
+        @{ t = 'Placa de teleporte'; depois = 'Pedra de teleporte'; opcional = $true; d = @(
+            'A &eplaca de teleporte&r liga dois pontos: pise em uma e saia na outra.'
+            ''
+            'Objetivo: 1 placa de teleporte.'
+        ); item = 'waystones:warp_plate' }
+        @{ t = 'Saco de dormir'; depois = 'Pé na estrada'; marco = $true; sub = 'Comforts'; d = @(
             'O &esaco de dormir&r passa a noite em qualquer lugar &asem mudar o ponto de renascimento&r.'
+            ''
+            'Aperte &eR&r no item para ver a receita.'
+            ''
+            'Objetivo: 1 saco de dormir.'
         ); item = 'comforts:sleeping_bag_white' }
-        @{ t = 'Rede'; depois = 'Saco de dormir'; d = @('A &erede&r é o contrário: deita durante o dia e pula até a noite. Também não muda o renascimento.'); item = 'comforts:hammock_white' }
-        @{ t = 'Corda e prego'; depois = 'Rede'; d = @('A &ecorda e prego&r prende a rede na parede.'); item = 'comforts:rope_and_nail' }
-        @{ t = 'Cochilo na rede'; depois = 'Corda e prego'; mod = @('comforts'); opcional = $true; d = @('Monte uma rede entre duas cordas e tire um cochilo de dia.') }
+        @{ t = 'Rede'; depois = 'Saco de dormir'; d = @(
+            'A &erede&r é o contrário: deita durante o dia e pula até a noite. Também não muda o renascimento.'
+            ''
+            'Objetivo: 1 rede.'
+        ); item = 'comforts:hammock_white' }
+        @{ t = 'Corda e prego'; depois = 'Rede'; d = @(
+            'A &ecorda e prego&r prende a rede na parede.'
+            ''
+            'Objetivo: 1 corda e prego.'
+        ); item = 'comforts:rope_and_nail' }
+        @{ t = 'Cochilo na rede'; depois = 'Corda e prego'; mod = @('comforts'); opcional = $true; d = @(
+            'Monte uma rede entre duas cordas e tire um cochilo de dia.'
+            ''
+            'Quando acordar, clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Escova de ferro'; depois = 'Pé na estrada'; marco = $true; sub = 'Better Archeology'; d = @(
+            'O &eBetter Archeology&r deixa a arqueologia maior: escovas melhores, fósseis e artefatos.'
+            ''
+            'Faça uma &eescova de ferro&r, que escova mais rápido.'
+            ''
+            'Objetivo: 1 escova de ferro.'
+        ); item = 'betterarcheology:iron_brush' }
+        @{ t = 'Cacos de artefato'; depois = 'Escova de ferro'; d = @(
+            'Escove &eterra fossilífera&r e areia suspeita para achar &ecacos de artefato&r.'
+            ''
+            'Objetivo: 1 caco de artefato.'
+        ); item = 'betterarcheology:artifact_shards' }
+        @{ t = 'Mesa de arqueologia'; depois = 'Cacos de artefato'; d = @(
+            'A &emesa de arqueologia&r identifica os artefatos que você acha.'
+            ''
+            'Objetivo: 1 mesa de arqueologia.'
+        ); item = 'betterarcheology:archeology_table' }
+        @{ t = 'Artefato identificado'; depois = 'Mesa de arqueologia'; mod = @('better-archeology'); d = @(
+            'Coloque os cacos na mesa e identifique um &eartefato&r. Cada um tem um poder diferente.'
+            ''
+            'Quando identificar um, clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Totem do crescimento'; depois = 'Artefato identificado'; opcional = $true; d = @(
+            'O &etotem do crescimento&r acelera as plantas em volta.'
+            ''
+            'Objetivo: 1 totem do crescimento.'
+        ); item = 'betterarcheology:growth_totem' }
         @{ t = 'Chapéus'; depois = 'Pé na estrada'; mod = @('hats-renewed'); opcional = $true; sub = 'Hats Renewed'; d = @(
             'Os bichos andam de &echapéu&r. Derrote um para ganhar o chapéu dele.'
             ''
             'Para escolher qual usar, veja a tecla em Controles (busque &echapéu&r ou &ehat&r).'
-        ) }
-        @{ t = 'Coleção de chapéus'; depois = 'Chapéus'; mod = @('hats-renewed'); opcional = $true; d = @('Junte chapéus de cinco bichos diferentes.') }
-        @{ t = 'Chapéu de mob raro'; depois = 'Chapéus'; mod = @('hats-renewed'); opcional = $true; d = @('Ganhe o chapéu de um bicho difícil, como um chefe ou um mob do Nether, e use ele.') }
-        @{ t = 'Escova de ferro'; depois = 'Pé na estrada'; sub = 'Better Archeology'; d = @(
-            'O &eBetter Archeology&r deixa a arqueologia maior: escovas melhores, fósseis e artefatos.'
             ''
-            'Faça uma &eescova de ferro&r, que escova mais rápido.'
-        ); item = 'betterarcheology:iron_brush' }
-        @{ t = 'Mesa de arqueologia'; depois = 'Escova de ferro'; d = @('A &emesa de arqueologia&r identifica os artefatos que você acha.'); item = 'betterarcheology:archeology_table' }
-        @{ t = 'Cacos de artefato'; depois = 'Escova de ferro'; d = @('Escove &eterra fossilífera&r e areia suspeita para achar &ecacos de artefato&r.'); item = 'betterarcheology:artifact_shards' }
-        @{ t = 'Artefato identificado'; depois = 'Mesa de arqueologia'; mod = @('better-archeology'); d = @('Coloque os cacos na mesa e identifique um &eartefato&r. Cada um tem um poder diferente.') }
-        @{ t = 'Totem do crescimento'; depois = 'Artefato identificado'; opcional = $true; d = @('O &etotem do crescimento&r acelera as plantas em volta.'); item = 'betterarcheology:growth_totem' }
-        @{ t = 'Minecraft mais novo'; depois = 'Pé na estrada'; mod = @('vanillabackport'); sub = 'Vanilla Backport'; d = @(
-            'O pack traz para a 1.21.1 coisas das versões mais novas do Minecraft: &eferramentas de cobre&r, o &ejardim pálido&r, o &eghast feliz&r e mais.'
+            'Clique em &aConcluir&r.'
         ) }
-        @{ t = 'Picareta de cobre'; depois = 'Minecraft mais novo'; mod = @('vanillabackport'); d = @('Faça uma &epicareta de cobre&r, entre a de pedra e a de ferro.'); item = 'minecraft:copper_pickaxe' }
-        @{ t = 'Espada de cobre'; depois = 'Picareta de cobre'; mod = @('vanillabackport'); d = @('Uma &eespada de cobre&r.'); item = 'minecraft:copper_sword' }
-        @{ t = 'Capacete de cobre'; depois = 'Picareta de cobre'; mod = @('vanillabackport'); d = @('A armadura de cobre começa pelo &ecapacete&r.'); item = 'minecraft:copper_helmet' }
-        @{ t = 'Tocha de cobre'; depois = 'Picareta de cobre'; mod = @('vanillabackport'); d = @('A &etocha de cobre&r tem a chama verde.'); item = 'minecraft:copper_torch'; q = 8 }
-        @{ t = 'Baú de cobre'; depois = 'Tocha de cobre'; mod = @('vanillabackport'); d = @('O &ebaú de cobre&r é onde o golem de cobre guarda as coisas.'); item = 'minecraft:copper_chest' }
-        @{ t = 'Jardim pálido'; depois = 'Minecraft mais novo'; mod = @('vanillabackport'); d = @('Ache o &ejardim pálido&r, uma floresta cinza e silenciosa, e pegue &etronco de carvalho pálido&r.'); item = 'minecraft:pale_oak_log'; q = 8 }
-        @{ t = 'Coração do rangedor'; depois = 'Jardim pálido'; mod = @('vanillabackport'); d = @('À noite o jardim pálido tem &erangedores&r. Quebre o &ecoração&r dentro de um tronco para parar eles.'); item = 'minecraft:creaking_heart' }
-        @{ t = 'Prateleira nova'; depois = 'Minecraft mais novo'; mod = @('vanillabackport'); d = @('A &eprateleira&r mostra até três itens.'); item = 'minecraft:oak_shelf' }
-        @{ t = 'Folhas caídas'; depois = 'Prateleira nova'; opcional = $true; mod = @('vanillabackport'); d = @('As &efolhas caídas&r enfeitam o chão da floresta.'); item = 'minecraft:leaf_litter'; q = 8 }
-        @{ t = 'Ghast seco'; depois = 'Minecraft mais novo'; mod = @('vanillabackport'); d = @('Ache um &eghast seco&r no Nether e ponha na água: ele vira um &eghast feliz&r, que você pode montar.'); item = 'minecraft:dried_ghast' }
-        @{ t = 'Vilas e caminhos'; mod = @('mmv-moogs-missing-villages', 'mp-moogs-paths'); depois = 'Pé na estrada'; sub = 'Moog'; d = @(
+        @{ t = 'Coleção de chapéus'; depois = 'Chapéus'; mod = @('hats-renewed'); opcional = $true; d = @(
+            'Junte chapéus de cinco bichos diferentes.'
+            ''
+            'Quando tiver os cinco, clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Chapéu de mob raro'; depois = 'Coleção de chapéus'; mod = @('hats-renewed'); opcional = $true; d = @(
+            'Ganhe o chapéu de um bicho difícil, como um chefe ou um mob do Nether, e use ele.'
+            ''
+            'Clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Minecraft mais novo'; depois = 'Pé na estrada'; mod = @('vanillabackport'); marco = $true; sub = 'Vanilla Backport'; d = @(
+            'O pack traz para a 1.21.1 coisas das versões mais novas do Minecraft: &eferramentas de cobre&r, o &ejardim pálido&r, o &eghast feliz&r e mais.'
+            ''
+            'Cada ramo abaixo mostra uma novidade.'
+            ''
+            'Clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Picareta de cobre'; depois = 'Minecraft mais novo'; mod = @('vanillabackport'); d = @(
+            'O cobre agora faz ferramentas, entre a pedra e o ferro. Aperte &eR&r no item para ver a receita.'
+            ''
+            'Objetivo: 1 picareta de cobre.'
+        ); item = 'minecraft:copper_pickaxe' }
+        @{ t = 'Espada de cobre'; depois = 'Picareta de cobre'; mod = @('vanillabackport'); d = @(
+            'A &eespada de cobre&r é um pouco melhor que a de pedra.'
+            ''
+            'Objetivo: 1 espada de cobre.'
+        ); item = 'minecraft:copper_sword' }
+        @{ t = 'Capacete de cobre'; depois = 'Espada de cobre'; mod = @('vanillabackport'); d = @(
+            'A armadura de cobre começa pelo &ecapacete&r. Ela protege mais que o couro.'
+            ''
+            'Objetivo: 1 capacete de cobre.'
+        ); item = 'minecraft:copper_helmet' }
+        @{ t = 'Tocha de cobre'; depois = 'Capacete de cobre'; mod = @('vanillabackport'); d = @(
+            'A &etocha de cobre&r tem a chama verde e deixa a base mais bonita.'
+            ''
+            'Objetivo: 8 tochas de cobre.'
+        ); item = 'minecraft:copper_torch'; q = 8 }
+        @{ t = 'Baú de cobre'; depois = 'Tocha de cobre'; mod = @('vanillabackport'); d = @(
+            'O &ebaú de cobre&r é onde o golem de cobre guarda as coisas.'
+            ''
+            'Objetivo: 1 baú de cobre.'
+        ); item = 'minecraft:copper_chest' }
+        @{ t = 'Jardim pálido'; depois = 'Minecraft mais novo'; mod = @('vanillabackport'); d = @(
+            'O &ejardim pálido&r é uma floresta cinza e silenciosa. Ache uma e corte os troncos de &ecarvalho pálido&r.'
+            ''
+            'Objetivo: 8 troncos de carvalho pálido.'
+        ); item = 'minecraft:pale_oak_log'; q = 8 }
+        @{ t = 'Coração do rangedor'; depois = 'Jardim pálido'; mod = @('vanillabackport'); d = @(
+            'À noite o jardim pálido tem &erangedores&r. Quebre o &ecoração&r dentro de um tronco para parar eles.'
+            ''
+            'Objetivo: 1 coração do rangedor.'
+        ); item = 'minecraft:creaking_heart' }
+        @{ t = 'Prateleira nova'; depois = 'Minecraft mais novo'; mod = @('vanillabackport'); d = @(
+            'A &eprateleira&r mostra até três itens na parede. Ótima para decorar.'
+            ''
+            'Objetivo: 1 prateleira de carvalho.'
+        ); item = 'minecraft:oak_shelf' }
+        @{ t = 'Folhas caídas'; depois = 'Prateleira nova'; opcional = $true; mod = @('vanillabackport'); d = @(
+            'As &efolhas caídas&r enfeitam o chão da floresta e servem para decorar a sua casa.'
+            ''
+            'Objetivo: 8 folhas caídas.'
+        ); item = 'minecraft:leaf_litter'; q = 8 }
+        @{ t = 'Ghast seco'; depois = 'Minecraft mais novo'; mod = @('vanillabackport'); d = @(
+            'Ache um &eghast seco&r no Nether e ponha na água: ele vira um &eghast feliz&r, que você pode montar.'
+            ''
+            'Objetivo: 1 ghast seco.'
+        ); item = 'minecraft:dried_ghast' }
+        @{ t = 'Vilas e caminhos'; mod = @('mmv-moogs-missing-villages', 'mp-moogs-paths'); depois = 'Bússola de estruturas'; sub = 'Moog'; d = @(
             'Agora tem &evilas na selva e no pântano&r, e &ecaminhos de terra&r ligam vilas e estruturas.'
             ''
             'Perdido? Siga um caminho: ele leva a algum lugar.'
             ''
-            'Objetivo: achar uma vila. Clique em &aConcluir&r quando achar.'
+            'Quando achar uma vila, clique em &aConcluir&r.'
         ) }
         @{ t = 'Acampar'; mod = @('lets-do-camping'); depois = 'Pé na estrada'; marco = $true; sub = "Let's Do Camping"; d = @(
             '{image:camping:textures/item/marshmallow.png width:32 height:32 align:center}'
@@ -4648,323 +4786,632 @@ $capitulos = @(
         ); item = 'camping:mosquito_repellent' }
     ) }
     @{ t = 'Masmorras e tesouros'; g = 'Aventura'; icone = 'artifacts:cloud_in_a_bottle'; sub = 'Masmorras, templos e minas reformulados'; m = @(
-        @{ t = 'Baú só seu'; marco = $true; d = @(
+        @{ t = 'Baú só seu'; marco = $true; sub = 'Tesouro para cada jogador'; d = @(
             'Abra um baú de estrutura. Com o &eLootr&r cada jogador tem o próprio tesouro em cada baú.'
             ''
             'Baú do Lootr tem um contorno diferente. Não quebre: é só abrir.'
-        ); conquista = 'lootr:1chest' }
-        @{ t = 'Caçador de baús'; depois = 'Baú só seu'; opcional = $true; d = @(
-            'Abra &e25 baús&r de estruturas diferentes.'
-        ); conquista = 'lootr:25loot' }
-        @{ t = 'Masmorra'; depois = 'Baú só seu'; d = @(
-            'As masmorras pequenas (YUNG''s Better Dungeons) mudam conforme o bicho: zumbi, esqueleto ou aranha.'
             ''
-            'Quebre o &egerador de monstros&r ou ponha tochas em volta para ele parar.'
+            'Objetivo: abrir um baú de estrutura.'
+        ); conquista = 'lootr:1chest' }
+        @{ t = 'Barril do tesouro'; depois = 'Baú só seu'; opcional = $true; d = @(
+            'O Lootr também vale para &ebarris&r. Abra um barril de estrutura.'
+            ''
+            'Objetivo: abrir um barril de estrutura.'
+        ); conquista = 'lootr:1barrel' }
+        @{ t = 'Caçador de baús'; depois = 'Barril do tesouro'; opcional = $true; d = @(
+            'Abra &e25 baús&r de estruturas diferentes. Cada um conta uma vez só.'
+            ''
+            'Objetivo: abrir 25 baús de estrutura.'
+        ); conquista = 'lootr:25loot' }
+        @{ t = 'Masmorra'; depois = 'Baú só seu'; marco = $true; sub = 'YUNG''s Better Dungeons'; d = @(
+            'As masmorras pequenas mudam conforme o bicho: zumbi, esqueleto ou aranha.'
+            ''
+            'Quebre o &egerador de monstros&r ou ponha tochas em volta para ele parar. Depois abra os baús.'
+            ''
+            'Objetivo: achar uma masmorra pequena.'
         ); conquista = 'betterdungeons:small_dungeon' }
         @{ t = 'Todas as masmorras'; depois = 'Masmorra'; opcional = $true; d = @(
             'Visite todos os tipos de masmorra do YUNG''s Better Dungeons.'
+            ''
+            'Objetivo: visitar todos os tipos de masmorra.'
         ); conquista = 'betterdungeons:all_dungeons' }
-        @{ t = 'Mina abandonada'; depois = 'Baú só seu'; d = @(
+        @{ t = 'Mina abandonada'; depois = 'Masmorra'; d = @(
             'As minas abandonadas mudam com o bioma: de gelo, de deserto, de selva, de cogumelo.'
             ''
-            'Têm trilhos, carrinhos com baú e elevadores.'
+            'Têm trilhos, carrinhos com baú e elevadores. Leve tochas para não se perder.'
+            ''
+            'Objetivo: achar uma mina abandonada.'
         ); estrutura = 'bettermineshafts:mineshaft_oak' }
-        @{ t = 'Templo do deserto'; depois = 'Baú só seu'; d = @(
+        @{ t = 'Templo do deserto'; depois = 'Mina abandonada'; d = @(
             'O templo do deserto virou um &elabirinto com armadilhas&r e uma câmara do tesouro no fim.'
             ''
             '&cOlhe onde pisa.&r'
+            ''
+            'Objetivo: chegar à câmara do tesouro do templo.'
         ); conquista = 'betterdeserttemples:temple_clear' }
-        @{ t = 'Templo da selva'; depois = 'Baú só seu'; d = @(
+        @{ t = 'Templo da selva'; depois = 'Templo do deserto'; d = @(
             'O templo da selva ficou maior, com quebra-cabeças.'
+            ''
+            'Procure alavancas e botões escondidos para abrir as portas.'
+            ''
+            'Objetivo: achar um templo da selva.'
         ); estrutura = 'betterjungletemples:jungle_temple' }
-        @{ t = 'Cabana da bruxa'; depois = 'Baú só seu'; opcional = $true; d = @(
+        @{ t = 'Cabana da bruxa'; depois = 'Templo da selva'; opcional = $true; d = @(
             'Cada tipo de pântano tem a sua cabana de bruxa.'
+            ''
+            'Objetivo: achar uma cabana de bruxa.'
         ); estrutura = 'betterwitchhuts:witch_hut' }
-        @{ t = 'Taverna'; depois = 'Baú só seu'; d = @(
+        @{ t = 'Taverna'; depois = 'Masmorra'; d = @(
             'O &eDungeons and Taverns&r espalha &etavernas&r pelo mundo. Os aldeões de lá vendem &emapas de tesouro&r.'
+            ''
+            'Objetivo: achar uma taverna.'
         ); conquista = 'nova_structures:adventure/find_tavern' }
-        @{ t = 'Artefato'; depois = 'Baú só seu'; marco = $true; d = @(
+        @{ t = 'Artefato'; depois = 'Baú só seu'; marco = $true; sub = 'Artifacts'; d = @(
             'Os &eArtifacts&r são itens mágicos achados em baús de estruturas: &enuvem na garrafa&r (pulo duplo), &etênis de corrida&r, &eamuleto de fogo&r e muito mais.'
             ''
             'Eles vão nos espaços de acessório do inventário.'
+            ''
+            'Objetivo: 1 nuvem na garrafa.'
         ); item = 'artifacts:cloud_in_a_bottle' }
+        @{ t = 'Tênis de corrida'; depois = 'Artefato'; opcional = $true; d = @(
+            'O &etênis de corrida&r deixa você mais rápido.'
+            ''
+            'Ele vai em um espaço de acessório.'
+            ''
+            'Objetivo: 1 tênis de corrida.'
+        ); item = 'artifacts:running_shoes' }
+        @{ t = 'Pingente de fogo'; depois = 'Tênis de corrida'; opcional = $true; d = @(
+            'O &ependente de chama&r põe fogo em quem bate em você.'
+            ''
+            'Ele vai em um espaço de acessório.'
+            ''
+            'Objetivo: 1 pingente de chama.'
+        ); item = 'artifacts:flame_pendant' }
+        @{ t = 'Garras de cavar'; depois = 'Artefato'; opcional = $true; d = @(
+            'As &egarras de cavar&r deixam você quebrar blocos mais rápido.'
+            ''
+            'Elas vão nos espaços de acessório.'
+            ''
+            'Objetivo: 1 par de garras de cavar.'
+        ); item = 'artifacts:digging_claws' }
         @{ t = 'Baú que morde'; depois = 'Artefato'; opcional = $true; d = @(
             'Às vezes um baú é um &emímico&r. Mate um: ele deixa artefatos.'
+            ''
+            'Objetivo: matar um mímico.'
         ); conquista = 'artifacts:chest_slayer' }
-        @{ t = 'Barril do tesouro'; depois = 'Baú só seu'; opcional = $true; d = @('O Lootr também vale para &ebarris&r. Abra um barril de estrutura.'); conquista = 'lootr:1barrel' }
-        @{ t = 'Tênis de corrida'; depois = 'Artefato'; opcional = $true; d = @('O &etênis de corrida&r deixa você mais rápido.'); item = 'artifacts:running_shoes' }
-        @{ t = 'Pingente de fogo'; depois = 'Artefato'; opcional = $true; d = @('O &ependente de chama&r põe fogo em quem bate em você.'); item = 'artifacts:flame_pendant' }
-        @{ t = 'Garras de cavar'; depois = 'Artefato'; opcional = $true; d = @('As &egarras de cavar&r deixam você quebrar blocos mais rápido.'); item = 'artifacts:digging_claws' }
     ) }
     @{ t = 'Grandes estruturas'; g = 'Aventura'; icone = 'minecraft:netherite_sword'; sub = 'When Dungeons Arise: castelos, navios e torres gigantes'; m = @(
-        @{ t = 'Estruturas gigantes'; marco = $true; d = @(
+        @{ t = 'Estruturas gigantes'; marco = $true; sub = 'When Dungeons Arise'; d = @(
             'O &eWhen Dungeons Arise&r espalha construções enormes, cheias de inimigos e baús.'
             ''
-            'Vá com &earmadura de ferro ou melhor&r, comida e amigos. A bússola de estruturas acha cada uma.'
+            'Vá com &earmadura de ferro ou melhor&r, comida e amigos. A bússola de estruturas acha cada uma (veja o capítulo &aExplorar&r).'
+            ''
+            'Quando terminar de ler, clique em &aConcluir&r.'
         ) }
-        @{ t = 'Moinho dos illagers'; depois = 'Estruturas gigantes'; d = @(
+        @{ t = 'Moinho dos illagers'; depois = 'Estruturas gigantes'; marco = $true; sub = 'Os illagers'; d = @(
             'Um &emoinho dos illagers&r, guardado por saqueadores.'
+            ''
+            'Ataque de longe com arco e não entre sozinho.'
+            ''
+            'Objetivo: achar um moinho dos illagers.'
         ); estrutura = 'dungeons_arise:illager_windmill' }
         @{ t = 'Forte illager'; depois = 'Moinho dos illagers'; d = @(
-            'Um &eforte&r inteiro de illagers.'
+            'Um &eforte&r inteiro de illagers, com várias salas e baús.'
+            ''
+            'Objetivo: achar um forte illager.'
         ); estrutura = 'dungeons_arise:illager_fort' }
         @{ t = 'Galé illager'; depois = 'Forte illager'; opcional = $true; d = @(
             'Os illagers também navegam: ache uma &egalé&r no mar.'
+            ''
+            'Objetivo: achar uma galé illager.'
         ); estrutura = 'dungeons_arise:illager_galley' }
         @{ t = 'Vila dos bandidos'; depois = 'Estruturas gigantes'; d = @(
-            'Uma &evila de bandidos&r no deserto.'
+            'Uma &evila de bandidos&r no deserto. Os bandidos atacam em grupo.'
+            ''
+            'Objetivo: achar uma vila de bandidos.'
         ); estrutura = 'dungeons_arise:bandit_village' }
         @{ t = 'Palácio Shiraz'; depois = 'Vila dos bandidos'; d = @(
-            'Um &epalácio&r enorme no deserto.'
+            'Um &epalácio&r enorme no deserto, com muitos salões.'
+            ''
+            'Objetivo: achar o palácio Shiraz.'
         ); estrutura = 'dungeons_arise:shiraz_palace' }
-        @{ t = 'Coliseu'; depois = 'Estruturas gigantes'; d = @(
+        @{ t = 'Coliseu'; depois = 'Estruturas gigantes'; marco = $true; sub = 'Arenas e templos'; d = @(
             'Uma &earena&r gigante, cheia de inimigos.'
+            ''
+            'Entre com vida cheia e comida boa.'
+            ''
+            'Objetivo: achar um coliseu.'
         ); estrutura = 'dungeons_arise:coliseum' }
         @{ t = 'Templo infestado'; depois = 'Coliseu'; d = @(
             'Um templo tomado por &etraças&r.'
+            ''
+            'Elas saem das paredes quando você quebra os blocos. Cuidado.'
+            ''
+            'Objetivo: achar um templo infestado.'
         ); estrutura = 'dungeons_arise:infested_temple' }
+        @{ t = 'Torres espinhosas'; depois = 'Templo infestado'; d = @(
+            'As &eThornborn Towers&r ficam no mar, cheias de espinhos.'
+            ''
+            'Objetivo: achar as torres espinhosas.'
+        ); estrutura = 'dungeons_arise:thornborn_towers' }
+        @{ t = 'Asilo da praga'; depois = 'Torres espinhosas'; marco = $true; sub = 'O lugar mais assustador do pack'; d = @(
+            'O &eAsilo da Praga&r é a estrutura mais perigosa. &cVá bem preparado:&r armadura boa, poções e amigos.'
+            ''
+            'Objetivo: achar o asilo da praga.'
+        ); estrutura = 'dungeons_arise:plague_asylum' }
         @{ t = 'Navio pirata fantasma'; depois = 'Estruturas gigantes'; d = @(
-            'Um &enavio pirata morto-vivo&r no mar.'
+            'Um &enavio pirata morto-vivo&r no mar, cheio de esqueletos e afogados.'
+            ''
+            'Objetivo: achar um navio pirata fantasma.'
         ); estrutura = 'dungeons_arise:undead_pirate_ship' }
         @{ t = 'Farol'; depois = 'Navio pirata fantasma'; opcional = $true; d = @(
             'Um &efarol&r na beira do mar.'
+            ''
+            'Objetivo: achar um farol.'
         ); estrutura = 'dungeons_arise:lighthouse' }
-        @{ t = 'Dirigível'; depois = 'Estruturas gigantes'; d = @(
-            'Um &edirigível&r voando alto no céu.'
+        @{ t = 'Dirigível'; depois = 'Estruturas gigantes'; marco = $true; sub = 'Estruturas no céu'; d = @(
+            'Um &edirigível&r voando alto no céu. Leve blocos para chegar até ele.'
+            ''
+            'Objetivo: achar um dirigível.'
         ); estrutura = 'dungeons_arise:small_blimp' }
         @{ t = 'Conquistador celeste'; depois = 'Dirigível'; d = @(
             'O &eHeavenly Conqueror&r é um navio voador gigante.'
+            ''
+            'Objetivo: achar o conquistador celeste.'
         ); estrutura = 'dungeons_arise:heavenly_conqueror' }
         @{ t = 'Minas profundas'; depois = 'Estruturas gigantes'; d = @(
-            'Um &ecomplexo de mineração&r abandonado.'
+            'Um &ecomplexo de mineração&r abandonado, com trilhos e túneis.'
+            ''
+            'Objetivo: achar um complexo de mineração.'
         ); estrutura = 'dungeons_arise:mining_system' }
-        @{ t = 'Vila dos cogumelos'; depois = 'Estruturas gigantes'; opcional = $true; d = @(
+        @{ t = 'Vila dos cogumelos'; depois = 'Minas profundas'; opcional = $true; d = @(
             'Uma &evila de cogumelos&r gigantes.'
+            ''
+            'Objetivo: achar uma vila de cogumelos.'
         ); estrutura = 'dungeons_arise:mushroom_village' }
-        @{ t = 'Monastério'; depois = 'Estruturas gigantes'; opcional = $true; d = @(
+        @{ t = 'Monastério'; depois = 'Vila dos cogumelos'; opcional = $true; d = @(
             'Um &emonastério&r nas montanhas.'
+            ''
+            'Objetivo: achar um monastério.'
         ); estrutura = 'dungeons_arise:monastery' }
-        @{ t = 'Torres espinhosas'; depois = 'Templo infestado'; d = @(
-            'As &eThornborn Towers&r ficam no mar, cheias de espinhos.'
-        ); estrutura = 'dungeons_arise:thornborn_towers' }
-        @{ t = 'Asilo da praga'; depois = 'Templo infestado'; marco = $true; sub = 'O lugar mais assustador do pack'; d = @(
-            'O &eAsilo da Praga&r é a estrutura mais perigosa. Vá bem preparado.'
-        ); estrutura = 'dungeons_arise:plague_asylum' }
     ) }
     @{ t = 'Pelo mundo'; g = 'Aventura'; icone = 'minecraft:filled_map'; sub = 'Vilas, ruínas, torres e acampamentos'; m = @(
-        @{ t = 'Viajante'; marco = $true; d = @(
+        @{ t = 'Viajante'; marco = $true; sub = 'Comece por aqui'; d = @(
             'Vários mods espalham &eestruturas pequenas&r pelo mundo: ruínas, torres, acampamentos, pontes e vilas novas.'
             ''
             'Quase todas têm baú. Vale parar para olhar.'
+            ''
+            'Quando terminar de ler, clique em &aConcluir&r.'
         ) }
-        @{ t = 'Vila nova'; depois = 'Viajante'; d = @(
+        @{ t = 'Vila nova'; depois = 'Viajante'; marco = $true; sub = 'Vilas'; d = @(
             'O &eTowns and Towers&r traz vilas de estilos diferentes. Ache uma &evila sueca&r.'
+            ''
+            'Aldeões de vilas assim vendem itens úteis.'
+            ''
+            'Objetivo: achar uma vila sueca.'
         ); estrutura = 'towns_and_towers:exclusives/village_swedish' }
         @{ t = 'Vila mediterrânea'; depois = 'Vila nova'; opcional = $true; d = @(
             'Outra vila do Towns and Towers, com casas brancas.'
+            ''
+            'Objetivo: achar uma vila mediterrânea.'
         ); estrutura = 'towns_and_towers:exclusives/village_mediterranean' }
-        @{ t = 'Vila dos sapos'; depois = 'Viajante'; opcional = $true; d = @(
+        @{ t = 'Vila dos sapos'; depois = 'Vila nova'; opcional = $true; d = @(
             'O &eRibbits&r tem vilas de sapos no pântano. Eles negociam.'
+            ''
+            'Objetivo: achar uma vila de sapos.'
         ); estrutura = 'ribbits:ribbit_village' }
-        @{ t = 'Torre do mago'; depois = 'Viajante'; d = @(
+        @{ t = 'Vila do pântano'; depois = 'Vila nova'; opcional = $true; d = @(
+            'Uma &evila no pântano&r do Dungeons and Taverns.'
+            ''
+            'Objetivo: achar uma vila no pântano.'
+        ); conquista = 'nova_structures:adventure/find_swamp_village' }
+        @{ t = 'Torre do mago'; depois = 'Viajante'; marco = $true; sub = 'Torres e ruínas'; d = @(
             'O &eStructory Towers&r espalha torres por bioma. Ache a &etorre do mago&r.'
+            ''
+            'Dentro tem baús e, às vezes, bichos no caminho.'
+            ''
+            'Objetivo: achar a torre do mago.'
         ); estrutura = 'structory_towers:wizard_tower' }
-        @{ t = 'Mansão velha'; depois = 'Viajante'; d = @(
+        @{ t = 'Mansão velha'; depois = 'Torre do mago'; d = @(
             'O &eStructory&r tem ruínas com história. Ache a &emansão velha&r.'
+            ''
+            'Objetivo: achar a mansão velha.'
         ); estrutura = 'structory:old_manor' }
         @{ t = 'Cemitério'; depois = 'Mansão velha'; opcional = $true; d = @(
             'Um &ecemitério&r abandonado do Structory.'
+            ''
+            'Objetivo: achar um cemitério.'
         ); estrutura = 'structory:graveyard' }
-        @{ t = 'Acampamento'; depois = 'Viajante'; d = @(
+        @{ t = 'Acampamento'; depois = 'Torre do mago'; d = @(
             'O &eExplorify&r tem acampamentos, mausoléus e torres de vigia. Ache um &eacampamento&r.'
+            ''
+            'Objetivo: achar um acampamento.'
         ); estrutura = 'explorify:campsite' }
         @{ t = 'Mausoléu'; depois = 'Acampamento'; opcional = $true; d = @(
             'Um &emausoléu&r do Explorify.'
+            ''
+            'Objetivo: achar um mausoléu.'
         ); estrutura = 'explorify:mausoleum' }
-        @{ t = 'Mansão illager'; depois = 'Viajante'; d = @(
+        @{ t = 'Mansão illager'; depois = 'Torre do mago'; d = @(
             'O &eDungeons and Taverns&r tem uma &emansão illager&r nova.'
+            ''
+            'Objetivo: achar uma mansão illager.'
         ); conquista = 'nova_structures:adventure/find_illager_manor' }
-        @{ t = 'Vila do pântano'; depois = 'Viajante'; opcional = $true; d = @(
-            'Uma &evila no pântano&r do Dungeons and Taverns.'
-        ); conquista = 'nova_structures:adventure/find_swamp_village' }
-        @{ t = 'Ruínas de cristal'; depois = 'Viajante'; opcional = $true; d = @(
+        @{ t = 'Ruínas de cristal'; depois = 'Acampamento'; opcional = $true; d = @(
             'O &eGalosphere&r tem ruínas esquecidas nas cavernas de cristal.'
+            ''
+            'Objetivo: achar as ruínas de cristal.'
         ); conquista = 'galosphere:adventure/find_forgotten_ruins' }
-        @{ t = 'Cidade antiga'; depois = 'Viajante'; marco = $true; d = @(
+        @{ t = 'Cidade antiga'; depois = 'Viajante'; marco = $true; sub = 'Cuidado com o Warden'; d = @(
             'No subsolo escuro ficam as &ecidades antigas&r. Ande agachado: barulho chama o &eWarden&r.'
+            ''
+            'Objetivo: achar uma cidade antiga.'
         ); estrutura = 'minecraft:ancient_city' }
-        @{ t = 'Câmaras de desafio'; depois = 'Viajante'; d = @(
+        @{ t = 'Câmaras de desafio'; depois = 'Cidade antiga'; d = @(
             'Salas com &egeradores de desafio&r. Vença as ondas para ganhar chaves e abrir os cofres.'
+            ''
+            'Objetivo: achar uma câmara de desafio.'
         ); estrutura = 'minecraft:trial_chambers' }
-        @{ t = 'Monumento do oceano'; depois = 'Viajante'; d = @(
+        @{ t = 'Monumento do oceano'; depois = 'Viajante'; marco = $true; sub = 'Oceano'; d = @(
             'O monumento do oceano tem mais salas (YUNG''s). Leve poção de respirar na água.'
+            ''
+            'Objetivo: achar um monumento do oceano.'
         ); estrutura = 'betteroceanmonuments:ocean_monument' }
         @{ t = 'Cem estruturas'; depois = 'Viajante'; mod = @('moogs-voyager-structures'); opcional = $true; sub = 'Moog''s Voyager Structures'; d = @(
-            'O &eMoog''s Voyager Structures&r espalha mais de 130 estruturas pequenas no estilo do jogo. Ache três diferentes.'
+            'O &eMoog''s Voyager Structures&r espalha mais de 130 estruturas pequenas no estilo do jogo.'
+            ''
+            'Ache três diferentes e clique em &aConcluir&r.'
         ) }
     ) }
     @{ t = 'Nether e End'; g = 'Aventura'; icone = 'minecraft:end_crystal'; sub = 'Fortalezas, castelos e a luta com o dragão'; m = @(
-        @{ t = 'Fortaleza do Nether'; marco = $true; d = @(
+        @{ t = 'Fortaleza do Nether'; marco = $true; sub = 'Casa dos blazes'; d = @(
             'A fortaleza do Nether ficou maior e mais bonita (YUNG''s). Lá nascem os &eblazes&r e os &eesqueletos wither&r.'
             ''
-            'Os blazes deixam a &evara de blaze&r, que faz os olhos de ender.'
+            'Leve armadura boa, blocos para ponte e comida. Cair na lava é o perigo número um.'
+            ''
+            'Objetivo: achar a fortaleza do Nether.'
         ); estrutura = 'betterfortresses:fortress' }
         @{ t = 'Vara de blaze'; depois = 'Fortaleza do Nether'; d = @(
-            'Mate blazes para pegar &evaras de blaze&r.'
+            'Os blazes voam e atiram bolas de fogo. Use um &earco&r ou bolas de neve, e bata de perto só quando eles descerem.'
+            ''
+            'Eles deixam a &evara de blaze&r, que faz os olhos de ender.'
+            ''
+            'Objetivo: 6 varas de blaze.'
         ); item = 'minecraft:blaze_rod'; q = 6 }
-        @{ t = 'Castelo proibido'; depois = 'Fortaleza do Nether'; d = @(
-            'O &eIncendium&r tem estruturas grandes no Nether. O &ecastelo proibido&r é a maior.'
-        ); estrutura = 'incendium:forbidden_castle' }
-        @{ t = 'Vila piglin'; depois = 'Fortaleza do Nether'; opcional = $true; d = @(
-            'Uma &evila de piglins&r do Incendium. Use algo de ouro para eles não atacarem.'
-        ); estrutura = 'incendium:piglin_village' }
-        @{ t = 'Fortaleza dos piglins'; depois = 'Fortaleza do Nether'; opcional = $true; d = @(
-            'O &eDungeons and Taverns&r tem um &edonjon&r dos piglins.'
-        ); conquista = 'nova_structures:nether/find_donjon' }
         @{ t = 'Seguir o olho'; depois = 'Vara de blaze'; d = @(
-            'Faça um &eolho de ender&r e jogue para cima: ele voa na direção da fortaleza do End.'
+            'Faça um &eolho de ender&r e jogue para cima: ele voa na direção da fortaleza do End. Aperte &eR&r no item para ver a receita.'
+            ''
+            'Objetivo: seguir um olho de ender.'
         ); conquista = 'minecraft:story/follow_ender_eye' }
-        @{ t = 'Fortaleza do End'; depois = 'Seguir o olho'; d = @(
-            'A fortaleza ficou &emaior e mais perigosa&r (YUNG''s), com bibliotecas e salas novas. O portal fica no fundo.'
+        @{ t = 'Fortaleza do End'; depois = 'Seguir o olho'; marco = $true; sub = 'Caminho do dragão'; d = @(
+            'A fortaleza ficou &emaior e mais perigosa&r (YUNG''s), com bibliotecas e salas novas. O portal para o End fica no fundo.'
+            ''
+            'Objetivo: achar a fortaleza do End.'
         ); estrutura = 'betterstrongholds:stronghold' }
-        @{ t = 'Dragão do Ender'; depois = 'Fortaleza do End'; marco = $true; sub = 'Ilha do dragão reformulada'; d = @(
+        @{ t = 'Dragão do Ender'; depois = 'Fortaleza do End'; marco = $true; forma = 'diamond'; sub = 'Ilha do dragão reformulada'; d = @(
             'A ilha do dragão ficou mais bonita (YUNG''s Better End Island). Destrua os &ecristais&r nas torres antes de bater no dragão.'
             ''
             'Leve arco, muitos blocos e um &ebalde de água&r.'
+            ''
+            'Objetivo: matar o dragão do Ender.'
         ); mata = 'minecraft:ender_dragon'; p = 'minecraft:diamond'; n = 8 }
-        @{ t = 'Cidade do End'; depois = 'Dragão do Ender'; d = @(
+        @{ t = 'Cidade do End'; depois = 'Dragão do Ender'; marco = $true; sub = 'Ilhas de fora'; d = @(
             'Depois do dragão, o portal pequeno leva às &eilhas de fora&r. Lá ficam as &ecidades do End&r, com baús e o navio.'
+            ''
+            'Objetivo: achar uma cidade do End.'
         ); estrutura = 'minecraft:end_city' }
+        @{ t = 'Castelo proibido'; depois = 'Fortaleza do Nether'; d = @(
+            'O &eIncendium&r tem estruturas grandes no Nether. O &ecastelo proibido&r é a maior.'
+            ''
+            'Objetivo: achar o castelo proibido.'
+        ); estrutura = 'incendium:forbidden_castle' }
+        @{ t = 'Vila piglin'; depois = 'Castelo proibido'; opcional = $true; d = @(
+            'Uma &evila de piglins&r do Incendium. Use algo de ouro para eles não atacarem.'
+            ''
+            'Objetivo: achar a vila piglin.'
+        ); estrutura = 'incendium:piglin_village' }
+        @{ t = 'Fortaleza dos piglins'; depois = 'Castelo proibido'; opcional = $true; d = @(
+            'O &eDungeons and Taverns&r tem um &edonjon&r dos piglins.'
+            ''
+            'Objetivo: achar o donjon dos piglins.'
+        ); conquista = 'nova_structures:nether/find_donjon' }
         @{ t = 'Elytra'; depois = 'Cidade do End'; marco = $true; d = @(
             'O navio da cidade do End guarda as &eelytra&r: asas para planar. Com foguetes, você voa.'
+            ''
+            'Objetivo: 1 elytra.'
         ); item = 'minecraft:elytra' }
         @{ t = 'Castelo do End'; depois = 'Dragão do Ender'; opcional = $true; d = @(
             'O &eDungeons and Taverns&r tem um &ecastelo&r nas ilhas do End.'
+            ''
+            'Objetivo: achar um castelo do End.'
         ); conquista = 'nova_structures:end/find_end_castle' }
         @{ t = 'Navio gigante do End'; depois = 'Dragão do Ender'; opcional = $true; d = @(
             'O &eMES&r espalha estruturas pelo End. Ache um &enavio gigante&r.'
+            ''
+            'Objetivo: achar um navio gigante do End.'
         ); estrutura = 'mes:mega_ship' }
         @{ t = 'Esqueleto de dragão'; depois = 'Dragão do Ender'; opcional = $true; d = @(
             'O &eNullscape&r deixa o End mais estranho. Ache um &eesqueleto de dragão&r gigante.'
+            ''
+            'Objetivo: achar um esqueleto de dragão.'
         ); estrutura = 'nullscape:dragon_skeleton' }
         @{ t = 'Ilha do dragão nova'; depois = 'Fortaleza do End'; mod = @('yungs-better-end-island'); opcional = $true; sub = 'YUNG''s Better End Island'; d = @(
             'Chegando no End, olhe em volta: a ilha tem torres novas e um portal de volta mais bonito.'
+            ''
+            'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Castelo de pedra-negra'; depois = 'Fortaleza do Nether'; sub = 'Formations Nether'; mod = @('formations-nether'); d = @(
             'O Nether tem construções novas: castelos, templos e acampamentos.'
             ''
-            'Ache um &ecastelo de pedra-negra&r.'
+            'Objetivo: achar um &ecastelo de pedra-negra&r.'
         ); estrutura = 'formationsnether:blackstone_castle' }
         @{ t = 'Nether mais cheio'; depois = 'Fortaleza do Nether'; mod = @('mns-moogs-nether-structures', 'repurposed-structures-forge'); d = @(
             'Além do castelo, o Nether ganhou &epontes, ruínas, cidades e fortalezas&r novas.'
             ''
             'Explore e ache pelo menos uma construção que você nunca viu.'
+            ''
+            'Clique em &aConcluir&r quando achar.'
         ) }
     ) }
     @{ t = 'Caçador de chefes'; g = 'Aventura'; icone = 'minecraft:wither_skeleton_skull'; sub = 'Os monstros mais fortes do pack'; m = @(
-        @{ t = 'Armado até os dentes'; marco = $true; d = @(
+        @{ t = 'Armado até os dentes'; marco = $true; sub = 'Antes da luta'; d = @(
             'Chefes batem forte. Antes de ir: &earmadura de diamante&r ou melhor, comida boa, poções e um &etotem&r se tiver.'
             ''
             'Os chefes do Aether, da Twilight e do Undergarden estão nos capítulos de &eDimensões&r.'
+            ''
+            'Quando terminar de ler, clique em &aConcluir&r.'
         ) }
-        @{ t = 'Guardião ancião'; depois = 'Armado até os dentes'; d = @(
+        @{ t = 'Guardião ancião'; depois = 'Armado até os dentes'; forma = 'diamond'; d = @(
             'Mora no &emonumento do oceano&r. Ele deixa você com &efadiga de mineração&r: mate os três para tirar.'
+            ''
+            'Objetivo: matar um guardião ancião.'
         ); mata = 'minecraft:elder_guardian'; p = 'minecraft:sponge'; n = 4 }
-        @{ t = 'Wither'; depois = 'Armado até os dentes'; marco = $true; d = @(
+        @{ t = 'Wither'; depois = 'Guardião ancião'; marco = $true; forma = 'diamond'; sub = 'Chefe do Nether'; d = @(
             'Três &ecrânios de esqueleto wither&r em cima de &eareia das almas&r em forma de T. Faça &elonge de casa&r: ele explode tudo.'
+            ''
+            'Objetivo: matar o Wither.'
         ); mata = 'minecraft:wither'; p = 'minecraft:diamond'; n = 8 }
-        @{ t = 'Warden'; depois = 'Armado até os dentes'; d = @(
+        @{ t = 'Warden'; depois = 'Wither'; opcional = $true; forma = 'diamond'; d = @(
             'Mora nas &ecidades antigas&r. Ele é cego e acha você pelo barulho. Melhor fugir do que lutar.'
-        ); mata = 'minecraft:warden'; p = 'minecraft:diamond'; n = 8; opcional = $true }
-        @{ t = 'Cavaleiro de ferro'; depois = 'Armado até os dentes'; sub = 'Mowzie''s Mobs'; d = @(
+            ''
+            'Objetivo: matar o Warden.'
+        ); mata = 'minecraft:warden'; p = 'minecraft:diamond'; n = 8 }
+        @{ t = 'Cavaleiro de ferro'; depois = 'Armado até os dentes'; marco = $true; forma = 'diamond'; sub = 'Mowzie''s Mobs'; d = @(
             'O &eFerrous Wroughtnaut&r guarda uma câmara no subsolo. Desvie do machado e acerte as &ecostas&r depois que ele errar o golpe.'
+            ''
+            'Objetivo: matar o Ferrous Wroughtnaut.'
         ); mata = 'mowziesmobs:ferrous_wroughtnaut' }
-        @{ t = 'Frostmaw'; depois = 'Armado até os dentes'; sub = 'Mowzie''s Mobs'; d = @(
+        @{ t = 'Frostmaw'; depois = 'Cavaleiro de ferro'; forma = 'diamond'; sub = 'Mowzie''s Mobs'; d = @(
             'Um gigante de gelo que &edorme&r nos biomas de neve.'
+            ''
+            'Objetivo: matar o Frostmaw.'
         ); mata = 'mowziesmobs:frostmaw' }
-        @{ t = 'Umvuthi'; depois = 'Armado até os dentes'; sub = 'Mowzie''s Mobs'; d = @(
+        @{ t = 'Umvuthi'; depois = 'Frostmaw'; forma = 'diamond'; sub = 'Mowzie''s Mobs'; d = @(
             'O pássaro do sol que lidera o povo da &esavana&r.'
+            ''
+            'Objetivo: matar o Umvuthi.'
         ); mata = 'mowziesmobs:umvuthi' }
-        @{ t = 'Escultor'; depois = 'Armado até os dentes'; sub = 'Mowzie''s Mobs'; opcional = $true; d = @(
+        @{ t = 'Escultor'; depois = 'Umvuthi'; forma = 'diamond'; sub = 'Mowzie''s Mobs'; opcional = $true; d = @(
             'O &eEscultor&r espera no topo de um monastério nas montanhas.'
+            ''
+            'Objetivo: matar o Escultor.'
         ); mata = 'mowziesmobs:sculptor' }
-        @{ t = 'Capitã Cornélia'; depois = 'Armado até os dentes'; sub = 'Aquamirae'; d = @(
+        @{ t = 'Capitã Cornélia'; depois = 'Armado até os dentes'; marco = $true; forma = 'diamond'; sub = 'Aquamirae'; d = @(
             'O fantasma da capitã mora nos &enavios piratas&r do oceano gelado.'
+            ''
+            'Objetivo: matar a Capitã Cornélia.'
         ); mata = 'aquamirae:captain_cornelia' }
-        @{ t = 'Maw'; depois = 'Capitã Cornélia'; sub = 'Aquamirae'; opcional = $true; d = @(
+        @{ t = 'Maw'; depois = 'Capitã Cornélia'; forma = 'diamond'; sub = 'Aquamirae'; opcional = $true; d = @(
             'Um monstro das &eáguas geladas&r.'
+            ''
+            'Objetivo: matar o Maw.'
         ); mata = 'aquamirae:maw' }
         @{ t = 'Chefes das estruturas'; depois = 'Armado até os dentes'; sub = 'Dungeons and Taverns'; d = @(
             'Várias estruturas do Dungeons and Taverns têm um &eminichefe&r. Vença todos.'
+            ''
+            'Objetivo: matar todos os minichefes.'
         ); conquista = 'nova_structures:adventure/kill_all_minibosses' }
     ) }
     @{ t = 'Volta ao mundo'; g = 'Aventura'; icone = 'minecraft:compass'; sub = 'Biomas novos do Terralith, Biomes O'' Plenty e mais'; m = @(
-        @{ t = 'Mundo novo'; marco = $true; d = @(
+        @{ t = 'Mundo novo'; marco = $true; sub = 'Comece a explorar'; d = @(
             'O &eTerralith&r, o &eBiomes O'' Plenty&r e o &eTectonic&r mudaram o mundo: montanhas altas, vales, ilhas no céu e cavernas novas.'
             ''
             'Use a &ebússola de biomas&r para achar cada um.'
+            ''
+            'Quando terminar de ler, clique em &aConcluir&r.'
         ) }
-        @{ t = 'Cerejeiras'; depois = 'Mundo novo'; d = @('Um vale de &ecerejeiras&r rosa.'); bioma = 'terralith:sakura_valley' }
-        @{ t = 'Cânion vermelho'; depois = 'Mundo novo'; d = @('O cânion de &epedra vermelha&r.'); bioma = 'terralith:bryce_canyon' }
-        @{ t = 'Vulcão'; depois = 'Mundo novo'; d = @('A cratera de um &evulcão&r.'); bioma = 'terralith:volcanic_crater' }
-        @{ t = 'Ilhas no céu'; depois = 'Mundo novo'; marco = $true; d = @('Ilhas que &eflutuam&r acima das nuvens.'); bioma = 'terralith:skylands_summer' }
-        @{ t = 'Penhascos brancos'; depois = 'Mundo novo'; opcional = $true; d = @('Penhascos de pedra branca no mar.'); bioma = 'terralith:white_cliffs' }
-        @{ t = 'Oásis'; depois = 'Mundo novo'; opcional = $true; d = @('Um oásis no meio do deserto.'); bioma = 'terralith:desert_oasis' }
-        @{ t = 'Floresta de sequoias'; depois = 'Mundo novo'; d = @('Árvores gigantes do &eBiomes O'' Plenty&r.'); bioma = 'biomesoplenty:redwood_forest' }
-        @{ t = 'Bosque místico'; depois = 'Mundo novo'; d = @('Um bosque mágico e colorido do Biomes O'' Plenty.'); bioma = 'biomesoplenty:mystic_grove' }
-        @{ t = 'Campo de lavanda'; depois = 'Mundo novo'; opcional = $true; d = @('Tudo roxo de lavanda.'); bioma = 'biomesoplenty:lavender_field' }
-        @{ t = 'Fontes termais'; depois = 'Mundo novo'; opcional = $true; d = @('Fontes de água quente nas montanhas.'); bioma = 'biomesoplenty:hot_springs' }
-        @{ t = 'Selva subterrânea'; depois = 'Mundo novo'; sub = 'Cavernas'; d = @('Uma &eselva inteira&r dentro de uma caverna.'); bioma = 'terralith:cave/underground_jungle' }
-        @{ t = 'Cânion de cristal'; depois = 'Selva subterrânea'; sub = 'Galosphere'; d = @(
+        @{ t = 'Cerejeiras'; depois = 'Mundo novo'; d = @(
+            'Um vale de &ecerejeiras&r rosa.'
+            ''
+            'Objetivo: visitar o vale das cerejeiras.'
+        ); bioma = 'terralith:sakura_valley' }
+        @{ t = 'Cânion vermelho'; depois = 'Cerejeiras'; d = @(
+            'O cânion de &epedra vermelha&r.'
+            ''
+            'Objetivo: visitar o cânion vermelho.'
+        ); bioma = 'terralith:bryce_canyon' }
+        @{ t = 'Vulcão'; depois = 'Cânion vermelho'; d = @(
+            'A cratera de um &evulcão&r.'
+            ''
+            'Objetivo: visitar a cratera do vulcão.'
+        ); bioma = 'terralith:volcanic_crater' }
+        @{ t = 'Ilhas no céu'; depois = 'Vulcão'; marco = $true; sub = 'No alto'; d = @(
+            'Ilhas que &eflutuam&r acima das nuvens.'
+            ''
+            'Objetivo: visitar as ilhas no céu.'
+        ); bioma = 'terralith:skylands_summer' }
+        @{ t = 'Penhascos brancos'; depois = 'Ilhas no céu'; opcional = $true; d = @(
+            'Penhascos de pedra branca no mar.'
+            ''
+            'Objetivo: visitar os penhascos brancos.'
+        ); bioma = 'terralith:white_cliffs' }
+        @{ t = 'Oásis'; depois = 'Penhascos brancos'; opcional = $true; d = @(
+            'Um oásis no meio do deserto.'
+            ''
+            'Objetivo: visitar o oásis.'
+        ); bioma = 'terralith:desert_oasis' }
+        @{ t = 'Floresta de sequoias'; depois = 'Mundo novo'; d = @(
+            'Árvores gigantes do &eBiomes O'' Plenty&r.'
+            ''
+            'Objetivo: visitar a floresta de sequoias.'
+        ); bioma = 'biomesoplenty:redwood_forest' }
+        @{ t = 'Sequoia'; depois = 'Floresta de sequoias'; d = @(
+            'Pegue &etroncos de sequoia&r, madeira nova para construir.'
+            ''
+            'Objetivo: 16 troncos de sequoia.'
+        ); item = 'biomesoplenty:redwood_log'; q = 16 }
+        @{ t = 'Bosque místico'; depois = 'Sequoia'; d = @(
+            'Um bosque mágico e colorido do Biomes O'' Plenty.'
+            ''
+            'Objetivo: visitar o bosque místico.'
+        ); bioma = 'biomesoplenty:mystic_grove' }
+        @{ t = 'Campo de lavanda'; depois = 'Bosque místico'; opcional = $true; d = @(
+            'Tudo roxo de lavanda.'
+            ''
+            'Objetivo: visitar o campo de lavanda.'
+        ); bioma = 'biomesoplenty:lavender_field' }
+        @{ t = 'Fontes termais'; depois = 'Campo de lavanda'; opcional = $true; d = @(
+            'Fontes de água quente nas montanhas.'
+            ''
+            'Objetivo: visitar as fontes termais.'
+        ); bioma = 'biomesoplenty:hot_springs' }
+        @{ t = 'Vale da origem'; depois = 'Fontes termais'; opcional = $true; d = @(
+            'Um bioma com a grama verde-viva das versões antigas.'
+            ''
+            'Objetivo: visitar o vale da origem.'
+        ); bioma = 'biomesoplenty:origin_valley' }
+        @{ t = 'Vulcão do Biomes'; depois = 'Vale da origem'; opcional = $true; d = @(
+            'Um &evulcão&r do Biomes O'' Plenty, com lava escorrendo.'
+            ''
+            'Objetivo: visitar o vulcão.'
+        ); bioma = 'biomesoplenty:volcano' }
+        @{ t = 'Quartzo rosa'; depois = 'Vulcão do Biomes'; opcional = $true; d = @(
+            'O &equartzo rosa&r aparece em cristais no subsolo e faz blocos de decoração.'
+            ''
+            'Objetivo: 1 pedaço de quartzo rosa.'
+        ); item = 'biomesoplenty:rose_quartz_chunk' }
+        @{ t = 'Selva subterrânea'; depois = 'Mundo novo'; marco = $true; sub = 'Cavernas'; d = @(
+            'Uma &eselva inteira&r dentro de uma caverna.'
+            ''
+            'Objetivo: visitar a selva subterrânea.'
+        ); bioma = 'terralith:cave/underground_jungle' }
+        @{ t = 'Cânion de cristal'; depois = 'Selva subterrânea'; marco = $true; sub = 'Galosphere'; d = @(
             'O &eGalosphere&r tem cavernas de cristal. Lá tem &eallurite&r e &elumiere&r, cristais para itens de exploração.'
+            ''
+            'Objetivo: visitar o cânion de cristal.'
         ); bioma = 'galosphere:crystal_canyons' }
-        @{ t = 'Cristal de allurite'; depois = 'Cânion de cristal'; opcional = $true; d = @('Pegue um fragmento de &eallurite&r.'); item = 'galosphere:allurite_shard' }
-        @{ t = 'Cavernas de gelo'; depois = 'Selva subterrânea'; sub = 'YUNG''s Cave Biomes'; d = @('Cavernas congeladas com gelo encantado.'); bioma = 'yungscavebiomes:frosted_caves' }
-        @{ t = 'Cavernas perdidas'; depois = 'Selva subterrânea'; sub = 'YUNG''s Cave Biomes'; d = @('Um deserto embaixo da terra, com tempestades de areia.'); bioma = 'yungscavebiomes:lost_caves' }
-        @{ t = 'Floresta invertida'; depois = 'Mundo novo'; sub = 'Nether'; d = @('No Nether, o &eIncendium&r tem uma floresta de cabeça para baixo.'); bioma = 'incendium:inverted_forest' }
-        @{ t = 'Vale do choro'; depois = 'Floresta invertida'; opcional = $true; d = @('Outro bioma do Nether do Incendium.'); bioma = 'incendium:weeping_valley' }
-        @{ t = 'Vale da origem'; depois = 'Mundo novo'; opcional = $true; d = @('Um bioma com a grama verde-viva das versões antigas.'); bioma = 'biomesoplenty:origin_valley' }
-        @{ t = 'Vulcão do Biomes'; depois = 'Mundo novo'; opcional = $true; d = @('Um &evulcão&r do Biomes O'' Plenty, com lava escorrendo.'); bioma = 'biomesoplenty:volcano' }
-        @{ t = 'Sequoia'; depois = 'Floresta de sequoias'; d = @('Pegue um &etronco de sequoia&r, madeira nova para construir.'); item = 'biomesoplenty:redwood_log'; q = 16 }
-        @{ t = 'Quartzo rosa'; depois = 'Mundo novo'; opcional = $true; d = @('O &equartzo rosa&r aparece em cristais no subsolo e faz blocos de decoração.'); item = 'biomesoplenty:rose_quartz_chunk' }
-        @{ t = 'Cavernas de sal rosa'; depois = 'Cânion de cristal'; d = @('Cavernas de &esal rosa&r do Galosphere.'); bioma = 'galosphere:pink_salt_caves' }
-        @{ t = 'Paládio'; depois = 'Cânion de cristal'; d = @('O &epaládio&r é o metal do Galosphere.'); item = 'galosphere:palladium_ingot' }
-        @{ t = 'Capacete de sterling'; depois = 'Paládio'; d = @('O &ecapacete de sterling&r protege de explosões.'); item = 'galosphere:sterling_helmet' }
-        @{ t = 'Sinalizador brilhante'; depois = 'Cânion de cristal'; opcional = $true; d = @('O &esinalizador brilhante&r ilumina cavernas quando jogado.'); item = 'galosphere:glow_flare' }
-        @{ t = 'Arenito antigo'; depois = 'Cavernas perdidas'; d = @('O &earenito antigo&r das cavernas perdidas é bom para construir.'); item = 'yungscavebiomes:ancient_sandstone'; q = 16 }
-        @{ t = 'Lírio de gelo'; depois = 'Cavernas de gelo'; opcional = $true; d = @('O &elírio de gelo&r nasce nas cavernas congeladas.'); item = 'yungscavebiomes:frost_lily' }
-        @{ t = 'Pêssego espinhoso'; depois = 'Cavernas perdidas'; opcional = $true; d = @('O &epêssego espinhoso&r é o fruto do cacto das cavernas perdidas.'); item = 'yungscavebiomes:prickly_peach' }
+        @{ t = 'Cristal de allurite'; depois = 'Cânion de cristal'; opcional = $true; d = @(
+            'Pegue um fragmento de &eallurite&r.'
+            ''
+            'Objetivo: 1 fragmento de allurite.'
+        ); item = 'galosphere:allurite_shard' }
+        @{ t = 'Cavernas de sal rosa'; depois = 'Cânion de cristal'; d = @(
+            'Cavernas de &esal rosa&r do Galosphere.'
+            ''
+            'Objetivo: visitar as cavernas de sal rosa.'
+        ); bioma = 'galosphere:pink_salt_caves' }
+        @{ t = 'Paládio'; depois = 'Cavernas de sal rosa'; d = @(
+            'O &epaládio&r é o metal do Galosphere.'
+            ''
+            'Objetivo: 1 lingote de paládio.'
+        ); item = 'galosphere:palladium_ingot' }
+        @{ t = 'Capacete de sterling'; depois = 'Paládio'; d = @(
+            'O &ecapacete de sterling&r protege de explosões. Aperte &eR&r no item para ver a receita.'
+            ''
+            'Objetivo: fazer o capacete de sterling.'
+        ); item = 'galosphere:sterling_helmet' }
+        @{ t = 'Sinalizador brilhante'; depois = 'Cânion de cristal'; opcional = $true; d = @(
+            'O &esinalizador brilhante&r ilumina cavernas quando jogado.'
+            ''
+            'Objetivo: 1 sinalizador brilhante.'
+        ); item = 'galosphere:glow_flare' }
+        @{ t = 'Cavernas de gelo'; depois = 'Selva subterrânea'; sub = 'YUNG''s Cave Biomes'; d = @(
+            'Cavernas congeladas com gelo encantado.'
+            ''
+            'Objetivo: visitar as cavernas de gelo.'
+        ); bioma = 'yungscavebiomes:frosted_caves' }
+        @{ t = 'Lírio de gelo'; depois = 'Cavernas de gelo'; opcional = $true; d = @(
+            'O &elírio de gelo&r nasce nas cavernas congeladas.'
+            ''
+            'Objetivo: 1 lírio de gelo.'
+        ); item = 'yungscavebiomes:frost_lily' }
+        @{ t = 'Cavernas perdidas'; depois = 'Cavernas de gelo'; sub = 'YUNG''s Cave Biomes'; d = @(
+            'Um deserto embaixo da terra, com tempestades de areia.'
+            ''
+            'Objetivo: visitar as cavernas perdidas.'
+        ); bioma = 'yungscavebiomes:lost_caves' }
+        @{ t = 'Arenito antigo'; depois = 'Cavernas perdidas'; d = @(
+            'O &earenito antigo&r das cavernas perdidas é bom para construir.'
+            ''
+            'Objetivo: 16 blocos de arenito antigo.'
+        ); item = 'yungscavebiomes:ancient_sandstone'; q = 16 }
+        @{ t = 'Pêssego espinhoso'; depois = 'Arenito antigo'; opcional = $true; d = @(
+            'O &epêssego espinhoso&r é o fruto do cacto das cavernas perdidas.'
+            ''
+            'Objetivo: 1 pêssego espinhoso.'
+        ); item = 'yungscavebiomes:prickly_peach' }
+        @{ t = 'Floresta invertida'; depois = 'Mundo novo'; marco = $true; sub = 'Nether'; d = @(
+            'No Nether, o &eIncendium&r tem uma floresta de cabeça para baixo.'
+            ''
+            'Objetivo: visitar a floresta invertida.'
+        ); bioma = 'incendium:inverted_forest' }
+        @{ t = 'Vale do choro'; depois = 'Floresta invertida'; opcional = $true; d = @(
+            'Outro bioma do Nether do Incendium.'
+            ''
+            'Objetivo: visitar o vale do choro.'
+        ); bioma = 'incendium:weeping_valley' }
         @{ t = 'Calendário'; depois = 'Mundo novo'; sub = 'Serene Seasons'; d = @(
             'O mundo tem &eestações do ano&r. O &ecalendário&r mostra a estação e quantos dias faltam para a próxima.'
+            ''
+            'Aperte &eR&r no item para ver a receita.'
+            ''
+            'Objetivo: fazer um calendário.'
         ); item = 'sereneseasons:calendar' }
     ) }
     @{ t = 'Colecionador'; g = 'Aventura'; icone = 'minecraft:diamond'; sub = 'Os itens mais raros do jogo'; m = @(
-        @{ t = 'Montinho de diamante'; marco = $true; d = @(
+        @{ t = 'Montinho de diamante'; marco = $true; sub = 'Comece a juntar'; d = @(
             'Junte &e64 diamantes&r. Segure a tecla &eao lado do 1&r para minerar o veio inteiro (FTB Ultimine).'
+            ''
+            'Objetivo: 64 diamantes.'
         ); item = 'minecraft:diamond'; q = 64; p = 'minecraft:diamond_block'; n = 1 }
-        @{ t = 'Netherite'; depois = 'Montinho de diamante'; d = @(
+        @{ t = 'Netherite'; depois = 'Montinho de diamante'; marco = $true; sub = 'O metal mais forte'; d = @(
             'Os &erestos antigos&r ficam no fundo do Nether. Derreta, junte com ouro e vire &elingote de netherite&r.'
+            ''
+            'Aperte &eR&r no lingote para ver a receita.'
+            ''
+            'Objetivo: 1 lingote de netherite.'
         ); item = 'minecraft:netherite_ingot' }
         @{ t = 'Totem'; depois = 'Montinho de diamante'; d = @(
             'O &etotem da imortalidade&r salva da morte uma vez. Vem dos &eevocadores&r das mansões.'
+            ''
+            'Objetivo: 1 totem da imortalidade.'
         ); item = 'minecraft:totem_of_undying' }
-        @{ t = 'Tridente'; depois = 'Montinho de diamante'; opcional = $true; d = @(
+        @{ t = 'Tridente'; depois = 'Totem'; opcional = $true; d = @(
             'Os &eafogados&r às vezes deixam cair um tridente.'
+            ''
+            'Objetivo: 1 tridente.'
         ); item = 'minecraft:trident' }
-        @{ t = 'Cabeça de dragão'; depois = 'Montinho de diamante'; opcional = $true; d = @(
+        @{ t = 'Cabeça de dragão'; depois = 'Tridente'; opcional = $true; d = @(
             'Fica na proa dos navios das cidades do End.'
+            ''
+            'Objetivo: 1 cabeça de dragão.'
         ); item = 'minecraft:dragon_head' }
         @{ t = 'Estrela do Nether'; depois = 'Montinho de diamante'; d = @(
             'O prêmio do &eWither&r.'
+            ''
+            'Objetivo: 1 estrela do Nether.'
         ); item = 'minecraft:nether_star' }
-        @{ t = 'Sinalizador'; depois = 'Estrela do Nether'; marco = $true; d = @(
+        @{ t = 'Sinalizador'; depois = 'Estrela do Nether'; marco = $true; sub = 'Efeitos para todos'; d = @(
             'Um &esinalizador&r em cima de uma pirâmide de blocos de ferro, ouro ou diamante dá efeitos bons para quem está perto.'
+            ''
+            'Objetivo: 1 sinalizador.'
         ); item = 'minecraft:beacon' }
         @{ t = 'Catálogo de itens'; mod = @('completionists-index'); depois = 'Montinho de diamante'; sub = 'Completionist''s Index'; d = @(
             'O &ecatálogo&r mostra todos os itens do jogo e dos mods, separados por mod, com uma barra de quanto você já pegou.'
+            ''
             'Abra pelo &ebotão no inventário&r ou no &emenu de pausa&r. Tem busca.'
             ''
-            '&7Clique em Concluir quando abrir o catálogo.'
+            'Quando abrir o catálogo, clique em &aConcluir&r.'
         ) }
     ) }
 )
