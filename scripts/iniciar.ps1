@@ -116,7 +116,8 @@ function Iniciar-Cloudflare($pasta) {
     $log = Join-Path $server 'logs\cloudflared.log'
     Remove-Item $log -ErrorAction SilentlyContinue
     # --token-file: o token nao aparece na lista de processos. Opcoes globais antes do "run".
-    $p = Start-Process $exe -WindowStyle Hidden -PassThru -ArgumentList 'tunnel', '--no-autoupdate', '--logfile', "`"$log`"", 'run', '--token-file', "`"$tok`""
+    # So IPv4: o IPv6 do roteador de casa some por 1-2 s e derrubava todos que entraram pela Cloudflare (13/12).
+    $p = Start-Process $exe -WindowStyle Hidden -PassThru -ArgumentList 'tunnel', '--no-autoupdate', '--edge-ip-version', '4', '--logfile', "`"$log`"", 'run', '--token-file', "`"$tok`""
     Write-Host 'Ligando o tunel da Cloudflare...'
     for ($i = 0; $i -lt 40 -and -not ((Test-Path $log) -and (Select-String -Quiet 'Registered tunnel connection' $log)); $i++) { Start-Sleep -Milliseconds 500 }
     if (-not (Select-String -Quiet 'Registered tunnel connection' $log -ErrorAction SilentlyContinue)) {
@@ -501,7 +502,7 @@ try {
                 $pronto = $voltas
                 Avisar-Selo 'ligou'
                 # Explosao dropa tudo que quebra (creeper, TNT, cama no Nether). Vale no mundo; reaplicado a cada partida.
-                try { foreach ($r in 'mobExplosionDropDecay', 'tntExplosionDropDecay', 'blockExplosionDropDecay') { $proc.StandardInput.WriteLine("gamerule $r false") } }
+                try { foreach ($r in 'mobExplosionDropDecay', 'tntExplosionDropDecay', 'blockExplosionDropDecay') { $proc.StandardInput.WriteLine("gamerule $r false") }; $proc.StandardInput.WriteLine('gamerule playersSleepingPercentage 1') }
                 catch { Write-Warning "Nao apliquei as regras de explosao: $($_.Exception.Message)" }
             }
         }

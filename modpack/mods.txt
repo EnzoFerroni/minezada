@@ -20,10 +20,13 @@ just-enough-archaeology | No JEI, mostra o que sai de cada areia e cascalho susp
 just-enough-beacons-reforged | No JEI, mostra os blocos e os efeitos do sinalizador.
 just-enough-mekanism-multiblocks | No JEI, mostra e calcula os blocos das máquinas grandes do Mekanism.
 jea | No JEI, busca conquistas e mostra como conseguir cada uma.
+jei-crafting-tree | No JEI, mostra a árvore completa de um item e o total de recursos para fazer ele.
+cf:1733311 | Best in Pack: aperte Alt+I para ver a lista do melhor item do pack em comida, armadura, arma, ferramenta e combustível.
 durability-tooltip | Mostra a durabilidade exata de ferramentas e armaduras ao passar o mouse.
 tips | Dicas do jogo e dos mods na tela de carregamento.
 more-overlays-updated | Por tecla, marca no chão onde monstros podem nascer (lugar escuro) e mostra as bordas dos chunks.
 betterf3 | Tela do F3 organizada e colorida, mais fácil de ler.
+bocchud | Mostra na tela coordenadas, direção, bioma, velocidade e outras informações que você escolher (versão do MiniHUD). Aperte H para ligar e H+C para escolher o que aparece.
 searchables | Busca nas telas de controles e de configurações dos mods.
 trashslot | Lixeira no inventário para jogar itens fora.
 netherportalfix | Portal do Nether volta sempre para o portal de onde você saiu, mesmo com vários jogadores.
@@ -37,7 +40,6 @@ cf:943925 | FTB Filter System: missões que aceitam qualquer madeira, qualquer c
 ## Mapas e viagem
 xaeros-minimap | Minimapa no canto da tela, com marcadores (waypoints) e marcação de onde você morreu.
 xaeros-world-map | Mapa do mundo inteiro que você já explorou. Tecla M.
-xaeros-minimap-world-map-waystones-compatibility-forge | Ao ativar uma waystone, ela vira um marcador (waypoint) no minimapa e no mapa do Xaero.
 waystones | Pedras de teleporte: ative nas suas bases e em vilas e viaje entre elas.
 map-atlases-forge | Atlas que junta seus mapas de papel em um livro. Receita: mapa preenchido, livro e slime ou garrafa de mel. Na hotbar ou na mão secundária, mostra os mapas como minimapa.
 natures-compass | Bússola que encontra qualquer bioma (ótimo com os biomas novos do Terralith).
@@ -91,6 +93,7 @@ lets-do-vinery | Vinhedos, uvas, vinho e decoração rústica.
 ## Tecnologia
 create | Engrenagens, esteiras, moinhos e máquinas que automatizam fazendas e fábricas. Segure W com o mouse em cima de qualquer item do Create para ver um tutorial animado de como ele funciona.
 cf:268560 | Mekanism: tecnologia com máquinas, energia e processamento de minérios. Mais complexo que o Create.
+cf:268566 | Mekanism Generators: geradores de energia para o Mekanism (calor, solar, vento, gás, turbina, fissão e fusão).
 iron-furnaces | Fornalhas de ferro, ouro, diamante e mais: cozinham e derretem mais rápido.
 
 ## Create: addons
@@ -263,6 +266,7 @@ immersive-melodies | Instrumentos com músicas para tocar junto com os amigos.
 
 ## Desempenho
 packet-fixer | Evita a desconexão por pacote grande demais, comum em pack com muitos mods.
+notimeout | Servidor espera mais antes de derrubar quem tem internet instável (60 s em vez de 15 s sem resposta).
 ksyxis | O mundo abre mais rápido (não carrega os chunks do spawn antes de entrar).
 reeses-sodium-options | Tela de vídeo do Sodium organizada em abas e com busca.
 badoptimizations | Otimiza cálculos fora da renderização (luz, céu, mapa).

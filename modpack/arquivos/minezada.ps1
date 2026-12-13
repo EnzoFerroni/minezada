@@ -28,6 +28,7 @@ $teclas = @(
     @('key_key.ad_astra.open_radio', 'key.keyboard.r', 'key.keyboard.r:ALT'),
     @('key_iris.keybind.reload', 'key.keyboard.r', 'key.keyboard.unknown'),
     @('key_supplementaries.keybind.quiver', 'key.keyboard.v', 'key.keyboard.v:ALT'),
+    @('key_key.bestinpack.open', 'key.keyboard.b', 'key.keyboard.i:ALT'),
     @('key_key.ad_astra.toggle_suit_flight', 'key.keyboard.v', 'key.keyboard.v:SHIFT'),
     @('key_key.aether.invisibility_toggle.desc', 'key.keyboard.v', 'key.keyboard.j'),
     @('key_key.deep_aether.toggle_skyjade_transparency', 'key.keyboard.v', 'key.keyboard.unknown'),
@@ -99,15 +100,42 @@ $ajustes = @(
     @('config/xaero/world-map/client.cfg', 'update_notifications', 'false'),
     @('config/xaero/minimap/client.cfg', 'differentiate_by_server_address', 'false'),
     @('config/xaero/world-map/client.cfg', 'differentiate_by_server_address', 'false'),
-    # Waystones: o mod de compatibilidade ja marca; o marcador proprio do Xaero aparecia em dobro.
-    @('config/xaero/minimap/profiles/default.cfg', 'discovered_waystone_waypoints', 'false'),
-    @('config/xaero/minimap/profiles/default.cfg', 'other_waystone_waypoints', 'false')
+    # Waystones: marcador proprio do Xaero (dimensao certa, sem repetir). O mod de compatibilidade saiu: mandava sem dimensao e duplicava.
+    @('config/xaero/minimap/profiles/default.cfg', 'discovered_waystone_waypoints', 'true'),
+    @('config/xaero/minimap/profiles/default.cfg', 'other_waystone_waypoints', 'true')
 )
 # Xaero sem separar por endereco: mapa e pontos iguais pelo Cloudflare, playit ou IP local (pasta "Multiplayer_Any Address";
-# cada mundo continua separado la dentro). Na primeira vez, comeca com o que o jogador ja tinha pelo endereco principal.
-foreach ($d in 'minimap', 'world-map') {
-    $velho = "xaero/$d/Multiplayer_minezada.dpdns.org"
-    if ((Test-Path $velho) -and -not (Test-Path "xaero/$d/Multiplayer_Any Address")) { Copy-Item $velho "xaero/$d/Multiplayer_Any Address" -Recurse }
+# cada mundo continua separado la dentro). Uma vez por jogador, junta la o que ele tinha por qualquer endereco antigo,
+# sem sobrescrever o que ja existe (quem entrou pelo playit ou IP local perdia o mapa).
+if (-not (Test-Path .minezada-xaero-2)) {
+    foreach ($d in 'minimap', 'world-map') {
+        $novo = "xaero/$d/Multiplayer_Any Address"
+        foreach ($velho in Get-ChildItem "xaero/$d" -Directory -Filter 'Multiplayer_*' -ErrorAction SilentlyContinue) {
+            if ($velho.Name -eq 'Multiplayer_Any Address') { continue }
+            foreach ($f in Get-ChildItem $velho.FullName -Recurse -File) {
+                $destino = Join-Path $novo $f.FullName.Substring($velho.FullName.Length + 1)
+                if (Test-Path -LiteralPath $destino) { continue }
+                New-Item -ItemType Directory -Force (Split-Path $destino) | Out-Null
+                Copy-Item -LiteralPath $f.FullName $destino
+            }
+        }
+    }
+    New-Item -ItemType File .minezada-xaero-2 | Out-Null
+}
+# Uma vez por jogador: tira pontos repetidos (mesma posicao no mesmo conjunto). O mod de compatibilidade das
+# waystones, que saiu, mandava o mesmo ponto de novo a cada ativacao.
+if (-not (Test-Path .minezada-pontos-1)) {
+    foreach ($f in Get-ChildItem xaero/minimap -Recurse -File -Filter '*.txt' -ErrorAction SilentlyContinue | Where-Object { $_.DirectoryName -like '*dim%*' }) {
+        $visto = @{}
+        $linhas = foreach ($l in [IO.File]::ReadAllLines($f.FullName)) {
+            if ($l -notlike 'waypoint:*') { $l; continue }
+            $c = $l.Split(':')
+            $k = "$($c[3]):$($c[4]):$($c[5]):$($c[9])"
+            if (-not $visto.ContainsKey($k)) { $visto[$k] = 1; $l }
+        }
+        [IO.File]::WriteAllLines($f.FullName, [string[]]$linhas)
+    }
+    New-Item -ItemType File .minezada-pontos-1 | Out-Null
 }
 foreach ($a in $ajustes) {
     if (-not (Test-Path $a[0])) { continue }

@@ -1,0 +1,8 @@
+name = "NoTimeOut"
+filename = "notimeout-1.21.1-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PcexUBVK/versions/y195vxrG/notimeout-1.21.1-1.0.1.jar"
+hash-format = "sha1"
+hash = "a4946b8b84ce9ddbf701b392c2eca827424e6a13"

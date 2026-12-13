@@ -1419,7 +1419,7 @@ $capitulos = @(
     @{ t = 'Mekanism 1: começo'; g = 'Tecnologia'; icone = 'mekanism:metallurgic_infuser'; sub = 'Máquinas elétricas e aço'; m = @(
         @{ t = 'O que é o Mekanism'; marco = $true; sub = 'Comece por aqui'; d = @(
             'O &eMekanism&r tem máquinas elétricas que processam minério, gases e muito mais.'
-            'É mais complexo que o Create. Faça o Create primeiro: a &eenergia&r vem do &ealternador&r (capítulo Create: energia).'
+            'É mais complexo que o Create. A &eenergia&r vem dos geradores do Mekanism (capítulo Mekanism 4: geradores) ou do &ealternador&r do Create.'
             ''
             'Dica: no JEI (&eU&r em um item) você vê em qual máquina ele é usado.'
         ) }
@@ -1440,7 +1440,7 @@ $capitulos = @(
             'O &ecircuito de controle&r vai em muitas receitas. Ósmio com liga infundida.'
         ); item = 'mekanism:basic_control_circuit'; q = 4 }
         @{ t = 'Cabo universal'; depois = 'Revestimento de aço'; d = @(
-            'O &ecabo universal&r leva energia entre máquinas. Ligue o alternador do Create nele.'
+            'O &ecabo universal&r leva energia entre máquinas. Ligue nele um gerador ou o alternador do Create.'
         ); item = 'mekanism:basic_universal_cable'; q = 8 }
         @{ t = 'Cubo de energia'; depois = 'Cabo universal'; d = @(
             'O &ecubo de energia&r guarda energia. Dá para subir de nível depois.'
@@ -1524,6 +1524,40 @@ $capitulos = @(
             'A &eMekaSuit&r é a armadura mais forte do Mekanism, com módulos (voar, visão noturna, mais vida).'
             'Feita no &eformulário&r com muita energia. Projeto para o fim do jogo.'
         ); item = 'mekanism:mekasuit_helmet' }
+    ) }
+    @{ t = 'Mekanism 4: geradores'; g = 'Tecnologia'; icone = 'mekanismgenerators:wind_generator'; sub = 'Energia do calor à fusão'; m = @(
+        @{ t = 'Gerador de calor'; marco = $true; sub = 'Comece por aqui'; d = @(
+            'O &egerador de calor&r queima carvão ou madeira e também esquenta com &elava&r encostada nele.'
+            'É a primeira energia do Mekanism. Ligue com o cabo universal.'
+        ); item = 'mekanismgenerators:heat_generator' }
+        @{ t = 'Gerador solar'; depois = 'Gerador de calor'; d = @(
+            'O &egerador solar&r faz energia de dia, sem gastar nada. Precisa de céu aberto.'
+        ); item = 'mekanismgenerators:solar_generator' }
+        @{ t = 'Gerador eólico'; depois = 'Gerador de calor'; d = @(
+            'O &egerador eólico&r gira com o vento. Quanto mais alto, mais energia.'
+        ); item = 'mekanismgenerators:wind_generator' }
+        @{ t = 'Gerador a biocombustível'; depois = 'Gerador de calor'; opcional = $true; d = @(
+            'O &egerador a biocombustível&r queima &ebioetanol&r, feito de plantas no triturador e no infusor.'
+        ); item = 'mekanismgenerators:bio_generator' }
+        @{ t = 'Solar avançado'; depois = 'Gerador solar'; opcional = $true; d = @(
+            'O &egerador solar avançado&r ocupa mais espaço e faz bem mais energia.'
+        ); item = 'mekanismgenerators:advanced_solar_generator' }
+        @{ t = 'Gerador a gás'; depois = 'Gerador de calor'; marco = $true; sub = 'Hidrogênio ou etileno'; d = @(
+            'O &egerador a gás&r queima &ehidrogênio&r (do separador eletrolítico) ou &eetileno&r, que rende muito mais.'
+            'Cuidado: o separador gasta mais energia do que o hidrogênio devolve. Use etileno para lucrar.'
+        ); item = 'mekanismgenerators:gas_burning_generator' }
+        @{ t = 'Turbina industrial'; depois = 'Gerador a gás'; marco = $true; sub = 'Vapor vira energia'; d = @(
+            'A &eturbina industrial&r é uma estrutura grande: carcaça, rotor, pás, bobinas e condensador.'
+            'Recebe &evapor&r (de uma caldeira ou do reator) e faz muita energia. Monte com o JEI aberto.'
+        ); item = 'mekanismgenerators:turbine_casing'; p = 'mekanismgenerators:turbine_blade'; n = 4 }
+        @{ t = 'Reator de fissão'; depois = 'Turbina industrial'; marco = $true; sub = 'Muito cuidado'; d = @(
+            'O &ereator de fissão&r queima combustível nuclear e esquenta água em vapor para a turbina.'
+            'Se esquentar demais, &cexplode e deixa radiação&r. Use o adaptador lógico para desligar sozinho.'
+        ); item = 'mekanismgenerators:fission_reactor_casing'; p = 'mekanismgenerators:fission_fuel_assembly'; n = 1 }
+        @{ t = 'Reator de fusão'; depois = 'Reator de fissão'; marco = $true; opcional = $true; sub = 'O fim da energia'; d = @(
+            'O &ereator de fusão&r usa &edeutério&r e &etrítio&r e é a maior fonte de energia do Mekanism.'
+            'Liga com um laser forte no &ehohlraum&r. Projeto para o fim do jogo.'
+        ); item = 'mekanismgenerators:fusion_reactor_controller' }
     ) }
     @{ t = 'Fornalhas'; g = 'Tecnologia'; icone = 'ironfurnaces:iron_furnace'; sub = 'Iron Furnaces: cozinhar mais rápido'; m = @(
         @{ t = 'Fornalha de ferro'; marco = $true; d = @(
@@ -2819,7 +2853,7 @@ $semMissao = @{
     'biblioteca' = 'cf:404465', 'cf:404468', 'cf:885449', 'cf:943925', 'cf:889915'
     'o proprio livro' = 'cf:289412'
     'funciona sozinho ou so muda a tela' = 'bettersearch', 'appleskin', 'better-advancements', 'yungs-menu-tweaks', 'polymorph', 'travelers-titles', 'dynamic-torches', 'tectonic', 'yungs-bridges', 'yungs-extras', 'easy-anvils', 'mac-input-fixes-neoforged', 'double-doors', 'cf:1834655'
-    'ajuda no JEI' = 'just-enough-effect-descriptions-jeed', 'justenoughbreeding', 'advanced-loot-info', 'just-enough-professions-jep', 'just-enough-archaeology', 'just-enough-beacons-reforged', 'just-enough-mekanism-multiblocks', 'jea', 'durability-tooltip', 'tips', 'more-overlays-updated', 'betterf3', 'searchables', 'trashslot', 'netherportalfix', 'fast-ip-ping', 'packet-fixer', 'ksyxis', 'reeses-sodium-options'
+    'ajuda no JEI' = 'just-enough-effect-descriptions-jeed', 'justenoughbreeding', 'advanced-loot-info', 'just-enough-professions-jep', 'just-enough-archaeology', 'just-enough-beacons-reforged', 'just-enough-mekanism-multiblocks', 'jea', 'jei-crafting-tree', 'cf:1733311', 'durability-tooltip', 'tips', 'more-overlays-updated', 'betterf3', 'searchables', 'trashslot', 'netherportalfix', 'fast-ip-ping', 'packet-fixer', 'ksyxis', 'reeses-sodium-options'
 }
 # Meta fixa para mod com muitas variantes (madeira, cor) que inflam a contagem de itens.
 $metaFixa = @{ 'storage-delight' = 3; 'botany-pots' = 4; 'cf:415438' = 8; 'macaws-furniture' = 4; 'macaws-roofs' = 2; 'macaws-windows' = 2; 'macaws-doors' = 2; 'macaws-bridges' = 2; 'macaws-fences-and-walls' = 2; 'handcrafted' = 4; 'sophisticated-storage' = 6; 'createdeco' = 3; 'create-deco' = 3; 'copycats' = 2; 'advanced-netherite' = 3; 'interiors' = 2; 'biomes-o-plenty' = 6; 'galosphere' = 6; 'cf:896915' = 4; 'cf:386134' = 2; 'underlay' = 1; 'macaws-holidays' = 4; 'macaws-paths-and-pavings' = 4; 'rechiseled' = 2; 'twigs' = 5 }

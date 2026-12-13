@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-38 capitulos, 807 missoes. Mods: 155 ok, 0 abaixo da meta, 0 faltando, 103 sem necessidade de missao. Traducao: 0 mods abaixo de 100% em pt-BR.
+39 capitulos, 816 missoes. Mods: 155 ok, 0 abaixo da meta, 1 faltando, 106 sem necessidade de missao. Traducao: 1 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -12,9 +12,11 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 |---|---|---|---|---|---|---|
 | Aprender e guias | Advanced Loot Info (ALI) (`advanced-loot-info`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | AppleSkin (`appleskin`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
+| Aprender e guias | Best in Pack (`cf:1733311`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Better Advancements (`better-advancements`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Aprender e guias | Better Search (`bettersearch`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Aprender e guias | BetterF3 (`betterf3`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
+| Aprender e guias | BoccHUD (`bocchud`) | 0 | 0/1 | **falta** | 0% |  |
 | Aprender e guias | Completionist's Index (`completionists-index`) | 0 | 2/1 | ok | 100% | Colecionador, Configurar o jogo |
 | Aprender e guias | Durability Tooltip (`durability-tooltip`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Enchantment Descriptions (`enchantment-descriptions`) | 0 | 1/1 | ok | 100% | Utilidades |
@@ -26,6 +28,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | FTB XMod Compat (`cf:889915`) | 0 | 5/1 | ok | - | Explorar, Primeiros passos |
 | Aprender e guias | Jade Addons (Neo/Forge) (`jade-addons-forge`) | 0 | 1/1 | ok | 100% | Primeiros passos |
 | Aprender e guias | Jade 🔍 (`jade`) | 0 | 1/1 | ok | 100% | Primeiros passos |
+| Aprender e guias | JEI Crafting Tree (`jei-crafting-tree`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Advancements (JEA) (`jea`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Archaeology (`just-enough-archaeology`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Beacons Reforged (`just-enough-beacons-reforged`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
@@ -161,7 +164,6 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Mapas e viagem | Ping Wheel (`ping-wheel`) | 0 | 2/1 | ok | 100% | Jogar junto, Primeiros passos |
 | Mapas e viagem | Waystones (`waystones`) | 58 | 5/5 | ok | 100% | Explorar, Primeiros passos |
 | Mapas e viagem | Xaero's Minimap (`xaeros-minimap`) | 0 | 2/1 | ok | 100% | Configurar o jogo, Primeiros passos |
-| Mapas e viagem | Xaero's Minimap & World Map - Waystones Compatibility (`xaeros-minimap-world-map-waystones-compatibility-forge`) | 0 | 5/1 | ok | - | Explorar, Primeiros passos |
 | Mapas e viagem | Xaero's World Map (`xaeros-world-map`) | 0 | 2/1 | ok | 100% | Configurar o jogo, Primeiros passos |
 | Mobs e animais | [Let's Do] WilderNature (`lets-do-wildernature`) | 53 | 6/5 | ok | 100% | Animais, Bichos do mundo |
 | Mobs e animais | Adorable Hamster Pets (`adorable-hamster-pets`) | 54 | 19/5 | ok | 100% | Animais, Construir, Cozinha e fazenda, Volta ao mundo |
@@ -205,6 +207,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Tecnologia | Create (`create`) | 742 | 84/10 | ok | 100% | Create 1: o básico, Create 2: primeiras máquinas, Create 3: era do latão, Create 4: fluidos e vapor, Create 5: trens, Create 6: logística, Create: ferramentas, Jornada |
 | Tecnologia | Iron Furnaces (`iron-furnaces`) | 44 | 7/5 | ok | 100% | Fornalhas, Utilidades |
 | Tecnologia | Mekanism (`cf:268560`) | 368 | 30/10 | ok | 100% | Mekanism 1: começo, Mekanism 2: minérios, Mekanism 3: avançado |
+| Tecnologia | Mekanism Generators (`cf:268566`) | 35 | 39/5 | ok | 100% | Mekanism 1: começo, Mekanism 2: minérios, Mekanism 3: avançado, Mekanism 4: geradores |
 | Visual e ambiente | 3D Skin Layers (`3dskinlayers`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
 | Visual e ambiente | [EMF] Entity Model Features (`entity-model-features`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
 | Visual e ambiente | AmbientSounds (`ambientsounds`) | 0 | 0/1 | nao precisa (visual ou som) | - |  |

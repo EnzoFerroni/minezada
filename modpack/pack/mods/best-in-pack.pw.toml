@@ -1,0 +1,12 @@
+name = "Best in Pack"
+filename = "BestInPack-neoforge-1.21-1.21.1-0.9.8.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/10019/184/BestInPack-neoforge-1.21-1.21.1-0.9.8.jar"
+hash-format = "sha1"
+hash = "5a7a87f532dc880d5fcae8cbd57f926989dc4ad2"
+
+[update.curseforge]
+project-id = 1733311
+file-id = 10019184

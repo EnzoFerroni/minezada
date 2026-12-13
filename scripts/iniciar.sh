@@ -252,7 +252,7 @@ durante_sessao() {
     pronto=$n
     avisar_selo ligou &
     # Explosao dropa tudo que quebra (creeper, TNT, cama no Nether). Vale no mundo; reaplicado a cada partida.
-    { echo "gamerule mobExplosionDropDecay false"; echo "gamerule tntExplosionDropDecay false"; echo "gamerule blockExplosionDropDecay false"; } >&4 2>/dev/null || true
+    { echo "gamerule mobExplosionDropDecay false"; echo "gamerule tntExplosionDropDecay false"; echo "gamerule blockExplosionDropDecay false"; echo "gamerule playersSleepingPercentage 1"; } >&4 2>/dev/null || true
     return 0
   fi
   t=$((n - pronto))
@@ -451,7 +451,8 @@ iniciar_cloudflare() {
   pkill -f "$dir/cloudflared" 2>/dev/null || true
   mkdir -p "$server/logs"; rm -f "$log"
   # --token-file: o token nao aparece na lista de processos. Opcoes globais antes do "run".
-  "$dir/cloudflared" tunnel --no-autoupdate --logfile "$log" run --token-file "$tok" >/dev/null 2>&1 &
+  # So IPv4: o IPv6 do roteador de casa some por 1-2 s e derrubava todos que entraram pela Cloudflare (13/12).
+  "$dir/cloudflared" tunnel --no-autoupdate --edge-ip-version 4 --logfile "$log" run --token-file "$tok" >/dev/null 2>&1 &
   cf_pid=$!
   echo "Ligando o tunel da Cloudflare..."
   for _ in $(seq 1 40); do grep -q 'Registered tunnel connection' "$log" 2>/dev/null && break; sleep 0.5; done

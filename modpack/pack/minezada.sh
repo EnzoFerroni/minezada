@@ -46,6 +46,7 @@ key_key.jetpack.toggle_hover.description key.keyboard.h key.keyboard.h:ALT
 key_key.ad_astra.open_radio key.keyboard.r key.keyboard.r:ALT
 key_iris.keybind.reload key.keyboard.r key.keyboard.unknown
 key_supplementaries.keybind.quiver key.keyboard.v key.keyboard.v:ALT
+key_key.bestinpack.open key.keyboard.b key.keyboard.i:ALT
 key_key.ad_astra.toggle_suit_flight key.keyboard.v key.keyboard.v:SHIFT
 key_key.aether.invisibility_toggle.desc key.keyboard.v key.keyboard.j
 key_key.deep_aether.toggle_skyjade_transparency key.keyboard.v key.keyboard.unknown
@@ -116,16 +117,31 @@ config/xaero/minimap/client.cfg|update_notifications|false
 config/xaero/world-map/client.cfg|update_notifications|false
 config/xaero/minimap/client.cfg|differentiate_by_server_address|false
 config/xaero/world-map/client.cfg|differentiate_by_server_address|false
-config/xaero/minimap/profiles/default.cfg|discovered_waystone_waypoints|false
-config/xaero/minimap/profiles/default.cfg|other_waystone_waypoints|false
+config/xaero/minimap/profiles/default.cfg|discovered_waystone_waypoints|true
+config/xaero/minimap/profiles/default.cfg|other_waystone_waypoints|true
 FIM
 # Xaero sem separar por endereco: mapa e pontos iguais pelo Cloudflare, playit ou IP local (pasta "Multiplayer_Any Address";
-# cada mundo continua separado la dentro). Na primeira vez, comeca com o que o jogador ja tinha pelo endereco principal.
-for d in minimap world-map; do
-  if [ -d "xaero/$d/Multiplayer_minezada.dpdns.org" ] && [ ! -e "xaero/$d/Multiplayer_Any Address" ]; then
-    cp -R "xaero/$d/Multiplayer_minezada.dpdns.org" "xaero/$d/Multiplayer_Any Address"
-  fi
-done
+# cada mundo continua separado la dentro). Uma vez por jogador, junta la o que ele tinha por qualquer endereco antigo,
+# sem sobrescrever o que ja existe (quem entrou pelo playit ou IP local perdia o mapa).
+if [ ! -f .minezada-xaero-2 ]; then
+  for d in minimap world-map; do
+    for velho in "xaero/$d"/Multiplayer_*; do
+      [ -d "$velho" ] && [ "$velho" != "xaero/$d/Multiplayer_Any Address" ] || continue
+      mkdir -p "xaero/$d/Multiplayer_Any Address"
+      cp -Rn "$velho/." "xaero/$d/Multiplayer_Any Address/" 2>/dev/null || true
+    done
+  done
+  : > .minezada-xaero-2
+fi
+# Uma vez por jogador: tira pontos repetidos (mesma posicao no mesmo conjunto). O mod de compatibilidade das
+# waystones, que saiu, mandava o mesmo ponto de novo a cada ativacao.
+if [ ! -f .minezada-pontos-1 ]; then
+  find xaero/minimap -name '*.txt' -path '*dim%*' 2>/dev/null | while IFS= read -r f; do
+    awk -F: '!/^waypoint:/ { print; next } { k = $4 ":" $5 ":" $6 ":" $10; if (!(k in visto)) { visto[k] = 1; print } }' "$f" > "$f.novo" \
+      && mv -f "$f.novo" "$f"
+  done
+  : > .minezada-pontos-1
+fi
 # Mac: a janela de carregamento do NeoForge deixa o jogo desenhado em 1/4 da janela (tela Retina). Sem ela fica certo.
 # Na primeira abertura o arquivo ainda nao existe: o NeoForge completa o resto das opcoes.
 if [ "$(uname -s)" = "Darwin" ]; then

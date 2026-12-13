@@ -1,0 +1,4 @@
+# Internet instavel: o jogo derrubava com "Timed out" depois de 15 s sem resposta. 60 s segura a queda
+# sem deixar por muito tempo no mundo quem fechou o jogo de verdade.
+[general]
+	timeoutInSeconds = 60
