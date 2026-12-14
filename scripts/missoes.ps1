@@ -40,7 +40,7 @@ $eraEscolha = @{
 }
 $eraNome = @{ 1 = 'Era da madeira'; 2 = 'Era do ferro'; 3 = 'Era do diamante'; 4 = 'Era do Nether'; 5 = 'Era do End' }
 $eraDe = @{
-    'Nunca joguei Minecraft' = 1; 'Primeiros passos' = 1; 'Jornada' = 1; 'Configurar o jogo' = 1; 'Jogar junto' = 1; 'Mochila e baús' = 1
+    'Nunca joguei Minecraft' = 1; 'Primeiros passos' = 1; 'Configurar o jogo' = 1; 'Jogar junto' = 1; 'Mochila e baús' = 1
     'Cozinha e fazenda 1: o básico' = 1; 'Cozinha e fazenda 2: receitas e armários' = 1; 'Cozinha e fazenda 3: vinho, sushi e pesca' = 1; 'Construir' = 1; 'Decorar 1: móveis e interior' = 1; 'Decorar 2: telhados, janelas e vidros' = 1; 'Decorar 3: portas, pontes e gadgets' = 1; 'Decorar 4: cercas, luzes e festas' = 1; 'Animais' = 1; 'Bichos do mundo 1: domar e caçar' = 1; 'Bichos do mundo 2: monstros e perigos' = 1; 'Utilidades 1: mineração e ajudas' = 2; 'Utilidades 2: trocas, vilas e música' = 2; 'Explorar' = 1
     'Create 1: o básico' = 2; 'Create 2: primeiras máquinas' = 2; 'Create 3: era do latão' = 3; 'Create 4: fluidos e vapor' = 3
     'Create 5: trens' = 3; 'Create 6: logística' = 4; 'Create: ferramentas' = 3; 'Create: energia' = 3; 'Create: addons' = 3
@@ -152,7 +152,7 @@ $capitulos = @(
         @{ t = 'Equipado'; depois = @('Ferro', 'Dormir'); marco = $true; sub = 'Pronto para o resto do livro'; d = @(
             'Com ferro você faz &earmadura&r, &eescudo&r e ferramentas melhores. Você já sabe o básico!'
             ''
-            'Agora siga o capítulo &aJornada&r: ele mostra o caminho pelas eras e os capítulos de cada mod.'
+            'Agora escolha qualquer capítulo à esquerda: cada um ensina um mod ou assunto, do básico ao avançado.'
             ''
             'Objetivo: fazer uma picareta de ferro.'
         ); item = 'minecraft:iron_pickaxe'; p = 'minecraft:shield'; n = 1 }
@@ -284,115 +284,6 @@ $capitulos = @(
             ''
             'Objetivo: fazer o Tomo Akáshico.'
         ); item = 'akashictome:tome' }
-    ) }
-    @{ t = 'Jornada'; g = 'Começo'; icone = 'minecraft:filled_map'; sub = 'Um caminho sugerido pelo pack inteiro'; m = @(
-        @{ t = 'O caminho'; marco = $true; sub = 'Comece por aqui se não sabe para onde ir'; d = @(
-            'Este capítulo é a &elinha principal&r: as eras do Minecraft, da madeira ao End.'
-            ''
-            'Cada era tem, logo depois dela, missões que começam com &e>&r. Elas são &aatalhos&r: clique em uma para ir direto para o capítulo que faz sentido nessa era.'
-            '{@pagebreak}'
-            'Nada fica trancado: todos os capítulos estão abertos desde o começo. A Jornada só diz &e"isso fica mais fácil agora"&r.'
-            ''
-            'Joga em grupo? Cada um pode seguir uma era diferente e trocar o que achar.'
-            ''
-            'Clique em &aConcluir&r.'
-        ) }
-        @{ t = 'Era da madeira'; marco = $true; sub = 'Ferramentas, comida e um lugar para guardar'; d = @(
-            'Para começar: junte madeira, faça uma mesa de trabalho e depois uma picareta (aperte &eR&r na picareta no JEI para ver a receita). Nesta era vale ver:'
-            ''
-            '&aMochila e baús&r para não perder tempo com inventário cheio, &aConstruir&r para a primeira casa, &aCozinha e fazenda 1: o básico&r para comer bem e &aAnimais&r para conhecer os bichos novos.'
-            ''
-            'Objetivo: 1 picareta de madeira.'
-        ); item = 'minecraft:wooden_pickaxe' }
-        @{ t = '> Mochila e baús'; link = 'Mochila e baús > Mochila'; depois = 'Era da madeira' }
-        @{ t = '> Construir'; link = 'Construir > Varinha de construção'; depois = 'Era da madeira' }
-        @{ t = '> Cozinha e fazenda'; link = 'Cozinha e fazenda 1: o básico > Variedade dá vida'; depois = 'Era da madeira' }
-        @{ t = '> Animais'; link = 'Animais > Dicionário animal'; depois = 'Era da madeira' }
-        @{ t = 'Era da pedra'; depois = 'Era da madeira'; sub = 'Minerar e sair por aí'; d = @(
-            'Com pedra você já minera de verdade. Segure a tecla &eao lado do 1&r (acento grave) enquanto quebra um minério para pegar o veio inteiro de uma vez.'
-            ''
-            'Bom momento para &aUtilidades 1: mineração e ajudas&r (ferramentas que poupam tempo), &aExplorar&r (bússolas que ajudam a achar estruturas) e &aDecorar 1: móveis e interior&r.'
-            ''
-            'Objetivo: 1 picareta de pedra.'
-        ); item = 'minecraft:stone_pickaxe' }
-        @{ t = '> Utilidades'; link = 'Utilidades 1: mineração e ajudas > Minerar em bloco'; depois = 'Era da pedra' }
-        @{ t = '> Explorar'; link = 'Explorar > Pé na estrada'; depois = 'Era da pedra' }
-        @{ t = '> Decorar'; link = 'Decorar 1: móveis e interior > Casa com cara de casa'; depois = 'Era da pedra' }
-        @{ t = 'Era do ferro'; marco = $true; depois = 'Era da pedra'; sub = 'Primeiras máquinas'; d = @(
-            'Ferro é a porta da tecnologia. O &aCreate&r começa aqui: engrenagens, rotação e máquinas que você vê funcionando. Aperte &eW&r em um item do Create no JEI para ver uma animação de como usar.'
-            ''
-            'Também é hora de &aFornalhas&r melhores, de procurar &aBichos do mundo 1: domar e caçar&r e de abrir os primeiros baús de &aMasmorras e tesouros&r.'
-            ''
-            'Objetivo: 1 picareta de ferro.'
-        ); item = 'minecraft:iron_pickaxe'; p = 'minecraft:iron_ingot'; n = 4 }
-        @{ t = '> Create'; link = 'Create 1: o básico > O que é o Create'; depois = 'Era do ferro' }
-        @{ t = '> Fornalhas'; link = 'Fornalhas > Fornalha de ferro'; depois = 'Era do ferro' }
-        @{ t = '> Bichos do mundo'; link = 'Bichos do mundo 1: domar e caçar > Safári'; depois = 'Era do ferro' }
-        @{ t = '> Masmorras'; link = 'Masmorras e tesouros > Baú só seu'; depois = 'Era do ferro' }
-        @{ t = 'Era do latão'; depois = 'Era do ferro'; sub = 'Máquinas que se ajudam'; d = @(
-            'Latão abre as máquinas espertas do Create. Ele sai da &eBatedeira Mecânica&r com uma barra de cobre e uma de zinco, com fogo embaixo (aquecido). Aperte &eR&r na barra de latão no JEI para ver a receita.'
-            ''
-            'Com ele: o &aCreate 3&r, a &aenergia elétrica do Create&r, as sementes de minério da &aAgricultura mística&r e viagens pelas vilas novas em &aPelo mundo&r.'
-            ''
-            'Objetivo: 8 barras de latão.'
-        ); item = 'create:brass_ingot'; q = 8 }
-        @{ t = '> Create 3'; link = 'Create 3: era do latão > Bacia'; depois = 'Era do latão' }
-        @{ t = '> Create: energia'; link = 'Create: energia > Giro vira energia'; depois = 'Era do latão' }
-        @{ t = '> Agricultura mística'; link = 'Agricultura mística > Minério que se planta'; depois = 'Era do latão' }
-        @{ t = '> Pelo mundo'; link = 'Pelo mundo > Viajante'; depois = 'Era do latão' }
-        @{ t = 'Era do diamante'; marco = $true; depois = 'Era do latão'; sub = 'Ficar forte'; d = @(
-            'Diamante é a hora de pensar grande: o &aMekanism&r (máquinas elétricas que multiplicam minério), as &aDimensões&r e as &aGrandes estruturas&r cheias de inimigos.'
-            ''
-            'Objetivo: 1 picareta de diamante.'
-        ); item = 'minecraft:diamond_pickaxe'; p = 'minecraft:diamond'; n = 2 }
-        @{ t = '> Mekanism'; link = 'Mekanism 1: começo > O que é o Mekanism'; depois = 'Era do diamante' }
-        @{ t = '> Dimensões'; link = 'Dimensões > Além do mundo normal'; depois = 'Era do diamante' }
-        @{ t = '> Grandes estruturas'; link = 'Grandes estruturas > Estruturas gigantes'; depois = 'Era do diamante' }
-        @{ t = 'Nether'; depois = 'Era do diamante'; sub = 'O mundo de fogo'; d = @(
-            'No Nether você acha blaze, quartzo e fortalezas. Vale ver &aNether e End&r, a segunda parte do &aMekanism&r (minério em dobro e em triplo) e os &atubos e tanques de fluido do Create&r.'
-            ''
-            'Objetivo: entrar no Nether.'
-        ); dim = 'minecraft:the_nether' }
-        @{ t = '> Nether e End'; link = 'Nether e End > Fortaleza do Nether'; depois = 'Nether' }
-        @{ t = '> Mekanism 2'; link = 'Mekanism 2: processar minério > Nível 1: dobrar'; depois = 'Nether' }
-        @{ t = '> Create 4'; link = 'Create 4: fluidos e vapor > Canos'; depois = 'Nether' }
-        @{ t = 'Outros mundos'; depois = 'Nether'; sub = 'Céu, floresta, subsolo e estrelas'; d = @(
-            'O pack tem várias dimensões novas. Cada uma tem bichos, chefes e itens só dela.'
-            ''
-            'O &aAether&r fica no céu, a &aTwilight Forest&r é uma floresta mágica cheia de chefes, o &aUndergarden&r fica embaixo do mundo e o &aOtherside&r fica escondido nas cidades antigas.'
-            ''
-            'Objetivo: entrar no Aether.'
-        ); dim = 'aether:the_aether' }
-        @{ t = '> Aether'; link = 'Aether > Chegar no Aether'; depois = 'Outros mundos' }
-        @{ t = '> Twilight Forest'; link = 'Twilight Forest > Entrar no crepúsculo'; depois = 'Outros mundos' }
-        @{ t = '> Undergarden'; link = 'Undergarden > Catalisador'; depois = 'Outros mundos' }
-        @{ t = '> Otherside'; link = 'Dimensões > Otherside'; depois = 'Outros mundos' }
-        @{ t = 'Era da automação'; depois = 'Nether'; sub = 'A base trabalha sozinha'; d = @(
-            'Com o &eMecanismo de Precisão&r (aperte &eR&r nele no JEI), dá para automatizar quase tudo: &atrens&r que levam carga, &alogística&r que separa os itens e o &aMekanism avançado&r.'
-            ''
-            'Objetivo: 4 mecanismos de precisão.'
-        ); item = 'create:precision_mechanism'; q = 4 }
-        @{ t = '> Create 5'; link = 'Create 5: trens > Trilhos'; depois = 'Era da automação' }
-        @{ t = '> Create 6'; link = 'Create 6: logística > Ligação de redstone'; depois = 'Era da automação' }
-        @{ t = '> Mekanism 3'; link = 'Mekanism 3: avançado > Circuito avançado'; depois = 'Era da automação' }
-        @{ t = 'End'; marco = $true; depois = @('Outros mundos', 'Era da automação'); sub = 'O fim do jogo normal'; d = @(
-            'Chegou no End? O jogo normal acaba aqui, o Minezada não.'
-            ''
-            'Ainda tem o &aEspaço&r (foguetes e planetas), o &aCaçador de chefes&r, o &aColecionador&r e a &aVolta ao mundo&r por todos os biomas.'
-            ''
-            'Objetivo: entrar no End.'
-        ); dim = 'minecraft:the_end' }
-        @{ t = '> Espaço'; link = 'Espaço > Gerador a carvão'; depois = 'End' }
-        @{ t = '> Caçador de chefes'; link = 'Caçador de chefes > Armado até os dentes'; depois = 'End' }
-        @{ t = '> Colecionador'; link = 'Colecionador > Montinho de diamante'; depois = 'End' }
-        @{ t = '> Volta ao mundo'; link = 'Volta ao mundo > Mundo novo'; depois = 'End' }
-        @{ t = 'Lenda do Minezada'; marco = $true; depois = 'End'; sub = 'Fim da Jornada'; d = @(
-            'Derrote o &5dragão do End&r. Você atravessou todas as eras!'
-            ''
-            'Agora é escolher um capítulo e ir até o fim dele. Boa sorte.'
-            ''
-            'Objetivo: derrotar o dragão do End.'
-        ); mata = 'minecraft:ender_dragon'; p = 'minecraft:nether_star'; xp = 500 }
     ) }
     @{ t = 'Estrela da Minezada'; g = 'Começo'; icone = 'minecraft:nether_star'; sub = 'A meta do livro: um item-chave de cada caminho'; m = @(
         @{ t = 'A Estrela'; marco = $true; sub = 'Leia antes'; d = @(
@@ -6881,8 +6772,8 @@ $semMissao = @{
     'servidor, login ou skin' = 'modflared', 'mixauth', 'skinrestorer', 'customskinloader', 'crash-assistant', 'bluemap'
     'biblioteca' = 'guideme', 'modonomicon', 'cf:404465', 'cf:404468', 'cf:885449', 'cf:943925', 'cf:889915'
     'o proprio livro' = 'cf:289412'
-    'funciona sozinho ou so muda a tela' = 'guide-shelf', 'bettersearch', 'appleskin', 'better-advancements', 'yungs-menu-tweaks', 'polymorph', 'travelers-titles', 'dynamic-torches', 'tectonic', 'yungs-bridges', 'yungs-extras', 'easy-anvils', 'mac-input-fixes-neoforged', 'double-doors', 'cf:1834655'
-    'ajuda no JEI' = 'just-enough-effect-descriptions-jeed', 'justenoughbreeding', 'advanced-loot-info', 'just-enough-professions-jep', 'just-enough-archaeology', 'just-enough-beacons-reforged', 'just-enough-mekanism-multiblocks', 'jea', 'jei-crafting-tree', 'cf:1733311', 'durability-tooltip', 'tips', 'more-overlays-updated', 'betterf3', 'searchables', 'trashslot', 'netherportalfix', 'fast-ip-ping', 'packet-fixer', 'ksyxis', 'reeses-sodium-options'
+    'funciona sozinho ou so muda a tela' = 'guide-shelf', 'bettersearch', 'appleskin', 'better-advancements', 'yungs-menu-tweaks', 'polymorph', 'travelers-titles', 'dynamic-torches', 'tectonic', 'yungs-bridges', 'yungs-extras', 'easy-anvils', 'mac-input-fixes-neoforged', 'double-doors', 'cf:1834655', 'araxers-bestiary', 'biology-dictionary', 'useful-spyglass', 'buildprint', 'createschematicchecker', 'create-blueprint-tweaks', 'visual-blueprint-materials', 'create-bright-ponders'
+    'ajuda no JEI' = 'just-enough-effect-descriptions-jeed', 'justenoughbreeding', 'advanced-loot-info', 'just-enough-professions-jep', 'just-enough-archaeology', 'just-enough-beacons-reforged', 'just-enough-mekanism-multiblocks', 'jea', 'jei-crafting-tree', 'cf:1733311', 'durability-tooltip', 'tips', 'more-overlays-updated', 'betterf3', 'searchables', 'trashslot', 'netherportalfix', 'fast-ip-ping', 'packet-fixer', 'ksyxis', 'reeses-sodium-options', 'advanced-worldgen-info', 'create-jei-compat', 'jefa', 'jei-integration-reborn', 'jei-trim-hider', 'jeioptimizer', 'jerm', 'just-enough-structures', 'sophisticated-jei-index', 'uei'
 }
 # Meta fixa para mod com muitas variantes (madeira, cor) que inflam a contagem de itens.
 $metaFixa = @{ 'storage-delight' = 3; 'botany-pots' = 4; 'cf:415438' = 8; 'macaws-furniture' = 4; 'macaws-roofs' = 2; 'macaws-windows' = 2; 'macaws-doors' = 2; 'macaws-bridges' = 2; 'macaws-fences-and-walls' = 2; 'handcrafted' = 4; 'sophisticated-storage' = 6; 'createdeco' = 3; 'create-deco' = 3; 'copycats' = 2; 'advanced-netherite' = 3; 'interiors' = 2; 'biomes-o-plenty' = 6; 'galosphere' = 6; 'cf:896915' = 4; 'cf:386134' = 2; 'underlay' = 1; 'akashic-tome' = 1; 'cf:630272' = 1; 'easy-villagers' = 3; 'easy-mob-farm' = 4; 'item-descriptions' = 1; 'macaws-holidays' = 4; 'macaws-paths-and-pavings' = 4; 'rechiseled' = 2; 'twigs' = 5 }

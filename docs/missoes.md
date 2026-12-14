@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-60 capitulos, 1049 missoes. Mods: 178 ok, 0 abaixo da meta, 0 faltando, 111 sem necessidade de missao. Traducao: 14 mods abaixo de 100% em pt-BR.
+59 capitulos, 1006 missoes. Mods: 182 ok, 0 abaixo da meta, 0 faltando, 128 sem necessidade de missao. Traducao: 30 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -11,17 +11,26 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Categoria | Mod | Itens | Missoes/meta | Status | pt-BR | Capitulos |
 |---|---|---|---|---|---|---|
 | Aprender e guias | Advanced Loot Info (ALI) (`advanced-loot-info`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
+| Aprender e guias | Advanced Worldgen Info (AWI) (`advanced-worldgen-info`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 0% |  |
 | Aprender e guias | Akashic Tome (`akashic-tome`) | 1 | 1/1 | ok | 100% | Primeiros passos |
 | Aprender e guias | AppleSkin (`appleskin`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
+| Aprender e guias | Araxer's Bestiary (`araxers-bestiary`) | 1 | 0/3 | nao precisa (funciona sozinho ou so muda a tela) | 0% |  |
 | Aprender e guias | Best in Pack (`cf:1733311`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Better Advancements (`better-advancements`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Aprender e guias | Better Search (`bettersearch`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Aprender e guias | BetterF3 (`betterf3`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
+| Aprender e guias | Biology Dictionary (`biology-dictionary`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 0% |  |
 | Aprender e guias | BoccHUD (`bocchud`) | 0 | 1/1 | ok | 0% | Configurar o jogo |
+| Aprender e guias | BuildPrint - Schematics & Printer (Litematica Alternative) (`buildprint`) | 3 | 0/3 | nao precisa (funciona sozinho ou so muda a tela) | 0% |  |
 | Aprender e guias | Completionist's Index (`completionists-index`) | 0 | 2/1 | ok | 100% | Colecionador, Configurar o jogo |
+| Aprender e guias | Create JEI Compat (`create-jei-compat`) | 0 | 0/1 | nao precisa (ajuda no JEI) | - |  |
+| Aprender e guias | create-blueprint-tweaks (`create-blueprint-tweaks`) | 1 | 0/3 | nao precisa (funciona sozinho ou so muda a tela) | 0% |  |
+| Aprender e guias | Create: Bright Ponders (`create-bright-ponders`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | - |  |
+| Aprender e guias | Create: SchematicChecker (`createschematicchecker`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 0% |  |
 | Aprender e guias | Durability Tooltip (`durability-tooltip`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Enchantment Descriptions (`enchantment-descriptions`) | 0 | 1/1 | ok | 100% | Utilidades 1: mineração e ajudas |
 | Aprender e guias | Fast IP Ping (`fast-ip-ping`) | 0 | 0/1 | nao precisa (ajuda no JEI) | - |  |
+| Aprender e guias | Field Guide (`field-guide`) | 3 | 41/3 | ok | 0% | Animais, Bichos do mundo 1: domar e caçar, Construir, Cozinha e fazenda 1: o básico, Estrela da Minezada, Primeiros passos, Volta ao mundo |
 | Aprender e guias | FTB Filter System (`cf:943925`) | 1 | 0/3 | nao precisa (biblioteca) | 100% |  |
 | Aprender e guias | FTB Library (NeoForge) (`cf:404465`) | 2 | 0/3 | nao precisa (biblioteca) | 100% |  |
 | Aprender e guias | FTB Quests (NeoForge) (`cf:289412`) | 18 | 0/3 | nao precisa (o proprio livro) | 100% |  |
@@ -32,22 +41,34 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | Item Descriptions (`item-descriptions`) | 1 | 1/1 | ok | 100% | Primeiros passos |
 | Aprender e guias | Jade Addons (Neo/Forge) (`jade-addons-forge`) | 0 | 1/1 | ok | 100% | Primeiros passos |
 | Aprender e guias | Jade 🔍 (`jade`) | 0 | 1/1 | ok | 100% | Primeiros passos |
+| Aprender e guias | JEI / REI / EMI WorldGen (`jei-worldgen`) | 0 | 53/1 | ok | 0% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |
 | Aprender e guias | JEI Crafting Tree (`jei-crafting-tree`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
+| Aprender e guias | JEI Integration: Reborn (`jei-integration-reborn`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 0% |  |
+| Aprender e guias | JEI Trim Hider (`jei-trim-hider`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
+| Aprender e guias | JEIOptimizer (`jeioptimizer`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 0% |  |
 | Aprender e guias | Just Enough Advancements (JEA) (`jea`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Archaeology (`just-enough-archaeology`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Beacons Reforged (`just-enough-beacons-reforged`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Breeding (JEBr) (`justenoughbreeding`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Effect Descriptions (JEED) (`just-enough-effect-descriptions-jeed`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
+| Aprender e guias | Just Enough Freaky Additions (JEFA) (`jefa`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 0% |  |
 | Aprender e guias | Just Enough Items (JEI) (`jei`) | 0 | 1/1 | ok | 100% | Primeiros passos |
 | Aprender e guias | Just Enough Mekanism Multiblocks (`just-enough-mekanism-multiblocks`) | 0 | 53/1 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |
 | Aprender e guias | Just Enough Professions (JEP) (`just-enough-professions-jep`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
+| Aprender e guias | Just Enough Repair Materials (JERM) (`jerm`) | 0 | 0/1 | nao precisa (ajuda no JEI) | - |  |
 | Aprender e guias | Just Enough Resources (JER) (`just-enough-resources-jer`) | 0 | 1/1 | ok | 100% | Utilidades 1: mineração e ajudas |
+| Aprender e guias | Just Enough Structures (`just-enough-structures`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 0% |  |
+| Aprender e guias | Mekanism: Ponders (`mekanism-ponders`) | 0 | 75/1 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |
 | Aprender e guias | Modonomicon (`modonomicon`) | 1 | 0/3 | nao precisa (biblioteca) | 99% |  |
 | Aprender e guias | More Overlays Updated (`more-overlays-updated`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | NetherPortalFix (`netherportalfix`) | 0 | 0/1 | nao precisa (ajuda no JEI) | - |  |
 | Aprender e guias | Searchables (`searchables`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
+| Aprender e guias | Sophisticated JEI Index (`sophisticated-jei-index`) | 1 | 15/3 | ok | 0% | Mochila e baús, Primeiros passos |
 | Aprender e guias | Tips (`tips`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | TrashSlot (`trashslot`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
+| Aprender e guias | Universal Enchantment Info (JEI/REI/EMI/RRV) (`uei`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 0% |  |
+| Aprender e guias | Useful Spyglass (`useful-spyglass`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 0% |  |
+| Aprender e guias | Visual Blueprint Materials (`visual-blueprint-materials`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 0% |  |
 | Aventura e chefes | Artifacts (`artifacts`) | 49 | 5/5 | ok | 100% | Masmorras e tesouros |
 | Aventura e chefes | Better Archeology (`better-archeology`) | 92 | 5/5 | ok | 100% | Explorar |
 | Aventura e chefes | Jonn's Trophies (`jonns-trophies`) | 1 | 3/3 | ok | 100% | Utilidades 2: trocas, vilas e música |
@@ -124,12 +145,12 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Create: addons | CreateBetterFps (`createbetterfps`) | 0 | 0/1 | nao precisa (desempenho) | - |  |
 | Dimensões | Ad Astra (`ad-astra`) | 416 | 89/10 | ok | 100% | Dimensões, Espaço, Espaço: outros planetas, Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |
 | Dimensões | Aether Villages (`aether-villages`) | 0 | 1/1 | ok | - | Aether |
-| Dimensões | Deep Aether (`deep-aether`) | 448 | 37/10 | ok | 100% | Aether, Deep Aether, Dimensões, Estrela da Minezada, Jornada |
+| Dimensões | Deep Aether (`deep-aether`) | 448 | 36/10 | ok | 100% | Aether, Deep Aether, Dimensões, Estrela da Minezada |
 | Dimensões | Deeper and Darker (`deeperdarker`) | 231 | 76/10 | ok | 100% | Animais, Bichos do mundo 1: domar e caçar, Construir, Cozinha e fazenda 1: o básico, Create: energia, Dimensões, Espaço, Espaço: outros planetas, Estrela da Minezada, Primeiros passos |
 | Dimensões | Incendium Legacy (`incendium`) | 0 | 4/1 | ok | - | Nether e End, Volta ao mundo |
 | Dimensões | Nullscape (`nullscape`) | 0 | 1/1 | ok | - | Nether e End |
-| Dimensões | The Aether (`aether`) | 287 | 30/10 | ok | 100% | Aether, Construir, Dimensões, Estrela da Minezada, Jornada |
-| Dimensões | The Twilight Forest (`cf:227639`) | 765 | 94/10 | ok | 100% | Aether, Cozinha e fazenda 1: o básico, Create: energia, Dimensões, Estrela da Minezada, Jornada, Masmorras e tesouros, Primeiros passos, Twilight Forest, Twilight Forest 2: torres e gelo |
+| Dimensões | The Aether (`aether`) | 287 | 29/10 | ok | 100% | Aether, Construir, Dimensões, Estrela da Minezada |
+| Dimensões | The Twilight Forest (`cf:227639`) | 765 | 93/10 | ok | 100% | Aether, Cozinha e fazenda 1: o básico, Create: energia, Dimensões, Estrela da Minezada, Masmorras e tesouros, Primeiros passos, Twilight Forest, Twilight Forest 2: torres e gelo |
 | Dimensões | The Undergarden (`the-undergarden`) | 350 | 26/10 | ok | 100% | Dimensões, Estrela da Minezada, Undergarden |
 | Estruturas | Dungeons and Taverns (`dungeons-and-taverns`) | 26 | 6/3 | ok | 100% | Caçador de chefes, Masmorras e tesouros, Nether e End, Pelo mundo |
 | Estruturas | Explorify (`explorify`) | 0 | 2/1 | ok | - | Pelo mundo |
@@ -229,7 +250,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Servidor e login | Open Parties and Claims (`open-parties-and-claims`) | 0 | 2/1 | ok | 100% | Jogar junto |
 | Servidor e login | Skin Restorer (`skinrestorer`) | 0 | 0/1 | nao precisa (servidor, login ou skin) | 100% |  |
 | Servidor e login | Yeetus Experimentus (`yeetus-experimentus`) | 0 | 0/1 | nao precisa (desempenho) | - |  |
-| Tecnologia | Create (`create`) | 742 | 97/10 | ok | 100% | Create 1: o básico, Create 2: primeiras máquinas, Create 3: era do latão, Create 4: fluidos e vapor, Create 5: trens, Create 6: logística, Create: addons, Create: ferramentas, Estrela da Minezada, Jornada |
+| Tecnologia | Create (`create`) | 742 | 95/10 | ok | 100% | Create 1: o básico, Create 2: primeiras máquinas, Create 3: era do latão, Create 4: fluidos e vapor, Create 5: trens, Create 6: logística, Create: addons, Create: ferramentas, Estrela da Minezada |
 | Tecnologia | Iron Furnaces (`iron-furnaces`) | 44 | 15/5 | ok | 100% | Fornalhas, Utilidades 1: mineração e ajudas |
 | Tecnologia | Mekanism (`cf:268560`) | 368 | 53/10 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |
 | Tecnologia | Mekanism Generators (`cf:268566`) | 35 | 75/5 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |

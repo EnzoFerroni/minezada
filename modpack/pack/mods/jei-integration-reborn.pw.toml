@@ -1,0 +1,8 @@
+name = "JEI Integration: Reborn"
+filename = "jei_integration_reborn-1.0.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/hh0hqGM2/versions/2CbxvXc0/jei_integration_reborn-1.0.2.jar"
+hash-format = "sha1"
+hash = "56b0d1304938e243a7a979983c58c3004b955c95"

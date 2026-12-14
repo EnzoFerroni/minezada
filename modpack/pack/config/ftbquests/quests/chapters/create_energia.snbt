@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "createaddition:electric_motor" }
 	id: "4336DF8ADFC764BF"
-	order_index: 43
+	order_index: 42
 	quest_links: [
 		{ id: "0C6B1105C6C10C4C", linked_quest: "743F2D5CC50C160E", x: 2d, y: 0d }
 		{ id: "0056BE78B3D19C53", linked_quest: "29A5D1D83610A227", x: 16d, y: 4.5d }

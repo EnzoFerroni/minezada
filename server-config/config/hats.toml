@@ -10,12 +10,13 @@
 # display name as shown in the hat menu, e.g. ["Top Hat", "Garland"].
 hat_blacklist = []
 
+# Minezada: nenhum mob usa chapeu (spawn_chance 0); o datapack minezada-chapeus libera todos para cada jogador.
 # Entities that will never spawn wearing a hat (an entity blacklist).
 # Use a full entity ID to exclude a single mob, e.g. "minecraft:zombie",
 # or a namespace on its own to exclude every entity from that mod,
 # e.g. "minecraft" blocks all vanilla mobs. Example:
 # ["minecraft:creeper", "minecraft:zombie"].
-disabled_entities = ["minecraft:cow", "minecraft:pig", "minecraft:sheep", "minecraft:chicken", "minecraft:horse", "minecraft:donkey", "minecraft:mule", "minecraft:llama", "minecraft:trader_llama", "minecraft:wolf", "minecraft:cat", "minecraft:ocelot", "minecraft:fox", "minecraft:rabbit", "minecraft:parrot", "minecraft:panda", "minecraft:polar_bear", "minecraft:goat", "minecraft:camel", "minecraft:sniffer", "minecraft:armadillo", "minecraft:frog", "minecraft:axolotl", "minecraft:turtle", "minecraft:bee", "minecraft:mooshroom", "minecraft:dolphin", "naturalist", "alexsmobs", "adorablehamsterpets"]
+disabled_entities = []
 
 # If true, hats stay visible even when the wearing entity is invisible
 # (invisibility potion, spectator, etc). Default: false.
@@ -43,11 +44,11 @@ hat_unlock_chat_announcement = false
 # of all values is the overall chance a mob receives any hat.
 # Values are fractions in 0.0-1.0 (0.10 = 10%). Accepts '10%' too.
 [server.spawn_chance]
-common    = 0.1
-uncommon  = 0.08
-rare      = 0.05
-epic      = 0.03
-legendary = 0.02
+common    = 0.0
+uncommon  = 0.0
+rare      = 0.0
+epic      = 0.0
+legendary = 0.0
 
 [client]
 

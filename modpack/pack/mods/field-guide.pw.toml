@@ -1,0 +1,8 @@
+name = "Field Guide"
+filename = "fieldguide-1.27.3+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/72RRCWM6/versions/8nFjK5V7/fieldguide-1.27.3%2B1.21.1-neoforge.jar"
+hash-format = "sha1"
+hash = "1728c1bf9436b9f2c6ba5d8789fc530475798849"

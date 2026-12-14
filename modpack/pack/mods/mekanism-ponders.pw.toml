@@ -1,0 +1,8 @@
+name = "Mekanism: Ponders"
+filename = "mekanism_ponders-1.0.4-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yriKr10n/versions/LGnW84cs/mekanism_ponders-1.0.4-1.21.1.jar"
+hash-format = "sha1"
+hash = "a622c8dda325336333e6c23441426bab1d3bc6bb"

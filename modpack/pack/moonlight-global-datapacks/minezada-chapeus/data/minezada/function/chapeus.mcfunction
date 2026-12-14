@@ -1,0 +1,1 @@
+hats give @s all

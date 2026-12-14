@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "mekanismgenerators:wind_generator" }
 	id: "07E05A69A5908454"
-	order_index: 30
+	order_index: 29
 	quest_links: [
 		{ id: "6DC0C45739087AC7", linked_quest: "745D7C2ACA5436BA", x: 24d, y: 4.5d }
 	]
