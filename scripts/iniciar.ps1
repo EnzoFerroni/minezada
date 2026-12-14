@@ -12,6 +12,9 @@ $root = Split-Path $PSScriptRoot -Parent
 $server = Join-Path $root 'server'
 $tools = Join-Path $root 'tools'
 $tar = "$env:SystemRoot\System32\tar.exe"  # bsdtar do Windows; o tar do Git Bash quebra com caminhos C:\
+# zstd: bem mais rapido que o gzip, mesmo tamanho. O tar do Windows 11 tem; o de Windows antigo pode nao ter.
+$tarVersao = if (Test-Path $tar) { & $tar --version }
+$zstd = "$tarVersao" -match 'libzstd'
 $porta = 25565
 $eu = $env:COMPUTERNAME
 $envFile = Join-Path $root 'config.env'
@@ -331,7 +334,7 @@ if (-not $Rodar) {
                     $depois = [Math]::Max($depois, ([DateTimeOffset]$reset).ToUnixTimeSeconds())
                 }
                 # tar sem zstd nao abre .tar.zst: o MundoGithub so olha os .tar.gz.
-                if (-not ("$(& $tar --version 2>$null)" -match 'libzstd')) { $env:MUNDO_SO_GZ = '1' }
+                if (-not $zstd) { $env:MUNDO_SO_GZ = '1' }
                 & $cfg.JAVA (Join-Path $PSScriptRoot 'MundoGithub.java') --baixar $sync $gh $depois
                 if (Test-Path $gh) { $origem = Get-Item $gh }
             }
@@ -413,8 +416,6 @@ function Avisar-Selo($motivo) {
 # no meio da copia, save-all flush para o que esta na memoria ir para o disco; sem "Saved the game" em um minuto,
 # desiste. Anda um passo a cada volta do laco (30 s) e o tar roda escondido: o laco nao para. Sem segredos/github.txt, nada.
 $foto = @{ Fase = ''; Antes = 0; Volta = 0; Tar = $null }
-# zstd: bem mais rapido que o gzip, mesmo tamanho. O tar do Windows 11 tem; o de Windows antigo pode nao ter.
-$zstd = "$(& $tar --version 2>$null)" -match 'libzstd'
 $extTar = if ($zstd) { '.tar.zst' } else { '.tar.gz' }
 $optTar = if ($zstd) { @('--zstd', '-cf') } else { @('-czf') }
 function Foto-Passo([switch]$Comecar) {
