@@ -1,6 +1,6 @@
 # Roda antes de cada abertura do jogo (PreLaunchCommand da instancia, na pasta .minecraft).
 # Vem pelo pack: uma mudanca aqui chega em todos sem rodar o comando de jogar de novo (vale a partir da
-# abertura seguinte, porque o packwiz troca este arquivo enquanto ele roda).
+# mesma abertura: depois do packwiz, se este arquivo mudou, ele roda de novo a versao nova).
 # java.exe no lugar do javaw.exe: o PowerShell so espera programa de console terminar. (Start-Process -Wait
 # da "Acesso negado" quando o Prism roda este script.)
 # Perfis que sairam do pack (o packwiz nao apaga arquivo com preserve). Em 26/11 a escala virou 1 a 7 para PC e Mac.
@@ -223,11 +223,14 @@ $igual = try {
     $h = -join ([Security.Cryptography.SHA256]::Create().ComputeHash($b) | ForEach-Object { $_.ToString('x2') })
     $h -eq (Get-Content packwiz.json -Raw -ErrorAction Stop | ConvertFrom-Json).packFileHash.value
 } catch { $false }
+$antes = (Get-FileHash $PSCommandPath).Hash
 if (-not $env:MINEZADA_SEM_PACKWIZ -and -not $igual) {
     & $java -jar packwiz-installer-bootstrap.jar --bootstrap-no-update --bootstrap-main-jar packwiz-installer.jar -t 0 $pack
     # Sem internet ou GitHub fora: abre com os mods de antes (mundo sozinho funciona; servidor recusa se mudou).
     if ($LASTEXITCODE) { Write-Warning 'Pack nao atualizado (sem internet?): abrindo com os mods de antes.' }
 }
+# O packwiz trouxe uma versao nova deste script: roda ela agora (teclas e ajustes novos ja nesta abertura). Uma vez so.
+if (-not $env:MINEZADA_DE_NOVO -and (Get-FileHash $PSCommandPath).Hash -ne $antes) { $env:MINEZADA_DE_NOVO = 1; & $PSCommandPath @args; exit $LASTEXITCODE }
 # Mundo novo no servidor (scripts/resetar troca o mundo-id.txt): mapas e marcadores do Xaero e cache do DH do
 # mundo velho saem, senao aparecem por cima do novo. Na primeira vez so grava o id.
 # shortcut: apaga os mapas de todo servidor (Multiplayer_*), nao so o Minezada; serve enquanto o pack e so dele.
