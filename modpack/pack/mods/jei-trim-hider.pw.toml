@@ -1,0 +1,8 @@
+name = "JEI Trim Hider"
+filename = "jei_trim_hider-1.0.2-NeoForge-1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/mgJmej0q/versions/zjqLSxzp/jei_trim_hider-1.0.2-NeoForge-1.21.1.jar"
+hash-format = "sha1"
+hash = "f365cb275205693e1c81e38a7197d863b6129c4a"

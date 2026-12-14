@@ -1,0 +1,8 @@
+name = "Immersive Overlays"
+filename = "immersiveoverlays-1.8.9+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PKoLkD98/versions/RHNCVivh/immersiveoverlays-1.8.9%2B1.21.1-neoforge.jar"
+hash-format = "sha1"
+hash = "e07fd59daf370d532741f76f609b47a87417156a"

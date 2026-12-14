@@ -1,0 +1,8 @@
+name = "Just Enough Freaky Additions (JEFA)"
+filename = "jefa-1.1.0-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/k0UlUqOT/versions/2lxrwdIu/jefa-1.1.0-1.21.1.jar"
+hash-format = "sha1"
+hash = "30ce4ee86d157471ed9eb17df0fb01114f710b05"

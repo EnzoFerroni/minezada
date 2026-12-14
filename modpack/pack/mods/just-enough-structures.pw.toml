@@ -1,0 +1,8 @@
+name = "Just Enough Structures"
+filename = "JustEnoughStructures-neoforge-1.21.1-1.3.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/FLDP7V2S/versions/8Vu713UG/JustEnoughStructures-neoforge-1.21.1-1.3.1.jar"
+hash-format = "sha1"
+hash = "75ecce0686c6b71ce7d780fce2e8fa8ff782a71a"
