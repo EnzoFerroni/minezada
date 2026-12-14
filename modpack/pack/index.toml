@@ -691,11 +691,6 @@ hash = "75030e8f1e1bcbfd880a6d8d3ac4da0464a082466d4a53d3b9c1be6c2ed2a3cf"
 metafile = true
 
 [[files]]
-file = "mods/forgematica.pw.toml"
-hash = "08fb1c7b25eadf67e716421368dc0b319eed69c43574b4aff0835f8b414d8f3c"
-metafile = true
-
-[[files]]
 file = "mods/formations.pw.toml"
 hash = "f4dab5047bfef880e8e515d61ea8804b290da911feeb01d3bc535e153a097c10"
 metafile = true

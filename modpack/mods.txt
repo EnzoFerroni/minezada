@@ -45,7 +45,6 @@ jefa | Sete categorias novas no JEI (como compostar, combustível, pá na grama 
 jerm | No JEI, mostra com que material consertar cada item na bigorna.
 sophisticated-jei-index | Leva os itens de uma receita do JEI direto da mochila.
 jei-trim-hider | Esconde do JEI as milhares de combinações de armadura com acabamento.
-forgematica | Mostra um esquema (.litematic ou .nbt) como fantasma no mundo para construir bloco por bloco, com lista de materiais.
 buildprint | Construa qualquer esquema no sobrevivência: um fantasma no mundo mostra o que falta e onde colocar.
 createschematicchecker | Corrige problemas de esquemas do Create e dos addons (blocos que não saíam no Schematicannon).
 create-blueprint-tweaks | Melhorias no Blueprint do Create (copiar e preencher receitas mais fácil).
