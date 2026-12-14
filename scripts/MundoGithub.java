@@ -22,7 +22,7 @@ import java.util.Map;
 //   java scripts/MundoGithub.java MUNDO.TAR.GZ PASTA_DO_DRIVE
 // segredos/github.txt na pasta do Drive: na primeira linha o token (fine-grained, Contents: read and write so no
 // repositorio do mundo); numa segunda linha opcional, outro repositorio no lugar de EnzoFerroni/minezada-mundo.
-// Sem segredos/github.txt nao faz nada. Cada envio vira um arquivo mundo-AAAAMMDD-HHMMSS.tar.gz (data do arquivo, UTC)
+// Sem segredos/github.txt nao faz nada. Cada envio vira um arquivo mundo-AAAAMMDD-HHMMSS.tar.gz ou .tar.zst (data do arquivo, UTC)
 // no release "mundo"; os seis mais novos ficam e o resto e apagado. Tambem e a reserva do Drive: se o envio de um
 // host para o Drive nao sobe (Drive cheio), o proximo host baixa a copia mais nova daqui:
 //   java scripts/MundoGithub.java --baixar PASTA_DO_DRIVE DESTINO DEPOIS_DE
@@ -58,11 +58,12 @@ public class MundoGithub {
         System.out.println("Enviando o mundo para o GitHub (" + repo + "), para o mapa e o placar da pagina...");
         Map<String, Object> rel = release(repo);
         // Data do arquivo, nao a do envio: e ela que o proximo host compara com a do Drive.
-        String nome = "mundo-" + DATA.format(Files.getLastModifiedTime(arquivo).toInstant()) + ".tar.gz";
+        String ext = arquivo.toString().endsWith(".zst") ? ".tar.zst" : ".tar.gz";
+        String nome = "mundo-" + DATA.format(Files.getLastModifiedTime(arquivo).toInstant()) + ext;
         String upload = ((String) rel.get("upload_url")).replaceAll("\\{.*\\}$", "")
             + "?name=" + URLEncoder.encode(nome, StandardCharsets.UTF_8);
         HttpResponse<String> r = HTTP.send(pedido(upload).timeout(Duration.ofMinutes(15))
-            .header("Content-Type", "application/gzip")
+            .header("Content-Type", ext.equals(".tar.gz") ? "application/gzip" : "application/zstd")
             .POST(HttpRequest.BodyPublishers.ofFile(arquivo)).build(), HttpResponse.BodyHandlers.ofString());
         if (r.statusCode() != 201) falha("o GitHub recusou o arquivo (HTTP " + r.statusCode() + "): " + curto(r.body()));
 
@@ -81,7 +82,7 @@ public class MundoGithub {
         List<Map<String, Object>> l = new ArrayList<>();
         for (Object o : (List<?>) json(get(API + "/repos/" + repo + "/releases/" + num(rel.get("id")) + "/assets?per_page=100", 200).body())) {
             @SuppressWarnings("unchecked") Map<String, Object> a = (Map<String, Object>) o;
-            if (((String) a.get("name")).matches("mundo-\\d{8}-\\d{6}\\.tar\\.gz")) l.add(a);
+            if (((String) a.get("name")).matches("mundo-\\d{8}-\\d{6}\\.tar\\.(gz|zst)")) l.add(a);
         }
         l.sort((a, b) -> ((String) b.get("name")).compareTo((String) a.get("name")));
         return l;
@@ -93,6 +94,8 @@ public class MundoGithub {
         if (r.statusCode() != 200) falha("o GitHub respondeu HTTP " + r.statusCode() + ".");
         @SuppressWarnings("unchecked") Map<String, Object> rel = (Map<String, Object>) json(r.body());
         List<Map<String, Object>> l = mundos(repo, rel);
+        // Host sem zstd (Mac sem o do Homebrew) nao abre .tar.zst: so olha os .tar.gz.
+        if ("1".equals(System.getenv("MUNDO_SO_GZ"))) l.removeIf(a -> !((String) a.get("name")).endsWith(".gz"));
         if (l.isEmpty()) return;
         String nome = (String) l.get(0).get("name");
         Instant data = DATA.parse(nome.substring(6, 21), Instant::from);

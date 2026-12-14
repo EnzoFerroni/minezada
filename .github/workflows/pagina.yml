@@ -60,7 +60,7 @@ jobs:
           esac
           nome=""; id=""
           if [ ! -e nenhum ]; then
-            jq -r '[.assets[] | select(.name | test("^mundo-[0-9]{8}-[0-9]{6}\\.tar\\.gz$"))] | sort_by(.name) | last
+            jq -r '[.assets[] | select(.name | test("^mundo-[0-9]{8}-[0-9]{6}\\.tar\\.(gz|zst)$"))] | sort_by(.name) | last
               | if . then "\(.name) \(.id)" else "" end' rel.json > ultimo.txt
             read -r nome id < ultimo.txt || true
           fi
@@ -109,7 +109,7 @@ jobs:
             curl -fsSL --retry 5 --retry-all-errors --retry-delay 15 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/octet-stream' \
               "https://api.github.com/repos/$MUNDO_REPO/releases/assets/$ID" -o "$RUNNER_TEMP/mundo.tar.gz"
             mkdir -p "$RUNNER_TEMP/mundo"
-            tar -xzf "$RUNNER_TEMP/mundo.tar.gz" -C "$RUNNER_TEMP/mundo"
+            tar -xf "$RUNNER_TEMP/mundo.tar.gz" -C "$RUNNER_TEMP/mundo"  # detecta gzip ou zstd pelo conteudo
             # Onde cada um saiu do jogo so vai para a pagina com a variavel MOSTRAR_POSICOES = sim: mostra a base de cada um.
             if [ "$POSICOES" = sim ]; then pos=--posicoes; portais=--portais; else pos=; portais=; fi
             sword/bin/placar "$RUNNER_TEMP/mundo" _site/placar.json $pos

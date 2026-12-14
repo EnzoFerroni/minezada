@@ -330,6 +330,8 @@ if (-not $Rodar) {
                     $reset = [datetime]::ParseExact($Matches[1], 'yyyyMMdd-HHmm', $null)
                     $depois = [Math]::Max($depois, ([DateTimeOffset]$reset).ToUnixTimeSeconds())
                 }
+                # tar sem zstd nao abre .tar.zst: o MundoGithub so olha os .tar.gz.
+                if (-not ("$(& $tar --version 2>$null)" -match 'libzstd')) { $env:MUNDO_SO_GZ = '1' }
                 & $cfg.JAVA (Join-Path $PSScriptRoot 'MundoGithub.java') --baixar $sync $gh $depois
                 if (Test-Path $gh) { $origem = Get-Item $gh }
             }
@@ -359,7 +361,7 @@ if (-not $Rodar) {
                     Start-Sleep 10
                 }
             }
-            else { & $tar -xzf $origem -C $novo }
+            else { & $tar -xf $origem -C $novo }
             if ($LASTEXITCODE -or -not (Test-Path (Join-Path $novo 'world'))) {
                 Remove-Item -Recurse -Force $novo
                 throw "Mundo corrompido ($origem). Copie o mais novo de $sync\backups por cima do mundo.tar.gz e rode com -SemGithub."
@@ -411,9 +413,13 @@ function Avisar-Selo($motivo) {
 # no meio da copia, save-all flush para o que esta na memoria ir para o disco; sem "Saved the game" em um minuto,
 # desiste. Anda um passo a cada volta do laco (30 s) e o tar roda escondido: o laco nao para. Sem segredos/github.txt, nada.
 $foto = @{ Fase = ''; Antes = 0; Volta = 0; Tar = $null }
+# zstd: bem mais rapido que o gzip, mesmo tamanho. O tar do Windows 11 tem; o de Windows antigo pode nao ter.
+$zstd = "$(& $tar --version 2>$null)" -match 'libzstd'
+$extTar = if ($zstd) { '.tar.zst' } else { '.tar.gz' }
+$optTar = if ($zstd) { @('--zstd', '-cf') } else { @('-czf') }
 function Foto-Passo([switch]$Comecar) {
     $wlog = Join-Path $server 'logs\latest.log'
-    $arq = Join-Path $server 'logs\mundo-agora.tar.gz'
+    $arq = Join-Path $server "logs\mundo-agora$extTar"
     $salvos = @(Select-String -SimpleMatch 'Saved the game' $wlog -ErrorAction SilentlyContinue).Count
     if ($Comecar) {
         if ($foto.Fase -or -not $sync -or -not (Test-Path (Join-Path $sync 'segredos/github.txt'))) { return }
@@ -427,7 +433,7 @@ function Foto-Passo([switch]$Comecar) {
                 Where-Object { Test-Path (Join-Path $server $_) }
             # session.lock fica travado pelo servidor ligado no Windows e o tar falha com "(null)" sem este exclude.
             try {
-                $foto.Tar = Start-Process -PassThru -WindowStyle Hidden -FilePath $tar -ErrorAction Stop -ArgumentList (@('-czf', "`"$arq.tmp`"", '--exclude', 'session.lock', '-C', "`"$server`"") + $itens)
+                $foto.Tar = Start-Process -PassThru -WindowStyle Hidden -FilePath $tar -ErrorAction Stop -ArgumentList ($optTar + @("`"$arq.tmp`"", '--exclude', 'session.lock', '-C', "`"$server`"") + $itens)
                 $null = $foto.Tar.Handle  # sem pegar o Handle antes de sair, o ExitCode do Start-Process vem vazio
                 $foto.Fase = 'tar'
                 return
@@ -595,10 +601,10 @@ finally {
             Remove-Item $lock
             Write-Host 'Pronto. Outro host ja pode iniciar.'
             # Depois da trava: a copia inteira vai ao GitHub (6 ficam). Sem segredos/github.txt, o MundoGithub nao faz nada.
-            $copia = Join-Path $server '.mundo-envio.tar.gz'
+            $copia = Join-Path $server ".mundo-envio$extTar"
             $itens = @('world', 'ops.json', 'whitelist.json', 'banned-players.json', 'banned-ips.json') |
                 Where-Object { Test-Path (Join-Path $server $_) }
-            & $tar -czf $copia --exclude session.lock -C $server @itens
+            & $tar @optTar $copia --exclude session.lock -C $server @itens
             if (-not $LASTEXITCODE) {
                 & $cfg.JAVA (Join-Path $PSScriptRoot 'MundoGithub.java') $copia $sync | ForEach-Object { Write-Host $_ }
             }
