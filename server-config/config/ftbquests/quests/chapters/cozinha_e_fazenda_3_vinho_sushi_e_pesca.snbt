@@ -5,7 +5,7 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "vinery:red_grape_seeds" }
 	id: "2042597CC1A96E42"
-	order_index: 15
+	order_index: 11
 	quest_links: [ ]
 	quests: [
 		{

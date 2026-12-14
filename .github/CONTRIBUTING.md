@@ -25,7 +25,7 @@
     `jogar.ps1`/`jogar.sh` da raiz a cada abertura: não mova nem renomeie esses arquivos.
   - `modpack/`: lista de mods, pack gerado e arquivos que vão para o jogo (`arquivos/`).
   - `server-config/`: configs do servidor. O livro de missões (`config/ftbquests/quests`) é gerado pelo
-    `scripts/missoes.ps1`: edite a tabela no script, não os `.snbt`.
+    `scripts/missoes.ps1`: edite o capítulo em `scripts/livro/`, não os `.snbt`.
   - `scripts/`: o que monta e roda tudo (pack, perfis, livro, servidor) e `testes/`.
   - `site/`: a página do GitHub Pages. `site/mods.json` é gerado pelo `montar-pack.ps1`.
   - `sword/`: programas em [Sword](https://swordlang.com) que leem o mundo e desenham o mapa, o placar e as conquistas da página.
@@ -183,7 +183,7 @@ operadora, token ou e-mail nos arquivos. O `main` é protegido: sem force push.
 
 Mod pedido sem versao para o Minecraft do pack: `powershell -ExecutionPolicy Bypass -File scripts/comparar-versoes.ps1 <slug>` mostra, para cada versao do jogo, quantos mods do pack tem versao NeoForge no Modrinth e quais faltam.
 
-Livro de missoes (FTB Quests): edite a tabela de `scripts/missoes.ps1` e rode o script; ele gera `server-config/config/ftbquests/quests`, que o iniciar copia para o servidor. O `montar-pack` roda o script no fim.
+Livro de missoes (FTB Quests): edite o capítulo em `scripts/livro/<grupo>/` (um arquivo por capítulo, guia em `docs/livro-estilo.md`) e rode `scripts/missoes.ps1`; ele gera `server-config/config/ftbquests/quests`, que o iniciar copia para o servidor. O `montar-pack` roda o script no fim.
 
 - Cobertura por mod em `docs/missoes.md` (gerado): itens do mod, missoes contra a meta e status. Mod novo no `mods.txt` aparece como "falta". Meta pelo tamanho do mod; mod com muitas variantes de madeira ou cor vai em `$metaFixa`, mod sem conteudo para missao em `$semMissao` com o motivo.
 - Missao que ensina um mod sem pedir item dele leva `mod = 'slug'`.

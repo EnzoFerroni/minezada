@@ -1,0 +1,128 @@
+﻿@{ t = 'Cozinha e fazenda 3: vinho, sushi e pesca'; g = 'Começo'; icone = 'vinery:red_grape_seeds'; sub = 'Vinho, sushi e peixes'; m = @(
+    @{ t = 'Uva de vinhedo'; marco = $true; sub = 'Let''s Do Vinery'; d = @(
+        'O &eVinery&r traz uvas, maçãs e vinhos.'
+        ''
+        'Colha uma &eUva Vermelha&r de uma videira e coloque na mesa de trabalho para fazer a muda. Aperte &eR&r na muda para ver a receita.'
+        ''
+        'Objetivo: 1 Sementes de Uva Vermelha.'
+    ); item = 'vinery:red_grape_seeds' }
+    @{ t = 'Cacho de uva'; depois = 'Uva de vinhedo'; d = @(
+        'Plante as mudas e colha as uvas quando crescerem.'
+        ''
+        'Objetivo: 8 Uvas Vermelhas.'
+    ); item = 'vinery:red_grape'; q = 8 }
+    @{ t = 'Parreira'; depois = 'Cacho de uva'; d = @(
+        'O &eCaule de Videira&r deixa a uva crescer em altura, como em um vinhedo.'
+        ''
+        'Receita: 2 troncos de qualquer madeira, um em cima do outro, dão 4 caules.'
+        ''
+        'Objetivo: fazer 1 Caule de Videira.'
+    ); item = 'vinery:grapevine_stem' }
+    @{ t = 'Prensa de frutas'; depois = 'Cacho de uva'; d = @(
+        'A &ePrensa de Maçã&r amassa a fruta. Receita: 1 alçapão de ferro em cima, 1 barril no meio e gravetos dos lados (aperte &eR&r).'
+        ''
+        'Coloque a prensa, clique com maçãs para virar purê e depois ferva no Barril de Fermentação.'
+        ''
+        'Objetivo: fazer 1 Prensa de Maçã.'
+    ); item = 'vinery:apple_press' }
+    @{ t = 'Suco de maçã'; depois = 'Prensa de frutas'; d = @(
+        'O suco sai assim: maçã na Prensa vira purê, e o purê com uma garrafa de vidro vai ao Barril de Fermentação.'
+        ''
+        'Se não sair, aperte &eR&r no Suco de Maçã para ver a receita.'
+        ''
+        'Objetivo: fazer 1 Suco de Maçã.'
+    ); item = 'vinery:apple_juice' }
+    @{ t = 'Barril de fermentação'; depois = 'Prensa de frutas'; d = @(
+        'O &eBarril de Fermentação&r transforma suco em vinho. Receita: 1 barril entre 2 gravetos (aperte &eR&r para ver).'
+        ''
+        'Objetivo: fazer 1 Barril de Fermentação.'
+    ); item = 'vinery:fermentation_barrel' }
+    @{ t = 'Vinho tinto'; marco = $true; depois = 'Barril de fermentação'; sub = 'Let''s Do Vinery'; d = @(
+        'No Barril de Fermentação, ponha suco de uva, 1 açúcar e 1 garrafa de vidro.'
+        ''
+        'Espere a fermentação e retire o &eVinho Tinto&r. Aperte &eR&r no vinho para ver como fazer o suco de uva.'
+        ''
+        'Objetivo: fazer 1 Vinho Tinto.'
+    ); item = 'vinery:red_wine' }
+    @{ t = 'Caixa de vinho'; depois = 'Vinho tinto'; opcional = $true; d = @(
+        'A &eCaixa de Vinho&r guarda e enfeita as garrafas.'
+        ''
+        'Receita: 5 lajes de madeira e 1 vidraça no meio da fileira de cima (aperte &eR&r).'
+        ''
+        'Objetivo: fazer 1 Caixa de Vinho.'
+    ); item = 'vinery:wine_box' }
+    @{ t = 'Chapéu de palha'; depois = 'Uva de vinhedo'; opcional = $true; d = @(
+        'O &eChapéu de Palha&r do vinicultor. Receita: trigo e 1 lã vermelha (aperte &eR&r).'
+        ''
+        'Objetivo: fazer 1 Chapéu de Palha.'
+    ); item = 'vinery:straw_hat' }
+    @{ t = 'Avental de vinicultor'; depois = 'Chapéu de palha'; opcional = $true; d = @(
+        'Complete o visual com o &eAvental de Vinicultor&r: 7 lãs vermelhas no formato do avental (aperte &eR&r).'
+        ''
+        'Objetivo: fazer 1 Avental de Vinicultor.'
+    ); item = 'vinery:winemaker_apron' }
+    @{ t = 'Arroz para sushi'; depois = 'Cozinha e fazenda 1: o básico > Variedade dá vida'; sub = 'Sushi Go Crafting'; d = @(
+        'O &eSushi Go Crafting&r monta sushi peça por peça.'
+        ''
+        'Plante a semente de arroz e colha &eRice&r. A &eRice Cooker&r (panela de arroz) cozinha o arroz: aperte &eR&r nela para ver como fazer.'
+        ''
+        'Objetivo: 1 Rice.'
+    ); item = 'sushigocrafting:rice' }
+    @{ t = 'Tábua de sushi'; depois = 'Arroz para sushi'; d = @(
+        'A &eCutting Board&r do Sushi Go Crafting fatia peixe e legumes.'
+        ''
+        'Receita: 3 troncos embaixo e 3 lajes em cima (aperte &eR&r).'
+        ''
+        'Objetivo: fazer 1 Cutting Board.'
+    ); item = 'sushigocrafting:cutting_board' }
+    @{ t = 'Esteira de sushi'; depois = 'Tábua de sushi'; d = @(
+        'O &eRoller&r enrola os ingredientes no formato do sushi.'
+        ''
+        'Receita: 6 bambus e 3 linhas (barbante) no meio (aperte &eR&r para ver o desenho).'
+        ''
+        'Objetivo: fazer 1 Roller.'
+    ); item = 'sushigocrafting:roller' }
+    @{ t = 'Oniguiri'; depois = 'Arroz para sushi'; d = @(
+        'Um &eOnigiri&r simples de arroz. Aperte &eR&r no item para ver como montar.'
+        ''
+        'Objetivo: fazer 1 Onigiri.'
+    ); item = 'sushigocrafting:onigiri' }
+    @{ t = 'Niguiri de salmão'; depois = 'Esteira de sushi'; d = @(
+        'Monte um &eSalmon Nigiri&r. Aperte &eR&r no item para ver como montar.'
+        ''
+        'Objetivo: fazer 1 Salmon Nigiri.'
+    ); item = 'sushigocrafting:salmon_nigiri' }
+    @{ t = 'Vara de pescador'; depois = 'Cozinha e fazenda 1: o básico > Variedade dá vida'; sub = 'Aquaculture'; d = @(
+        'O &eAquaculture&r tem peixes novos, varas melhores e iscas.'
+        ''
+        'Receita da &eVara de Pesca de Ferro&r: 2 barras de ferro, 1 graveto e 2 linhas (aperte &eR&r para ver o desenho).'
+        ''
+        'Objetivo: fazer 1 Vara de Pesca de Ferro.'
+    ); item = 'aquaculture:iron_fishing_rod' }
+    @{ t = 'Minhoca'; depois = 'Vara de pescador'; d = @(
+        'A &eMinhoca&r é isca. A &eFazenda de Minhocas&r produz minhocas. Receita: cercas, terra e tábuas (aperte &eR&r).'
+        ''
+        'Objetivo: fazer 1 Fazenda de Minhocas.'
+    ); item = 'aquaculture:worm_farm' }
+    @{ t = 'Caixa de pesca'; depois = 'Vara de pescador'; d = @(
+        'A &eCaixa de apetrechos de pesca&r guarda iscas, anzóis e linhas para trocar na vara.'
+        ''
+        'Receita: barras de ferro, 1 bloco de ferro, 1 baú e 2 tinturas verdes (aperte &eR&r para ver o desenho).'
+        ''
+        'Objetivo: fazer 1 Caixa de apetrechos de pesca.'
+    ); item = 'aquaculture:tackle_box' }
+    @{ t = 'Filé de peixe'; depois = 'Vara de pescador'; d = @(
+        'Para tirar &eFilé de Peixe Cru&r, faça uma &efaca de filé&r (existe de madeira, pedra, ferro e outras) e combine com um peixe na mesa de trabalho.'
+        ''
+        'Aperte &eR&r no Filé de Peixe Cru para ver como.'
+        ''
+        'Objetivo: 4 Filés de Peixe Cru.'
+    ); item = 'aquaculture:fish_fillet_raw'; q = 4 }
+    @{ t = 'Netúnio'; depois = 'Caixa de pesca'; opcional = $true; d = @(
+        'Pescando, às vezes aparece uma &eRecompensa de Netuno&r. Abra ela para achar barras de netúnio, um metal para ferramentas e armadura.'
+        ''
+        'Barras também vêm de 9 pepitas na mesa de trabalho.'
+        ''
+        'Objetivo: 1 Barra de Netúnio.'
+    ); item = 'aquaculture:neptunium_ingot' }
+) }

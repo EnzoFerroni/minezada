@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "create:white_sail" }
 	id: "04343213DE8E6C66"
-	order_index: 50
+	order_index: 37
 	quest_links: [
 		{ id: "3C7FCEBD2ADABBB1", linked_quest: "743F2D5CC50C160E", x: 2d, y: 0d }
 	]
