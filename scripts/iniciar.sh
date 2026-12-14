@@ -606,6 +606,7 @@ iniciar_tunel() {
 
 # Link da pasta minezada no Drive: quem nao tem acesso ve o botao "Solicitar acesso".
 drive_url="https://drive.google.com/drive/folders/1Kw45U0B-b906dnDsUH8bLy9nDg7HfWzh"
+rc=()  # comando do rclone (preparar_rclone); vazio = mundo pelo app do Drive
 
 # Libera na whitelist os nicks de jogadores.txt: mesma logica no Windows e no Mac (scripts/Whitelist.java).
 # Uso: sincronizar_whitelist LISTA PASTA_DO_SERVIDOR (com o servidor rodando, depois: whitelist reload no console)
