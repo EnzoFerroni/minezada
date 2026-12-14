@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-59 capitulos, 1006 missoes. Mods: 182 ok, 0 abaixo da meta, 0 faltando, 129 sem necessidade de missao. Traducao: 30 mods abaixo de 100% em pt-BR.
+59 capitulos, 1006 missoes. Mods: 182 ok, 0 abaixo da meta, 0 faltando, 132 sem necessidade de missao. Traducao: 32 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -22,6 +22,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | Biology Dictionary (`biology-dictionary`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 0% |  |
 | Aprender e guias | BoccHUD (`bocchud`) | 0 | 1/1 | ok | 0% | Configurar o jogo |
 | Aprender e guias | BuildPrint - Schematics & Printer (Litematica Alternative) (`buildprint`) | 3 | 0/3 | nao precisa (funciona sozinho ou so muda a tela) | 0% |  |
+| Aprender e guias | Certain Questing Additions (`certain-questing-additions`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 86% |  |
 | Aprender e guias | Completionist's Index (`completionists-index`) | 0 | 2/1 | ok | 100% | Colecionador, Configurar o jogo |
 | Aprender e guias | Create JEI Compat (`create-jei-compat`) | 0 | 0/1 | nao precisa (ajuda no JEI) | - |  |
 | Aprender e guias | create-blueprint-tweaks (`create-blueprint-tweaks`) | 1 | 0/3 | nao precisa (funciona sozinho ou so muda a tela) | 0% |  |
@@ -29,11 +30,13 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | Create: SchematicChecker (`createschematicchecker`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 0% |  |
 | Aprender e guias | Durability Tooltip (`durability-tooltip`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Enchantment Descriptions (`enchantment-descriptions`) | 0 | 1/1 | ok | 100% | Utilidades 1: mineração e ajudas |
+| Aprender e guias | ExtraQuests [FTB Quests] (`extraquests`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 0% |  |
 | Aprender e guias | Fast IP Ping (`fast-ip-ping`) | 0 | 0/1 | nao precisa (ajuda no JEI) | - |  |
 | Aprender e guias | Field Guide (`field-guide`) | 3 | 41/3 | ok | 0% | Animais, Bichos do mundo 1: domar e caçar, Construir, Cozinha e fazenda 1: o básico, Estrela da Minezada, Primeiros passos, Volta ao mundo |
 | Aprender e guias | FTB Filter System (`cf:943925`) | 1 | 0/3 | nao precisa (biblioteca) | 100% |  |
 | Aprender e guias | FTB Library (NeoForge) (`cf:404465`) | 2 | 0/3 | nao precisa (biblioteca) | 100% |  |
 | Aprender e guias | FTB Quests (NeoForge) (`cf:289412`) | 18 | 0/3 | nao precisa (o proprio livro) | 100% |  |
+| Aprender e guias | FTB Quests Optimizer (`ftb-quests-optimizer`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | - |  |
 | Aprender e guias | FTB Teams (NeoForge) (`cf:404468`) | 0 | 0/1 | nao precisa (biblioteca) | 100% |  |
 | Aprender e guias | FTB XMod Compat (`cf:889915`) | 0 | 5/1 | ok | - | Explorar, Primeiros passos |
 | Aprender e guias | Guide Shelf (`guide-shelf`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
