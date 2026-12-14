@@ -69,7 +69,7 @@
   "betterstats.player_badge.perennial_survivor.description": "Você conseguiu enganar a morte, por enquanto. Continuará escapando do inevitável?\n\nVocê sobreviveu por pelo menos 12 horas.",
   "betterstats.gui.hud_screen": "HUD de estatísticas",
   "betterstats.gui.hud_screen.pin_stat": "Fixar no HUD",
-  "betterstats.gui.hud_screen.live_stats_toggle": "Alternar atualização ao vivo das estatísticas no HUD",
+  "betterstats.gui.hud_screen.live_stats_toggle": "Alternar atualização em tempo real das estatísticas no HUD",
   "betterstats.gui.hud_screen.tutorial_1": "Clique com o botão direito em uma estatística ([Shift]+botão direito) para adicioná-la aqui.",
   "betterstats.gui.hud_screen.tutorial_2": "Clique com o botão direito em um item do HUD para modificá-lo ou removê-lo.",
   "betterstats.gui.hud_screen.tutorial_3": "Pressione Esc (ESC) para fechar esta tela.",

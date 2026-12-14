@@ -26,7 +26,7 @@
   "betterstats.config.hide_player_info.tooltip": "Oculta as informações do jogador na tela de Estatísticas.",
   "betterstats.gui.hud_screen": "HUD de estatísticas",
   "betterstats.gui.hud_screen.pin_stat": "Fixar na HUD",
-  "betterstats.gui.hud_screen.live_stats_toggle": "Alternar atualização ao vivo da HUD",
+  "betterstats.gui.hud_screen.live_stats_toggle": "Alternar atualização em tempo real da HUD",
   "betterstats.gui.hud_screen.tutorial_1": "Clique com o botão direito em uma estatística ([Shift]+botão direito) para adicioná-la aqui.",
   "betterstats.gui.hud_screen.tutorial_2": "Clique com o botão direito em uma entrada da HUD para modificá-la ou removê-la.",
   "betterstats.gui.hud_screen.tutorial_3": "Pressione Esc (ESC) para fechar esta tela.",
