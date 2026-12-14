@@ -173,7 +173,9 @@ public class MundoDrive {
             try (ZipInputStream z = new ZipInputStream(Files.newInputStream(zip))) {
                 for (ZipEntry e; (e = z.getNextEntry()) != null; ) {
                     Item quer = faltam.get(e.getName());
-                    if (quer != null && copiar(z, parte.resolve(e.getName())).equals(quer.sha())) {
+                    Path alvo = parte.resolve(e.getName()).normalize();
+                    // Nome do zip nunca sai da pasta do mundo (zip slip).
+                    if (quer != null && alvo.startsWith(parte.normalize()) && copiar(z, alvo).equals(quer.sha())) {
                         faltam.remove(e.getName());
                         baixados += quer.tamanho();
                     }
