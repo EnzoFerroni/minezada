@@ -5,7 +5,7 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "easy_villagers:iron_farm" }
 	id: "35C8E53E2B59B9B9"
-	order_index: 19
+	order_index: 24
 	quest_links: [ ]
 	quests: [
 		{
@@ -13,6 +13,7 @@
 			rewards: [{ id: "2E16EF93726D409A", type: "xp", xp: 150 }, { id: "65D108FB789ADC50", table_id: 2055784547218021831L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "266989EF8405F826", type: "checkmark" }]
 			x: 0d
 			y: 3.75d
@@ -23,6 +24,7 @@
 			rewards: [{ id: "469F6EBCEFFB0959", type: "xp", xp: 150 }, { id: "0C02693DF5163D7D", table_id: 2055784547218021831L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "0ECC0C35B19BC9B2", item: { count: 1, id: "easy_villagers:villager" }, type: "item" }]
 			x: 2d
 			y: 2.25d
@@ -81,6 +83,7 @@
 			rewards: [{ id: "3D80D02344B404E7", type: "xp", xp: 150 }, { id: "34A2012A4D8DE0AD", table_id: 2055784547218021831L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "69B277D3F0109A66", item: { count: 1, id: "mobcapturingtool:mob_capturing_tool" }, type: "item" }]
 			x: 2d
 			y: 0d
@@ -107,6 +110,7 @@
 			rewards: [{ id: "0D1B6D9797034D54", type: "xp", xp: 150 }, { id: "585527D56F0F8A95", table_id: 2055784547218021831L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "7DE6739F67443AE8", item: { count: 1, components: {"easy_mob_farm:mob_farm_data":{"tierLevel":"tier_0"},"minecraft:custom_model_data":0}, id: "easy_mob_farm:animal_plains_farm" }, match_components: "none", type: "item" }]
 			x: 6d
 			y: 6.75d
