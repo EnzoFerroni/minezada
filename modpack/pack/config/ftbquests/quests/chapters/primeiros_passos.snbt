@@ -62,6 +62,7 @@
 			dependencies: ["0003CE0F6AE91DC0"]
 			id: "36952285DC2B5452"
 			rewards: [{ id: "5C3D60933BD8C10C", type: "xp", xp: 15 }, { id: "324C3E145C0C7EE9", item: { count: 4, id: "minecraft:leather" }, type: "item" }]
+			min_width: 220
 			tasks: [{ id: "5862A3E7AB633C7E", item: { count: 1, id: "sophisticatedbackpacks:backpack" }, type: "item" }]
 			x: 4d
 			y: 3.0d

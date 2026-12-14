@@ -1,0 +1,177 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cozinha_e_fazenda_3_vinho_sushi_e_pesca"
+	group: "2A64FDD2182C23F1"
+	icon: { id: "vinery:red_grape_seeds" }
+	id: "2042597CC1A96E42"
+	order_index: 16
+	quest_links: [ ]
+	quests: [
+		{
+			id: "576080C5CFED18AC"
+			rewards: [{ id: "7D4049E4E5D53C0D", type: "xp", xp: 75 }, { id: "5350EBB5491BC3FF", table_id: 5197494948713895702L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "4CD137825E4D18FE", item: { count: 1, id: "vinery:red_grape_seeds" }, type: "item" }]
+			x: 0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["576080C5CFED18AC"]
+			id: "6181584EFE210C06"
+			rewards: [{ id: "151915F03C79C21B", type: "xp", xp: 15 }]
+			tasks: [{ id: "54C9DE431E846DA8", item: { count: 8, id: "vinery:red_grape" }, type: "item" }]
+			x: 2d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6181584EFE210C06"]
+			id: "275B19F6949F9E6B"
+			rewards: [{ id: "69C28009399974F5", type: "xp", xp: 15 }]
+			tasks: [{ id: "5D03F273FBC35AAB", item: { count: 1, id: "vinery:grapevine_stem" }, type: "item" }]
+			x: 4d
+			y: 0d
+		}
+		{
+			dependencies: ["6181584EFE210C06"]
+			id: "0BE2DBAF3DCCC9C2"
+			rewards: [{ id: "22B429C6B0F5C40E", type: "xp", xp: 15 }]
+			tasks: [{ id: "5951B06A5CD5E642", item: { count: 1, id: "vinery:apple_press" }, type: "item" }]
+			x: 4d
+			y: 2.25d
+		}
+		{
+			dependencies: ["0BE2DBAF3DCCC9C2"]
+			id: "58EB885CF6A9E178"
+			rewards: [{ id: "5EBF794BEC315353", type: "xp", xp: 15 }]
+			tasks: [{ id: "6A523F2019BCEBF4", item: { count: 1, id: "vinery:apple_juice" }, type: "item" }]
+			x: 6d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0BE2DBAF3DCCC9C2"]
+			id: "005D30705E3EB7FC"
+			rewards: [{ id: "7175B462CD246FC9", type: "xp", xp: 15 }]
+			tasks: [{ id: "69378F9F0ADCD6A3", item: { count: 1, id: "vinery:fermentation_barrel" }, type: "item" }]
+			x: 6d
+			y: 3d
+		}
+		{
+			dependencies: ["005D30705E3EB7FC"]
+			id: "1BE2BF5FDF26A658"
+			rewards: [{ id: "1EB731F2AA7C3297", type: "xp", xp: 75 }, { id: "1F9B334F618F9239", table_id: 5197494948713895702L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "585F4495A5154E55", item: { count: 1, id: "vinery:red_wine" }, type: "item" }]
+			x: 8d
+			y: 3d
+		}
+		{
+			dependencies: ["1BE2BF5FDF26A658"]
+			id: "000E28874054A1BF"
+			rewards: [{ id: "5889758B98712D30", type: "xp", xp: 15 }]
+			optional: true
+			tasks: [{ id: "77073CB187BE4BC0", item: { count: 1, id: "vinery:wine_box" }, type: "item" }]
+			x: 10d
+			y: 3d
+		}
+		{
+			dependencies: ["576080C5CFED18AC"]
+			id: "685B706000504761"
+			rewards: [{ id: "0A4FEB236CED0447", type: "xp", xp: 15 }]
+			optional: true
+			tasks: [{ id: "151E32999B6903D7", item: { count: 1, id: "vinery:straw_hat" }, type: "item" }]
+			x: 2d
+			y: 4.5d
+		}
+		{
+			dependencies: ["685B706000504761"]
+			id: "614B28BF33BE4D58"
+			rewards: [{ id: "77D342047A70BD01", type: "xp", xp: 15 }]
+			optional: true
+			tasks: [{ id: "4C381C2A91B4841E", item: { count: 1, id: "vinery:winemaker_apron" }, type: "item" }]
+			x: 4d
+			y: 4.5d
+		}
+		{
+			id: "3013EA0B5B5E5542"
+			rewards: [{ id: "6A9274FF1B1AC5EE", type: "xp", xp: 15 }]
+			tasks: [{ id: "05980034C6DB6F73", item: { count: 1, id: "sushigocrafting:rice" }, type: "item" }]
+			x: 0d
+			y: 7.25d
+		}
+		{
+			dependencies: ["3013EA0B5B5E5542"]
+			id: "43D14AC85B16FBA8"
+			rewards: [{ id: "3D76D6548ACB1F87", type: "xp", xp: 15 }]
+			tasks: [{ id: "460BB9CAB2B99775", item: { count: 1, id: "sushigocrafting:cutting_board" }, type: "item" }]
+			x: 2d
+			y: 8d
+		}
+		{
+			dependencies: ["43D14AC85B16FBA8"]
+			id: "4319AC2E22640CD6"
+			rewards: [{ id: "262D5F57B05EAE3F", type: "xp", xp: 15 }]
+			tasks: [{ id: "5BFBB5FD7F273FA0", item: { count: 1, id: "sushigocrafting:roller" }, type: "item" }]
+			x: 4d
+			y: 8d
+		}
+		{
+			dependencies: ["3013EA0B5B5E5542"]
+			id: "1E5FCEF013696B5D"
+			rewards: [{ id: "12DBFD8B82DA9931", type: "xp", xp: 15 }]
+			tasks: [{ id: "2B8E90580178497F", item: { count: 1, id: "sushigocrafting:onigiri" }, type: "item" }]
+			x: 2d
+			y: 6.5d
+		}
+		{
+			dependencies: ["4319AC2E22640CD6"]
+			id: "0511704D3714FF4C"
+			rewards: [{ id: "33AB4D5AE173F6AC", type: "xp", xp: 15 }]
+			tasks: [{ id: "07E6E8F75CB18331", item: { count: 1, id: "sushigocrafting:salmon_nigiri" }, type: "item" }]
+			x: 6d
+			y: 8d
+		}
+		{
+			id: "3B339BEABDA23130"
+			rewards: [{ id: "1FEC85C0234B5FEB", type: "xp", xp: 15 }]
+			tasks: [{ id: "602A97813727F1A2", item: { count: 1, id: "aquaculture:iron_fishing_rod" }, type: "item" }]
+			x: 0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["3B339BEABDA23130"]
+			id: "375AB97CFB178580"
+			rewards: [{ id: "6FE437A808BA76C9", type: "xp", xp: 15 }]
+			tasks: [{ id: "3B758B600EE76F47", item: { count: 1, id: "aquaculture:worm_farm" }, type: "item" }]
+			x: 2d
+			y: 10d
+		}
+		{
+			dependencies: ["3B339BEABDA23130"]
+			id: "4F4C0558A7658C4F"
+			rewards: [{ id: "3EED0E19245A9A66", type: "xp", xp: 15 }]
+			tasks: [{ id: "1326C1D01FD86114", item: { count: 1, id: "aquaculture:tackle_box" }, type: "item" }]
+			x: 2d
+			y: 13d
+		}
+		{
+			dependencies: ["3B339BEABDA23130"]
+			id: "0BC54B4648036CF1"
+			rewards: [{ id: "7F99C8FC45607549", type: "xp", xp: 15 }]
+			tasks: [{ id: "2F175AE7871C94CC", item: { count: 4, id: "aquaculture:fish_fillet_raw" }, type: "item" }]
+			x: 2d
+			y: 11.5d
+		}
+		{
+			dependencies: ["4F4C0558A7658C4F"]
+			id: "40BBE54EED5A5184"
+			rewards: [{ id: "0A7D23D86D6FF7F3", type: "xp", xp: 15 }]
+			optional: true
+			tasks: [{ id: "0836949F70E2D364", item: { count: 1, id: "aquaculture:neptunium_ingot" }, type: "item" }]
+			x: 4d
+			y: 13d
+		}
+	]
+}

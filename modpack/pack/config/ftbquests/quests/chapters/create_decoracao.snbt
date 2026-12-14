@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "copycats:copycat_slope" }
 	id: "348BEEB13874443D"
-	order_index: 39
+	order_index: 49
 	quest_links: [ ]
 	quests: [
 		{

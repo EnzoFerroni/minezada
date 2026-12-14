@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "createrailwaysnavigator:navigator" }
 	id: "5B0C4AE660B9CDA6"
-	order_index: 40
+	order_index: 50
 	quest_links: [
 		{ id: "44317D696FA2A76D", linked_quest: "1105C4A2A5247B4C", x: 2d, y: 0d }
 	]

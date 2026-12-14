@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "create_enchantment_industry:blaze_enchanter" }
 	id: "4B85C53618C28471"
-	order_index: 35
+	order_index: 45
 	quest_links: [
 		{ id: "1D70507828B258D8", linked_quest: "29A5D1D83610A227", x: 2d, y: 0.0d }
 	]
