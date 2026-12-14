@@ -53,6 +53,19 @@ if (Test-Path $lista) {
     if (Test-Path (Join-Path $sync 'mundo')) { Move-Item (Join-Path $sync 'mundo') $esp }
     Write-Host "Guardado: arquivo\espelho-antes-do-reset-$data"; $guardou = $true
 }
+# Espelho do rclone (pasta minezada-mundo): move no proprio Drive para minezada-arquivo, sem subir nada.
+$conf = Join-Path $sync 'segredos\rclone.conf'
+if (Test-Path $conf) {
+    $rc = Join-Path $root 'tools\rclone\rclone.exe'
+    if (-not (Test-Path $rc)) { Morrer 'Falta o rclone desta maquina: rode o iniciar uma vez antes. Nada foi apagado.' }
+    $rconf = Join-Path $root 'tools\rclone\rclone.conf'
+    Copy-Item -Force $conf $rconf
+    if (& $rc --config $rconf lsf minezada: --dirs-only --include /minezada-mundo/) {
+        & $rc --config $rconf moveto minezada:minezada-mundo "minezada:minezada-arquivo/espelho-antes-do-reset-$data"
+        if ($LASTEXITCODE) { Morrer 'Nao consegui guardar o espelho do rclone. Nada mais foi apagado.' }
+        Write-Host "Guardado: minezada-arquivo/espelho-antes-do-reset-$data (rclone)"; $guardou = $true
+    }
+}
 # Sem mundo no Drive (host sem Drive ate agora): guarda o mundo local.
 if (-not $guardou -and (Test-Path (Join-Path $server 'world'))) {
     & tar -czf (Join-Path $arquivo "mundo-antes-do-reset-$data.tar.gz") --exclude session.lock -C $server world
@@ -63,6 +76,7 @@ if (-not $guardou -and (Test-Path (Join-Path $server 'world'))) {
 Remove-Item $mundo, (Join-Path $sync 'mundo.sha256') -Force -ErrorAction SilentlyContinue
 Remove-Item (Join-Path $sync 'backups') -Recurse -Force -ErrorAction SilentlyContinue
 Remove-Item (Join-Path $server 'world') -Recurse -Force -ErrorAction SilentlyContinue
+Remove-Item (Join-Path $server '.espelho') -Recurse -Force -ErrorAction SilentlyContinue
 Write-Host 'Apagados: mundo.tar.gz e backups\ do Drive, server\world desta maquina.'
 
 [IO.File]::WriteAllText((Join-Path $root 'modpack\arquivos\mundo-id.txt'), "mundo-$data`n")

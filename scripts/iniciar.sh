@@ -121,7 +121,11 @@ main() {
     [ $forcar -eq 1 ] || conferir_espaco "$server" "$SYNC_DIR"
     # Trava ja era desta maquina = ultima sessao caiu sem enviar; o mundo local e o mais novo.
     origem=""
+    preparar_rclone || true
     if [ "$dono" != "$eu" ]; then
+      if [ ${#rc[@]} -gt 0 ] && ! baixar_rclone; then
+        echo "AVISO: o rclone nao baixou o mundo; uso a pasta do app do Drive." >&2; rc=()
+      fi
       escolher_mundo
       [ -n "$origem" ] || [ ! -d "$server/world" ] || [ $forcar -eq 1 ] \
         || die "Nenhum mundo na pasta do Drive, e o desta maquina pode ser antigo. Espere o Drive sincronizar. Para usar o daqui mesmo assim: --forcar."
@@ -135,7 +139,7 @@ main() {
         # Espelho: copia daqui o que ja esta igual e baixa do Drive so o que mudou. 3 = o Drive ainda esta
         # sincronizando: tenta de novo por ate 20 minutos.
         rm -rf "$novo"; fim=$(($(date +%s) + ${limite_entrega:-1200}))
-        until "${JAVA:-java}" "$(dirname "${BASH_SOURCE[0]}")/MundoDrive.java" baixar "$SYNC_DIR" "$novo" "$server"; do
+        until "${JAVA:-java}" "$(dirname "${BASH_SOURCE[0]}")/MundoDrive.java" baixar "$(dirname "$origem")" "$novo" "$server"; do
           [ $? -eq 3 ] && [ "$(date +%s)" -lt "$fim" ] || die "Nao deu para baixar o mundo do Drive. Espere o icone parar de sincronizar e rode de novo."
           sleep "${passo_entrega:-10}"
         done
@@ -394,8 +398,11 @@ escolher_mundo() {
   local estado="$SYNC_DIR/mundo.tar.gz" sessao="$SYNC_DIR/backups/sessao-atual.tar.gz" gh="$server/.mundo-github.tar.gz"
   local depois=0 id reset f
   origem=""
+  # Espelho do rclone (ja baixado para server/.espelho) ganha de tudo que esta na pasta do app.
+  if [ ${#rc[@]} -gt 0 ] && [ -f "$server/.espelho/mundo.lista" ]; then
+    origem="$server/.espelho/mundo.lista"
   # Espelho (mundo.lista) ganha do mundo.tar.gz de antes dele, se for mais novo.
-  if [ -f "$SYNC_DIR/mundo.lista" ] && { [ ! -f "$estado" ] || [ "$SYNC_DIR/mundo.lista" -nt "$estado" ]; }; then
+  elif [ -f "$SYNC_DIR/mundo.lista" ] && { [ ! -f "$estado" ] || [ "$SYNC_DIR/mundo.lista" -nt "$estado" ]; }; then
     origem="$SYNC_DIR/mundo.lista"
   elif [ -f "$estado" ]; then
     origem="$estado"
@@ -420,14 +427,75 @@ escolher_mundo() {
   [ ! -f "$gh" ] || origem="$gh"
 }
 
-# Envia o mundo para o espelho da pasta sincronizada (so o que mudou; MundoDrive.java) e libera a trava.
+# rclone: fala direto com a API do Drive (sem esperar o app sincronizar). Login em segredos/rclone.conf (escopo
+# drive.file: so ve a pasta minezada-mundo, que ele mesmo criou). Sem o login, o mundo segue pelo app do Drive.
+# Preenche rc (comando com a config local); falha (1) sem o login ou sem o binario.
+preparar_rclone() {
+  local dir="$tools/rclone" arq sha conf="$SYNC_DIR/segredos/rclone.conf"
+  rc=()
+  [ -n "$SYNC_DIR" ] && [ -f "$conf" ] && [ "${SEM_RCLONE:-}" != 1 ] || return 1
+  # Versao fixa com o SHA-256 do SHA256SUMS oficial. Atualizar: trocar a versao e os hashes.
+  case "$(uname -s)-$(uname -m)" in
+    Darwin-arm64) arq=osx-arm64; sha=f8a11796fca19cf93e8f2ea9975c63ce976b48975af3f3ccf734441479eac292 ;;
+    Darwin-*) arq=osx-amd64; sha=e87e6578a46f1f4fc6c47f06cc998b738c6ef4499ead8409f1a85fef63386213 ;;
+    *-aarch64|*-arm64) arq=linux-arm64; sha=3eef4b7ed3f71f9d8c37ab63939caafb35f61441819bb91c53b4ce5c1181c698 ;;
+    *) arq=linux-amd64; sha=76e009a1d5d9325eeec3f9e0f6140c48f7b06a8cc66cec4d8ce8f1024ffa6c31 ;;
+  esac
+  if [ ! -x "$dir/rclone" ] || [ "$(cat "$dir/versao" 2>/dev/null)" != "1.76.1-$arq" ]; then
+    echo "Baixando o rclone..."
+    mkdir -p "$dir"
+    curl -fsSL "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-$arq.zip" -o "$dir/rc.zip" || return 1
+    if [ "$(sha256 "$dir/rc.zip")" != "$sha" ]; then
+      rm -f "$dir/rc.zip"; echo "AVISO: checksum do rclone nao confere; mundo segue pelo app do Drive." >&2; return 1
+    fi
+    unzip -o -q -j "$dir/rc.zip" "*/rclone" -d "$dir" && chmod +x "$dir/rclone" && rm -f "$dir/rc.zip" \
+      && echo "1.76.1-$arq" > "$dir/versao" || return 1
+  fi
+  # Copia local: o rclone regrava o token ao renovar, e dois hosts nao devem escrever no mesmo arquivo do Drive.
+  cat "$conf" > "$dir/rclone.conf" || return 1
+  rc=("$dir/rclone" --config "$dir/rclone.conf" --drive-use-trash=false)
+}
+
+# Baixa minezada-mundo (rclone) para o espelho local server/.espelho: so os obj/ que faltam, a lista por ultimo.
+baixar_rclone() {
+  local esp="$server/.espelho" remoto="${MUNDO_REMOTO:-minezada:minezada-mundo}"
+  local tem
+  mkdir -p "$esp/mundo"; rm -f "$esp/mundo.lista"
+  # Pasta ainda vazia (primeiro envio nao aconteceu): nada a baixar, o mundo vem da pasta do app.
+  tem="$("${rc[@]}" lsf "${remoto%%:*}:" --dirs-only --include "/${remoto#*:}/" 2>/dev/null)" || return 1
+  [ -n "$tem" ] || return 0
+  "${rc[@]}" sync "$remoto" "$esp/mundo" --exclude /mundo.lista || return 1
+  if [ -n "$("${rc[@]}" lsf "$remoto" --files-only --include /mundo.lista)" ]; then
+    "${rc[@]}" copyto "$remoto/mundo.lista" "$esp/mundo.lista"
+  fi
+}
+
+# Sobe o espelho local para minezada-mundo: obj/ novos (e apaga os velhos, sem lixeira), a lista por ultimo.
+enviar_rclone() {
+  local esp="$server/.espelho" remoto="${MUNDO_REMOTO:-minezada:minezada-mundo}"
+  "${rc[@]}" sync "$esp/mundo" "$remoto" --exclude /mundo.lista \
+    && "${rc[@]}" copyto "$esp/mundo.lista" "$remoto/mundo.lista"
+}
+
+# Envia o mundo para o espelho (so o que mudou; MundoDrive.java) e libera a trava. Com rclone, o espelho fica em
+# server/.espelho e sobe pela API; sem ele (ou se falhar), vai para a pasta do app do Drive como antes.
 enviar_mundo() {
-  local copia="$server/.mundo-envio.tar" f itens
+  local copia="$server/.mundo-envio.tar" f itens ok=0
   itens=()
   [ -z "${foto_pid:-}" ] || wait "$foto_pid" 2>/dev/null || true
-  echo "Enviando mundo para a pasta sincronizada..."
-  if "${JAVA:-java}" "$(dirname "${BASH_SOURCE[0]}")/MundoDrive.java" enviar "$server" "$SYNC_DIR"; then
-    sha256 "$SYNC_DIR/mundo.lista" > "$SYNC_DIR/mundo.sha256"
+  if [ ${#rc[@]} -gt 0 ]; then
+    echo "Enviando mundo para o Drive (rclone)..."
+    if "${JAVA:-java}" "$(dirname "${BASH_SOURCE[0]}")/MundoDrive.java" enviar "$server" "$server/.espelho" && enviar_rclone; then
+      ok=1
+      # O espelho antigo do app do Drive sai: a copia certa agora e a minezada-mundo.
+      rm -rf "$SYNC_DIR/mundo" "$SYNC_DIR/mundo.lista" "$SYNC_DIR/mundo.sha256"
+    else
+      echo "AVISO: o rclone falhou; enviando pela pasta do app do Drive." >&2
+    fi
+  fi
+  [ $ok -eq 1 ] || echo "Enviando mundo para a pasta sincronizada..."
+  if [ $ok -eq 1 ] || { "${JAVA:-java}" "$(dirname "${BASH_SOURCE[0]}")/MundoDrive.java" enviar "$server" "$SYNC_DIR" \
+      && sha256 "$SYNC_DIR/mundo.lista" > "$SYNC_DIR/mundo.sha256"; }; then
     # O mundo.tar.gz de antes do espelho vira backup (o Drive so renomeia); sessao-atual e de versoes antigas.
     mkdir -p "$SYNC_DIR/backups"
     [ ! -f "$SYNC_DIR/mundo.tar.gz" ] \
