@@ -1,0 +1,239 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "decorar_1_moveis_e_interior"
+	group: "2A64FDD2182C23F1"
+	icon: { id: "mcwfurnitures:oak_wardrobe" }
+	id: "3048495F49580FBD"
+	order_index: 19
+	quest_links: [ ]
+	quests: [
+		{
+			id: "46E70C32234E4245"
+			rewards: [{ id: "4F6CB2550C65501F", type: "xp", xp: 75 }, { id: "507D011FBF742876", table_id: 5197494948713895702L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
+			min_width: 220
+			tasks: [{ id: "1F08A266BC1460B2", type: "checkmark" }]
+			x: 0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["46E70C32234E4245"]
+			id: "240592376ED76A1E"
+			rewards: [{ id: "03C34633A31C9E19", type: "xp", xp: 75 }, { id: "151B6D73FDCBA066", table_id: 5197494948713895702L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
+			min_width: 220
+			tasks: [{ id: "248CC770F1984BEA", item: { count: 1, id: "mcwfurnitures:oak_wardrobe" }, type: "item" }]
+			x: 2d
+			y: 2.25d
+		}
+		{
+			dependencies: ["240592376ED76A1E"]
+			id: "41235532F6991E99"
+			rewards: [{ id: "452E7AA6019820E0", type: "xp", xp: 15 }]
+			min_width: 220
+			tasks: [{ id: "18EF2E636ACCDF18", item: { count: 1, id: "mcwfurnitures:oak_drawer" }, type: "item" }]
+			x: 4d
+			y: 0.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["240592376ED76A1E"]
+			id: "619C186D2CBC336A"
+			rewards: [{ id: "44348EA6D24E7F31", type: "xp", xp: 15 }]
+			min_width: 220
+			tasks: [{ id: "5321DD04458E887D", item: { count: 1, id: "mcwfurnitures:oak_table" }, type: "item" }]
+			x: 4d
+			y: 2.25d
+		}
+		{
+			dependencies: ["619C186D2CBC336A"]
+			id: "65A9C15C8141C4DB"
+			rewards: [{ id: "61496486A581CCCF", type: "xp", xp: 15 }]
+			tasks: [{ id: "37E984249E08541D", item: { count: 4, id: "mcwfurnitures:oak_chair" }, type: "item" }]
+			x: 6d
+			y: 1.5d
+		}
+		{
+			dependencies: ["240592376ED76A1E"]
+			id: "359283A088FD1046"
+			rewards: [{ id: "09B3A3B7DC9EFB13", type: "xp", xp: 15 }]
+			tasks: [{ id: "49A4CEA834775A59", item: { count: 1, id: "mcwfurnitures:oak_bookshelf" }, type: "item" }]
+			x: 5.5d
+			y: 0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["240592376ED76A1E"]
+			id: "67ECA8429DB884DB"
+			rewards: [{ id: "7F4792B455C92D1B", type: "xp", xp: 15 }]
+			optional: true
+			tasks: [{ id: "441FA5553935EE64", item: { count: 1, id: "mcwfurnitures:oak_desk" }, type: "item" }]
+			x: 7d
+			y: 0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["240592376ED76A1E"]
+			id: "1740D76C9DC5F2A9"
+			rewards: [{ id: "6EF1D6BCF806666E", type: "xp", xp: 15 }]
+			tasks: [{ id: "40A4F60E5F69AC2B", item: { count: 4, id: "mcwfurnitures:oak_counter" }, type: "item" }]
+			x: 4d
+			y: 4.5d
+		}
+		{
+			dependencies: ["1740D76C9DC5F2A9"]
+			id: "573B70BB723A6205"
+			rewards: [{ id: "6899B15629F3483E", type: "xp", xp: 15 }]
+			optional: true
+			tasks: [{ id: "20CFF266474B5F83", item: { count: 1, id: "mcwfurnitures:oak_drawer_counter" }, type: "item" }]
+			x: 6d
+			y: 4.5d
+		}
+		{
+			dependencies: ["619C186D2CBC336A"]
+			id: "73770B863564762A"
+			rewards: [{ id: "60852CAD004460D9", type: "xp", xp: 15 }]
+			optional: true
+			tasks: [{ id: "2FA8C742C2D5DB86", item: { count: 1, id: "mcwfurnitures:oak_coffee_table" }, type: "item" }]
+			x: 6d
+			y: 3d
+		}
+		{
+			dependencies: ["46E70C32234E4245"]
+			id: "17F5EB0F8B13EBC5"
+			rewards: [{ id: "47E635B7FAA21221", type: "xp", xp: 75 }, { id: "7CBCE84AC228BCC2", table_id: 5197494948713895702L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
+			min_width: 220
+			tasks: [{ id: "591456DAEB44A23C", item: { count: 1, id: "handcrafted:oak_couch" }, type: "item" }]
+			x: 2d
+			y: 6.75d
+		}
+		{
+			dependencies: ["17F5EB0F8B13EBC5"]
+			id: "392D6EB286D5B1F2"
+			rewards: [{ id: "26AF66320510B61C", type: "xp", xp: 15 }]
+			tasks: [{ id: "385486D702DA95D0", item: { count: 1, id: "handcrafted:oak_fancy_bed" }, type: "item" }]
+			x: 4d
+			y: 6.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["17F5EB0F8B13EBC5"]
+			id: "4BD1416B17ADFF44"
+			rewards: [{ id: "550979C6E12AA3D5", type: "xp", xp: 15 }]
+			tasks: [{ id: "7D7B2D3AF67FD51B", item: { count: 1, id: "handcrafted:oak_nightstand" }, type: "item" }]
+			x: 5.5d
+			y: 6d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["17F5EB0F8B13EBC5"]
+			id: "4D3E812E048C80B9"
+			rewards: [{ id: "25CFADF9EB45EB2F", type: "xp", xp: 15 }]
+			tasks: [{ id: "3042C39CCB3CE902", item: { count: 1, id: "handcrafted:oak_dining_bench" }, type: "item" }]
+			x: 7d
+			y: 6d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["17F5EB0F8B13EBC5"]
+			id: "20227248151DD44A"
+			rewards: [{ id: "6C57725A13626476", type: "xp", xp: 15 }]
+			tasks: [{ id: "5DC368B0519341B6", item: { count: 1, id: "handcrafted:oak_shelf" }, type: "item" }]
+			x: 8.5d
+			y: 6d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["17F5EB0F8B13EBC5"]
+			id: "7459064FCE35FEAD"
+			rewards: [{ id: "1288249CB73D5A75", type: "xp", xp: 15 }]
+			min_width: 220
+			tasks: [{ id: "197F69A8B722E61F", item: { count: 1, id: "handcrafted:kitchen_hood" }, type: "item" }]
+			x: 4d
+			y: 7.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["17F5EB0F8B13EBC5"]
+			id: "5B39406FF7D76C75"
+			rewards: [{ id: "72C14302DA6B4592", type: "xp", xp: 15 }]
+			optional: true
+			tasks: [{ id: "54A8B5A083328594", item: { count: 1, id: "handcrafted:oak_pillar_trim" }, type: "item" }]
+			x: 5.5d
+			y: 7.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["17F5EB0F8B13EBC5"]
+			id: "57399C20A7835749"
+			rewards: [{ id: "227D40A27D79C9CB", type: "xp", xp: 15 }]
+			min_width: 220
+			optional: true
+			tasks: [{ id: "263FC0D57D4EF952", item: { count: 1, id: "handcrafted:golden_wide_pot" }, type: "item" }]
+			x: 7d
+			y: 7.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["17F5EB0F8B13EBC5"]
+			id: "704DBAD6EC0CF89B"
+			rewards: [{ id: "6F0C198B77904B0D", type: "xp", xp: 15 }]
+			optional: true
+			tasks: [{ id: "5CC2A17B788123A1", item: { count: 1, id: "handcrafted:fox_trophy" }, type: "item" }]
+			x: 8.5d
+			y: 7.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["46E70C32234E4245"]
+			id: "4B12C600D51320C5"
+			rewards: [{ id: "2B1E9D835909CAB5", type: "xp", xp: 15 }]
+			tasks: [{ id: "7FF95BAC5D9E1C2C", item: { count: 1, id: "beautify:lamp_jar" }, type: "item" }]
+			x: 2d
+			y: 9.0d
+		}
+		{
+			dependencies: ["4B12C600D51320C5"]
+			id: "51943E1C521F2483"
+			rewards: [{ id: "38DE25CBAE4D417E", type: "xp", xp: 15 }]
+			tasks: [{ id: "6FE2D813B8FFAFA6", item: { count: 1, id: "beautify:hanging_pot" }, type: "item" }]
+			x: 4d
+			y: 9.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["4B12C600D51320C5"]
+			id: "64F06221CA0E995E"
+			rewards: [{ id: "5A1585F18372C8AA", type: "xp", xp: 15 }]
+			tasks: [{ id: "345DA2C562AF4BDD", item: { count: 1, id: "beautify:oak_picture_frame" }, type: "item" }]
+			x: 5.5d
+			y: 9.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["4B12C600D51320C5"]
+			id: "22A394E271A9FD1B"
+			rewards: [{ id: "05A5361DB007570B", type: "xp", xp: 15 }]
+			optional: true
+			tasks: [{ id: "050C2A01A8E46121", item: { count: 1, id: "beautify:bookstack" }, type: "item" }]
+			x: 7d
+			y: 9.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["4B12C600D51320C5"]
+			id: "088BE1C3A9D7ED83"
+			rewards: [{ id: "09B48DE2A98DA577", type: "xp", xp: 15 }]
+			optional: true
+			tasks: [{ id: "23750449FE23C40F", item: { count: 1, id: "beautify:oak_trellis" }, type: "item" }]
+			x: 8.5d
+			y: 9.0d
+			hide_dependency_lines: true
+		}
+	]
+}

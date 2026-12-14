@@ -5,18 +5,18 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "minecraft:filled_map" }
 	id: "5653E9459E205A64"
-	order_index: 1
+	order_index: 2
 	quest_links: [
 		{ id: "7DE8EDD5D339B91E", linked_quest: "31630AB2FE4C2B11", x: 4d, y: 0.0d }
 		{ id: "5E6DCCE43B9519D7", linked_quest: "24EE59817D3CC496", x: 5.5d, y: 0d }
-		{ id: "187BAA82C85E399B", linked_quest: "1A06C261319C8017", x: 7d, y: 0d }
+		{ id: "187BAA82C85E399B", linked_quest: "0A565C2269B9F7C8", x: 7d, y: 0d }
 		{ id: "2E6BF6BE6A5959E2", linked_quest: "709A1A630889A48A", x: 8.5d, y: 0d }
-		{ id: "30D76CFBC41D3A94", linked_quest: "493065C7669E9089", x: 6d, y: 1.5d }
+		{ id: "30D76CFBC41D3A94", linked_quest: "722272C94722AFAA", x: 6d, y: 1.5d }
 		{ id: "2F63DB569C764434", linked_quest: "21C5B7064481CEC8", x: 7.5d, y: 1.5d }
-		{ id: "4983B99A83279BA6", linked_quest: "3A96F0EDB3B0AC47", x: 9d, y: 1.5d }
+		{ id: "4983B99A83279BA6", linked_quest: "46E70C32234E4245", x: 9d, y: 1.5d }
 		{ id: "3158C26D5907A4CF", linked_quest: "743F2D5CC50C160E", x: 8d, y: 3.0d }
 		{ id: "7A575BD7A61BF619", linked_quest: "7A313F079B7BFBE4", x: 9.5d, y: 3.0d }
-		{ id: "070644C590A0901B", linked_quest: "52B47CC5963D1FCD", x: 11d, y: 3.0d }
+		{ id: "070644C590A0901B", linked_quest: "11717F7E6DBA17ED", x: 11d, y: 3.0d }
 		{ id: "244C082FDE15E86B", linked_quest: "32D94C7A6E9E47F3", x: 12.5d, y: 3.0d }
 		{ id: "106B741F4B29CF99", linked_quest: "0600E8BC2C175FA0", x: 10d, y: 4.5d }
 		{ id: "5DA04C7CFC63A407", linked_quest: "047025B1EE2634F3", x: 11.5d, y: 4.5d }
@@ -43,9 +43,10 @@
 	quests: [
 		{
 			id: "6063A19F9B00AC8A"
-			rewards: [{ id: "79901F58BC139F0B", type: "xp", xp: 100 }]
+			rewards: [{ id: "79901F58BC139F0B", type: "xp", xp: 75 }, { id: "42B49621CE1F2744", table_id: 5197494948713895702L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "5F2D24E0E500FB97", type: "checkmark" }]
 			x: 0d
 			y: 6.75d
@@ -53,7 +54,9 @@
 		{
 			dependencies: ["6063A19F9B00AC8A"]
 			id: "5CB511B856F31CDE"
-			rewards: [{ id: "5C9A4EF3C1EE5F41", type: "xp", xp: 20 }]
+			rewards: [{ id: "5C9A4EF3C1EE5F41", type: "xp", xp: 75 }, { id: "59B61055DB5456A0", table_id: 5197494948713895702L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
 			tasks: [{ id: "29981C35754AF0B9", item: { count: 1, id: "minecraft:wooden_pickaxe" }, type: "item" }]
 			x: 2d
 			y: 6.75d
@@ -61,7 +64,7 @@
 		{
 			dependencies: ["5CB511B856F31CDE"]
 			id: "26841F09E16D314E"
-			rewards: [{ id: "286F6E2DF9F22FCA", type: "xp", xp: 20 }]
+			rewards: [{ id: "286F6E2DF9F22FCA", type: "xp", xp: 15 }]
 			tasks: [{ id: "4D81AF325EBFB2DF", item: { count: 1, id: "minecraft:stone_pickaxe" }, type: "item" }]
 			x: 4d
 			y: 7.5d
@@ -69,7 +72,9 @@
 		{
 			dependencies: ["26841F09E16D314E"]
 			id: "7E40AE3AF9C30450"
-			rewards: [{ id: "3575BBD8D383CDCF", type: "xp", xp: 20 }, { id: "6B2F02FABC4A137E", item: { count: 4, id: "minecraft:iron_ingot" }, type: "item" }]
+			rewards: [{ id: "3575BBD8D383CDCF", type: "xp", xp: 75 }, { id: "6B2F02FABC4A137E", item: { count: 4, id: "minecraft:iron_ingot" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
 			tasks: [{ id: "741A5BF66CAFF223", item: { count: 1, id: "minecraft:iron_pickaxe" }, type: "item" }]
 			x: 6d
 			y: 8.25d
@@ -77,7 +82,7 @@
 		{
 			dependencies: ["7E40AE3AF9C30450"]
 			id: "30AE63A83C0A6D50"
-			rewards: [{ id: "3A7DE3179C44CD98", type: "xp", xp: 20 }]
+			rewards: [{ id: "3A7DE3179C44CD98", type: "xp", xp: 15 }]
 			tasks: [{ id: "717EBFEA9C7F42AD", item: { count: 8, id: "create:brass_ingot" }, type: "item" }]
 			x: 8d
 			y: 9.0d
@@ -85,7 +90,9 @@
 		{
 			dependencies: ["30AE63A83C0A6D50"]
 			id: "7761F7F6DBFD68FE"
-			rewards: [{ id: "19173FE7B8991EB8", type: "xp", xp: 20 }, { id: "733F59242322FFFD", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "19173FE7B8991EB8", type: "xp", xp: 75 }, { id: "733F59242322FFFD", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
 			tasks: [{ id: "778BE7D9AE74B2C5", item: { count: 1, id: "minecraft:diamond_pickaxe" }, type: "item" }]
 			x: 10d
 			y: 9.75d
@@ -93,7 +100,7 @@
 		{
 			dependencies: ["7761F7F6DBFD68FE"]
 			id: "43EB1AC2B3B7E7E2"
-			rewards: [{ id: "017F0F065057AF73", type: "xp", xp: 20 }]
+			rewards: [{ id: "017F0F065057AF73", type: "xp", xp: 15 }]
 			tasks: [{ dimension: "minecraft:the_nether", id: "0CECBB960F3F3409", type: "dimension" }]
 			x: 12d
 			y: 10.5d
@@ -101,7 +108,7 @@
 		{
 			dependencies: ["43EB1AC2B3B7E7E2"]
 			id: "532B2332257700D0"
-			rewards: [{ id: "7D9B4CA86BF6F9EB", type: "xp", xp: 20 }]
+			rewards: [{ id: "7D9B4CA86BF6F9EB", type: "xp", xp: 15 }]
 			tasks: [{ dimension: "aether:the_aether", id: "4A779FBC7B144847", type: "dimension" }]
 			x: 14d
 			y: 10.5d
@@ -109,7 +116,7 @@
 		{
 			dependencies: ["43EB1AC2B3B7E7E2"]
 			id: "6649D3E630FC9965"
-			rewards: [{ id: "5F1883692BFF146C", type: "xp", xp: 20 }]
+			rewards: [{ id: "5F1883692BFF146C", type: "xp", xp: 15 }]
 			tasks: [{ id: "3DC8B76E300CCE3B", item: { count: 4, id: "create:precision_mechanism" }, type: "item" }]
 			x: 14d
 			y: 13.5d
@@ -117,7 +124,9 @@
 		{
 			dependencies: ["532B2332257700D0", "6649D3E630FC9965"]
 			id: "66443FE94D0E83FF"
-			rewards: [{ id: "26E39C91478496CB", type: "xp", xp: 20 }]
+			rewards: [{ id: "26E39C91478496CB", type: "xp", xp: 75 }, { id: "4E352CF3CD071492", table_id: 5197494948713895702L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
 			tasks: [{ dimension: "minecraft:the_end", id: "15B62D0FCE97EE2A", type: "dimension" }]
 			x: 16d
 			y: 11.25d

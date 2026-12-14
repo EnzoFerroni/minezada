@@ -1,0 +1,62 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create_encantamento"
+	group: "75C4FBF5BDDE1148"
+	icon: { id: "create_enchantment_industry:blaze_enchanter" }
+	id: "4B85C53618C28471"
+	order_index: 45
+	quest_links: [
+		{ id: "1D70507828B258D8", linked_quest: "29A5D1D83610A227", x: 2d, y: 0.0d }
+	]
+	quests: [
+		{
+			id: "4580884D2DDA4206"
+			rewards: [{ id: "79251C7FE0BE4CA0", type: "xp", xp: 300 }, { id: "216AEB92448DE53A", table_id: 3468338482626281376L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "33EC648FF6A10E5F", item: { count: 1, id: "create_enchantment_industry:blaze_enchanter" }, type: "item" }]
+			x: 0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["4580884D2DDA4206"]
+			id: "546FCB3759D59308"
+			rewards: [{ id: "2CF8461ACD13E778", type: "xp", xp: 60 }]
+			tasks: [{ id: "2ADF912EC8517252", item: { count: 1, id: "create_enchantment_industry:mechanical_grindstone" }, type: "item" }]
+			x: 3.5d
+			y: 0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["4580884D2DDA4206"]
+			id: "6B458A724FAA83E6"
+			rewards: [{ id: "06AEDA799F0FF4C5", type: "xp", xp: 60 }]
+			optional: true
+			tasks: [{ id: "078168851F57E418", item: { count: 1, id: "create_enchantment_industry:blaze_forger" }, type: "item" }]
+			x: 5d
+			y: 0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["4580884D2DDA4206"]
+			id: "4FDEF835250CDDCE"
+			rewards: [{ id: "3201E315B21D4BAB", type: "xp", xp: 60 }]
+			optional: true
+			tasks: [{ id: "5FE7FB3D516DE929", item: { count: 1, id: "create_enchantment_industry:printer" }, type: "item" }]
+			x: 6.5d
+			y: 0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["4580884D2DDA4206"]
+			id: "3BE5B9EDA6ABB1E4"
+			rewards: [{ id: "283A69E4752FAB8C", type: "xp", xp: 60 }]
+			optional: true
+			tasks: [{ id: "66A78F9FC0AE09E3", item: { count: 1, id: "create_enchantment_industry:experience_lantern" }, type: "item" }]
+			x: 2d
+			y: 1.5d
+			hide_dependency_lines: true
+		}
+	]
+}
