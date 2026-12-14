@@ -4356,13 +4356,6 @@ $capitulos = @(
             ''
             'Objetivo: fazer uma peça de equipamento de viajante.'
         ); conquista = 'twilightforest:craft_travellers_gear' }
-        @{ t = 'Mesa de desmontar'; depois = 'Minoshroom'; opcional = $true; d = @(
-            'A &eBancada de Desfabricação&r (Uncrafting Table) desfaz itens e devolve os materiais. Ela também recria, repara e passa encantamento entre peças.'
-            ''
-            'Para fazer, você precisa de um &eFoco do Mapa de Labirinto&r, que o Minogumelo às vezes solta.'
-            ''
-            'Objetivo: fazer a Bancada de Desfabricação.'
-        ); item = 'twilightforest:uncrafting_table' }
         @{ t = 'Corvo'; depois = 'Entrar no crepúsculo'; d = @(
             'O &eCorvo&r é um pássaro da floresta. Ele solta &epenas de corvo&r, usadas no mapa mágico.'
             ''
@@ -4443,6 +4436,13 @@ $capitulos = @(
             ''
             'Objetivo: derrotar o Minogumelo.'
         ); mata = 'twilightforest:minoshroom' }
+        @{ t = 'Mesa de desmontar'; depois = 'Minoshroom'; opcional = $true; d = @(
+            'A &eBancada de Desfabricação&r (Uncrafting Table) desfaz itens e devolve os materiais. Ela também recria, repara e passa encantamento entre peças.'
+            ''
+            'Para fazer, você precisa de um &eFoco do Mapa de Labirinto&r, que o Minogumelo às vezes solta.'
+            ''
+            'Objetivo: fazer a Bancada de Desfabricação.'
+        ); item = 'twilightforest:uncrafting_table' }
         @{ t = 'Estrogonofe de Meef'; depois = 'Minoshroom'; forma = 'heart'; d = @(
             'O &eEstrogonofe de Carne&r (Meef Stroganoff) é solto pelo Minogumelo.'
             ''

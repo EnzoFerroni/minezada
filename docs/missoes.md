@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-57 capitulos, 979 missoes. Mods: 178 ok, 0 abaixo da meta, 0 faltando, 111 sem necessidade de missao. Traducao: 14 mods abaixo de 100% em pt-BR.
+60 capitulos, 1049 missoes. Mods: 178 ok, 0 abaixo da meta, 0 faltando, 111 sem necessidade de missao. Traducao: 14 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -75,7 +75,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Comida e fazenda | End's Delight (`ends-delight`) | 63 | 10/5 | ok | 100% | Cozinha e fazenda 1: o básico, Primeiros passos |
 | Comida e fazenda | EpheroLib (`cf:885449`) | 0 | 0/1 | nao precisa (biblioteca) | - |  |
 | Comida e fazenda | Farmer's Delight (`farmers-delight`) | 227 | 25/10 | ok | 100% | Cozinha e fazenda 1: o básico, Create: energia, Primeiros passos, Volta ao mundo |
-| Comida e fazenda | Farming for Blockheads (`farming-for-blockheads`) | 11 | 52/3 | ok | 100% | Construir, Cozinha e fazenda 1: o básico, Cozinha e fazenda 2: receitas e armários, Dimensões, Estrela da Minezada, Primeiros passos, Twilight Forest, Volta ao mundo |
+| Comida e fazenda | Farming for Blockheads (`farming-for-blockheads`) | 11 | 71/3 | ok | 100% | Construir, Cozinha e fazenda 1: o básico, Cozinha e fazenda 2: receitas e armários, Dimensões, Estrela da Minezada, Primeiros passos, Twilight Forest, Twilight Forest 2: torres e gelo, Volta ao mundo |
 | Comida e fazenda | Mystical Agriculture (`mystical-agriculture`) | 248 | 18/10 | ok | 100% | Agricultura mística, Cozinha e fazenda 2: receitas e armários |
 | Comida e fazenda | Ocean's Delight (`oceans-delight`) | 25 | 11/3 | ok | 100% | Cozinha e fazenda 1: o básico, Cozinha e fazenda 2: receitas e armários, Primeiros passos |
 | Comida e fazenda | Smarter Farmers (farmers replant) (`smarter-farmers-farmers-replant`) | 0 | 1/1 | ok | - | Cozinha e fazenda 2: receitas e armários |
@@ -83,7 +83,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Comida e fazenda | Storage Delight (`storage-delight`) | 168 | 3/3 | ok | 100% | Cozinha e fazenda 2: receitas e armários |
 | Comida e fazenda | Sushi Go Crafting (`sushigocrafting`) | 71 | 5/5 | ok | 100% | Cozinha e fazenda 3: vinho, sushi e pesca |
 | Comida e fazenda | Tobacconist (`cf:896915`) | 281 | 7/4 | ok | 100% | Utilidades 2: trocas, vilas e música |
-| Comida e fazenda | Twilight's Flavor & Delight (`twilight-delight`) | 252 | 33/10 | ok | 100% | Cozinha e fazenda 1: o básico, Dimensões, Estrela da Minezada, Primeiros passos, Twilight Forest |
+| Comida e fazenda | Twilight's Flavor & Delight (`twilight-delight`) | 252 | 52/10 | ok | 100% | Cozinha e fazenda 1: o básico, Dimensões, Estrela da Minezada, Primeiros passos, Twilight Forest, Twilight Forest 2: torres e gelo |
 | Construção e decoração | Amendments (`amendments`) | 15 | 5/3 | ok | 100% | Construir |
 | Construção e decoração | Beautify! (`beautify`) | 53 | 7/5 | ok | 100% | Construir, Decorar 1: móveis e interior |
 | Construção e decoração | Bubblellaneous (`bubblellaneous`) | 0 | 2/1 | ok | - | Configurar o jogo, Decorar 1: móveis e interior |
@@ -122,15 +122,15 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Create: addons | Create: Enchantment Industry (`create-enchantment-industry`) | 34 | 5/5 | ok | 100% | Create: encantamento |
 | Create: addons | Create: Interiors (`interiors`) | 53 | 3/2 | ok | 100% | Construir, Create: decoração |
 | Create: addons | CreateBetterFps (`createbetterfps`) | 0 | 0/1 | nao precisa (desempenho) | - |  |
-| Dimensões | Ad Astra (`ad-astra`) | 416 | 77/10 | ok | 100% | Dimensões, Espaço, Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |
+| Dimensões | Ad Astra (`ad-astra`) | 416 | 89/10 | ok | 100% | Dimensões, Espaço, Espaço: outros planetas, Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |
 | Dimensões | Aether Villages (`aether-villages`) | 0 | 1/1 | ok | - | Aether |
-| Dimensões | Deep Aether (`deep-aether`) | 448 | 22/10 | ok | 100% | Aether, Dimensões, Estrela da Minezada, Jornada |
-| Dimensões | Deeper and Darker (`deeperdarker`) | 231 | 64/10 | ok | 100% | Animais, Bichos do mundo 1: domar e caçar, Construir, Cozinha e fazenda 1: o básico, Create: energia, Dimensões, Espaço, Estrela da Minezada, Primeiros passos |
+| Dimensões | Deep Aether (`deep-aether`) | 448 | 37/10 | ok | 100% | Aether, Deep Aether, Dimensões, Estrela da Minezada, Jornada |
+| Dimensões | Deeper and Darker (`deeperdarker`) | 231 | 76/10 | ok | 100% | Animais, Bichos do mundo 1: domar e caçar, Construir, Cozinha e fazenda 1: o básico, Create: energia, Dimensões, Espaço, Espaço: outros planetas, Estrela da Minezada, Primeiros passos |
 | Dimensões | Incendium Legacy (`incendium`) | 0 | 4/1 | ok | - | Nether e End, Volta ao mundo |
 | Dimensões | Nullscape (`nullscape`) | 0 | 1/1 | ok | - | Nether e End |
-| Dimensões | The Aether (`aether`) | 287 | 24/10 | ok | 100% | Aether, Construir, Dimensões, Estrela da Minezada, Jornada |
-| Dimensões | The Twilight Forest (`cf:227639`) | 765 | 69/10 | ok | 100% | Aether, Cozinha e fazenda 1: o básico, Create: energia, Dimensões, Estrela da Minezada, Jornada, Masmorras e tesouros, Primeiros passos, Twilight Forest |
-| Dimensões | The Undergarden (`the-undergarden`) | 350 | 18/10 | ok | 100% | Dimensões, Estrela da Minezada, Undergarden |
+| Dimensões | The Aether (`aether`) | 287 | 30/10 | ok | 100% | Aether, Construir, Dimensões, Estrela da Minezada, Jornada |
+| Dimensões | The Twilight Forest (`cf:227639`) | 765 | 94/10 | ok | 100% | Aether, Cozinha e fazenda 1: o básico, Create: energia, Dimensões, Estrela da Minezada, Jornada, Masmorras e tesouros, Primeiros passos, Twilight Forest, Twilight Forest 2: torres e gelo |
+| Dimensões | The Undergarden (`the-undergarden`) | 350 | 26/10 | ok | 100% | Dimensões, Estrela da Minezada, Undergarden |
 | Estruturas | Dungeons and Taverns (`dungeons-and-taverns`) | 26 | 6/3 | ok | 100% | Caçador de chefes, Masmorras e tesouros, Nether e End, Pelo mundo |
 | Estruturas | Explorify (`explorify`) | 0 | 2/1 | ok | - | Pelo mundo |
 | Estruturas | Formations Nether (`formations-nether`) | 0 | 1/1 | ok | - | Nether e End |

@@ -5,17 +5,26 @@
 	group: "0B7482EA7957301C"
 	icon: { id: "twilightforest:naga_scale" }
 	id: "58CDF0B4C55394C9"
-	order_index: 35
+	order_index: 36
 	quest_links: [ ]
 	quests: [
 		{
-			id: "7F94D60B33668C50"
-			rewards: [{ id: "7B47A936149BF337", type: "xp", xp: 300 }, { id: "0585A86CA0898F6D", table_id: 3468338482626281376L, type: "choice" }]
+			id: "4CF77308F69DB2E6"
+			rewards: [{ id: "4308D256B18B7C78", type: "xp", xp: 300 }, { id: "27003078F4376C1D", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
-			tasks: [{ dimension: "twilightforest:twilight_forest", id: "73BCCB766B2A9CE4", type: "dimension" }]
+			min_width: 220
+			tasks: [{ id: "711D33E92FDC9871", type: "checkmark" }]
 			x: 0d
-			y: 5.25d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4CF77308F69DB2E6"]
+			id: "7F94D60B33668C50"
+			rewards: [{ id: "7B47A936149BF337", type: "xp", xp: 60 }]
+			tasks: [{ dimension: "twilightforest:twilight_forest", id: "73BCCB766B2A9CE4", type: "dimension" }]
+			x: 2d
+			y: 3.0d
 		}
 		{
 			dependencies: ["7F94D60B33668C50"]
@@ -23,41 +32,25 @@
 			rewards: [{ id: "7427E3744B619F44", type: "xp", xp: 60 }, { id: "76D31FA2B2F234DD", item: { count: 1, components: { "patchouli:book": "twilightdelight:twilight_guide" }, id: "patchouli:guide_book" }, type: "item" }]
 			optional: true
 			tasks: [{ id: "7E4D48FD8A1F9190", type: "checkmark" }]
-			x: 2d
+			x: 4d
 			y: 0.0d
 			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["7F94D60B33668C50"]
-			id: "0CA2AF0C7EC159EA"
-			rewards: [{ id: "1A5ACD94B77BA07F", type: "xp", xp: 60 }]
-			tasks: [{ advancement: "twilightforest:twilight_hunter", criterion: "", id: "33AE4EA470EBCAE1", type: "advancement" }]
-			x: 2d
-			y: 1.5d
-		}
-		{
-			dependencies: ["0CA2AF0C7EC159EA"]
-			id: "696945016EC617E4"
-			rewards: [{ id: "7393B68C8E30CAE6", type: "xp", xp: 60 }]
-			tasks: [{ advancement: "twilightforest:magic_map_focus", criterion: "", id: "7820A8EACDDD841F", type: "advancement" }]
-			x: 4d
-			y: 1.5d
-		}
-		{
-			dependencies: ["696945016EC617E4"]
-			id: "3C11C6E6C0EA5EDF"
-			rewards: [{ id: "19DA751E4B1823AA", type: "xp", xp: 60 }]
-			tasks: [{ advancement: "twilightforest:magic_map", criterion: "", id: "310D0B2B91236CF8", type: "advancement" }]
-			x: 6d
-			y: 1.5d
+			id: "77375CC947BC0956"
+			rewards: [{ id: "3B955874B381AA23", type: "xp", xp: 60 }]
+			tasks: [{ id: "16DE48C36E30710D", structure: "twilightforest:small_hollow_hill", type: "structure" }]
+			x: 5.5d
+			y: 0d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["7F94D60B33668C50"]
-			id: "707D54F645603EFE"
-			rewards: [{ id: "0CF29555250C6975", type: "xp", xp: 60 }]
-			optional: true
-			tasks: [{ id: "0DC825DBF5FAB0E3", item: { count: 1, id: "twilightforest:uncrafting_table" }, type: "item" }]
-			x: 3.5d
+			id: "7D5D10F15C5BC10E"
+			rewards: [{ id: "563B2C51F61149FE", type: "xp", xp: 60 }]
+			tasks: [{ id: "6B9F7684B324FFEB", item: { count: 4, id: "twilightforest:ironwood_ingot" }, type: "item" }]
+			x: 7d
 			y: 0d
 			hide_dependency_lines: true
 		}
@@ -67,29 +60,69 @@
 			rewards: [{ id: "0B4F86BA176801CF", type: "xp", xp: 60 }]
 			optional: true
 			tasks: [{ advancement: "twilightforest:craft_travellers_gear", criterion: "", id: "4927DAA0D50173A4", type: "advancement" }]
-			x: 5d
+			x: 8.5d
 			y: 0d
 			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["7F94D60B33668C50"]
-			id: "77375CC947BC0956"
-			rewards: [{ id: "3B955874B381AA23", type: "xp", xp: 60 }]
-			optional: true
-			tasks: [{ advancement: "twilightforest:hill1", criterion: "", id: "16DE48C36E30710D", type: "advancement" }]
-			x: 6.5d
-			y: 0d
-			hide_dependency_lines: true
+			id: "0251A3CB7BE19B4E"
+			rewards: [{ id: "6DB7837B73A1D5B3", type: "xp", xp: 60 }]
+			tasks: [{ id: "5004A860865ABEAE", observe_type: 5, timer: 20L, to_observe: "twilightforest:raven", type: "observation" }]
+			x: 4d
+			y: 3.75d
 		}
 		{
-			dependencies: ["7F94D60B33668C50"]
-			id: "7DF21F3AFD83BEBE"
-			rewards: [{ id: "4A78E2616A2A6A13", type: "xp", xp: 300 }, { id: "23481DDDA6D4473B", table_id: 3468338482626281376L, type: "choice" }]
+			dependencies: ["0251A3CB7BE19B4E"]
+			id: "123F169534945439"
+			rewards: [{ id: "5F409577CDDB8B29", type: "xp", xp: 60 }]
+			tasks: [{ id: "7D914C23B7F4A30F", item: { count: 1, id: "twilightforest:raven_feather" }, type: "item" }]
+			x: 6d
+			y: 3.75d
+		}
+		{
+			dependencies: ["123F169534945439"]
+			id: "340B94694F7C5160"
+			rewards: [{ id: "4D2C77FB9EAA2A97", type: "xp", xp: 60 }]
+			tasks: [{ id: "2F3CBC49084F8AD5", item: { count: 1, id: "twilightforest:torchberries" }, type: "item" }]
+			x: 8d
+			y: 3.75d
+		}
+		{
+			dependencies: ["340B94694F7C5160"]
+			id: "696945016EC617E4"
+			rewards: [{ id: "7393B68C8E30CAE6", type: "xp", xp: 60 }]
+			tasks: [{ advancement: "twilightforest:magic_map_focus", criterion: "", id: "7820A8EACDDD841F", type: "advancement" }]
+			x: 10d
+			y: 3.75d
+		}
+		{
+			dependencies: ["696945016EC617E4"]
+			id: "3C11C6E6C0EA5EDF"
+			rewards: [{ id: "19DA751E4B1823AA", type: "xp", xp: 300 }, { id: "2679BC123B27FF14", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
-			tasks: [{ advancement: "twilightforest:progress_naga", criterion: "", id: "0B05D9475E4D42D0", type: "advancement" }]
-			x: 2d
-			y: 6.75d
+			tasks: [{ advancement: "twilightforest:magic_map", criterion: "", id: "310D0B2B91236CF8", type: "advancement" }]
+			x: 12d
+			y: 3.75d
+		}
+		{
+			dependencies: ["3C11C6E6C0EA5EDF"]
+			id: "66E0B669D7B60F75"
+			rewards: [{ id: "5C3095DFFDAF926A", type: "xp", xp: 60 }]
+			tasks: [{ id: "0CBD27DDDDFD4D3B", structure: "twilightforest:naga_courtyard", type: "structure" }]
+			x: 14d
+			y: 3.75d
+		}
+		{
+			dependencies: ["66E0B669D7B60F75"]
+			id: "7DF21F3AFD83BEBE"
+			rewards: [{ id: "4A78E2616A2A6A13", type: "xp", xp: 300 }, { id: "23481DDDA6D4473B", table_id: 3468338482626281376L, type: "choice" }]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{ entity: "twilightforest:naga", id: "0B05D9475E4D42D0", type: "kill", value: 1L }]
+			x: 16d
+			y: 3.75d
 		}
 		{
 			dependencies: ["7DF21F3AFD83BEBE"]
@@ -97,18 +130,27 @@
 			rewards: [{ id: "3CF4D9AE05ECCF32", type: "xp", xp: 60 }]
 			optional: true
 			tasks: [{ advancement: "twilightforest:naga_armors", criterion: "", id: "1F66191E7BC7D4FD", type: "advancement" }]
-			x: 4d
-			y: 3.0d
+			x: 18d
+			y: 1.5d
 		}
 		{
 			dependencies: ["7DF21F3AFD83BEBE"]
+			id: "77E5A11F48E89C49"
+			rewards: [{ id: "2E765BF31F4421CA", type: "xp", xp: 60 }]
+			tasks: [{ id: "4241860F869D6B1A", structure: "twilightforest:lich_tower", type: "structure" }]
+			x: 18d
+			y: 4.5d
+		}
+		{
+			dependencies: ["77E5A11F48E89C49"]
 			id: "4354333ECF296039"
 			rewards: [{ id: "7BFDB80C24740C0A", type: "xp", xp: 300 }, { id: "698E133830D8E42C", table_id: 3468338482626281376L, type: "choice" }]
-			shape: "gear"
+			shape: "diamond"
 			size: 1.5d
-			tasks: [{ advancement: "twilightforest:progress_lich", criterion: "", id: "71AC9EC1617F95A1", type: "advancement" }]
-			x: 4d
-			y: 7.5d
+			min_width: 220
+			tasks: [{ entity: "twilightforest:lich", id: "71AC9EC1617F95A1", type: "kill", value: 1L }]
+			x: 20d
+			y: 4.5d
 		}
 		{
 			dependencies: ["4354333ECF296039"]
@@ -116,26 +158,63 @@
 			rewards: [{ id: "7CE06ED5AC98589E", type: "xp", xp: 60 }]
 			optional: true
 			tasks: [{ advancement: "twilightforest:lich_scepters", criterion: "", id: "5F112153E3427981", type: "advancement" }]
-			x: 6d
-			y: 4.5d
+			x: 22d
+			y: 3.0d
 		}
 		{
 			dependencies: ["4354333ECF296039"]
+			id: "6EDAED69269DE6BC"
+			rewards: [{ id: "642B5057BDA10183", type: "xp", xp: 60 }]
+			tasks: [{ id: "2DD537B14392D1D2", structure: "twilightforest:labyrinth", type: "structure" }]
+			x: 22d
+			y: 5.25d
+		}
+		{
+			dependencies: ["6EDAED69269DE6BC"]
+			id: "2F2717F37FD27C1D"
+			rewards: [{ id: "3D6808D5A989A52C", type: "xp", xp: 300 }, { id: "18CB5DCBC183E79C", table_id: 3468338482626281376L, type: "choice" }]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{ entity: "twilightforest:minoshroom", id: "48F8E46F5BDD683A", type: "kill", value: 1L }]
+			x: 24d
+			y: 5.25d
+		}
+		{
+			dependencies: ["2F2717F37FD27C1D"]
+			id: "707D54F645603EFE"
+			rewards: [{ id: "0CF29555250C6975", type: "xp", xp: 60 }]
+			optional: true
+			tasks: [{ id: "0DC825DBF5FAB0E3", item: { count: 1, id: "twilightforest:uncrafting_table" }, type: "item" }]
+			x: 26d
+			y: 4.5d
+		}
+		{
+			dependencies: ["2F2717F37FD27C1D"]
 			id: "4E6A33EFDA8310FC"
 			rewards: [{ id: "1800F6A37A0A96BF", type: "xp", xp: 60 }]
-			tasks: [{ advancement: "twilightforest:progress_labyrinth", criterion: "", id: "62C0B5864CF3A808", type: "advancement" }]
-			x: 6d
-			y: 6.75d
+			shape: "heart"
+			tasks: [{ id: "62C0B5864CF3A808", item: { count: 1, id: "twilightforest:meef_stroganoff" }, type: "item" }]
+			x: 26d
+			y: 6.0d
 		}
 		{
 			dependencies: ["4E6A33EFDA8310FC"]
+			id: "006DF76D6E065DD8"
+			rewards: [{ id: "01A0510E84BCE08C", type: "xp", xp: 60 }]
+			tasks: [{ id: "06C32E6365ADF535", structure: "twilightforest:hydra_lair", type: "structure" }]
+			x: 28d
+			y: 6.0d
+		}
+		{
+			dependencies: ["006DF76D6E065DD8"]
 			id: "4F3BC87AC1DE3236"
 			rewards: [{ id: "287BB977513D1693", type: "xp", xp: 300 }, { id: "118DDBD754D7AE25", table_id: 3468338482626281376L, type: "choice" }]
-			shape: "gear"
+			shape: "diamond"
 			size: 1.5d
-			tasks: [{ advancement: "twilightforest:progress_hydra", criterion: "", id: "701384755898E529", type: "advancement" }]
-			x: 8d
-			y: 6.75d
+			min_width: 220
+			tasks: [{ entity: "twilightforest:hydra", id: "701384755898E529", type: "kill", value: 1L }]
+			x: 30d
+			y: 6.0d
 		}
 		{
 			dependencies: ["4F3BC87AC1DE3236"]
@@ -143,72 +222,8 @@
 			rewards: [{ id: "2ADA89FF7D51BBED", type: "xp", xp: 60 }]
 			optional: true
 			tasks: [{ advancement: "twilightforest:fiery_set", criterion: "", id: "348FAD62D9140D91", type: "advancement" }]
-			x: 10d
+			x: 32d
 			y: 6.0d
-		}
-		{
-			dependencies: ["4354333ECF296039"]
-			id: "0E8F07E6F125324C"
-			rewards: [{ id: "4E129FE79AF7CAB0", type: "xp", xp: 60 }]
-			tasks: [{ advancement: "twilightforest:progress_knights", criterion: "", id: "7D42F13FF144C993", type: "advancement" }]
-			x: 6d
-			y: 9.0d
-		}
-		{
-			dependencies: ["0E8F07E6F125324C"]
-			id: "7FB25A0C64E45268"
-			rewards: [{ id: "5E2CEC04616584C6", type: "xp", xp: 300 }, { id: "102CC65C41F6DBC1", table_id: 3468338482626281376L, type: "choice" }]
-			shape: "gear"
-			size: 1.5d
-			tasks: [{ advancement: "twilightforest:progress_ur_ghast", criterion: "", id: "53FF01CAE7F1BE6F", type: "advancement" }]
-			x: 8d
-			y: 9.0d
-		}
-		{
-			dependencies: ["4354333ECF296039"]
-			id: "3F8AA7659D2C817A"
-			rewards: [{ id: "77051B7F6AF8B4A4", type: "xp", xp: 60 }]
-			tasks: [{ advancement: "twilightforest:progress_yeti", criterion: "", id: "49EF8E7BAFF22E17", type: "advancement" }]
-			x: 6d
-			y: 10.5d
-		}
-		{
-			dependencies: ["3F8AA7659D2C817A"]
-			id: "3155A2678BBADDC2"
-			rewards: [{ id: "4B52FD8A43FA751B", type: "xp", xp: 300 }, { id: "0EE261A961F967FE", table_id: 3468338482626281376L, type: "choice" }]
-			shape: "gear"
-			size: 1.5d
-			tasks: [{ advancement: "twilightforest:progress_glacier", criterion: "", id: "63F9659A5B2C7C89", type: "advancement" }]
-			x: 8d
-			y: 10.5d
-		}
-		{
-			dependencies: ["4F3BC87AC1DE3236", "7FB25A0C64E45268", "3155A2678BBADDC2"]
-			id: "3C907DEB900F4722"
-			rewards: [{ id: "3BEE50EBDFE4D36E", type: "xp", xp: 300 }, { id: "3EDE567321DDC2E8", table_id: 3468338482626281376L, type: "choice" }]
-			shape: "gear"
-			size: 1.5d
-			tasks: [{ advancement: "twilightforest:progress_merge", criterion: "", id: "7A863357492DCF12", type: "advancement" }]
-			x: 10d
-			y: 7.5d
-		}
-		{
-			dependencies: ["3C907DEB900F4722"]
-			id: "15F58F687CF8126B"
-			rewards: [{ id: "4898E9EA9020C17D", type: "xp", xp: 60 }]
-			tasks: [{ advancement: "twilightforest:beanstalk", criterion: "", id: "1E9C05259604FA04", type: "advancement" }]
-			x: 12d
-			y: 7.5d
-		}
-		{
-			dependencies: ["15F58F687CF8126B"]
-			id: "02DF9C137B36A284"
-			rewards: [{ id: "2BB5EF8F4DACEF91", type: "xp", xp: 300 }, { id: "549364F8988EE47E", table_id: 3468338482626281376L, type: "choice" }]
-			shape: "gear"
-			size: 1.5d
-			tasks: [{ advancement: "twilightforest:progress_troll", criterion: "", id: "144971E4B280A0D6", type: "advancement" }]
-			x: 14d
-			y: 7.5d
 		}
 	]
 }
