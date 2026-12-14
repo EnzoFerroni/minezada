@@ -92,6 +92,7 @@ $ajustes = @(
     @('config/DistantHorizons.toml', 'showHighVanillaRenderDistanceWarning', 'false'),
     @('config/DistantHorizons.toml', 'showLowMemoryWarningOnStartup', 'false'),
     @('config/terralith.json', 'intro_message', 'false'),
+    @('config/minihud.json', 'hudAlignment', '"top_right"'),
     @('config/adorablehamsterpets/ui.toml', 'enableNotificationIcons', 'false'),
     @('config/adorablehamsterpets/ui.toml', 'serverDisableAnnouncements', 'true'),
     @('config/adorablehamsterpets/ui.toml', 'enableAutoGuidebookDelivery', 'false'),

@@ -5,7 +5,7 @@
 	group: "0B7482EA7957301C"
 	icon: { id: "twilightforest:knightmetal_ingot" }
 	id: "09BC14909F1011BA"
-	order_index: 37
+	order_index: 36
 	quest_links: [ ]
 	quests: [
 		{

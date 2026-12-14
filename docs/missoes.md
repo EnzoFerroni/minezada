@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-60 capitulos, 1049 missoes. Mods: 178 ok, 0 abaixo da meta, 0 faltando, 111 sem necessidade de missao. Traducao: 14 mods abaixo de 100% em pt-BR.
+59 capitulos, 1006 missoes. Mods: 178 ok, 0 abaixo da meta, 0 faltando, 111 sem necessidade de missao. Traducao: 14 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -124,12 +124,12 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Create: addons | CreateBetterFps (`createbetterfps`) | 0 | 0/1 | nao precisa (desempenho) | - |  |
 | Dimensões | Ad Astra (`ad-astra`) | 416 | 89/10 | ok | 100% | Dimensões, Espaço, Espaço: outros planetas, Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |
 | Dimensões | Aether Villages (`aether-villages`) | 0 | 1/1 | ok | - | Aether |
-| Dimensões | Deep Aether (`deep-aether`) | 448 | 37/10 | ok | 100% | Aether, Deep Aether, Dimensões, Estrela da Minezada, Jornada |
+| Dimensões | Deep Aether (`deep-aether`) | 448 | 36/10 | ok | 100% | Aether, Deep Aether, Dimensões, Estrela da Minezada |
 | Dimensões | Deeper and Darker (`deeperdarker`) | 231 | 76/10 | ok | 100% | Animais, Bichos do mundo 1: domar e caçar, Construir, Cozinha e fazenda 1: o básico, Create: energia, Dimensões, Espaço, Espaço: outros planetas, Estrela da Minezada, Primeiros passos |
 | Dimensões | Incendium Legacy (`incendium`) | 0 | 4/1 | ok | - | Nether e End, Volta ao mundo |
 | Dimensões | Nullscape (`nullscape`) | 0 | 1/1 | ok | - | Nether e End |
-| Dimensões | The Aether (`aether`) | 287 | 30/10 | ok | 100% | Aether, Construir, Dimensões, Estrela da Minezada, Jornada |
-| Dimensões | The Twilight Forest (`cf:227639`) | 765 | 94/10 | ok | 100% | Aether, Cozinha e fazenda 1: o básico, Create: energia, Dimensões, Estrela da Minezada, Jornada, Masmorras e tesouros, Primeiros passos, Twilight Forest, Twilight Forest 2: torres e gelo |
+| Dimensões | The Aether (`aether`) | 287 | 29/10 | ok | 100% | Aether, Construir, Dimensões, Estrela da Minezada |
+| Dimensões | The Twilight Forest (`cf:227639`) | 765 | 93/10 | ok | 100% | Aether, Cozinha e fazenda 1: o básico, Create: energia, Dimensões, Estrela da Minezada, Masmorras e tesouros, Primeiros passos, Twilight Forest, Twilight Forest 2: torres e gelo |
 | Dimensões | The Undergarden (`the-undergarden`) | 350 | 26/10 | ok | 100% | Dimensões, Estrela da Minezada, Undergarden |
 | Estruturas | Dungeons and Taverns (`dungeons-and-taverns`) | 26 | 6/3 | ok | 100% | Caçador de chefes, Masmorras e tesouros, Nether e End, Pelo mundo |
 | Estruturas | Explorify (`explorify`) | 0 | 2/1 | ok | - | Pelo mundo |
@@ -229,7 +229,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Servidor e login | Open Parties and Claims (`open-parties-and-claims`) | 0 | 2/1 | ok | 100% | Jogar junto |
 | Servidor e login | Skin Restorer (`skinrestorer`) | 0 | 0/1 | nao precisa (servidor, login ou skin) | 100% |  |
 | Servidor e login | Yeetus Experimentus (`yeetus-experimentus`) | 0 | 0/1 | nao precisa (desempenho) | - |  |
-| Tecnologia | Create (`create`) | 742 | 97/10 | ok | 100% | Create 1: o básico, Create 2: primeiras máquinas, Create 3: era do latão, Create 4: fluidos e vapor, Create 5: trens, Create 6: logística, Create: addons, Create: ferramentas, Estrela da Minezada, Jornada |
+| Tecnologia | Create (`create`) | 742 | 95/10 | ok | 100% | Create 1: o básico, Create 2: primeiras máquinas, Create 3: era do latão, Create 4: fluidos e vapor, Create 5: trens, Create 6: logística, Create: addons, Create: ferramentas, Estrela da Minezada |
 | Tecnologia | Iron Furnaces (`iron-furnaces`) | 44 | 15/5 | ok | 100% | Fornalhas, Utilidades 1: mineração e ajudas |
 | Tecnologia | Mekanism (`cf:268560`) | 368 | 53/10 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |
 | Tecnologia | Mekanism Generators (`cf:268566`) | 35 | 75/5 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |
