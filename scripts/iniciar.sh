@@ -131,12 +131,19 @@ main() {
       # Extrai a parte e confere antes de mexer no mundo local ou pegar a trava: um arquivo corrompido
       # nao pode virar o mundo desta maquina (ele seria enviado por cima do bom no proximo stop).
       novo="$server/.mundo-novo"; rm -rf "$novo"; mkdir -p "$novo"
+      if [ "$(basename "$origem")" = mundo.lista ]; then
+        # Espelho: copia daqui o que ja esta igual e baixa do Drive so o que mudou. 3 = o Drive ainda esta
+        # sincronizando: tenta de novo por ate 20 minutos.
+        rm -rf "$novo"; fim=$(($(date +%s) + ${limite_entrega:-1200}))
+        until "${JAVA:-java}" "$(dirname "${BASH_SOURCE[0]}")/MundoDrive.java" baixar "$SYNC_DIR" "$novo" "$server"; do
+          [ $? -eq 3 ] && [ "$(date +%s)" -lt "$fim" ] || die "Nao deu para baixar o mundo do Drive. Espere o icone parar de sincronizar e rode de novo."
+          sleep "${passo_entrega:-10}"
+        done
       # cat forca o Drive a baixar arquivo que so esta na nuvem (o cp e o tar direto davam "Operation timed out").
-      if ! cat "$origem" > "$server/.mundo.tar.gz"; then
+      elif ! cat "$origem" > "$server/.mundo.tar.gz"; then
         rm -rf "$novo" "$server/.mundo.tar.gz"
         die "O Drive ainda esta baixando o mundo. Espere o icone parar de sincronizar e rode de novo."
-      fi
-      if ! tar -xzf "$server/.mundo.tar.gz" -C "$novo" || [ ! -d "$novo/world" ]; then
+      elif ! tar -xzf "$server/.mundo.tar.gz" -C "$novo" || [ ! -d "$novo/world" ]; then
         rm -rf "$novo" "$server/.mundo.tar.gz"
         die "Mundo corrompido ($origem). Copie o mais novo de $SYNC_DIR/backups por cima do mundo.tar.gz e rode com --sem-github."
       fi
@@ -352,6 +359,8 @@ esperar_entrega() {
   local lock="$SYNC_DIR/host.lock" estado="$SYNC_DIR/mundo.tar.gz" soma="$SYNC_DIR/mundo.sha256" dono="" quer fim
   [ ! -f "$lock" ] || dono="$(tr -d '[:space:]' < "$lock")"
   [ "$dono" != "$eu" ] || return 0
+  # Com espelho, o mundo.sha256 e da mundo.lista (os arquivos dela o baixar confere depois).
+  [ ! -f "$SYNC_DIR/mundo.lista" ] || estado="$SYNC_DIR/mundo.lista"
   if [ -n "$dono" ] && [ "$1" -eq 1 ]; then echo desligar > "$SYNC_DIR/pedido.txt"; echo "Pedi para '$dono' desligar."; fi
   echo "Esperando o mundo chegar. Pode deixar esta janela aberta."
   fim=$(($(date +%s) + ${limite_entrega:-1200}))
@@ -373,7 +382,10 @@ escolher_mundo() {
   local estado="$SYNC_DIR/mundo.tar.gz" sessao="$SYNC_DIR/backups/sessao-atual.tar.gz" gh="$server/.mundo-github.tar.gz"
   local depois=0 id reset f
   origem=""
-  if [ -f "$estado" ]; then
+  # Espelho (mundo.lista) ganha do mundo.tar.gz de antes dele, se for mais novo.
+  if [ -f "$SYNC_DIR/mundo.lista" ] && { [ ! -f "$estado" ] || [ "$SYNC_DIR/mundo.lista" -nt "$estado" ]; }; then
+    origem="$SYNC_DIR/mundo.lista"
+  elif [ -f "$estado" ]; then
     origem="$estado"
     if [ -f "$sessao" ] && [ "$sessao" -nt "$estado" ]; then origem="$sessao"; fi
   else
@@ -395,28 +407,28 @@ escolher_mundo() {
   [ ! -f "$gh" ] || origem="$gh"
 }
 
-# Envia o mundo para a pasta sincronizada, guarda os 3 ultimos e libera a trava.
+# Envia o mundo para o espelho da pasta sincronizada (so o que mudou; MundoDrive.java) e libera a trava.
 enviar_mundo() {
-  local estado="$SYNC_DIR/mundo.tar.gz" f itens
+  local copia="$server/.mundo-envio.tar.gz" f itens
   itens=()
   [ -z "${foto_pid:-}" ] || wait "$foto_pid" 2>/dev/null || true
   echo "Enviando mundo para a pasta sincronizada..."
-  for f in world ops.json whitelist.json banned-players.json banned-ips.json; do [ -e "$server/$f" ] && itens+=("$f"); done
-  # COPYFILE_DISABLE: o tar do macOS nao embute arquivos ._* (metadados) que iriam parar no Windows.
-  if COPYFILE_DISABLE=1 tar -czf "$estado.tmp" -C "$server" "${itens[@]}"; then
-    # Guarda os 3 mundos anteriores, caso um envio saia corrompido (o GitHub guarda mais 6). O anterior e movido,
-    # nao copiado: o Drive so renomeia, sem subir o mundo duas vezes nem encher a lixeira.
-    # Apaga a sessao-atual que versoes antigas do script deixavam no Drive (a foto de 30 min agora so vai ao GitHub).
+  if "${JAVA:-java}" "$(dirname "${BASH_SOURCE[0]}")/MundoDrive.java" enviar "$server" "$SYNC_DIR"; then
+    sha256 "$SYNC_DIR/mundo.lista" > "$SYNC_DIR/mundo.sha256"
+    # O mundo.tar.gz de antes do espelho vira backup (o Drive so renomeia); sessao-atual e de versoes antigas.
     mkdir -p "$SYNC_DIR/backups"
-    [ ! -f "$estado" ] || mv -f "$estado" "$SYNC_DIR/backups/mundo-$(date -r "$estado" +%Y%m%d-%H%M).tar.gz"
-    mv -f "$estado.tmp" "$estado"
-    sha256 "$estado" > "$SYNC_DIR/mundo.sha256"
-    ls -1 "$SYNC_DIR"/backups/mundo-*.tar.gz 2>/dev/null | sort -r | tail -n +4 | while read -r f; do rm -f "$f"; done || true
+    [ ! -f "$SYNC_DIR/mundo.tar.gz" ] \
+      || mv -f "$SYNC_DIR/mundo.tar.gz" "$SYNC_DIR/backups/mundo-$(date -r "$SYNC_DIR/mundo.tar.gz" +%Y%m%d-%H%M).tar.gz"
     rm -f "$SYNC_DIR/backups/sessao-atual.tar.gz"
     rm -f "$SYNC_DIR/host.lock"
     echo "Pronto. Outro host ja pode iniciar."
-    # Depois da trava: um envio lento ao GitHub nao segura o proximo host. Sem segredos/github.txt, nao faz nada.
-    "${JAVA:-java}" "$(dirname "${BASH_SOURCE[0]}")/MundoGithub.java" "$estado" "$SYNC_DIR" || true
+    # Depois da trava: a copia inteira vai ao GitHub (6 ficam). Sem segredos/github.txt, o MundoGithub nao faz nada.
+    for f in world ops.json whitelist.json banned-players.json banned-ips.json; do [ -e "$server/$f" ] && itens+=("$f"); done
+    # COPYFILE_DISABLE: o tar do macOS nao embute arquivos ._* (metadados) que iriam parar no Windows.
+    if COPYFILE_DISABLE=1 tar -czf "$copia" --exclude session.lock -C "$server" "${itens[@]}"; then
+      "${JAVA:-java}" "$(dirname "${BASH_SOURCE[0]}")/MundoGithub.java" "$copia" "$SYNC_DIR" || true
+    fi
+    rm -f "$copia"
   else
     echo "AVISO: falha ao enviar o mundo. Trava mantida em $eu; rode de novo nesta maquina." >&2
   fi

@@ -37,13 +37,20 @@ guardar() {
 guardou=0
 [ -f "$SYNC_DIR/mundo.tar.gz" ] && { guardar "$SYNC_DIR/mundo.tar.gz" "mundo-antes-do-reset-$data.tar.gz"; guardou=1; }
 [ -f "$SYNC_DIR/backups/sessao-atual.tar.gz" ] && { guardar "$SYNC_DIR/backups/sessao-atual.tar.gz" "sessao-antes-do-reset-$data.tar.gz"; guardou=1; }
+# Espelho (mundo/ e mundo.lista): mv dentro do Drive so renomeia, sem subir nada.
+if [ -f "$SYNC_DIR/mundo.lista" ]; then
+  mkdir -p "$SYNC_DIR/arquivo/espelho-antes-do-reset-$data"
+  mv "$SYNC_DIR/mundo.lista" "$SYNC_DIR/arquivo/espelho-antes-do-reset-$data/"
+  [ ! -d "$SYNC_DIR/mundo" ] || mv "$SYNC_DIR/mundo" "$SYNC_DIR/arquivo/espelho-antes-do-reset-$data/"
+  echo "Guardado: arquivo/espelho-antes-do-reset-$data"; guardou=1
+fi
 # Sem mundo no Drive (host sem Drive ate agora): guarda o mundo local.
 if [ $guardou -eq 0 ] && [ -d "$server/world" ]; then
   COPYFILE_DISABLE=1 tar -czf "$SYNC_DIR/arquivo/mundo-antes-do-reset-$data.tar.gz" --exclude session.lock -C "$server" world
   echo "Guardado: arquivo/mundo-antes-do-reset-$data.tar.gz (mundo local)"
 fi
 
-rm -f "$SYNC_DIR/mundo.tar.gz"
+rm -f "$SYNC_DIR/mundo.tar.gz" "$SYNC_DIR/mundo.sha256"
 rm -rf "$SYNC_DIR/backups"
 rm -rf "$server/world"
 echo "Apagados: mundo.tar.gz e backups/ do Drive, server/world desta maquina."
