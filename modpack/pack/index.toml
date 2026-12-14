@@ -256,6 +256,11 @@ hash = "9f88da9086febf03e08278865e1fcd89e39f3b9f4857fc9c44e6ebeed4b0e836"
 metafile = true
 
 [[files]]
+file = "mods/c2me-neoforge.pw.toml"
+hash = "2ba0dbb01b88116024bcd5fe9edbccfe28737b08f7b87d349321f52868286069"
+metafile = true
+
+[[files]]
 file = "mods/carry-on.pw.toml"
 hash = "9f6370195457b1c21332e9d8ead5f9e1bc7af70023302fdc2e6d30ceee4e8e36"
 metafile = true
@@ -2793,7 +2798,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "8bc7be447a58c5f4a762b3d3251b377d67b61961a80a1c0721c3d83741827f1f"
+hash = "dfd2b8580588ee37999e72bd666e6f248443fe6f8fa7337d251abe2b86d016ce"
 
 [[files]]
 file = "servers.dat"
