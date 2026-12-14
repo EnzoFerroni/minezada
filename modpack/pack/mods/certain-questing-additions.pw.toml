@@ -1,0 +1,8 @@
+name = "Certain Questing Additions"
+filename = "certain_questing_additions-neoforge-1.2.1.1+mc1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/5BPpCYUe/versions/R93tD5x7/certain_questing_additions-neoforge-1.2.1.1%2Bmc1.21.1.jar"
+hash-format = "sha1"
+hash = "19f6c02af5a0c8f7fbba3a6914ee8c659cd8913b"

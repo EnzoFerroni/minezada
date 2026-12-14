@@ -5,7 +5,7 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "culturaldelights:vat" }
 	id: "3D82B6A4CE7C6265"
-	order_index: 14
+	order_index: 10
 	quest_links: [ ]
 	quests: [
 		{

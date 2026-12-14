@@ -60,6 +60,9 @@ fast-ip-ping | A lista de servidores carrega mais rápido.
 cf:289412 | FTB Quests: livro de missões para guiar a progressão.
 cf:404465 | FTB Library: biblioteca do FTB Quests.
 cf:404468 | FTB Teams: times do FTB Quests (missões em grupo).
+certain-questing-additions | Livro de missões mais bonito: animações, zoom e barra de rolagem.
+ftb-quests-optimizer | Livro de missões mais leve no servidor.
+extraquests | Tipos novos de missão e prêmio para o livro.
 cf:889915 | FTB XMod Compat: clique no item de uma missão para ver a receita no JEI.
 cf:943925 | FTB Filter System: missões que aceitam qualquer madeira, qualquer cobre e afins.
 
@@ -329,6 +332,7 @@ spark | Mede o desempenho do servidor e do jogo para achar o que pesa.
 cf:1091339 | AllTheLeaks: conserta vazamentos de memória do jogo e dos mods (sessões longas sem encher a RAM).
 sodium | Deixa o jogo muito mais leve e com mais FPS.
 lithium | Otimiza a lógica do jogo e do servidor, menos lag.
+c2me-neoforge | Gera o terreno novo usando todos os núcleos do processador (cerca de 2x mais rápido): menos travadas quando alguém explora longe.
 ferrite-core | Faz o jogo usar menos memória RAM.
 modernfix | O jogo abre mais rápido e usa menos memória.
 entityculling | Não desenha mobs e baús escondidos atrás de paredes.

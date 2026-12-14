@@ -5,7 +5,7 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "barteringstation:bartering_station" }
 	id: "54EDD8A489B76494"
-	order_index: 41
+	order_index: 7
 	quest_links: [ ]
 	quests: [
 		{

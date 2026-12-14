@@ -12,6 +12,9 @@ $root = Split-Path $PSScriptRoot -Parent
 $server = Join-Path $root 'server'
 $tools = Join-Path $root 'tools'
 $tar = "$env:SystemRoot\System32\tar.exe"  # bsdtar do Windows; o tar do Git Bash quebra com caminhos C:\
+# zstd: bem mais rapido que o gzip, mesmo tamanho. O tar do Windows 11 tem; o de Windows antigo pode nao ter.
+$tarVersao = if (Test-Path $tar) { & $tar --version }
+$zstd = "$tarVersao" -match 'libzstd'
 $porta = 25565
 $eu = $env:COMPUTERNAME
 $envFile = Join-Path $root 'config.env'
@@ -35,6 +38,9 @@ function Esperar-Entrega($sync, $pedir, $limite = 1200) {
     $lock = Join-Path $sync 'host.lock'; $estado = Join-Path $sync 'mundo.tar.gz'; $soma = Join-Path $sync 'mundo.sha256'
     $dono = "$(Get-Content $lock -Raw -ErrorAction SilentlyContinue)".Trim()
     if ($dono -eq $eu) { return }
+    # Com espelho, o mundo.sha256 e da mundo.lista (os arquivos dela o MundoDrive confere depois).
+    $lista = Join-Path $sync 'mundo.lista'
+    if (Test-Path $lista) { $estado = $lista }
     if ($dono -and $pedir) { Set-Content (Join-Path $sync 'pedido.txt') 'desligar'; Write-Host "Pedi para '$dono' desligar." }
     Write-Host 'Esperando o mundo chegar. Pode deixar esta janela aberta.'
     $fim = (Get-Date).AddSeconds($limite)
@@ -305,7 +311,11 @@ if (-not $Rodar) {
         $origem = $null
         if ($dono -ne $eu) {
             $bk = Join-Path $sync 'backups'
-            if (Test-Path $estado) {
+            # Espelho (mundo.lista) ganha do mundo.tar.gz de antes dele, se for mais novo.
+            $lista = Get-Item (Join-Path $sync 'mundo.lista') -ErrorAction SilentlyContinue
+            $tarItem = Get-Item $estado -ErrorAction SilentlyContinue
+            if ($lista -and (-not $tarItem -or $lista.LastWriteTimeUtc -gt $tarItem.LastWriteTimeUtc)) { $origem = $lista }
+            elseif (Test-Path $estado) {
                 $origem = Get-Item $estado
                 # Copia da sessao (a cada 30 min) mais nova que o mundo.tar.gz = o ultimo host caiu antes do stop.
                 $sessao = Get-Item (Join-Path $bk 'sessao-atual.tar.gz') -ErrorAction SilentlyContinue
@@ -323,6 +333,8 @@ if (-not $Rodar) {
                     $reset = [datetime]::ParseExact($Matches[1], 'yyyyMMdd-HHmm', $null)
                     $depois = [Math]::Max($depois, ([DateTimeOffset]$reset).ToUnixTimeSeconds())
                 }
+                # tar sem zstd nao abre .tar.zst: o MundoGithub so olha os .tar.gz.
+                if (-not $zstd) { $env:MUNDO_SO_GZ = '1' }
                 & $cfg.JAVA (Join-Path $PSScriptRoot 'MundoGithub.java') --baixar $sync $gh $depois
                 if (Test-Path $gh) { $origem = Get-Item $gh }
             }
@@ -338,7 +350,21 @@ if (-not $Rodar) {
             $novo = Join-Path $server '.mundo-novo'
             Remove-Item -Recurse -Force $novo -ErrorAction SilentlyContinue
             New-Item -ItemType Directory -Force $novo | Out-Null
-            & $tar -xzf $origem -C $novo
+            if ((Split-Path -Leaf $origem) -eq 'mundo.lista') {
+                # Espelho: copia daqui o que ja esta igual e baixa do Drive so o que mudou. 3 = o Drive ainda esta
+                # sincronizando: tenta de novo por ate 20 minutos.
+                Remove-Item -Recurse -Force $novo
+                $fim = (Get-Date).AddSeconds(1200)
+                while ($true) {
+                    & $cfg.JAVA (Join-Path $PSScriptRoot 'MundoDrive.java') baixar $sync $novo $server | Out-Host
+                    if (-not $LASTEXITCODE) { break }
+                    if ($LASTEXITCODE -ne 3 -or (Get-Date) -gt $fim) {
+                        throw 'Nao deu para baixar o mundo do Drive. Espere o icone parar de sincronizar e rode de novo.'
+                    }
+                    Start-Sleep 10
+                }
+            }
+            else { & $tar -xf $origem -C $novo }
             if ($LASTEXITCODE -or -not (Test-Path (Join-Path $novo 'world'))) {
                 Remove-Item -Recurse -Force $novo
                 throw "Mundo corrompido ($origem). Copie o mais novo de $sync\backups por cima do mundo.tar.gz e rode com -SemGithub."
@@ -390,9 +416,11 @@ function Avisar-Selo($motivo) {
 # no meio da copia, save-all flush para o que esta na memoria ir para o disco; sem "Saved the game" em um minuto,
 # desiste. Anda um passo a cada volta do laco (30 s) e o tar roda escondido: o laco nao para. Sem segredos/github.txt, nada.
 $foto = @{ Fase = ''; Antes = 0; Volta = 0; Tar = $null }
+$extTar = if ($zstd) { '.tar.zst' } else { '.tar.gz' }
+$optTar = if ($zstd) { @('--zstd', '-cf') } else { @('-czf') }
 function Foto-Passo([switch]$Comecar) {
     $wlog = Join-Path $server 'logs\latest.log'
-    $arq = Join-Path $server 'logs\mundo-agora.tar.gz'
+    $arq = Join-Path $server "logs\mundo-agora$extTar"
     $salvos = @(Select-String -SimpleMatch 'Saved the game' $wlog -ErrorAction SilentlyContinue).Count
     if ($Comecar) {
         if ($foto.Fase -or -not $sync -or -not (Test-Path (Join-Path $sync 'segredos/github.txt'))) { return }
@@ -406,7 +434,7 @@ function Foto-Passo([switch]$Comecar) {
                 Where-Object { Test-Path (Join-Path $server $_) }
             # session.lock fica travado pelo servidor ligado no Windows e o tar falha com "(null)" sem este exclude.
             try {
-                $foto.Tar = Start-Process -PassThru -WindowStyle Hidden -FilePath $tar -ErrorAction Stop -ArgumentList (@('-czf', "`"$arq.tmp`"", '--exclude', 'session.lock', '-C', "`"$server`"") + $itens)
+                $foto.Tar = Start-Process -PassThru -WindowStyle Hidden -FilePath $tar -ErrorAction Stop -ArgumentList ($optTar + @("`"$arq.tmp`"", '--exclude', 'session.lock', '-C', "`"$server`"") + $itens)
                 $null = $foto.Tar.Handle  # sem pegar o Handle antes de sair, o ExitCode do Start-Process vem vazio
                 $foto.Fase = 'tar'
                 return
@@ -556,26 +584,32 @@ finally {
     }
     if ($sync) {
         Write-Host 'Enviando mundo para a pasta sincronizada...'
-        $itens = @('world', 'ops.json', 'whitelist.json', 'banned-players.json', 'banned-ips.json') |
-            Where-Object { Test-Path (Join-Path $server $_) }
-        & $tar -czf "$estado.tmp" -C $server @itens
+        # Espelho: so os arquivos que mudaram (MundoDrive.java); a versao antiga de cada um vai para backups/espelho-*.
+        & $cfg.JAVA (Join-Path $PSScriptRoot 'MundoDrive.java') enviar $server $sync | Out-Host
         if ($LASTEXITCODE) {
             Write-Warning "Falha ao enviar o mundo. Trava mantida em $eu; rode de novo nesta maquina."
         }
         else {
-            Move-Item -Force "$estado.tmp" $estado
-            Set-Content (Join-Path $sync 'mundo.sha256') (Get-FileHash $estado).Hash
-            # Guarda os 3 ultimos mundos com data, caso um envio saia corrompido (o GitHub guarda mais 6).
-            # Apaga a sessao-atual que versoes antigas do script deixavam no Drive (a foto de 30 min agora so vai ao GitHub).
+            Set-Content (Join-Path $sync 'mundo.sha256') (Get-FileHash (Join-Path $sync 'mundo.lista')).Hash
+            # O mundo.tar.gz de antes do espelho vira backup (o Drive so renomeia); sessao-atual e de versoes antigas.
             $bk = Join-Path $sync 'backups'
             New-Item -ItemType Directory -Force $bk | Out-Null
-            Copy-Item $estado (Join-Path $bk "mundo-$(Get-Date -Format yyyyMMdd-HHmm).tar.gz")
-            Get-ChildItem $bk -Filter 'mundo-*.tar.gz' | Sort-Object Name -Descending | Select-Object -Skip 3 | Remove-Item
+            if (Test-Path $estado) {
+                $antes = (Get-Item $estado).LastWriteTime.ToString('yyyyMMdd-HHmm')
+                Move-Item -Force $estado (Join-Path $bk "mundo-$antes.tar.gz")
+            }
             Remove-Item (Join-Path $bk 'sessao-atual.tar.gz') -ErrorAction SilentlyContinue
             Remove-Item $lock
             Write-Host 'Pronto. Outro host ja pode iniciar.'
-            # Depois da trava: um envio lento ao GitHub nao segura o proximo host. Sem segredos/github.txt, nao faz nada.
-            & $cfg.JAVA (Join-Path $PSScriptRoot 'MundoGithub.java') $estado $sync | ForEach-Object { Write-Host $_ }
+            # Depois da trava: a copia inteira vai ao GitHub (6 ficam). Sem segredos/github.txt, o MundoGithub nao faz nada.
+            $copia = Join-Path $server ".mundo-envio$extTar"
+            $itens = @('world', 'ops.json', 'whitelist.json', 'banned-players.json', 'banned-ips.json') |
+                Where-Object { Test-Path (Join-Path $server $_) }
+            & $tar @optTar $copia --exclude session.lock -C $server @itens
+            if (-not $LASTEXITCODE) {
+                & $cfg.JAVA (Join-Path $PSScriptRoot 'MundoGithub.java') $copia $sync | ForEach-Object { Write-Host $_ }
+            }
+            Remove-Item $copia -ErrorAction SilentlyContinue
         }
     }
 }

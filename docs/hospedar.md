@@ -141,8 +141,12 @@ A [página](https://enzoferroni.github.io/minezada/) mostra o mapa, o placar e q
 mundo para ela sozinho a cada 30 minutos e no `stop`. Quem hospeda não precisa fazer nada; a configuração única
 está em [manutencao.md](manutencao.md).
 
+No Drive o mundo fica em uma pasta `mundo/` com os arquivos soltos e uma lista de conferência (`mundo.lista`). O
+`stop` sobe só os arquivos que mudaram (uma sessão normal muda uns 100 MB dos 1,5 GB), e quem assume baixa só esses.
+A versão antiga de cada arquivo trocado vai para `backups/espelho-AAAAMMDD-HHMM` (ficam as 3 últimas sessões).
+
 Se o host cair antes do `stop`, o próximo `iniciar` usa a cópia de 30 minutos do GitHub quando ela é mais nova que o
-`mundo.tar.gz`. Essa cópia não vai para o Drive: cada arquivo substituído lá vai para a lixeira, que conta na cota por
+mundo do Drive. Essa cópia não vai para o Drive: cada arquivo substituído lá vai para a lixeira, que conta na cota por
 30 dias. Com o Drive cheio, esvazie a lixeira em drive.google.com/drive/trash.
 
 ## Drive cheio ou sem sincronizar
@@ -156,8 +160,9 @@ cópias), que não ocupa o Drive de ninguém. Ao iniciar, se essa cópia for mai
 ela sozinho: é o que salva a sessão quando o Drive de quem hospedou está cheio. Se o Drive não tiver mundo nenhum
 e a máquina tiver um mundo antigo, ele para e avisa.
 
-Para voltar de propósito a um mundo antigo, copie o backup por cima do `mundo.tar.gz` e rode `iniciar.bat -SemGithub`
-/ `iniciar.command --sem-github`.
+Para voltar de propósito a um mundo antigo, baixe uma cópia do GitHub (release `mundo` do repositório do mundo) ou
+pegue um `backups/mundo-*.tar.gz` antigo, salve como `mundo.tar.gz` na pasta do Drive, apague a `mundo.lista` e rode
+`iniciar.bat -SemGithub` / `iniciar.command --sem-github`. O próximo `stop` monta o espelho de novo.
 
 ## Reiniciar ou desligar de longe
 

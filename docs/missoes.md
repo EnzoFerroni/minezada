@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-59 capitulos, 1006 missoes. Mods: 182 ok, 0 abaixo da meta, 0 faltando, 128 sem necessidade de missao. Traducao: 30 mods abaixo de 100% em pt-BR.
+60 capitulos, 1024 missoes. Mods: 182 ok, 0 abaixo da meta, 0 faltando, 132 sem necessidade de missao. Traducao: 32 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -22,6 +22,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | Biology Dictionary (`biology-dictionary`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 0% |  |
 | Aprender e guias | BoccHUD (`bocchud`) | 0 | 1/1 | ok | 0% | Configurar o jogo |
 | Aprender e guias | BuildPrint - Schematics & Printer (Litematica Alternative) (`buildprint`) | 3 | 0/3 | nao precisa (funciona sozinho ou so muda a tela) | 0% |  |
+| Aprender e guias | Certain Questing Additions (`certain-questing-additions`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 86% |  |
 | Aprender e guias | Completionist's Index (`completionists-index`) | 0 | 2/1 | ok | 100% | Colecionador, Configurar o jogo |
 | Aprender e guias | Create JEI Compat (`create-jei-compat`) | 0 | 0/1 | nao precisa (ajuda no JEI) | - |  |
 | Aprender e guias | create-blueprint-tweaks (`create-blueprint-tweaks`) | 1 | 0/3 | nao precisa (funciona sozinho ou so muda a tela) | 0% |  |
@@ -29,11 +30,13 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | Create: SchematicChecker (`createschematicchecker`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 0% |  |
 | Aprender e guias | Durability Tooltip (`durability-tooltip`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Enchantment Descriptions (`enchantment-descriptions`) | 0 | 1/1 | ok | 100% | Utilidades 1: mineração e ajudas |
+| Aprender e guias | ExtraQuests [FTB Quests] (`extraquests`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 0% |  |
 | Aprender e guias | Fast IP Ping (`fast-ip-ping`) | 0 | 0/1 | nao precisa (ajuda no JEI) | - |  |
 | Aprender e guias | Field Guide (`field-guide`) | 3 | 41/3 | ok | 0% | Animais, Bichos do mundo 1: domar e caçar, Construir, Cozinha e fazenda 1: o básico, Estrela da Minezada, Primeiros passos, Volta ao mundo |
 | Aprender e guias | FTB Filter System (`cf:943925`) | 1 | 0/3 | nao precisa (biblioteca) | 100% |  |
 | Aprender e guias | FTB Library (NeoForge) (`cf:404465`) | 2 | 0/3 | nao precisa (biblioteca) | 100% |  |
 | Aprender e guias | FTB Quests (NeoForge) (`cf:289412`) | 18 | 0/3 | nao precisa (o proprio livro) | 100% |  |
+| Aprender e guias | FTB Quests Optimizer (`ftb-quests-optimizer`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | - |  |
 | Aprender e guias | FTB Teams (NeoForge) (`cf:404468`) | 0 | 0/1 | nao precisa (biblioteca) | 100% |  |
 | Aprender e guias | FTB XMod Compat (`cf:889915`) | 0 | 5/1 | ok | - | Explorar, Primeiros passos |
 | Aprender e guias | Guide Shelf (`guide-shelf`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
@@ -198,7 +201,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Mobs e animais | [Let's Do] WilderNature (`lets-do-wildernature`) | 53 | 6/5 | ok | 100% | Animais, Bichos do mundo 1: domar e caçar |
 | Mobs e animais | Adorable Hamster Pets (`adorable-hamster-pets`) | 54 | 19/5 | ok | 100% | Animais, Construir, Cozinha e fazenda 1: o básico, Cozinha e fazenda 2: receitas e armários, Volta ao mundo |
 | Mobs e animais | Alex's Mobs Continued (`cf:1635121`) | 294 | 12/10 | ok | 100% | Animais, Bichos do mundo 1: domar e caçar, Estrela da Minezada |
-| Mobs e animais | Aquaculture 2 (`aquaculture`) | 129 | 5/5 | ok | 100% | Cozinha e fazenda 3: vinho, sushi e pesca |
+| Mobs e animais | Aquaculture 2 (`aquaculture`) | 129 | 23/5 | ok | 100% | Cozinha e fazenda 3: vinho, sushi e pesca, Pesca 2: anzóis e tesouros |
 | Mobs e animais | Aquamirae (`aquamirae`) | 80 | 6/5 | ok | 100% | Bichos do mundo 2: monstros e perigos, Caçador de chefes |
 | Mobs e animais | Archie's Dinosaurs (`archies-dinosaurs`) | 78 | 6/5 | ok | 100% | Animais, Bichos do mundo 1: domar e caçar |
 | Mobs e animais | Creeper Overhaul (`creeper-overhaul`) | 18 | 3/3 | ok | 100% | Bichos do mundo 2: monstros e perigos |

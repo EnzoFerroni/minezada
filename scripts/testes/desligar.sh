@@ -18,6 +18,8 @@ caso() {
   echo teste > "$t/sync/host.lock"
   mkdir -p "$t/bin"
   printf '#!/bin/sh\ncase "$*" in *sessao-atual*) sleep 3 ;; esac\nexec /bin/cp "$@"\n' > "$t/bin/cp"; chmod +x "$t/bin/cp"
+  # Java que pula so o envio ao GitHub (o MundoDrive roda de verdade).
+  printf '#!/bin/sh\ncase "$*" in *MundoGithub*) exit 0 ;; esac\nexec java "$@"\n' > "$t/bin/java-teste"; chmod +x "$t/bin/java-teste"
   echo '# teste' > "$t/sync/jogadores.txt"
   [ "$nome" != cheio ] || touch "$t/server/cheio"
   # O fim do iniciar.sh: servidor e envio do mundo.
@@ -25,8 +27,8 @@ caso() {
 #!/usr/bin/env bash
 MINEZADA_TESTE=1 . "$raiz/scripts/iniciar.sh"
 server="$t/server"; SYNC_DIR="$t/sync"; eu=teste; lista="$t/sync/jogadores.txt"; intervalo=1
-# foto: foto do mundo a cada 2 s, JAVA=true pula o envio ao GitHub e o cp da copia da sessao demora 3 s (Drive lento).
-[ "$nome" != foto ] || { intervalo_foto=2; JAVA=true; mkdir -p "$t/sync/segredos"; echo teste > "$t/sync/segredos/github.txt"; PATH="$t/bin:\$PATH"; }
+# foto: foto do mundo a cada 2 s, o java-teste pula o envio ao GitHub e o cp da copia da sessao demora 3 s (Drive lento).
+[ "$nome" != foto ] || { intervalo_foto=2; JAVA="$t/bin/java-teste"; mkdir -p "$t/sync/segredos"; echo teste > "$t/sync/segredos/github.txt"; PATH="$t/bin:\$PATH"; }
 # vazio e cheio: pergunta quem esta online a cada 2 s e desliga depois de 4 s sem ninguem.
 case "$nome" in vazio|cheio) intervalo_lista=2; vazio_seg=4 ;; esac
 rodar_servidor java Servidor.java
@@ -74,7 +76,7 @@ EOF
     elif kill -0 "$(cat "$t/server/pid")" 2>/dev/null; then erro="o java continua rodando"
     elif [ ! -f "$t/fim" ]; then erro="o script nao terminou"
     elif [ -f "$t/sync/host.lock" ]; then erro="a trava ficou presa"
-    elif ! tar -tzf "$t/sync/mundo.tar.gz" | grep -q 'world/level.dat'; then erro="o mundo nao foi enviado"
+    elif ! grep -q ' world/level.dat$' "$t/sync/mundo.lista" || ! ls "$t"/sync/mundo/obj/*.zip >/dev/null 2>&1; then erro="o mundo nao foi enviado"
     elif [ "$nome" = janela ] && ! grep -q 'Janela fechada' "$t/server/logs/iniciar.log"; then erro="sem registro em iniciar.log"
     elif [ "$nome" = whitelist ] && ! grep -q 'whitelist reload' "$t/server/console.txt" 2>/dev/null; then erro="o servidor nao recebeu whitelist reload"
     elif [ "$nome" = foto ] && ! grep -q save-off "$t/server/console.txt"; then erro="a foto do mundo nao rodou"

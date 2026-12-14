@@ -74,6 +74,8 @@ jobs:
         run: java scripts/testes/WhitelistTeste.java
       - name: Mundo no GitHub (GitHub falso, local)
         run: java scripts/testes/MundoGithubTeste.java
+      - name: Mundo no Drive (espelho, pastas temporarias)
+        run: java scripts/testes/MundoDriveTeste.java
       - name: Selo avisado pelo iniciar (GitHub falso, local)
         run: java scripts/testes/SeloTeste.java
 
@@ -125,5 +127,7 @@ jobs:
         run: java scripts/testes/WhitelistTeste.java
       - name: Mundo no GitHub (GitHub falso, local)
         run: java scripts/testes/MundoGithubTeste.java
+      - name: Mundo no Drive (espelho, pastas temporarias)
+        run: java scripts/testes/MundoDriveTeste.java
       - name: Selo avisado pelo iniciar (GitHub falso, local)
         run: java scripts/testes/SeloTeste.java
