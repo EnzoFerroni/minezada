@@ -220,8 +220,11 @@ pack="https://raw.githubusercontent.com/EnzoFerroni/minezada/$ref/modpack/pack/p
 # shortcut: arquivo de mod apagado a mao so volta quando o pack mudar; o jogar.sh reinstala se precisar.
 h="$(curl -fsSL --max-time 10 "$pack" 2>/dev/null | shasum -a 256 2>/dev/null | awk '{print $1}')" || h=
 salvo="$(sed -nE 's/.*"packFileHash":\{"type":"sha256","value":"([0-9a-f]{64})".*/\1/p' packwiz.json 2>/dev/null)" || salvo=
+antes="$(cksum < "$0")"
 [ -n "${MINEZADA_SEM_PACKWIZ:-}" ] || { [ -n "$h" ] && [ "$h" = "$salvo" ]; } || "$java" -jar packwiz-installer-bootstrap.jar --bootstrap-no-update --bootstrap-main-jar packwiz-installer.jar -t 0 "$pack" \
   || echo "AVISO: pack nao atualizado (sem internet?). Abrindo com os mods atuais." >&2
+# O packwiz trouxe uma versao nova deste script: roda ela agora (teclas e ajustes novos ja nesta abertura). Uma vez so.
+if [ -z "${MINEZADA_DE_NOVO:-}" ] && [ "$(cksum < "$0")" != "$antes" ]; then MINEZADA_DE_NOVO=1 exec bash "$0" "$@"; fi
 # Mundo novo no servidor (scripts/resetar troca o mundo-id.txt): mapas e marcadores do Xaero e cache do DH do
 # mundo velho saem, senao aparecem por cima do novo. Na primeira vez so grava o id.
 # shortcut: apaga os mapas de todo servidor (Multiplayer_*), nao so o Minezada; serve enquanto o pack e so dele.
