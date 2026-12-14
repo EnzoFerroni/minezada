@@ -67,6 +67,7 @@
 			rewards: [{ id: "032DA5D3EEEBCD09", type: "xp", xp: 75 }, { id: "5356B3C9D0D5DCBD", table_id: 5197494948713895702L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "730FAD9248F27584", item: { count: 1, id: "wildernature:bounty_board" }, type: "item" }]
 			x: 2d
 			y: 4.25d

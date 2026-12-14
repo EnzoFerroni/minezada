@@ -161,7 +161,7 @@ $capitulos = @(
         @{ t = 'Bem-vindo ao Minezada'; marco = $true; sub = 'Comece por aqui'; d = @(
             'Este é o &elivro de missões&r. Ele mostra o que fazer, explica cada mod e dá prêmios: toda missão dá &aXP&r e algumas dão itens.'
             ''
-            'Abra quando quiser pelo &ebotão do livro&r no canto do inventário (tecla &eE&r).'
+            'Abra quando quiser pelo &ebotão do livro&r, na lateral da tela do inventário (tecla &eE&r abre o inventário). Se preferir uma tecla, procure &eAbrir Missões&r em Opções > Controles.'
             ''
             '&eNunca jogou Minecraft?&r Comece pelo capítulo &aNunca joguei Minecraft&r, logo acima deste na lista.'
             ''
@@ -179,19 +179,19 @@ $capitulos = @(
             '&eR&r com o mouse em cima de um item: mostra &acomo fazer&r.'
             '&eU&r com o mouse em cima de um item: mostra &aonde ele é usado&r.'
             ''
-            'A barra de busca embaixo da lista aceita nome em português ou inglês, e entende erro de digitação. Comece o texto com &e@&r para ver os itens de um mod (exemplo: &e@create&r).'
+            'Use a barra de busca da lista para achar um item pelo nome. Comece o texto com &e@&r para ver só os itens de um mod (exemplo: &e@create&r).'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'O que é isso?'; mod = @('jade', 'jade-addons-forge'); depois = 'Bem-vindo ao Minezada'; sub = 'Jade'; d = @(
-            'Mire em qualquer bloco ou bicho: o nome, o mod de onde ele vem e informações úteis aparecem no &etopo da tela&r.'
+            'Mire em qualquer bloco ou bicho: o nome e o mod de onde ele vem aparecem no &etopo da tela&r.'
             ''
-            'Serve para saber a vida de um bicho, quanto falta para uma planta crescer ou o que tem dentro de uma máquina.'
+            'Serve para saber de qual mod é um item, a vida de um bicho ou o que tem dentro de uma máquina.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Mesa de trabalho'; depois = 'Bem-vindo ao Minezada'; d = @(
-            'O começo de sempre: junte madeira e faça uma &emesa de trabalho&r.'
+            'O começo de sempre: bata em um tronco de árvore (segure o botão esquerdo do mouse) para juntar madeira e faça uma &emesa de trabalho&r no seu inventário. Você pode ver a receita com &eR&r.'
             ''
             'Dica: segure a tecla &eao lado do 1&r (acento grave) enquanto quebra um tronco para derrubar a árvore inteira de uma vez. Funciona com minério também (&eFTB Ultimine&r).'
             ''
@@ -202,58 +202,60 @@ $capitulos = @(
             ''
             'A tecla &eN&r cria um ponto marcado (waypoint) onde você está. Marque a sua casa!'
             ''
-            'Outros jogadores aparecem no minimapa como cabecinhas.'
+            'Outros jogadores aparecem no minimapa como cabecinhas. Se uma tecla não funcionar, veja Opções > Controles.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Mochila'; depois = 'Mesa de trabalho'; d = @(
-            'Faça uma &emochila&r: ela guarda muito mais que o inventário. Clique com o botão direito segurando ela, ou coloque nas costas e abra pela tecla &eB&r.'
+            'Faça uma &eMochila&r: ela guarda muito mais que o inventário. Aperte &eR&r nela no JEI para ver a receita (precisa de couro, barbante e um baú de madeira).'
             ''
-            'Ela ganha &aupgrades&r: coletar itens do chão, separar o que você pega, alimentar você sozinha e ficar maior (ferro, ouro, diamante). Veja no JEI com &eU&r em cima da mochila.'
+            'Para abrir, use a tecla &eAbrir Mochila&r (padrão &eB&r) com ela equipada nas costas.'
+            ''
+            'Ela aceita &amódulos&r, como o &eMódulo de Coleta&r (pega itens do chão) e o &eMódulo de Alimentação&r (come por você), e vira &eMochila de Ferro&r, de &eOuro&r e de &eDiamante&r para ficar maior. Aperte &eU&r na mochila no JEI para ver.'
             ''
             'Objetivo: fazer a mochila.'
         ); item = 'sophisticatedbackpacks:backpack'; p = 'minecraft:leather'; n = 4 }
         @{ t = 'Waystone'; depois = 'Mesa de trabalho'; sub = 'Teleporte'; d = @(
-            'Waystones são &epedras de teleporte&r. Elas aparecem nas vilas e pelo mundo.'
+            'Waystones (no jogo, pode aparecer como &eObelisco&r) são pedras de teleporte. Elas aparecem nas vilas e pelo mundo.'
             ''
-            'Clique em uma para &aativar&r. Depois, de qualquer waystone, você viaja para as que já ativou.'
+            'Clique com o botão direito em uma para &aativar&r. Depois, de qualquer waystone, você viaja para as que já ativou.'
             ''
-            'Faça a sua e coloque perto de casa: assim você sempre volta rápido.'
+            'Para fazer a sua, aperte &eR&r no item no JEI: ela usa uma &ePedra de Teletransporte&r (esmeralda, pérolas do Ender e fragmentos de ametista), blocos de tijolo de pedra e obsidiana. Coloque perto de casa para sempre voltar rápido.'
             ''
             'Objetivo: fazer uma waystone.'
         ); item = 'waystones:waystone'; p = 'minecraft:ender_pearl'; n = 2 }
         @{ t = 'Se você morrer'; mod = @('corpse'); depois = 'Bem-vindo ao Minezada'; d = @(
-            'Morreu? Seus itens &enão somem&r: ficam guardados em um &ecorpo&r no lugar da morte.'
+            'Morreu? Seus itens ficam guardados em um &ecorpo&r no lugar da morte.'
             ''
-            'Volte lá e clique no corpo para pegar tudo. O lugar aparece no mapa.'
+            'Volte lá e clique no corpo com o botão direito para pegar tudo.'
             ''
-            'Esqueceu onde foi? &eAlt + U&r mostra o histórico de mortes.'
+            'Esqueceu onde foi? &eAlt + U&r abre o histórico de mortes, com o lugar de cada uma.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Cozinha'; depois = 'Mesa de trabalho'; d = @(
-            '&eFarmer''s Delight&r traz panela, frigideira, tábua de corte e dezenas de comidas.'
+            '&eFarmer''s Delight&r traz &ePanela&r, &eFrigideira&r, &eTábua de corte&r e dezenas de comidas.'
             ''
-            'Importante: cada comida &enova&r que você prova pela primeira vez dá &acorações extras de vida&r (Spice of Life). Variar a comida deixa você mais forte!'
+            'Comer comidas &ediferentes&r dá &acorações extras de vida&r (Spice of Life): você ganha 1 coração a mais ao provar 2, 7, 13 comidas diferentes e assim por diante, até 40 corações extras.'
             ''
-            'O capítulo &eCozinha e fazenda&r explica tudo.'
+            'O capítulo &eCozinha e fazenda&r explica tudo. Aperte &eR&r na panela para ver a receita.'
             ''
             'Objetivo: fazer a panela de cozinha.'
         ); item = 'farmersdelight:cooking_pot'; p = 'minecraft:golden_carrot'; n = 4 }
         @{ t = 'Carregar baús e bichos'; mod = @('carry-on'); depois = 'Bem-vindo ao Minezada'; sub = 'Carry On'; opcional = $true; d = @(
-            'Com as &emãos vazias&r, segure &eShift&r e clique com o botão direito em um baú: você carrega ele inteiro, com os itens dentro.'
+            'Com as &emãos vazias&r, segure &eShift&r (a tecla &eCarry&r, em Controles) e clique com o botão direito em um baú: você carrega ele inteiro, com os itens dentro. Para soltar, clique com o botão direito em um bloco.'
             ''
-            'Funciona com bichos também. Ótimo para mudar de casa.'
+            'Funciona com alguns bichos também. Alguns blocos de mods não podem ser carregados.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Avisar os amigos'; mod = @('ping-wheel'); depois = 'Mapa'; sub = 'Ping Wheel'; opcional = $true; d = @(
-            'Clique com o &ebotão do meio do mouse&r para marcar um ponto que todos veem: "olha aqui", "perigo", "vem cá".'
+            'Clique com o &ebotão do meio do mouse&r para marcar um ponto que os outros jogadores veem na tela deles.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Jogo lento?'; depois = 'Bem-vindo ao Minezada'; sub = 'Perfis de gráfico'; opcional = $true; d = @(
-            'Em &eOpções > Perfis&r tem 7 perfis prontos: do &e1 - Mínimo&r (computador fraco) ao &e7 - Ultra&r (com shader).'
+            'Em &eOpções > Perfis&r tem 7 perfis prontos: do &e1 - Mínimo&r (computador fraco) ao &e7 - Ultra&r (com shader). Comece pelo Mínimo se o jogo estiver travando.'
             ''
             'Clique em um e ele muda tudo na hora. Não use &cSalvar&r nem &cCriar perfil&r: pode fechar o jogo.'
             ''
@@ -269,14 +271,16 @@ $capitulos = @(
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Para que serve?'; marco = $true; mod = @('item-descriptions'); depois = 'Bem-vindo ao Minezada'; sub = 'Item Descriptions'; d = @(
-            'Achou um item, bloco ou bicho e não sabe para que serve? Passe o mouse nele e segure &eCtrl&r: aparece uma explicação curta.'
+            'Achou um item, bloco ou bicho e não sabe para que serve? Passe o mouse no item e segure &eCtrl&r: aparece uma explicação curta.'
             ''
             'Para a receita, aperte &eR&r no mesmo item (JEI).'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Um livro para todos'; depois = 'Para que serve?'; sub = 'Tomo Akáshico'; opcional = $true; d = @(
-            'Muitos mods têm um &elivro de guia&r. Em vez de carregar todos, faça o &eTomo Akáshico&r (livro + estante) e junte os livros nele na mesa de trabalho.'
+            'Muitos mods têm um &elivro de guia&r. Em vez de carregar todos, faça o &eAkashic Tome&r (receita: um livro e uma estante de livros, sem forma fixa) e junte os livros de guia nele na mesa de trabalho.'
+            ''
+            'Depois, &eShift&r + clique direito com o Tome na mão troca o livro que ele abre.'
             ''
             'Objetivo: fazer o Tomo Akáshico.'
         ); item = 'akashictome:tome' }
@@ -285,7 +289,7 @@ $capitulos = @(
         @{ t = 'O caminho'; marco = $true; sub = 'Comece por aqui se não sabe para onde ir'; d = @(
             'Este capítulo é a &elinha principal&r: as eras do Minecraft, da madeira ao End.'
             ''
-            'Cada era mostra ao lado os &acapítulos que fazem sentido nela&r. Clique em um desses ícones para ir direto para o começo do capítulo.'
+            'Cada era tem, logo depois dela, missões que começam com &e>&r. Elas são &aatalhos&r: clique em uma para ir direto para o capítulo que faz sentido nessa era.'
             '{@pagebreak}'
             'Nada fica trancado: todos os capítulos estão abertos desde o começo. A Jornada só diz &e"isso fica mais fácil agora"&r.'
             ''
@@ -294,7 +298,7 @@ $capitulos = @(
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Era da madeira'; marco = $true; sub = 'Ferramentas, comida e um lugar para guardar'; d = @(
-            'Picareta de madeira na mão, o mundo abre. Nesta era vale ver:'
+            'Para começar: junte madeira, faça uma mesa de trabalho e depois uma picareta (aperte &eR&r na picareta no JEI para ver a receita). Nesta era vale ver:'
             ''
             '&aMochila e baús&r para não perder tempo com inventário cheio, &aConstruir&r para a primeira casa, &aCozinha e fazenda&r para comer bem e &aAnimais&r para conhecer os bichos novos.'
             ''
@@ -305,9 +309,9 @@ $capitulos = @(
         @{ t = '> Cozinha e fazenda'; link = 'Cozinha e fazenda > Variedade dá vida'; depois = 'Era da madeira' }
         @{ t = '> Animais'; link = 'Animais > Dicionário animal'; depois = 'Era da madeira' }
         @{ t = 'Era da pedra'; depois = 'Era da madeira'; sub = 'Minerar e sair por aí'; d = @(
-            'Com pedra você já minera de verdade. Segure a tecla &eao lado do 1&r para quebrar um veio inteiro.'
+            'Com pedra você já minera de verdade. Segure a tecla &eao lado do 1&r (acento grave) enquanto quebra um minério para pegar o veio inteiro de uma vez.'
             ''
-            'Bom momento para &aUtilidades&r (ferramentas que poupam tempo), &aExplorar&r (bússolas que acham biomas e estruturas) e &aDecorar&r.'
+            'Bom momento para &aUtilidades&r (ferramentas que poupam tempo), &aExplorar&r (bússolas que ajudam a achar estruturas) e &aDecorar&r.'
             ''
             'Objetivo: 1 picareta de pedra.'
         ); item = 'minecraft:stone_pickaxe' }
@@ -315,7 +319,7 @@ $capitulos = @(
         @{ t = '> Explorar'; link = 'Explorar > Pé na estrada'; depois = 'Era da pedra' }
         @{ t = '> Decorar'; link = 'Decorar > Casa com cara de casa'; depois = 'Era da pedra' }
         @{ t = 'Era do ferro'; marco = $true; depois = 'Era da pedra'; sub = 'Primeiras máquinas'; d = @(
-            'Ferro é a porta da tecnologia. O &aCreate&r começa aqui: engrenagens, rotação e máquinas que você vê funcionando.'
+            'Ferro é a porta da tecnologia. O &aCreate&r começa aqui: engrenagens, rotação e máquinas que você vê funcionando. Aperte &eW&r em um item do Create no JEI para ver uma animação de como usar.'
             ''
             'Também é hora de &aFornalhas&r melhores, de procurar &aBichos do mundo&r e de abrir os primeiros baús de &aMasmorras e tesouros&r.'
             ''
@@ -326,7 +330,7 @@ $capitulos = @(
         @{ t = '> Bichos do mundo'; link = 'Bichos do mundo > Safári'; depois = 'Era do ferro' }
         @{ t = '> Masmorras'; link = 'Masmorras e tesouros > Baú só seu'; depois = 'Era do ferro' }
         @{ t = 'Era do latão'; depois = 'Era do ferro'; sub = 'Máquinas que se ajudam'; d = @(
-            'Latão (cobre + zinco no misturador do Create) abre as máquinas espertas.'
+            'Latão abre as máquinas espertas do Create. Ele sai da &eBatedeira Mecânica&r com uma barra de cobre e uma de zinco, com fogo embaixo (aquecido). Aperte &eR&r na barra de latão no JEI para ver a receita.'
             ''
             'Com ele: o &aCreate 3&r, a &aenergia elétrica do Create&r, as sementes de minério da &aAgricultura mística&r e viagens pelas vilas novas em &aPelo mundo&r.'
             ''
@@ -345,7 +349,7 @@ $capitulos = @(
         @{ t = '> Dimensões'; link = 'Dimensões > Além do mundo normal'; depois = 'Era do diamante' }
         @{ t = '> Grandes estruturas'; link = 'Grandes estruturas > Estruturas gigantes'; depois = 'Era do diamante' }
         @{ t = 'Nether'; depois = 'Era do diamante'; sub = 'O mundo de fogo'; d = @(
-            'No Nether você acha blaze, quartzo e fortalezas. Vale ver &aNether e End&r, a segunda parte do &aMekanism&r (minério em dobro e em triplo) e os &afluidos do Create&r (lava e vapor).'
+            'No Nether você acha blaze, quartzo e fortalezas. Vale ver &aNether e End&r, a segunda parte do &aMekanism&r (minério em dobro e em triplo) e os &atubos e tanques de fluido do Create&r.'
             ''
             'Objetivo: entrar no Nether.'
         ); dim = 'minecraft:the_nether' }
@@ -364,7 +368,7 @@ $capitulos = @(
         @{ t = '> Undergarden'; link = 'Undergarden > Catalisador'; depois = 'Outros mundos' }
         @{ t = '> Otherside'; link = 'Dimensões > Otherside'; depois = 'Outros mundos' }
         @{ t = 'Era da automação'; depois = 'Nether'; sub = 'A base trabalha sozinha'; d = @(
-            'Mecanismo de precisão na mão, dá para automatizar quase tudo: &atrens&r que levam carga, &alogística&r que separa os itens e o &aMekanism avançado&r.'
+            'Com o &eMecanismo de Precisão&r (aperte &eR&r nele no JEI), dá para automatizar quase tudo: &atrens&r que levam carga, &alogística&r que separa os itens e o &aMekanism avançado&r.'
             ''
             'Objetivo: 4 mecanismos de precisão.'
         ); item = 'create:precision_mechanism'; q = 4 }
@@ -392,11 +396,11 @@ $capitulos = @(
     ) }
     @{ t = 'Estrela da Minezada'; g = 'Começo'; icone = 'minecraft:nether_star'; sub = 'A meta do livro: um item-chave de cada caminho'; m = @(
         @{ t = 'A Estrela'; marco = $true; sub = 'Leia antes'; d = @(
-            'A &eEstrela da Minezada&r é a meta final do livro. Para ganhar, junte &eum item-chave de cada caminho&r: tecnologia, animais, dimensões e aventura.'
+            'A &eEstrela da Minezada&r é a meta final do livro. Para ganhar, junte &eum item-chave de cada caminho&r: tecnologia, dimensões e aventura.'
             ''
-            'São três trilhas: &etecnologia&r, &edimensões&r e &eaventura&r, com três itens cada. Cada item diz de qual capítulo ele vem. Faça os capítulos na ordem que quiser e volte aqui para entregar.'
+            'São três trilhas: &etecnologia&r, &edimensões&r e &eaventura&r, com três itens cada. Cada missão diz de qual capítulo o item vem. Faça os capítulos na ordem que quiser, guarde o item e volte aqui para entregar: a missão pede o item no inventário.'
             ''
-            'Jogando em grupo, cada amigo pode buscar uma parte. Não sabe fazer um item? Aperte &eR&r nele para ver a receita no JEI.'
+            'Jogando em grupo, cada amigo pode buscar uma parte. Não sabe fazer um item? Aperte &eR&r nele no JEI para ver a receita e &eU&r para ver para que ele serve.'
             ''
             'Quando terminar de ler, clique em &aConcluir&r.'
         ) }
@@ -486,9 +490,9 @@ $capitulos = @(
         @{ t = 'Shaders'; mod = @('iris', 'complementary-reimagined', 'bsl-shaders', 'photon-shader', 'bliss-shader', 'makeup-ultra-fast-shaders'); depois = 'Perfis de gráfico'; sub = 'Luz e sombra de cinema'; d = @(
             'Shaders deixam o jogo muito mais bonito e pesam bastante. Vêm desligados.'
             ''
-            'Tecla &eK&r liga e desliga. Para trocar: &eOpções > Vídeo > Shader Packs&r.'
+            'Tecla &eK&r liga e desliga o shader. Para trocar: &eOpções > Vídeo > Shader Packs&r.'
             ''
-            'Vêm cinco: &aComplementary&r (o padrão, bonito e leve), &aBSL&r, &aPhoton&r, &aBliss&r e &aMakeUp&r (o mais leve). No Mac use os perfis 5 e 6.'
+            'Vêm cinco: &aComplementary&r (o padrão, bonito e leve), &aBSL&r, &aPhoton&r, &aBliss&r e &aMakeUp&r (o mais leve). Em Mac ou computador fraco, comece pelo perfil &e5 - Shader Leve&r. Ficou travando? Desligue o shader com &eK&r.'
             ''
             'Clique em &aConcluir&r.'
         ) }
@@ -527,9 +531,9 @@ $capitulos = @(
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Mapa grande e marcadores'; mod = @('xaeros-world-map'); depois = 'Minimapa do seu jeito'; d = @(
-            'Tecla &eM&r abre o mapa do mundo. Botão direito nele cria marcadores e teleporta para waystones ativadas.'
+            'Tecla &eM&r abre o mapa do mundo. Clique com o botão direito em um ponto: abre um menu para &acriar um marcador&r ali. Arraste para mexer no mapa e use a roda do mouse para o zoom.'
             ''
-            'Tecla &eN&r marca onde você está. Quando você morre, um marcador mostra onde ficaram as coisas.'
+            'Tecla &eN&r marca onde você está. Quando você morre, o mapa guarda o lugar da morte. Procure o marcador para pegar suas coisas de volta.'
             ''
             'Clique em &aConcluir&r.'
         ) }
@@ -543,14 +547,14 @@ $capitulos = @(
         @{ t = 'Ver mais longe'; mod = @('distanthorizons'); depois = 'Perfis de gráfico'; sub = 'Distant Horizons'; opcional = $true; d = @(
             'O &aDistant Horizons&r desenha montanhas lá no horizonte. É opcional: o instalador pergunta na primeira vez.'
             ''
-            'No PC fica bonito com shader. &cNo Mac fica desligado&r: ele fecha o jogo e impede os shaders.'
+            'No PC fica bonito com shader. &cNo Mac fica desligado&r, porque ele fechou o jogo nos testes.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Opções de cada mod'; depois = 'Do seu jeito'; sub = 'Opções > Mods'; d = @(
             'Quase todo mod tem opções. No menu, &eMods&r lista todos; escolha um e clique em &eConfig&r.'
             ''
-            'Mudou algo e ficou estranho? Rode o comando de instalar de novo: ele volta o que o pack precisa.'
+            'Mudou algo e ficou estranho? Rode o comando de jogar de novo: ele reaplica o que o pack precisa.'
             ''
             'Clique em &aConcluir&r.'
         ) }
@@ -571,25 +575,25 @@ $capitulos = @(
             ''
             'Aperte &eH&r para ligar e desligar. Segure &eH&r e aperte &eC&r para escolher o que aparece.'
             ''
-            'Ligue as informações e escolha pelo menos uma.'
+            'Objetivo: ligar as informações e ver pelo menos uma na tela.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Câmera no ombro'; mod = @('shoulder-surfing-reloaded'); depois = 'Do seu jeito'; sub = 'Shoulder Surfing'; d = @(
             'Aperte &eF5&r: a câmera em terceira pessoa fica &apor cima do ombro&r, boa para construir e lutar.'
             ''
-            'Segure o &ebotão lateral do mouse&r para olhar em volta enquanto anda.'
+            'Para trocar de ombro e ajustar a distância da câmera, procure &eShoulder Surfing&r em &eOpções > Controles&r (use a busca).'
             ''
-            'Teste a câmera.'
+            'Objetivo: apertar &eF5&r e ver a câmera mudar.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Descrição dos itens'; mod = @('legendary-tooltips', 'item-borders'); depois = 'Do seu jeito'; sub = 'Cor da raridade'; d = @(
             'Passe o mouse em um item: a moldura da descrição e a borda do espaço no inventário mudam de cor conforme a &araridade&r.'
             ''
-            'Branco é comum, amarelo é incomum, azul é raro e roxo é épico.'
+            'Branco é comum, amarelo é incomum, ciano é raro e roxo é épico.'
             ''
-            'Ache um item de borda colorida.'
+            'Objetivo: ver um item com borda colorida no inventário.'
             ''
             'Clique em &aConcluir&r.'
         ) }
@@ -598,7 +602,7 @@ $capitulos = @(
             ''
             'Tem busca e filtro para achar o número que você quer.'
             ''
-            'Abra a tela de estatísticas.'
+            'Objetivo: abrir a tela de estatísticas.'
             ''
             'Clique em &aConcluir&r.'
         ) }
@@ -607,38 +611,48 @@ $capitulos = @(
         @{ t = 'Servidor de amigos'; marco = $true; sub = 'Comece por aqui'; d = @(
             'O Minezada é um mundo dividido com os amigos. Estas missões mostram como proteger o que é seu, jogar em grupo e se divertir junto.'
             ''
+            'Cada missão diz qual tecla apertar. Se a tecla estiver diferente no seu jogo, procure o nome do mod em &eOpções > Controles&r.'
+            ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Seu terreno'; marco = $true; mod = @('open-parties-and-claims'); depois = 'Servidor de amigos'; sub = 'Open Parties and Claims'; d = @(
-            'Proteja a sua casa: tecla &e,&r (vírgula) abre o menu. Em &aÁreas&r você marca pedaços do mapa (chunks) como seus.'
+            'Aperte a tecla &e,&r (vírgula) para abrir o menu &eOpen Parties and Claims&r. É nele que você cuida do seu terreno e do seu grupo.'
             ''
-            'Ninguém fora do seu grupo quebra blocos, abre baús ou mexe nos bichos dentro da área. As áreas aparecem no mapa (tecla &eM&r).'
+            'O terreno é dividido em quadrados chamados chunks. O botão &eClaim&r marca um chunk como seu e o botão &eUnclaim&r solta o chunk de novo.'
+            ''
+            'Se a tecla não abrir nada, procure &eOpen Parties and Claims Menu&r em &eOpções > Controles&r.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Grupo com os amigos'; marco = $true; sub = 'Jogar em grupo'; mod = @('open-parties-and-claims'); depois = 'Seu terreno'; d = @(
-            'No mesmo menu (&e,&r), crie um &egrupo&r e convide os amigos. Quem está no grupo pode construir nas áreas de todos.'
+            'Abra o menu com &e,&r (vírgula) e use o botão &eCriar&r para fazer o seu grupo. Depois convide os amigos pelo nome.'
             ''
-            'Os amigos do grupo aparecem no minimapa e no mapa grande.'
+            'Quem recebe o convite vê no chat uma mensagem com o botão &e[ACCEPT]&r. É só clicar nele para entrar.'
+            ''
+            'A tela &eMeu grupo&r tem as abas &eMembros&r, &eOnline&r e &eConvites&r. O amigo precisa estar online para ser convidado.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Emotes'; marco = $true; mod = @('emotecraft'); depois = 'Servidor de amigos'; sub = 'Emotecraft'; d = @(
-            'Tecla &e.&r (ponto) abre a roda de emotes: acenar, dançar, comemorar. Todo mundo por perto vê.'
+            'Aperte a tecla &e.&r (ponto) para abrir a &eroda de emotes&r. Escolha um emote nela, como acenar ou dançar.'
             ''
-            'Em &eOpções > Emotecraft&r dá para escolher quais emotes ficam na roda.'
+            'Para parar o emote, use a tecla &eParar de executar emote&r. Você acha as teclas em &eOpções > Controles > Emotecraft&r.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Marcar um lugar'; mod = @('ping-wheel'); depois = 'Servidor de amigos'; opcional = $true; d = @(
-            'Clique com o &ebotão do meio&r do mouse para marcar um ponto na tela de todos: bom para mostrar minério, bicho ou caminho.'
+            'Aponte para um bloco ou bicho e use a tecla &ePing Location&r. Aparece uma marca nesse ponto para você e para os amigos.'
+            ''
+            'Neste pack a tecla é o &ebotão do meio&r do mouse. A lista de teclas fica em &eOpções > Controles > Ping Wheel&r.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Desmaiado, não morto'; depois = 'Servidor de amigos'; mod = @('hardcore-revival'); sub = 'Hardcore Revival'; d = @(
-            'Quando a vida acaba, você &edesmaia&r em vez de morrer na hora.'
+            'Quando a vida acaba, você fica &enocauteado&r em vez de morrer na hora. A tela mostra os segundos que faltam para ser resgatado.'
             ''
-            'Um amigo tem um tempo para chegar perto e &asegurar o botão direito&r em você para te levantar. Sozinho, dá para clicar em &eAceitar o destino&r.'
+            'Um amigo precisa chegar perto e &asegurar o clique&r em você, como a tela dele indica (&eAguarde ... para resgatar&r). Aparece &eResgatando&r até acabar.'
+            ''
+            'Sem ninguém por perto, a tela diz qual tecla apertar para morrer de vez (&ePressione ... para morrer&r).'
             ''
             'Clique em &aConcluir&r.'
         ) }
@@ -1243,1436 +1257,1782 @@ $capitulos = @(
     ) }
     @{ t = 'Mochila e baús'; g = 'Começo'; icone = 'sophisticatedbackpacks:backpack'; sub = 'Guardar muito e achar tudo rápido'; m = @(
         @{ t = 'Arrumar o inventário'; marco = $true; mod = @('mouse-tweaks', 'inventory-essentials'); sub = 'Mouse Tweaks e Inventory Essentials'; d = @(
-            'Truques que economizam muito tempo:'
+            'Truques com o mouse que economizam tempo (Mouse Tweaks):'
             '&eRoda do mouse&r em cima de um item: passa ele para o outro lado (baú e inventário).'
             '&eSegure o botão direito e arraste&r: espalha um item por várias casas.'
-            '&eShift + clique duplo&r: move todos os itens iguais de uma vez.'
-            '&eBotão do meio do mouse&r dentro de um baú: organiza tudo.'
+            '&eShift + arrastar com o botão esquerdo&r: move vários itens de uma vez.'
+            'Em &eControles&r, na categoria &eInventory Essentials&r, há teclas para ordenar o inventário, repor e despejar itens no baú. Escolha as suas.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Mochila'; depois = 'Arrumar o inventário'; marco = $true; sub = 'Sophisticated Backpacks'; d = @(
-            'A &emochila&r é um baú que vai com você. Faça com couro, um baú e linha.'
-            ''
-            'Abra com o botão direito segurando ela, ou coloque no lugar do &epeitoral&r e abra com a tecla &eB&r.'
-            ''
+            'A &emochila&r é um baú que vai com você. Receita: 1 baú, 4 couros e 4 fios na mesa de trabalho.'
+            'Ela fica no espaço &eCostas&r (Curios). Abra com a tecla &eAbrir Mochila&r (veja em Controles) ou clique com o botão direito segurando ela.'
             '&eShift + botão direito&r no chão coloca a mochila como bloco. Quebre para pegar de volta: os itens continuam dentro.'
             ''
             'Objetivo: 1 mochila.'
         ); item = 'sophisticatedbackpacks:backpack'; p = 'minecraft:leather'; n = 8 }
         @{ t = 'Base de melhoria'; depois = 'Mochila'; d = @(
-            'Toda melhoria da mochila parte desta &ebase&r.'
-            ''
-            'Abra a mochila e coloque a melhoria nas casas da &eesquerda&r. Cada melhoria tem botões próprios para ajustar.'
+            'Todo módulo da mochila parte desta base: 4 fios, 4 barras de ferro e 1 couro. No jogo o nome é &eBase do Módulo&r.'
+            'Abra a mochila, coloque o módulo nas casas da &eesquerda&r. Cada módulo tem botões próprios para ajustar.'
             ''
             'Objetivo: 2 bases de melhoria.'
         ); item = 'sophisticatedbackpacks:upgrade_base'; q = 2 }
         @{ t = 'Coletar sozinho'; depois = 'Base de melhoria'; sub = 'Melhoria de coleta'; d = @(
-            'Com a &emelhoria de coleta&r, o que você pega do chão vai &adireto para a mochila&r.'
-            ''
-            'Dá para filtrar: só pedra, só minério, tudo menos lixo.'
+            'O &eMódulo de Coleta&r leva o que você pega do chão &adireto para a mochila&r. Receita: base do módulo, êmbolo pegajoso, redstone e fios (aperte &eR&r para ver).'
+            'Dá para escolher o que ele pega em uma lista de filtro.'
             ''
             'Objetivo: 1 melhoria de coleta.'
         ); item = 'sophisticatedbackpacks:pickup_upgrade' }
         @{ t = 'Ímã'; depois = 'Base de melhoria'; d = @(
-            'A &emelhoria de ímã&r puxa os itens de perto para a mochila. Ótima para minerar e caçar.'
+            'O &eMódulo de Ímã&r puxa itens de longe para a mochila. Ótimo para minerar e caçar.'
             ''
             'Objetivo: 1 melhoria de ímã.'
         ); item = 'sophisticatedbackpacks:magnet_upgrade' }
         @{ t = 'Comer sozinho'; depois = 'Base de melhoria'; d = @(
-            'A &emelhoria de alimentação&r come a comida da mochila quando você fica com fome. Nunca mais morra de fome na caverna.'
+            'O &eMódulo de Alimentação&r dá de comer com a comida que está na mochila. Receita: base do módulo, maçã dourada, cenoura dourada e pérola do Ender (aperte &eR&r para ver o resto).'
             ''
             'Objetivo: 1 melhoria de alimentação.'
         ); item = 'sophisticatedbackpacks:feeding_upgrade' }
         @{ t = 'Compactar'; depois = 'Base de melhoria'; opcional = $true; d = @(
-            'A &emelhoria de compactar&r transforma 9 itens em um bloco sozinha (ferro, carvão, redstone). Economiza muito espaço.'
+            'O &eMódulo de Compactação&r junta itens em suas versões comprimidas, só em receitas 2x2 (4 itens viram 1). Para receitas 3x3 (9 itens) existe a versão avançada. Receita: base do módulo, êmbolo, barras de ferro e redstone.'
             ''
             'Objetivo: 1 melhoria de compactar.'
         ); item = 'sophisticatedbackpacks:compacting_upgrade' }
         @{ t = 'Lixeira'; depois = 'Base de melhoria'; opcional = $true; d = @(
-            'A &emelhoria de descarte&r apaga o que você escolher (terra, cascalho, pedra) assim que entra na mochila.'
-            ''
-            '&cCuidado:&r o que ela apaga não volta.'
+            'O &eMódulo de Descarte&r apaga os itens que você marcar no filtro, assim que entram na mochila (terra, cascalho, pedra). Receita: base do módulo, pérola do Ender, obsidiana e redstone.'
+            '&cCuidado:&r o que ele apaga não volta.'
             ''
             'Objetivo: 1 melhoria de descarte.'
         ); item = 'sophisticatedbackpacks:void_upgrade' }
         @{ t = 'Mesa de trabalho na mochila'; depois = 'Base de melhoria'; opcional = $true; d = @(
-            'A &emelhoria de mesa de trabalho&r coloca uma mesa de trabalho dentro da mochila. Dá para fazer coisas em qualquer lugar.'
+            'O &eMódulo de Bancada de Trabalho&r coloca uma mesa de trabalho dentro da mochila. Receita: base do módulo, mesa de trabalho, baú e barras de ferro.'
             ''
             'Objetivo: 1 melhoria de mesa de trabalho.'
         ); item = 'sophisticatedbackpacks:crafting_upgrade' }
         @{ t = 'Mochila maior'; depois = 'Mochila'; d = @(
-            'A mochila sobe de nível: &ecobre, ferro, ouro, diamante e netherite&r. Cada nível tem mais espaço e mais casas de melhoria.'
-            ''
-            'Faça o nível novo em volta da mochila antiga na mesa: &aos itens continuam dentro&r.'
+            'A mochila sobe de nível: cobre, ferro, ouro, diamante e netherite. Cada nível tem mais espaço e mais casas de módulo.'
+            'A de ferro leva 8 barras de ferro em volta da mochila comum, na mesa de trabalho. Os itens continuam dentro.'
+            'A de ouro leva 8 de ouro em volta da de ferro, e a de diamante 8 diamantes em volta da de ouro.'
             ''
             'Objetivo: 1 mochila de ferro.'
         ); item = 'sophisticatedbackpacks:iron_backpack'; p = 'minecraft:gold_ingot'; n = 4 }
         @{ t = 'Mochila de diamante'; depois = 'Mochila maior'; marco = $true; sub = 'Nível máximo'; d = @(
-            'A &emochila de diamante&r já guarda mais que vários baús juntos.'
-            ''
-            'Dica: a &emelhoria de pilha&r deixa cada casa guardar muito mais itens que 64.'
+            'A mochila de diamante tem muito espaço. Ela sai da de ouro com 8 diamantes em volta. A de netherite vem da de diamante na mesa de ferraria.'
+            'Dica: o &eMódulo de Empilhamento&r faz cada casa guardar mais itens por pilha (base do módulo e 8 blocos de ferro).'
             ''
             'Objetivo: 1 mochila de diamante.'
         ); item = 'sophisticatedbackpacks:diamond_backpack' }
         @{ t = 'Baú que cresce'; marco = $true; depois = 'Arrumar o inventário'; sub = 'Sophisticated Storage'; d = @(
-            'Os &ebaús e barris&r do Sophisticated Storage recebem as mesmas ideias da mochila: melhorias de coleta, compactar, filtrar.'
-            ''
-            'Eles sobem de nível (ferro, ouro, diamante, netherite) com um &eitem de melhoria de nível&r: clique no baú com ele e &aos itens não saem&r.'
+            'Os &ebaús e barris&r do Sophisticated Storage aceitam módulos como a mochila (coleta, filtro, compactação).'
+            'Para subir de nível, faça a &eAtualização de Nível Básico para Ferro&r (8 barras de ferro e 1 alavanca) e clique com ela no baú colocado. Os itens continuam dentro.'
             ''
             'Objetivo: 1 baú do Sophisticated Storage.'
         ); item = 'sophisticatedstorage:chest'; p = 'sophisticatedstorage:basic_to_iron_tier_upgrade' }
         @{ t = 'Barril de um item só'; depois = 'Baú que cresce'; opcional = $true; sub = 'Gaveta'; d = @(
-            'O &ebarril limitado&r guarda muitas unidades de poucos tipos de item, e mostra na frente o que tem dentro.'
-            ''
-            'Clique na frente para guardar; clique com o botão esquerdo para tirar.'
+            'O &eBarril Limitado&r mostra na frente o que tem dentro e guarda poucos tipos de item. Aperte &eR&r no barril para ver a receita e &eU&r para ver as versões.'
             ''
             'Objetivo: 1 barril limitado.'
         ); item = 'sophisticatedstorage:limited_barrel_1' }
         @{ t = 'Mudar o baú de lugar'; depois = 'Baú que cresce'; opcional = $true; d = @(
-            'A &efita de empacotar&r deixa você quebrar um baú cheio e levar ele com tudo dentro.'
-            ''
-            'Ou use o &eCarry On&r: mãos vazias, Shift e botão direito no baú.'
+            'A &eFita de Empacotamento&r (1 bola de gosma e 1 papel) serve para levar um baú ou barril com os itens dentro. Ela tem usos limitados: passe o mouse sobre ela para ver.'
+            'Outra opção é o &eCarry On&r: mãos vazias, Shift e botão direito no baú.'
             ''
             'Objetivo: 1 fita de empacotar.'
         ); item = 'sophisticatedstorage:packing_tape' }
         @{ t = 'Baú de ferro'; marco = $true; depois = 'Arrumar o inventário'; sub = 'Iron Chests'; d = @(
-            'O &eIron Chests&r tem baús maiores: cobre, ferro, ouro, diamante, cristal (mostra os itens por fora) e obsidiana (não explode).'
-            ''
-            'Use os &eupgrades&r do mod no baú comum para trocar de nível sem tirar os itens.'
+            'O &eIron Chests&r tem baús maiores: cobre, ferro, ouro, diamante, cristal e obsidiana.'
+            'O de cobre leva 8 barras de cobre em volta de um baú de madeira. O de ferro leva 4 barras de ferro e 4 vidros em volta do baú de cobre.'
+            'Aperte &eR&r no baú para ver as receitas dos outros níveis.'
             ''
             'Objetivo: 1 baú de ferro.'
         ); item = 'ironchest:iron_chest' }
         @{ t = 'Terminal de itens'; depois = 'Arrumar o inventário'; marco = $true; sub = 'Tom''s Simple Storage'; d = @(
-            'Muitos baús? O &eterminal&r mostra &atodos os itens de todos os baús&r em uma tela só, com busca.'
-            ''
-            'Como montar: um &econector de inventário&r encostado nos baús, ligado por &ecabos&r até o terminal.'
-            ''
+            'Muitos baús? O &eTerminal de Armazenamento&r mostra &atodos os itens dos baús ligados&r em uma tela só, com busca.'
+            'Como montar: um &eConector de Inventário&r encostado nos baús, ligado por &eCabos de Inventário&r até o terminal. Aperte &eR&r em cada um para ver as receitas.'
             'Digite o nome na busca e tire o que quiser, sem abrir baú por baú.'
             ''
             'Objetivo: 1 terminal de itens.'
         ); item = 'toms_storage:storage_terminal'; p = 'toms_storage:inventory_cable'; n = 16 }
         @{ t = 'Conector de inventário'; depois = 'Terminal de itens'; d = @(
-            'O &econector&r é o coração da rede: tudo o que encosta nele, ou nos cabos ligados a ele, entra no terminal.'
+            'O &eConector de Inventário&r é o coração da rede: os baús ligados a ele, ou aos cabos dele, aparecem no terminal. Receita: 4 tábuas, 2 baús, 1 comparador, 1 diamante e 1 pérola do Ender (aperte &eR&r).'
             ''
             'Objetivo: 1 conector de inventário.'
         ); item = 'toms_storage:inventory_connector' }
         @{ t = 'Terminal com mesa'; depois = 'Terminal de itens'; d = @(
-            'O &eterminal de criação&r junta o terminal com uma mesa de trabalho que &apega os ingredientes direto dos baús&r.'
+            'O &eTerminal de Criação&r junta o terminal com uma mesa de trabalho. Receita: terminal de armazenamento, 4 diamantes e 4 mesas de trabalho (aperte &eR&r).'
             ''
             'Objetivo: 1 terminal de criação.'
         ); item = 'toms_storage:crafting_terminal' }
         @{ t = 'Terminal sem fio'; depois = 'Terminal de itens'; opcional = $true; d = @(
-            'O &eterminal sem fio&r abre a rede de baús de longe. Clique com ele no terminal para ligar.'
-            ''
-            'A tecla &eAlt + B&r abre o terminal sem fio que está no seu inventário.'
+            'O &eTerminal Sem Fio&r aumenta o alcance para abrir o terminal da rede. Passe o mouse sobre ele para ver o alcance.'
+            'A tecla &eAlt + B&r abre o terminal. A versão avançada se liga a um terminal com Shift e botão direito nele.'
             ''
             'Objetivo: 1 terminal sem fio.'
         ); item = 'toms_storage:wireless_terminal' }
         @{ t = 'Barril de ferro'; depois = 'Baú que cresce'; d = @(
-            'Barris e baús do Sophisticated Storage sobem de nível com &emelhorias de nível&r: cobre, ferro, ouro, diamante, netherita.'
+            'Barris e baús do Sophisticated Storage sobem de nível: cobre, ferro, ouro, diamante e netherita. O barril de ferro leva 8 barras de ferro em volta de um barril comum.'
             ''
             'Objetivo: 1 barril de ferro.'
         ); item = 'sophisticatedstorage:iron_barrel' }
         @{ t = 'Fita de mudança'; depois = 'Baú que cresce'; d = @(
-            'A &efita de empacotar&r fecha o baú: quebre e ele sai &acom tudo dentro&r. Ótimo para mudar de casa.'
+            'A &eFita de Empacotamento&r serve para mudar um baú ou barril de lugar com os itens dentro. Ótimo para mudar de casa. Receita: 1 bola de gosma e 1 papel.'
             ''
             'Objetivo: 1 fita de empacotar.'
         ); item = 'sophisticatedstorage:packing_tape' }
         @{ t = 'Controlador'; depois = 'Barril de ferro'; marco = $true; sub = 'Organiza tudo sozinho'; d = @(
-            'O &econtrolador&r junta todos os baús e barris encostados: coloque itens nele e eles vão para o baú certo.'
+            'O &eControlador de Armazenamento&r junta os baús e barris dentro do alcance dele: coloque itens nele e eles vão para onde cabem. Aperte &eR&r no item para ver a receita.'
             ''
             'Objetivo: 1 controlador.'
         ); item = 'sophisticatedstorage:controller' }
         @{ t = 'Baú de diamante'; depois = 'Baú de ferro'; d = @(
-            'Os baús do Iron Chests vão do ferro ao &ediamante&r, &ecristal&r (dá para ver dentro) e &eobsidiana&r (aguenta explosão).'
+            'Os baús do Iron Chests vão do ferro ao &ediamante&r, depois &ecristal&r e &eobsidiana&r. O de diamante sai do de ouro (aperte &eR&r para ver).'
             ''
             'Objetivo: 1 baú de diamante.'
         ); item = 'ironchest:diamond_chest' }
         @{ t = 'Melhorar baú colocado'; depois = 'Baú de ferro'; d = @(
-            'Clique com a &emelhoria de baú&r em um baú já colocado: ele sobe de nível sem tirar nada de dentro.'
+            'Clique com a melhoria em um baú já colocado: ele sobe de nível sem tirar nada de dentro. A de madeira para ferro leva 8 barras de ferro e 1 tábua.'
             ''
             'Objetivo: 1 melhoria de baú de madeira para ferro.'
         ); item = 'ironchest:wood_to_iron_chest_upgrade' }
     ) }
     @{ t = 'Cozinha e fazenda'; g = 'Começo'; icone = 'farmersdelight:cooking_pot'; sub = 'Comer bem deixa você mais forte'; m = @(
         @{ t = 'Variedade dá vida'; mod = @('cf:277616'); marco = $true; sub = 'Spice of Life'; d = @(
-            'Comer sempre a mesma coisa não compensa: cada comida &enova&r que você prova pela primeira vez dá &acorações extras para sempre&r.'
+            'Comer sempre a mesma coisa não ajuda. Cada comida &enova&r que você prova pela primeira vez conta para ganhar &acorações extras&r (mod Spice of Life).'
             ''
-            'Passe o mouse em uma comida: o texto diz se você já comeu. Segure uma comida para ver na barra de fome quanto ela enche (&eAppleSkin&r).'
+            'Passe o mouse em uma comida no inventário: o texto diz se você já comeu e se ela ajuda a ganhar corações.'
             ''
-            'Duas receitas com os mesmos ingredientes? Um botão aparece em cima do resultado para escolher qual fazer (&ePolymorph&r).'
+            'Segure uma comida para ver na barra de fome quanto ela enche (&eAppleSkin&r).'
+            ''
+            'Duas receitas com os mesmos ingredientes? Um botão aparece perto do resultado para escolher qual fazer (&ePolymorph&r).'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Livro do Croptopia'; depois = 'Variedade dá vida'; opcional = $true; sub = 'Tutorial do mod'; d = @(
             'O &eguia do Croptopia&r lista as plantações novas, onde achar cada semente e as receitas.'
             ''
-            'Pegue o seu como prêmio desta missão.'
+            'Pegue o seu como prêmio desta missão. Para fazer outro: mesa de trabalho com 3 plantações e 1 livro.'
             ''
             'Clique em &aConcluir&r.'
         ); p = 'croptopia:guide' }
         @{ t = 'Faca'; depois = 'Variedade dá vida'; sub = 'Farmer''s Delight'; d = @(
-            'A cozinha do &eFarmer''s Delight&r começa com uma &efaca&r. A mais simples é a de sílex (aperte &eR&r nela, no JEI).'
+            'A cozinha do &eFarmers Delight&r começa com uma &efaca&r. A mais simples é a &eFaca de sílex&r: na mesa de trabalho, 1 sílex em cima de 1 graveto.'
             ''
-            'Segredo: quebre &egrama alta&r, trigo ou arroz com a faca para ganhar &apalha&r. Com a mão não cai.'
+            'Quebre &egrama alta&r, trigo maduro ou arroz maduro com a faca para ter chance de ganhar &aPalha&r. Com a mão não cai.'
             ''
-            'Objetivo: fazer 1 faca de sílex.'
+            'Aperte &eR&r na faca para ver a receita no JEI.'
+            ''
+            'Objetivo: fazer 1 Faca de sílex.'
         ); item = 'farmersdelight:flint_knife'; p = 'farmersdelight:straw'; n = 8 }
         @{ t = 'Tábua de corte'; depois = 'Faca'; d = @(
-            'Coloque um ingrediente na &etábua de corte&r com o botão direito e clique de novo com a &efaca&r para fatiar carne, peixe e verdura.'
+            'Na mesa de trabalho, ponha 2 gravetos na coluna da esquerda e 4 tábuas ao lado (2 por fileira). Sai a &eTábua de corte&r.'
             ''
-            'Funciona com outras ferramentas: um &emachado&r em um tronco na tábua dá tábuas e &acasca de árvore&r.'
+            'Coloque a tábua no chão, clique com um ingrediente para deixar em cima e clique de novo com a &efaca&r na mão para fatiar carne, peixe e verdura.'
             ''
-            'Objetivo: fazer 1 tábua de corte.'
+            'Com um &emachado&r no lugar da faca, um tronco vira tábuas e casca de árvore.'
+            ''
+            'Objetivo: fazer 1 Tábua de corte.'
         ); item = 'farmersdelight:cutting_board'; p = 'farmersdelight:iron_knife' }
         @{ t = 'Fogão'; depois = 'Variedade dá vida'; d = @(
-            'O &efogão&r assa até 6 comidas na chapa de cima, sem gastar carvão.'
+            'Faça o &eFogão&r na mesa de trabalho: 3 barras de ferro em cima, blocos de tijolos em volta e 1 fogueira embaixo, no meio.'
             ''
-            'É também a melhor fonte de calor para colocar a &epanela&r ou a &efrigideira&r em cima.'
+            'Ele assa comidas em cima, sem gastar carvão em cada uma. A Panela e a Frigideira funcionam em cima dele.'
             ''
-            'Objetivo: fazer 1 fogão.'
+            'Aperte &eR&r no Fogão para ver a receita.'
+            ''
+            'Objetivo: fazer 1 Fogão.'
         ); item = 'farmersdelight:stove'; p = 'minecraft:coal'; n = 8 }
         @{ t = 'Cozinha'; depois = 'Fogão'; marco = $true; sub = 'A panela'; d = @(
-            'Coloque a &epanela&r em cima de uma fonte de calor (fogão, fogueira ou magma) para cozinhar até 6 ingredientes juntos.'
+            'A &ePanela&r cozinha vários ingredientes juntos e precisa de calor embaixo dela. Serve o &eFogão&r, a magma ou um caldeirão de lava.'
             ''
-            'Alguns pratos pedem &etigela&r ou &egarrafa&r no espaço do recipiente.'
+            'Para fazer: 1 pá de madeira, 1 balde de água, tijolos e barras de ferro. Aperte &eR&r na Panela para ver o desenho.'
             ''
-            'Quebrou a panela com comida dentro? &aA comida vai junto&r: dá para levar em viagens.'
+            'Abra a Panela, ponha os ingredientes e, se a receita pedir, uma tigela ou garrafa no espaço de recipiente.'
             ''
-            'Objetivo: fazer 1 panela de cozinha.'
+            'Quebrou a Panela com comida dentro? A comida vai junto no item.'
+            ''
+            'Objetivo: fazer 1 Panela.'
         ); item = 'farmersdelight:cooking_pot'; p = 'minecraft:bowl'; n = 8 }
         @{ t = 'Frigideira'; depois = 'Fogão'; d = @(
-            'A &efrigideira&r frita uma comida por vez.'
+            'A &eFrigideira&r frita uma comida por vez. Receita: 4 barras de ferro e 1 tijolo na mesa de trabalho (aperte &eR&r para ver).'
             ''
-            'No chão: coloque em cima de um fogão ou fogueira e clique com a comida.'
-            'Na mão: perto de um fogo, segure a frigideira em uma mão e a comida crua na outra, e segure o botão direito.'
+            'Ela precisa de calor embaixo, como o &eFogão&r. Coloque-a em cima, abra e ponha a comida.'
             ''
-            'Objetivo: fazer 1 frigideira.'
+            'Objetivo: fazer 1 Frigideira.'
         ); item = 'farmersdelight:skillet'; p = 'farmersdelight:bacon_and_eggs'; n = 2 }
         @{ t = 'Banquete'; depois = 'Cozinha'; opcional = $true; d = @(
-            'Vários pratos grandes, como o &efrango assado&r, viram um &ebloco&r na mesa.'
+            'Alguns pratos grandes viram um &ebloco&r para dividir. O &eFrango recheado&r pede cebola, ovo, pão, 2 cenouras, frango assado, 2 batatas assadas e uma tigela.'
             ''
-            'Clique com uma &etigela&r vazia para servir uma porção. Bolos e tortas se cortam com a &efaca&r. Ótimo para dividir com os amigos.'
+            'Coloque o bloco na mesa e clique com uma &etigela&r vazia para servir uma porção.'
             ''
-            'Objetivo: fazer 1 bloco de frango assado.'
+            'Aperte &eR&r no item para ver todos os ingredientes.'
+            ''
+            'Objetivo: fazer 1 Frango recheado.'
         ); item = 'farmersdelight:roast_chicken_block'; p = 'farmersdelight:sweet_berry_cheesecake' }
         @{ t = 'Terra rica'; depois = 'Variedade dá vida'; sub = 'Plantas crescem mais rápido'; d = @(
-            'O &ecomposto orgânico&r colocado no chão vira &aterra rica&r com o tempo. Fica mais rápido no sol, perto de água ou de cogumelos.'
+            'O &eComposto orgânico&r vira &aSolo rico&r quando fica um tempo no chão. Receita: terra, restos de comida e palha, mais farinha de osso (aperte &eR&r para ver a lista).'
             ''
-            'Are a terra rica com a enxada: as plantas crescem &amais rápido&r e ela &anão estraga&r se alguém pular em cima.'
+            'O Solo rico dá uma chance de acelerar o que está plantado nele e não vira terra seca se alguém pisar.'
             ''
-            'Objetivo: fazer 1 composto orgânico.'
+            'Objetivo: fazer 1 Composto orgânico.'
         ); item = 'farmersdelight:organic_compost'; p = 'farmersdelight:rich_soil'; n = 4 }
         @{ t = 'Colônia de cogumelos'; depois = 'Terra rica'; opcional = $true; d = @(
-            'Plante um cogumelo em cima de &eterra rica&r em lugar escuro: ele vira uma &ecolônia&r.'
+            'Plante um cogumelo no &eSolo rico&r em lugar escuro: ele pode virar uma &eColônia de cogumelos&r.'
             ''
-            'Use a &etesoura&r nela para colher cogumelos sem destruir a colônia.'
+            'Use a &etesoura&r na colônia para colher sem destruir.'
             ''
-            'Objetivo: ter 1 colônia de cogumelo marrom.'
+            'Não deu certo? Escureça o lugar e aperte &eU&r na colônia no JEI para ver como ela aparece.'
+            ''
+            'Objetivo: ter 1 Colônia de cogumelos marrons.'
         ); item = 'farmersdelight:brown_mushroom_colony'; p = 'farmersdelight:red_mushroom_colony' }
         @{ t = 'Arroz e tomate'; depois = 'Faca'; sub = 'Plantas diferentes'; d = @(
-            'O &earroz&r se planta na terra &edebaixo de um bloco de água&r, nunca em terra arada seca.'
+            'O &eArroz&r se planta na terra &edebaixo de água rasa&r: ponha a semente no fundo de um espaço com 1 bloco de água.'
             ''
-            'Objetivo: 4 arroz.'
+            'Colha quando estiver crescido e ganhe também palha com a faca.'
+            ''
+            'Objetivo: 4 Arroz.'
         ); item = 'farmersdelight:rice'; q = 4; p = 'farmersdelight:rope'; n = 8 }
         @{ t = 'Tomate na corda'; depois = 'Arroz e tomate'; d = @(
-            'O &etomate&r sobe por &ecorda&r: pendure corda em cima do pé para ele crescer e dar mais tomates.'
+            'O &eTomate&r cresce em &eCorda&r: pendure a corda em cima do pé e o tomate sobe por ela.'
+            ''
+            'Corda: 2 palhas na mesa de trabalho, uma em cima da outra, dão 4 cordas. Ponha em cima da muda.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Estações do ano'; depois = 'Variedade dá vida'; marco = $true; sub = 'Serene Seasons'; d = @(
-            'O mundo tem &eprimavera, verão, outono e inverno&r. No inverno os dias são mais curtos e neva.'
+            'O mundo tem &eprimavera, verão, outono e inverno&r. As plantas só crescem bem em certas estações: passe o mouse na semente para ver quais.'
             ''
-            'Cada planta cresce bem só em certas estações. Passe o mouse na semente para ver quais.'
+            'Truque: um bloco de &evidro&r em cima da plantação (estufa) deixa ela crescer o ano todo.'
             ''
-            'Truque: plantação com &evidro&r em cima (estufa) ou no subsolo cresce o ano inteiro.'
+            'O &eCalendário&r mostra a estação. Receita: 1 relógio no meio e 8 papéis em volta.'
             ''
-            'O &ecalendário&r mostra a estação e quantos dias faltam para a próxima.'
-            ''
-            'Objetivo: fazer 1 calendário.'
+            'Objetivo: fazer 1 Calendário.'
         ); item = 'sereneseasons:calendar'; p = 'minecraft:glass'; n = 16 }
         @{ t = 'Sensor de estação'; depois = 'Estações do ano'; opcional = $true; d = @(
-            'O &esensor de estação&r manda sinal de &eredstone&r conforme a estação. Serve para ligar luzes ou máquinas na época certa.'
+            'O &eSensor de estações&r manda sinal de redstone conforme a estação. Serve para ligar luzes ou máquinas na época certa.'
             ''
-            'Objetivo: fazer 1 sensor de estação.'
+            'Receita: precisa de 1 Calendário, 3 vidros, 2 quartzos e 3 lajes de pedra. Aperte &eR&r para ver.'
+            ''
+            'Objetivo: fazer 1 Sensor de estações.'
         ); item = 'sereneseasons:season_sensor'; p = 'minecraft:redstone'; n = 8 }
         @{ t = 'Frutas do mundo'; depois = 'Variedade dá vida'; sub = 'Croptopia'; d = @(
-            'O &eCroptopia&r espalha dezenas de frutas, verduras e árvores frutíferas pelos biomas.'
+            'O &eCroptopia&r espalha frutas, verduras e árvores frutíferas pelos biomas. Coloque a fruta na mesa de trabalho para fazer a muda.'
             ''
-            'Achou uma planta nova? Coloque a fruta na mesa de trabalho para fazer &asementes&r. Nas árvores frutíferas, clique nas folhas maduras.'
+            'O &eSalt&r (sal) aparece em muitas receitas. Para fazer: derreta uma &eWater Bottle&r do Croptopia no forno ou no defumador.'
             ''
-            'O &esal&r aparece em muitas receitas: veja como fazer com &eR&r em cima dele.'
+            'Não achou a garrafa? Aperte &eR&r no Salt e siga a receita no JEI.'
             ''
-            'Objetivo: 4 sal.'
+            'Objetivo: 4 Salt.'
         ); item = 'croptopia:salt'; q = 4; p = 'croptopia:cooking_pot' }
         @{ t = 'Utensílios que não quebram'; depois = 'Frutas do mundo'; sub = 'Croptopia'; d = @(
-            'O Croptopia cozinha na &emesa de trabalho&r com 5 utensílios: pilão, prensa, panela, frigideira e faca.'
+            'O Croptopia cozinha na &emesa de trabalho&r com utensílios: Mortar and Pestle, Frying Pan, Cooking Pot, Food Press e outros.'
             ''
-            'Eles &anunca quebram&r: ficam na mesa depois de cada receita.'
+            'O &eMortar and Pestle&r é o mais simples: 1 tigela com 1 graveto em cima. Aperte &eR&r nos outros para ver as receitas.'
             ''
-            'Objetivo: fazer 1 pilão.'
+            'Objetivo: fazer 1 Mortar and Pestle.'
         ); item = 'croptopia:mortar_and_pestle'; p = 'croptopia:frying_pan' }
         @{ t = 'Comida do mundo todo'; depois = 'Variedade dá vida'; sub = 'Cultural Delights'; d = @(
-            'O &eCultural Delights&r traz milho, pepino, berinjela e abacate, espalhados por planícies, pântanos e selvas.'
+            'O &eCultural Delights&r traz milho, pepino, berinjela e abacate, achados em vários biomas.'
             ''
-            'O &ebarril&r do mod fermenta comidas como picles e queijo. Veja as receitas com &eU&r em cima dele.'
+            'O &eTonel&r tem 3 modos conforme o calor embaixo: fermentar (normal), destilar (quente) e esfriar (frio). Aperte &eU&r no Tonel para ver as receitas.'
             ''
-            'Objetivo: fazer 1 barril de fermentação do Cultural Delights.'
+            'Receita do Tonel: barras de ferro, lajes e tábuas de madeira e 1 favo de mel (aperte &eR&r).'
+            ''
+            'Objetivo: fazer 1 Tonel.'
         ); item = 'culturaldelights:vat'; p = 'culturaldelights:corn_cob'; n = 4 }
         @{ t = 'Armários de cozinha'; depois = 'Cozinha'; opcional = $true; sub = 'Storage Delight'; d = @(
-            'Gavetas, armários com porta de vidro e balcões em todas as madeiras, para a cozinha ficar organizada e bonita.'
+            'Gavetas, armários com porta de vidro e estantes do &eStorage Delight&r, em todas as madeiras.'
             ''
-            'Objetivo: fazer 1 gaveta de carvalho.'
+            'Para o armário com portas de vidro: lajes de madeira em volta, 1 alçapão no meio e vidraças dos lados.'
+            ''
+            'Objetivo: fazer 1 Gaveta de Carvalho.'
         ); item = 'storagedelight:oak_drawer'; p = 'storagedelight:oak_cabinet_with_glass_doors'; n = 2 }
         @{ t = 'Cozinha montada'; depois = 'Cozinha'; marco = $true; sub = 'Cooking for Blockheads'; d = @(
-            'A &emesa de cozinha&r mostra tudo o que dá para cozinhar com o que você tem no inventário e nos blocos ligados a ela.'
+            'A &eMesa de Culinária&r (Cooking for Blockheads) mostra tudo o que dá para cozinhar com o que há nos blocos da cozinha ao redor.'
             ''
-            'Encoste &egeladeira, armários, balcões e forno&r do mod na mesa (ou ligue com &episo de cozinha&r) para formar uma cozinha só.'
+            'Receita: 3 pedras, terracotta e o livro &eCulinária para Quadradões II&r no meio. Aperte &eR&r para ver.'
             ''
-            'Clique em um prato da lista e ele é feito na hora, sem procurar ingrediente baú por baú.'
+            'Encoste a &eGeladeira&r, Bancadas e o resto na Mesa. Para longe ou em cantos, use o &eConector de Cozinha&r e o &ePiso de Cozinha&r.'
             ''
-            'Objetivo: fazer 1 mesa de cozinha.'
+            'Abra a Mesa, clique em um prato para ver a receita e clique de novo para fazer.'
+            ''
+            'Objetivo: fazer 1 Mesa de Culinária.'
         ); item = 'cookingforblockheads:cooking_table'; p = 'cookingforblockheads:white_fridge' }
         @{ t = 'Água e leite sem fim'; depois = 'Cozinha montada'; d = @(
-            'A &epia&r ligada à cozinha dá &aágua infinita&r para as receitas.'
+            'A &ePia&r ligada à cozinha fornece água para as receitas. Receita: balde de água, terracotta e barras de ferro (aperte &eR&r).'
             ''
-            'Leite infinito: coloque um &epote de leite&r no chão, leve uma vaca para cima e derrube uma &ebigorna&r nela. Ela vira uma &evaca no pote&r.'
+            'Para leite, faça uma &eJarra de Leite&r: vidro, tábua e 1 balde de leite.'
             ''
-            'Objetivo: fazer 1 pia.'
+            'Ideia: coloque a Jarra no chão, ponha uma vaca em cima e derrube uma bigorna nela. Vira &eVaca em um pote&r, que gera leite devagar.'
+            ''
+            'Objetivo: fazer 1 Pia.'
         ); item = 'cookingforblockheads:sink'; p = 'cookingforblockheads:milk_jar' }
         @{ t = 'Melhorias da geladeira'; depois = 'Cozinha montada'; opcional = $true; d = @(
-            'Clique na geladeira com a &eunidade de gelo&r para ter gelo e neve infinitos nas receitas.'
+            'A &eUnidade de Gelo&r dá neve e gelo para as receitas. Ela é uma melhoria: ponha na Geladeira da cozinha.'
             ''
-            'Veja as outras melhorias do forno e da geladeira com &eU&r em cima delas.'
+            'Receita: 3 bolas de neve, 2 barras de ferro e 1 comparador.'
             ''
-            'Objetivo: fazer 1 unidade de gelo.'
+            'Veja as outras melhorias com &eU&r no item (a Unidade de Aquecimento esquenta o forno com energia).'
+            ''
+            'Objetivo: fazer 1 Unidade de Gelo.'
         ); item = 'cookingforblockheads:ice_unit'; p = 'cookingforblockheads:heating_unit' }
         @{ t = 'Vaso de planta'; depois = 'Terra rica'; sub = 'Botany Pots'; d = @(
-            'O &evaso&r planta lavoura e até árvore em &aum bloco só&r, dentro de casa e sem água.'
+            'O &eVaso de Botânica&r planta lavoura e até árvore em &aum bloco só&r, sem precisar de água do lado.'
             ''
-            'Coloque terra dentro (areia para cacto), depois a semente. Quando crescer, clique para colher.'
+            'Coloque o vaso, clique com terra (areia para cacto) e depois com a semente. Quando crescer, clique para colher.'
             ''
-            'Terra rica dentro do vaso faz crescer mais rápido.'
+            'Receita: 5 terracotta em volta de 1 vaso de flor (aperte &eR&r para ver o desenho).'
             ''
-            'Objetivo: fazer 1 vaso de planta.'
+            'Objetivo: fazer 1 Vaso de Botânica.'
         ); item = 'botanypots:terracotta_botany_pot'; p = 'farmersdelight:rich_soil'; n = 2 }
         @{ t = 'Vaso que colhe sozinho'; depois = 'Vaso de planta'; marco = $true; sub = 'Botany Pots'; d = @(
-            'O &evaso com funil&r colhe e replanta &asozinho para sempre&r. Coloque em cima de um baú: a colheita vai para dentro.'
+            'O &eVaso de Botânica com Funil&r joga a colheita para um baú colocado embaixo ou ao lado.'
             ''
-            'Dez vasos desses em cima de baús viram uma fazenda que nunca para.'
+            'Para fazer: 1 Vaso de Botânica e 1 funil, juntos na mesa de trabalho.'
             ''
-            'Objetivo: fazer 1 vaso com funil.'
+            'Dez vasos assim em cima de baús viram uma fazenda que não precisa de você.'
+            ''
+            'Objetivo: fazer 1 Vaso de Botânica com Funil.'
         ); item = 'botanypots:terracotta_hopper_botany_pot'; p = 'minecraft:hopper'; n = 2 }
         @{ t = 'Comida de viagem'; depois = 'Cozinha'; opcional = $true; sub = 'Ocean''s, End''s e Twilight Delight'; d = @(
-            'Explorar libera pratos novos com efeitos bons:'
+            'Explorar libera pratos novos de vários mods:'
             ''
-            '&eOcean''s Delight&r: lula, baiacu e sopas do mar.'
+            '&eOceans Delight&r: pratos do mar, como lula.'
             ''
-            '&eEnd''s Delight&r: fruta do coro e pratos do End.'
+            '&eEnds Delight&r: pratos do End.'
             ''
             '&eTwilight Delight&r: comidas da Twilight Forest.'
             ''
-            'Objetivo: 1 anel de lula.'
+            'Aperte &eR&r em um prato no JEI para ver os ingredientes e o fogo (Panela, Fogão).'
+            ''
+            'Objetivo: ter 1 Squid Rings.'
         ); item = 'oceansdelight:squid_rings' }
         @{ t = 'Cortadora do Create'; depois = 'Tábua de corte'; opcional = $true; sub = 'Slice and Dice'; d = @(
-            'A &ecortadora&r faz o trabalho da tábua de corte com a rotação do Create. Dê uma &efaca&r para ela e mande os ingredientes por baixo.'
+            'O &eFatiador&r (Slicer) faz o trabalho da tábua de corte usando a rotação do Create. Receita: engrenagem, caixa de andesito e mesa giratória (aperte &eR&r).'
             ''
-            'Segure &eW&r em cima das peças para ver a animação.'
+            'Dê a ele uma &efaca&r clicando com o botão direito. Segure &eW&r em cima do bloco para ver o tutorial (Ponder).'
             ''
-            'Objetivo: fazer 1 cortadora.'
+            'Objetivo: fazer 1 Fatiador.'
         ); item = 'sliceanddice:slicer'; p = 'sliceanddice:sprinkler'; n = 2 }
         @{ t = 'Aspersor'; depois = 'Cortadora do Create'; opcional = $true; sub = 'Slice and Dice'; d = @(
-            'O &easpersor&r embaixo de um cano com água molha a plantação sozinho.'
+            'O &eAspersor&r fica embaixo de um cano com líquido e espalha esse líquido em volta. Com água, molha a plantação.'
             ''
-            'Objetivo: fazer 1 aspersor.'
+            'Segure &eW&r no Aspersor para ver o tutorial.'
+            ''
+            'Receita: barras de ferro e 4 placas de cobre com um cano de fluido (aperte &eR&r).'
+            ''
+            'Objetivo: fazer 1 Aspersor.'
         ); item = 'sliceanddice:sprinkler' }
         @{ t = 'Cozinha automática'; mod = @('create-central-kitchen'); depois = 'Cortadora do Create'; opcional = $true; sub = 'Create: Central Kitchen'; d = @(
-            'Com o &eCentral Kitchen&r, as máquinas do Create (braço mecânico, depositante) cozinham as receitas do Farmer''s Delight sozinhas.'
+            'O &eCreate: Central Kitchen&r deixa as máquinas do Create ajudarem na cozinha, como braço mecânico e depositante em volta das panelas do Farmers Delight.'
             ''
-            'Um &equeimador de blaze&r embaixo da panela acelera o cozimento. Segure &eW&r nos itens para ver como montar.'
+            'Veja os itens do mod no JEI (aperte &eU&r em uma panela). Se o item tiver tutorial, segure &eW&r para ver.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Plantar minério'; depois = 'Vaso de planta'; opcional = $true; sub = 'Mystical Agriculture'; d = @(
             'O &eMystical Agriculture&r planta minério como se fosse trigo.'
             ''
-            'Comece minerando &einferium&r nas cavernas. A essência dele faz as primeiras sementes. Veja o caminho todo com &eU&r em cima da essência.'
+            'Comece com a &eEssência de Inferium&r: ela sai ao fundir o minério de inferium no forno e de outras fontes. Aperte &eU&r no item para ver o caminho todo.'
             ''
-            'Objetivo: 8 essências de inferium.'
+            'Objetivo: 8 Essências de Inferium.'
         ); item = 'mysticalagriculture:inferium_essence'; q = 8; p = 'mysticalagriculture:prosperity_seed_base'; n = 2 }
         @{ t = 'Diário de comidas'; depois = 'Variedade dá vida'; sub = 'Spice of Life'; d = @(
-            'O &ediário de comidas&r mostra quantas comidas diferentes você já provou e quanto falta para o próximo &acoração extra&r.'
+            'O &eFood Book&r mostra quantas comidas você já provou e quantas faltam para o próximo coração extra.'
             ''
-            'Objetivo: fazer 1 diário de comidas.'
+            'Receita: 1 livro e 1 cenoura na mesa de trabalho.'
+            ''
+            'Objetivo: fazer 1 Food Book.'
         ); item = 'solcarrot:food_book' }
         @{ t = 'Corações extras'; mod = @('cf:277616'); depois = 'Diário de comidas'; marco = $true; sub = 'Mais vida'; d = @(
-            'Cada tanto de &ecomidas novas&r que você prova dá um &acoração a mais&r de vida, para sempre.'
+            'Conforme você prova comidas diferentes, ganha &acorações extras&r de vida. Uma mensagem avisa quando isso acontece.'
             ''
-            'Comer sempre a mesma coisa não conta. Varie: é o motivo de existir tanta receita no pack.'
+            'Comer a mesma coisa de novo não conta. Abra o Food Book para ver quantas faltam.'
             ''
-            'Ganhou seu primeiro coração extra? Clique em &aConcluir&r.'
+            'Ganhou o primeiro coração extra? Clique em &aConcluir&r.'
         ) }
         @{ t = 'Prensa de comida'; depois = 'Utensílios que não quebram'; d = @(
-            'A &eprensa de comida&r do Croptopia faz óleo, suco e massa. Também fica na mesa sem quebrar.'
+            'A &eAll Purpose Food Press&r do Croptopia faz óleo, suco e massa. Receita: 1 funil no meio e 1 pistão em cima e embaixo.'
             ''
-            'Objetivo: fazer 1 prensa de comida.'
+            'Objetivo: fazer 1 All Purpose Food Press.'
         ); item = 'croptopia:food_press' }
         @{ t = 'Queijo'; depois = 'Prensa de comida'; opcional = $true; d = @(
-            'O &equeijo&r entra em pizza, lasanha e muitas outras receitas. Veja como fazer com &eR&r.'
+            'O &eCheese&r entra em pizza e outras receitas. Na mesa de trabalho: 1 Cooking Pot do Croptopia, 1 leite e 1 sal (Salt).'
             ''
-            'Objetivo: 4 queijos.'
+            'Aperte &eR&r no queijo para ver o que mais pode ser usado.'
+            ''
+            'Objetivo: 4 Cheese.'
         ); item = 'croptopia:cheese'; q = 4 }
         @{ t = 'Pizza'; depois = 'Queijo'; opcional = $true; d = @(
-            'Uma das comidas que mais enchem. Ótima para quem vai explorar.'
+            'Uma das comidas que mais enchem. Na mesa de trabalho: massa, queijo, tomate e a Frying Pan do Croptopia.'
             ''
-            'Objetivo: fazer 1 pizza.'
+            'Se faltar massa, aperte &eR&r na Pizza e siga a receita no JEI.'
+            ''
+            'Objetivo: fazer 1 Pizza.'
         ); item = 'croptopia:pizza'; p = 'croptopia:cheese'; n = 4 }
         @{ t = 'Balcão e torradeira'; depois = 'Cozinha montada'; d = @(
-            'O &ebalcão&r guarda ingredientes e conta como parte da cozinha.'
+            'A &eBancada de Cozinha&r guarda ingredientes e conta como parte da cozinha.'
             ''
-            'Objetivo: fazer 1 balcão.'
+            'Receita: 3 pedras em cima, 1 baú de madeira e terracotta em volta (aperte &eR&r).'
+            ''
+            'Objetivo: fazer 1 Bancada de Cozinha.'
         ); item = 'cookingforblockheads:counter'; p = 'cookingforblockheads:toaster' }
         @{ t = 'Torradeira'; depois = 'Balcão e torradeira'; opcional = $true; d = @(
-            'A &etorradeira&r faz torrada e esquenta comida.'
+            'A &eTorradeira&r transforma pão em torrada.'
             ''
-            'Objetivo: fazer 1 torradeira.'
+            'Receita: ferro, 1 alçapão de ferro, 1 balde de lava e 1 botão de pedra. Aperte &eR&r para ver o desenho.'
+            ''
+            'Objetivo: fazer 1 Torradeira.'
         ); item = 'cookingforblockheads:toaster' }
         @{ t = 'Porta-temperos'; depois = 'Balcão e torradeira'; opcional = $true; d = @(
-            'O &eporta-temperos&r na parede guarda temperos ao alcance da cozinha.'
+            'O &ePorta-temperos&r guarda temperos e ingredientes ao alcance da cozinha.'
             ''
-            'Objetivo: fazer 1 porta-temperos.'
+            'Receita: 2 lajes de madeira lado a lado.'
+            ''
+            'Objetivo: fazer 1 Porta-temperos.'
         ); item = 'cookingforblockheads:spice_rack' }
         @{ t = 'Gavetas'; depois = 'Armários de cozinha'; d = @(
-            'As &egavetas&r do Storage Delight guardam itens e enfeitam. Cada madeira tem a sua.'
+            'As &eGavetas&r do Storage Delight guardam itens e enfeitam a cozinha. Cada madeira tem a sua.'
             ''
-            'Objetivo: fazer 1 gaveta com porta.'
+            'Receita da com porta: 5 lajes e 4 alçapões de carvalho (aperte &eR&r para ver o desenho).'
+            ''
+            'Objetivo: fazer 1 Gaveta de Carvalho com Porta.'
         ); item = 'storagedelight:oak_drawer_with_door' }
         @{ t = 'Estante com porta'; depois = 'Gavetas'; opcional = $true; d = @(
             'Estantes e armários com porta para o escritório e a biblioteca.'
             ''
-            'Objetivo: fazer 1 estante com porta.'
+            'Receita: uma estante de livros, 1 alçapão e lajes de carvalho em volta (aperte &eR&r).'
+            ''
+            'Objetivo: fazer 1 Estante de Livros de Carvalho com Porta.'
         ); item = 'storagedelight:oak_bookshelf_with_door' }
         @{ t = 'Vaso bonito'; depois = 'Vaso de planta'; opcional = $true; d = @(
-            'O vaso existe em &etijolo&r, pedra, deepslate e outros. O &evaso encerado&r não deixa ninguém mexer na planta.'
+            'O Vaso de Botânica existe em &etijolos&r, pedra, deepslate e outros materiais.'
             ''
-            'Objetivo: fazer 1 vaso de tijolo.'
+            'Troque o terracotta da receita por tijolos (aperte &eR&r para ver o desenho).'
+            ''
+            'Objetivo: fazer 1 Vaso de Botânica de Tijolos.'
         ); item = 'botanypots:bricks_botany_pot' }
         @{ t = 'Vaso de pedra'; depois = 'Vaso bonito'; opcional = $true; d = @(
-            'Vaso de &etijolo de pedra&r com funil, para uma fazenda de vasos bonita no porão.'
+            'Faça um Vaso de Botânica de &etijolos de pedra&r com funil para decorar o porão.'
             ''
-            'Objetivo: fazer 1 vaso de tijolo de pedra com funil.'
+            'Na mesa de trabalho: o vaso de tijolos de pedra e 1 funil juntos.'
+            ''
+            'Objetivo: fazer 1 Vaso de Botânica com Funil de Tijolos de Pedra.'
         ); item = 'botanypots:stone_bricks_hopper_botany_pot' }
         @{ t = 'Fazendeiros espertos'; depois = 'Variedade dá vida'; mod = @('smarter-farmers-farmers-replant'); sub = 'Smarter Farmers'; d = @(
-            'Os &efazendeiros da vila&r colhem e &areplantam&r sozinhos, sem pisotear a plantação.'
+            'O mod &eSmarter Farmers&r deixa os &efazendeiros das vilas&r mais espertos no trabalho com as plantações.'
             ''
-            'Uma vila com fazendeiro vira uma fazenda que nunca para.'
+            'Visite uma vila e observe um fazendeiro trabalhando.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Uva de vinhedo'; depois = 'Variedade dá vida'; sub = 'Let''s Do Vinery'; d = @(
-            'O &eVinery&r traz uvas, maçãs e cerejas para fazer sucos e vinhos.'
+            'O &eVinery&r traz uvas, maçãs e vinhos.'
             ''
-            'Ache &esementes de uva&r em arbustos de uva selvagem e plante.'
+            'Colha uma &eUva Vermelha&r de uma videira e coloque na mesa de trabalho para fazer a muda. Aperte &eR&r na muda para ver a receita.'
             ''
-            'Objetivo: 1 semente de uva vermelha.'
+            'Objetivo: 1 Sementes de Uva Vermelha.'
         ); item = 'vinery:red_grape_seeds' }
         @{ t = 'Cacho de uva'; depois = 'Uva de vinhedo'; d = @(
-            'Colha um &ecacho de uva vermelha&r.'
+            'Plante as mudas e colha as uvas quando crescerem.'
             ''
-            'Objetivo: 8 cachos de uva vermelha.'
+            'Objetivo: 8 Uvas Vermelhas.'
         ); item = 'vinery:red_grape'; q = 8 }
         @{ t = 'Parreira'; depois = 'Cacho de uva'; d = @(
-            'O &ecaule de parreira&r faz a uva crescer em altura, como em um vinhedo de verdade.'
+            'O &eCaule de Videira&r deixa a uva crescer em altura, como em um vinhedo.'
             ''
-            'Objetivo: fazer 1 caule de parreira.'
+            'Receita: 2 troncos de qualquer madeira, um em cima do outro, dão 4 caules.'
+            ''
+            'Objetivo: fazer 1 Caule de Videira.'
         ); item = 'vinery:grapevine_stem' }
         @{ t = 'Prensa de frutas'; depois = 'Cacho de uva'; d = @(
-            'A &eprensa&r espreme as frutas e tira o suco.'
+            'A &ePrensa de Maçã&r amassa a fruta. Receita: 1 alçapão de ferro em cima, 1 barril no meio e gravetos dos lados (aperte &eR&r).'
             ''
-            'Objetivo: fazer 1 prensa de frutas.'
+            'Coloque a prensa, clique com maçãs para virar purê e depois ferva no Barril de Fermentação.'
+            ''
+            'Objetivo: fazer 1 Prensa de Maçã.'
         ); item = 'vinery:apple_press' }
         @{ t = 'Suco de maçã'; depois = 'Prensa de frutas'; d = @(
-            'Faça um &esuco de maçã&r na prensa.'
+            'O suco sai assim: maçã na Prensa vira purê, e o purê com uma garrafa de vidro vai ao Barril de Fermentação.'
             ''
-            'Objetivo: fazer 1 suco de maçã.'
+            'Se não sair, aperte &eR&r no Suco de Maçã para ver a receita.'
+            ''
+            'Objetivo: fazer 1 Suco de Maçã.'
         ); item = 'vinery:apple_juice' }
         @{ t = 'Barril de fermentação'; depois = 'Prensa de frutas'; d = @(
-            'O &ebarril de fermentação&r transforma suco em vinho com o tempo.'
+            'O &eBarril de Fermentação&r transforma suco em vinho. Receita: 1 barril entre 2 gravetos (aperte &eR&r para ver).'
             ''
-            'Objetivo: fazer 1 barril de fermentação.'
+            'Objetivo: fazer 1 Barril de Fermentação.'
         ); item = 'vinery:fermentation_barrel' }
         @{ t = 'Vinho tinto'; depois = 'Barril de fermentação'; marco = $true; sub = 'Let''s Do Vinery'; d = @(
-            'Fermente o seu primeiro &evinho tinto&r.'
+            'No Barril de Fermentação, ponha suco de uva, 1 açúcar e 1 garrafa de vidro.'
             ''
-            'Objetivo: fazer 1 vinho tinto.'
+            'Espere a fermentação e retire o &eVinho Tinto&r. Aperte &eR&r no vinho para ver como fazer o suco de uva.'
+            ''
+            'Objetivo: fazer 1 Vinho Tinto.'
         ); item = 'vinery:red_wine' }
         @{ t = 'Caixa de vinho'; depois = 'Vinho tinto'; opcional = $true; d = @(
-            'A &ecaixa de vinho&r guarda e enfeita as garrafas.'
+            'A &eCaixa de Vinho&r guarda e enfeita as garrafas.'
             ''
-            'Objetivo: fazer 1 caixa de vinho.'
+            'Receita: 5 lajes de madeira e 1 vidraça no meio da fileira de cima (aperte &eR&r).'
+            ''
+            'Objetivo: fazer 1 Caixa de Vinho.'
         ); item = 'vinery:wine_box' }
         @{ t = 'Chapéu de palha'; depois = 'Uva de vinhedo'; opcional = $true; d = @(
-            'O &echapéu de palha&r do vinicultor.'
+            'O &eChapéu de Palha&r do vinicultor. Receita: trigo e 1 lã vermelha (aperte &eR&r).'
             ''
-            'Objetivo: fazer 1 chapéu de palha.'
+            'Objetivo: fazer 1 Chapéu de Palha.'
         ); item = 'vinery:straw_hat' }
         @{ t = 'Avental de vinicultor'; depois = 'Chapéu de palha'; opcional = $true; d = @(
-            'Complete o visual com o &eavental&r.'
+            'Complete o visual com o &eAvental de Vinicultor&r: 7 lãs vermelhas no formato do avental (aperte &eR&r).'
             ''
-            'Objetivo: fazer 1 avental de vinicultor.'
+            'Objetivo: fazer 1 Avental de Vinicultor.'
         ); item = 'vinery:winemaker_apron' }
         @{ t = 'Arroz para sushi'; depois = 'Variedade dá vida'; sub = 'Sushi Go Crafting'; d = @(
             'O &eSushi Go Crafting&r monta sushi peça por peça.'
             ''
-            'Plante e colha &earroz&r.'
+            'Plante a semente de arroz e colha &eRice&r. A &eRice Cooker&r (panela de arroz) cozinha o arroz: aperte &eR&r nela para ver como fazer.'
             ''
-            'Objetivo: 1 arroz de sushi.'
+            'Objetivo: 1 Rice.'
         ); item = 'sushigocrafting:rice' }
         @{ t = 'Tábua de sushi'; depois = 'Arroz para sushi'; d = @(
-            'A &etábua de corte&r fatia peixe e legumes.'
+            'A &eCutting Board&r do Sushi Go Crafting fatia peixe e legumes.'
             ''
-            'Objetivo: fazer 1 tábua de sushi.'
+            'Receita: 3 troncos embaixo e 3 lajes em cima (aperte &eR&r).'
+            ''
+            'Objetivo: fazer 1 Cutting Board.'
         ); item = 'sushigocrafting:cutting_board' }
         @{ t = 'Esteira de sushi'; depois = 'Tábua de sushi'; d = @(
-            'A &eesteira&r enrola os ingredientes no formato do sushi.'
+            'O &eRoller&r enrola os ingredientes no formato do sushi.'
             ''
-            'Objetivo: fazer 1 esteira de sushi.'
+            'Receita: 6 bambus e 3 linhas (barbante) no meio (aperte &eR&r para ver o desenho).'
+            ''
+            'Objetivo: fazer 1 Roller.'
         ); item = 'sushigocrafting:roller' }
         @{ t = 'Oniguiri'; depois = 'Arroz para sushi'; d = @(
-            'Um &eoniguiri&r simples de arroz.'
+            'Um &eOnigiri&r simples de arroz. Aperte &eR&r no item para ver como montar.'
             ''
-            'Objetivo: fazer 1 oniguiri.'
+            'Objetivo: fazer 1 Onigiri.'
         ); item = 'sushigocrafting:onigiri' }
         @{ t = 'Niguiri de salmão'; depois = 'Esteira de sushi'; d = @(
-            'Monte um &eniguiri de salmão&r.'
+            'Monte um &eSalmon Nigiri&r. Aperte &eR&r no item para ver como montar.'
             ''
-            'Objetivo: fazer 1 niguiri de salmão.'
+            'Objetivo: fazer 1 Salmon Nigiri.'
         ); item = 'sushigocrafting:salmon_nigiri' }
         @{ t = 'Vara de pescador'; depois = 'Variedade dá vida'; sub = 'Aquaculture'; d = @(
-            'O &eAquaculture&r tem dezenas de peixes novos, varas melhores e iscas.'
+            'O &eAquaculture&r tem peixes novos, varas melhores e iscas.'
             ''
-            'Faça uma &evara de pesca de ferro&r.'
+            'Receita da &eVara de Pesca de Ferro&r: 2 barras de ferro, 1 graveto e 2 linhas (aperte &eR&r para ver o desenho).'
             ''
-            'Objetivo: fazer 1 vara de pesca de ferro.'
+            'Objetivo: fazer 1 Vara de Pesca de Ferro.'
         ); item = 'aquaculture:iron_fishing_rod' }
         @{ t = 'Minhoca'; depois = 'Vara de pescador'; d = @(
-            'A &eminhoca&r é isca: o peixe morde mais rápido. A &efazenda de minhocas&r cria minhocas com restos de comida.'
+            'A &eMinhoca&r é isca. A &eFazenda de Minhocas&r produz minhocas. Receita: cercas, terra e tábuas (aperte &eR&r).'
             ''
-            'Objetivo: fazer 1 fazenda de minhocas.'
+            'Objetivo: fazer 1 Fazenda de Minhocas.'
         ); item = 'aquaculture:worm_farm' }
         @{ t = 'Caixa de pesca'; depois = 'Vara de pescador'; d = @(
-            'A &ecaixa de pesca&r guarda iscas, anzóis e linhas para trocar na vara.'
+            'A &eCaixa de apetrechos de pesca&r guarda iscas, anzóis e linhas para trocar na vara.'
             ''
-            'Objetivo: fazer 1 caixa de pesca.'
+            'Receita: barras de ferro, 1 bloco de ferro, 1 baú e 2 tinturas verdes (aperte &eR&r para ver o desenho).'
+            ''
+            'Objetivo: fazer 1 Caixa de apetrechos de pesca.'
         ); item = 'aquaculture:tackle_box' }
         @{ t = 'Filé de peixe'; depois = 'Vara de pescador'; d = @(
-            'Corte o peixe com uma &efaca de filé&r para tirar &efilé cru&r.'
+            'Para tirar &eFilé de Peixe Cru&r, faça uma &efaca de filé&r (existe de madeira, pedra, ferro e outras) e combine com um peixe na mesa de trabalho.'
             ''
-            'Objetivo: 4 filés de peixe cru.'
+            'Aperte &eR&r no Filé de Peixe Cru para ver como.'
+            ''
+            'Objetivo: 4 Filés de Peixe Cru.'
         ); item = 'aquaculture:fish_fillet_raw'; q = 4 }
         @{ t = 'Netúnio'; depois = 'Caixa de pesca'; opcional = $true; d = @(
-            'Pescando tesouros às vezes vem &enetúnio&r, um metal do fundo do mar para ferramentas e armadura.'
+            'Pescando, às vezes aparece uma &eRecompensa de Netuno&r. Abra ela para achar barras de netúnio, um metal para ferramentas e armadura.'
             ''
-            'Objetivo: 1 lingote de netúnio.'
+            'Barras também vêm de 9 pepitas na mesa de trabalho.'
+            ''
+            'Objetivo: 1 Barra de Netúnio.'
         ); item = 'aquaculture:neptunium_ingot' }
     ) }
     @{ t = 'Agricultura mística'; g = 'Começo'; icone = 'mysticalagriculture:inferium_essence'; sub = 'Mystical Agriculture: plantar minério'; m = @(
         @{ t = 'Minério que se planta'; marco = $true; sub = 'Comece por aqui'; d = @(
-            'O &eMystical Agriculture&r faz &esementes de recursos&r: ferro, carvão, diamante, até bichos. Elas crescem como trigo.'
+            'O &eMystical Agriculture&r faz &esementes de recursos&r: ferro, carvão, diamante e até bichos. Elas crescem como trigo e dão o recurso de volta.'
             ''
-            'Tudo começa com a &eessência de inferium&r. Mine o &eminério de inferium&r nas cavernas (ele também cai de bichos).'
+            'Tudo começa com a &eEssência de Inferium&r. Procure o &eMinério de Inferium&r nas cavernas (de Y -32 a 64) ou mate bichos: eles também soltam essência.'
             ''
-            'Dica: aperte &eU&r em cima de qualquer essência para ver para que ela serve.'
+            'Aperte &eU&r em uma essência, no JEI, para ver para que ela serve.'
             ''
-            'Objetivo: 16 essências de inferium.'
+            'Objetivo: 16 Essências de Inferium.'
         ); item = 'mysticalagriculture:inferium_essence'; q = 16; p = 'mysticalagriculture:inferium_essence'; n = 16 }
         @{ t = 'Livro da agricultura'; depois = 'Minério que se planta'; opcional = $true; sub = 'Tutorial do mod'; d = @(
-            'O &eguia do Mystical Agriculture&r mostra todas as sementes, as essências, as máquinas e como subir de nível.'
+            'O &eguia do Mystical Agriculture&r mostra as sementes, as essências, as máquinas e como subir de nível.'
             ''
-            'Pegue o seu como prêmio desta missão.'
+            'Pegue o seu como prêmio desta missão e clique com o botão direito para abrir.'
             ''
             'Clique em &aConcluir&r.'
         ); p = 'patchouli:guide_book'; livro = 'mysticalagriculture:guide' }
         @{ t = 'Prosperidade'; depois = 'Minério que se planta'; d = @(
-            'O &eminério de prosperidade&r dá &efragmentos de prosperidade&r. Eles fazem a &ebase de semente&r, o corpo de toda semente.'
+            'O &eMinério de Prosperidade&r fica fundo, de Y -60 a 24. Ele solta &eFragmentos de Prosperidade&r.'
             ''
-            'Objetivo: 8 fragmentos de prosperidade.'
+            'Na mesa de trabalho, 4 fragmentos em cruz em volta de uma semente de trigo fazem a &eBase de Semente de Prosperidade&r, o corpo de toda semente de recurso.'
+            ''
+            'Objetivo: 8 Fragmentos de Prosperidade.'
         ); item = 'mysticalagriculture:prosperity_shard'; q = 8 }
         @{ t = 'Cristal de infusão'; depois = 'Prosperidade'; marco = $true; sub = 'Subir de nível'; d = @(
-            'O &ecristal de infusão&r sobe a essência de nível na mesa de trabalho: &e4 essências + o cristal&r dão 1 do nível seguinte.'
+            'O &eCristal de Infusão&r faz a essência subir de nível. Aperte &eR&r nele, no JEI, para ver a receita (leva fragmentos, essências e um diamante).'
             ''
-            'Os níveis: &einferium&r, &eprudentium&r, &etertium&r, &eimperium&r e &esupremium&r.'
+            'Para subir: na mesa de trabalho, ponha &e4 essências do mesmo nível&r em cruz (cima, baixo e lados) e o cristal no meio. Sai 1 essência do nível seguinte.'
             ''
-            'O cristal gasta com o uso. O &ecristal mestre&r, mais tarde, nunca gasta.'
+            'Os níveis: &eInferium&r, &ePrudentium&r, &eTertium&r, &eImperium&r e &eSupremium&r.'
             ''
-            'Objetivo: fazer 1 cristal de infusão.'
+            'O cristal comum gasta com o uso. O &eCristal de Infusão Mestre&r, mais tarde, tem durabilidade infinita.'
+            ''
+            'Objetivo: fazer 1 Cristal de Infusão.'
         ); item = 'mysticalagriculture:infusion_crystal' }
         @{ t = 'Altar de infusão'; depois = 'Cristal de infusão'; marco = $true; sub = 'Onde as sementes nascem'; d = @(
-            'O &ealtar de infusão&r fica no meio de &e8 pedestais&r em volta, com um bloco de espaço.'
+            'O &eAltar de Infusão&r é o centro de uma estrutura com &e8 Pedestais de Infusão&r em volta. Aperte &eR&r no altar para ver a receita (pedra, lã vermelha e ouro).'
             ''
-            'Ponha a base de semente no altar e os ingredientes nos pedestais (aperte &eR&r na semente, no JEI).'
+            'Ponha o altar no chão: o jogo mostra onde vão os pedestais. Você ganha 8 pedestais de prêmio.'
             ''
-            'Objetivo: fazer 1 altar de infusão.'
+            'Ponha o item principal da receita no altar e os ingredientes nos pedestais.'
+            ''
+            'Objetivo: fazer 1 Altar de Infusão.'
         ); item = 'mysticalagriculture:infusion_altar'; p = 'mysticalagriculture:infusion_pedestal'; n = 8 }
         @{ t = 'Varinha'; depois = 'Altar de infusão'; d = @(
-            'A &evarinha de infusão&r começa a receita no altar: clique no altar com ela.'
+            'A &eVarinha&r liga o altar: com a receita montada, clique com o botão direito no altar. Um sinal de redstone também liga.'
             ''
-            'Objetivo: fazer 1 varinha de infusão.'
+            'Receita: um graveto, uma pedra e uma Essência de Inferium (aperte &eR&r no item).'
+            ''
+            'Objetivo: fazer 1 Varinha.'
         ); item = 'mysticalagriculture:wand' }
         @{ t = 'Primeira semente'; depois = 'Varinha'; marco = $true; sub = 'A primeira colheita'; d = @(
-            'Faça sua primeira &esemente de recurso&r no altar. Ferro, carvão ou terra são boas para começar.'
+            'Comece pela &eSemente de Inferium&r: 8 Essências de Inferium em volta de 1 semente de trigo, na mesa de trabalho. Ela dá mais essência.'
             ''
-            'Plante em terra arada. Quando crescer, ela dá a &eessência&r do recurso; as essências na mesa viram o item (aperte &eR&r no item, no JEI).'
+            'Para uma semente de recurso (ferro, carvão), aperte &eR&r na semente, no JEI. A receita na mesa leva a Base de Semente de Prosperidade no meio, o material e a essência em volta.'
+            ''
+            'Plante em terra arada e espere crescer. Colha a planta pronta e a essência do recurso cai.'
             ''
             'Colheu a primeira? Clique em &aConcluir&r.'
         ) }
         @{ t = 'Prudentium'; depois = 'Cristal de infusão'; d = @(
-            'O segundo nível de essência. Sementes melhores pedem essência mais alta.'
+            'O segundo nível de essência. Receita: 4 Essências de Inferium em cruz e um Cristal de Infusão no meio, na mesa de trabalho.'
             ''
-            'Objetivo: 8 essências de prudentium.'
+            'Sementes melhores pedem essência de nível mais alto. Aperte &eU&r na essência para ver quais.'
+            ''
+            'Objetivo: 8 Essências de Prudentium.'
         ); item = 'mysticalagriculture:prudentium_essence'; q = 8 }
         @{ t = 'Tertium'; depois = 'Prudentium'; d = @(
-            'O terceiro nível. Já faz sementes de ouro, redstone e lápis.'
+            'O terceiro nível. Receita: 4 Essências de Prudentium em cruz e o cristal no meio.'
             ''
-            'Objetivo: 8 essências de tertium.'
+            'Objetivo: 8 Essências de Tertium.'
         ); item = 'mysticalagriculture:tertium_essence'; q = 8 }
         @{ t = 'Imperium'; depois = 'Tertium'; d = @(
-            'O quarto nível. Sementes de diamante e esmeralda pedem imperium.'
+            'O quarto nível. Receita: 4 Essências de Tertium em cruz e o cristal no meio.'
             ''
-            'Objetivo: 8 essências de imperium.'
+            'Objetivo: 8 Essências de Imperium.'
         ); item = 'mysticalagriculture:imperium_essence'; q = 8 }
         @{ t = 'Supremium'; depois = 'Imperium'; marco = $true; d = @(
-            'O nível mais alto comum. Sementes de netherita e as mais raras pedem supremium.'
+            'O nível mais alto comum. Receita: 4 Essências de Imperium em cruz e o cristal no meio.'
             ''
-            'Objetivo: 8 essências de supremium.'
+            'Com essência de Supremium você faz o &eCristal de Infusão Mestre&r (aperte &eR&r nele). Ele nunca gasta.'
+            ''
+            'Objetivo: 8 Essências de Supremium.'
         ); item = 'mysticalagriculture:supremium_essence'; q = 8; p = 'mysticalagriculture:master_infusion_crystal' }
         @{ t = 'Terra mística'; depois = 'Prudentium'; d = @(
-            'A &eterra arada de essência&r (um bloco de essência com a enxada) dá mais colheita para sementes do mesmo nível ou abaixo.'
+            'A &eTerra Arada de Inferium&r rende mais. Para fazer, clique com uma Essência de Inferium em uma terra arada, ou junte as duas na mesa de trabalho.'
             ''
-            'Objetivo: 4 terras aradas de inferium.'
+            'Plantas na terra arada têm chance de soltar uma segunda semente. A terra do mesmo nível da semente rende ainda mais.'
+            ''
+            'Objetivo: 4 Terras Aradas de Inferium.'
         ); item = 'mysticalagriculture:inferium_farmland'; q = 4 }
         @{ t = 'Acelerador'; depois = 'Terra mística'; d = @(
-            'O &eacelerador de crescimento&r embaixo da terra faz as plantas de cima crescerem mais rápido. Empilhe vários.'
+            'O &eAcelerador de Crescimento&r faz a planta crescer mais rápido. Ponha ele &eembaixo da terra arada&r, dentro do alcance.'
             ''
-            'Objetivo: fazer 1 acelerador de crescimento.'
+            'Dá para empilhar vários. Aperte &eR&r no item, no JEI, para ver a receita.'
+            ''
+            'Objetivo: fazer 1 Acelerador de Crescimento de Inferium.'
         ); item = 'mysticalagriculture:inferium_growth_accelerator' }
         @{ t = 'Fertilizante místico'; depois = 'Terra mística'; opcional = $true; d = @(
-            'O &efertilizante místico&r faz uma semente de recurso crescer na hora.'
+            'O &eFertilizante Místico&r faz uma planta crescer na hora, até as sementes de recurso. Use com clique direito na planta.'
             ''
-            'Objetivo: 4 fertilizantes místicos.'
+            'Receita: farinha de osso, Essência de Inferium e um diamante. Sai 4 de cada vez.'
+            ''
+            'Objetivo: 4 Fertilizantes Místicos.'
         ); item = 'mysticalagriculture:mystical_fertilizer'; q = 4 }
         @{ t = 'Ferramentas de essência'; depois = 'Prudentium'; d = @(
-            'Com essência e lingotes você faz &eferramentas e armaduras&r de cada nível. Quanto maior o nível, mais forte.'
+            'A &eFoice&r colhe uma área grande de plantas de uma vez. Quanto maior o nível, maior a área.'
             ''
-            'A &efoice&r colhe uma área de plantas de uma vez.'
+            'A Foice de Inferium se faz a partir de uma Foice de Diamante, mais Gemas e Lingotes de Inferium (aperte &eR&r no item).'
             ''
-            'Objetivo: fazer 1 foice de inferium.'
+            'Objetivo: fazer 1 Foice de Inferium.'
         ); item = 'mysticalagriculture:inferium_sickle' }
         @{ t = 'Mesa de melhorias'; depois = 'Ferramentas de essência'; opcional = $true; d = @(
-            'Na &emesa de ajustes&r você põe &eaumentos&r nas ferramentas: velocidade, alcance, voar com a armadura e mais.'
+            'Na &eMesa de Modificações&r você põe &eaumentos&r nas ferramentas e armaduras de essência. Cada ferramenta tem 1 espaço.'
             ''
-            'Objetivo: fazer 1 mesa de ajustes.'
+            'Receita: pedra e Pó de Soulium (aperte &eR&r no item).'
+            ''
+            'Objetivo: fazer 1 Mesa de Modificações.'
         ); item = 'mysticalagriculture:tinkering_table' }
         @{ t = 'Sementes de bichos'; depois = 'Primeira semente'; sub = 'Almas'; d = @(
-            'Para sementes de bichos (vaca, zumbi, blaze) junte &ealmas&r: mate o bicho com a &eadaga de soulium&r tendo um &epote de almas&r no inventário.'
+            'Sementes de bichos (vaca, zumbi, blaze) pedem &ealmas&r. Mate o bicho com a &eAdaga de Soulium&r tendo um &eFrasco de Almas&r no inventário.'
             ''
-            'O soulium vem do &eminério de soulium&r, na pedra de almas do Nether.'
+            'O soulium vem do &eMinério de Soulium&r, que nasce dentro da &ePedra da Alma&r no Nether. Fundir o minério dá Pó de Soulium.'
             ''
-            'Objetivo: fazer 1 pote de almas.'
+            'Aperte &eR&r no frasco e na adaga, no JEI, para ver as receitas.'
+            ''
+            'Objetivo: fazer 1 Frasco de Almas.'
         ); item = 'mysticalagriculture:soul_jar'; p = 'mysticalagriculture:soulium_dagger' }
         @{ t = 'Fábrica de essência'; depois = 'Primeira semente'; opcional = $true; d = @(
-            'O &ecolhedor&r colhe as plantas em volta sozinho. O &ereprocessador&r transforma semente sobrando em essência.'
+            'A &eColheitadeira&r colhe as plantas prontas em volta e planta de novo sozinha. Ela funciona com &ecombustível sólido&r (carvão, por exemplo), não com energia.'
             ''
-            'Com uma &eestrutura de máquina&r e energia elétrica, a fazenda trabalha sem você.'
+            'O &eReprocessador de Sementes&r transforma semente sobrando em essência. Também usa combustível sólido.'
             ''
-            'Objetivo: fazer 1 colhedor.'
+            'Os dois levam uma Estrutura de Máquina na receita (aperte &eR&r no item).'
+            ''
+            'Objetivo: fazer 1 Colheitadeira.'
         ); item = 'mysticalagriculture:harvester' }
         @{ t = 'Supremium desperto'; depois = 'Supremium'; opcional = $true; marco = $true; sub = 'O fim do mod'; d = @(
-            'O &ealtar do despertar&r, com &evasos de essência&r em volta, faz o &esupremium desperto&r, o material mais forte do mod.'
+            'O &eSupremium Desperto&r é o material mais forte do mod. Ele sai do &eAltar do Despertar&r: um altar, 4 pedestais do despertar e 4 receptáculos de essência em volta.'
             ''
-            'Objetivo: fazer 1 essência de supremium desperto.'
+            'Receita: um Bloco de Supremium e 4 &ePó Cognitivo&r. O pó cai ao matar o Wither ou o Dragão do End com uma arma de essência encantada com Iluminação Mística.'
+            ''
+            'Aperte &eR&r no Bloco de Supremium Desperto para ver tudo o que a receita pede. Desfazer o bloco dá 9 essências.'
+            ''
+            'Objetivo: fazer 1 Essência de Supremium Desperto.'
         ); item = 'mysticalagriculture:awakened_supremium_essence' }
     ) }
     @{ t = 'Construir'; g = 'Começo'; icone = 'mcwroofs:oak_roof'; sub = 'Casas bonitas com móveis de verdade'; m = @(
         @{ t = 'Varinha de construção'; marco = $true; sub = 'Construction Sticks'; d = @(
-            'A &evarinha&r repete o bloco em toda a face que você está olhando, usando os blocos do seu inventário. Parede, chão e muro em segundos.'
+            'A &evarinha de construção&r coloca vários blocos de uma vez, no lado do prédio que você está olhando. Ela pega os blocos do seu inventário.'
+            'Segure a varinha, mire em um bloco e clique com o botão direito. Se você segurar um bloco na outra mão, a varinha usa esse bloco.'
             ''
-            'Mire em um bloco e clique com o botão direito segurando a varinha. Ela mostra antes, em contorno, onde os blocos vão.'
+            'Receita da de madeira: 3 gravetos em diagonal na mesa de trabalho. Aperte &eR&r no item para ver.'
+            'As teclas da varinha (desfazer, trocar direção, abrir opções) ficam em &eControles&r, na categoria &eConstruction Sticks&r.'
             ''
             'Objetivo: 1 varinha de madeira.'
         ); item = 'constructionstick:wooden_stick' }
         @{ t = 'Varinha de ferro'; depois = 'Varinha de construção'; sub = 'Mais blocos de uma vez'; d = @(
             'Cada material coloca mais blocos de uma vez e dura mais: madeira, cobre, ferro, diamante e netherita.'
-            ''
-            'Agache e clique com a varinha no ar para abrir as opções: direção, só blocos iguais, aleatório com os blocos da barra.'
+            'A de ferro é igual à de madeira, mas com 1 barra de ferro no lugar de um graveto da ponta, em diagonal (aperte &eR&r para ver).'
+            'A tecla &eAlternar restrição&r muda o travamento: horizontal, vertical, norte/sul, leste/oeste ou sem trava.'
             ''
             'Objetivo: 1 varinha de ferro.'
         ); item = 'constructionstick:iron_stick' }
         @{ t = 'Varinha de diamante'; depois = 'Varinha de ferro'; opcional = $true; d = @(
-            'A de diamante coloca muito mais blocos e quase não gasta.'
+            'A de diamante é a mesma receita, com 1 diamante. Ela coloca ainda mais blocos de uma vez.'
             ''
             'Objetivo: 1 varinha de diamante.'
         ); item = 'constructionstick:diamond_stick' }
         @{ t = 'Melhorias da varinha'; depois = 'Varinha de ferro'; opcional = $true; sub = 'Mesa de ferraria'; d = @(
-            'Moldes de melhoria vão na &emesa de ferraria&r com a varinha: &aanjo&r (coloca no ar), &atroca&r (troca blocos pelo da outra mão), &adestruição&r e &ainquebrável&r.'
+            'Melhoria é um molde que você junta à varinha na &emesa de ferraria&r. Coloque o molde, a varinha e o item pedido (aperte &eR&r no molde para ver).'
+            'O molde de anjo (4 vidros, 2 barras de ouro e 1 pena) deixa colocar blocos no ar. Há também bateria, destruição, troca e inquebrável.'
+            'Para alternar entre as melhorias, use a tecla &eAlternar melhoria&r em Controles.'
             ''
             'Objetivo: 1 molde de melhoria de anjo.'
         ); item = 'constructionstick:template_angel' }
         @{ t = 'Telhado de verdade'; marco = $true; depois = 'Varinha de construção'; sub = 'Macaw''s Roofs'; d = @(
-            'Chega de telhado de escada: o &eMacaw''s Roofs&r tem telhados com inclinação, cumeeira e beiral em todas as madeiras e pedras.'
-            ''
-            'Procure &e@mcwroofs&r no JEI para ver todos.'
+            'O &eMacaw''s Roofs&r tem telhados com inclinação, cumeeira e beiral em todas as madeiras e pedras.'
+            'Receita do telhado de carvalho: 2 troncos e 1 graveto na mesa de trabalho. No JEI, procure &e@mcwroofs&r para ver todos.'
+            'Para mudar o formato de um telhado já colocado, use o martelo do mod: clique com o botão direito no topo do telhado.'
             ''
             'Objetivo: 8 telhados de carvalho.'
         ); item = 'mcwroofs:oak_roof'; q = 8 }
         @{ t = 'Janela'; depois = 'Varinha de construção'; sub = 'Macaw''s Windows'; d = @(
-            'Janelas de verdade, persianas, venezianas e &ecortinas&r (coloque o varão e clique com lã).'
+            'Janelas de verdade, venezianas e &ecortinas&r em muitas cores.'
+            'A cortina vem de 2 lãs da mesma cor, uma sobre a outra. O varão da cortina se faz com 2 gravetos nas pontas e 1 tronco no meio, em uma fileira.'
+            'Aperte &eR&r no item para ver a receita da janela. O martelo de janela muda o formato com clique direito.'
             ''
             'Objetivo: 4 janelas de carvalho.'
         ); item = 'mcwwindows:oak_window'; q = 4 }
         @{ t = 'Porta diferente'; depois = 'Varinha de construção'; sub = 'Macaw''s Doors'; d = @(
-            'Portas de celeiro, de vidro, japonesa, de faroeste, de garagem e muitas outras.'
+            'Portas de celeiro, de vidro, de garagem, de metal e muitas outras.'
+            'Cuidado com duas: a porta de garagem rola pelo teto quando abre (coloque só uma no teto) e a porta de metal só abre com redstone.'
+            'Aperte &eR&r no item para ver a receita.'
             ''
             'Objetivo: 1 porta de celeiro.'
         ); item = 'mcwdoors:oak_barn_door' }
         @{ t = 'Cerca bonita'; depois = 'Varinha de construção'; opcional = $true; sub = 'Macaw''s Fences and Walls'; d = @(
-            'Cercas de estaca, de fazenda, de arame e portões curvos, todos no estilo do Minecraft.'
+            'Cercas de estaca e outros tipos, e muros no mesmo estilo. Algumas cercas dá para empilhar para ficarem mais altas.'
+            'Procure &e@mcwfences&r no JEI para ver todas. Aperte &eR&r no item para ver a receita.'
             ''
             'Objetivo: 8 cercas de estacas.'
         ); item = 'mcwfences:oak_picket_fence'; q = 8 }
         @{ t = 'Ponte'; depois = 'Varinha de construção'; opcional = $true; sub = 'Macaw''s Bridges'; d = @(
-            'Pontes de corda, de tronco, de ferro e de vidro. Elas se ajustam sozinhas quando você coloca uma do lado da outra.'
+            'Pontes de corda, de tronco e outras. Em pontes com 2 blocos de largura ou mais, clique com um alicate para abrir uma entrada.'
+            'Procure &e@mcwbridges&r no JEI para ver todas.'
             ''
             'Objetivo: 8 pontes de corda.'
         ); item = 'mcwbridges:rope_oak_bridge'; q = 8 }
         @{ t = 'Primeiros móveis'; marco = $true; depois = 'Varinha de construção'; sub = 'Macaw''s Furniture'; d = @(
-            'Mesas, cadeiras, gavetas, guarda-roupas e armários de cozinha em todas as madeiras.'
-            ''
-            'Muitos guardam itens: gavetas e guarda-roupas funcionam como baús. Clique com o botão direito numa cadeira para sentar.'
+            'O &eMacaw''s Furniture&r tem mesas, cadeiras, gavetas, guarda-roupas e armários de cozinha em todas as madeiras.'
+            'Clique com o botão direito em uma cadeira para sentar. Gavetas e guarda-roupas guardam itens, como um baú.'
+            'Aperte &eR&r no móvel para ver a receita. Procure &e@mcwfurnitures&r no JEI.'
             ''
             'Objetivo: 1 cadeira de carvalho.'
         ); item = 'mcwfurnitures:oak_chair' }
         @{ t = 'Casa aconchegante'; depois = 'Primeiros móveis'; sub = 'Handcrafted'; d = @(
-            'Sofás, camas bonitas, criados-mudos, prateleiras e almofadas no estilo do Minecraft.'
-            ''
-            'O &emartelo&r do Handcrafted muda o formato de alguns móveis: clique com ele no bloco.'
+            'O &eHandcrafted&r tem sofás, camas bonitas, balcões, prateleiras e almofadas no estilo do Minecraft.'
+            'O sofá usa 3 tábuas, 2 lãs e 1 almofada na mesa de trabalho. O martelo (ferro e gravetos) muda a aparência de blocos: clique com ele no bloco.'
+            'Aperte &eR&r no sofá para ver a receita.'
             ''
             'Objetivo: 1 sofá de carvalho.'
         ); item = 'handcrafted:oak_couch'; p = 'handcrafted:hammer' }
         @{ t = 'Troféu'; depois = 'Casa aconchegante'; opcional = $true; sub = 'Handcrafted'; d = @(
-            'Pendure na parede o troféu de um bicho ou monstro que você venceu: urso, creeper, blaze e outros.'
+            'O troféu fica na parede e leva a cabeça de um bicho ou monstro. O de creeper usa 1 cabeça de creeper e 5 pedras.'
+            'A cabeça de creeper só cai quando um creeper é morto pela explosão de um creeper carregado.'
             ''
             'Objetivo: 1 troféu de creeper.'
         ); item = 'handcrafted:creeper_trophy' }
         @{ t = 'Móveis que funcionam'; depois = 'Primeiros móveis'; marco = $true; sub = 'Furniture Refurbished'; d = @(
-            'O &eFurniture Refurbished&r tem móveis que fazem coisas: geladeira que guarda comida, fogão que cozinha, pia com água, TV, computador e campainha.'
-            ''
-            'Os móveis do mod saem da &ebancada&r dele. Alguns, como luzes e TV, precisam de &eenergia&r do próprio mod: veja com &eU&r em cima deles.'
+            'O &eFurniture Refurbished&r tem móveis que fazem coisas: geladeira, fogão, pia, TV, computador e caixa de correio.'
+            'Primeiro faça a &ebancada&r do mod (pedra de corte, bloco de redstone, tábuas e barra de ferro: aperte &eR&r para ver). Os móveis saem dela.'
+            'A geladeira leva 9 barras de ferro, 3 de cobre e 4 de redstone. Aparelhos que pedem energia mostram a mensagem &eRequer energia&r: o mod tem um gerador de eletricidade.'
             ''
             'Objetivo: 1 geladeira.'
         ); item = 'refurbished_furniture:light_fridge' }
         @{ t = 'Correio'; depois = 'Móveis que funcionam'; opcional = $true; sub = 'Furniture Refurbished'; d = @(
-            'Coloque uma &ecaixa de correio&r na frente de casa e dê um nome a ela. Os amigos podem mandar itens para ela de longe. Veja como com &eU&r em cima da caixa.'
+            'A caixa de correio leva 8 tábuas e sai da bancada do mod. Coloque, abra e dê um nome a ela.'
+            'Para mandar itens, use a &ecaixa postal&r (Post Box) do mod: escolha a caixa de correio de destino pela lista (ou o nome de um jogador com @), coloque os itens e clique em enviar.'
             ''
             'Objetivo: 1 caixa de correio.'
         ); item = 'refurbished_furniture:oak_mail_box' }
         @{ t = 'Pote'; marco = $true; depois = 'Varinha de construção'; sub = 'Supplementaries'; d = @(
-            'O &epote&r guarda líquidos, biscoitos e até &abichinhos&r: vagalumes, peixes e lesmas. Clique no bicho com o pote vazio.'
+            'O &epote&r guarda tigelas, garrafas, baldes, biscoitos e &abichos pequenos&r. Clique no bicho com o pote vazio.'
+            'Receita: 7 vidros e 1 laje de madeira, na mesa de trabalho. A laje fica no meio da fileira de cima e os vidros em volta.'
             ''
             'Objetivo: 1 pote.'
         ); item = 'supplementaries:jar' }
         @{ t = 'Placa de direção'; depois = 'Pote'; sub = 'Supplementaries'; d = @(
-            'A &eplaca de direção&r tem duas setas. Escreva nelas o nome dos lugares (casa, mina, vila) e gire para apontar o caminho.'
+            'A &eplaca de direção&r (Way Sign) sai de 1 placa comum na mesa de trabalho: uma placa de carvalho vira 2 placas de direção.'
+            'Coloque em um poste ou em um bloco. Aperte &eU&r no item no JEI para ver o que dá para fazer com ela.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Corda'; depois = 'Pote'; d = @(
-            'A &ecorda&r do Supplementaries serve para &asubir e descer&r em buracos fundos. Clique com mais corda nela para ela descer mais.'
+            'A &ecorda&r do Supplementaries sai de 3 linhas de linho (flax), uma em cima da outra, e rende 3 cordas.'
+            'Ela serve para subir e descer em buracos fundos: dá para subir e descer pela corda.'
             ''
             'Objetivo: 16 cordas.'
         ); item = 'supplementaries:rope'; q = 16 }
         @{ t = 'Estilingue'; depois = 'Pote'; opcional = $true; sub = 'Supplementaries'; d = @(
-            'O &eestilingue&r atira qualquer item. Com tochas, ele ilumina caverna de longe.'
+            'O &eestilingue&r atira itens: 2 fios, 1 pele de coelho, 1 bola de gosma e 3 gravetos (aperte &eR&r para ver o desenho).'
+            'Passe o mouse sobre o estilingue para ler as dicas dele.'
             ''
             'Objetivo: 1 estilingue.'
         ); item = 'supplementaries:slingshot' }
         @{ t = 'Aljava'; depois = 'Pote'; opcional = $true; sub = 'Supplementaries'; d = @(
-            'A &ealjava&r guarda vários tipos de flecha num espaço só. A tecla &eAlt + V&r troca a flecha.'
+            'A &ealjava&r guarda vários tipos de flecha. Ela não tem receita: ache em baús de masmorra e de mansão, ou com pilhagens (pillagers).'
+            'A tecla da aljava é &eAlt + V&r.'
             ''
             'Objetivo: 1 aljava.'
         ); item = 'supplementaries:quiver' }
         @{ t = 'Globo e enfeites'; depois = 'Pote'; opcional = $true; sub = 'Supplementaries'; d = @(
-            'Globo que gira, relógio de parede, fole, torneira, vaso de flor, cofre: o Supplementaries tem dezenas de blocos. Veja com &e@supplementaries&r no JEI.'
+            'O &eglobo&r é vendido pelo viajante errante. O Supplementaries tem dezenas de blocos: veja com &e@supplementaries&r no JEI.'
             ''
             'Objetivo: 1 globo.'
         ); item = 'supplementaries:globe' }
         @{ t = 'Decoração'; depois = 'Varinha de construção'; sub = 'Beautify'; d = @(
-            'Persianas, porta-retratos, treliça para plantas, lâmpadas e vasos pendurados.'
+            'O &eBeautify&r tem molduras de quadro, vasos pendurados e muitas plantas decorativas.'
+            'A moldura de carvalho usa 2 lajes de carvalho, 1 lã branca e 1 graveto (aperte &eR&r para ver).'
             ''
             'Objetivo: 1 moldura de quadro de carvalho.'
         ); item = 'beautify:oak_picture_frame' }
         @{ t = 'Vaso pendurado'; depois = 'Decoração'; opcional = $true; sub = 'Beautify'; d = @(
-            'Pendure no teto e coloque uma flor dentro.'
+            'Faça com 1 corda do Beautify e 1 vaso de flor, um em cima do outro. Pendure no teto, em corda ou no chão, e coloque uma flor dentro.'
             ''
             'Objetivo: 1 vaso pendurado.'
         ); item = 'beautify:hanging_pot' }
         @{ t = 'Móveis do Create'; depois = 'Primeiros móveis'; opcional = $true; sub = 'Create: Interiors'; d = @(
-            'Bancos e cadeiras no estilo do Create. Dá para sentar, inclusive em trens e máquinas que andam.'
+            'Cadeiras e bancos no estilo do Create. Clique com o botão direito para sentar e aperte &eShift esquerdo&r para levantar.'
+            'A cadeira de alga usa alga seca, 1 laje de madeira e 1 tábua (aperte &eR&r para ver).'
             ''
             'Objetivo: 1 cadeira de alga.'
         ); item = 'interiors:kelp_chair' }
         @{ t = 'Tapete embaixo de tudo'; mod = @('underlay'); depois = 'Varinha de construção'; opcional = $true; sub = 'Underlay'; d = @(
-            'Com o &eUnderlay&r você põe &etapete&r, laje, alçapão, botão ou trilho &eembaixo&r de baús, camas, placas e tochas.'
-            'Clique com o bloco na face de baixo. Clique de novo com outro para trocar; clique esquerdo tira.'
+            'O &eUnderlay&r deixa você pôr tapete, e outros blocos, embaixo de coisas como baús e camas.'
+            'Experimente com o tapete na mão: aperte &eR&r e &eU&r no JEI para ver o que aceita.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Cinzel'; marco = $true; depois = 'Varinha de construção'; mod = @('rechiseled'); sub = 'Rechiseled'; d = @(
-            'O &eRechiseled&r transforma blocos comuns em &emilhares de variações&r: tijolos, ladrilhos, mosaicos, vigas.'
-            ''
-            'Faça um &ecinzel&r, abra com o botão direito e coloque blocos dentro para escolher o desenho.'
+            'O &eRechiseled&r transforma blocos comuns em muitas variações de desenho. A ferramenta é o &ecinzel&r: 1 barra de ferro e 1 graveto, na mesa de trabalho.'
+            'Segure o cinzel, clique com o botão direito e escolha o desenho na tela dele. Há uma opção de texturas conectadas que liga ou desliga.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Ladrilho de pedra'; depois = 'Cinzel'; d = @(
-            'Use o cinzel na pedra e faça uma &elaje de ladrilhos grandes de pedra&r.'
+            'Com o cinzel, escolha o desenho de ladrilhos grandes de pedra e faça a laje.'
+            'Aperte &eR&r na laje para ver como se obtém.'
             ''
             'Objetivo: 4 lajes de ladrilhos grandes de pedra.'
         ); item = 'rechiseled:stone_big_tiles_slab'; q = 4 }
         @{ t = 'Graveto'; marco = $true; depois = 'Varinha de construção'; sub = 'Twigs'; d = @(
-            'O &eTwigs&r espalha &egravetos&r e &epedrinhas&r pelo chão e traz pedras e blocos novos.'
-            ''
-            'Pegue um graveto do chão.'
+            'O &eTwigs&r espalha gravetos e pedrinhas pelo chão e traz pedras e blocos novos.'
+            'Pegue um graveto do chão. Os gravetos e pedrinhas aparecem espalhados pelo mundo.'
             ''
             'Objetivo: 1 graveto.'
         ); item = 'twigs:twig' }
         @{ t = 'Pedrinha'; depois = 'Graveto'; d = @(
-            'A &epedrinha&r do chão pode ser jogada como uma bola de neve.'
+            'A &epedrinha&r também fica pelo chão. Pegue com o botão direito.'
             ''
             'Objetivo: 1 pedrinha.'
         ); item = 'twigs:pebble' }
         @{ t = 'Palha de bambu'; depois = 'Graveto'; d = @(
-            'A &epalha de bambu&r faz telhados de cabana.'
+            'A &epalha de bambu&r sai de 4 folhas de bambu em quadrado e rende 2 palhas. Serve para telhado de cabana.'
             ''
             'Objetivo: 8 palhas de bambu.'
         ); item = 'twigs:bamboo_thatch'; q = 8 }
         @{ t = 'Lâmpada do Twigs'; depois = 'Graveto'; d = @(
-            'Uma &elâmpada&r de ferro que liga e desliga.'
+            'Receita: 1 tocha no meio, 1 carvão embaixo dela e 7 barras de ferro em volta. Aperte &eR&r para ver.'
             ''
             'Objetivo: 1 lâmpada do Twigs.'
         ); item = 'twigs:lamp' }
         @{ t = 'Xisto'; depois = 'Graveto'; d = @(
-            'O &existo&r é uma pedra nova que aparece nas montanhas.'
+            'O &existo&r é uma pedra nova que aparece no subsolo, em veios como um minério (até a altura 128, em certos biomas). Cave e procure.'
             ''
             'Objetivo: 8 xistos.'
         ); item = 'twigs:schist'; q = 8 }
     ) }
     @{ t = 'Decorar'; g = 'Começo'; icone = 'mcwfurnitures:oak_wardrobe'; sub = 'Móveis, telhados, janelas, portas e enfeites'; m = @(
         @{ t = 'Casa com cara de casa'; marco = $true; mod = @('bubblellaneous'); sub = 'Comece por aqui'; d = @(
-            'O pack tem &emilhares de blocos de decoração&r: móveis, telhados, janelas, portas, pontes, cercas e enfeites.'
+            'O pack tem &emuitos blocos de decoração&r: móveis, telhados, janelas, portas, pontes, cercas e enfeites.'
             ''
-            'Quase todos saem de &emadeira, pedra e vidro&r. Procure no JEI pelo nome do mod: &e@mcw&r (Macaw''s), &e@handcrafted&r, &e@beautify&r, &e@bubblellaneous&r.'
+            'Quase tudo sai da &emesa de trabalho&r com madeira, pedra e vidro. Peças de pedra saem do &ecortador de pedras&r.'
             ''
-            'Cada ramo deste capítulo mostra um mod. Não precisa fazer tudo: escolha o que combina com a sua casa.'
+            'No JEI, digite &e@macaw&r, &e@handcrafted&r ou &e@beautify&r para ver cada mod. Aperte &eR&r em um item para ver a receita.'
+            ''
+            'O &eBubblellaneous&r é diferente: os blocos dele não aparecem no JEI. Jogue uma &efrasco de vidro&r (tecla Q) em cima de uma &emesa de trabalho&r para virar o &eBubble Bench&r. Clique com o botão direito nele para escolher o que fazer (comida, móveis e outros). Se faltar material, o jogo avisa no chat.'
+            ''
+            'Escolha um ramo deste capítulo e comece. Não precisa fazer tudo.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Telhado de verdade'; marco = $true; depois = 'Casa com cara de casa'; sub = 'Macaw''s Roofs'; d = @(
-            'O &eMacaw''s Roofs&r troca as escadas por &etelhados de verdade&r, com várias inclinações.'
+            'O &eMacaw''s Roofs&r tem telhados em várias formas, de várias madeiras e de pedra.'
             ''
-            'Faça um &etelhado de carvalho&r.'
+            'Na &emesa de trabalho&r, junte &e2 troncos de carvalho&r e &e1 graveto&r. Rende 2 &eTelhados de Carvalho&r. Aperte &eR&r no item no JEI para ver o desenho.'
+            ''
+            'Para outra madeira, troque o tronco pelo da madeira que quiser.'
             ''
             'Objetivo: 8 telhados de carvalho.'
         ); item = 'mcwroofs:oak_roof'; q = 8 }
         @{ t = 'Sótão'; depois = 'Telhado de verdade'; d = @(
-            'O &etelhado de sótão&r deixa espaço embaixo para um quarto.'
+            'O &eTelhado de Sótão de Carvalho&r tem janela, para o quarto debaixo do telhado.'
+            ''
+            'Na &emesa de trabalho&r: &e2 troncos de carvalho&r e &e1 vidro&r. Rende 2.'
             ''
             'Objetivo: 1 telhado de sótão.'
         ); item = 'mcwroofs:oak_attic_roof' }
         @{ t = 'Cumeeira'; depois = 'Telhado de verdade'; d = @(
-            'A &ecumeeira&r fecha o topo onde as duas águas do telhado se encontram.'
+            'O &eTopo de Telhado de Carvalho&r fecha a parte de cima, onde os dois lados do telhado se encontram.'
+            ''
+            'Na &emesa de trabalho&r, em uma linha: &etronco, graveto, tronco&r. Rende 2.'
             ''
             'Objetivo: 1 cumeeira.'
         ); item = 'mcwroofs:oak_top_roof' }
         @{ t = 'Telhado íngreme'; depois = 'Telhado de verdade'; d = @(
-            'O &etelhado íngreme&r deixa a casa alta e pontuda.'
+            'O &eTelhado de Base Íngreme de Carvalho&r sobe mais rápido que o comum.'
+            ''
+            'Na &emesa de trabalho&r: &e4 troncos de carvalho&r e &e1 graveto&r. Rende 4.'
             ''
             'Objetivo: 1 telhado íngreme.'
         ); item = 'mcwroofs:oak_steep_roof' }
         @{ t = 'Beiral'; depois = 'Telhado íngreme'; opcional = $true; d = @(
-            'O &etelhado de baixo&r faz a ponta que passa da parede.'
+            'O &eTelhado de Base Inferior de Carvalho&r é uma peça mais baixa, boa para a beirada.'
+            ''
+            'Na &emesa de trabalho&r: &e4 troncos de carvalho&r e &e1 graveto&r. Rende 4.'
             ''
             'Objetivo: 1 telhado de baixo.'
         ); item = 'mcwroofs:oak_lower_roof' }
         @{ t = 'Íngreme com degrau'; depois = 'Telhado íngreme'; opcional = $true; d = @(
-            'Peça para juntar o telhado íngreme com o comum.'
+            'O &eTelhado de Topo Íngreme de Carvalho&r combina com o telhado íngreme. Coloque um perto do outro para ver como encaixam.'
+            ''
+            'Na &emesa de trabalho&r: &e3 troncos de carvalho&r e &e1 graveto&r. Rende 3.'
             ''
             'Objetivo: 1 telhado íngreme com degrau.'
         ); item = 'mcwroofs:oak_upper_steep_roof' }
         @{ t = 'Telhado de tábuas'; depois = 'Telhado de verdade'; opcional = $true; d = @(
-            'A mesma família de telhados, com textura de &etábuas&r.'
+            'O &eTelhado de Tábuas de Carvalho&r tem a textura de tábuas.'
+            ''
+            'Na &emesa de trabalho&r: &e2 tábuas de carvalho&r e &e1 graveto&r. Rende 2.'
             ''
             'Objetivo: 1 telhado de tábuas.'
         ); item = 'mcwroofs:oak_planks_roof' }
         @{ t = 'Telhado de pedra'; depois = 'Telhado de verdade'; d = @(
-            'Telhados de &epedra&r para castelos e casas mais fortes.'
+            'O &eTelhado de Pedra&r serve para castelos e casas mais fortes.'
+            ''
+            'Ponha &e1 pedra&r no &ecortador de pedras&r e pegue o telhado. Rende 1.'
             ''
             'Objetivo: 1 telhado de pedra.'
         ); item = 'mcwroofs:stone_roof' }
         @{ t = 'Sótão escuro'; depois = 'Sótão'; opcional = $true; d = @(
-            'Misture madeiras: um sótão de &ecarvalho escuro&r.'
+            'O sótão também existe em outras madeiras. Faça o &eTelhado de Sótão de Carvalho Escuro&r.'
+            ''
+            'Na &emesa de trabalho&r: &e2 troncos de carvalho escuro&r e &e1 vidro&r. Rende 2.'
             ''
             'Objetivo: 1 sótão de carvalho escuro.'
         ); item = 'mcwroofs:dark_oak_attic_roof' }
         @{ t = 'Sótão de pedra'; depois = 'Telhado de pedra'; opcional = $true; d = @(
-            'O sótão também existe em pedra.'
+            'O &eTelhado de Sótão de Pedra&r é o sótão em pedra.'
+            ''
+            'Ponha &e1 pedra&r no &ecortador de pedras&r e pegue o telhado. Rende 1.'
             ''
             'Objetivo: 1 sótão de pedra.'
         ); item = 'mcwroofs:stone_attic_roof' }
         @{ t = 'Móveis'; marco = $true; depois = 'Casa com cara de casa'; sub = 'Macaw''s Furniture'; d = @(
-            'O &eMacaw''s Furniture&r tem guarda-roupas, gavetas, mesas, cadeiras e balcões. Muitos &aguardam itens&r como um baú.'
+            'O &eMacaw''s Furniture&r tem guarda-roupas, gaveteiros, mesas, cadeiras e balcões. Guarda-roupas e gaveteiros guardam itens.'
             ''
-            'Faça um &eguarda-roupa de carvalho&r.'
+            'Primeiro faça a &ePorta de Armário&r na &emesa de trabalho&r: &e7 gravetos&r, &e1 baú&r e &e1 pepita de ferro&r.'
+            ''
+            'Depois ponha a porta no meio e &e8 troncos de carvalho&r em volta. Rende 4 &eGuarda-Roupas de Carvalho&r.'
             ''
             'Objetivo: 1 guarda-roupa de carvalho.'
         ); item = 'mcwfurnitures:oak_wardrobe' }
         @{ t = 'Gaveta'; depois = 'Móveis'; d = @(
-            'A &egaveta&r guarda itens e serve de criado-mudo.'
+            'O &eGaveteiro de Carvalho&r guarda itens e serve de criado-mudo.'
+            ''
+            'Faça antes a &eGaveta de Armário&r na &emesa de trabalho&r: &e4 gravetos&r, &e1 baú&r e &e1 pepita de ferro&r.'
+            ''
+            'Depois ponha a gaveta no meio e &e8 troncos de carvalho&r em volta. Rende 4.'
             ''
             'Objetivo: 1 gaveta.'
         ); item = 'mcwfurnitures:oak_drawer' }
         @{ t = 'Mesa'; depois = 'Móveis'; d = @(
-            'Uma &emesa&r para a sala ou a cozinha.'
+            'A &eMesa de Carvalho&r fica em cima de uma cerca. Faça antes a &eMesa de Centro de Carvalho&r.'
+            ''
+            'Na &emesa de trabalho&r: &e1 tronco de carvalho&r em cima de &e1 cerca de carvalho&r faz a mesa de centro.'
+            ''
+            'Depois ponha a mesa de centro em cima de &e1 cerca de carvalho&r. Pronto, uma mesa.'
             ''
             'Objetivo: 1 mesa.'
         ); item = 'mcwfurnitures:oak_table' }
         @{ t = 'Cadeira'; depois = 'Mesa'; d = @(
-            'Clique com o botão direito em uma &ecadeira&r para sentar.'
+            'A &eCadeira de Carvalho&r combina com a mesa.'
+            ''
+            'Na &emesa de trabalho&r: &e2 troncos de carvalho&r, &e1 laje de carvalho&r e &e2 cercas de carvalho&r. Rende 1. Confira o desenho com &eR&r no JEI.'
             ''
             'Objetivo: 4 cadeiras.'
         ); item = 'mcwfurnitures:oak_chair'; q = 4 }
         @{ t = 'Estante'; depois = 'Móveis'; d = @(
-            'Uma &eestante&r de livros.'
+            'A &eEstante de Carvalho&r é uma estante de livros para a sala.'
+            ''
+            'Na &emesa de trabalho&r: &e6 troncos de carvalho&r em cima e embaixo e &e3 livros&r no meio. Rende 4.'
             ''
             'Objetivo: 1 estante.'
         ); item = 'mcwfurnitures:oak_bookshelf' }
         @{ t = 'Escrivaninha'; depois = 'Móveis'; opcional = $true; d = @(
-            'Uma &eescrivaninha&r para o escritório.'
+            'A &eEscrivaninha de Carvalho&r é boa para o escritório.'
+            ''
+            'Na &emesa de trabalho&r: &e3 troncos de carvalho&r em linha e &e2 cercas de carvalho&r embaixo, nas pontas. Rende 2.'
             ''
             'Objetivo: 1 escrivaninha.'
         ); item = 'mcwfurnitures:oak_desk' }
         @{ t = 'Balcão'; depois = 'Móveis'; d = @(
-            'O &ebalcão&r monta a cozinha.'
+            'O &eBalcão de Carvalho&r monta a cozinha.'
+            ''
+            'Na &emesa de trabalho&r: &e1 laje de carvalho&r em cima de &e1 tronco de carvalho&r. Rende 1.'
             ''
             'Objetivo: 4 balcões.'
         ); item = 'mcwfurnitures:oak_counter'; q = 4 }
         @{ t = 'Balcão com gavetas'; depois = 'Balcão'; opcional = $true; d = @(
-            'O balcão também pode guardar itens.'
+            'O &eBalcão com Gavetas de Carvalho&r também guarda itens, como o gaveteiro.'
+            ''
+            'Na &emesa de trabalho&r: &e1 laje de carvalho&r em cima de &e1 Gaveteiro de Carvalho&r.'
             ''
             'Objetivo: 1 balcão com gavetas.'
         ); item = 'mcwfurnitures:oak_drawer_counter' }
         @{ t = 'Mesinha de centro'; depois = 'Mesa'; opcional = $true; d = @(
-            'Uma &emesinha de centro&r para a sala.'
+            'A &eMesa de Centro de Carvalho&r é uma mesa baixa para a sala.'
+            ''
+            'Na &emesa de trabalho&r: &e1 tronco de carvalho&r em cima de &e1 cerca de carvalho&r.'
             ''
             'Objetivo: 1 mesinha de centro.'
         ); item = 'mcwfurnitures:oak_coffee_table' }
         @{ t = 'Janela'; marco = $true; depois = 'Casa com cara de casa'; sub = 'Macaw''s Windows'; d = @(
-            'O &eMacaw''s Windows&r tem janelas com moldura, persianas, venezianas e cortinas.'
+            'O &eMacaw''s Windows&r tem janelas, persianas, portinholas e parapeitos.'
+            ''
+            'Primeiro faça a &eBase de Janela&r na &emesa de trabalho&r: &e8 gravetos&r em volta de &e1 vidro&r. Rende 4.'
+            ''
+            'Depois ponha &e4 bases&r em cruz com &e1 tronco de carvalho&r no meio. Rende 4 &eJanelas Redimensionáveis de Carvalho&r.'
             ''
             'Objetivo: 4 janelas de carvalho.'
         ); item = 'mcwwindows:oak_window'; q = 4 }
         @{ t = 'Janela de quatro'; depois = 'Janela'; d = @(
-            'Uma janela dividida em &equatro vidros&r.'
+            'A &eJanela de Quatro Painéis de Carvalho&r tem quatro vidros.'
+            ''
+            'Junte &e2 Bases de Janela&r para fazer &e2 Bases de Meio Painel&r. Junte 2 delas para fazer &e2 Bases de Quatro Painéis&r (tudo sem forma, na mesa de trabalho).'
+            ''
+            'Então ponha &e8 bases de quatro painéis&r em volta de &e1 tronco de carvalho&r. Rende 8.'
             ''
             'Objetivo: 1 janela de quatro.'
         ); item = 'mcwwindows:oak_four_window' }
         @{ t = 'Janela de pedra'; depois = 'Janela'; d = @(
-            'Janela com moldura de &epedra&r.'
+            'A &eJanela Redimensionável de Pedra&r tem moldura de pedra.'
+            ''
+            'Na &emesa de trabalho&r: &e4 Bases de Janela&r em cruz com &e1 pedra&r no meio. Rende 4.'
             ''
             'Objetivo: 1 janela de pedra.'
         ); item = 'mcwwindows:stone_window' }
         @{ t = 'Persiana'; depois = 'Janela'; d = @(
-            'A &epersiana&r abre e fecha com o botão direito.'
+            'As &ePersianas de Carvalho&r abrem e fecham. Veja como se comportam ao clicar nelas depois de colocar.'
+            ''
+            'Na &emesa de trabalho&r: &e3 lajes de carvalho&r em cima e &e6 gravetos&r embaixo. Rende 3.'
             ''
             'Objetivo: 1 persiana.'
         ); item = 'mcwwindows:oak_blinds' }
         @{ t = 'Veneziana'; depois = 'Persiana'; d = @(
-            'A &eveneziana&r vai do lado de fora da janela.'
+            'A &ePersiana de Carvalho&r (no singular) é a portinhola de janela. Ela tem estado aberto e fechado, como um alçapão.'
+            ''
+            'Na &emesa de trabalho&r: &e3 alçapões de carvalho&r em coluna. Rende 3.'
             ''
             'Objetivo: 1 veneziana.'
         ); item = 'mcwwindows:oak_shutter' }
         @{ t = 'Seteira'; depois = 'Janela de pedra'; opcional = $true; d = @(
-            'A &eseteira&r é a janelinha estreita de castelo.'
+            'A &eSeteira de Tijolos de Pedra&r é a fresta estreita dos castelos.'
+            ''
+            'Na &emesa de trabalho&r: &e4 tijolos de pedra&r e &e2 lajes de tijolos de pedra&r. Rende 3. Veja o desenho com &eR&r no JEI.'
             ''
             'Objetivo: 1 seteira.'
         ); item = 'mcwwindows:stone_brick_arrow_slit' }
         @{ t = 'Janela gótica'; depois = 'Janela de pedra'; opcional = $true; d = @(
-            'Uma janela &egótica&r de tijolos de pedra.'
+            'A &eJanela Gótica de Tijolos de Pedra&r é boa para igrejas e castelos.'
+            ''
+            'Na &emesa de trabalho&r: &e4 tijolos de pedra&r em cruz com &e1 vidraça&r no meio. Rende 4.'
             ''
             'Objetivo: 1 janela gótica.'
         ); item = 'mcwwindows:stone_brick_gothic' }
         @{ t = 'Parapeito'; depois = 'Janela'; opcional = $true; d = @(
-            'O &eparapeito&r enfeita a parede embaixo da janela.'
+            'O &eParapeito de Tábuas de Carvalho&r vai embaixo da janela.'
+            ''
+            'Na &emesa de trabalho&r: &e5 gravetos&r e &e1 tábua de carvalho&r. Rende 5. Veja o desenho com &eR&r no JEI.'
             ''
             'Objetivo: 1 parapeito.'
         ); item = 'mcwwindows:oak_plank_parapet' }
         @{ t = 'Janela de tronco'; depois = 'Janela'; opcional = $true; d = @(
-            'Moldura de &etronco descascado&r.'
+            'A &eJanela Redimensionável de Carvalho Descascado&r usa o tronco descascado.'
+            ''
+            'Na &emesa de trabalho&r: &e4 Bases de Janela&r em cruz com &e1 tronco de carvalho descascado&r no meio. Rende 4.'
             ''
             'Objetivo: 1 janela de tronco.'
         ); item = 'mcwwindows:stripped_oak_log_window' }
         @{ t = 'Porta nova'; depois = 'Casa com cara de casa'; sub = 'Macaw''s Doors'; d = @(
-            'O &eMacaw''s Doors&r tem portas de todos os estilos: celeiro, japonesa, moderna, de praia.'
+            'O &eMacaw''s Doors&r tem portas de vários estilos, de várias madeiras. Cada porta usa uma &eestampa&r.'
+            ''
+            'Faça a &ePorta de Chalé com Estampa&r na &emesa de trabalho&r: &e4 papéis&r em cruz com &e1 porta de abeto&r no meio. Rende 4.'
+            ''
+            'Depois: &e1 tábua de carvalho&r em cima, &e1 estampa&r no meio e &e1 tábua&r embaixo. Pronto, uma &ePorta de Chalé de Carvalho&r.'
             ''
             'Objetivo: 1 porta de casa de campo.'
         ); item = 'mcwdoors:oak_cottage_door' }
         @{ t = 'Porta de celeiro'; depois = 'Porta nova'; d = @(
-            'Uma &eporta de celeiro&r larga.'
+            'A &ePorta de Celeiro de Carvalho&r é larga e rústica.'
+            ''
+            'Na &emesa de trabalho&r: &e2 gravetos&r em cima e &e4 tábuas de carvalho&r embaixo. Rende 2.'
             ''
             'Objetivo: 1 porta de celeiro.'
         ); item = 'mcwdoors:oak_barn_door' }
         @{ t = 'Porta japonesa'; depois = 'Porta nova'; d = @(
-            'Uma porta &ejaponesa&r de correr.'
+            'A &ePorta Shoji de Carvalho&r imita as portas de papel do Japão.'
+            ''
+            'Na &emesa de trabalho&r: &e4 papéis&r em cima e &e2 tábuas de carvalho&r embaixo. Rende 3.'
             ''
             'Objetivo: 1 porta japonesa.'
         ); item = 'mcwdoors:oak_japanese_door' }
         @{ t = 'Porta moderna'; depois = 'Porta nova'; d = @(
-            'Uma porta &emoderna&r.'
+            'A &ePorta Moderna de Carvalho&r tem vidro.'
+            ''
+            'Na &emesa de trabalho&r: &e4 tábuas de carvalho&r e &e2 vidraças&r. Rende 3. Veja o desenho com &eR&r no JEI.'
             ''
             'Objetivo: 1 porta moderna.'
         ); item = 'mcwdoors:oak_modern_door' }
         @{ t = 'Porta de vidro'; depois = 'Porta de celeiro'; opcional = $true; d = @(
-            'Porta de celeiro com &evidro&r.'
+            'A &ePorta de Celeiro Envidraçada de Carvalho&r deixa a luz passar.'
+            ''
+            'Na &emesa de trabalho&r: &e2 vidraças&r em cima e &e4 tábuas de carvalho&r embaixo. Rende 3.'
             ''
             'Objetivo: 1 porta de vidro.'
         ); item = 'mcwdoors:oak_barn_glass_door' }
         @{ t = 'Porta de praia'; depois = 'Porta nova'; opcional = $true; d = @(
-            'Uma porta de &epraia&r.'
+            'A &ePorta de Praia de Carvalho&r é leve, para casa de praia.'
+            ''
+            'Faça a &ePorta de Praia com Estampa&r como a estampa de chalé, mas com &e1 porta da selva&r no meio de &e4 papéis&r.'
+            ''
+            'Depois: &e1 tábua&r, &e1 estampa&r e &e1 tábua&r em coluna.'
             ''
             'Objetivo: 1 porta de praia.'
         ); item = 'mcwdoors:oak_beach_door' }
         @{ t = 'Porta de papel'; depois = 'Porta japonesa'; opcional = $true; d = @(
-            'Uma porta de &epapel&r.'
+            'A &ePorta de Papel de Carvalho&r é outra porta no estilo japonês.'
+            ''
+            'Faça a &ePorta de Papel com Estampa&r: &e4 papéis&r em cruz com &e1 porta de bétula&r no meio. Depois: &e1 tábua&r, &e1 estampa&r e &e1 tábua&r em coluna.'
             ''
             'Objetivo: 1 porta de papel.'
         ); item = 'mcwdoors:oak_paper_door' }
         @{ t = 'Porta de quatro painéis'; depois = 'Porta nova'; opcional = $true; d = @(
-            'A porta clássica de &equatro painéis&r.'
+            'A &ePorta de Quatro Painéis de Carvalho&r é clássica.'
+            ''
+            'Faça a &ePorta de Quatro Painéis com Estampa&r: &e4 papéis&r em cruz com &e1 porta de carvalho escuro&r no meio. Depois: &e1 tábua&r, &e1 estampa&r e &e1 tábua&r em coluna.'
             ''
             'Objetivo: 1 porta de quatro painéis.'
         ); item = 'mcwdoors:oak_four_panel_door' }
         @{ t = 'Porta escura'; depois = 'Porta moderna'; opcional = $true; d = @(
-            'Uma porta moderna de &ecarvalho escuro&r.'
+            'A &ePorta Moderna de Carvalho Escuro&r é a moderna em outra madeira.'
+            ''
+            'Na &emesa de trabalho&r: &e4 tábuas de carvalho escuro&r e &e2 vidraças&r. Rende 3.'
             ''
             'Objetivo: 1 porta escura.'
         ); item = 'mcwdoors:dark_oak_modern_door' }
         @{ t = 'Ponte'; depois = 'Casa com cara de casa'; sub = 'Macaw''s Bridges'; d = @(
-            'O &eMacaw''s Bridges&r tem pontes de corda, de tronco, de pedra e de ferro.'
+            'O &eMacaw''s Bridges&r tem pontes de corda, de madeira, de pedra e de ferro. Pontes de corda e de madeira também têm a versão em escada.'
             ''
-            'Faça uma &eponte de corda&r.'
+            'Na &emesa de trabalho&r: &e2 linhas&r nos cantos de cima e &e3 lajes de carvalho&r embaixo. Rende 4 &ePontes de Corda de Carvalho&r.'
             ''
             'Objetivo: 8 pontes de corda.'
         ); item = 'mcwbridges:rope_oak_bridge'; q = 8 }
         @{ t = 'Ponte de tronco'; depois = 'Ponte'; d = @(
-            'Uma ponte de &etronco&r.'
+            'A &ePonte de Carvalho&r é de madeira, com corrimão de cerca.'
+            ''
+            'Na &emesa de trabalho&r: &e2 cercas de carvalho&r nos cantos de cima e &e3 lajes de carvalho&r embaixo. Rende 4.'
             ''
             'Objetivo: 1 ponte de tronco.'
         ); item = 'mcwbridges:oak_log_bridge_middle' }
         @{ t = 'Ponte de pedra'; depois = 'Ponte'; d = @(
-            'Uma ponte de &etijolos de pedra&r.'
+            'A &ePonte de Tijolos de Pedra&r é mais firme.'
+            ''
+            'Ponha &e1 tijolo de pedra&r no &ecortador de pedras&r e pegue a ponte. Ou, na mesa de trabalho: &e2 muros de tijolos de pedra&r em cima e &e3 lajes de tijolos de pedra&r embaixo.'
             ''
             'Objetivo: 1 ponte de pedra.'
         ); item = 'mcwbridges:stone_brick_bridge' }
         @{ t = 'Pilar de ponte'; depois = 'Ponte de pedra'; d = @(
-            'O &epilar&r segura a ponte por baixo.'
+            'O &eSuporte de Ponte de Pedra&r segura a ponte por baixo.'
+            ''
+            'Ponha &e1 tijolo de pedra&r no &ecortador de pedras&r. Ou, na mesa de trabalho: &e1 muro de tijolos de pedra&r no meio, com &e1 tijolo de pedra&r de cada lado.'
             ''
             'Objetivo: 1 pilar de ponte.'
         ); item = 'mcwbridges:stone_bridge_pier' }
         @{ t = 'Escada de ponte'; depois = 'Ponte de pedra'; d = @(
-            'A &eescada&r sobe até a ponte.'
+            'As &eEscadas de Ponte de Tijolos de Pedra&r ligam a ponte ao chão.'
+            ''
+            'Ponha &e1 tijolo de pedra&r no &ecortador de pedras&r. Ou, na mesa de trabalho, faça em forma de escada com &e6 pontes de tijolos de pedra&r.'
             ''
             'Objetivo: 1 escada de ponte.'
         ); item = 'mcwbridges:stone_brick_bridge_stair' }
         @{ t = 'Ponte de ferro'; depois = 'Ponte'; opcional = $true; d = @(
-            'Uma ponte de &eferro&r.'
+            'A &ePonte de Ferro&r é reforçada.'
+            ''
+            'Na &emesa de trabalho&r: &e4 pepitas de ferro&r e &e3 lingotes de ferro&r. Rende 1. Veja o desenho com &eR&r no JEI.'
             ''
             'Objetivo: 1 ponte de ferro.'
         ); item = 'mcwbridges:iron_bridge' }
         @{ t = 'Ponte de vidro'; depois = 'Ponte'; opcional = $true; d = @(
-            'Uma ponte de &evidro&r.'
+            'A &ePonte de Vidro&r deixa ver por baixo.'
+            ''
+            'Na &emesa de trabalho&r: &e2 vidraças&r nos cantos de cima e &e3 vidros&r embaixo. Rende 4.'
             ''
             'Objetivo: 1 ponte de vidro.'
         ); item = 'mcwbridges:glass_bridge' }
         @{ t = 'Ponte de trilho'; depois = 'Ponte'; opcional = $true; d = @(
-            'Ponte com &etrilho&r de madeira.'
+            'A &ePonte de Corrimão de Carvalho&r tem corrimão dos dois lados.'
+            ''
+            'Na &emesa de trabalho&r: &e4 cercas de carvalho&r e &e1 laje de carvalho&r. Rende 4. Veja o desenho com &eR&r no JEI.'
             ''
             'Objetivo: 1 ponte de trilho.'
         ); item = 'mcwbridges:oak_rail_bridge' }
         @{ t = 'Ponte de tijolos'; depois = 'Ponte de pedra'; opcional = $true; d = @(
-            'Uma ponte de &etijolos&r.'
+            'A &ePonte de Tijolos&r usa tijolos comuns.'
+            ''
+            'Na &emesa de trabalho&r: &e2 muros de tijolos&r nos cantos de cima e &e3 lajes de tijolos&r embaixo. Rende 4.'
             ''
             'Objetivo: 1 ponte de tijolos.'
         ); item = 'mcwbridges:brick_bridge' }
         @{ t = 'Cerca de estacas'; depois = 'Casa com cara de casa'; sub = 'Macaw''s Fences and Walls'; d = @(
-            'O &eMacaw''s Fences and Walls&r tem cercas, muros e portões novos.'
+            'O &eMacaw''s Fences and Walls&r tem cercas, muros e portões de vários estilos.'
+            ''
+            'Na &emesa de trabalho&r: &e4 troncos de carvalho&r, &e1 tábua de carvalho&r e &e1 graveto&r. Rende 3 &eCercas de Estacas de Carvalho&r. Veja o desenho com &eR&r no JEI.'
             ''
             'Objetivo: 8 cercas de estacas.'
         ); item = 'mcwfences:oak_picket_fence'; q = 8 }
         @{ t = 'Paliçada'; depois = 'Cerca de estacas'; d = @(
-            'Uma &epaliçada&r de troncos.'
+            'A &eCerca de Paliçada de Carvalho&r é alta e fechada.'
+            ''
+            'Na &emesa de trabalho&r: &e4 troncos de carvalho&r e &e2 tábuas de carvalho&r. Rende 3.'
             ''
             'Objetivo: 1 paliçada.'
         ); item = 'mcwfences:oak_stockade_fence' }
         @{ t = 'Cerca de cavalo'; depois = 'Cerca de estacas'; d = @(
-            'A &ecerca de cavalo&r para o pasto.'
+            'A &eCerca de Cavalos de Carvalho&r tem travessas cruzadas.'
+            ''
+            'Na &emesa de trabalho&r: &e3 troncos de carvalho&r e &e3 gravetos&r. Rende 3.'
             ''
             'Objetivo: 1 cerca de cavalo.'
         ); item = 'mcwfences:oak_horse_fence' }
         @{ t = 'Cerca de arame'; depois = 'Cerca de estacas'; d = @(
-            'Uma cerca de &earame&r.'
+            'A &eCerca de Arame de Carvalho&r leva grade de ferro.'
+            ''
+            'Na &emesa de trabalho&r: &e4 gravetos&r, &e1 barra de ferro&r e &e1 tronco de carvalho&r. Rende 3.'
             ''
             'Objetivo: 1 cerca de arame.'
         ); item = 'mcwfences:oak_wired_fence' }
         @{ t = 'Portão'; depois = 'Cerca de estacas'; d = @(
-            'Um &eportão&r curvo.'
+            'O &ePortão Curvo de Carvalho&r combina com as cercas.'
+            ''
+            'Na &emesa de trabalho&r: &e2 troncos de carvalho&r e &e3 tábuas de carvalho&r. Rende 4. Veja o desenho com &eR&r no JEI.'
             ''
             'Objetivo: 1 portão.'
         ); item = 'mcwfences:oak_curved_gate' }
         @{ t = 'Cerca viva'; depois = 'Cerca de estacas'; opcional = $true; d = @(
-            'Uma &ecerca viva&r de folhas.'
+            'A &eCerca Viva de Carvalho&r é feita de folhas.'
+            ''
+            'Na &emesa de trabalho&r: &e4 folhas de carvalho&r em quadrado. Rende 4.'
             ''
             'Objetivo: 1 cerca viva.'
         ); item = 'mcwfences:oak_hedge' }
         @{ t = 'Muro de pedra'; depois = 'Cerca de estacas'; opcional = $true; d = @(
-            'Um muro de &epilar de pedra&r.'
+            'O &eMuro de Pilares de Pedra&r serve para cercar o terreno.'
+            ''
+            'Na &emesa de trabalho&r: &e3 tijolos de pedra&r em linha e &e2 pedregulhos&r embaixo, nas pontas. Rende 5.'
             ''
             'Objetivo: 1 muro de pedra.'
         ); item = 'mcwfences:stone_pillar_wall' }
         @{ t = 'Muro com grama'; depois = 'Muro de pedra'; opcional = $true; d = @(
-            'Um muro de pedra com &egrama&r em cima.'
+            'O &eMuro de Pedra com Topo de Grama&r tem terra e grama em cima.'
+            ''
+            'Na &emesa de trabalho&r: &e3 tijolos de pedra&r embaixo, &e1 terra&r no meio de cima e &e2 pedregulhos&r nos cantos de cima. Rende 6.'
             ''
             'Objetivo: 1 muro com grama.'
         ); item = 'mcwfences:stone_grass_topped_wall' }
         @{ t = 'Portão pirâmide'; depois = 'Portão'; opcional = $true; d = @(
-            'Um portão com topo em &epirâmide&r.'
+            'O &ePortão Pirâmide de Carvalho&r é um portão em forma de pirâmide.'
+            ''
+            'Na &emesa de trabalho&r: &e4 gravetos&r, &e1 tronco de carvalho&r e &e1 tábua de carvalho&r. Veja o desenho com &eR&r no JEI.'
             ''
             'Objetivo: 1 portão pirâmide.'
         ); item = 'mcwfences:oak_pyramid_gate' }
         @{ t = 'Feito à mão'; marco = $true; depois = 'Casa com cara de casa'; sub = 'Handcrafted'; d = @(
-            'O &eHandcrafted&r tem móveis com almofadas, louças, troféus e enfeites.'
+            'O &eHandcrafted&r tem móveis com almofada, louças, troféus e enfeites. Clique com o botão direito em um bloco com uma &ealmofada&r na mão para mudar a aparência dele.'
             ''
-            'Faça um &esofá&r.'
+            'Faça as &ealmofadas&r na &emesa de trabalho&r: &e6 lãs&r da mesma cor e &e3 penas&r. Rende 16.'
+            ''
+            'Depois, o &eSofá de Carvalho&r: &elã, almofada, lã&r em cima e &e3 tábuas de carvalho&r embaixo. Rende 2.'
             ''
             'Objetivo: 1 sofá de carvalho.'
         ); item = 'handcrafted:oak_couch' }
         @{ t = 'Cama chique'; depois = 'Feito à mão'; d = @(
-            'Uma &ecama chique&r com dossel.'
+            'A &eCama Detalhada de Carvalho&r usa almofada e lençol. Clique nela com um lençol para trocar a roupa de cama.'
+            ''
+            'Faça o &elençol&r com &e3 lãs&r (sem forma, rende 8). Na &emesa de trabalho&r: &e1 almofada&r, &e1 lençol&r, &e2 lãs&r e &e4 tábuas de carvalho&r. Veja o desenho com &eR&r no JEI.'
             ''
             'Objetivo: 1 cama chique.'
         ); item = 'handcrafted:oak_fancy_bed' }
         @{ t = 'Criado-mudo'; depois = 'Feito à mão'; d = @(
-            'Um &ecriado-mudo&r para o lado da cama.'
+            'O &eCriado-Mudo de Carvalho&r vai ao lado da cama.'
+            ''
+            'Na &emesa de trabalho&r: &e5 tábuas de carvalho&r e &e1 baú&r no meio de baixo. Rende 2.'
             ''
             'Objetivo: 1 criado-mudo.'
         ); item = 'handcrafted:oak_nightstand' }
         @{ t = 'Banco de jantar'; depois = 'Feito à mão'; d = @(
-            'Um &ebanco de jantar&r.'
+            'O &eBanco de Jantar de Carvalho&r combina com a mesa.'
+            ''
+            'Na &emesa de trabalho&r: &e3 lajes de carvalho&r em cima e &e2 tábuas de carvalho&r embaixo, nas pontas. Rende 2.'
             ''
             'Objetivo: 1 banco de jantar.'
         ); item = 'handcrafted:oak_dining_bench' }
         @{ t = 'Prateleira'; depois = 'Feito à mão'; d = @(
-            'Uma &eprateleira&r que mostra os itens em cima.'
+            'A &ePrateleira de Carvalho&r vai na parede e leva enfeites.'
+            ''
+            'Na &emesa de trabalho&r: &e6 lajes de carvalho&r, &e2 tábuas de carvalho&r e &e1 baú&r. Rende 2. Veja o desenho com &eR&r no JEI.'
             ''
             'Objetivo: 1 prateleira.'
         ); item = 'handcrafted:oak_shelf' }
         @{ t = 'Coifa'; depois = 'Feito à mão'; d = @(
-            'A &ecoifa&r da cozinha.'
+            'A &eCoifa&r completa a cozinha.'
+            ''
+            'Faça o &eDuto da Coifa&r na &emesa de trabalho&r: &e6 barras de ferro&r em duas colunas.'
+            ''
+            'Depois ponha o duto em cima de &e3 barras de ferro&r em linha.'
             ''
             'Objetivo: 1 coifa.'
         ); item = 'handcrafted:kitchen_hood' }
         @{ t = 'Acabamento de pilar'; depois = 'Feito à mão'; opcional = $true; d = @(
-            'Os &eacabamentos&r enfeitam cantos e pilares.'
+            'A &eMoldura de Pilar de Carvalho&r enfeita as colunas.'
+            ''
+            'Na &emesa de trabalho&r: &e3 tábuas de carvalho&r em coluna. Rende 4.'
             ''
             'Objetivo: 1 acabamento de pilar.'
         ); item = 'handcrafted:oak_pillar_trim' }
         @{ t = 'Vaso dourado'; depois = 'Feito à mão'; opcional = $true; d = @(
-            'Um &evaso dourado&r.'
+            'O &eVaso Largo de Ouro&r é um vaso de enfeite.'
+            ''
+            'Faça o &eVaso Largo de Terracota&r na &emesa de trabalho&r: &e5 terracotas&r em V. Rende 3.'
+            ''
+            'Depois junte &e1 bloco de ouro&r e o vaso (sem forma).'
             ''
             'Objetivo: 1 vaso dourado.'
         ); item = 'handcrafted:golden_wide_pot' }
         @{ t = 'Troféu'; depois = 'Feito à mão'; opcional = $true; d = @(
-            'Os &etroféus&r de bichos enfeitam a parede.'
+            'O &eTroféu de Raposa&r fica pendurado na parede.'
+            ''
+            'Na &emesa de trabalho&r: &e8 tábuas&r (qualquer madeira) em volta de &e1 baga doce&r. Rende 1.'
             ''
             'Objetivo: 1 troféu de raposa.'
         ); item = 'handcrafted:fox_trophy' }
         @{ t = 'Luminária'; depois = 'Casa com cara de casa'; sub = 'Beautify'; d = @(
-            'O &eBeautify&r tem luminárias, cordas, vasos pendurados e quadros.'
+            'O &eBeautify&r tem enfeites para a casa: luminárias, vasos, molduras e livros.'
+            ''
+            'Para a &eLâmpada de Essência de Glowstone&r, junte &e1 pó de pedra-luminosa&r e &e1 frasco de vidro&r na &emesa de trabalho&r (sem forma).'
             ''
             'Objetivo: 1 luminária de pote.'
         ); item = 'beautify:lamp_jar' }
         @{ t = 'Vaso pendurado'; depois = 'Luminária'; d = @(
-            'Um &evaso pendurado&r. Ponha uma flor dentro.'
+            'O &eVaso Pendurado&r fica preso ao teto por uma corda.'
+            ''
+            'Faça a &ecorda&r na &emesa de trabalho&r: &e3 linhas&r em coluna. Depois ponha a corda em cima de &e1 vaso de flor&r.'
             ''
             'Objetivo: 1 vaso pendurado.'
         ); item = 'beautify:hanging_pot' }
         @{ t = 'Quadro'; depois = 'Luminária'; d = @(
-            'Uma &emoldura de quadro&r.'
+            'A &eMoldura de Carvalho&r é o quadro de parede.'
+            ''
+            'Na &emesa de trabalho&r: &e2 lajes de carvalho&r, &e1 lã branca&r e &e1 graveto&r. Veja o desenho com &eR&r no JEI.'
             ''
             'Objetivo: 1 moldura de quadro.'
         ); item = 'beautify:oak_picture_frame' }
         @{ t = 'Pilha de livros'; depois = 'Luminária'; opcional = $true; d = @(
-            'Uma &epilha de livros&r para a mesa.'
+            'A &ePilha de Livros&r enfeita estantes e mesas.'
+            ''
+            'Na &emesa de trabalho&r, junte &e3 livros&r (sem forma).'
             ''
             'Objetivo: 1 pilha de livros.'
         ); item = 'beautify:bookstack' }
         @{ t = 'Treliça'; depois = 'Luminária'; opcional = $true; d = @(
-            'A &etreliça&r segura plantas na parede.'
+            'A &eTreliça de Carvalho&r é uma grade de madeira de enfeite.'
+            ''
+            'Na &emesa de trabalho&r: &e4 gravetos&r nos cantos e &e1 tronco de carvalho&r no meio. Rende 4.'
             ''
             'Objetivo: 1 treliça.'
         ); item = 'beautify:oak_trellis' }
         @{ t = 'Gadget de construção'; marco = $true; depois = 'Casa com cara de casa'; sub = 'Building Gadgets'; d = @(
-            'O &egadget de construção&r coloca vários blocos de uma vez, gastando energia. Recarregue em uma máquina de energia.'
+            'O &eDispositivo de Construção&r coloca vários blocos de uma vez. Ele precisa de &eenergia (FE)&r: o tooltip mostra &eEnergia: x/y&r.'
+            ''
+            'Na &emesa de trabalho&r: &e4 lingotes de ferro&r, &e2 diamantes&r, &e2 pós de redstone&r e &e1 lápis-lazúli&r. Veja o desenho com &eR&r no JEI.'
+            ''
+            'Para usar: carregue com uma máquina de energia, &eShift + botão direito&r em um bloco para escolher o que construir, e botão direito para colocar. O jogo avisa &eGadget sem energia!&r se faltar. Segure &eShift + Y&r para abrir as configurações.'
             ''
             'Objetivo: 1 gadget de construção.'
         ); item = 'buildinggadgets2:gadget_building' }
         @{ t = 'Livro dos gadgets'; depois = 'Gadget de construção'; opcional = $true; sub = 'Tutorial do Building Gadgets'; d = @(
-            'O livro do &eBuilding Gadgets&r explica cada gadget: construir, trocar, copiar e colar, destruir.'
+            'O livro tem os capítulos &eGadgets&r, &eModos&r, &eMecânicas&r e &eModelos&r.'
             ''
-            'Pegue o seu como prêmio desta missão.'
+            'Pegue o livro como prêmio desta missão e clique nele com o botão direito para abrir.'
             ''
             'Clique em &aConcluir&r e pegue o livro de prêmio.'
         ); p = 'patchouli:guide_book'; livro = 'buildinggadgets2:buildinggadgets2book' }
         @{ t = 'Copiar e colar'; depois = 'Gadget de construção'; d = @(
-            'O gadget de &ecopiar e colar&r copia uma construção e cola em outro lugar.'
+            'O &eDispositivo de Copiar e Colar&r copia uma construção e cola em outro lugar.'
+            ''
+            'Na &emesa de trabalho&r: &e4 lingotes de ferro&r, &e2 esmeraldas&r, &e2 pós de redstone&r e &e1 lápis-lazúli&r.'
+            ''
+            'Para usar, no modo &eCopiar&r: botão direito em um canto da construção e &eShift + botão direito&r no canto oposto. Troque para o modo &eColar&r, veja a prévia e clique com o botão direito. Os itens saem do seu inventário.'
             ''
             'Objetivo: 1 gadget de copiar e colar.'
         ); item = 'buildinggadgets2:gadget_copy_paste' }
         @{ t = 'Gadget de destruição'; depois = 'Gadget de construção'; opcional = $true; d = @(
-            'Apaga uma área de blocos de uma vez.'
+            'O &eDispositivo de Destruição&r apaga uma área de blocos de uma vez, sem devolver itens.'
+            ''
+            'Na &emesa de trabalho&r: &e4 lingotes de ferro&r, &e2 pérolas de Ender&r, &e2 pós de redstone&r e &e1 lápis-lazúli&r.'
+            ''
+            'Abra as configurações (&eShift + Y&r) para ajustar a área, depois botão direito em um bloco. Dá para desfazer.'
             ''
             'Objetivo: 1 gadget de destruição.'
         ); item = 'buildinggadgets2:gadget_destruction' }
         @{ t = 'Poste de rua'; marco = $true; depois = 'Casa com cara de casa'; sub = 'Macaw''s Lights and Lamps'; d = @(
             'O &eMacaw''s Lights and Lamps&r tem postes, lustres, tochas tiki e luminárias de jardim.'
             ''
+            'Na &emesa de trabalho&r, em coluna: &e1 lampião&r, &e1 cerca de madeira&r e &e1 muro de tijolos de pedra&r. Rende 3 &ePostes de Luz&r.'
+            ''
             'Objetivo: 1 poste de rua clássico.'
         ); item = 'mcwlights:classic_street_lamp' }
         @{ t = 'Tocha tiki'; depois = 'Poste de rua'; d = @(
-            'Uma &etocha tiki&r para o jardim ou a praia.'
+            'A &eTocha Tiki de Carvalho&r é uma tocha alta de jardim.'
+            ''
+            'Na &emesa de trabalho&r: &e1 tocha&r em cima de &e1 cerca de carvalho&r. Rende 1.'
             ''
             'Objetivo: 4 tochas tiki.'
         ); item = 'mcwlights:oak_tiki_torch'; q = 4 }
         @{ t = 'Lustre'; depois = 'Poste de rua'; d = @(
-            'Um &elustre de ferro&r para o salão.'
+            'O &eCandelabro de Ferro&r pendura no teto.'
+            ''
+            'Na &emesa de trabalho&r: &e4 lingotes de ferro&r, &e2 favos de mel&r e &e2 linhas&r. Veja o desenho com &eR&r no JEI.'
             ''
             'Objetivo: 1 lustre.'
         ); item = 'mcwlights:iron_chandelier' }
         @{ t = 'Ventilador de teto'; depois = 'Lustre'; d = @(
-            'O &eventilador de teto com luz&r gira de verdade.'
+            'O &eVentilador de Teto com Luz de Carvalho&r tem luz.'
+            ''
+            'Na &emesa de trabalho&r: &e1 pepita de ferro&r, &e2 lingotes de ferro&r, &e1 laje de carvalho&r e &e1 pó de pedra-luminosa&r. Veja o desenho com &eR&r no JEI.'
             ''
             'Objetivo: 1 ventilador de teto.'
         ); item = 'mcwlights:oak_ceiling_fan_light' }
         @{ t = 'Luz de jardim'; depois = 'Poste de rua'; d = @(
-            'Uma &eluz de jardim&r baixinha para o caminho.'
+            'A &eLuz de Jardim&r ilumina caminhos.'
+            ''
+            'Na &emesa de trabalho&r: &e3 pepitas de ferro&r, &e1 pó de pedra-luminosa&r e &e1 lingote de ferro&r. Veja o desenho com &eR&r no JEI.'
             ''
             'Objetivo: 4 luzes de jardim.'
         ); item = 'mcwlights:garden_light'; q = 4 }
         @{ t = 'Caminho de tábuas'; depois = 'Casa com cara de casa'; sub = 'Macaw''s Paths and Pavings'; d = @(
-            'O &eMacaw''s Paths and Pavings&r tem caminhos e calçamentos de madeira e pedra.'
+            'O &eMacaw''s Paths and Pavings&r tem caminhos e pisos de vários materiais.'
+            ''
+            'Na &emesa de trabalho&r, ponha &e1 laje de carvalho&r (sem forma). Rende 3 &eCaminhos de Tábuas de Carvalho&r.'
             ''
             'Objetivo: 8 caminhos de tábuas.'
         ); item = 'mcwpaths:oak_planks_path'; q = 8 }
         @{ t = 'Calçamento'; depois = 'Caminho de tábuas'; d = @(
-            'Um &ecalçamento quadrado de pedregulho&r.'
+            'O &ePavimento Quadrado de Pedregulho&r é um piso de pedra.'
+            ''
+            'Ponha &e1 pedregulho&r no &ecortador de pedras&r. Rende 4.'
             ''
             'Objetivo: 8 calçamentos de pedregulho.'
         ); item = 'mcwpaths:cobblestone_square_paving'; q = 8 }
         @{ t = 'Laje de pedra'; depois = 'Caminho de tábuas'; d = @(
-            'Um caminho de &elajes de pedra&r.'
+            'O &eLadrilho de Pedra&r é um piso de pedra liso.'
+            ''
+            'Ponha &e1 tijolo de pedra&r no &ecortador de pedras&r.'
             ''
             'Objetivo: 8 lajes de pedra.'
         ); item = 'mcwpaths:stone_flagstone'; q = 8 }
         @{ t = 'Trilha de terra'; depois = 'Caminho de tábuas'; opcional = $true; d = @(
-            'Um bloco de &etrilha de terra&r inteiro.'
+            'O &eBloco de Caminho de Terra&r é um caminho de terra de bloco inteiro.'
+            ''
+            'Ponha &e1 terra&r no &ecortador de pedras&r.'
             ''
             'Objetivo: 8 trilhas de terra.'
         ); item = 'mcwpaths:dirt_path_block'; q = 8 }
         @{ t = 'Árvore de Natal'; depois = 'Casa com cara de casa'; sub = 'Macaw''s Holidays'; d = @(
-            'O &eMacaw''s Holidays&r tem enfeites de Natal e de Halloween.'
+            'O &eMacaw''s Holidays&r tem decoração de Natal, Halloween e outras datas.'
             ''
-            'Comece pela &ebase da árvore de Natal&r e empilhe as outras partes.'
+            'Para a &eBase de Árvore de Natal&r, na &emesa de trabalho&r: &e4 folhas de abeto&r e &e1 tronco de abeto&r. Veja o desenho com &eR&r no JEI.'
             ''
             'Objetivo: 1 base de árvore de Natal.'
         ); item = 'mcwholidays:christmas_tree_base' }
         @{ t = 'Guirlanda'; depois = 'Árvore de Natal'; d = @(
-            'Uma &eguirlanda&r para a porta.'
+            'O &eFestão&r enfeita paredes e portas.'
+            ''
+            'Na &emesa de trabalho&r: &e3 folhas de abeto&r em linha. Rende 9.'
             ''
             'Objetivo: 1 guirlanda.'
         ); item = 'mcwholidays:garland' }
         @{ t = 'Abóbora esculpida'; depois = 'Casa com cara de casa'; d = @(
-            'Uma &eabóbora sorridente&r para o Halloween.'
+            'A &eAbóbora Esculpida Amigável&r é uma abóbora de Halloween.'
+            ''
+            'Na &emesa de trabalho&r: &e8 abóboras&r em volta de &e1 picareta de madeira&r. Rende 8.'
             ''
             'Objetivo: 1 abóbora esculpida.'
         ); item = 'mcwholidays:carved_friendly_pumpkin' }
         @{ t = 'Lápide'; depois = 'Abóbora esculpida'; opcional = $true; d = @(
-            'Uma &elápide&r para um cemitério assustador.'
+            'A &eLápide&r enfeita cemitérios e casas assombradas.'
+            ''
+            'Ponha &e1 pedra&r no &ecortador de pedras&r.'
             ''
             'Objetivo: 1 lápide.'
         ); item = 'mcwholidays:gravestone' }
         @{ t = 'Vidro limpo'; depois = 'Casa com cara de casa'; sub = 'Connected Glass'; d = @(
-            'O &eConnected Glass&r tem vidros que &ajuntam as bordas&r quando ficam lado a lado, como uma janela grande só.'
+            'O &eConnected Glass&r tem vidros que se conectam ao vidro vizinho, sem moldura entre eles.'
+            ''
+            'Primeiro faça o &eVidro Conectado&r: &e4 vidros&r em quadrado na &emesa de trabalho&r. Rende 4.'
+            ''
+            'Depois &e4 Vidros Conectados&r em quadrado fazem &e4 Vidros Límpidos&r.'
             ''
             'Objetivo: 8 vidros limpos.'
         ); item = 'connectedglass:clear_glass'; q = 8 }
         @{ t = 'Vidro sem borda'; depois = 'Vidro limpo'; d = @(
-            'O &evidro conectado&r some com as bordas entre os blocos.'
+            'O &eVidro Conectado&r junta com os vizinhos e forma uma janela só.'
+            ''
+            'Na &emesa de trabalho&r: &e4 vidros&r em quadrado. Rende 4.'
             ''
             'Objetivo: 8 vidros sem borda.'
         ); item = 'connectedglass:borderless_glass'; q = 8 }
         @{ t = 'Vidro arranhado'; depois = 'Vidro limpo'; d = @(
-            'Um &evidro arranhado&r, com cara de antigo.'
+            'O &eVidro Arranhado&r tem riscos na textura.'
+            ''
+            'Na &emesa de trabalho&r: &e4 Vidros Límpidos&r em quadrado. Rende 4.'
             ''
             'Objetivo: 8 vidros arranhados.'
         ); item = 'connectedglass:scratched_glass'; q = 8 }
         @{ t = 'Painel limpo'; depois = 'Vidro limpo'; d = @(
-            'O &epainel de vidro limpo&r para janelas finas.'
+            'A &eVidraça Límpida&r é a versão fina do vidro.'
+            ''
+            'Na &emesa de trabalho&r: &e6 Vidros Límpidos&r (duas fileiras de 3). Rende 16.'
             ''
             'Objetivo: 8 painéis de vidro limpo.'
         ); item = 'connectedglass:clear_glass_pane'; q = 8 }
         @{ t = 'Vidro azul conectado'; depois = 'Vidro sem borda'; opcional = $true; d = @(
-            'Os vidros conectados também vêm em cores.'
+            'O &eVidro Azul Conectado&r tem cor e também se conecta.'
+            ''
+            'Na &emesa de trabalho&r: &e4 vidros azuis&r em quadrado. Rende 4. Ou ponha 1 corante azul no meio de 8 Vidros Conectados.'
             ''
             'Objetivo: 8 vidros azuis conectados.'
         ); item = 'connectedglass:borderless_glass_blue'; q = 8 }
     ) }
     @{ t = 'Animais'; g = 'Começo'; icone = 'alexsmobs:banana'; sub = 'Bichos novos, pets e dragões'; m = @(
         @{ t = 'Dicionário animal'; marco = $true; sub = 'Alex''s Mobs'; d = @(
-            'O pack tem &amais de 150 bichos novos&r. O &eDicionário animal&r explica cada um do Alex''s Mobs: onde vive, o que come e como domesticar.'
+            'O pack tem muitos bichos novos. O &eDicionário Animal&r do Alexs Mobs explica cada um: onde vive, o que come e como domesticar.'
             ''
-            'Mire em qualquer bicho para ver o nome e o mod no topo da tela. Bicho desconhecido? Procure o nome no JEI.'
+            'Clique com o botão direito com o livro na mão para abrir e escolha o bicho na lista.'
             ''
-            'Objetivo: pegar o Dicionário animal.'
+            'Bicho desconhecido? Mire nele para ver o nome e o mod, ou procure o nome no JEI (aperte &eU&r em um item dele).'
+            ''
+            'Objetivo: pegar o Dicionário Animal. Aperte &eR&r no livro para ver a receita.'
         ); item = 'alexsmobs:animal_dictionary' }
         @{ t = 'Livro dos dinossauros'; depois = 'Dicionário animal'; opcional = $true; sub = 'Tutorial do Archie''s Dinosaurs'; d = @(
-            'O &eguia dos dinossauros&r mostra cada espécie: onde aparece, o que come e se dá para domesticar.'
+            'O &eGuia do Archie&r mostra cada espécie de dinossauro: onde aparece e o que come.'
             ''
             'Pegue o seu como prêmio desta missão. Clique em &aConcluir&r.'
         ); p = 'ec_ad:guidebook' }
         @{ t = 'Hamster'; depois = 'Dicionário animal'; marco = $true; sub = 'Adorable Hamster Pets'; d = @(
-            'Hamsters vivem nos campos. Para domesticar, dê &epepino fatiado&r (corte o pepino na tábua de corte).'
+            'Hamsters vivem nos campos. Para domesticar, dê &ePepino Fatiado&r.'
             ''
-            'Dá para carregar até &atrês nos ombros&r: eles avisam quando tem creeper perto e farejam diamante.'
+            'Aperte &eR&r no Pepino Fatiado, no JEI, para ver como fazer.'
+            ''
+            'O hamster domesticado pode ir para o seu ombro e avisa quando há creeper perto.'
             ''
             'Objetivo: domesticar um hamster.'
         ); conquista = 'adorablehamsterpets:husbandry/tame_hamster'; p = 'adorablehamsterpets:sliced_cucumber'; n = 8 }
         @{ t = 'Livro do hamster'; depois = 'Hamster'; opcional = $true; sub = 'Tutorial do mod'; d = @(
-            'O &eguia do hamster&r explica tudo do mod: domesticar, comidas, camas, armadura e o que cada um fareja.'
+            'O guia do hamster explica o mod: domesticar, comidas, camas e armadura.'
             ''
             'Pegue o seu como prêmio desta missão. Clique em &aConcluir&r.'
         ); p = 'adorablehamsterpets:hamster_guide_book' }
         @{ t = 'Hamster no ombro'; depois = 'Hamster'; opcional = $true; d = @(
-            'Com um hamster domesticado, agache (&eShift&r) e clique nele para colocar no ombro.'
+            'Com um hamster domesticado, segure um &equeijo&r e clique com o botão direito nele: ele sobe no seu ombro. Queijo é o item padrão de atração.'
+            ''
+            'Não subiu? Aperte &eU&r no queijo, no JEI, para confirmar o item, e chegue perto do hamster.'
             ''
             'Objetivo: colocar um hamster no ombro.'
         ); conquista = 'adorablehamsterpets:husbandry/shoulder_hamster' }
         @{ t = 'Banana'; depois = 'Dicionário animal'; sub = 'Alex''s Mobs'; d = @(
-            'Bananas caem das &efolhas da selva&r. Elas servem para domesticar macacos e gorilas.'
+            'As &eBananas&r caem das &efolhas da selva&r quando você quebra elas. Servem para domesticar macacos e gorilas.'
             ''
-            'Objetivo: 4 bananas.'
+            'Quebre folhas de árvores da selva até cair uma banana.'
+            ''
+            'Objetivo: 4 Bananas.'
         ); item = 'alexsmobs:banana'; q = 4 }
         @{ t = 'Macaco-prego'; depois = 'Banana'; d = @(
-            'O &emacaco-prego&r vive na selva. Dê &ebananas&r para domesticar. Ele senta no ombro e ajuda a atacar.'
+            'O &eMacaco-prego&r vive na selva. Dê &ebananas&r para domesticar.'
+            ''
+            'Domesticado, ele segue, fica parado ou passeia, e pode subir no seu ombro e jogar pedras nos inimigos.'
             ''
             'Objetivo: domesticar um macaco-prego.'
         ); conquista = 'alexsmobs:alexsmobs/tame_capuchin' }
         @{ t = 'Gorila'; depois = 'Banana'; d = @(
-            'O &egorila&r vive em grupos na selva, com um gorila-de-costas-prateadas no comando. Dê &ebananas&r para domesticar.'
+            'O &eGorila&r vive em grupos na selva. Dê &ebananas&r para ele ganhar confiança.'
+            ''
+            'Dando bananas o suficiente, você pode mandar o gorila sentar ou passear, e ele defende você.'
             ''
             'Objetivo: domesticar um gorila.'
         ); conquista = 'alexsmobs:alexsmobs/tame_gorilla' }
         @{ t = 'Urso amigo'; depois = 'Dicionário animal'; opcional = $true; sub = 'Alex''s Mobs'; d = @(
-            'O &eurso-pardo&r é perigoso, mas dá para domesticar com &emel&r e &esalmão&r. Depois ele aceita sela!'
+            'O &eUrso-pardo&r vive em florestas e vira hostil se você chegar perto. Se ele acabou de comer mel (de uma colmeia), fica seguro.'
+            ''
+            'Depois que ele comeu mel, dê &esalmão&r para ele confiar em você. Isso é perigoso: leve armadura.'
             ''
             'Objetivo: domesticar um urso-pardo.'
         ); conquista = 'alexsmobs:alexsmobs/tame_grizzly_bear' }
         @{ t = 'Elefante'; depois = 'Dicionário animal'; opcional = $true; sub = 'Alex''s Mobs'; d = @(
-            'O &eelefante&r vive na savana. Domesticado, carrega você e um baú nas costas. Veja como no Dicionário animal.'
+            'O &eElefante&r vive na savana. Elefante selvagem com presas &cnão&r pode ser domesticado: só filhotes e elefantes sem presas.'
+            ''
+            'Dê &eFlores de Acácia&r (raras, caem das acácias). Domesticado, clique nele para montar; com um baú ele carrega itens.'
             ''
             'Objetivo: domesticar um elefante.'
         ); conquista = 'alexsmobs:alexsmobs/tame_elephant' }
         @{ t = 'Águia caçadora'; depois = 'Dicionário animal'; opcional = $true; sub = 'Alex''s Mobs'; d = @(
-            'A &eáguia-careca&r pode ser treinada para caçar com uma &eluva de falcoaria&r.'
+            'A &eÁguia-careca&r vive em montanhas com árvores. Para domesticar, use &eÓleo de Peixe&r (Fish Oil).'
+            ''
+            'Depois faça a &eLuva de Falcoaria&r e segure: ela pega a águia na mão. Soque para soltar; se estiver mirando um bicho, a águia ataca.'
+            ''
+            'Aperte &eR&r no Óleo de Peixe para ver a receita.'
             ''
             'Objetivo: treinar uma águia-careca.'
         ); conquista = 'alexsmobs:alexsmobs/tame_bald_eagle' }
         @{ t = 'Rede de captura'; depois = 'Dicionário animal'; marco = $true; sub = 'Naturalist'; d = @(
             'O &eNaturalist&r traz bichos realistas: urso, cervo, leão, elefante, cobra, borboleta.'
             ''
-            'A &erede de captura&r pega bichinhos (borboletas, vagalumes, caracóis) para levar para casa.'
+            'A &eRede de captura&r pega bichinhos (borboletas, vagalumes, caracóis) para levar para casa. Receita: 4 bambus e 3 linhas (aperte &eR&r para ver o desenho).'
             ''
-            'Objetivo: fazer a rede de captura. Aperte &eR&r no item para ver a receita.'
+            'Objetivo: fazer 1 Rede de captura.'
         ); item = 'naturalist:capture_net' }
         @{ t = 'Urso com mel'; depois = 'Rede de captura'; opcional = $true; sub = 'Naturalist'; d = @(
-            'Os ursos do Naturalist adoram mel. Dê um &efavo de mel&r para um urso.'
+            'Os ursos do Naturalist gostam de mel. Segure um &eFavo de mel&r e clique com o botão direito em um urso.'
+            ''
+            'Faça isso de perto, mas com cuidado: ursos selvagens podem atacar.'
             ''
             'Objetivo: dar um favo de mel a um urso.'
         ); conquista = 'naturalist:husbandry/feed_bear_honeycomb' }
         @{ t = 'Hipopótamo'; depois = 'Rede de captura'; opcional = $true; sub = 'Naturalist'; d = @(
-            'Dê uma &emelancia&r para um hipopótamo no pântano ou rio.'
+            'Hipopótamos vivem em rios e pântanos. Segure uma &eMelancia&r e clique com o botão direito em um hipopótamo para dar a ele.'
             ''
             'Objetivo: dar uma melancia a um hipopótamo.'
         ); conquista = 'naturalist:husbandry/feed_hippo_melon' }
         @{ t = 'Golem de cobre'; depois = 'Dicionário animal'; marco = $true; sub = 'Friends and Foes'; d = @(
-            'O &egolem de cobre&r aperta botões de cobre sozinho. Ele é montado no mundo com blocos de cobre, como o golem de ferro.'
+            'O &eGolem de cobre&r aperta botões de cobre sozinho. Monte no mundo com blocos de cobre e uma abóbora, como o golem de ferro. Aperte &eU&r em um Bloco de Cobre no JEI para ver mais.'
             ''
-            'Cuidado: ele enferruja com o tempo. Encere com favo de mel para parar.'
+            'Cuidado: ele enferruja com o tempo.'
             ''
             'Objetivo: criar um golem de cobre.'
         ); conquista = 'friendsandfoes:adventure/summon_copper_golem' }
         @{ t = 'Moobloom'; depois = 'Golem de cobre'; opcional = $true; sub = 'Friends and Foes'; d = @(
-            'A &emoobloom&r é uma vaca com flores nas costas. Use a tesoura nela para pegar flores amarelas.'
+            'A &eMoobloom&r é uma vaca com flores nas costas. Use a &etesoura&r nela para pegar flores.'
             ''
             'Objetivo: tosquiar uma moobloom.'
         ); conquista = 'friendsandfoes:husbandry/shear_a_moobloom' }
         @{ t = 'Glare'; depois = 'Golem de cobre'; opcional = $true; sub = 'Friends and Foes'; d = @(
-            'O &eglare&r é um bichinho de musgo que mostra os lugares escuros onde monstros podem nascer. Domestique com &ebagas brilhantes&r.'
+            'O &eGlare&r é um bichinho de musgo que vive em lugares escuros. Dê &eFrutas brilhantes&r (glow berries) para domesticar.'
+            ''
+            'Procure em cavernas com musgo (cavernas exuberantes).'
             ''
             'Objetivo: domesticar um glare.'
         ); conquista = 'friendsandfoes:husbandry/tame_a_glare' }
         @{ t = 'Gancho'; depois = 'Dicionário animal'; opcional = $true; sub = 'Critters and Companions'; d = @(
-            'O &eCritters and Companions&r traz lontras, libélulas, furões e coelhinhos-do-mar.'
+            'O &eCritters and Companions&r traz lontras, libélulas, furões e outros bichos.'
             ''
-            'O &egancho&r puxa você até onde ele prender. Ótimo para escalar.'
+            'O &eGancho de Escalada&r puxa você até onde ele prender. Receita: 4 sedas (Silk) e 1 barra de ferro (aperte &eR&r para ver o desenho).'
             ''
-            'Objetivo: fazer o gancho. Aperte &eR&r no item para ver a receita.'
+            'Objetivo: fazer 1 Gancho de Escalada.'
         ); item = 'crittersandcompanions:grappling_hook' }
         @{ t = 'Vila dos sapos'; depois = 'Dicionário animal'; opcional = $true; sub = 'Ribbits'; d = @(
-            'Nos &epântanos&r existem vilas de sapos. Os sapos tocam música e trocam itens.'
+            'Nos &epântanos&r existem vilas de sapos (Ribbits).'
+            ''
+            'Procure uma vila de sapos andando pelo pântano. O mapa e o JEI ajudam a ver onde ela pode estar.'
             ''
             'Objetivo: achar uma vila de sapos.'
         ); estrutura = 'ribbits:ribbit_village' }
         @{ t = 'Troféu de caça'; depois = 'Dicionário animal'; opcional = $true; sub = 'Wilder Nature'; d = @(
-            'O &eWilder Nature&r traz bisões, cervos e lobos-vermelhos. Os troféus enfeitam a parede.'
+            'O &eLets Do Wildernature&r traz bisões, cervos e lobos-vermelhos. O &eTroféu de Cervo&r não tem receita: sai de prêmio de um contrato.'
             ''
-            'Objetivo: fazer o troféu de cervo. Aperte &eR&r no item para ver a receita.'
+            'Faça um &eMural de Recompensas&r (6 tábuas e 2 gravetos; aperte &eR&r) e pegue um contrato nível 3 de cervo com arco. É difícil: precisa caçar 50 cervos com arco.'
+            ''
+            'Objetivo: ter 1 Troféu de Cervo.'
         ); item = 'wildernature:deer_trophy' }
         @{ t = 'Dinossauros'; mod = @('archies-dinosaurs'); depois = 'Dicionário animal'; opcional = $true; sub = 'Archie''s Dinosaurs'; d = @(
             'Dinossauros vivem soltos pelo mundo, dos herbívoros grandes aos predadores. &cCuidado&r com os carnívoros.'
             ''
+            'O Guia do Archie mostra cada espécie.'
+            ''
             'Quando vir o primeiro, clique em &aConcluir&r.'
         ) }
         @{ t = 'Ovo de dragão'; depois = 'Dicionário animal'; marco = $true; sub = 'Dragon Mounts'; d = @(
-            'Dragões vivem no mundo normal, no Nether e no End. Também dá para achar &eovos de dragão&r.'
+            'Dragões nascem no mundo normal, no Nether e no End.'
             ''
-            'Coloque o ovo no chão e espere chocar: o filhote já nasce seu.'
+            'Para chocar: coloque o &eOvo de Dragão&r no chão e clique com o botão direito nele. Aperte &eU&r no ovo no JEI para ver de onde ele vem.'
             ''
             'Objetivo: chocar um ovo de dragão.'
         ); conquista = 'dmr:hatch_1_dragon_egg' }
         @{ t = 'Domar um dragão'; depois = 'Ovo de dragão'; marco = $true; sub = 'Dragon Mounts'; d = @(
-            'Dragão adulto se doma dando &epeixe&r até aparecerem corações.'
+            'Dragão se doma dando &epeixe&r até aparecerem corações. Depois monte e voe.'
             ''
-            'Coloque uma &esela&r e monte: &eEspaço&r sobe, &eShift&r desce. O &eapito&r chama o dragão de longe.'
+            'Para chamar o dragão de longe, faça o &eApito de Dragão&r (ferro, tábuas e 1 tintura; aperte &eR&r para ver o desenho). Use o apito para ligar ao dragão e depois para chamar.'
+            ''
+            'As teclas (Chamar Dragão, Descer, Ataque, Menu de comandos) estão em &eControles&r > Dragon Mounts Remaster.'
             ''
             'Objetivo: domar um dragão.'
         ); conquista = 'dmr:tame_dragon'; p = 'minecraft:saddle' }
@@ -2681,280 +3041,324 @@ $capitulos = @(
         @{ t = 'Fazenda sem bagunça'; marco = $true; sub = 'Leia antes'; mod = @('easy-villagers', 'easy-mob-farm'); d = @(
             'Fazendas de bicho normais precisam de muito espaço e deixam o servidor lento.'
             ''
-            'Aqui você guarda o &ebicho dentro de um bloco&r: o aldeão vira item, o golem trabalha em uma caixa, a vaca dá leite e carne dentro de uma máquina.'
+            'Aqui o bicho fica &edentro de um bloco&r: o aldeão vira item e vai para blocos de trabalho, o golem de ferro vira uma fazenda em um bloco e os outros bichos viram cartões que rendem drops em uma máquina.'
+            ''
+            'Em qualquer item, &eR&r mostra a receita e &eU&r mostra para que ele serve.'
             ''
             'Quando terminar de ler, clique em &aConcluir&r.'
         ) }
         @{ t = 'Aldeão no bolso'; depois = 'Fazenda sem bagunça'; marco = $true; sub = 'Easy Villagers'; d = @(
-            'Agache (&eShift&r) e clique com o botão direito em um &ealdeão&r: ele vira um item. Clique no chão para soltar.'
+            'Agache (&eShift&r) e clique com o botão direito em um &ealdeão&r para pegar ele como item.'
+            ''
+            'Se não funcionar, veja a tecla &ePegar&r em &eOpções > Controles > Easy Villagers&r.'
+            ''
+            'Para soltar, clique com o botão direito no chão.'
             ''
             'Objetivo: pegar um aldeão.'
         ); item = 'easy_villagers:villager' }
         @{ t = 'Troca segura'; depois = 'Aldeão no bolso'; d = @(
-            'O &ebloco de troca&r guarda o aldeão: ele não foge, não leva dano e repõe as trocas sozinho.'
+            'O bloco &eComerciante&r guarda o aldeão para você trocar com ele a qualquer hora, sem o aldeão andar por aí.'
             ''
-            'Ponha o aldeão dentro e uma estação de trabalho (ex.: mesa de cartografia) para dar a profissão.'
+            'Receita: 5 painéis de vidro, 3 lingotes de ferro e 1 pó de redstone. Aperte &eR&r no item para ver como montar.'
             ''
-            'Objetivo: fazer o bloco de troca. Aperte &eR&r no item para ver a receita.'
+            'Objetivo: fazer o Comerciante.'
         ); item = 'easy_villagers:trader' }
         @{ t = 'Troca automática'; depois = 'Troca segura'; opcional = $true; d = @(
-            'O &etrocador automático&r faz a troca sozinho. Ponha os itens por cima com um funil e tire o resultado por baixo.'
+            'O &eComerciante Automático&r faz a troca sozinho. Ele tem uma tela com &eItens de Entrada&r e &eItens de Saída&r.'
             ''
-            'Objetivo: fazer o trocador automático.'
+            'A receita leva 1 lingote de netherite, além de painéis de vidro, ferro e redstone. Aperte &eR&r no item para ver.'
+            ''
+            'Objetivo: fazer o Comerciante Automático.'
         ); item = 'easy_villagers:auto_trader' }
         @{ t = 'Golem em uma caixa'; depois = 'Aldeão no bolso'; marco = $true; sub = 'Ferro sem fim'; d = @(
-            'A &efazenda de ferro&r tem um aldeão e um zumbi dentro: o aldeão chama um golem e o golem solta &eferro&r.'
+            'A &eFazenda de Ferro&r é um bloco que faz o trabalho de uma fazenda de golem de ferro: ela solta os mesmos drops do golem.'
             ''
-            'Ponha um funil e um baú embaixo para juntar o ferro.'
+            'Receita: painéis de vidro, ferro, pedra e um balde de lava. Ponha um funil e um baú embaixo para juntar o ferro.'
             ''
-            'Objetivo: fazer a fazenda de ferro.'
+            'Objetivo: fazer a Fazenda de Ferro.'
         ); item = 'easy_villagers:iron_farm'; p = 'minecraft:hopper' }
         @{ t = 'Horta com aldeão'; depois = 'Aldeão no bolso'; opcional = $true; d = @(
-            'O &efazendeiro&r em um bloco: um aldeão planta e colhe dentro dele.'
+            'O &eFazendeiro&r é um bloco em que um aldeão cuida de uma plantação. Ele usa sementes.'
             ''
-            'Objetivo: fazer o bloco de fazendeiro.'
+            'Receita: painéis de vidro, ferro, terra e um balde de água. Aperte &eR&r no item para ver.'
+            ''
+            'Objetivo: fazer o Fazendeiro.'
         ); item = 'easy_villagers:farmer' }
         @{ t = 'Mais aldeões'; depois = 'Aldeão no bolso'; opcional = $true; d = @(
-            'O &ecriadouro&r faz bebês com dois aldeões e comida. O &eincubador&r faz o bebê crescer.'
+            'O &eCriador&r faz bebês aldeões. Ele tem um espaço de &eAlimentos&r para pôr comida. A &eIncubadora&r faz o bebê crescer.'
             ''
-            'Objetivo: fazer o criadouro.'
+            'Receita do Criador: painéis de vidro, ferro, uma cama e uma tábua. Aperte &eR&r no item para ver.'
+            ''
+            'Objetivo: fazer o Criador.'
         ); item = 'easy_villagers:breeder' }
         @{ t = 'Ferramenta de captura'; depois = 'Fazenda sem bagunça'; marco = $true; sub = 'Mob Capturing Tool'; d = @(
-            'Clique em quase qualquer bicho com a &eferramenta de captura&r: ele fica guardado dentro. Clique em um bloco para soltar.'
+            'Clique em um bicho com a &eMob Capturing Tool&r para guardar ele dentro. Para soltar, clique em um bloco.'
             ''
-            'Chefes não entram. Bom para levar pets e animais para casa.'
+            'Alguns tipos de bicho não podem ser capturados. Quando for o caso, a dica do item avisa.'
             ''
-            'Objetivo: fazer a ferramenta de captura.'
+            'Receita: 6 couros, 2 vidros e 1 diamante. Aperte &eR&r no item para ver.'
+            ''
+            'Objetivo: fazer a Mob Capturing Tool.'
         ); item = 'mobcapturingtool:mob_capturing_tool' }
         @{ t = 'Rede de captura'; depois = 'Fazenda sem bagunça'; sub = 'Easy Mob Farm'; d = @(
-            'A &erede de captura&r pega um bicho e guarda em um &ecartão&r para a fazenda. Bicho forte precisa estar fraco antes (bata nele primeiro).'
+            'A &eRede de Captura Duradoura&r guarda um bicho em um &eCartão de Captura de Mob&r para usar na fazenda.'
             ''
-            'Tem redes melhores para bichos maiores: gaiola de ferro, cristal e corrente. Veja no JEI.'
+            'Receita: uma guia (lead), um fio e uma pena. Tem redes melhores: &eJaula de Contenção de Ferro&r, &eCristal de Ligação Místico&r e &eCorrente de Ligação do Vazio&r. Aperte &eU&r em cada uma no JEI para ver o uso.'
             ''
-            'Objetivo: fazer a rede de captura.'
+            'Objetivo: fazer a Rede de Captura Duradoura.'
         ); item = 'easy_mob_farm:enduring_capture_net' }
         @{ t = 'Primeiro bicho capturado'; depois = 'Rede de captura'; d = @(
-            'Clique em um bicho com a rede. Ele vira um &ecartão com o bicho&r.'
+            'Clique em um bicho com a rede. Ele vira um &eCartão de Captura de Mob&r no seu inventário.'
+            ''
+            'Passe o mouse no cartão para ver o nome do bicho.'
             ''
             'Capturou? Clique em &aConcluir&r.'
         ); mod = @('easy-mob-farm') }
         @{ t = 'Fazenda de bicho'; depois = 'Primeiro bicho capturado'; marco = $true; sub = 'Drops sem bicho solto'; d = @(
-            'Ponha o cartão na &efazenda&r. Ela produz os drops do bicho sem ele existir no mundo.'
+            'Primeiro faça o &eModelo de Fazenda de Mobs (Nível 0)&r: 6 lingotes de cobre, 1 vidro e 1 funil.'
             ''
-            'Cada fazenda dá bônus para um tipo: a das planícies para vaca, porco, ovelha e galinha; a da caverna para monstros comuns; tem de deserto, selva, oceano, Nether e End. Veja todas no JEI.'
+            'Depois use o modelo na mesa de trabalho com os itens da fazenda. A &eFazenda de Animais de Planície&r leva ovo, grama, trigo, sementes de trigo, uma flor, terra e uma pena.'
             ''
-            'Objetivo: fazer a fazenda das planícies.'
+            'Coloque o bloco no chão, abra com o botão direito e ponha o cartão no espaço do bicho. Cada fazenda tem seu tipo (deserto, selva, oceano, Nether...). Veja todas no JEI.'
+            ''
+            'Objetivo: fazer a Fazenda de Animais de Planície.'
         ); item = 'easy_mob_farm:animal_plains_farm' }
         @{ t = 'Fazenda de monstros'; depois = 'Fazenda de bicho'; d = @(
-            'A &efazenda de caverna&r recebe zumbi, esqueleto, aranha e outros monstros comuns: osso, flecha, linha e pólvora sem sair de casa.'
+            'A &eFazenda de Caverna de Monstros da Planície&r é feita com o mesmo modelo de nível 0, mais líquen brilhante, teia, ouro, argila e pedra.'
             ''
-            'Objetivo: fazer a fazenda de caverna.'
+            'Aperte &eR&r no item para ver a receita e &eU&r nos itens da fazenda para ver os drops.'
+            ''
+            'Objetivo: fazer a Fazenda de Caverna de Monstros da Planície.'
         ); item = 'easy_mob_farm:monster_plains_cave_farm' }
         @{ t = 'Melhorias da fazenda'; depois = 'Fazenda de bicho'; opcional = $true; d = @(
-            'As &emelhorias&r vão nos espaços da fazenda: velocidade, experiência, sorte e outras. Passe o mouse para ver o que cada uma faz.'
+            'As melhorias vão no espaço de &eMelhoria&r da fazenda. O &eAprimoramento de Experiência&r faz a fazenda coletar orbes de experiência como frascos.'
             ''
-            'Objetivo: fazer uma melhoria de experiência.'
+            'Receita: 4 lápis-lazúli e 1 quartzo. A dica do item mostra a chance e o mínimo de experiência que o bicho precisa dar.'
+            ''
+            'Objetivo: fazer o Aprimoramento de Experiência.'
         ); item = 'easy_mob_farm:experience_enhancement' }
         @{ t = 'Fichário de cartões'; depois = 'Primeiro bicho capturado'; opcional = $true; d = @(
-            'O &efichário&r guarda muitos cartões em um espaço só, com busca.'
+            'O &eFichário de Cartões&r guarda seus cartões de captura em um item só.'
             ''
-            'Objetivo: fazer o fichário de cartões.'
+            'Receita: 6 couros, 2 fios e 1 livro. Aperte &eR&r no item para ver.'
+            ''
+            'Objetivo: fazer o Fichário de Cartões.'
         ); item = 'easy_mob_farm:card_binder' }
     ) }
     @{ t = 'Bichos do mundo'; g = 'Começo'; icone = 'crittersandcompanions:koi_fish'; sub = 'Mais bichos para achar, domar e enfrentar'; m = @(
         @{ t = 'Safári'; marco = $true; sub = 'Comece por aqui'; d = @(
             'Além do capítulo &eAnimais&r, vários mods colocam bichos pelo mundo: insetos, peixes, dinossauros, monstros do mar e chefes.'
             ''
-            'Mire em um bicho para ver o nome e o mod (Jade). Para saber o que ele come ou deixa cair, aperte &eU&r no item no JEI.'
+            'Mire em um bicho para ver o nome e o mod (&eJade&r). Para saber o que ele come ou deixa cair, aperte &eU&r no item no JEI.'
             ''
             'Quando terminar de ler, clique em &aConcluir&r.'
         ) }
         @{ t = 'Carpa no balde'; depois = 'Safári'; marco = $true; sub = 'Critters and Companions'; d = @(
-            'O &eCritters and Companions&r traz bichos pequenos: carpas, lontras, joaninhas, caracóis, pandas-vermelhos.'
+            'O &eCritters and Companions&r traz bichos pequenos: carpas, lontras, joaninhas, caracóis e pandas-vermelhos.'
             ''
-            'Pegue uma &ecarpa koi&r com um balde de água. Fica linda em um laguinho.'
+            'A &eCarpa Koi&r vive na água. Com um balde de água na mão, clique com o botão direito nela. Também dá para pescar uma.'
             ''
-            'Objetivo: pegar uma carpa koi no balde.'
+            'Objetivo: 1 Balde com Carpa Koi.'
         ); item = 'crittersandcompanions:koi_fish_bucket' }
         @{ t = 'Coelho-do-mar'; depois = 'Carpa no balde'; d = @(
-            'O &ecoelho-do-mar&r é uma lesma marinha fofinha. Pegue um com um balde.'
+            'A &eLebre-do-mar&r é uma lesma marinha pequena. Com um balde de água na mão, clique com o botão direito nela.'
             ''
-            'Objetivo: pegar um coelho-do-mar no balde.'
+            'Objetivo: 1 Balde com Lebre-do-mar.'
         ); item = 'crittersandcompanions:sea_bunny_bucket' }
         @{ t = 'Pérola'; depois = 'Coelho-do-mar'; d = @(
-            'Ache uma &epérola&r. Veja de onde ela vem com &eR&r no JEI.'
+            'A &ePérola&r aparece em baús de naufrágios e de ruínas submarinas. Aperte &eU&r no item para ver para que ela serve, como colar de pérolas.'
             ''
-            'Objetivo: 1 pérola.'
+            'Objetivo: 1 Pérola.'
         ); item = 'crittersandcompanions:pearl' }
         @{ t = 'Guia de seda'; depois = 'Pérola'; d = @(
-            'A &eguia de seda&r é uma corda para levar bichos. Veja a receita com &eR&r no JEI.'
+            'A &eGuia de Seda&r leva bichos como a corda comum. Aperte &eR&r no item para ver a receita: ela leva seda e uma bola de slime.'
             ''
-            'Objetivo: fazer a guia de seda.'
+            '&7A seda vem de casulos de seda. Aperte &eU&r nela no JEI.'
+            ''
+            'Objetivo: 1 Guia de Seda.'
         ); item = 'crittersandcompanions:silk_lead' }
         @{ t = 'Chapéu de bolota'; depois = 'Guia de seda'; opcional = $true; d = @(
-            'Um &echapéu de bolota&r, só para enfeitar.'
+            'O &eChapéu de Bolota&r só enfeita a cabeça. Aperte &eR&r no item para ver a receita: leva bolotas.'
             ''
-            'Objetivo: fazer o chapéu de bolota.'
+            'Objetivo: 1 Chapéu de Bolota.'
         ); item = 'crittersandcompanions:acorn_hat' }
         @{ t = 'Quadro de recompensas'; depois = 'Safári'; marco = $true; sub = 'Let''s Do Wilder Nature'; d = @(
             'O &eWilder Nature&r traz bisões, cervos, corujas, guaxinins, pinguins e mais.'
             ''
-            'O &equadro de recompensas&r dá &econtratos&r com tarefas de caça e prêmios. Veja como usar com &eU&r no JEI.'
+            'O &eMural de Recompensas&r dá &econtratos&r de caça com prêmio, como caçar javalis ou peixes. Aperte &eR&r no item para ver a receita: leva tábuas e gravetos.'
             ''
-            'Objetivo: fazer o quadro de recompensas.'
+            'Clique com o botão direito no mural para pegar um contrato. Termine no mesmo mural em que começou.'
+            ''
+            'Objetivo: 1 Mural de Recompensas.'
         ); item = 'wildernature:bounty_board' }
         @{ t = 'Carne de cervo'; depois = 'Quadro de recompensas'; d = @(
-            'Os &ecervos&r do Wilder Nature dão &ecarne de cervo&r. Asse antes de comer.'
+            'Os cervos do Wilder Nature soltam &eCarne de Cervo&r. Cozinhe na fornalha, no defumador ou na fogueira antes de comer.'
             ''
-            'Objetivo: 1 carne de cervo.'
+            'Objetivo: 1 Carne de Cervo.'
         ); item = 'wildernature:venison' }
         @{ t = 'Bacamarte'; depois = 'Carne de cervo'; d = @(
-            'O &ebacamarte&r é uma arma de caça que atira munição de pederneira.'
+            'O &eBacamarte&r é uma arma de caça. Ele não tem receita: sai como prêmio de alguns contratos do mural. Aperte &eU&r no item para ver mais.'
             ''
-            'Objetivo: fazer o bacamarte.'
+            'Objetivo: 1 Bacamarte.'
         ); item = 'wildernature:blunderbuss' }
         @{ t = 'Capa de pele'; depois = 'Bacamarte'; d = @(
-            'Uma &ecapa de pele&r para o frio.'
+            'A &eCapa de Pele&r é uma peça de roupa de caçador. Aperte &eR&r e &eU&r no item no JEI para ver de onde ela vem.'
             ''
-            'Objetivo: fazer a capa de pele.'
+            'Objetivo: 1 Capa de Pele.'
         ); item = 'wildernature:fur_cloak' }
         @{ t = 'Trufa'; depois = 'Quadro de recompensas'; opcional = $true; d = @(
-            'A &etrufa&r é um cogumelo raro. Os javalis sabem achar.'
+            'A &eTrufa&r é prêmio do contrato dos javalis. Junte a trufa com uma comida pronta para deixar ela melhor (+20% de fome e saturação). Aperte &eU&r no item para ver.'
             ''
-            'Objetivo: 1 trufa.'
+            'Objetivo: 1 Trufa.'
         ); item = 'wildernature:truffle' }
         @{ t = 'Dinossauros'; depois = 'Safári'; marco = $true; sub = 'Archie''s Dinosaurs'; d = @(
-            'Os dinossauros do &eArchie''s Dinosaurs&r vivem em biomas certos. Ache um &eTherimoss&r na selva.'
+            'Os dinossauros do &eArchies Dinosaurs&r vivem em biomas certos. O &eTherimoss&r mora na selva: ache um.'
+            ''
+            'Dica: esses bichos comem certas comidas. O Therimoss gosta de frutas, melão e cogumelos.'
             ''
             'Objetivo: achar um Therimoss.'
         ); conquista = 'ec_ad:spot_therimoss' }
         @{ t = 'Lushsaur domado'; depois = 'Dinossauros'; d = @(
-            'O &eLushsaur&r vive nas cavernas exuberantes. Ganhe a confiança dele para domar.'
+            'O &eLushsaur&r vive nas cavernas exuberantes. Ele come &ebagas brilhantes&r (glow berries): ofereça para ganhar a confiança dele.'
             ''
             'Objetivo: domar um Lushsaur.'
         ); conquista = 'ec_ad:tame_lushsaur' }
         @{ t = 'Coralossauro'; depois = 'Lushsaur domado'; d = @(
-            'O &eCoralossauro&r vive no oceano quente.'
+            'O &eCoralosaur&r vive no oceano morno. Ele come ensopado de coral (&eCoral Stew&r). Aperte &eR&r no item para ver como fazer.'
             ''
-            'Objetivo: achar um Coralossauro.'
+            'Objetivo: achar um Coralosaur.'
         ); conquista = 'ec_ad:spot_coralosaur' }
         @{ t = 'Obsidiceratops'; depois = 'Coralossauro'; d = @(
-            'O &eObsidiceratops&r vive na floresta carmesim do Nether.'
+            'O &eObsidiceratops&r vive na floresta carmesim do Nether. Ele come blocos de magma.'
+            ''
+            '&cLeve armadura e poção de resistência ao fogo: o Nether é perigoso.&r'
             ''
             'Objetivo: achar um Obsidiceratops.'
         ); conquista = 'ec_ad:spot_obsidiceratops' }
         @{ t = 'Sculkraptor'; depois = 'Obsidiceratops'; opcional = $true; d = @(
-            'O &eSculkraptor&r caça no subsolo escuro. Vença um.'
+            'O &eSculkraptor&r vive na escuridão profunda (Deep Dark). Vença um.'
+            ''
+            '&cLeve armadura e cuidado com o Warden.&r'
             ''
             'Objetivo: derrotar um Sculkraptor.'
         ); conquista = 'ec_ad:kill_sculkraptor' }
         @{ t = 'Planta carnívora'; depois = 'Safári'; sub = 'Mowzie''s Mobs'; d = @(
-            'A &eFoliaath&r parece um arbusto, mas morde. Vença uma.'
+            'A &eFoliata&r (Foliaath) parece uma planta, mas morde. Mantenha distância e vença uma.'
             ''
-            'Objetivo: derrotar uma Foliaath.'
+            'Objetivo: derrotar uma Foliata.'
         ); conquista = 'mowziesmobs:kill_foliaath' }
         @{ t = 'Disfarce'; depois = 'Planta carnívora'; opcional = $true; d = @(
-            'Entre escondido em um bosque dos &eUmvuthana&r usando uma máscara deles.'
+            'Vista uma máscara de &eUmvuthana&r (como a Máscara do Medo) e entre em um bosque deles sem ser visto. Aperte &eU&r na máscara para ver como conseguir.'
             ''
             'Objetivo: entrar disfarçado em um bosque dos Umvuthana.'
         ); conquista = 'mowziesmobs:sneak_grove' }
         @{ t = 'Labirinto de gelo'; depois = 'Safári'; marco = $true; sub = 'Aquamirae'; d = @(
-            'O &eAquamirae&r tem um labirinto de gelo no oceano congelado profundo, cheio de navios afundados.'
+            'O &eAquamirae&r tem um labirinto de gelo no bioma Oceano Congelado Profundo, cheio de navios afundados.'
             ''
-            'Objetivo: achar o labirinto de gelo.'
+            '&cLeve armadura, comida e roupa para o frio.&r'
+            ''
+            'Objetivo: entrar no labirinto de gelo.'
         ); conquista = 'aquamirae:adventure/find_ice_maze' }
         @{ t = 'Corneta de concha'; depois = 'Labirinto de gelo'; d = @(
-            'Ache uma &ecorneta de concha&r nos navios piratas congelados.'
+            'Procure um &eChifre de Concha&r nos navios piratas congelados.'
             ''
-            'Objetivo: pegar uma corneta de concha.'
+            'Objetivo: pegar um Chifre de Concha.'
         ); conquista = 'aquamirae:adventure/obtain_shell_horn' }
         @{ t = 'Chave congelada'; depois = 'Corneta de concha'; d = @(
-            'O fantasma da &eCapitã Cornélia&r guarda uma chave congelada.'
+            'O Fantasma da &eCapitã Cornelia&r guarda uma &eChave Congelada&r. Vença ele para pegar a chave.'
             ''
-            'Objetivo: pegar a chave congelada.'
+            '&cLeve armadura boa: é um chefe.&r'
+            ''
+            'Objetivo: pegar a Chave Congelada.'
         ); conquista = 'aquamirae:adventure/obtain_frozen_key' }
         @{ t = 'Montaria de casco'; depois = 'Chave congelada'; opcional = $true; d = @(
-            'Crie um &eScuttler&r até virar um &eShellback&r e monte nele.'
+            'Crie um &eScuttler&r até virar um &eShellback&r e domine ele para montar. Aperte &eU&r no Shellback no JEI para ver como.'
             ''
             'Objetivo: domar um Shellback.'
         ); conquista = 'aquamirae:adventure/tame_shellback' }
         @{ t = 'Iceologer'; depois = 'Safári'; sub = 'Friends and Foes'; d = @(
-            'O &eIceologer&r é um mago illager de gelo. Vença um.'
+            'O &eIceologer&r é um mago de gelo. Ele mora em cabanas dos biomas de neve. Vença um.'
+            ''
+            '&cLeve armadura e comida: ele usa magia.&r'
             ''
             'Objetivo: derrotar um Iceologer.'
         ); conquista = 'friendsandfoes:adventure/kill_iceologer' }
         @{ t = 'Esconde-esconde'; depois = 'Iceologer'; d = @(
-            'O &eRascal&r brinca de esconde-esconde nas minas. Ache ele três vezes.'
+            'O &eRascal&r vive em minas abandonadas e brinca de esconde-esconde. Ache ele três vezes e ele dá um prêmio.'
             ''
             'Objetivo: ganhar o esconde-esconde do Rascal.'
         ); conquista = 'friendsandfoes:adventure/complete_hide_and_seek_game' }
         @{ t = 'Wildfire'; depois = 'Esconde-esconde'; opcional = $true; d = @(
-            'O &eWildfire&r é o chefe das cidadelas do Nether.'
+            'O &eIncêndio&r (Wildfire) mora nas cidadelas do Nether. Vença um.'
             ''
-            'Objetivo: derrotar um Wildfire.'
+            '&cLeve armadura, resistência ao fogo e comida.&r'
+            ''
+            'Objetivo: derrotar um Incêndio.'
         ); conquista = 'friendsandfoes:nether/kill_wildfire' }
         @{ t = 'Beija-flor'; depois = 'Safári'; marco = $true; sub = 'Alex''s Mobs'; d = @(
-            'Crie dois &ebeija-flores&r. Veja o que eles comem com &eU&r no JEI.'
+            'Dois &eBeija-Flores&r procriam quando você dá flores para os dois. Aperte &eU&r no beija-flor no JEI para ver o que ele come.'
             ''
             'Objetivo: criar um filhote de beija-flor.'
         ); conquista = 'alexsmobs:alexsmobs/breed_hummingbird' }
         @{ t = 'Camarão-louva-a-deus'; depois = 'Beija-flor'; d = @(
-            'Dome um &ecamarão-louva-a-deus&r: ele soca forte.'
+            'A &eLagosta-Boxeadora&r (camarão-mantis) soca forte. Dê peixes tropicais a ela, várias vezes, para domar.'
             ''
-            'Objetivo: domar um camarão-louva-a-deus.'
+            'Objetivo: domar uma Lagosta-Boxeadora.'
         ); conquista = 'alexsmobs:alexsmobs/tame_mantis_shrimp' }
         @{ t = 'Sapo do Nether'; depois = 'Camarão-louva-a-deus'; d = @(
-            'Dome um &esapo distorcido&r do Nether.'
+            'O &eSapo Deformado&r é a defesa perfeita contra insetos grandes. A conquista pede para domar, com larvas.'
             ''
-            'Objetivo: domar um sapo distorcido.'
+            'Objetivo: domar um Sapo Deformado.'
         ); conquista = 'alexsmobs:alexsmobs/tame_warped_toad' }
         @{ t = 'Armadura de crocodilo'; depois = 'Sapo do Nether'; opcional = $true; d = @(
-            'Faça o &epeitoral de crocodilo&r com as escamas dele.'
+            'O crocodilo solta &eEscamas de Crocodilo&r. Junte várias na mesa de trabalho para fazer o &ePeitoral de Crocodilo&r. Aperte &eR&r no item para ver a receita.'
             ''
-            'Objetivo: fazer o peitoral de crocodilo.'
+            'Objetivo: fazer o Peitoral de Crocodilo.'
         ); conquista = 'alexsmobs:alexsmobs/crocodile_chestplate' }
         @{ t = 'Ovo estranho'; depois = 'Safári'; marco = $true; sub = 'Dragon Mounts'; d = @(
-            'Os &eovos de dragão&r ficam escondidos em estruturas pelo mundo. Ache um.'
+            'Os &eovos de dragão&r (Dragon Mounts) ficam escondidos em estruturas pelo mundo. Ache um e leve com você.'
             ''
             'Objetivo: achar um ovo de dragão.'
         ); conquista = 'dmr:find_egg' }
         @{ t = 'Cinco dragões'; depois = 'Ovo estranho'; opcional = $true; d = @(
-            'Choque &ecinco&r ovos de dragão.'
+            'Para chocar, coloque o ovo no chão e clique com o botão direito nele. O ovo muda de tipo conforme o lugar.'
             ''
             'Objetivo: chocar 5 ovos de dragão.'
         ); conquista = 'dmr:hatch_5_dragon_eggs' }
         @{ t = 'Creeper do deserto'; depois = 'Safári'; sub = 'Creeper Overhaul'; d = @(
-            'O &eCreeper Overhaul&r troca o creeper por versões de cada bioma, com ataques diferentes.'
+            'O &eCreeper Overhaul&r troca o creeper por versões de cada bioma, com ataques diferentes. Procure no deserto.'
             ''
-            'Objetivo: derrotar um creeper do deserto.'
+            '&cMantenha distância: creepers explodem.&r'
+            ''
+            'Objetivo: derrotar um Creeper do Deserto.'
         ); mata = 'creeperoverhaul:desert_creeper' }
         @{ t = 'Creeper da selva'; depois = 'Creeper do deserto'; d = @(
-            'O creeper da &eselva&r é mais um da família.'
+            'O &eCreeper da Selva&r é mais um da família. Procure na selva.'
             ''
-            'Objetivo: derrotar um creeper da selva.'
+            'Objetivo: derrotar um Creeper da Selva.'
         ); mata = 'creeperoverhaul:jungle_creeper' }
         @{ t = 'Creeper da caverna'; depois = 'Creeper da selva'; d = @(
-            'O creeper da &ecaverna&r espera no escuro.'
+            'O &eCreeper da Caverna&r espera no escuro, nas cavernas. Leve tochas e olhe os cantos.'
             ''
-            'Objetivo: derrotar um creeper da caverna.'
+            'Objetivo: derrotar um Creeper da Caverna.'
         ); mata = 'creeperoverhaul:cave_creeper' }
         @{ t = 'Esqueleto gélido'; depois = 'Safári'; sub = 'Variants and Ventures'; d = @(
-            'O &eVariants and Ventures&r traz novas versões de monstros para cada bioma.'
+            'O &eVariants and Ventures&r traz novas versões de monstros para cada bioma. O &eGelido&r é a versão do esqueleto nos lugares de neve e gelo.'
             ''
-            'Objetivo: derrotar um Gelid, o esqueleto dos lugares gelados.'
+            'Objetivo: derrotar um Gelido.'
         ); mata = 'variantsandventures:gelid' }
         @{ t = 'Monstro do pântano'; depois = 'Esqueleto gélido'; d = @(
-            'O &eMurk&r vive no pântano.'
+            'O &eAfundado&r (Murk) é uma versão de esqueleto dos oceanos mornos. Vença um.'
             ''
-            'Objetivo: derrotar um Murk.'
+            'Objetivo: derrotar um Afundado.'
         ); mata = 'variantsandventures:murk' }
         @{ t = 'Monstro da mata'; depois = 'Monstro do pântano'; d = @(
-            'O &eThicket&r se esconde na mata fechada.'
+            'O &eVerdejante&r (Thicket) vive nas selvas. Vença um.'
             ''
-            'Objetivo: derrotar um Thicket.'
+            'Objetivo: derrotar um Verdejante.'
         ); mata = 'variantsandventures:thicket' }
         @{ t = 'Aranhas que escalam'; depois = 'Safári'; mod = @('nyfs-spiders'); sub = 'Nyf''s Spiders'; d = @(
-            'As &earanhas&r agora andam de verdade pelas paredes e pelo teto.'
+            'As &earanhas&r agora andam pelas paredes e pelo teto. Elas também acham o caminho em volta de obstáculos.'
             ''
             'Olhe para cima antes de entrar em caverna. Clique em &aConcluir&r.'
         ) }
@@ -3860,267 +4264,291 @@ $capitulos = @(
     ) }
     @{ t = 'Utilidades'; g = 'Começo'; icone = 'ironfurnaces:iron_furnace'; sub = 'Ferramentas e truques que facilitam a vida'; m = @(
         @{ t = 'Minerar em bloco'; mod = @('cf:386134'); marco = $true; sub = 'FTB Ultimine'; d = @(
-            'Segure a &etecla ao lado do 1&r e quebre um bloco: todos os blocos iguais grudados vêm junto (até 64). Funciona com minério, tronco e o que mais quiser.'
+            'Equipe uma ferramenta, segure a &etecla Ultimine&r (a tecla ao lado do 1, a crase) e quebre um bloco: os blocos iguais grudados vêm junto, até 64. Funciona com minério, tronco e outros.'
             ''
-            'Um contorno mostra o que vai quebrar. Com a tecla segurada, &erole o mouse&r para trocar o formato (veio, túnel, área).'
+            'Um contorno mostra o que vai quebrar. Com a tecla segurada, &erole o mouse&r (ou use as setas &eCima/Baixo&r) para trocar o formato, como &eTúnel Pequeno&r e &eQuadrado Pequeno (3x3)&r. Segurar &eShift&r abre o menu de formatos.'
+            ''
+            'Se a tecla for outra no seu jogo, procure &eFTB Ultimine&r em &eOpções > Controles&r.'
             ''
             'Quando tiver testado, clique em &aConcluir&r.'
         ) }
         @{ t = 'Ultimine cansa'; mod = @('cf:386134'); depois = 'Minerar em bloco'; d = @(
-            'Quebrar muitos blocos de uma vez com o &eUltimine&r gasta &efome&r. Leve comida.'
+            'Quebrar muitos blocos de uma vez com o &eUltimine&r gasta &efome&r em cada bloco. Leve comida.'
             ''
             'Os itens e o XP caem juntos no lugar do primeiro bloco.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Fornalha rápida'; depois = 'Minerar em bloco'; sub = 'Iron Furnaces'; d = @(
-            'Fornalhas de &eferro, ouro, diamante&r e mais: cozinham e derretem &amuito mais rápido&r que a comum.'
+            'A &eIron Furnace&r é uma fornalha de ferro. Receita: 8 lingotes de ferro em volta de uma fornalha comum. Aperte &eR&r no item para ver.'
             ''
-            'Dá para melhorar uma fornalha já colocada com os &eupgrades&r do mod, sem perder o que está dentro.'
+            'Dá para subir de nível: existem fornalhas de ouro, diamante, esmeralda, obsidiana, cristal e netherite. Cada subida usa um item &eUpgrade&r (por exemplo &eStone to Iron Furnace Upgrade&r): segure o item e clique com o botão direito &eagachado&r na fornalha.'
             ''
-            'Objetivo: fazer a fornalha de ferro. Aperte &eR&r no item para ver a receita.'
+            'Objetivo: fazer a Iron Furnace.'
         ); item = 'ironfurnaces:iron_furnace'; p = 'minecraft:coal'; n = 16 }
         @{ t = 'Altura dos minérios'; mod = @('just-enough-resources-jer'); depois = 'Minerar em bloco'; sub = 'Just Enough Resources'; d = @(
-            'No JEI, aperte &eU&r em cima de um minério: uma aba mostra &aem que altura ele aparece mais&r.'
+            'No JEI, aperte &eU&r em cima de um minério: aparecem as abas do &eJust Enough Resources&r. A aba de geração do mundo mostra &aem que altura o minério aparece&r.'
             ''
-            'Em cima de um bicho ou monstro, mostra o que ele deixa cair.'
+            'Em cima de um bicho ou monstro, a aba &eMob Drops&r mostra o que ele solta, a experiência e os biomas onde aparece.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Encantamentos explicados'; mod = @('enchantment-descriptions'); depois = 'Minerar em bloco'; marco = $true; sub = 'Enchantment Descriptions'; d = @(
-            'Passe o mouse em um livro encantado: aparece o que &ecada encantamento faz&r.'
+            'Passe o mouse em um livro encantado: aparece uma frase explicando o que &ecada encantamento faz&r.'
             ''
-            'A bigorna não tem mais o limite de "Caro demais" (&eEasy Anvils&r).'
+            'O &eEasy Anvils&r deixa a bigorna melhor: os itens ficam nela quando você fecha a tela, e a etiqueta de nome (name tag) pode ser renomeada sem bigorna.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Encantar sem surpresa'; mod = @('easy-magic', 'enchanted-book-redesign'); depois = 'Encantamentos explicados'; sub = 'Easy Magic'; d = @(
-            'Na &emesa de encantamento&r, passe o mouse nas 3 opções: ela mostra &atodos os encantamentos&r que vão sair, não só o primeiro.'
+            'Na &emesa de encantamento&r, os itens ficam guardados quando você fecha a tela (&eEasy Magic&r). O &elápis-lazúli&r é o item que paga o encantamento.'
             ''
-            'Não gostou? O botão ao lado &etroca as opções&r. O item e o lápis-lazúli ficam guardados na mesa.'
+            'Não gostou das opções? O botão &eReroll enchantments&r troca as ofertas e gasta &eestilhaços de ametista&r.'
             ''
-            'Cada &elivro encantado&r tem uma cor conforme onde serve: arma, armadura ou ferramenta.'
+            'O livro encantado muda de cor conforme o que ele encanta (&eEnchanted Book Redesign&r).'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Tirar e passar encantamentos'; mod = @('grind-enchantments', 'enchantment-transfer'); depois = 'Encantar sem surpresa'; sub = 'Grind Enchantments'; d = @(
-            'Ponha um item encantado e um &elivro comum&r no &erebolo&r: os encantamentos saem do item para o livro.'
+            '&eNa bigorna&r: ponha um item encantado e um livro comum. A saída é um livro com os encantamentos, e o jogo cobra XP. Passe o mouse no livro de saída para ver o que volta e se o item original some.'
             ''
-            'Quer só um? Na &ebigorna&r, ponha o item e um livro comum: escolha &aqual encantamento&r passar.'
+            '&eNo rebolo (grindstone)&r: o &eGrind Enchantments&r também mexe nele. Teste com um item encantado e um livro comum.'
             ''
             'Depois junte o livro com outro item na bigorna. Clique em &aConcluir&r.'
         ) }
         @{ t = 'Saco de dormir'; depois = 'Minerar em bloco'; sub = 'Comforts'; d = @(
-            'O &esaco de dormir&r passa a noite sem mudar o seu ponto de renascimento. Perfeito para viagens.'
+            'O &esaco de dormir&r serve para dormir fora de casa. Receita: 3 lãs brancas em coluna na mesa de trabalho. Dá para tingir com corante.'
             ''
-            'A &erede&r faz o contrário: dorme de dia.'
+            'O mod também tem a &erede de dormir&r (&ePano de Rede&r). Aperte &eU&r nos itens para ver o uso.'
             ''
             'Objetivo: fazer o saco de dormir.'
         ); item = 'comforts:sleeping_bag_white' }
         @{ t = 'Zoom'; mod = @('ok-zoomer'); depois = 'Minerar em bloco'; sub = 'Ok Zoomer'; d = @(
-            'Segure &eC&r para dar zoom. Role o mouse para ajustar.'
+            'O &eOk Zoomer&r dá zoom. Procure a tecla na categoria &eZoom&r em &eOpções > Controles&r. Neste pack ela costuma ser &eC&r.'
+            ''
+            'Segure a tecla para aproximar e role o mouse para ajustar.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Tocha na mão'; depois = 'Minerar em bloco'; sub = 'Dynamic Torches'; d = @(
-            'Segurar uma &etocha&r ou lanterna ilumina em volta de você. Ótimo para explorar caverna sem colocar tocha em todo lugar.'
+            'O &eDynamic Torches&r faz itens que brilham ficarem acesos na sua mão: segure uma &etocha&r e ela ilumina em volta de você. Bom para explorar caverna sem pôr tocha em todo lugar.'
             ''
             'Objetivo: 16 tochas.'
         ); item = 'minecraft:torch'; q = 16 }
         @{ t = 'Baús de saque'; depois = 'Minerar em bloco'; sub = 'Lootr'; d = @(
-            'Baús de estruturas (templos, masmorras, vilas) têm &asaque próprio para cada jogador&r. Todo mundo pode abrir o mesmo baú e ganhar itens.'
+            'Os baús de saque de estruturas (masmorras, templos, vilas) são do &eLootr&r: cada jogador tem o &aseu próprio saque&r. Todo mundo pode abrir o mesmo baú e ganhar itens.'
             ''
-            'Esses baús têm um brilho diferente.'
+            'Esses baús não quebram (o jogo avisa na tela). Os que você ainda não abriu soltam partículas.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Trocar ofertas do aldeão'; mod = @('trade-cycling'); depois = 'Minerar em bloco'; opcional = $true; sub = 'Trade Cycling'; d = @(
-            'Aldeão com ofertas ruins? Na tela de troca tem um &ebotão&r que sorteia ofertas novas, enquanto ele ainda não negociou com ninguém.'
+            'Aldeão com ofertas ruins? Na tela de troca tem o botão &eAlterar Trocas&r, que sorteia ofertas novas. Também existe uma tecla com o mesmo nome em &eOpções > Controles&r.'
+            ''
+            'O botão só funciona em aldeão que ainda não negociou com ninguém.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Netherite melhor'; depois = 'Minerar em bloco'; marco = $true; sub = 'Advanced Netherite'; d = @(
-            'Depois da netherite ainda tem mais: lingotes de netherite com ferro, ouro, esmeralda e diamante. Cada um dá ferramentas e armaduras com bônus próprios.'
+            'O &eAdvanced Netherite&r tem lingotes de netherite melhorados, cada um com ferramentas e armaduras próprias. A receita é sem forma: um lingote da etapa anterior e &e4 itens do material&r.'
             ''
-            'Veja as receitas com &eU&r em cima do lingote de netherite.'
+            'Na ordem do pack: netherite, ferro, ouro, esmeralda e diamante. Aperte &eR&r no lingote para ver a receita e &eU&r para ver o uso.'
             ''
             'Objetivo: fazer o lingote de netherite com diamante.'
         ); item = 'advancednetherite:netherite_diamond_ingot' }
         @{ t = 'Lingote de netherita com ferro'; depois = 'Netherite melhor'; d = @(
-            'O Advanced Netherite junta netherita com &eferro&r, &eouro&r, &eesmeralda&r ou &ediamante&r. Cada um dá um bônus diferente.'
+            'Este é o primeiro degrau. A receita usa um lingote de netherite e 4 lingotes de ferro, sem forma na mesa de trabalho.'
+            ''
+            'Aperte &eR&r no lingote para ver a receita.'
             ''
             'Objetivo: fazer o lingote de netherita com ferro.'
         ); item = 'advancednetherite:netherite_iron_ingot' }
         @{ t = 'Picareta de netherita com diamante'; depois = 'Lingote de netherita com ferro'; opcional = $true; d = @(
-            'Uma das picaretas mais fortes do jogo. Projeto para o fim.'
+            'Uma das picaretas mais fortes do jogo. Faça na &emesa de ferraria&r: modelo de netherite, a picareta do degrau anterior (esmeralda) e o lingote de netherite com diamante.'
+            ''
+            'Projeto para o fim. Aperte &eR&r na picareta para ver.'
             ''
             'Objetivo: fazer a picareta de netherita com diamante.'
         ); item = 'advancednetherite:netherite_diamond_pickaxe' }
         @{ t = 'Construção gigante'; depois = 'Minerar em bloco'; opcional = $true; sub = 'Building Gadgets'; d = @(
-            'O &egadget de construção&r coloca vários blocos de uma vez, e o de cópia copia e cola construções inteiras.'
+            'O &eBuilding Gadget&r coloca vários blocos de uma vez, e o gadget de cópia copia e cola construções (botões &eCopiar&r e &eColar&r).'
             ''
-            'Eles gastam energia (FE). Veja com &eU&r em cima deles como carregar.'
+            'Eles gastam energia (FE): sem energia, o jogo avisa &eEnergia insuficiente&r. A tecla &eAlternar Modos&r muda o modo.'
+            ''
+            'Receita: ferro, lápis-lazúli, redstone e diamante. Aperte &eR&r para ver.'
             ''
             'Objetivo: fazer o gadget de construção.'
         ); item = 'buildinggadgets2:gadget_building' }
         @{ t = 'Portal gun'; depois = 'Minerar em bloco'; opcional = $true; sub = 'Aperture Innovations'; d = @(
-            'A &eportal gun&r do jogo Portal: atire um portal &bazul&r e um &6laranja&r e atravesse de um para o outro.'
+            'A &ePortal Gun&r do jogo Portal: atire um portal &bazul&r e um &6laranja&r e atravesse de um para o outro. O modo &ePaired&r liga os dois.'
+            ''
+            'Ela usa energia: a dica do item mostra &eEnergy&r. Receita: estrela do Nether, lingote de netherite, olho do Ender, ametista e ferro.'
             ''
             'Objetivo: fazer a portal gun.'
         ); item = 'aperture_innovations:portal_gun' }
         @{ t = 'Botas de queda longa'; depois = 'Portal gun'; d = @(
-            'As &ebotas de queda longa&r tiram o dano de queda. Combinam com o portal gun.'
+            'As &eLong Fall Boots&r evitam o dano de queda. Combinam com a portal gun.'
+            ''
+            'Receita: botas de netherite, 2 blocos de ferro, 2 lingotes de ferro e 2 lãs pretas. Aperte &eR&r no item para ver.'
             ''
             'Objetivo: fazer as botas de queda longa.'
         ); item = 'aperture_innovations:long_fall_boots' }
         @{ t = 'Cubo companheiro'; mod = @('aperture-innovations'); depois = 'Portal gun'; opcional = $true; d = @(
-            'Faça um &ecubo de armazenamento&r (aperte &eR&r no item). O cubo tem variantes, como o &ecubo companheiro&r com coração.'
+            'Faça um &eWeighted Storage Cube&r (aperte &eR&r no item). O mod tem também o &eWeighted Companion Cube&r, o cubo com coração.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Fumar'; mod = @('cf:896915'); depois = 'Minerar em bloco'; opcional = $true; sub = 'Tobacconist'; d = @(
-            'Plante tabaco, seque e fume no cachimbo. É só diversão: cada tipo de folha dá um efeito.'
+            'O &eTobacconist&r é só diversão: plante tabaco, seque as folhas e fume no cachimbo. Cada tipo de folha tem um efeito.'
+            ''
+            'O jogo traz um livro, o &eManual do Tabaqueiro&r, com tudo explicado. A missão &aGuia do tabaco&r ensina a fazer o livro.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Cachimbo de madeira'; depois = 'Fumar'; d = @(
-            'O &ecachimbo de madeira&r é o primeiro. Aperte &eR&r no item para ver a receita.'
+            'O &eCachimbo de madeira&r é o primeiro cachimbo. Aperte &eR&r no item para ver como fazer.'
             ''
             'Objetivo: fazer o cachimbo de madeira.'
         ); item = 'tobacconistmod:wooden_smoking_pipe' }
         @{ t = 'Plantar tabaco'; depois = 'Fumar'; d = @(
-            'Plante &esementes de tabaco&r e seque as folhas (veja como no JEI). Cada tipo de folha tem um efeito.'
+            'Plante as &esementes de tabaco&r como qualquer semente e seque as folhas (veja como no JEI).'
             ''
             'Objetivo: 4 sementes de tabaco.'
         ); item = 'tobacconistmod:virginia_tobacco_seeds'; q = 4 }
         @{ t = 'Guia do tabaco'; depois = 'Plantar tabaco'; d = @(
-            'O &eguia do Tobacconist&r explica os tipos de tabaco, cachimbos, charutos e narguilé.'
+            'O &eManual do Tabaqueiro&r explica os tipos de tabaco, cachimbos e charutos.'
             ''
-            'Objetivo: pegar o guia do tabaco.'
+            'Receita: 1 livro e 1 cachimbo de madeira, sem forma na mesa de trabalho.'
+            ''
+            'Objetivo: fazer o guia do tabaco.'
         ); item = 'tobacconistmod:tobacco_guide' }
         @{ t = 'Cachimbo de ouro'; depois = 'Guia do tabaco'; opcional = $true; d = @(
-            'Cachimbos melhores duram mais. Há de cobre, ferro, ouro, joias e até netherita.'
+            'Cachimbos melhores duram mais. O de ouro é feito com 4 lingotes de ouro em volta de um cachimbo de madeira. Também há de cobre, ferro e cravejados de gema.'
             ''
             'Objetivo: fazer o cachimbo de ouro.'
         ); item = 'tobacconistmod:gold_smoking_pipe' }
         @{ t = 'Charuto'; depois = 'Guia do tabaco'; opcional = $true; d = @(
-            'O &echaruto&r usa várias folhas secas. Aperte &eR&r no item para ver a receita.'
+            'O &echaruto&r tem receita especial: aperte &eR&r no item no JEI para ver como montar com a folha seca.'
             ''
             'Objetivo: fazer um charuto.'
         ); item = 'tobacconistmod:cigar' }
         @{ t = 'Cigarro'; depois = 'Plantar tabaco'; opcional = $true; d = @(
-            'O &ecigarro&r é feito com folha seca e papel de enrolar. Aperte &eR&r no item para ver a receita.'
+            'O &ecigarro&r também tem receita especial. Aperte &eR&r no item no JEI para ver os ingredientes.'
             ''
             'Objetivo: fazer um cigarro.'
         ); item = 'tobacconistmod:cigarette' }
         @{ t = 'Bancada que mostra'; depois = 'Minerar em bloco'; mod = @('visual-workbench'); sub = 'Visual Workbench'; d = @(
-            'Os itens colocados na &ebancada de trabalho&r aparecem em cima dela.'
+            'No &eVisual Workbench&r, os itens que você coloca na &emesa de trabalho&r ficam guardados dentro dela e aparecem em cima.'
             ''
             'Objetivo: fazer uma mesa de trabalho.'
         ); item = 'minecraft:crafting_table' }
         @{ t = 'Atravessar a grama'; depois = 'Minerar em bloco'; mod = @('cut-through'); sub = 'Cut Through'; d = @(
-            'Você &eataca através&r de grama, flores e plantas sem quebrar elas.'
+            'O &eCut Through&r deixa você &eatacar bichos atrás de blocos transparentes&r, como grama alta, sem quebrar o bloco.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Posto de troca'; depois = 'Minerar em bloco'; marco = $true; sub = 'Bartering Station'; d = @(
-            'O &eposto de troca&r faz a troca com &epiglins&r automaticamente, sem chegar perto deles.'
+            'O &ePosto de troca&r (Bartering Station) faz a troca de ouro com os &epiglins&r por perto. A tela diz quantos piglins ele achou.'
+            ''
+            'Receita: 2 lingotes de ouro e 4 tábuas. Aperte &eR&r no item para ver.'
             ''
             'Objetivo: fazer o posto de troca.'
         ); item = 'barteringstation:bartering_station' }
         @{ t = 'Ouro na troca'; depois = 'Posto de troca'; mod = @('bartering-station'); d = @(
-            'Coloque &elingotes de ouro&r no posto com um piglin por perto e pegue o que ele dá em troca.'
+            'Ponha &elingotes de ouro&r no posto com um piglin por perto e pegue o que ele dá em troca.'
             ''
             'Objetivo: 16 lingotes de ouro.'
         ); item = 'minecraft:gold_ingot'; q = 16 }
         @{ t = 'Troca automática'; depois = 'Ouro na troca'; opcional = $true; mod = @('bartering-station'); d = @(
-            'Ligue funis no posto de troca para colocar ouro e tirar os itens sozinho.'
+            'Ligue funis no posto de troca: um para pôr ouro e outro para tirar os itens sozinho.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Novas profissões'; depois = 'Minerar em bloco'; marco = $true; sub = 'Villagers Plus'; d = @(
             'O &eVillagers Plus&r dá novas profissões aos aldeões. Cada uma tem a sua estação de trabalho.'
             ''
-            'Faça uma &ebacia encantada&r, a estação do ocultista.'
+            'Faça uma &eBacia encantada&r, a estação do ocultista. Receita: calcita, bloco de ametista e basalto liso.'
             ''
             'Objetivo: fazer a bacia encantada.'
         ); item = 'villagersplus:occultist_table' }
         @{ t = 'Aquário'; depois = 'Novas profissões'; d = @(
-            'O &eaquário&r é a estação do oceanógrafo.'
+            'O &eAquário&r é a estação do oceanógrafo. Receita: 8 vidros em volta de um espaço vazio, na mesa de trabalho.'
             ''
             'Objetivo: fazer o aquário.'
         ); item = 'villagersplus:oceanographer_table' }
         @{ t = 'Canteiro de flores'; depois = 'Aquário'; d = @(
-            'O &ecanteiro de flores&r é a estação do horticultor.'
+            'A &eJardineira de carvalho&r é a estação do horticultor. Receita: 5 troncos de carvalho sem casca e 1 terra. Aperte &eR&r no item para ver.'
             ''
-            'Objetivo: fazer o canteiro de flores.'
+            'Objetivo: fazer a jardineira de carvalho.'
         ); item = 'villagersplus:oak_horticulturist_table' }
         @{ t = 'Alaúde'; depois = 'Minerar em bloco'; sub = 'Immersive Melodies'; d = @(
-            'O &eImmersive Melodies&r tem instrumentos para tocar músicas de verdade, sozinho ou com os amigos.'
+            'O &eImmersive Melodies&r tem instrumentos para tocar músicas, sozinho ou com os amigos.'
             ''
-            'Faça um &ealaúde&r e segure o botão direito para escolher a música.'
+            'Receita do alaúde: 3 tábuas, 1 fio e 1 graveto. Segure o alaúde e clique com o botão direito para abrir a tela do instrumento.'
             ''
             'Objetivo: fazer o alaúde.'
         ); item = 'immersive_melodies:lute' }
         @{ t = 'Flauta'; depois = 'Alaúde'; d = @(
-            'Uma &eflauta&r.'
+            'A &eflauta&r é simples. Receita: 1 osso e 2 gravetos. Segure e clique com o botão direito.'
             ''
             'Objetivo: fazer a flauta.'
         ); item = 'immersive_melodies:flute' }
         @{ t = 'Piano'; depois = 'Flauta'; d = @(
-            'Um &epiano&r para a sala de música.'
+            'O &epiano&r tem uma opção de tocar com o teclado do computador (&ePlay with your keyboard!&r). Receita: 3 ossos e 3 blocos de nota.'
             ''
             'Objetivo: fazer o piano.'
         ); item = 'immersive_melodies:piano' }
         @{ t = 'Troféu de bicho'; depois = 'Minerar em bloco'; sub = 'Jonn''s Trophies'; d = @(
-            'Às vezes um bicho derrotado solta um &etroféu&r com a miniatura dele.'
+            'O &eJonn''s Trophies&r tem troféus de bichos. O dragão do End sempre solta o seu. Aperte &eR&r no troféu no JEI para ver a receita de fazer um.'
             ''
             'Objetivo: pegar um troféu.'
         ); item = 'trophymanager:trophy' }
         @{ t = 'Estante de troféus'; depois = 'Troféu de bicho'; mod = @('jonns-trophies'); d = @(
-            'Coloque os troféus na parede ou em uma prateleira e monte a sua coleção.'
+            'Os troféus são blocos: coloque eles no chão ou sobre uma laje e monte a sua coleção.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Troféu de chefe'; depois = 'Estante de troféus'; opcional = $true; mod = @('jonns-trophies'); d = @(
-            'Os &echefes&r também soltam troféus. Tente conseguir um.'
+            'Os &echefes&r podem soltar troféus. O dragão do End sempre solta o dele.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Guardas da vila'; depois = 'Minerar em bloco'; marco = $true; mod = @('guard-villagers'); sub = 'Guard Villagers'; d = @(
-            'As vilas têm &eguardas&r que lutam contra monstros e saqueadores.'
+            'O &eGuard Villagers&r traz &eguardas&r para as vilas. Eles ficam agressivos contra mobs que atacam os aldeões.'
+            ''
+            'Os &eclérigos&r da vila podem curar você e os aldeões.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Armar um guarda'; depois = 'Guardas da vila'; mod = @('guard-villagers'); d = @(
-            'Agache e clique com o botão direito em um aldeão sem profissão segurando uma &eespada&r: ele vira guarda.'
+            'Para virar guarda, o aldeão precisa receber uma arma. Segure uma &eespada&r e tente com o botão direito no aldeão (agachado). Se nada acontecer, aperte &eU&r na espada no JEI e veja o texto do mod.'
             ''
-            'Objetivo: ter uma espada de ferro na mão e armar um aldeão.'
+            'Objetivo: ter uma espada de ferro no inventário.'
         ); item = 'minecraft:iron_sword' }
         @{ t = 'Guarda ferido'; depois = 'Armar um guarda'; opcional = $true; mod = @('guard-villagers'); d = @(
-            'Os &eclérigos&r curam os guardas e os ferreiros consertam o equipamento deles.'
+            'Os &eclérigos&r da vila podem curar jogadores e aldeões (ligado na configuração do mod).'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Folhas somem'; mod = @('leaves-be-gone'); depois = 'Minerar em bloco'; sub = 'Leaves Be Gone'; d = @(
-            'Corte o tronco de uma árvore: as &efolhas&r somem logo depois, e as mudas e maçãs caem no chão.'
+            'Corte o tronco de uma árvore: as &efolhas&r somem rápido, sem esperar elas apodrecerem.'
             ''
             'Corte uma árvore inteira e clique em &aConcluir&r.'
         ) }
         @{ t = 'Clique através da grama'; mod = @('reach-behind'); depois = 'Minerar em bloco'; sub = 'Reach Behind'; d = @(
-            'Grama alta, flores e tochas não atrapalham mais: o clique &aatravessa&r e acerta o bloco ou o bicho de trás.'
+            'O &eReach Behind&r faz o clique &aatravessar&r decorações (como placas e itens colocados) e acertar o bloco de trás.'
             ''
-            'Quebre um bloco atrás de grama alta e clique em &aConcluir&r.'
+            'Teste em uma placa ou moldura e clique em &aConcluir&r.'
         ) }
         @{ t = 'Onde eu morri'; mod = @('death-finder'); depois = 'Minerar em bloco'; sub = 'Death Finder'; d = @(
-            'Quando você morre, o jogo mostra as &ecoordenadas&r de onde ficaram os seus itens.'
+            'A mensagem de morte no chat mostra as &ecoordenadas&r do lugar onde você morreu (&eDeath Finder&r). Anote ou copie.'
             ''
-            'Os itens somem depois de 5 minutos no chão: volte rápido. O mapa grande (&eM&r) também marca o lugar.'
+            'Seus itens ficam no chão e somem depois de 5 minutos: volte rápido.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Barco e cama'; mod = @('boat-break-fix', 'better-beds'); depois = 'Minerar em bloco'; opcional = $true; sub = 'Correções pequenas'; d = @(
-            'O &ebarco&r não quebra mais ao cair de certas alturas, e as &ecamas&r ficam mais leves e bonitas.'
+            'O &ebarco&r não quebra mais ao cair de certas alturas (&eBoat Break Fix&r), e as &ecamas&r ficam desenhadas como blocos, sem custo de desempenho (&eBetter Beds&r).'
             ''
             'Nada para fazer: só saber. Clique em &aConcluir&r.'
         ) }
@@ -4535,7 +4963,7 @@ $capitulos = @(
     ) }
     @{ t = 'Explorar'; g = 'Aventura'; icone = 'naturescompass:naturescompass'; sub = 'Ferramentas para achar tudo pelo mundo'; m = @(
         @{ t = 'Pé na estrada'; marco = $true; sub = 'Comece por aqui'; d = @(
-            'O mundo do Minezada tem &ecentenas de estruturas&r novas e quase &e200 biomas&r. Os capítulos deste grupo mostram o que procurar.'
+            'O mundo do Minezada tem muitas &eestruturas&r e muitos &ebiomas&r para descobrir. Os capítulos deste grupo mostram as ferramentas para achar tudo.'
             ''
             'Os &ebaús de estruturas&r são de cada jogador (&eLootr&r): quem chega depois também ganha o tesouro.'
             ''
@@ -4544,338 +4972,361 @@ $capitulos = @(
             'Quando terminar de ler, clique em &aConcluir&r.'
         ) }
         @{ t = 'Bússola de biomas'; depois = 'Pé na estrada'; d = @(
-            'A &eNature''s Compass&r aponta para o bioma que você escolher. Aperte &eR&r no item para ver a receita.'
+            'A &eBússola da natureza&r aponta para o bioma que você escolher. Aperte &eR&r no item para ver a receita: ela leva uma bússola comum, mudas e troncos.'
             ''
-            'Clique com o botão direito para abrir a lista, escolha o bioma e siga a agulha.'
+            'Clique com o botão direito no ar para abrir a lista. Escolha o bioma, clique no botão de buscar e siga a agulha.'
             ''
-            'Objetivo: 1 bússola de biomas.'
+            'Objetivo: 1 Bússola da natureza.'
         ); item = 'naturescompass:naturescompass' }
         @{ t = 'Ilha de cogumelos'; depois = 'Bússola de biomas'; mod = @('natures-compass'); d = @(
-            'Use a bússola de biomas para achar os &ecampos de cogumelo&r. Nessa ilha não nasce monstro.'
+            'Escolha &ecampos de cogumelo&r na lista da bússola e siga a agulha. Nesse bioma monstros não nascem sozinhos.'
+            ''
+            '&7Se a busca falhar, tente de novo de outro ponto: ela olha só uma área ao redor de você.'
             ''
             'Objetivo: visitar os campos de cogumelo.'
         ); bioma = 'minecraft:mushroom_fields' }
         @{ t = 'Bioma raro'; depois = 'Ilha de cogumelos'; mod = @('natures-compass'); opcional = $true; d = @(
-            'Escolha na bússola um bioma que você nunca viu e vá até ele.'
+            'Abra a bússola, escolha um bioma que você nunca viu e vá até ele.'
             ''
             'Quando chegar, clique em &aConcluir&r.'
         ) }
         @{ t = 'Bússola de estruturas'; depois = 'Bússola de biomas'; d = @(
-            'A &eExplorer''s Compass&r faz o mesmo com &eestruturas&r: vilas, templos, masmorras e castelos.'
+            'A &eBússola do Explorador&r faz o mesmo com &eestruturas&r: vilas, templos, masmorras e castelos. Aperte &eR&r no item para ver a receita: ela leva uma bússola comum, teia de aranha e tijolos de pedra rachados.'
             ''
-            'Aperte &eR&r no item para ver a receita.'
+            'Clique com o botão direito no ar para abrir a lista de estruturas.'
             ''
-            'Objetivo: 1 bússola de estruturas.'
+            'Objetivo: 1 Bússola do Explorador.'
         ); item = 'explorerscompass:explorerscompass' }
         @{ t = 'Mansão da floresta'; depois = 'Bússola de estruturas'; mod = @('explorers-compass'); d = @(
-            'Use a bússola de estruturas para achar uma &emansão da floresta&r, cheia de illagers.'
+            'Abra a &eBússola do Explorador&r, escolha a &emansão da floresta&r e siga a busca. A mansão fica longe e tem &eillagers&r dentro.'
             ''
-            '&cLeve armadura e comida:&r os illagers são fortes.'
+            '&cLeve armadura, comida e armas:&r os illagers são fortes.'
             ''
             'Objetivo: achar uma mansão da floresta.'
         ); estrutura = 'minecraft:mansion' }
         @{ t = 'Estrutura rara'; depois = 'Mansão da floresta'; mod = @('explorers-compass'); opcional = $true; d = @(
-            'Escolha na bússola uma estrutura que você nunca visitou e vá até ela.'
+            'Abra a bússola, escolha uma estrutura que você nunca visitou e vá até ela.'
             ''
             'Quando chegar, clique em &aConcluir&r.'
         ) }
         @{ t = 'Atlas'; depois = 'Bússola de estruturas'; opcional = $true; d = @(
-            'O &eMap Atlases&r junta mapas de papel em um livro. Na mão secundária vira um mapa que se desenha sozinho.'
+            'O &eAtlas&r junta mapas em um livro e mostra um minimapa na tela. Aperte &eR&r no item para ver a receita: ela leva um livro e uma bola de slime ou um frasco de mel.'
             ''
-            'Aperte &eR&r no item para ver a receita.'
+            'Deixe o atlas na &ebarra de itens&r (a faixa de baixo da tela). É lá que ele funciona.'
             ''
-            'Objetivo: 1 atlas.'
+            'Objetivo: 1 Atlas.'
         ); item = 'map_atlases:atlas' }
         @{ t = 'Atlas na mão secundária'; depois = 'Atlas'; mod = @('map-atlases-forge'); opcional = $true; d = @(
-            'Segure o atlas na &emão secundária&r (a tecla &eF&r troca de mão) para ver o mapa na tela enquanto anda.'
+            'Com o atlas na barra de itens, o minimapa aparece na tela enquanto você anda.'
+            ''
+            'Para guardar mapas nele, junte o atlas e mapas na mesa de trabalho. Em &eControles&r tem teclas do atlas, como abrir o mapa e marcar um ponto.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Atlas em outra dimensão'; depois = 'Atlas na mão secundária'; mod = @('map-atlases-forge'); opcional = $true; d = @(
-            'Leve o atlas para o &eNether&r ou o &eEnd&r e faça mapas lá também. O desenho do atlas muda conforme a dimensão.'
+            'Leve o atlas para o &eNether&r ou o &eEnd&r, mantenha ele na barra de itens e faça mapas lá também.'
+            ''
+            'Passe o mouse sobre o atlas para ver quantos mapas ele tem.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Waystone'; depois = 'Pé na estrada'; marco = $true; sub = 'Waystones'; d = @(
-            'As &ewaystones&r são pedras de teletransporte. Ache uma em uma vila ou faça a sua, e clique nela para ativar.'
+            'Os &eobeliscos&r (waystones) são pedras de teletransporte. Ache um em uma vila ou faça o seu: aperte &eR&r no item para ver a receita, que leva uma Pedra de Teletransporte.'
             ''
-            'Depois é só abrir qualquer waystone ativada e escolher para onde ir.'
+            'Clique com o botão direito no obelisco para ativar. Depois, em qualquer obelisco ativado, escolha o destino na lista.'
             ''
-            'Objetivo: 1 waystone.'
+            'Objetivo: 1 obelisco.'
         ); item = 'waystones:waystone' }
         @{ t = 'Pergaminho de volta'; depois = 'Waystone'; d = @(
-            'O &epergaminho de retorno&r leva de volta para a última waystone ou cama. Bom para voltar de uma viagem longa.'
+            'O &ePergaminho de Retorno&r é feito com papel, tinta e pepitas de ouro: aperte &eR&r no item para ver a receita.'
             ''
-            'Objetivo: 1 pergaminho de retorno.'
+            'Segure o botão direito até a barra encher para usar. Passe o mouse sobre o item para ver o destino.'
+            ''
+            'Objetivo: 1 Pergaminho de Retorno.'
         ); item = 'waystones:return_scroll' }
         @{ t = 'Pedra de teleporte'; depois = 'Waystone'; d = @(
-            'A &epedra de teleporte&r abre a lista de waystones de qualquer lugar, sem precisar estar perto de uma.'
+            'A &ePedra de Teletransporte&r leva você a um obelisco que você já ativou. Aperte &eR&r no item para ver a receita.'
             ''
-            'Objetivo: 1 pedra de teleporte.'
+            'Segure o botão direito para usar e escolha o destino na lista. Ela gasta durabilidade e tem tempo de recarga.'
+            ''
+            'Objetivo: 1 Pedra de Teletransporte.'
         ); item = 'waystones:warp_stone' }
         @{ t = 'Placa de teleporte'; depois = 'Pedra de teleporte'; opcional = $true; d = @(
-            'A &eplaca de teleporte&r liga dois pontos: pise em uma e saia na outra.'
+            'A &ePlaca de Teletransporte&r liga dois pontos: pise em uma e saia na outra. Aperte &eR&r no item para ver a receita.'
             ''
-            'Objetivo: 1 placa de teleporte.'
+            'Para ligar duas placas, coloque um &eDormant Shard&r em uma delas, leve o fragmento já sintonizado até a outra e coloque lá. Passe o mouse sobre o fragmento para ver a dica.'
+            ''
+            'Objetivo: 1 Placa de Teletransporte.'
         ); item = 'waystones:warp_plate' }
         @{ t = 'Saco de dormir'; depois = 'Pé na estrada'; marco = $true; sub = 'Comforts'; d = @(
-            'O &esaco de dormir&r passa a noite em qualquer lugar &asem mudar o ponto de renascimento&r.'
+            'O &eSaco de Dormir&r deixa você dormir em qualquer lugar. Aperte &eR&r no item para ver a receita: é só lã.'
             ''
-            'Aperte &eR&r no item para ver a receita.'
+            'Segure &eShift&r e clique com o botão direito no chão para colocar. Ele tenta dormir sozinho.'
             ''
-            'Objetivo: 1 saco de dormir.'
+            '&7Às vezes o saco quebra depois de usar. Se aparecer "ainda não está com sono", espere um pouco.'
+            ''
+            'Objetivo: 1 Saco de Dormir.'
         ); item = 'comforts:sleeping_bag_white' }
         @{ t = 'Rede'; depois = 'Saco de dormir'; d = @(
-            'A &erede&r é o contrário: deita durante o dia e pula até a noite. Também não muda o renascimento.'
+            'O &ePano de Rede&r é a cama de dia. Aperte &eR&r no item para ver a receita.'
             ''
-            'Objetivo: 1 rede.'
+            'Para colocar, você precisa de &eCorda e Prego&r no inventário. Se aparecer aviso de horário, leia o que ele pede.'
+            ''
+            'Objetivo: 1 Pano de Rede.'
         ); item = 'comforts:hammock_white' }
         @{ t = 'Corda e prego'; depois = 'Rede'; d = @(
-            'A &ecorda e prego&r prende a rede na parede.'
+            'A &eCorda e Prego&r é usada para colocar a rede. Aperte &eR&r no item para ver a receita: leva barbante e ferro.'
             ''
-            'Objetivo: 1 corda e prego.'
+            'Objetivo: 1 Corda e Prego.'
         ); item = 'comforts:rope_and_nail' }
         @{ t = 'Cochilo na rede'; depois = 'Corda e prego'; mod = @('comforts'); opcional = $true; d = @(
-            'Monte uma rede entre duas cordas e tire um cochilo de dia.'
+            'Coloque o pano de rede e clique com o botão direito nele para deitar. Se o jogo disser que você não pode descansar agora, leia o aviso: ele diz o motivo.'
             ''
             'Quando acordar, clique em &aConcluir&r.'
         ) }
         @{ t = 'Escova de ferro'; depois = 'Pé na estrada'; marco = $true; sub = 'Better Archeology'; d = @(
-            'O &eBetter Archeology&r deixa a arqueologia maior: escovas melhores, fósseis e artefatos.'
+            'O &eBetter Archeology&r deixa a arqueologia maior. Escove &eterra fossilífera&r e areia ou cascalho suspeitos para achar tesouros. Aperte &eR&r na Iron Brush para ver a receita: pena, ferro e graveto.'
             ''
-            'Faça uma &eescova de ferro&r, que escova mais rápido.'
+            'Segure o botão direito sobre o bloco para escovar.'
             ''
-            'Objetivo: 1 escova de ferro.'
+            'Objetivo: 1 Iron Brush.'
         ); item = 'betterarcheology:iron_brush' }
         @{ t = 'Cacos de artefato'; depois = 'Escova de ferro'; d = @(
-            'Escove &eterra fossilífera&r e areia suspeita para achar &ecacos de artefato&r.'
+            'Escove blocos suspeitos (areia do deserto, cascalho da planície, areia vermelha, areia debaixo dágua) e a &eterra fossilífera&r. Às vezes saem &eArtifact Shards&r.'
             ''
-            'Objetivo: 1 caco de artefato.'
+            'Objetivo: 1 Artifact Shards.'
         ); item = 'betterarcheology:artifact_shards' }
         @{ t = 'Mesa de arqueologia'; depois = 'Cacos de artefato'; d = @(
-            'A &emesa de arqueologia&r identifica os artefatos que você acha.'
+            'A &eArcheology Table&r identifica os artefatos. Aperte &eR&r no item para ver a receita: leva uma escova, cacos e tábuas.'
             ''
-            'Objetivo: 1 mesa de arqueologia.'
+            'Objetivo: 1 Archeology Table.'
         ); item = 'betterarcheology:archeology_table' }
         @{ t = 'Artefato identificado'; depois = 'Mesa de arqueologia'; mod = @('better-archeology'); d = @(
-            'Coloque os cacos na mesa e identifique um &eartefato&r. Cada um tem um poder diferente.'
+            'Junte 9 cacos na mesa de trabalho para fazer um &eUnidentified Artifact&r.'
+            ''
+            'Ponha ele na &eArcheology Table&r (botão direito) e pegue o resultado. Alguns dão livros com encantamentos novos.'
             ''
             'Quando identificar um, clique em &aConcluir&r.'
         ) }
         @{ t = 'Totem do crescimento'; depois = 'Artefato identificado'; opcional = $true; d = @(
-            'O &etotem do crescimento&r acelera as plantas em volta.'
+            'O &eTotem of Growth&r não tem receita: ele aparece no mundo, entre ruínas. Perto dele, plantas crescem mais rápido.'
             ''
-            'Objetivo: 1 totem do crescimento.'
+            'Aperte &eU&r no item para ver mais.'
+            ''
+            'Objetivo: 1 Totem of Growth.'
         ); item = 'betterarcheology:growth_totem' }
         @{ t = 'Chapéus'; depois = 'Pé na estrada'; mod = @('hats-renewed'); opcional = $true; sub = 'Hats Renewed'; d = @(
-            'Os bichos andam de &echapéu&r. Derrote um para ganhar o chapéu dele.'
+            'O &eHats Renewed&r tem centenas de chapéus que enfeitam o seu personagem. Derrote bichos para desbloquear o chapéu deles.'
             ''
-            'Para escolher qual usar, veja a tecla em Controles (busque &echapéu&r ou &ehat&r).'
+            'Abra o menu com a tecla &eOpen Hats Menu&r (veja em Controles, categoria Hats) e clique em &eEquip&r.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Coleção de chapéus'; depois = 'Chapéus'; mod = @('hats-renewed'); opcional = $true; d = @(
-            'Junte chapéus de cinco bichos diferentes.'
+            'No menu dos chapéus, veja a raridade de cada um (comum, incomum, raro, épico e lendário). Junte chapéus de cinco bichos diferentes.'
             ''
             'Quando tiver os cinco, clique em &aConcluir&r.'
         ) }
         @{ t = 'Chapéu de mob raro'; depois = 'Coleção de chapéus'; mod = @('hats-renewed'); opcional = $true; d = @(
-            'Ganhe o chapéu de um bicho difícil, como um chefe ou um mob do Nether, e use ele.'
+            'Derrote um bicho difícil, como um chefe ou um monstro do Nether, para tentar desbloquear o chapéu dele. Depois use ele no menu.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Minecraft mais novo'; depois = 'Pé na estrada'; mod = @('vanillabackport'); marco = $true; sub = 'Vanilla Backport'; d = @(
-            'O pack traz para a 1.21.1 coisas das versões mais novas do Minecraft: &eferramentas de cobre&r, o &ejardim pálido&r, o &eghast feliz&r e mais.'
+            'O pack traz para a 1.21.1 coisas de versões mais novas do Minecraft: ferramentas de cobre, o jardim pálido, o ghast feliz e mais.'
             ''
             'Cada ramo abaixo mostra uma novidade.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Picareta de cobre'; depois = 'Minecraft mais novo'; mod = @('vanillabackport'); d = @(
-            'O cobre agora faz ferramentas, entre a pedra e o ferro. Aperte &eR&r no item para ver a receita.'
+            'O cobre agora faz ferramentas e armadura. Aperte &eR&r na &eCopper Pickaxe&r para ver a receita.'
             ''
-            'Objetivo: 1 picareta de cobre.'
+            'Objetivo: 1 Copper Pickaxe.'
         ); item = 'minecraft:copper_pickaxe' }
         @{ t = 'Espada de cobre'; depois = 'Picareta de cobre'; mod = @('vanillabackport'); d = @(
-            'A &eespada de cobre&r é um pouco melhor que a de pedra.'
+            'A &eCopper Sword&r também usa cobre. Aperte &eR&r no item para ver a receita.'
             ''
-            'Objetivo: 1 espada de cobre.'
+            'Objetivo: 1 Copper Sword.'
         ); item = 'minecraft:copper_sword' }
         @{ t = 'Capacete de cobre'; depois = 'Espada de cobre'; mod = @('vanillabackport'); d = @(
-            'A armadura de cobre começa pelo &ecapacete&r. Ela protege mais que o couro.'
+            'A armadura de cobre começa pelo &eCopper Helmet&r. Aperte &eR&r no item para ver a receita.'
             ''
-            'Objetivo: 1 capacete de cobre.'
+            'Objetivo: 1 Copper Helmet.'
         ); item = 'minecraft:copper_helmet' }
         @{ t = 'Tocha de cobre'; depois = 'Capacete de cobre'; mod = @('vanillabackport'); d = @(
-            'A &etocha de cobre&r tem a chama verde e deixa a base mais bonita.'
+            'A &eCopper Torch&r é feita com pepita de cobre, carvão e graveto. Ela rende 4 por receita. Aperte &eR&r no item para ver como.'
             ''
-            'Objetivo: 8 tochas de cobre.'
+            'Objetivo: 8 Copper Torch.'
         ); item = 'minecraft:copper_torch'; q = 8 }
         @{ t = 'Baú de cobre'; depois = 'Tocha de cobre'; mod = @('vanillabackport'); d = @(
-            'O &ebaú de cobre&r é onde o golem de cobre guarda as coisas.'
+            'O &eCopper Chest&r é um baú feito de lingotes de cobre ao redor de um baú comum. Aperte &eR&r no item para ver a receita.'
             ''
-            'Objetivo: 1 baú de cobre.'
+            'Objetivo: 1 Copper Chest.'
         ); item = 'minecraft:copper_chest' }
         @{ t = 'Jardim pálido'; depois = 'Minecraft mais novo'; mod = @('vanillabackport'); d = @(
-            'O &ejardim pálido&r é uma floresta cinza e silenciosa. Ache uma e corte os troncos de &ecarvalho pálido&r.'
+            'O &ejardim pálido&r é uma floresta cinza e silenciosa. Ache uma e corte o &eTronco de Carvalho Pálido&r.'
             ''
-            'Objetivo: 8 troncos de carvalho pálido.'
+            'Objetivo: 8 Tronco de Carvalho Pálido.'
         ); item = 'minecraft:pale_oak_log'; q = 8 }
         @{ t = 'Coração do rangedor'; depois = 'Jardim pálido'; mod = @('vanillabackport'); d = @(
-            'À noite o jardim pálido tem &erangedores&r. Quebre o &ecoração&r dentro de um tronco para parar eles.'
+            'O &eCoração de Rangente&r fica em árvores do jardim pálido e os &eRangentes&r (monstros de madeira) vêm dele. Também dá para fazer um: aperte &eR&r no item para ver a receita.'
             ''
-            'Objetivo: 1 coração do rangedor.'
+            '&cO Rangente só anda quando você não olha para ele.&r'
+            ''
+            'Objetivo: 1 Coração de Rangente.'
         ); item = 'minecraft:creaking_heart' }
         @{ t = 'Prateleira nova'; depois = 'Minecraft mais novo'; mod = @('vanillabackport'); d = @(
-            'A &eprateleira&r mostra até três itens na parede. Ótima para decorar.'
+            'A &eprateleira&r (Oak Shelf) mostra itens na parede. Aperte &eR&r no item para ver a receita: leva troncos descascados.'
             ''
-            'Objetivo: 1 prateleira de carvalho.'
+            'Objetivo: 1 Oak Shelf.'
         ); item = 'minecraft:oak_shelf' }
         @{ t = 'Folhas caídas'; depois = 'Prateleira nova'; opcional = $true; mod = @('vanillabackport'); d = @(
-            'As &efolhas caídas&r enfeitam o chão da floresta e servem para decorar a sua casa.'
+            'A &eSerrapilheira&r enfeita o chão. Para fazer, derreta folhas na fornalha. Aperte &eR&r no item para ver a receita.'
             ''
-            'Objetivo: 8 folhas caídas.'
+            'Objetivo: 8 Serrapilheira.'
         ); item = 'minecraft:leaf_litter'; q = 8 }
         @{ t = 'Ghast seco'; depois = 'Minecraft mais novo'; mod = @('vanillabackport'); d = @(
-            'Ache um &eghast seco&r no Nether e ponha na água: ele vira um &eghast feliz&r, que você pode montar.'
+            'O &eGhast Seco&r é um bloco que você faz com lágrimas de ghast e areia de almas. Aperte &eR&r no item para ver a receita.'
             ''
-            'Objetivo: 1 ghast seco.'
+            'Ponha ele na água: ele se hidrata e vira um &eGhast Feliz&r, que dá para montar com um arreio.'
+            ''
+            'Objetivo: 1 Ghast Seco.'
         ); item = 'minecraft:dried_ghast' }
         @{ t = 'Vilas e caminhos'; mod = @('mmv-moogs-missing-villages', 'mp-moogs-paths'); depois = 'Bússola de estruturas'; sub = 'Moog'; d = @(
-            'Agora tem &evilas na selva e no pântano&r, e &ecaminhos de terra&r ligam vilas e estruturas.'
+            'Agora tem &evilas na selva, no pântano e na floresta escura&r. Também aparecem &ecaminhos de terra&r pelo mundo.'
             ''
-            'Perdido? Siga um caminho: ele leva a algum lugar.'
+            'Dica: aldeões cartógrafos podem vender mapas que apontam para essas vilas.'
             ''
-            'Quando achar uma vila, clique em &aConcluir&r.'
+            'Quando achar uma dessas vilas, clique em &aConcluir&r.'
         ) }
         @{ t = 'Acampar'; mod = @('lets-do-camping'); depois = 'Pé na estrada'; marco = $true; sub = "Let's Do Camping"; d = @(
-            '{image:camping:textures/item/marshmallow.png width:32 height:32 align:center}'
-            'Barraca, mochila e churrasqueira para viagens longas. Aperte &eR&r em cada item para ver a receita.'
+            'O &eLets Do Camping&r traz barraca, mochila, churrasqueira e marshmallow para viagens longas. Aperte &eR&r em cada item para ver a receita.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Barraca'; depois = 'Acampar'; d = @(
-            'A &ebarraca&r é uma cama grande que você monta longe de casa.'
+            'A &eTenda&r (Tent) é uma cama que você monta longe de casa. É feita com lã e gravetos. Aperte &eR&r no item para ver a receita.'
             ''
-            'Objetivo: 1 barraca de qualquer cor.'
+            'Objetivo: 1 tenda (White Tent ou outra cor).'
         ); item = 'camping:tent_white' }
         @{ t = 'Mochila pequena'; depois = 'Barraca'; d = @(
-            'A &emochila pequena&r guarda itens extras. Coloque no chão ou carregue nas costas.'
+            'A &eSmall Backpack&r guarda itens extras. Clique com o botão direito no chão para colocar, ou equipe nas costas pelo Curios (espaço &eback&r).'
             ''
-            'Objetivo: 1 mochila pequena.'
+            'Objetivo: 1 Small Backpack.'
         ); item = 'camping:small_backpack' }
         @{ t = 'Mochila de trilha'; depois = 'Mochila pequena'; d = @(
-            'A &emochila de trilha&r guarda bem mais.'
+            'A &eHiking Backpack&r guarda mais. Ela vem da mochila pequena melhorada com saco de dormir, ferro e couro. Aperte &eR&r no item para ver.'
             ''
-            'Objetivo: 1 mochila de trilha.'
+            'Objetivo: 1 Hiking Backpack.'
         ); item = 'camping:large_backpack' }
         @{ t = 'Churrasqueira'; depois = 'Acampar'; d = @(
-            'A &echurrasqueira&r assa comida sobre o carvão.'
+            'A &eGrill&r assa carne. Aperte &eR&r no item para ver a receita: leva uma fogueira e ferro. Ponha carne crua nela.'
             ''
-            'Objetivo: 1 churrasqueira.'
+            'Objetivo: 1 Grill.'
         ); item = 'camping:grill' }
         @{ t = 'Marshmallow assado'; depois = 'Churrasqueira'; forma = 'heart'; d = @(
-            'Espete um &emarshmallow&r em um graveto e segure perto do fogo.'
+            'Faça &eMarshmallow&r com açúcar e ovo (aperte &eR&r para ver) e asse na fogueira, esperando uns segundos.'
             ''
-            'Objetivo: 1 marshmallow assado.'
+            'Objetivo: 1 Roasted Marshmallow.'
         ); item = 'camping:roasted_marshmallow' }
         @{ t = 'Repelente'; depois = 'Acampar'; opcional = $true; d = @(
-            'No pântano aparecem &cnuvens de mosquitos&r. O &erepelente&r espanta eles.'
+            'O &eMosquito Repellent&r é feito com frasco de vidro, frutinha doce e samambaia. Aperte &eR&r no item para ver a receita.'
             ''
-            'Objetivo: 1 repelente.'
+            'Objetivo: 1 Mosquito Repellent.'
         ); item = 'camping:mosquito_repellent' }
     ) }
     @{ t = 'Masmorras e tesouros'; g = 'Aventura'; icone = 'artifacts:cloud_in_a_bottle'; sub = 'Masmorras, templos e minas reformulados'; m = @(
         @{ t = 'Baú só seu'; marco = $true; sub = 'Tesouro para cada jogador'; d = @(
-            'Abra um baú de estrutura. Com o &eLootr&r cada jogador tem o próprio tesouro em cada baú.'
+            'Baús de masmorras, templos e minas são do &eLootr&r: cada jogador ganha o &apróprio tesouro&r em cada baú, então ninguém leva a sua parte.'
             ''
-            'Baú do Lootr tem um contorno diferente. Não quebre: é só abrir.'
+            'Não quebre o baú: é só clicar com o botão direito e pegar o que aparecer.'
             ''
             'Objetivo: abrir um baú de estrutura.'
         ); conquista = 'lootr:1chest' }
         @{ t = 'Barril do tesouro'; depois = 'Baú só seu'; opcional = $true; d = @(
-            'O Lootr também vale para &ebarris&r. Abra um barril de estrutura.'
+            'O Lootr também vale para &ebarris&r. Procure barris em estruturas e abra um com o botão direito.'
             ''
             'Objetivo: abrir um barril de estrutura.'
         ); conquista = 'lootr:1barrel' }
         @{ t = 'Caçador de baús'; depois = 'Barril do tesouro'; opcional = $true; d = @(
-            'Abra &e25 baús&r de estruturas diferentes. Cada um conta uma vez só.'
+            'Abra &e25 recipientes do Lootr&r (baús ou barris de estrutura). Vá explorando: o livro conta sozinho.'
             ''
-            'Objetivo: abrir 25 baús de estrutura.'
+            'Objetivo: abrir 25 baús ou barris do Lootr.'
         ); conquista = 'lootr:25loot' }
         @{ t = 'Masmorra'; depois = 'Baú só seu'; marco = $true; sub = 'YUNG''s Better Dungeons'; d = @(
-            'As masmorras pequenas mudam conforme o bicho: zumbi, esqueleto ou aranha.'
+            'As salas de monstro pequenas ficaram maiores e mudam conforme o bicho: zumbi, esqueleto ou aranha. Ache uma andando por cavernas e minas.'
             ''
-            'Quebre o &egerador de monstros&r ou ponha tochas em volta para ele parar. Depois abra os baús.'
+            'Cuidado com o &egerador de monstros&r no meio: quebre com a picareta ou ilumine tudo com tochas. Depois abra os baús.'
             ''
-            'Objetivo: achar uma masmorra pequena.'
+            'Objetivo: achar uma sala de monstro reformada (masmorra pequena).'
         ); conquista = 'betterdungeons:small_dungeon' }
         @{ t = 'Todas as masmorras'; depois = 'Masmorra'; opcional = $true; d = @(
-            'Visite todos os tipos de masmorra do YUNG''s Better Dungeons.'
+            'Explore todos os tipos de masmorra do YUNG''s Better Dungeons (zumbi, esqueleto e aranha, entre outros). Pode demorar: faça no seu ritmo.'
             ''
             'Objetivo: visitar todos os tipos de masmorra.'
         ); conquista = 'betterdungeons:all_dungeons' }
         @{ t = 'Mina abandonada'; depois = 'Masmorra'; d = @(
-            'As minas abandonadas mudam com o bioma: de gelo, de deserto, de selva, de cogumelo.'
+            'As minas abandonadas mudam com o bioma: de gelo, de deserto, de selva, de cogumelo, de mesa e outras.'
             ''
-            'Têm trilhos, carrinhos com baú e elevadores. Leve tochas para não se perder.'
+            'Leve tochas e uma picareta para não se perder no escuro. Para entrar em uma, ache a boca da mina na superfície ou cave e cruze com ela.'
             ''
             'Objetivo: achar uma mina abandonada.'
         ); estrutura = 'bettermineshafts:mineshaft_oak' }
         @{ t = 'Templo do deserto'; depois = 'Mina abandonada'; d = @(
-            'O templo do deserto virou um &elabirinto com armadilhas&r e uma câmara do tesouro no fim.'
+            'O templo do deserto virou um &elabirinto com armadilhas&r, com um &aFaraó&r como chefe no fim.'
             ''
             '&cOlhe onde pisa.&r'
             ''
-            'Objetivo: chegar à câmara do tesouro do templo.'
+            'Objetivo: matar o Faraó do templo.'
         ); conquista = 'betterdeserttemples:temple_clear' }
         @{ t = 'Templo da selva'; depois = 'Templo do deserto'; d = @(
-            'O templo da selva ficou maior, com quebra-cabeças.'
+            'O templo da selva ficou maior e cheio de salas.'
             ''
-            'Procure alavancas e botões escondidos para abrir as portas.'
+            'Leve tochas, ande devagar e abra todos os baús que achar.'
             ''
             'Objetivo: achar um templo da selva.'
         ); estrutura = 'betterjungletemples:jungle_temple' }
         @{ t = 'Cabana da bruxa'; depois = 'Templo da selva'; opcional = $true; d = @(
-            'Cada tipo de pântano tem a sua cabana de bruxa.'
+            'As cabanas de bruxa ficam em pântanos. Ande pelo pântano com cuidado: a bruxa joga poções.'
             ''
             'Objetivo: achar uma cabana de bruxa.'
         ); estrutura = 'betterwitchhuts:witch_hut' }
         @{ t = 'Taverna'; depois = 'Masmorra'; d = @(
-            'O &eDungeons and Taverns&r espalha &etavernas&r pelo mundo. Os aldeões de lá vendem &emapas de tesouro&r.'
+            'O &eDungeons and Taverns&r espalha &etavernas&r pelo mundo. O &ecartógrafo&r da taverna vende um &emapa de aventura&r que leva a uma missão.'
             ''
             'Objetivo: achar uma taverna.'
         ); conquista = 'nova_structures:adventure/find_tavern' }
         @{ t = 'Artefato'; depois = 'Baú só seu'; marco = $true; sub = 'Artifacts'; d = @(
-            'Os &eArtifacts&r são itens mágicos achados em baús de estruturas: &enuvem na garrafa&r (pulo duplo), &etênis de corrida&r, &eamuleto de fogo&r e muito mais.'
+            'Os &eArtifacts&r são itens mágicos achados em acampamentos subterrâneos, baús de estruturas e mímicos: &eNuvem na Garrafa&r (pulo duplo), &eTênis de Corrida&r, &ePingente de Chamas&r e muito mais.'
             ''
-            'Eles vão nos espaços de acessório do inventário.'
+            'Para usar, coloque no espaço de &eacessório&r do inventário. Aperte &eU&r em um item no JEI para ver onde ele aparece.'
             ''
-            'Objetivo: 1 nuvem na garrafa.'
+            'Objetivo: 1 Nuvem na Garrafa.'
         ); item = 'artifacts:cloud_in_a_bottle' }
         @{ t = 'Tênis de corrida'; depois = 'Artefato'; opcional = $true; d = @(
-            'O &etênis de corrida&r deixa você mais rápido.'
+            'O &eTênis de Corrida&r deixa você mais rápido.'
             ''
             'Ele vai em um espaço de acessório.'
             ''
-            'Objetivo: 1 tênis de corrida.'
+            'Objetivo: 1 Tênis de Corrida.'
         ); item = 'artifacts:running_shoes' }
         @{ t = 'Pingente de fogo'; depois = 'Tênis de corrida'; opcional = $true; d = @(
-            'O &ependente de chama&r põe fogo em quem bate em você.'
+            'O &ePingente de Chamas&r tem chance de incendiar quem ataca você.'
             ''
             'Ele vai em um espaço de acessório.'
             ''
-            'Objetivo: 1 pingente de chama.'
+            'Objetivo: 1 Pingente de Chamas.'
         ); item = 'artifacts:flame_pendant' }
         @{ t = 'Garras de cavar'; depois = 'Artefato'; opcional = $true; d = @(
-            'As &egarras de cavar&r deixam você quebrar blocos mais rápido.'
+            'As &eGarras de Escavação&r aumentam a velocidade de quebrar blocos.'
             ''
             'Elas vão nos espaços de acessório.'
             ''
-            'Objetivo: 1 par de garras de cavar.'
+            'Objetivo: 1 Garras de Escavação.'
         ); item = 'artifacts:digging_claws' }
         @{ t = 'Baú que morde'; depois = 'Artefato'; opcional = $true; d = @(
-            'Às vezes um baú é um &emímico&r. Mate um: ele deixa artefatos.'
+            'Às vezes um baú de acampamento é um &emímico&r. Ele ataca quando você abre. Mate um: ele deixa artefatos.'
             ''
             'Objetivo: matar um mímico.'
         ); conquista = 'artifacts:chest_slayer' }
@@ -4884,93 +5335,93 @@ $capitulos = @(
         @{ t = 'Estruturas gigantes'; marco = $true; sub = 'When Dungeons Arise'; d = @(
             'O &eWhen Dungeons Arise&r espalha construções enormes, cheias de inimigos e baús.'
             ''
-            'Vá com &earmadura de ferro ou melhor&r, comida e amigos. A bússola de estruturas acha cada uma (veja o capítulo &aExplorar&r).'
+            'Vá com &earmadura de ferro ou melhor&r, comida e amigos. Cada missão diz em que bioma procurar. Os &eMapas do Explorador&r (baús de acampamentos de mercador) apontam algumas delas.'
             ''
             'Quando terminar de ler, clique em &aConcluir&r.'
         ) }
         @{ t = 'Moinho dos illagers'; depois = 'Estruturas gigantes'; marco = $true; sub = 'Os illagers'; d = @(
-            'Um &emoinho dos illagers&r, guardado por saqueadores.'
+            'Um &emoinho dos illagers&r, guardado por saqueadores. Procure em &aplanícies&r e campos floridos.'
             ''
-            'Ataque de longe com arco e não entre sozinho.'
+            'Ataque de longe com arco e não entre sozinho. Dica: o arco é feito na mesa de trabalho (aperte &eR&r no item).'
             ''
             'Objetivo: achar um moinho dos illagers.'
         ); estrutura = 'dungeons_arise:illager_windmill' }
         @{ t = 'Forte illager'; depois = 'Moinho dos illagers'; d = @(
-            'Um &eforte&r inteiro de illagers, com várias salas e baús.'
+            'Um &eforte&r inteiro de illagers, com várias salas e baús. Procure em &abiomas de neve e taiga&r.'
             ''
             'Objetivo: achar um forte illager.'
         ); estrutura = 'dungeons_arise:illager_fort' }
         @{ t = 'Galé illager'; depois = 'Forte illager'; opcional = $true; d = @(
-            'Os illagers também navegam: ache uma &egalé&r no mar.'
+            'Os illagers também navegam: ache uma &egalé&r (navio grande) no &amar&r. Use um barco ou o mapa (&eM&r) para explorar.'
             ''
             'Objetivo: achar uma galé illager.'
         ); estrutura = 'dungeons_arise:illager_galley' }
         @{ t = 'Vila dos bandidos'; depois = 'Estruturas gigantes'; d = @(
-            'Uma &evila de bandidos&r no deserto. Os bandidos atacam em grupo.'
+            'Uma &evila de bandidos&r em &abiomas de mesa (badlands)&r. Os bandidos atacam em grupo.'
             ''
             'Objetivo: achar uma vila de bandidos.'
         ); estrutura = 'dungeons_arise:bandit_village' }
         @{ t = 'Palácio Shiraz'; depois = 'Vila dos bandidos'; d = @(
-            'Um &epalácio&r enorme no deserto, com muitos salões.'
+            'Um &epalácio&r enorme no &adeserto&r, com muitos salões.'
             ''
             'Objetivo: achar o palácio Shiraz.'
         ); estrutura = 'dungeons_arise:shiraz_palace' }
         @{ t = 'Coliseu'; depois = 'Estruturas gigantes'; marco = $true; sub = 'Arenas e templos'; d = @(
-            'Uma &earena&r gigante, cheia de inimigos.'
+            'Uma &earena&r gigante, cheia de inimigos. Fica em &aplanícies&r.'
             ''
             'Entre com vida cheia e comida boa.'
             ''
             'Objetivo: achar um coliseu.'
         ); estrutura = 'dungeons_arise:coliseum' }
         @{ t = 'Templo infestado'; depois = 'Coliseu'; d = @(
-            'Um templo tomado por &etraças&r.'
+            'Um templo tomado por &etraças&r, em &ataiga ou colinas&r.'
             ''
-            'Elas saem das paredes quando você quebra os blocos. Cuidado.'
+            'Traças saem de blocos infestados quando você os quebra. Cuidado.'
             ''
             'Objetivo: achar um templo infestado.'
         ); estrutura = 'dungeons_arise:infested_temple' }
         @{ t = 'Torres espinhosas'; depois = 'Templo infestado'; d = @(
-            'As &eThornborn Towers&r ficam no mar, cheias de espinhos.'
+            'As &eThornborn Towers&r ficam em &aflorestas&r e são cheias de espinhos.'
             ''
             'Objetivo: achar as torres espinhosas.'
         ); estrutura = 'dungeons_arise:thornborn_towers' }
         @{ t = 'Asilo da praga'; depois = 'Torres espinhosas'; marco = $true; sub = 'O lugar mais assustador do pack'; d = @(
-            'O &eAsilo da Praga&r é a estrutura mais perigosa. &cVá bem preparado:&r armadura boa, poções e amigos.'
+            'O &eAsilo da Praga&r aparece em florestas e taigas. É perigoso: &cvá bem preparado&r, com armadura boa, poções e amigos.'
             ''
             'Objetivo: achar o asilo da praga.'
         ); estrutura = 'dungeons_arise:plague_asylum' }
         @{ t = 'Navio pirata fantasma'; depois = 'Estruturas gigantes'; d = @(
-            'Um &enavio pirata morto-vivo&r no mar, cheio de esqueletos e afogados.'
+            'Um &enavio pirata morto-vivo&r no &amar&r, cheio de inimigos.'
             ''
             'Objetivo: achar um navio pirata fantasma.'
         ); estrutura = 'dungeons_arise:undead_pirate_ship' }
         @{ t = 'Farol'; depois = 'Navio pirata fantasma'; opcional = $true; d = @(
-            'Um &efarol&r na beira do mar.'
+            'Um &efarol&r em &apraias ou planícies&r.'
             ''
             'Objetivo: achar um farol.'
         ); estrutura = 'dungeons_arise:lighthouse' }
         @{ t = 'Dirigível'; depois = 'Estruturas gigantes'; marco = $true; sub = 'Estruturas no céu'; d = @(
-            'Um &edirigível&r voando alto no céu. Leve blocos para chegar até ele.'
+            'Um &edirigível&r voando alto no céu, sobre vários biomas de terra. Leve blocos para chegar até ele.'
             ''
             'Objetivo: achar um dirigível.'
         ); estrutura = 'dungeons_arise:small_blimp' }
         @{ t = 'Conquistador celeste'; depois = 'Dirigível'; d = @(
-            'O &eHeavenly Conqueror&r é um navio voador gigante.'
+            'O &eConquistador Celestial&r é um navio voador gigante, também no céu sobre terra firme.'
             ''
             'Objetivo: achar o conquistador celeste.'
         ); estrutura = 'dungeons_arise:heavenly_conqueror' }
         @{ t = 'Minas profundas'; depois = 'Estruturas gigantes'; d = @(
-            'Um &ecomplexo de mineração&r abandonado, com trilhos e túneis.'
+            'Um &ecomplexo de mineração&r abandonado, no &asubsolo&r. Cave com cuidado e leve tochas.'
             ''
             'Objetivo: achar um complexo de mineração.'
-        ); estrutura = 'dungeons_arise:mining_system' }
+        ); estrutura = 'dungeons_arise:mining_complex' }
         @{ t = 'Vila dos cogumelos'; depois = 'Minas profundas'; opcional = $true; d = @(
-            'Uma &evila de cogumelos&r gigantes.'
+            'Uma &evila de cogumelos&r gigantes, em &aflorestas&r.'
             ''
             'Objetivo: achar uma vila de cogumelos.'
         ); estrutura = 'dungeons_arise:mushroom_village' }
         @{ t = 'Monastério'; depois = 'Vila dos cogumelos'; opcional = $true; d = @(
-            'Um &emonastério&r nas montanhas.'
+            'Um &emosteiro&r em taigas, colinas e montanhas.'
             ''
             'Objetivo: achar um monastério.'
         ); estrutura = 'dungeons_arise:monastery' }
@@ -4979,93 +5430,97 @@ $capitulos = @(
         @{ t = 'Viajante'; marco = $true; sub = 'Comece por aqui'; d = @(
             'Vários mods espalham &eestruturas pequenas&r pelo mundo: ruínas, torres, acampamentos, pontes e vilas novas.'
             ''
-            'Quase todas têm baú. Vale parar para olhar.'
+            'Para achar uma estrutura sem andar à toa, faça uma &eBússola do Explorador&r (aperte &eR&r no item). Clique direito com ela, escolha a estrutura na lista e clique em &eBuscar grupo&r.'
+            ''
+            'Quase todas as construções têm baú. Vale parar para olhar.'
             ''
             'Quando terminar de ler, clique em &aConcluir&r.'
         ) }
         @{ t = 'Vila nova'; depois = 'Viajante'; marco = $true; sub = 'Vilas'; d = @(
-            'O &eTowns and Towers&r traz vilas de estilos diferentes. Ache uma &evila sueca&r.'
+            'O &eTowns and Towers&r traz vilas de estilos diferentes. A &evila sueca&r aparece em florestas e taigas frias.'
             ''
-            'Aldeões de vilas assim vendem itens úteis.'
+            'Clique direito em um aldeão para trocar esmeraldas por itens úteis.'
             ''
             'Objetivo: achar uma vila sueca.'
         ); estrutura = 'towns_and_towers:exclusives/village_swedish' }
         @{ t = 'Vila mediterrânea'; depois = 'Vila nova'; opcional = $true; d = @(
-            'Outra vila do Towns and Towers, com casas brancas.'
+            'Outra vila do Towns and Towers. Ela aparece em matagais e terras secas e quentes.'
             ''
             'Objetivo: achar uma vila mediterrânea.'
         ); estrutura = 'towns_and_towers:exclusives/village_mediterranean' }
         @{ t = 'Vila dos sapos'; depois = 'Vila nova'; opcional = $true; d = @(
-            'O &eRibbits&r tem vilas de sapos no pântano. Eles negociam.'
+            'O &eRibbits&r tem vilas de sapos no &epântano&r. Eles trocam itens por &efragmentos de ametista&r: clique direito em um sapo para ver as ofertas.'
             ''
             'Objetivo: achar uma vila de sapos.'
         ); estrutura = 'ribbits:ribbit_village' }
         @{ t = 'Vila do pântano'; depois = 'Vila nova'; opcional = $true; d = @(
-            'Uma &evila no pântano&r do Dungeons and Taverns.'
+            'Uma &evila no pântano&r do Dungeons and Taverns. Procure em biomas de pântano.'
             ''
             'Objetivo: achar uma vila no pântano.'
         ); conquista = 'nova_structures:adventure/find_swamp_village' }
         @{ t = 'Torre do mago'; depois = 'Viajante'; marco = $true; sub = 'Torres e ruínas'; d = @(
-            'O &eStructory Towers&r espalha torres por bioma. Ache a &etorre do mago&r.'
+            'O &eStructory Towers&r espalha torres pelo mundo. A &etorre do mago&r aparece em florestas.'
             ''
-            'Dentro tem baús e, às vezes, bichos no caminho.'
+            'Entre com cuidado: pode ter bichos no caminho.'
             ''
             'Objetivo: achar a torre do mago.'
         ); estrutura = 'structory_towers:wizard_tower' }
         @{ t = 'Mansão velha'; depois = 'Torre do mago'; d = @(
-            'O &eStructory&r tem ruínas com história. Ache a &emansão velha&r.'
+            'O &eStructory&r tem ruínas com história. A &emansão velha&r aparece em floresta escura e em taiga de árvores gigantes.'
             ''
             'Objetivo: achar a mansão velha.'
         ); estrutura = 'structory:old_manor' }
         @{ t = 'Cemitério'; depois = 'Mansão velha'; opcional = $true; d = @(
-            'Um &ecemitério&r abandonado do Structory.'
+            'Um &ecemitério&r com uma capela abandonada, do Structory.'
             ''
             'Objetivo: achar um cemitério.'
         ); estrutura = 'structory:graveyard' }
         @{ t = 'Acampamento'; depois = 'Torre do mago'; d = @(
-            'O &eExplorify&r tem acampamentos, mausoléus e torres de vigia. Ache um &eacampamento&r.'
+            'O &eExplorify&r tem acampamentos, mausoléus e torres de vigia. O &eacampamento&r aparece em taigas.'
             ''
             'Objetivo: achar um acampamento.'
         ); estrutura = 'explorify:campsite' }
         @{ t = 'Mausoléu'; depois = 'Acampamento'; opcional = $true; d = @(
-            'Um &emausoléu&r do Explorify.'
+            'Um &emausoléu&r do Explorify. Procure em florestas e taigas.'
             ''
             'Objetivo: achar um mausoléu.'
         ); estrutura = 'explorify:mausoleum' }
         @{ t = 'Mansão illager'; depois = 'Torre do mago'; d = @(
-            'O &eDungeons and Taverns&r tem uma &emansão illager&r nova.'
+            'O &eDungeons and Taverns&r tem uma &emansão illager&r nova. Dentro moram illagers: leve armadura e espada.'
             ''
             'Objetivo: achar uma mansão illager.'
         ); conquista = 'nova_structures:adventure/find_illager_manor' }
         @{ t = 'Ruínas de cristal'; depois = 'Acampamento'; opcional = $true; d = @(
-            'O &eGalosphere&r tem ruínas esquecidas nas cavernas de cristal.'
+            'As &eruínas esquecidas&r do Galosphere ficam na superfície, em rios, montanhas, taigas e selvas.'
             ''
-            'Objetivo: achar as ruínas de cristal.'
+            'Elas têm blocos suspeitos. Faça uma &epincel&r (aperte &eR&r no item) e use nos blocos para escavar tesouros.'
+            ''
+            'Objetivo: achar as ruínas esquecidas.'
         ); conquista = 'galosphere:adventure/find_forgotten_ruins' }
         @{ t = 'Cidade antiga'; depois = 'Viajante'; marco = $true; sub = 'Cuidado com o Warden'; d = @(
-            'No subsolo escuro ficam as &ecidades antigas&r. Ande agachado: barulho chama o &eWarden&r.'
+            'No subsolo bem fundo e escuro ficam as &ecidades antigas&r. Ande agachado: o barulho chama o &eWarden&r.'
             ''
             'Objetivo: achar uma cidade antiga.'
         ); estrutura = 'minecraft:ancient_city' }
         @{ t = 'Câmaras de desafio'; depois = 'Cidade antiga'; d = @(
-            'Salas com &egeradores de desafio&r. Vença as ondas para ganhar chaves e abrir os cofres.'
+            'Salas com &egeradores de desafio&r. Vença as ondas de bichos para ganhar &echaves de desafio&r e abrir os cofres.'
             ''
             'Objetivo: achar uma câmara de desafio.'
         ); estrutura = 'minecraft:trial_chambers' }
         @{ t = 'Monumento do oceano'; depois = 'Viajante'; marco = $true; sub = 'Oceano'; d = @(
-            'O monumento do oceano tem mais salas (YUNG''s). Leve poção de respirar na água.'
+            'O monumento do oceano fica em oceano fundo. Leve &epoção de respirar na água&r e leite para tirar a fadiga dos guardiões.'
             ''
             'Objetivo: achar um monumento do oceano.'
         ); estrutura = 'betteroceanmonuments:ocean_monument' }
         @{ t = 'Cem estruturas'; depois = 'Viajante'; mod = @('moogs-voyager-structures'); opcional = $true; sub = 'Moog''s Voyager Structures'; d = @(
-            'O &eMoog''s Voyager Structures&r espalha mais de 130 estruturas pequenas no estilo do jogo.'
+            'O &eMoog''s Voyager Structures&r espalha mais de 130 estruturas pequenas pelo mundo: casas, poços, ilhas flutuantes e muito mais.'
             ''
             'Ache três diferentes e clique em &aConcluir&r.'
         ) }
     ) }
     @{ t = 'Nether e End'; g = 'Aventura'; icone = 'minecraft:end_crystal'; sub = 'Fortalezas, castelos e a luta com o dragão'; m = @(
         @{ t = 'Fortaleza do Nether'; marco = $true; sub = 'Casa dos blazes'; d = @(
-            'A fortaleza do Nether ficou maior e mais bonita (YUNG''s). Lá nascem os &eblazes&r e os &eesqueletos wither&r.'
+            'A fortaleza do Nether ficou maior e mais bonita (YUNG''s). Procure no Nether, andando com cuidado. Lá nascem os &eblazes&r e os &eesqueletos wither&r.'
             ''
             'Leve armadura boa, blocos para ponte e comida. Cair na lava é o perigo número um.'
             ''
@@ -5074,79 +5529,79 @@ $capitulos = @(
         @{ t = 'Vara de blaze'; depois = 'Fortaleza do Nether'; d = @(
             'Os blazes voam e atiram bolas de fogo. Use um &earco&r ou bolas de neve, e bata de perto só quando eles descerem.'
             ''
-            'Eles deixam a &evara de blaze&r, que faz os olhos de ender.'
+            'Eles deixam a &evara de blaze&r. Na mesa de trabalho ela vira pó de blaze, usado nos olhos de ender.'
             ''
             'Objetivo: 6 varas de blaze.'
         ); item = 'minecraft:blaze_rod'; q = 6 }
         @{ t = 'Seguir o olho'; depois = 'Vara de blaze'; d = @(
-            'Faça um &eolho de ender&r e jogue para cima: ele voa na direção da fortaleza do End. Aperte &eR&r no item para ver a receita.'
+            'Faça um &eolho de ender&r e jogue (clique direito): ele voa na direção da fortaleza onde fica o portal do End. Aperte &eR&r no item para ver a receita.'
             ''
             'Objetivo: seguir um olho de ender.'
         ); conquista = 'minecraft:story/follow_ender_eye' }
         @{ t = 'Fortaleza do End'; depois = 'Seguir o olho'; marco = $true; sub = 'Caminho do dragão'; d = @(
-            'A fortaleza ficou &emaior e mais perigosa&r (YUNG''s), com bibliotecas e salas novas. O portal para o End fica no fundo.'
+            'Esta é a fortaleza do mundo normal, em versão &emaior&r do YUNG''s Better Strongholds. O portal para o End fica no fundo. Use os olhos de ender para achar o caminho.'
             ''
             'Objetivo: achar a fortaleza do End.'
         ); estrutura = 'betterstrongholds:stronghold' }
         @{ t = 'Dragão do Ender'; depois = 'Fortaleza do End'; marco = $true; forma = 'diamond'; sub = 'Ilha do dragão reformulada'; d = @(
-            'A ilha do dragão ficou mais bonita (YUNG''s Better End Island). Destrua os &ecristais&r nas torres antes de bater no dragão.'
+            'Entre no portal e enfrente o dragão. Destrua os &ecristais&r nas torres antes de bater nele.'
             ''
             'Leve arco, muitos blocos e um &ebalde de água&r.'
             ''
             'Objetivo: matar o dragão do Ender.'
         ); mata = 'minecraft:ender_dragon'; p = 'minecraft:diamond'; n = 8 }
         @{ t = 'Cidade do End'; depois = 'Dragão do Ender'; marco = $true; sub = 'Ilhas de fora'; d = @(
-            'Depois do dragão, o portal pequeno leva às &eilhas de fora&r. Lá ficam as &ecidades do End&r, com baús e o navio.'
+            'Depois do dragão, jogue uma pérola de ender no portal pequeno que aparece. Ele leva às &eilhas de fora&r, onde ficam as &ecidades do End&r, com baús e navios.'
             ''
             'Objetivo: achar uma cidade do End.'
         ); estrutura = 'minecraft:end_city' }
         @{ t = 'Castelo proibido'; depois = 'Fortaleza do Nether'; d = @(
-            'O &eIncendium&r tem estruturas grandes no Nether. O &ecastelo proibido&r é a maior.'
+            'O &eIncendium&r tem estruturas novas no Nether. O &ecastelo proibido&r é uma delas, grande e com muitos inimigos.'
             ''
             'Objetivo: achar o castelo proibido.'
         ); estrutura = 'incendium:forbidden_castle' }
         @{ t = 'Vila piglin'; depois = 'Castelo proibido'; opcional = $true; d = @(
-            'Uma &evila de piglins&r do Incendium. Use algo de ouro para eles não atacarem.'
+            'Uma &evila de piglins&r do Incendium. Vista uma peça de armadura de &eouro&r para os piglins não atacarem.'
             ''
             'Objetivo: achar a vila piglin.'
         ); estrutura = 'incendium:piglin_village' }
         @{ t = 'Fortaleza dos piglins'; depois = 'Castelo proibido'; opcional = $true; d = @(
-            'O &eDungeons and Taverns&r tem um &edonjon&r dos piglins.'
+            'O &eDungeons and Taverns&r tem um &edonjon&r dos piglins no Nether.'
             ''
             'Objetivo: achar o donjon dos piglins.'
         ); conquista = 'nova_structures:nether/find_donjon' }
         @{ t = 'Elytra'; depois = 'Cidade do End'; marco = $true; d = @(
-            'O navio da cidade do End guarda as &eelytra&r: asas para planar. Com foguetes, você voa.'
+            'Ache o &enavio&r de uma cidade do End: no fim dele, em uma moldura, fica a &eelytra&r. Vestida no peito, ela deixa você planar. Com foguetes, você voa.'
             ''
             'Objetivo: 1 elytra.'
         ); item = 'minecraft:elytra' }
         @{ t = 'Castelo do End'; depois = 'Dragão do Ender'; opcional = $true; d = @(
-            'O &eDungeons and Taverns&r tem um &ecastelo&r nas ilhas do End.'
+            'O &eDungeons and Taverns&r tem um &ecastelo&r nas ilhas de fora do End.'
             ''
             'Objetivo: achar um castelo do End.'
         ); conquista = 'nova_structures:end/find_end_castle' }
         @{ t = 'Navio gigante do End'; depois = 'Dragão do Ender'; opcional = $true; d = @(
-            'O &eMES&r espalha estruturas pelo End. Ache um &enavio gigante&r.'
+            'O mod &eMoogs End Structures&r espalha estruturas pelas ilhas de fora do End. Ache um &enavio gigante&r.'
             ''
             'Objetivo: achar um navio gigante do End.'
         ); estrutura = 'mes:mega_ship' }
         @{ t = 'Esqueleto de dragão'; depois = 'Dragão do Ender'; opcional = $true; d = @(
-            'O &eNullscape&r deixa o End mais estranho. Ache um &eesqueleto de dragão&r gigante.'
+            'O &eNullscape&r muda o End. Ache um &eesqueleto de dragão&r gigante nas ilhas.'
             ''
             'Objetivo: achar um esqueleto de dragão.'
         ); estrutura = 'nullscape:dragon_skeleton' }
         @{ t = 'Ilha do dragão nova'; depois = 'Fortaleza do End'; mod = @('yungs-better-end-island'); opcional = $true; sub = 'YUNG''s Better End Island'; d = @(
-            'Chegando no End, olhe em volta: a ilha tem torres novas e um portal de volta mais bonito.'
+            'O mod &eYUNG''s Better End Island&r reformula a ilha do dragão. Olhe em volta quando chegar ao End.'
             ''
             'Clique em &aConcluir&r.'
         ) }
         @{ t = 'Castelo de pedra-negra'; depois = 'Fortaleza do Nether'; sub = 'Formations Nether'; mod = @('formations-nether'); d = @(
-            'O Nether tem construções novas: castelos, templos e acampamentos.'
+            'O mod &eFormations Nether&r traz construções pequenas e médias para o Nether, como castelos, templos e acampamentos.'
             ''
             'Objetivo: achar um &ecastelo de pedra-negra&r.'
         ); estrutura = 'formationsnether:blackstone_castle' }
         @{ t = 'Nether mais cheio'; depois = 'Fortaleza do Nether'; mod = @('mns-moogs-nether-structures', 'repurposed-structures-forge'); d = @(
-            'Além do castelo, o Nether ganhou &epontes, ruínas, cidades e fortalezas&r novas.'
+            'Os mods de estruturas do Moogs e o Repurposed Structures colocam &econstruções&r novas no Nether.'
             ''
             'Explore e ache pelo menos uma construção que você nunca viu.'
             ''
@@ -5162,247 +5617,247 @@ $capitulos = @(
             'Quando terminar de ler, clique em &aConcluir&r.'
         ) }
         @{ t = 'Guardião ancião'; depois = 'Armado até os dentes'; forma = 'diamond'; d = @(
-            'Mora no &emonumento do oceano&r. Ele deixa você com &efadiga de mineração&r: mate os três para tirar.'
+            'Mora no &emonumento do oceano&r, no fundo do mar. Ele deixa você com &efadiga de mineração&r (os braços ficam lentos): beba &eleite&r para tirar. Leve poção de respirar na água.'
             ''
             'Objetivo: matar um guardião ancião.'
         ); mata = 'minecraft:elder_guardian'; p = 'minecraft:sponge'; n = 4 }
         @{ t = 'Wither'; depois = 'Guardião ancião'; marco = $true; forma = 'diamond'; sub = 'Chefe do Nether'; d = @(
-            'Três &ecrânios de esqueleto wither&r em cima de &eareia das almas&r em forma de T. Faça &elonge de casa&r: ele explode tudo.'
+            'Monte um T de &eareia das almas&r (4 blocos) e ponha 3 &ecrânios de esqueleto wither&r em cima. Faça &elonge de casa&r: ele explode blocos. Aperte &eR&r no crânio para ver de onde vem.'
             ''
             'Objetivo: matar o Wither.'
         ); mata = 'minecraft:wither'; p = 'minecraft:diamond'; n = 8 }
         @{ t = 'Warden'; depois = 'Wither'; opcional = $true; forma = 'diamond'; d = @(
-            'Mora nas &ecidades antigas&r. Ele é cego e acha você pelo barulho. Melhor fugir do que lutar.'
+            'Mora nas &ecidades antigas&r, no fundo das cavernas. Ele é cego e acha você pelo barulho. Ande agachado (&eShift&r) e, se puder, fuja em vez de lutar.'
             ''
             'Objetivo: matar o Warden.'
         ); mata = 'minecraft:warden'; p = 'minecraft:diamond'; n = 8 }
         @{ t = 'Cavaleiro de ferro'; depois = 'Armado até os dentes'; marco = $true; forma = 'diamond'; sub = 'Mowzie''s Mobs'; d = @(
-            'O &eFerrous Wroughtnaut&r guarda uma câmara no subsolo. Desvie do machado e acerte as &ecostas&r depois que ele errar o golpe.'
+            'O &eFerrous Wroughtnaut&r guarda uma câmara de ferro (&ecâmara forjada&r) em um bioma do mundo normal. Desvie do machado e bata nele logo depois que ele errar o golpe.'
             ''
             'Objetivo: matar o Ferrous Wroughtnaut.'
         ); mata = 'mowziesmobs:ferrous_wroughtnaut' }
         @{ t = 'Frostmaw'; depois = 'Cavaleiro de ferro'; forma = 'diamond'; sub = 'Mowzie''s Mobs'; d = @(
-            'Um gigante de gelo que &edorme&r nos biomas de neve.'
+            'Um gigante de gelo que &edorme&r em um local de gelo (&eFrostmaw&r) no mundo normal.'
             ''
             'Objetivo: matar o Frostmaw.'
         ); mata = 'mowziesmobs:frostmaw' }
         @{ t = 'Umvuthi'; depois = 'Frostmaw'; forma = 'diamond'; sub = 'Mowzie''s Mobs'; d = @(
-            'O pássaro do sol que lidera o povo da &esavana&r.'
+            'O líder dos &eumvuthana&r, o povo da máscara de sol. Procure um &abosque dos umvuthana&r no mundo normal.'
             ''
             'Objetivo: matar o Umvuthi.'
         ); mata = 'mowziesmobs:umvuthi' }
         @{ t = 'Escultor'; depois = 'Umvuthi'; forma = 'diamond'; sub = 'Mowzie''s Mobs'; opcional = $true; d = @(
-            'O &eEscultor&r espera no topo de um monastério nas montanhas.'
+            'O &eEscultor&r espera em um &emosteiro&r do Mowzie''s Mobs, em uma montanha.'
             ''
             'Objetivo: matar o Escultor.'
         ); mata = 'mowziesmobs:sculptor' }
         @{ t = 'Capitã Cornélia'; depois = 'Armado até os dentes'; marco = $true; forma = 'diamond'; sub = 'Aquamirae'; d = @(
-            'O fantasma da capitã mora nos &enavios piratas&r do oceano gelado.'
+            'O fantasma da capitã mora em &enavios piratas&r do mod Aquamirae, no &aoceano congelado profundo&r.'
             ''
             'Objetivo: matar a Capitã Cornélia.'
         ); mata = 'aquamirae:captain_cornelia' }
         @{ t = 'Maw'; depois = 'Capitã Cornélia'; forma = 'diamond'; sub = 'Aquamirae'; opcional = $true; d = @(
-            'Um monstro das &eáguas geladas&r.'
+            'Um monstro do Aquamirae. Leve armadura boa e prepare-se: ele luta no mar gelado.'
             ''
             'Objetivo: matar o Maw.'
         ); mata = 'aquamirae:maw' }
         @{ t = 'Chefes das estruturas'; depois = 'Armado até os dentes'; sub = 'Dungeons and Taverns'; d = @(
-            'Várias estruturas do Dungeons and Taverns têm um &eminichefe&r. Vença todos.'
+            'Várias estruturas do Dungeons and Taverns têm um &eminichefe&r. Vença cada um uma vez. O jogo conta sozinho.'
             ''
             'Objetivo: matar todos os minichefes.'
         ); conquista = 'nova_structures:adventure/kill_all_minibosses' }
     ) }
     @{ t = 'Volta ao mundo'; g = 'Aventura'; icone = 'minecraft:compass'; sub = 'Biomas novos do Terralith, Biomes O'' Plenty e mais'; m = @(
         @{ t = 'Mundo novo'; marco = $true; sub = 'Comece a explorar'; d = @(
-            'O &eTerralith&r, o &eBiomes O'' Plenty&r e o &eTectonic&r mudaram o mundo: montanhas altas, vales, ilhas no céu e cavernas novas.'
-            ''
-            'Use a &ebússola de biomas&r para achar cada um.'
+            'O &eTerralith&r, o &eBiomes O'' Plenty&r e o &eTectonic&r mudaram o relevo e os biomas do mundo. Cada missão abaixo manda você visitar um bioma.'
+            'Para achar um bioma, faça a &eNature''s Compass&r: 4 mudas, 4 troncos e 1 bússola na mesa de trabalho (aperte &eR&r para ver).'
+            'Segure a bússola, clique com o botão direito, escolha o bioma na lista (&eSelect Biome&r) e aperte &eStart Search&r. Ela aponta o caminho.'
             ''
             'Quando terminar de ler, clique em &aConcluir&r.'
         ) }
         @{ t = 'Cerejeiras'; depois = 'Mundo novo'; d = @(
-            'Um vale de &ecerejeiras&r rosa.'
+            'Vale das cerejeiras do Terralith (Sakura Valley). Procure pela bússola de biomas.'
             ''
             'Objetivo: visitar o vale das cerejeiras.'
         ); bioma = 'terralith:sakura_valley' }
         @{ t = 'Cânion vermelho'; depois = 'Cerejeiras'; d = @(
-            'O cânion de &epedra vermelha&r.'
+            'O Bryce Canyon do Terralith. Procure pela bússola de biomas.'
             ''
             'Objetivo: visitar o cânion vermelho.'
         ); bioma = 'terralith:bryce_canyon' }
         @{ t = 'Vulcão'; depois = 'Cânion vermelho'; d = @(
-            'A cratera de um &evulcão&r.'
+            'A cratera vulcânica do Terralith (Volcanic Crater). Tome cuidado com lava na beirada.'
             ''
             'Objetivo: visitar a cratera do vulcão.'
         ); bioma = 'terralith:volcanic_crater' }
         @{ t = 'Ilhas no céu'; depois = 'Vulcão'; marco = $true; sub = 'No alto'; d = @(
-            'Ilhas que &eflutuam&r acima das nuvens.'
+            'As Skylands (Summer) do Terralith ficam no alto. Procure pela bússola e leve blocos para fazer uma ponte.'
             ''
             'Objetivo: visitar as ilhas no céu.'
         ); bioma = 'terralith:skylands_summer' }
         @{ t = 'Penhascos brancos'; depois = 'Ilhas no céu'; opcional = $true; d = @(
-            'Penhascos de pedra branca no mar.'
+            'White Cliffs do Terralith, na beira do mar. Procure pela bússola de biomas.'
             ''
             'Objetivo: visitar os penhascos brancos.'
         ); bioma = 'terralith:white_cliffs' }
         @{ t = 'Oásis'; depois = 'Penhascos brancos'; opcional = $true; d = @(
-            'Um oásis no meio do deserto.'
+            'O Desert Oasis do Terralith fica dentro do deserto. Procure pela bússola de biomas.'
             ''
             'Objetivo: visitar o oásis.'
         ); bioma = 'terralith:desert_oasis' }
         @{ t = 'Floresta de sequoias'; depois = 'Mundo novo'; d = @(
-            'Árvores gigantes do &eBiomes O'' Plenty&r.'
+            'O Redwood Forest do Biomes O'' Plenty. Procure pela bússola de biomas.'
             ''
             'Objetivo: visitar a floresta de sequoias.'
         ); bioma = 'biomesoplenty:redwood_forest' }
         @{ t = 'Sequoia'; depois = 'Floresta de sequoias'; d = @(
-            'Pegue &etroncos de sequoia&r, madeira nova para construir.'
+            'Quebre troncos de sequoia com um machado. É madeira nova para construir: aperte &eR&r para ver o que dá para fazer com ela.'
             ''
             'Objetivo: 16 troncos de sequoia.'
         ); item = 'biomesoplenty:redwood_log'; q = 16 }
         @{ t = 'Bosque místico'; depois = 'Sequoia'; d = @(
-            'Um bosque mágico e colorido do Biomes O'' Plenty.'
+            'O Mystic Grove do Biomes O'' Plenty. Procure pela bússola de biomas.'
             ''
             'Objetivo: visitar o bosque místico.'
         ); bioma = 'biomesoplenty:mystic_grove' }
         @{ t = 'Campo de lavanda'; depois = 'Bosque místico'; opcional = $true; d = @(
-            'Tudo roxo de lavanda.'
+            'O Lavender Field do Biomes O'' Plenty. Procure pela bússola de biomas.'
             ''
             'Objetivo: visitar o campo de lavanda.'
         ); bioma = 'biomesoplenty:lavender_field' }
         @{ t = 'Fontes termais'; depois = 'Campo de lavanda'; opcional = $true; d = @(
-            'Fontes de água quente nas montanhas.'
+            'Os Hot Springs do Biomes O'' Plenty. Procure pela bússola de biomas.'
             ''
             'Objetivo: visitar as fontes termais.'
         ); bioma = 'biomesoplenty:hot_springs' }
         @{ t = 'Vale da origem'; depois = 'Fontes termais'; opcional = $true; d = @(
-            'Um bioma com a grama verde-viva das versões antigas.'
+            'O Origin Valley do Biomes O'' Plenty. Procure pela bússola de biomas.'
             ''
             'Objetivo: visitar o vale da origem.'
         ); bioma = 'biomesoplenty:origin_valley' }
         @{ t = 'Vulcão do Biomes'; depois = 'Vale da origem'; opcional = $true; d = @(
-            'Um &evulcão&r do Biomes O'' Plenty, com lava escorrendo.'
+            'O Volcano do Biomes O'' Plenty. Procure pela bússola de biomas e tome cuidado com a lava.'
             ''
             'Objetivo: visitar o vulcão.'
         ); bioma = 'biomesoplenty:volcano' }
         @{ t = 'Quartzo rosa'; depois = 'Vulcão do Biomes'; opcional = $true; d = @(
-            'O &equartzo rosa&r aparece em cristais no subsolo e faz blocos de decoração.'
+            'O quartzo rosa vem de cachos de cristal (rose quartz cluster). Quebre um cacho com uma picareta para pegar os pedaços.'
+            'Aperte &eR&r no pedaço para ver o que ele faz.'
             ''
             'Objetivo: 1 pedaço de quartzo rosa.'
         ); item = 'biomesoplenty:rose_quartz_chunk' }
         @{ t = 'Selva subterrânea'; depois = 'Mundo novo'; marco = $true; sub = 'Cavernas'; d = @(
-            'Uma &eselva inteira&r dentro de uma caverna.'
+            'A Underground Jungle do Terralith fica dentro de uma caverna. Procure pela bússola de biomas e leve tochas.'
             ''
             'Objetivo: visitar a selva subterrânea.'
         ); bioma = 'terralith:cave/underground_jungle' }
         @{ t = 'Cânion de cristal'; depois = 'Selva subterrânea'; marco = $true; sub = 'Galosphere'; d = @(
-            'O &eGalosphere&r tem cavernas de cristal. Lá tem &eallurite&r e &elumiere&r, cristais para itens de exploração.'
+            'O &eGalosphere&r tem as Crystal Canyons, cavernas com cristais de &eallurite&r e &elumiere&r. Procure pela bússola de biomas e leve tochas.'
             ''
             'Objetivo: visitar o cânion de cristal.'
         ); bioma = 'galosphere:crystal_canyons' }
         @{ t = 'Cristal de allurite'; depois = 'Cânion de cristal'; opcional = $true; d = @(
-            'Pegue um fragmento de &eallurite&r.'
+            'Pegue um fragmento de &eallurite&r nos cristais do cânion. 4 fragmentos fazem um bloco de allurite (aperte &eR&r para ver os usos).'
             ''
             'Objetivo: 1 fragmento de allurite.'
         ); item = 'galosphere:allurite_shard' }
         @{ t = 'Cavernas de sal rosa'; depois = 'Cânion de cristal'; d = @(
-            'Cavernas de &esal rosa&r do Galosphere.'
+            'As Pink Salt Caves do Galosphere. Procure pela bússola de biomas e leve tochas.'
             ''
             'Objetivo: visitar as cavernas de sal rosa.'
         ); bioma = 'galosphere:pink_salt_caves' }
         @{ t = 'Paládio'; depois = 'Cavernas de sal rosa'; d = @(
-            'O &epaládio&r é o metal do Galosphere.'
+            'O &epaládio&r é o metal do Galosphere. Cave o minério de paládio e derreta o bruto em um alto-forno (blast furnace) para ter o lingote.'
             ''
             'Objetivo: 1 lingote de paládio.'
         ); item = 'galosphere:palladium_ingot' }
         @{ t = 'Capacete de sterling'; depois = 'Paládio'; d = @(
-            'O &ecapacete de sterling&r protege de explosões. Aperte &eR&r no item para ver a receita.'
+            'Receita: 3 lingotes de paládio e 2 couros na mesa de trabalho. O capacete evita o congelamento da neve em pó e aceita um estandarte.'
             ''
             'Objetivo: fazer o capacete de sterling.'
         ); item = 'galosphere:sterling_helmet' }
         @{ t = 'Sinalizador brilhante'; depois = 'Cânion de cristal'; opcional = $true; d = @(
-            'O &esinalizador brilhante&r ilumina cavernas quando jogado.'
+            'Receita: 1 tinta brilhante, 1 lingote de cobre e 1 graveto em fila (rende 4). Jogue em uma caverna escura para iluminar.'
             ''
             'Objetivo: 1 sinalizador brilhante.'
         ); item = 'galosphere:glow_flare' }
         @{ t = 'Cavernas de gelo'; depois = 'Selva subterrânea'; sub = 'YUNG''s Cave Biomes'; d = @(
-            'Cavernas congeladas com gelo encantado.'
+            'As Frosted Caves do YUNG''s Cave Biomes são cavernas geladas. Procure pela bússola de biomas e leve roupa quente: tochas ajudam.'
             ''
             'Objetivo: visitar as cavernas de gelo.'
         ); bioma = 'yungscavebiomes:frosted_caves' }
         @{ t = 'Lírio de gelo'; depois = 'Cavernas de gelo'; opcional = $true; d = @(
-            'O &elírio de gelo&r nasce nas cavernas congeladas.'
+            'O lírio de gelo (Frost Lily) cresce nas cavernas geladas. Quebre para pegar.'
             ''
             'Objetivo: 1 lírio de gelo.'
         ); item = 'yungscavebiomes:frost_lily' }
         @{ t = 'Cavernas perdidas'; depois = 'Cavernas de gelo'; sub = 'YUNG''s Cave Biomes'; d = @(
-            'Um deserto embaixo da terra, com tempestades de areia.'
+            'As Lost Caves do YUNG''s Cave Biomes são um deserto embaixo da terra. Procure pela bússola de biomas.'
             ''
             'Objetivo: visitar as cavernas perdidas.'
         ); bioma = 'yungscavebiomes:lost_caves' }
         @{ t = 'Arenito antigo'; depois = 'Cavernas perdidas'; d = @(
-            'O &earenito antigo&r das cavernas perdidas é bom para construir.'
+            'O arenito antigo das cavernas perdidas serve para construir e tem várias versões (cortado, liso, em escada).'
             ''
             'Objetivo: 16 blocos de arenito antigo.'
         ); item = 'yungscavebiomes:ancient_sandstone'; q = 16 }
         @{ t = 'Pêssego espinhoso'; depois = 'Arenito antigo'; opcional = $true; d = @(
-            'O &epêssego espinhoso&r é o fruto do cacto das cavernas perdidas.'
+            'O pêssego espinhoso (Prickly Peach) vem do cacto de pêssego espinhoso (Prickly Peach Cactus) das cavernas perdidas.'
             ''
             'Objetivo: 1 pêssego espinhoso.'
         ); item = 'yungscavebiomes:prickly_peach' }
         @{ t = 'Floresta invertida'; depois = 'Mundo novo'; marco = $true; sub = 'Nether'; d = @(
-            'No Nether, o &eIncendium&r tem uma floresta de cabeça para baixo.'
+            'No Nether, o &eIncendium&r tem a Inverted Forest. Procure pela bússola de biomas e leve blocos para andar com segurança.'
             ''
             'Objetivo: visitar a floresta invertida.'
         ); bioma = 'incendium:inverted_forest' }
         @{ t = 'Vale do choro'; depois = 'Floresta invertida'; opcional = $true; d = @(
-            'Outro bioma do Nether do Incendium.'
+            'O Weeping Valley, outro bioma do Nether do Incendium. Procure pela bússola de biomas.'
             ''
             'Objetivo: visitar o vale do choro.'
         ); bioma = 'incendium:weeping_valley' }
         @{ t = 'Calendário'; depois = 'Mundo novo'; sub = 'Serene Seasons'; d = @(
-            'O mundo tem &eestações do ano&r. O &ecalendário&r mostra a estação e quantos dias faltam para a próxima.'
-            ''
-            'Aperte &eR&r no item para ver a receita.'
+            'O mundo tem &eestações do ano&r. O calendário mostra a estação e o dia dentro dela. Receita: 1 relógio cercado por 8 papéis.'
+            'As plantas só crescem bem nas estações certas. Leia as dicas do item ao passar o mouse.'
             ''
             'Objetivo: fazer um calendário.'
         ); item = 'sereneseasons:calendar' }
     ) }
     @{ t = 'Colecionador'; g = 'Aventura'; icone = 'minecraft:diamond'; sub = 'Os itens mais raros do jogo'; m = @(
         @{ t = 'Montinho de diamante'; marco = $true; sub = 'Comece a juntar'; d = @(
-            'Junte &e64 diamantes&r. Segure a tecla &eao lado do 1&r para minerar o veio inteiro (FTB Ultimine).'
+            'Junte &e64 diamantes&r. Eles aparecem em baixo da terra, perto da lava. Segure a tecla &eao lado do 1&r enquanto quebra um bloco para minerar o veio inteiro (FTB Ultimine).'
             ''
             'Objetivo: 64 diamantes.'
         ); item = 'minecraft:diamond'; q = 64; p = 'minecraft:diamond_block'; n = 1 }
         @{ t = 'Netherite'; depois = 'Montinho de diamante'; marco = $true; sub = 'O metal mais forte'; d = @(
-            'Os &erestos antigos&r ficam no fundo do Nether. Derreta, junte com ouro e vire &elingote de netherite&r.'
+            'Os &erestos antigos&r ficam no fundo do Nether (cave na altura de lava). Derreta na fornalha para ter &esucata de netherite&r. Na mesa de trabalho, junte 4 sucatas com 4 lingotes de ouro e vire &elingote de netherite&r.'
             ''
             'Aperte &eR&r no lingote para ver a receita.'
             ''
             'Objetivo: 1 lingote de netherite.'
         ); item = 'minecraft:netherite_ingot' }
         @{ t = 'Totem'; depois = 'Montinho de diamante'; d = @(
-            'O &etotem da imortalidade&r salva da morte uma vez. Vem dos &eevocadores&r das mansões.'
+            'O &etotem da imortalidade&r salva da morte uma vez, se estiver na mão. Vem dos &eevocadores&r, que moram nas mansões dos exploradores e em invasões.'
             ''
             'Objetivo: 1 totem da imortalidade.'
         ); item = 'minecraft:totem_of_undying' }
         @{ t = 'Tridente'; depois = 'Totem'; opcional = $true; d = @(
-            'Os &eafogados&r às vezes deixam cair um tridente.'
+            'Os &eafogados&r que seguram um tridente às vezes o deixam cair. Ache-os em rios e no mar, à noite.'
             ''
             'Objetivo: 1 tridente.'
         ); item = 'minecraft:trident' }
         @{ t = 'Cabeça de dragão'; depois = 'Tridente'; opcional = $true; d = @(
-            'Fica na proa dos navios das cidades do End.'
+            'Fica na frente (proa) dos navios das cidades do End. Quebre com a picareta ou com o que tiver.'
             ''
             'Objetivo: 1 cabeça de dragão.'
         ); item = 'minecraft:dragon_head' }
         @{ t = 'Estrela do Nether'; depois = 'Montinho de diamante'; d = @(
-            'O prêmio do &eWither&r.'
+            'O prêmio do &eWither&r: ele solta uma ao morrer. Veja o capítulo &aCaçador de chefes&r.'
             ''
             'Objetivo: 1 estrela do Nether.'
         ); item = 'minecraft:nether_star' }
         @{ t = 'Sinalizador'; depois = 'Estrela do Nether'; marco = $true; sub = 'Efeitos para todos'; d = @(
-            'Um &esinalizador&r em cima de uma pirâmide de blocos de ferro, ouro ou diamante dá efeitos bons para quem está perto.'
+            'O &esinalizador&r é feito com uma estrela do Nether, vidro e obsidiana (aperte &eR&r no item). Em cima de uma pirâmide de blocos de ferro, ouro, esmeralda ou diamante, ele dá efeitos bons para quem está perto.'
             ''
             'Objetivo: 1 sinalizador.'
         ); item = 'minecraft:beacon' }

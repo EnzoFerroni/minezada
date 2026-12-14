@@ -13,6 +13,7 @@
 			rewards: [{ id: "20F1AA4BF0F684B2", type: "xp", xp: 150 }, { id: "4E0DBC541C4FDD01", table_id: 2055784547218021831L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "187A5B13C1AE7DBA", type: "checkmark" }]
 			x: 0d
 			y: 0d
@@ -150,6 +151,7 @@
 			dependencies: ["493065C7669E9089"]
 			id: "1F472D77AC4B59EA"
 			rewards: [{ id: "6211ECEF17ED7A47", type: "xp", xp: 30 }]
+			min_width: 220
 			optional: true
 			tasks: [{ id: "5F769B3B11342D68", item: { count: 1, id: "buildinggadgets2:gadget_building" }, type: "item" }]
 			x: 2d

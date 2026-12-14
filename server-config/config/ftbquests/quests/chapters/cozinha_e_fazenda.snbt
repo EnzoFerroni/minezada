@@ -32,6 +32,7 @@
 			dependencies: ["1A06C261319C8017"]
 			id: "444ED84B583BF94C"
 			rewards: [{ id: "3AE060897B2F7A35", type: "xp", xp: 15 }, { id: "67F48A3EF33D6A06", item: { count: 8, id: "farmersdelight:straw" }, type: "item" }]
+			min_width: 220
 			tasks: [{ id: "7B5220A577D226F5", item: { count: 1, id: "farmersdelight:flint_knife" }, type: "item" }]
 			x: 2d
 			y: 3d
@@ -41,6 +42,7 @@
 			dependencies: ["444ED84B583BF94C"]
 			id: "76DC6C83A5F3D648"
 			rewards: [{ id: "66F5411B8F2B909E", type: "xp", xp: 15 }, { id: "242B4E4877813D77", item: { count: 1, id: "farmersdelight:iron_knife" }, type: "item" }]
+			min_width: 220
 			tasks: [{ id: "66CB2E589BAC3C01", item: { count: 1, id: "farmersdelight:cutting_board" }, type: "item" }]
 			x: 4d
 			y: 2.25d
@@ -49,6 +51,7 @@
 			dependencies: ["1A06C261319C8017"]
 			id: "2E7513D1359CBC3D"
 			rewards: [{ id: "393304E977D17968", type: "xp", xp: 15 }, { id: "76D7CDCBF42624E6", item: { count: 8, id: "minecraft:coal" }, type: "item" }]
+			min_width: 220
 			tasks: [{ id: "290CBBBD201757DB", item: { count: 1, id: "farmersdelight:stove" }, type: "item" }]
 			x: 2d
 			y: 11.75d
@@ -77,6 +80,7 @@
 			dependencies: ["0A7828646B97BEF9"]
 			id: "1FD0527105F03C4B"
 			rewards: [{ id: "331BB58823511641", type: "xp", xp: 15 }, { id: "0DE779398B655249", item: { count: 1, id: "farmersdelight:sweet_berry_cheesecake" }, type: "item" }]
+			min_width: 220
 			optional: true
 			tasks: [{ id: "2A3E960E354D3286", item: { count: 1, id: "farmersdelight:roast_chicken_block" }, type: "item" }]
 			x: 6d
@@ -95,6 +99,7 @@
 			dependencies: ["5FD2BAC2E30B4AA8"]
 			id: "37A3ECE29F59CBA3"
 			rewards: [{ id: "3AA5B428E222231C", type: "xp", xp: 15 }, { id: "19E00D261F9352B6", item: { count: 1, id: "farmersdelight:red_mushroom_colony" }, type: "item" }]
+			min_width: 220
 			optional: true
 			tasks: [{ id: "14E64A20F4103636", item: { count: 1, id: "farmersdelight:brown_mushroom_colony" }, type: "item" }]
 			x: 16d
@@ -159,6 +164,7 @@
 			dependencies: ["1A06C261319C8017"]
 			id: "69A299D53718CCB7"
 			rewards: [{ id: "09802D09C22BDAF8", type: "xp", xp: 15 }, { id: "2B8E99FCFE9C17EF", item: { count: 4, id: "culturaldelights:corn_cob" }, type: "item" }]
+			min_width: 220
 			tasks: [{ id: "70D8193D336D988B", item: { count: 1, id: "culturaldelights:vat" }, type: "item" }]
 			x: 3.5d
 			y: 0d
@@ -188,6 +194,7 @@
 			dependencies: ["4B167245EDBCA310"]
 			id: "46998D37F658FFCC"
 			rewards: [{ id: "710FD11B9B39031E", type: "xp", xp: 15 }, { id: "061486DCA7BB94A6", item: { count: 1, id: "cookingforblockheads:milk_jar" }, type: "item" }]
+			min_width: 220
 			tasks: [{ id: "00D5C8026044816B", item: { count: 1, id: "cookingforblockheads:sink" }, type: "item" }]
 			x: 8d
 			y: 12.5d
@@ -196,6 +203,7 @@
 			dependencies: ["4B167245EDBCA310"]
 			id: "331FAE9299EA6A9F"
 			rewards: [{ id: "2A5437EB78FE6AAC", type: "xp", xp: 15 }, { id: "61C6C58BA77CED85", item: { count: 1, id: "cookingforblockheads:heating_unit" }, type: "item" }]
+			min_width: 220
 			optional: true
 			tasks: [{ id: "45DDC7A08EEFE977", item: { count: 1, id: "cookingforblockheads:ice_unit" }, type: "item" }]
 			x: 8d
@@ -216,6 +224,7 @@
 			rewards: [{ id: "5921DB4655E011AD", type: "xp", xp: 75 }, { id: "2A049BBB175985E3", item: { count: 2, id: "minecraft:hopper" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "1BF8FFC53D5F5954", item: { count: 1, id: "botanypots:terracotta_hopper_botany_pot" }, type: "item" }]
 			x: 18d
 			y: 3d
@@ -243,6 +252,7 @@
 			dependencies: ["7CE52A154AEA62ED"]
 			id: "1F62223CE0EDAEE2"
 			rewards: [{ id: "30A8EB607E95202D", type: "xp", xp: 15 }]
+			min_width: 220
 			optional: true
 			tasks: [{ id: "5D21C28132802B26", item: { count: 1, id: "sliceanddice:sprinkler" }, type: "item" }]
 			x: 8d

@@ -52,6 +52,7 @@
 			rewards: [{ id: "2397766B24A47ED4", type: "xp", xp: 300 }, { id: "37CB36F9BF6DDF4A", item: { count: 8, id: "mysticalagriculture:infusion_pedestal" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "412DA2B949DBDAC2", item: { count: 1, id: "mysticalagriculture:infusion_altar" }, type: "item" }]
 			x: 6d
 			y: 2.25d
@@ -70,6 +71,7 @@
 			rewards: [{ id: "67F0057F9E0BC5CB", type: "xp", xp: 300 }, { id: "5C65881589D9743E", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "75864864DE0DBED2", type: "checkmark" }]
 			x: 10d
 			y: 2.25d
@@ -154,6 +156,7 @@
 			dependencies: ["64A1CBD6FB1C171D"]
 			id: "519F78B29C5976A2"
 			rewards: [{ id: "336D034FE511BC2D", type: "xp", xp: 60 }, { id: "614EBDF9D8E368DB", item: { count: 1, id: "mysticalagriculture:soulium_dagger" }, type: "item" }]
+			min_width: 220
 			tasks: [{ id: "3CCEA827D851DBE5", item: { count: 1, id: "mysticalagriculture:soul_jar" }, type: "item" }]
 			x: 12d
 			y: 1.5d
@@ -162,6 +165,7 @@
 			dependencies: ["64A1CBD6FB1C171D"]
 			id: "578BE3719C0828EF"
 			rewards: [{ id: "045F091C3BD52B16", type: "xp", xp: 60 }]
+			min_width: 220
 			optional: true
 			tasks: [{ id: "517B7B93440F3090", item: { count: 1, id: "mysticalagriculture:harvester" }, type: "item" }]
 			x: 12d
@@ -173,6 +177,7 @@
 			rewards: [{ id: "0DED577E14B77D9B", type: "xp", xp: 300 }, { id: "673017C4654AE95A", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			optional: true
 			tasks: [{ id: "15A8771A675D35E7", item: { count: 1, id: "mysticalagriculture:awakened_supremium_essence" }, type: "item" }]
 			x: 14d

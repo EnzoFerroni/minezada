@@ -24,7 +24,6 @@
 			rewards: [{ id: "08DA50751E71B700", type: "xp", xp: 75 }, { id: "0941CFC39555B4E1", item: { count: 8, id: "minecraft:leather" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
-			min_width: 220
 			tasks: [{ id: "0574A729CDC43D3D", item: { count: 1, id: "sophisticatedbackpacks:backpack" }, type: "item" }]
 			x: 2d
 			y: 1.5d
@@ -161,7 +160,6 @@
 			rewards: [{ id: "3D3C9FE832CEA5FA", type: "xp", xp: 75 }, { id: "084CBA77524A1924", item: { count: 16, id: "toms_storage:inventory_cable" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
-			min_width: 220
 			tasks: [{ id: "4C88C1156E4B3069", item: { count: 1, id: "toms_storage:storage_terminal" }, type: "item" }]
 			x: 2d
 			y: 12d
