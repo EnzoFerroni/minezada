@@ -76,7 +76,7 @@ EOF
     elif kill -0 "$(cat "$t/server/pid")" 2>/dev/null; then erro="o java continua rodando"
     elif [ ! -f "$t/fim" ]; then erro="o script nao terminou"
     elif [ -f "$t/sync/host.lock" ]; then erro="a trava ficou presa"
-    elif ! grep -q ' world/level.dat$' "$t/sync/mundo.lista" || [ ! -f "$t/sync/mundo/pequenos.zip" ]; then erro="o mundo nao foi enviado"
+    elif ! grep -q ' world/level.dat$' "$t/sync/mundo.lista" || ! ls "$t"/sync/mundo/obj/*.zip >/dev/null 2>&1; then erro="o mundo nao foi enviado"
     elif [ "$nome" = janela ] && ! grep -q 'Janela fechada' "$t/server/logs/iniciar.log"; then erro="sem registro em iniciar.log"
     elif [ "$nome" = whitelist ] && ! grep -q 'whitelist reload' "$t/server/console.txt" 2>/dev/null; then erro="o servidor nao recebeu whitelist reload"
     elif [ "$nome" = foto ] && ! grep -q save-off "$t/server/console.txt"; then erro="a foto do mundo nao rodou"

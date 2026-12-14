@@ -26,7 +26,9 @@ import java.util.zip.ZipOutputStream;
 // confere cada arquivo contra ela. Arquivo faltando ou diferente = o Drive ainda nao sincronizou: sai com 3 e o
 // DESTINO nao fica pela metade. O baixar copia da PASTA_DO_SERVIDOR o que ja estiver igual (baixa so o que mudou).
 // O enviar move a versao antiga de cada arquivo trocado ou apagado para backups/espelho-AAAAMMDD-HHMM (3 ficam).
-// So region, entities e poi ficam soltos; os milhares de arquivos pequenos vao juntos no mundo/pequenos.zip.
+// Cada conteudo vai em mundo/obj/<sha256> (region, entities e poi) e os arquivos pequenos juntos em um
+// obj/<sha256>.zip: nada e reescrito com o mesmo nome (o Drive do Mac chegou a servir a versao velha de um arquivo
+// trocado por outro de mesmo tamanho).
 public class MundoDrive {
     static final String[] ITENS = { "world", "ops.json", "whitelist.json", "banned-players.json", "banned-ips.json" };
     static final int FICAM = 3;
@@ -48,44 +50,40 @@ public class MundoDrive {
     }
 
     static void enviar(Path server, Path sync) throws Exception {
-        Path espelho = sync.resolve("mundo"), lista = sync.resolve("mundo.lista");
+        Path espelho = sync.resolve("mundo"), obj = espelho.resolve("obj"), lista = sync.resolve("mundo.lista");
+        String zipAntes = pequenos(lista);
         Map<String, Item> antes = ler(lista), agora = new TreeMap<>();
         String data = LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyyMMdd-HHmm"));
         Path backup = sync.resolve("backups").resolve("espelho-" + data);
         long enviados = 0;
-        boolean pequenoMudou = !Files.isRegularFile(espelho.resolve(PEQUENOS));
+        boolean pequenoMudou = zipAntes == null;
+        Files.createDirectories(obj);
 
         for (String rel : listar(server)) {
-            Path de = server.resolve(rel), para = espelho.resolve(rel);
+            Path de = server.resolve(rel);
             Item item = new Item(sha(de), Files.size(de));
             agora.put(rel, item);
             if (!grande(rel)) {
                 pequenoMudou |= !item.equals(antes.get(rel));
-                // Pequeno solto de envio antigo: agora vive no pequenos.zip.
-                guardar(para, backup.resolve(rel));
                 continue;
             }
-            if (item.equals(antes.get(rel)) && Files.isRegularFile(para) && Files.size(para) == item.tamanho()) {
+            Path para = obj.resolve(item.sha());
+            if (Files.isRegularFile(para) && Files.size(para) == item.tamanho()) {
                 continue;
             }
-            guardar(para, backup.resolve(rel));
-            Files.createDirectories(para.getParent());
-            Path tmp = para.resolveSibling(para.getFileName() + ".tmp");
+            Path tmp = obj.resolve(item.sha() + ".tmp");
             Files.copy(de, tmp, StandardCopyOption.REPLACE_EXISTING);
             Files.move(tmp, para, StandardCopyOption.REPLACE_EXISTING);
             enviados += item.tamanho();
         }
         for (String rel : antes.keySet()) {
-            if (!agora.containsKey(rel)) {
-                pequenoMudou |= !grande(rel);
-                guardar(espelho.resolve(rel), backup.resolve(rel));
-            }
+            pequenoMudou |= !grande(rel) && !agora.containsKey(rel);
         }
         // Os arquivos pequenos (um .dat por bau do Lootr, playerdata...) vao juntos em um zip: o Drive e lento com
         // milhares de arquivos soltos. Sao poucos MB, entao o zip inteiro sobe de novo quando um deles muda.
+        String zipSha = zipAntes;
         if (pequenoMudou) {
-            Path zip = espelho.resolve(PEQUENOS), tmp = espelho.resolve(PEQUENOS + ".tmp");
-            Files.createDirectories(espelho);
+            Path tmp = obj.resolve("pequenos.tmp");
             try (ZipOutputStream z = new ZipOutputStream(Files.newOutputStream(tmp))) {
                 for (Map.Entry<String, Item> e : agora.entrySet()) {
                     if (grande(e.getKey())) {
@@ -97,33 +95,55 @@ public class MundoDrive {
                     enviados += e.getValue().tamanho();
                 }
             }
-            guardar(zip, backup.resolve(PEQUENOS));
-            Files.move(tmp, zip, StandardCopyOption.REPLACE_EXISTING);
+            zipSha = sha(tmp);
+            Files.move(tmp, obj.resolve(zipSha + ".zip"), StandardCopyOption.REPLACE_EXISTING);
         }
 
         // A lista vai por ultimo: quem baixa so ve o espelho novo quando todos os arquivos ja foram copiados.
-        StringBuilder sb = new StringBuilder();
+        StringBuilder sb = new StringBuilder("pequenos " + zipSha + "\n");
         agora.forEach((rel, i) -> sb.append(i.sha()).append(' ').append(i.tamanho()).append(' ').append(rel).append('\n'));
         Path tmp = sync.resolve("mundo.lista.tmp");
         Files.writeString(tmp, sb, StandardCharsets.UTF_8);
         Files.move(tmp, lista, StandardCopyOption.REPLACE_EXISTING);
+
+        // Conteudo que nenhuma lista usa mais (e o espelho de antes do obj/) vai para o backup: mover so renomeia.
+        java.util.Set<String> usados = new java.util.HashSet<>();
+        agora.values().forEach(i -> usados.add(i.sha()));
+        usados.add(zipSha + ".zip");
+        try (Stream<Path> l = Files.list(obj)) {
+            for (Path f : l.toList()) {
+                if (!usados.contains(f.getFileName().toString())) {
+                    guardar(f, backup.resolve("obj").resolve(f.getFileName()));
+                }
+            }
+        }
+        try (Stream<Path> l = Files.list(espelho)) {
+            for (Path f : l.toList()) {
+                if (!f.getFileName().toString().equals("obj")) {
+                    Files.createDirectories(backup);
+                    Files.move(f, backup.resolve(f.getFileName()), StandardCopyOption.REPLACE_EXISTING);
+                }
+            }
+        }
         podar(sync.resolve("backups"));
         System.out.printf("Mundo enviado: %d MB mudaram de %d MB.%n", enviados >> 20,
             agora.values().stream().mapToLong(Item::tamanho).sum() >> 20);
     }
 
     static int baixar(Path sync, Path destino, Path server) throws Exception {
-        Map<String, Item> lista = ler(sync.resolve("mundo.lista"));
-        if (lista.isEmpty()) {
+        Path lista = sync.resolve("mundo.lista"), espelho = sync.resolve("mundo");
+        Map<String, Item> itens = ler(lista);
+        if (itens.isEmpty()) {
             System.err.println("Sem mundo.lista na pasta do Drive.");
             return 2;
         }
+        String zipSha = pequenos(lista);
         Path parte = destino.resolveSibling(destino.getFileName() + ".parte");
         apagar(parte);
         Files.createDirectories(parte);
         long baixados = 0;
         Map<String, Item> faltam = new TreeMap<>();
-        for (Map.Entry<String, Item> e : lista.entrySet()) {
+        for (Map.Entry<String, Item> e : itens.entrySet()) {
             String rel = e.getKey();
             Item quer = e.getValue();
             Path para = parte.resolve(rel);
@@ -133,9 +153,10 @@ public class MundoDrive {
                 && copiar(local, para).equals(quer.sha())) {
                 continue;
             }
-            Path nuvem = sync.resolve("mundo").resolve(rel);
-            // Pequeno vem do zip; solto so em espelho de antes do zip.
-            if (!grande(rel) && !Files.isRegularFile(nuvem)) {
+            // Cada conteudo tem nome proprio (obj/<sha>): o Drive nunca serve uma versao velha no lugar da nova.
+            // Espelho de antes do obj/ (sem "pequenos" na lista): arquivo solto em mundo/<caminho>.
+            Path nuvem = zipSha == null ? espelho.resolve(rel) : espelho.resolve("obj").resolve(quer.sha());
+            if (!grande(rel) && (zipSha != null || !Files.isRegularFile(nuvem))) {
                 faltam.put(rel, quer);
                 continue;
             }
@@ -145,25 +166,21 @@ public class MundoDrive {
             baixados += quer.tamanho();
         }
         if (!faltam.isEmpty()) {
-            Path zip = sync.resolve("mundo").resolve(PEQUENOS);
+            Path zip = zipSha == null ? espelho.resolve(PEQUENOS) : espelho.resolve("obj").resolve(zipSha + ".zip");
             if (!Files.isRegularFile(zip)) {
-                return naoSincronizou(parte, PEQUENOS);
+                return naoSincronizou(parte, zip.getFileName().toString());
             }
             try (ZipInputStream z = new ZipInputStream(Files.newInputStream(zip))) {
                 for (ZipEntry e; (e = z.getNextEntry()) != null; ) {
                     Item quer = faltam.get(e.getName());
-                    if (quer == null) {
-                        continue;
-                    }
-                    Path para = parte.resolve(e.getName());
-                    if (copiar(z, para).equals(quer.sha())) {
+                    if (quer != null && copiar(z, parte.resolve(e.getName())).equals(quer.sha())) {
                         faltam.remove(e.getName());
                         baixados += quer.tamanho();
                     }
                 }
             }
             catch (IOException e) {
-                return naoSincronizou(parte, PEQUENOS);
+                return naoSincronizou(parte, zip.getFileName().toString());
             }
             if (!faltam.isEmpty()) {
                 return naoSincronizou(parte, faltam.keySet().iterator().next());
@@ -173,6 +190,18 @@ public class MundoDrive {
         Files.move(parte, destino);
         System.out.printf("Mundo baixado: %d MB vieram do Drive.%n", baixados >> 20);
         return 0;
+    }
+
+    // sha do zip dos arquivos pequenos (primeira linha da lista); null em lista de antes do obj/.
+    static String pequenos(Path lista) throws IOException {
+        if (!Files.isRegularFile(lista)) {
+            return null;
+        }
+        for (String linha : Files.readAllLines(lista, StandardCharsets.UTF_8)) {
+            String[] c = linha.split(" ");
+            return c.length == 2 && c[0].equals("pequenos") && !c[1].equals("null") ? c[1] : null;
+        }
+        return null;
     }
 
     static int naoSincronizou(Path parte, String rel) throws IOException {
