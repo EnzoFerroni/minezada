@@ -44,6 +44,18 @@ if [ -f "$SYNC_DIR/mundo.lista" ]; then
   [ ! -d "$SYNC_DIR/mundo" ] || mv "$SYNC_DIR/mundo" "$SYNC_DIR/arquivo/espelho-antes-do-reset-$data/"
   echo "Guardado: arquivo/espelho-antes-do-reset-$data"; guardou=1
 fi
+# Espelho do rclone (pasta minezada-mundo): move no proprio Drive para minezada-arquivo, sem subir nada.
+if [ -f "$SYNC_DIR/segredos/rclone.conf" ]; then
+  rc="$root/tools/rclone/rclone"
+  [ -x "$rc" ] || die "Falta o rclone desta maquina: rode o iniciar uma vez antes. Nada foi apagado."
+  cat "$SYNC_DIR/segredos/rclone.conf" > "$root/tools/rclone/rclone.conf"
+  rcc=("$rc" --config "$root/tools/rclone/rclone.conf")
+  if [ -n "$("${rcc[@]}" lsf minezada: --dirs-only --include /minezada-mundo/)" ]; then
+    "${rcc[@]}" moveto minezada:minezada-mundo "minezada:minezada-arquivo/espelho-antes-do-reset-$data" \
+      || die "Nao consegui guardar o espelho do rclone. Nada mais foi apagado."
+    echo "Guardado: minezada-arquivo/espelho-antes-do-reset-$data (rclone)"; guardou=1
+  fi
+fi
 # Sem mundo no Drive (host sem Drive ate agora): guarda o mundo local.
 if [ $guardou -eq 0 ] && [ -d "$server/world" ]; then
   COPYFILE_DISABLE=1 tar -czf "$SYNC_DIR/arquivo/mundo-antes-do-reset-$data.tar.gz" --exclude session.lock -C "$server" world
@@ -52,7 +64,7 @@ fi
 
 rm -f "$SYNC_DIR/mundo.tar.gz" "$SYNC_DIR/mundo.sha256"
 rm -rf "$SYNC_DIR/backups"
-rm -rf "$server/world"
+rm -rf "$server/world" "$server/.espelho"
 echo "Apagados: mundo.tar.gz e backups/ do Drive, server/world desta maquina."
 
 printf 'mundo-%s\n' "$data" > "$root/modpack/arquivos/mundo-id.txt"

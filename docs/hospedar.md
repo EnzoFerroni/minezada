@@ -145,6 +145,11 @@ No Drive o mundo fica em uma pasta `mundo/` com os arquivos soltos e uma lista d
 `stop` sobe só os arquivos que mudaram (uma sessão normal muda uns 100 MB dos 1,5 GB), e quem assume baixa só esses.
 A versão antiga de cada arquivo trocado vai para `backups/espelho-AAAAMMDD-HHMM` (ficam as 3 últimas sessões).
 
+Com `segredos/rclone.conf` na pasta do Drive, o `iniciar` usa o [rclone](https://rclone.org) no lugar do app do
+Drive: o mundo fica na pasta `minezada-mundo` da raiz do Drive (só ela é visível ao rclone), sobe e desce direto
+pela API e não depende do app terminar de sincronizar. A cópia de trabalho fica em `server/.espelho`, e as versões
+antigas de cada sessão também ficam só nela. Se o rclone falhar, o `iniciar` volta ao app do Drive sozinho.
+
 Se o host cair antes do `stop`, o próximo `iniciar` usa a cópia de 30 minutos do GitHub quando ela é mais nova que o
 mundo do Drive. Essa cópia não vai para o Drive: cada arquivo substituído lá vai para a lixeira, que conta na cota por
 30 dias. Com o Drive cheio, esvazie a lixeira em drive.google.com/drive/trash.
@@ -161,8 +166,8 @@ ela sozinho: é o que salva a sessão quando o Drive de quem hospedou está chei
 e a máquina tiver um mundo antigo, ele para e avisa.
 
 Para voltar de propósito a um mundo antigo, baixe uma cópia do GitHub (release `mundo` do repositório do mundo) ou
-pegue um `backups/mundo-*.tar.gz` antigo, salve como `mundo.tar.gz` na pasta do Drive, apague a `mundo.lista` e rode
-`iniciar.bat -SemGithub` / `iniciar.command --sem-github`. O próximo `stop` monta o espelho de novo.
+pegue um `backups/mundo-*.tar.gz` antigo, salve como `mundo.tar.gz` na pasta do Drive, apague a `mundo.lista` (e a
+pasta `minezada-mundo`, se houver) e rode `iniciar.bat -SemGithub` / `iniciar.command --sem-github`. O próximo `stop` monta o espelho de novo.
 
 ## Reiniciar ou desligar de longe
 
