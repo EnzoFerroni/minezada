@@ -600,7 +600,7 @@ try {
                 $pronto = $voltas
                 Avisar-Selo 'ligou'
                 # Explosao dropa tudo que quebra (creeper, TNT, cama no Nether). Vale no mundo; reaplicado a cada partida.
-                try { foreach ($r in 'mobExplosionDropDecay', 'tntExplosionDropDecay', 'blockExplosionDropDecay') { $proc.StandardInput.WriteLine("gamerule $r false") }; $proc.StandardInput.WriteLine('gamerule playersSleepingPercentage 1') }
+                try { foreach ($r in 'mobExplosionDropDecay', 'tntExplosionDropDecay', 'blockExplosionDropDecay') { $proc.StandardInput.WriteLine("gamerule $r false") }; $proc.StandardInput.WriteLine('gamerule playersSleepingPercentage 1'); $proc.StandardInput.WriteLine('gamerule showDeathMessages true') }
                 catch { Write-Warning "Nao apliquei as regras de explosao: $($_.Exception.Message)" }
             }
         }
