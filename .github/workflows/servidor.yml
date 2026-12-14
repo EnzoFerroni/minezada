@@ -26,7 +26,10 @@ permissions:
 jobs:
   servidor:
     if: ${{ !github.event.forced }}
-    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix: { os: [ubuntu-latest, ubuntu-24.04-arm], jit: ["", "-XX:TieredStopAtLevel=1"] }
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 30
     steps:
       # Actions fixadas por commit: um release adulterado delas nao roda aqui.
@@ -59,7 +62,7 @@ jobs:
         working-directory: server
         run: |
           mkfifo console
-          timeout 900 java -Xmx4G "@libraries/net/neoforged/neoforge/$NEO/unix_args.txt" nogui < console > saida.log 2>&1 &
+          timeout 900 java -Xmx4G ${{ matrix.jit }} "@libraries/net/neoforged/neoforge/$NEO/unix_args.txt" nogui < console > saida.log 2>&1 &
           pid=$!
           exec 3> console
           until grep -q 'Done (' logs/latest.log 2> /dev/null || ! kill -0 $pid 2> /dev/null; do sleep 2; done
@@ -87,7 +90,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: logs-do-servidor
+          name: logs-do-servidor-${{ strategy.job-index }}
           path: |
             server/logs/
             server/crash-reports/
@@ -98,7 +101,10 @@ jobs:
   # cliente com dependencia errada, que o servidor nao carrega. Sem o Distant Horizons (ver o passo abaixo).
   jogo:
     if: ${{ !github.event.forced }}
-    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix: { os: [ubuntu-latest, ubuntu-24.04-arm], jit: ["", "-XX:TieredStopAtLevel=1"] }
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -157,13 +163,13 @@ jobs:
           mc-runtime-test: neoforge
           cache-mc: github
           # Heap padrao (1/4 da RAM = 4 GB) chegava a 90% e o coletor segurava a abertura; o runner tem 16 GB.
-          headlessmc-command: --jvm "-Xms4G -Xmx8G -DMcRuntimeGameTest=false -Djava.awt.headless=true"
+          headlessmc-command: --jvm "-Xms4G -Xmx8G ${{ matrix.jit }} -DMcRuntimeGameTest=false -Djava.awt.headless=true"
 
       - name: Guardar logs
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: logs-do-jogo
+          name: logs-do-jogo-${{ strategy.job-index }}
           path: |
             run/logs/
             run/crash-reports/
