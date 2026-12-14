@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "mekanismgenerators:fission_reactor_casing" }
 	id: "5991059045FAF716"
-	order_index: 25
+	order_index: 31
 	quest_links: [ ]
 	quests: [
 		{
