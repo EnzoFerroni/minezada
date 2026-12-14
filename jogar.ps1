@@ -110,6 +110,11 @@ if (-not ($Abrir -and (Get-Content $marca -ErrorAction SilentlyContinue) -eq $ha
     Set-Content $marca $hash
 }
 Remove-Item -Recurse -Force $tmp
+# Script de antes de abrir sempre o da main: mudanca no pack vale ja nesta abertura (o packwiz so traria na seguinte).
+try {
+    Invoke-WebRequest 'https://raw.githubusercontent.com/EnzoFerroni/minezada/main/modpack/pack/minezada.ps1' -OutFile "$inst\.minecraft\minezada.ps1.novo" -TimeoutSec 15
+    Move-Item -Force "$inst\.minecraft\minezada.ps1.novo" "$inst\.minecraft\minezada.ps1"
+} catch { Remove-Item "$inst\.minecraft\minezada.ps1.novo" -ErrorAction SilentlyContinue }
 
 # 4. Atalho opcional na Area de Trabalho. Quem ja tem o atalho ganha a versao nova sem pergunta.
 # O atalho baixa este script a cada abertura (-Abrir) e atualiza o que mudou; sem internet, abre o launcher direto.
