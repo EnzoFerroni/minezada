@@ -156,7 +156,8 @@ jobs:
           java: 21
           mc-runtime-test: neoforge
           cache-mc: github
-          headlessmc-command: --jvm "-DMcRuntimeGameTest=false -Djava.awt.headless=true"
+          # Heap padrao (1/4 da RAM = 4 GB) chegava a 90% e o coletor segurava a abertura; o runner tem 16 GB.
+          headlessmc-command: --jvm "-Xms4G -Xmx8G -DMcRuntimeGameTest=false -Djava.awt.headless=true"
 
       - name: Guardar logs
         if: always()
