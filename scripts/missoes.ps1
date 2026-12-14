@@ -46,7 +46,7 @@ $eraDe = @{
     'Create 5: trens' = 3; 'Create 6: logística' = 4; 'Create: ferramentas' = 3; 'Create: energia' = 3; 'Create: addons' = 3
     'Mekanism 1: começo' = 3; 'Mekanism 2: processar minério' = 3; 'Mekanism 3: avançado' = 4; 'Mekanism 4: geradores' = 4; 'Mekanism 5: reatores' = 4; 'Create: encantamento' = 3; 'Create: minério' = 3; 'Create: Connected' = 3; 'Create: Dreams and Desires' = 3; 'Create: decoração' = 2; 'Create: trens extras' = 3; 'Create: Aeronautics' = 4
     'Agricultura mística' = 3; 'Bichos em um bloco' = 2; 'Fornalhas' = 2
-    'Dimensões' = 3; 'Aether' = 3; 'Twilight Forest' = 3; 'Undergarden' = 3; 'Espaço' = 5
+    'Dimensões' = 3; 'Aether' = 3; 'Twilight Forest' = 3; 'Undergarden' = 3; 'Espaço' = 4; 'Espaço: outros planetas' = 5; 'Deep Aether' = 4; 'Twilight Forest 2: torres e gelo' = 4
     'Masmorras e tesouros' = 2; 'Pelo mundo' = 2; 'Grandes estruturas' = 3; 'Nether e End' = 4; 'Caçador de chefes' = 4
     'Volta ao mundo' = 3; 'Colecionador' = 4; 'Estrela da Minezada' = 5
 }
@@ -3912,355 +3912,1092 @@ $capitulos = @(
     ) }
     @{ t = 'Dimensões'; g = 'Dimensões'; icone = 'minecraft:ender_eye'; sub = 'Outros mundos para visitar'; m = @(
         @{ t = 'Além do mundo normal'; marco = $true; sub = 'Comece por aqui'; d = @(
-            'Além do Nether e do End, o pack tem vários &emundos novos&r, cada um com bichos, minérios, chefes e itens próprios.'
+            'Além do Nether e do End, o pack tem outros &emundos&r, cada um com bichos, minérios, chefes e itens que só existem nele.'
             ''
-            'Cada mundo tem o seu &ecapítulo&r neste grupo, com o passo a passo do começo ao fim.'
+            'Este capítulo mostra &ecomo entrar&r em cada um. O passo a passo de cada mundo fica no capítulo dele, neste mesmo grupo.'
             ''
-            '&7Leve comida, cama e uma arma boa. Quem morre em outro mundo volta para a cama, mas os itens ficam lá.'
+            'Quando terminar de ler, clique em &aConcluir&r.'
         ) }
-        @{ t = 'Nether'; depois = 'Além do mundo normal'; d = @(
-            'Moldura de &eobsidiana&r (4 de largura, 5 de altura) acesa com um &eisqueiro&r.'
+        @{ t = 'Antes de viajar'; depois = 'Além do mundo normal'; d = @(
+            'Outro mundo é outro perigo. Leve &ecomida&r, uma arma boa, uma armadura e blocos para tampar buracos ou fugir.'
             ''
-            'Lá tem &aouro, quartzo e netherite&r, e os fortes do Nether.'
+            '&cNão durma em cama no Nether nem no End:&r ela explode.'
+            ''
+            '&7Se morrer, os seus itens ficam no chão onde você caiu. Volte rápido para pegar, porque eles somem depois de 5 minutos.&r'
+            ''
+            'Quando terminar de ler, clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Obsidiana'; depois = 'Antes de viajar'; d = @(
+            'A moldura do portal do Nether é feita de &eobsidiana&r: 4 blocos de largura e 5 de altura, com os 4 cantos vazios.'
+            ''
+            'Obsidiana nasce quando água cai em uma fonte de lava parada. Só quebra com picareta de &ediamante&r (ou netherite).'
+            ''
+            'Objetivo: 10 obsidianas.'
+        ); item = 'minecraft:obsidian'; q = 10 }
+        @{ t = 'Isqueiro'; depois = 'Obsidiana'; d = @(
+            'O &eisqueiro&r acende o portal: aperte o botão direito na obsidiana de baixo da moldura.'
+            ''
+            'Aperte &eR&r no item no JEI para ver como faz.'
+            ''
+            'Objetivo: fazer um isqueiro.'
+        ); item = 'minecraft:flint_and_steel' }
+        @{ t = 'Nether'; depois = 'Isqueiro'; marco = $true; sub = 'O mundo de fogo'; d = @(
+            'Monte a moldura, use o isqueiro nela e entre no portal roxo.'
+            ''
+            'Lá tem &aouro, quartzo e restos antigos&r (para fazer netherite). &cCuidado:&r lava e ghasts matam rápido. Ande devagar e leve blocos para se proteger.'
+            ''
+            'Objetivo: entrar no Nether.'
         ); dim = 'minecraft:the_nether' }
-        @{ t = 'Aether'; depois = 'Além do mundo normal'; sub = 'O céu'; d = @(
-            'Moldura de &eglowstone&r no formato do portal do Nether, acesa com um &ebalde de água&r.'
+        @{ t = 'Fortaleza do Nether'; depois = 'Nether'; d = @(
+            'As &efortalezas&r são construções de tijolo escuro do Nether. Nelas moram os &eblazes&r, que dão as varetas de blaze para o próximo passo.'
             ''
-            'Ilhas flutuantes, três masmorras e chefes. Capítulo &eAether&r.'
+            'Objetivo: achar uma fortaleza do Nether.'
+        ); estrutura = 'minecraft:fortress' }
+        @{ t = 'Olhos de ender'; depois = 'Fortaleza do Nether'; d = @(
+            'O &eolho de ender&r aponta o caminho para o portal do End. Aperte &eR&r no item no JEI para ver o que ele leva.'
+            ''
+            'O portal usa até 12 olhos. Leve alguns a mais, porque cada um jogado pode quebrar.'
+            ''
+            'Objetivo: 12 olhos de ender.'
+        ); item = 'minecraft:ender_eye'; q = 12 }
+        @{ t = 'Fortaleza do End'; depois = 'Olhos de ender'; d = @(
+            'Jogue um olho de ender para cima (botão direito). Ele voa na direção da &efortaleza&r. Ande atrás dele e jogue de novo.'
+            ''
+            'Quando o olho afundar no chão, cave ali. O portal fica em uma sala lá embaixo.'
+            ''
+            'Objetivo: achar a fortaleza do End.'
+        ); estrutura = 'minecraft:stronghold' }
+        @{ t = 'End'; depois = 'Fortaleza do End'; marco = $true; sub = 'O fim do jogo normal'; d = @(
+            'Coloque um olho de ender em cada moldura vazia do portal (botão direito) e pule dentro.'
+            ''
+            '&cCuidado:&r o End tem ilhas soltas sobre o vazio. Leve muitos blocos, arco, flechas e poções.'
+            ''
+            'Objetivo: entrar no End.'
+        ); dim = 'minecraft:the_end' }
+        @{ t = 'Dragão do End'; depois = 'End'; forma = 'diamond'; d = @(
+            'O &edragão&r tem cristais nas torres que curam a vida dele. Destrua os cristais primeiro, com flechas.'
+            ''
+            'Depois bata nele quando descer para o portal.'
+            ''
+            'Objetivo: derrotar o dragão do End.'
+        ); mata = 'minecraft:ender_dragon' }
+        @{ t = 'Mundos do pack'; depois = 'Antes de viajar'; marco = $true; sub = 'Cada um com o seu capítulo'; d = @(
+            'O pack tem cinco mundos além dos do jogo normal: &eAether&r (o céu), &eTwilight Forest&r (a floresta do crepúsculo), &eUndergarden&r (o mundo de baixo), &eOtherside&r (as profundezas escuras) e &eEspaço&r (a Lua).'
+            ''
+            'Faça na ordem que quiser. Cada um explica o que fazer nele no capítulo dele.'
+            ''
+            'Quando terminar de ler, clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Aether'; depois = 'Mundos do pack'; sub = 'O céu'; d = @(
+            'Faça uma moldura de &eglowstone&r no formato do portal do Nether e jogue um &ebalde de água&r dentro dela. O portal azul abre.'
+            ''
+            'Ilhas flutuantes, três masmorras e chefes. Veja o capítulo &aAether&r.'
+            ''
+            'Objetivo: entrar no Aether.'
         ); dim = 'aether:the_aether' }
-        @{ t = 'Twilight Forest'; depois = 'Além do mundo normal'; sub = 'A floresta do crepúsculo'; d = @(
+        @{ t = 'Twilight Forest'; depois = 'Aether'; sub = 'A floresta do crepúsculo'; d = @(
             'Faça uma poça de água &e2x2&r, cerque com &eflores&r e jogue um &ediamante&r dentro (tecla &eQ&r).'
             ''
-            'Uma floresta em eterno pôr do sol, cheia de chefes. Capítulo &eTwilight Forest&r.'
+            'Uma floresta em eterno pôr do sol, cheia de chefes. Veja o capítulo &aTwilight Forest&r.'
+            ''
+            'Objetivo: entrar na Twilight Forest.'
         ); dim = 'twilightforest:twilight_forest' }
-        @{ t = 'Undergarden'; depois = 'Além do mundo normal'; sub = 'O mundo de baixo'; d = @(
-            'Moldura de &etijolos de pedra&r ativada com o &ecatalisador&r do mod.'
+        @{ t = 'Undergarden'; depois = 'Twilight Forest'; sub = 'O mundo de baixo'; d = @(
+            'Monte uma moldura de &etijolos de pedra&r (ou de deepslate) no formato do portal do Nether e use o &eCatalyst&r nela. Aperte &eR&r no Catalyst para ver o que ele leva.'
             ''
-            'Escuro, perigoso e com metais novos. Capítulo &eUndergarden&r.'
+            'Escuro, perigoso e com metais novos. Veja o capítulo &aUndergarden&r.'
+            ''
+            'Objetivo: entrar no Undergarden.'
         ); dim = 'undergarden:undergarden' }
-        @{ t = 'Otherside'; depois = 'Além do mundo normal'; sub = 'Deeper Darker'; d = @(
-            'Embaixo das &ecidades antigas&r tem um portal de &edeepslate reforçado&r. Ele abre com o &ecoração das profundezas&r, que o &eWarden&r deixa cair.'
+        @{ t = 'Cidade antiga'; depois = 'Undergarden'; d = @(
+            'As &ecidades antigas&r ficam bem fundo, no deepslate. São escuras e silenciosas: ande agachado (&eShift&r) e evite fazer barulho.'
             ''
-            'Do outro lado fica o &eOtherside&r: escuro, silencioso e cheio de criaturas do sculk. Ande agachado.'
+            '&cPerigo:&r o &eWarden&r mora lá e mata em poucos golpes. Só entre com boa armadura e saída pronta.'
+            ''
+            'Objetivo: achar uma cidade antiga.'
+        ); estrutura = 'minecraft:ancient_city' }
+        @{ t = 'Otherside'; depois = 'Cidade antiga'; sub = 'Deeper Darker'; d = @(
+            'O portal do &eOtherside&r abre com o &eHeart of the Deep&r, que o Warden deixa cair quando morre. Aperte &eU&r no item no JEI para ver onde usar.'
+            ''
+            'Do outro lado fica um mundo escuro e silencioso, cheio de criaturas do sculk.'
+            ''
+            'Objetivo: entrar no Otherside.'
         ); dim = 'deeperdarker:otherside' }
-        @{ t = 'Espaço'; depois = 'Além do mundo normal'; sub = 'Lua, planetas e foguetes'; d = @(
-            'Com o &eAd Astra&r você monta foguetes e voa para a Lua e outros planetas.'
+        @{ t = 'Espaço'; depois = 'Otherside'; sub = 'Lua, planetas e foguetes'; d = @(
+            'Com o &eAd Astra&r você monta foguetes na &eNasa Workbench&r e voa para a Lua e outros planetas.'
             ''
-            'É o mundo mais demorado: precisa de energia, aço e combustível. Capítulo &eEspaço&r.'
+            'É o mundo mais demorado. Aperte &eR&r no foguete (Tier 1 Rocket) no JEI para ver o que ele leva. Veja o capítulo &aEspaço&r.'
+            ''
+            'Objetivo: chegar na Lua.'
         ); dim = 'ad_astra:moon' }
-        @{ t = 'End'; depois = 'Nether'; marco = $true; sub = 'O fim do jogo normal'; d = @(
-            'Faça &eolhos de ender&r (pérola de ender e pó de blaze do Nether) e jogue para cima: eles voam até a &efortaleza&r com o portal do End.'
-            ''
-            'Lá mora o &edragão&r. Leve muitos blocos, arco e poções.'
-        ); dim = 'minecraft:the_end' }
     ) }
     @{ t = 'Aether'; g = 'Dimensões'; icone = 'aether:ambrosium_shard'; sub = 'Ilhas no céu, três masmorras e um chefe final'; m = @(
-        @{ t = 'Chegar no Aether'; marco = $true; d = @(
-            'Faça uma moldura de &eglowstone&r no formato do portal do Nether e despeje um &ebalde de água&r dentro.'
+        @{ t = 'O que é o Aether'; marco = $true; sub = 'Comece por aqui'; d = @(
+            '{image:aether:textures/item/materials/zanite_gemstone.png width:32 height:32 align:center}'
+            'O &eAether&r é um mundo de &eilhas flutuantes&r sobre as nuvens, com bichos mansos, ferramentas e armaduras próprias e três masmorras com chefes.'
             ''
-            'Cuidado com a beira das ilhas: cair do Aether leva de volta ao mundo normal, de bem alto. O mod dá um &eparaquedas&r na primeira visita.'
+            'Aqui tudo está no alto. Os minérios têm nomes novos: ambrosium, zanite e gravitite.'
+            ''
+            'Quando terminar de ler, clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Chegar no Aether'; depois = 'O que é o Aether'; d = @(
+            'Faça uma moldura de &eglowstone&r no formato do portal do Nether e jogue um &ebalde de água&r dentro dela.'
+            ''
+            '&cCuidado:&r cair da beira de uma ilha leva de volta ao mundo normal, de bem alto. Ande agachado (&eShift&r) perto das bordas.'
+            ''
+            'Objetivo: entrar no Aether.'
         ); dim = 'aether:the_aether' }
         @{ t = 'Livro do saber'; depois = 'Chegar no Aether'; opcional = $true; sub = 'Tutorial do mod'; d = @(
-            'O &eLivro do saber&r do Aether explica qualquer item: coloque o item dentro do livro para ler sobre ele.'
+            '{image:aether:textures/item/miscellaneous/book_of_lore.png width:32 height:32 align:center}'
+            'O &eBook of Lore&r explica cada item e bloco do Aether em detalhe. Segure o livro e clique com o botão direito para abrir, depois escolha um item para ler sobre ele.'
             ''
-            'Pegue o seu como prêmio desta missão.'
+            'Para fazer outro: aperte &eR&r no livro no JEI.'
+            ''
+            'Pegue o seu como prêmio desta missão. Clique em &aConcluir&r.'
         ); p = 'aether:book_of_lore' }
         @{ t = 'Ferramentas do céu'; depois = 'Chegar no Aether'; d = @(
-            'Ferramentas normais rendem pouco aqui. Faça as do Aether:'
+            'Ferramentas normais rendem pouco aqui. Faça as do Aether: primeiro as de &eskyroot&r (a madeira do céu) e depois as de &eholystone&r (a pedra do céu).'
             ''
-            '&eskyroot&r (madeira) e depois &eholystone&r (pedra).'
+            'A Skyroot Pickaxe &edobra&r o que cai de holystone e de ambrosium. A Holystone Pickaxe também solta fragmentos de ambrosium ao quebrar.'
+            ''
+            'Aperte &eR&r na picareta no JEI para ver o que ela leva.'
+            ''
+            'Objetivo: fazer a picareta de holystone.'
         ); item = 'aether:holystone_pickaxe' }
         @{ t = 'Ambrosium'; depois = 'Ferramentas do céu'; d = @(
-            'Os &efragmentos de ambrosium&r saem de um minério amarelo.'
+            '{image:aether:textures/item/materials/ambrosium_shard.png width:32 height:32 align:center}'
+            'O &eAmbrosium Shard&r vem do &eAmbrosium Ore&r, o minério mais comum do Aether. Quebre com picareta de skyroot para dobrar o que cai.'
             ''
-            'Servem de &acombustível&r para as máquinas do Aether e &acuram&r um pouco quando comidos.'
+            'É o &acarvão&r do Aether: serve de combustível e de ingrediente. Comido, &acura&r um pouco de vida.'
+            ''
+            'Objetivo: 8 fragmentos de ambrosium.'
         ); item = 'aether:ambrosium_shard'; q = 8 }
         @{ t = 'Zanite'; depois = 'Ferramentas do céu'; d = @(
-            'A &egema de zanite&r é o ferro do Aether: ferramentas, armadura e anéis.'
+            'A &eZanite Gemstone&r é o ferro do Aether: serve para ferramentas, armadura, anéis e pingentes. Ela cai do &eZanite Ore&r, que é mais raro.'
             ''
-            'Ferramentas de zanite ficam &amais rápidas&r quanto mais gastas.'
-        ); conquista = 'aether:zanite' }
-        @{ t = 'Altar'; depois = @('Ambrosium', 'Zanite'); d = @(
-            'O &ealtar&r usa ambrosium para &aencantar&r itens do Aether e consertar ferramentas.'
+            'Ferramentas de zanite ficam &amais rápidas&r quanto mais gastas, mas voltam a ficar lentas depois de consertadas.'
             ''
-            'Veja o que ele faz com &eU&r no JEI.'
-        ); conquista = 'aether:craft_altar' }
+            'Objetivo: 3 gemas de zanite.'
+        ); item = 'aether:zanite_gemstone'; q = 3 }
+        @{ t = 'Altar'; depois = @('Ambrosium', 'Zanite'); marco = $true; sub = 'Encantar e consertar'; d = @(
+            'O &eAltar&r encanta itens e conserta armaduras. Ele funciona com fragmentos de ambrosium como combustível.'
+            ''
+            'Faça com holystone e uma gema de zanite. Aperte &eR&r no altar no JEI para ver o formato.'
+            ''
+            'Objetivo: fazer o altar.'
+        ); item = 'aether:altar' }
         @{ t = 'Gravitite'; depois = 'Altar'; d = @(
-            'O minério rosa de &egravitite&r fica nas ilhas mais altas. Encante no altar para ter a &egravitite encantada&r.'
+            'O &eGravitite Ore&r é o minério mais raro do Aether e flutua para cima quando não tem nada em cima dele.'
             ''
-            'Com ela vem a melhor armadura do Aether: a &aarmadura de gravitite&r dá pulo alto.'
-        ); conquista = 'aether:enchanted_gravitite' }
+            'Ponha o minério no altar, com ambrosium de combustível, para fazer o &eEnchanted Gravitite&r. Com ele se faz o set de gravitite, que dá um &apulo extra alto&r quando você veste o set completo.'
+            ''
+            'Objetivo: 1 gravitite encantada.'
+        ); item = 'aether:enchanted_gravitite' }
         @{ t = 'Gelo nos acessórios'; depois = 'Altar'; opcional = $true; d = @(
-            'O &econgelador&r usa &eicestone&r para transformar anéis e pingentes em versões de gelo.'
+            'O &eFreezer&r usa &eicestone&r como combustível. Dentro dele, um anel ou pingente de ferro ou de ouro vira um de &egelo&r.'
+            ''
+            'Quem usa o &eIce Ring&r ou o &eIce Pendant&r congela a água e a lava onde pisa.'
+            ''
+            'Objetivo: criar um acessório de gelo.'
         ); conquista = 'aether:ice_accessory' }
-        @{ t = 'Nuvem azul'; depois = 'Chegar no Aether'; opcional = $true; d = @(
-            'Pule em uma &enuvem azul&r para ser lançado bem alto. Ótimo para chegar em ilhas.'
-        ); conquista = 'aether:blue_aercloud' }
-        @{ t = 'Ovo de moa'; depois = 'Nuvem azul'; d = @(
-            'As &emoas&r são aves grandes do Aether. Pegue um &eovo&r e choque na &eincubadora&r.'
+        @{ t = 'Bichos do céu'; depois = 'Ferramentas do céu'; marco = $true; sub = 'Mansos e perigosos'; d = @(
+            'As &emoas&r são aves grandes do Aether. Elas pulam várias vezes no ar e viram &amontaria&r.'
             ''
-            'Uma moa domada vira &amontaria&r. A moa preta voa.'
+            'Quanto mais pulos a moa dá, mais rara ela é: a azul dá 3, a branca 4 e a preta 8.'
+            ''
+            'Objetivo: olhar uma moa.'
+        ); olhaBicho = 'aether:moa' }
+        @{ t = 'Ovo de moa'; depois = 'Bichos do céu'; d = @(
+            'As moas botam &eovos&r. Há ovo azul, branco (sai de baús da masmorra de prata) e preto.'
+            ''
+            'Ponha o ovo na &eincubadora&r, que usa &eAmbrosium Torch&r de combustível. Demora um pouco. Aperte &eR&r na incubadora no JEI para ver o que ela leva.'
+            ''
+            'O filhote nasce com fome: dê uma &eAechor Petal&r (a pétala da Aechor Plant). Depois ponha uma &esela&r (saddle) nele para montar.'
+            ''
+            'Objetivo: chocar uma moa.'
         ); conquista = 'aether:incubate_moa' }
-        @{ t = 'Voar de moa preta'; depois = 'Ovo de moa'; opcional = $true; conquista = 'aether:black_moa'; d = @(
-            'Monte em uma &emoa preta&r: ela plana e pula várias vezes no ar.'
-        ) }
-        @{ t = 'Porco voador'; depois = 'Nuvem azul'; opcional = $true; d = @(
-            'Coloque uma &esela&r em um &ephyg&r, o porco com asas, e voe com ele.'
+        @{ t = 'Voar de moa preta'; depois = 'Ovo de moa'; opcional = $true; d = @(
+            'A &emoa preta&r é a mais rara e a que dá mais pulos no ar (8).'
+            ''
+            'Você precisa do ovo preto, que é raro. Choque como o ovo comum e monte nela com uma sela.'
+            ''
+            'Objetivo: montar em uma moa preta.'
+        ); conquista = 'aether:black_moa' }
+        @{ t = 'Porco voador'; depois = 'Bichos do céu'; opcional = $true; d = @(
+            'O &ePhyg&r é um porco com asas. Coloque uma &esela&r (saddle) nele com o botão direito e monte.'
+            ''
+            'Objetivo: montar em um phyg.'
         ); conquista = 'aether:mount_phyg' }
-        @{ t = 'Masmorra de bronze'; depois = 'Gravitite'; marco = $true; sub = 'Primeiro chefe'; d = @(
-            'A masmorra de bronze fica dentro de uma ilha. O chefe é o &eSlider&r, um bloco que desliza: ele só leva dano de &epicareta&r.'
+        @{ t = 'Cockatrice'; depois = 'Bichos do céu'; d = @(
+            '&cPerigo:&r a &eCockatrice&r é uma ave hostil do Aether. Olhe de longe, atrás de um bloco, e só chegue perto com escudo e armadura.'
             ''
-            'Saia do caminho quando ele avançar. O baú do fim dá a &echave de bronze&r e itens fortes.'
-        ); conquista = 'aether:bronze_dungeon' }
-        @{ t = 'Martelo dos deuses'; depois = 'Masmorra de bronze'; opcional = $true; d = @(
-            'O &eMartelo de Kingbdogz&r sai da masmorra de bronze e lança raios.'
+            'Objetivo: olhar uma cockatrice.'
+        ); olhaBicho = 'aether:cockatrice' }
+        @{ t = 'Nuvem azul'; depois = 'Bichos do céu'; opcional = $true; d = @(
+            'A &eBlue Aercloud&r é uma nuvem azul bem perto do chão. Quem pula nela é lançado para o alto: é o jeito mais rápido de chegar em ilhas altas.'
+            ''
+            'Objetivo: olhar uma nuvem azul.'
+        ); observa = 'aether:blue_aercloud' }
+        @{ t = 'Masmorra de bronze'; depois = 'Gravitite'; marco = $true; sub = 'Primeira masmorra'; d = @(
+            'A &eBronze Dungeon&r é feita de pedra cinza esculpida (Carved Stone). O chefe é o &eSlider&r.'
+            ''
+            '&cCuidado:&r as salas têm armadilhas. Leve armadura boa, comida e uma picareta.'
+            ''
+            'Objetivo: entrar na masmorra de bronze.'
+        ); estrutura = 'aether:bronze_dungeon' }
+        @{ t = 'Slider'; depois = 'Masmorra de bronze'; forma = 'diamond'; d = @(
+            'O &eSlider&r é um bloco gigante que desliza pela sala. Ele só leva dano de &epicareta&r: use a melhor que tiver.'
+            ''
+            'Saia do caminho quando ele avançar. Ele deixa cair a &eBronze Dungeon Key&r. Use a chave no &eTreasure Chest&r que aparece depois da luta.'
+            ''
+            'Objetivo: derrotar o Slider.'
+        ); mata = 'aether:slider' }
+        @{ t = 'Martelo dos deuses'; depois = 'Slider'; opcional = $true; d = @(
+            'O &eHammer of Kingbdogz&r pode sair do baú da masmorra de bronze. Ele atira projéteis pesados nos bichos.'
+            ''
+            'Objetivo: ter o martelo.'
         ); item = 'aether:hammer_of_kingbdogz' }
-        @{ t = 'Masmorra de prata'; depois = 'Masmorra de bronze'; marco = $true; sub = 'A Rainha Valquíria'; d = @(
-            'Um templo nas nuvens, guardado por &evalquírias&r. No fim está a &eRainha Valquíria&r.'
+        @{ t = 'Masmorra de prata'; depois = 'Slider'; marco = $true; sub = 'A Rainha Valquíria'; d = @(
+            'A &eSilver Dungeon&r é feita de &eAngelic Stone&r e flutua acima do terreno. Dentro moram as &evalquírias&r.'
             ''
-            'O prêmio inclui a &apedra de regeneração&r e equipamento de valquíria.'
-        ); conquista = 'aether:silver_dungeon' }
-        @{ t = 'Masmorra de ouro'; depois = 'Masmorra de prata'; marco = $true; sub = 'O chefe final do Aether'; d = @(
-            'Uma ilha de fogo onde vive o &eEspírito do Sol&r. É o fim do Aether.'
+            'Vá com armadura boa e escudo. O desafio é longo: leve comida e poções de cura.'
             ''
-            'Vencer ele libera &adormir no Aether&r e dá a armadura de fênix.'
-        ); conquista = 'aether:gold_dungeon' }
-        @{ t = 'Armadura de fênix'; depois = 'Masmorra de ouro'; opcional = $true; d = @(
-            'A &earmadura de fênix&r protege do fogo e da lava.'
+            'Objetivo: entrar na masmorra de prata.'
+        ); estrutura = 'aether:silver_dungeon' }
+        @{ t = 'Rainha Valquíria'; depois = 'Masmorra de prata'; forma = 'diamond'; d = @(
+            'No fim do templo espera a &eValkyrie Queen&r. Quando ela cair, o Treasure Chest abre com a chave que ela deixa.'
+            ''
+            'O baú pode ter a &eRegeneration Stone&r (cura quem usa), armas e outros tesouros.'
+            ''
+            'Objetivo: derrotar a Rainha Valquíria.'
+        ); mata = 'aether:valkyrie_queen' }
+        @{ t = 'Masmorra de ouro'; depois = 'Rainha Valquíria'; marco = $true; sub = 'O chefe final do Aether'; d = @(
+            'A &eGold Dungeon&r fica em uma ilha. O interior é de &eHellfire Stone&r, que só quebra depois que o chefe morre. O chefe é o &eSun Spirit&r.'
+            ''
+            '&cCuidado:&r leve armadura boa, comida e poções. Esta é a masmorra mais difícil.'
+            ''
+            'Objetivo: entrar na masmorra de ouro.'
+        ); estrutura = 'aether:gold_dungeon' }
+        @{ t = 'Espírito do Sol'; depois = 'Masmorra de ouro'; forma = 'diamond'; d = @(
+            'O &eSun Spirit&r é o chefe final do Aether e solta fogo em você. Ele só leva dano quando está &acongelado&r: o jogo avisa na tela quando for a hora de bater.'
+            ''
+            'No baú do fim ficam a &ePhoenix Armor&r e o &eEnchanted Gravitite&r.'
+            ''
+            'Objetivo: derrotar o Espírito do Sol.'
+        ); mata = 'aether:sun_spirit' }
+        @{ t = 'Dormir no céu'; depois = 'Espírito do Sol'; d = @(
+            'Faça uma &eSkyroot Bed&r (lã mais tábuas de skyroot; aperte &eR&r no item no JEI). Ela só pula a noite se você dormir de noite.'
+            ''
+            'De dia, ela só marca o seu ponto de volta no Aether. Não dá para dormir com monstro por perto.'
+            ''
+            'Objetivo: dormir no Aether.'
+        ); conquista = 'aether:aether_sleep' }
+        @{ t = 'Armadura de fênix'; depois = 'Espírito do Sol'; opcional = $true; d = @(
+            'A &ePhoenix Armor&r vem do baú da masmorra de ouro. Com as 5 peças, você fica &aresistente ao fogo&r e nada na lava.'
+            ''
+            '&cCuidado:&r em contato com a água, a armadura vira obsidiana.'
+            ''
+            'Objetivo: conseguir a armadura de fênix.'
         ); conquista = 'aether:phoenix_armor' }
-        @{ t = 'Vila do Aether'; mod = 'aether-villages'; depois = 'Ferramentas do céu'; opcional = $true; sub = 'Aether Villages'; d = @(
-            'Pelas ilhas do Aether tem &evilas&r e &etemplos&r grandes, com moradores e baús.'
+        @{ t = 'Vila do Aether'; depois = 'Ferramentas do céu'; opcional = $true; sub = 'Aether Villages'; d = @(
+            'Pelas ilhas do Aether tem uma &ecidadela&r grande, com moradores e baús.'
             ''
-            '&7Clique em Concluir quando achar uma.'
+            'Objetivo: achar a cidadela do Aether.'
+        ); estrutura = 'aether_villages:olympic_citadel' }
+    ) }
+    @{ t = 'Deep Aether'; g = 'Dimensões'; icone = 'deep_aether:skyjade'; sub = 'Mais biomas, bichos e uma masmorra nova no Aether'; m = @(
+        @{ t = 'O que é o Deep Aether'; depois = 'Aether > Chegar no Aether'; marco = $true; sub = 'Comece por aqui'; d = @(
+            '{image:deep_aether:textures/item/skyjade.png width:32 height:32 align:center}'
+            'O &eDeep Aether&r acrescenta ao Aether &ebiomas novos&r, bichos, um metal (a &eJade Celeste&r, ou skyjade), uma masmorra de latão e armaduras.'
+            ''
+            'Tudo fica no mesmo mundo do Aether: entre pelo mesmo portal.'
+            ''
+            'Quando terminar de ler, clique em &aConcluir&r.'
         ) }
-        @{ t = 'Deep Aether'; depois = 'Chegar no Aether'; sub = 'Mais Aether'; d = @(
-            'O &eDeep Aether&r adiciona biomas, bichos e uma masmorra nova ao Aether.'
+        @{ t = 'Explorar o Aether'; depois = 'O que é o Deep Aether'; d = @(
+            'Ande pelo Aether e visite 10 biomas: os 4 de skyroot do Aether original (floresta, bosque, prado e mata) e 6 do Deep Aether (Floresta Brilhariso, Campos de Lavandérea, Floresta Brilhariso Azul, Floresta Brilhariso Mítica, Pântano Venenoso e Colinas Douradas).'
             ''
-            'Visite todos os biomas do Aether para cumprir esta.'
+            'O jogo avisa quando você entra em um bioma novo. Ao completar a lista, sai a conquista &aAtrações Paradisíacas&r.'
+            ''
+            'Objetivo: visitar todos os biomas do Aether.'
         ); conquista = 'deep_aether:explore_aether' }
-        @{ t = 'Masmorra de latão'; depois = @('Deep Aether', 'Masmorra de bronze'); sub = 'Deep Aether'; d = @(
-            'A masmorra de latão do Deep Aether guarda o chefe das tempestades.'
+        @{ t = 'Floresta Aerglow'; depois = 'Explorar o Aether'; opcional = $true; d = @(
+            'A &eFloresta Brilhariso&r (aerglow forest) é um dos biomas novos do Deep Aether. O nome dela aparece na tela quando você entra.'
+            ''
+            'Objetivo: visitar a Floresta Brilhariso.'
+        ); bioma = 'deep_aether:aerglow_forest' }
+        @{ t = 'Codorna'; depois = 'Explorar o Aether'; d = @(
+            'A &ecodorna&r é a galinha do Aether. Ela solta &ecodorna crua&r e bota &eovos de codorna&r, que dá para comer.'
+            ''
+            'Chegue perto de uma e olhe para ela.'
+            ''
+            'Objetivo: olhar uma codorna.'
+        ); olhaBicho = 'deep_aether:quail' }
+        @{ t = 'Skyjade'; depois = 'Explorar o Aether'; marco = $true; sub = 'Metal novo'; d = @(
+            'O &eMinério de Jade Celeste&r fica dentro das ilhas, na pedra (holystone). Quebre com picareta de &eferro&r ou melhor: ele solta a &eJade Celeste&r direto, sem fornalha.'
+            ''
+            'Se não achar, aperte &eU&r na Jade Celeste no JEI para ver de onde ela vem.'
+            ''
+            'Objetivo: 4 Jades Celestes.'
+        ); item = 'deep_aether:skyjade'; q = 4 }
+        @{ t = 'Ferramentas de skyjade'; depois = 'Skyjade'; d = @(
+            'A picareta de Jade Celeste minera pedra mais rápido que a de diamante, mas fica mais lenta conforme gasta.'
+            ''
+            'Aperte &eR&r na Picareta de Jade Celeste no JEI para ver a receita. Ela usa Jade Celeste e gravetos de skyroot.'
+            ''
+            'Objetivo: fazer a Picareta de Jade Celeste.'
+        ); item = 'deep_aether:skyjade_pickaxe' }
+        @{ t = 'Armadura de skyjade'; depois = 'Ferramentas de skyjade'; opcional = $true; d = @(
+            'O Peitoral de Jade Celeste protege muito, mas tem pouca durabilidade e protege menos conforme gasta.'
+            ''
+            'Aperte &eR&r no item para ver a receita.'
+            ''
+            'Objetivo: fazer o Peitoral de Jade Celeste.'
+        ); item = 'deep_aether:skyjade_chestplate' }
+        @{ t = 'Masmorra de latão'; depois = 'Ferramentas de skyjade'; marco = $true; sub = 'A masmorra do Deep Aether'; d = @(
+            'A &eMasmorra de Latão&r fica nas &enuvens&r, bem no alto do Aether. O chefe dela é o &eOlho da Tempestade&r.'
+            ''
+            '&cCuidado:&r leve armadura boa, comida e poções. Sem isso, é fácil morrer lá dentro.'
+            ''
+            'Objetivo: entrar na Masmorra de Latão.'
+        ); estrutura = 'deep_aether:brass_dungeon' }
+        @{ t = 'Chefe da tempestade'; depois = 'Masmorra de latão'; forma = 'diamond'; d = @(
+            'Vença o &eOlho da Tempestade&r, o chefe da masmorra. Ele solta a &eChave de Latão&r, que abre o baú do tesouro.'
+            ''
+            'A conquista que o jogo marca se chama &aRei da Tempestade&r.'
+            ''
+            'Objetivo: vencer o Olho da Tempestade.'
         ); conquista = 'deep_aether:brass_dungeon' }
-        @{ t = 'Armadura de stratus'; depois = @('Deep Aether', 'Gravitite'); opcional = $true; d = @(
-            'O &elingote de stratus&r do Deep Aether faz uma armadura ainda melhor que a de gravitite.'
+        @{ t = 'Armadura de tempestade'; depois = 'Chefe da tempestade'; opcional = $true; d = @(
+            'A armadura da tempestade vem em um baú da masmorra ou do molde de ferraria com uma &eChapa de Aço dos Ventos&r e uma peça de Jade Celeste.'
+            ''
+            'Ela segura quase toda a repulsão que você sofreria e empurra quem te ataca.'
+            ''
+            'Aperte &eR&r no Peitoral da Tempestade para ver como se faz.'
+            ''
+            'Objetivo: ter o Peitoral da Tempestade.'
+        ); item = 'deep_aether:stormforged_chestplate' }
+        @{ t = 'Lingote de stratus'; depois = 'Chefe da tempestade'; marco = $true; sub = 'O metal final'; d = @(
+            'O &eLingote de Stratus&r é o metal final. Ele leva 5 &eaeronuvens cromáticas&r, 1 gravitita, 1 gema de zanita, 1 fragmento de ambrosia e 1 Jade Celeste.'
+            ''
+            'A aeronuvem cromática sai de uma &eAeronuvem Esterlina&r encantada no altar (Altar do Aether). Aperte &eR&r no lingote para ver tudo.'
+            ''
+            'Objetivo: 1 Lingote de Stratus.'
+        ); item = 'deep_aether:stratus_ingot' }
+        @{ t = 'Armadura de stratus'; depois = 'Lingote de stratus'; d = @(
+            'A armadura de stratus é um upgrade da armadura de gravitita. Você usa a peça de gravitita, o Lingote de Stratus e o &eMolde de Ferraria de Stratus&r em uma mesa de ferraria.'
+            ''
+            'O molde fica em Masmorras de Ouro. A conquista &aCubra-me de Nuvens&r pede as 4 peças.'
+            ''
+            'Objetivo: ter a armadura de stratus completa.'
         ); conquista = 'deep_aether:stratus_armor' }
+        @{ t = 'Campeão do Aether'; depois = 'Armadura de stratus'; marco = $true; forma = 'diamond'; sub = 'Fim do Deep Aether'; d = @(
+            'A conquista &aCampeão do Aether&r pede vencer &etodos os chefes do Aether sem levar nenhum golpe&r: Slider, Olho da Tempestade, Valquíria Rainha e Espírito do Sol.'
+            ''
+            'Vá bem preparado e use escudo.'
+            ''
+            'Objetivo: virar campeão do Aether.'
+        ); conquista = 'deep_aether:aether_champion' }
     ) }
     @{ t = 'Twilight Forest'; g = 'Dimensões'; icone = 'twilightforest:naga_scale'; sub = 'Chefes em ordem: cada um libera a próxima região'; m = @(
-        @{ t = 'Entrar no crepúsculo'; marco = $true; d = @(
-            'Faça uma poça de água &e2x2&r, cerque com &eflores&r e jogue um &ediamante&r dentro (tecla &eQ&r). Um raio cria o portal.'
+        @{ t = 'O que é a Twilight Forest'; marco = $true; sub = 'Comece por aqui'; d = @(
+            '{image:twilightforest:textures/item/naga_scale.png width:32 height:32 align:center}'
+            'A &eTwilight Forest&r é uma floresta em eterno pôr do sol, cheia de &eestruturas&r, bichos novos e &echefes&r em sequência.'
             ''
-            'Aqui as regiões têm &ebarreiras&r: tentar pular um chefe dá efeitos ruins. Siga a ordem deste capítulo.'
+            'Algumas estruturas têm uma &ebarreira mágica&r: você precisa vencer o chefe anterior para abrir. Siga a ordem deste capítulo.'
+            ''
+            '&cLeve comida, cama e armadura: é fácil se perder.&r'
+            ''
+            'Quando terminar de ler, clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Entrar no crepúsculo'; depois = 'O que é a Twilight Forest'; d = @(
+            'Faça uma poça de &eágua&r em um buraco no chão, com terra em volta, e coloque &eflores&r ou plantas em volta. Depois jogue um &ediamante&r na água (tecla &eQ&r).'
+            ''
+            'Se o portal não abrir, o jogo avisa na tela: confira se a poça está cercada.'
+            ''
+            'Objetivo: entrar na Twilight Forest.'
         ); dim = 'twilightforest:twilight_forest' }
         @{ t = 'Livro da cozinha do crepúsculo'; depois = 'Entrar no crepúsculo'; opcional = $true; sub = 'Tutorial do Twilight Delight'; d = @(
-            'O livro do &eTwilight Delight&r ensina as comidas e truques com o que você acha na Twilight Forest.'
+            'O livro do &eTwilight Delight&r ensina as comidas feitas com o que você acha na Twilight Forest.'
             ''
-            'Pegue o seu como prêmio desta missão.'
+            'Pegue o seu como prêmio desta missão. Clique em &aConcluir&r.'
         ); p = 'patchouli:guide_book'; livro = 'twilightdelight:twilight_guide' }
-        @{ t = 'Caçar bichos'; depois = 'Entrar no crepúsculo'; d = @(
-            'A floresta tem bichos próprios. Cace alguns para ter os materiais do mapa mágico.'
-        ); conquista = 'twilightforest:twilight_hunter' }
-        @{ t = 'Foco do mapa'; depois = 'Caçar bichos'; d = @(
-            'O &efoco de mapa mágico&r usa uma pena de &ecorvo&r, &etorchberries&r e pó de glowstone (receita no JEI).'
-        ); conquista = 'twilightforest:magic_map_focus' }
-        @{ t = 'Mapa mágico'; depois = 'Foco do mapa'; d = @(
-            'O &emapa mágico&r mostra os &abiomas e onde ficam os chefes&r. Fica muito mais fácil achar o próximo.'
-        ); conquista = 'twilightforest:magic_map' }
-        @{ t = 'Mesa de desmontar'; depois = 'Entrar no crepúsculo'; opcional = $true; d = @(
-            'A &emesa de desmontar&r transforma um item de volta nos materiais dele. Cuidado: gasta XP.'
-        ); item = 'twilightforest:uncrafting_table' }
+        @{ t = 'Colinas ocas'; depois = 'Entrar no crepúsculo'; d = @(
+            'As &eColinas Ocas&r (pequena, média e grande) são montes de terra com uma entrada. Comece pela &eColina Oca Pequena&r.'
+            ''
+            'Entre e explore por dentro.'
+            ''
+            'Objetivo: entrar em uma Colina Oca Pequena.'
+        ); estrutura = 'twilightforest:small_hollow_hill' }
+        @{ t = 'Ironwood'; depois = 'Entrar no crepúsculo'; d = @(
+            '{image:twilightforest:textures/item/ironwood_ingot.png width:32 height:32 align:center}'
+            'A &eBarra de Madeira-Ferro&r (ironwood) é o primeiro metal da floresta. Você faz ela na fornalha com &eMadeira-ferro bruta&r.'
+            ''
+            'Aperte &eR&r na barra para ver a receita completa.'
+            ''
+            'Objetivo: 4 Barras de Madeira-Ferro.'
+        ); item = 'twilightforest:ironwood_ingot'; q = 4 }
         @{ t = 'Equipamento de viajante'; depois = 'Entrar no crepúsculo'; opcional = $true; d = @(
-            'Faça uma peça de &earmadura de viajante&r, leve e barata para o começo.'
+            'A &earmadura de viajante&r (Traveller''s) é feita com couro curtido (&eTanned Leather&r) e fio.'
+            ''
+            'Aperte &eR&r em Traveller''s Boots para ver a receita.'
+            ''
+            'Objetivo: fazer uma peça de equipamento de viajante.'
         ); conquista = 'twilightforest:craft_travellers_gear' }
-        @{ t = 'Colinas ocas'; depois = 'Entrar no crepúsculo'; opcional = $true; d = @(
-            'As &ecolinas ocas&r têm minério e baús, guardados por bichos. Vença o guardião de uma colina pequena.'
-        ); conquista = 'twilightforest:hill1' }
-        @{ t = 'Naga'; depois = 'Entrar no crepúsculo'; marco = $true; sub = 'Chefe 1'; d = @(
-            'A &eNaga&r é uma cobra gigante que vive em um &epátio de pedra&r. Desvie das investidas e bata nas costas.'
+        @{ t = 'Mesa de desmontar'; depois = 'Minoshroom'; opcional = $true; d = @(
+            'A &eBancada de Desfabricação&r (Uncrafting Table) desfaz itens e devolve os materiais. Ela também recria, repara e passa encantamento entre peças.'
             ''
-            'Ela deixa &eescamas de naga&r, que abrem a barreira da torre do Lich.'
-        ); conquista = 'twilightforest:progress_naga' }
+            'Para fazer, você precisa de um &eFoco do Mapa de Labirinto&r, que o Minogumelo às vezes solta.'
+            ''
+            'Objetivo: fazer a Bancada de Desfabricação.'
+        ); item = 'twilightforest:uncrafting_table' }
+        @{ t = 'Corvo'; depois = 'Entrar no crepúsculo'; d = @(
+            'O &eCorvo&r é um pássaro da floresta. Ele solta &epenas de corvo&r, usadas no mapa mágico.'
+            ''
+            'Objetivo: olhar um corvo.'
+        ); olhaBicho = 'twilightforest:raven' }
+        @{ t = 'Pena de corvo'; depois = 'Corvo'; d = @(
+            'Derrote corvos para pegar uma &ePena de Corvo&r.'
+            ''
+            'Objetivo: 1 Pena de Corvo.'
+        ); item = 'twilightforest:raven_feather' }
+        @{ t = 'Torchberries'; depois = 'Pena de corvo'; d = @(
+            'As &eBagas de Tocha&r (torchberries) crescem em plantas da floresta e brilham. Colha da planta.'
+            ''
+            'Objetivo: 1 Baga de Tocha.'
+        ); item = 'twilightforest:torchberries' }
+        @{ t = 'Foco do mapa'; depois = 'Torchberries'; d = @(
+            '{image:twilightforest:textures/item/magic_map_focus.png width:32 height:32 align:center}'
+            'O &eFoco do Mapa Mágico&r leva 1 pena de corvo, 1 baga de tocha e 1 pó de glowstone. É só juntar os três na bancada de trabalho.'
+            ''
+            'Objetivo: fazer o Foco do Mapa Mágico.'
+        ); conquista = 'twilightforest:magic_map_focus' }
+        @{ t = 'Mapa mágico'; depois = 'Foco do mapa'; marco = $true; sub = 'Ache os chefes'; d = @(
+            'O &eMapa Mágico&r ajuda a &eachar as estruturas&r da floresta. Faça com o foco no meio e 8 papéis em volta (aperte &eR&r no mapa para ver).'
+            ''
+            'Segure o mapa e ande: ele vai se preenchendo.'
+            ''
+            'Objetivo: fazer o Mapa Mágico.'
+        ); conquista = 'twilightforest:magic_map' }
+        @{ t = 'Pátio da Naga'; depois = 'Mapa mágico'; d = @(
+            'Use o mapa para achar o &ePátio da Naga&r, uma área aberta na floresta onde vive o chefe.'
+            ''
+            'Objetivo: chegar ao Pátio da Naga.'
+        ); estrutura = 'twilightforest:naga_courtyard' }
+        @{ t = 'Naga'; depois = 'Pátio da Naga'; marco = $true; forma = 'diamond'; sub = 'Chefe 1'; d = @(
+            'A &eNaga&r é uma cobra gigante. Fique longe do corpo dela e bata quando ela passar.'
+            ''
+            'Ela solta &eEscamas da Naga&r, que abrem a barreira da torre do Lich.'
+            ''
+            'Objetivo: derrotar a Naga.'
+        ); mata = 'twilightforest:naga' }
         @{ t = 'Armadura de naga'; depois = 'Naga'; opcional = $true; d = @(
-            'Com as escamas você faz &epeitoral e calças de naga&r.'
+            'Com as escamas você faz a &eTúnica de Escama da Naga&r e as &eCalças de Escama da Naga&r.'
+            ''
+            'Aperte &eR&r em cada peça para ver a receita.'
+            ''
+            'Objetivo: fazer a túnica e as calças de Escama da Naga.'
         ); conquista = 'twilightforest:naga_armors' }
-        @{ t = 'Lich'; depois = 'Naga'; marco = $true; sub = 'Chefe 2'; d = @(
-            'O &eLich&r mora no topo de uma torre. Quebre os escudos dele antes de atacar.'
+        @{ t = 'Torre do Lich'; depois = 'Naga'; d = @(
+            'A &eTorre do Lich&r é alta e tem uma barreira mágica. Com a Escama da Naga você passa. Suba até o topo.'
             ''
-            'Ele deixa um &ecetro&r. Ter um cetro libera o pântano, a floresta escura e a neve.'
-        ); conquista = 'twilightforest:progress_lich' }
+            'Objetivo: chegar à Torre do Lich.'
+        ); estrutura = 'twilightforest:lich_tower' }
+        @{ t = 'Lich'; depois = 'Torre do Lich'; marco = $true; forma = 'diamond'; sub = 'Chefe 2'; d = @(
+            'O &eLich&r mora no topo da torre.'
+            ''
+            '&cPerigo:&r ele ataca de longe e chama ajudantes.'
+            ''
+            'Ele solta um &ecetro&r. Os cetros protegem de perigos de outras regiões: os mosquitos do pântano, a escuridão da floresta negra e o frio da floresta de neve.'
+            ''
+            'Objetivo: derrotar o Lich.'
+        ); mata = 'twilightforest:lich' }
         @{ t = 'Quatro cetros'; depois = 'Lich'; opcional = $true; d = @(
-            'Junte os &equatro cetros&r do Lich.'
+            'Junte os &equatro cetros&r: do Crepúsculo, da Drenagem de Vida, Zumbi e da Fortificação.'
+            ''
+            'O Lich solta um deles. Aperte &eU&r em cada cetro para ver de onde vem.'
+            ''
+            'Objetivo: ter os quatro cetros.'
         ); conquista = 'twilightforest:lich_scepters' }
-        @{ t = 'Estrogonofe de Meef'; depois = 'Lich'; sub = 'Labirinto do pântano'; d = @(
-            'No fundo do &elabirinto&r do pântano vive o &eMinoshroom&r. Ele deixa o &eestrogonofe de Meef&r.'
+        @{ t = 'Labirinto do minotauro'; depois = 'Lich'; sub = 'No pântano'; d = @(
+            'O &eLabirinto&r fica no pântano, embaixo da terra, e é feito de pedra. Leve tochas para não se perder.'
             ''
-            'Comer o estrogonofe protege do calor do &epântano de fogo&r.'
-        ); conquista = 'twilightforest:progress_labyrinth' }
-        @{ t = 'Hidra'; depois = 'Estrogonofe de Meef'; marco = $true; sub = 'Chefe do pântano de fogo'; d = @(
-            'A &eHidra&r tem três cabeças. Leve &eresistência ao fogo&r e acerte as cabeças quando abrirem a boca.'
-        ); conquista = 'twilightforest:progress_hydra' }
+            'Objetivo: entrar no Labirinto.'
+        ); estrutura = 'twilightforest:labyrinth' }
+        @{ t = 'Minoshroom'; depois = 'Labirinto do minotauro'; marco = $true; forma = 'diamond'; sub = 'Chefe 3'; d = @(
+            'No fundo do labirinto vive o &eMinogumelo&r (Minoshroom), um minotauro de cogumelo.'
+            ''
+            'Ele solta o &eEstrogonofe de Carne&r e às vezes o Machado de Minotauro de Diamante.'
+            ''
+            'Objetivo: derrotar o Minogumelo.'
+        ); mata = 'twilightforest:minoshroom' }
+        @{ t = 'Estrogonofe de Meef'; depois = 'Minoshroom'; forma = 'heart'; d = @(
+            'O &eEstrogonofe de Carne&r (Meef Stroganoff) é solto pelo Minogumelo.'
+            ''
+            'Comer ele prepara o corpo para o calor do &ePântano de Fogo&r. A conquista se chama &aO Poderoso Estrogonofe&r.'
+            ''
+            'Objetivo: ter um Estrogonofe de Carne.'
+        ); item = 'twilightforest:meef_stroganoff' }
+        @{ t = 'Covil da Hidra'; depois = 'Estrogonofe de Meef'; sub = 'Pântano de fogo'; d = @(
+            'O &eCovil da Hidra&r fica no &ePântano de Fogo&r. Coma o estrogonofe antes de entrar.'
+            ''
+            'Objetivo: chegar ao Covil da Hidra.'
+        ); estrutura = 'twilightforest:hydra_lair' }
+        @{ t = 'Hidra'; depois = 'Covil da Hidra'; marco = $true; forma = 'diamond'; sub = 'Chefe 4'; d = @(
+            'A &eHidra&r é um chefe grande com várias cabeças.'
+            ''
+            '&cPerigo:&r o Pântano de Fogo queima. Leve comida.'
+            ''
+            'Ela solta &eSangue Ardente&r e costela de Hidra.'
+            ''
+            'Objetivo: derrotar a Hidra.'
+        ); mata = 'twilightforest:hydra' }
         @{ t = 'Ferramentas de fogo'; depois = 'Hidra'; opcional = $true; d = @(
-            'O sangue da Hidra faz os &elingotes de fogo&r: ferramentas e armadura que queimam o inimigo.'
+            'Com o &eSangue Ardente&r e ferro você faz a &eBarra Ardente&r (aperte &eR&r para ver). Ela vira ferramentas e armadura que queimam o inimigo.'
+            ''
+            'A conquista &aGalões de Sangue e Lágrimas&r pede a armadura completa e também a picareta ou a espada ardente.'
+            ''
+            'Objetivo: fazer o conjunto ardente.'
         ); conquista = 'twilightforest:fiery_set' }
-        @{ t = 'Cavaleiros fantasmas'; depois = 'Lich'; sub = 'Floresta escura'; d = @(
-            'Na &efloresta escura&r fica a tumba dos &ecavaleiros fantasmas&r. Vença todos.'
+    ) }
+    @{ t = 'Twilight Forest 2: torres e gelo'; g = 'Dimensões'; icone = 'twilightforest:knightmetal_ingot'; sub = 'Floresta escura, neve e planaltos'; m = @(
+        @{ t = 'Três caminhos'; depois = 'Twilight Forest > Lich'; marco = $true; sub = 'Comece por aqui'; d = @(
+            'Depois do Lich a floresta abre dois caminhos novos: a &eFloresta Sombria&r (cavaleiros e torre negra) e a &eFloresta Nevada&r (Iéti e palácio). Você pode fazer em qualquer ordem.'
             ''
-            'Isso libera as máquinas da &etorre de carminita&r.'
+            'Vencer o Ur-Ghast, a Rainha da Neve e a Hidra abre os &ePlanaltos&r.'
+            ''
+            'Quando terminar de ler, clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Floresta escura'; depois = 'Três caminhos'; d = @(
+            'A &eFloresta Sombria&r tem árvores escuras que bloqueiam a luz. Monstros aparecem mesmo de dia.'
+            ''
+            '&cLeve tochas e uma arma boa.&r'
+            ''
+            'Objetivo: visitar a Floresta Sombria.'
+        ); bioma = 'twilightforest:dark_forest' }
+        @{ t = 'Fortaleza dos cavaleiros'; depois = 'Floresta escura'; d = @(
+            'A &eFortaleza do Cavaleiro&r fica dentro da Floresta Sombria. Explore a floresta a pé até o jogo avisar a estrutura.'
+            ''
+            'Objetivo: entrar na Fortaleza do Cavaleiro.'
+        ); estrutura = 'twilightforest:knight_stronghold' }
+        @{ t = 'Cavaleiros fantasmas'; depois = 'Fortaleza dos cavaleiros'; forma = 'diamond'; d = @(
+            'Na fortaleza vivem os &eCavaleiros Espectrais&r, chefes que deixam um troféu. Derrote todos eles.'
+            ''
+            'Isso libera os aparelhos da &etorre de carminite&r (a Torre Negra).'
+            ''
+            'Objetivo: derrotar todos os cavaleiros espectrais.'
         ); conquista = 'twilightforest:progress_knights' }
-        @{ t = 'Ur-Ghast'; depois = 'Cavaleiros fantasmas'; marco = $true; sub = 'Chefe da torre escura'; d = @(
-            'No topo da &etorre escura&r, mate os ghasts em volta da armadilha e ative ela para puxar o &eUr-Ghast&r do céu.'
-        ); conquista = 'twilightforest:progress_ur_ghast' }
-        @{ t = 'Yeti alfa'; depois = 'Lich'; sub = 'Floresta de neve'; d = @(
-            'Na caverna da floresta de neve vive o &eYeti alfa&r. O pelo dele protege do frio do &eglaciar&r.'
-        ); conquista = 'twilightforest:progress_yeti' }
-        @{ t = 'Rainha da Neve'; depois = 'Yeti alfa'; marco = $true; sub = 'Palácio da Aurora'; d = @(
-            'No topo do &ePalácio da Aurora&r, no glaciar, está a &eRainha da Neve&r.'
-        ); conquista = 'twilightforest:progress_glacier' }
-        @{ t = 'Planaltos'; depois = @('Hidra', 'Ur-Ghast', 'Rainha da Neve'); marco = $true; sub = 'Fim da chuva ácida'; d = @(
-            'Vencer a Hidra, o Ur-Ghast e a Rainha da Neve limpa a chuva ácida e abre os &eplanaltos&r.'
-        ); conquista = 'twilightforest:progress_merge' }
-        @{ t = 'Pé de feijão'; depois = 'Planaltos'; d = @(
-            'Nas cavernas dos trolls ache os &efeijões mágicos&r e plante na terra brilhante embaixo das nuvens. Suba até os &egigantes&r.'
-        ); conquista = 'twilightforest:beanstalk' }
-        @{ t = 'Lâmpada de cinzas'; depois = 'Pé de feijão'; marco = $true; d = @(
-            'Pegue o que o gigante deixa, volte às cavernas dos trolls e ache a &elâmpada de cinzas&r: ela queima as barreiras de espinhos.'
+        @{ t = 'Knightmetal'; depois = 'Cavaleiros fantasmas'; d = @(
+            'Os monstros da fortaleza deixam &eFragmentos de Armadura&r. Junte 9 deles na bancada para fazer um &eConjunto de Fragmentos de Armadura&r e leve ele ao forno.'
             ''
-            '&7Por enquanto este é o fim da história do Twilight. O resto dos planaltos ainda está em construção no mod.'
+            'O resultado é a &eBarra de Metal de Cavaleiro&r, usada em ferramentas e armadura fortes. Aperte &eR&r na barra para ver as receitas.'
+            ''
+            'Objetivo: 1 barra de metal de cavaleiro.'
+        ); item = 'twilightforest:knightmetal_ingot' }
+        @{ t = 'Torre escura'; depois = 'Cavaleiros fantasmas'; d = @(
+            'A &eTorre Negra&r fica no centro da Floresta Sombria e tem armadilhas dentro. Leve armadura e poções.'
+            ''
+            'Objetivo: chegar à Torre Negra.'
+        ); estrutura = 'twilightforest:dark_tower' }
+        @{ t = 'Ur-Ghast'; depois = 'Torre escura'; marco = $true; forma = 'diamond'; sub = 'Chefe da torre escura'; d = @(
+            'No topo da torre, mate os ghasts que rodeiam a &eArmadilha de Ghast&r e ative ela. Isso puxa o &eUr-Ghast&r do céu.'
+            ''
+            'Depois de derrotar o chefe, toque nas lágrimas vermelhas dele para registrar o progresso.'
+            ''
+            'Objetivo: derrotar o Ur-Ghast.'
+        ); mata = 'twilightforest:ur_ghast' }
+        @{ t = 'Floresta de neve'; depois = 'Três caminhos'; d = @(
+            'A &eFloresta Nevada&r é fria e silenciosa. Leve comida e luz.'
+            ''
+            'Objetivo: visitar a Floresta Nevada.'
+        ); bioma = 'twilightforest:snowy_forest' }
+        @{ t = 'Caverna do Yeti'; depois = 'Floresta de neve'; d = @(
+            'A &eCaverna do Iéti&r fica na Floresta Nevada.'
+            ''
+            'Os &eIétis&r de dentro soltam &ePelo Ártico&r, que serve para a armadura.'
+            ''
+            'Objetivo: entrar na Caverna do Iéti.'
+        ); estrutura = 'twilightforest:yeti_cave' }
+        @{ t = 'Yeti alfa'; depois = 'Caverna do Yeti'; forma = 'diamond'; sub = 'Floresta de neve'; d = @(
+            'Na caverna vive o &eIéti Alfa&r. Ele solta &ePelo de Iéti Alfa&r, que protege do frio da &eGeleira&r.'
+            ''
+            'Leve armadura e comida. Fique em movimento e bata de longe quando puder.'
+            ''
+            'Objetivo: derrotar o Iéti Alfa.'
+        ); mata = 'twilightforest:alpha_yeti' }
+        @{ t = 'Armadura ártica'; depois = 'Yeti alfa'; opcional = $true; d = @(
+            'O &ePelo Ártico&r (dos Iétis e Lobos do Inverno) vira armadura. A &eJaqueta Ártica&r usa 8 pelos.'
+            ''
+            'Aperte &eR&r na jaqueta no JEI para ver o desenho na bancada.'
+            ''
+            'Objetivo: fazer a Jaqueta Ártica.'
+        ); item = 'twilightforest:arctic_chestplate' }
+        @{ t = 'Palácio da Aurora'; depois = 'Yeti alfa'; d = @(
+            'O &ePalácio Aurora&r fica na &eGeleira do Crepúsculo&r. Explore a neve a pé até o jogo avisar a estrutura.'
+            ''
+            'Objetivo: chegar ao Palácio Aurora.'
+        ); estrutura = 'twilightforest:aurora_palace' }
+        @{ t = 'Rainha da Neve'; depois = 'Palácio da Aurora'; marco = $true; forma = 'diamond'; sub = 'Chefe do palácio'; d = @(
+            'No topo do palácio está a &eRainha da Neve&r. Leve armadura boa e poções.'
+            ''
+            'Objetivo: derrotar a Rainha da Neve.'
+        ); mata = 'twilightforest:snow_queen' }
+        @{ t = 'Planaltos'; depois = @('Ur-Ghast', 'Rainha da Neve', 'Twilight Forest > Hidra'); marco = $true; sub = 'Fim da chuva ácida'; d = @(
+            'Matar o &eUr-Ghast&r, a &eRainha da Neve&r e a &eHidra&r limpa a chuva ácida e abre os &ePlanaltos do Crepúsculo&r.'
+            ''
+            'Objetivo: abrir os Planaltos.'
+        ); conquista = 'twilightforest:progress_merge' }
+        @{ t = 'Cavernas dos trolls'; depois = 'Planaltos'; d = @(
+            'As &eCavernas dos Trolls&r ficam nos Planaltos do Crepúsculo. Lá vivem os &eTrolls&r.'
+            ''
+            'Mate um troll para ganhar os &eFeijões Mágicos&r.'
+            ''
+            'Objetivo: entrar em uma Caverna dos Trolls.'
+        ); estrutura = 'twilightforest:troll_cave' }
+        @{ t = 'Pé de feijão'; depois = 'Cavernas dos trolls'; d = @(
+            'Use os &eFeijões Mágicos&r no solo luminoso embaixo das nuvens. Um &ePé de Feijão Enorme&r cresce e leva você até as nuvens.'
+            ''
+            'Objetivo: subir o Pé de Feijão.'
+        ); conquista = 'twilightforest:beanstalk' }
+        @{ t = 'Gigante'; depois = 'Pé de feijão'; d = @(
+            'Nas nuvens vivem os &eMineiros Gigantes&r. Derrote um e pegue a &ePicareta do Gigante&r que ele solta.'
+            ''
+            'Objetivo: derrotar um Mineiro Gigante.'
+        ); mata = 'twilightforest:giant_miner' }
+        @{ t = 'Lâmpada de cinzas'; depois = 'Gigante'; marco = $true; d = @(
+            'Volte às Cavernas dos Trolls com a picareta e procure o cofre dos trolls. Lá dentro está a &eLâmpada de Cinzas&r, que queima as barreiras de espinhos.'
+            ''
+            '&7Por enquanto este é o fim da história do Twilight. O resto dos Planaltos ainda está em construção no mod.&r'
+            ''
+            'Objetivo: pegar a Lâmpada de Cinzas.'
         ); conquista = 'twilightforest:progress_troll' }
+        @{ t = 'Labirinto de sebes'; depois = 'Três caminhos'; opcional = $true; d = @(
+            'O &eLabirinto de Cobertura&r tem baús e &eAranhas de Cobertura&r. Ele aparece em bosques e florestas comuns da dimensão.'
+            ''
+            'Objetivo: entrar no Labirinto de Cobertura.'
+        ); estrutura = 'twilightforest:hedge_maze' }
     ) }
     @{ t = 'Undergarden'; g = 'Dimensões'; icone = 'undergarden:catalyst'; sub = 'Um mundo escuro embaixo de tudo'; m = @(
-        @{ t = 'Catalisador'; marco = $true; d = @(
-            'O &ecatalisador&r abre o portal. Veja a receita com &eR&r no JEI.'
+        @{ t = 'O Undergarden'; marco = $true; sub = 'Uma dimensão nova'; d = @(
+            'O &eUndergarden&r é uma dimensão &eescura&r, embaixo de tudo, com cavernas, cogumelos gigantes e criaturas podres.'
             ''
-            'Faça uma moldura de &etijolos de pedra&r no formato do portal do Nether e use o catalisador nela.'
+            'Ele tem metais próprios, armas novas e chefes. Leve armadura de ferro ou melhor, comida e muitas tochas.'
+            ''
+            'Quando terminar de ler, clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Catalisador'; depois = 'O Undergarden'; d = @(
+            '{image:undergarden:textures/item/catalyst.png width:32 height:32 align:center}'
+            'O &eCatalisador&r é a chave do portal. Ele leva &e4 lingotes de cobre&r, &e4 pedras&r e &e1 pérola do Fim&r.'
+            ''
+            'Aperte &eR&r no item no JEI para ver o desenho na bancada.'
+            ''
+            'Objetivo: fazer o Catalisador.'
         ); item = 'undergarden:catalyst' }
         @{ t = 'Entrar no Undergarden'; depois = 'Catalisador'; d = @(
-            'Um mundo &eescuro&r e cheio de criaturas podres. Leve &etochas&r, comida e armadura.'
-        ); dim = 'undergarden:undergarden' }
+            'Monte uma moldura no formato do portal do Nether com &etijolos de pedra&r (ou tijolos de ardósia, entre outros). Segure o Catalisador e clique com o &ebotão direito&r na moldura.'
+            ''
+            'Se o portal não acender, confira se a moldura está completa e só com blocos permitidos.'
+            ''
+            'Lá é escuro o tempo todo. Ponha &etochas&r por onde passar para achar a volta.'
+            ''
+            'Objetivo: entrar no Undergarden.'
+        ); dim = 'undergarden:undergarden'; p = 'minecraft:torch'; n = 16 }
+        @{ t = 'Cuidado com os podres'; depois = 'Entrar no Undergarden'; d = @(
+            'Os &ePodres&r são os monstros do Undergarden. O &ePodrito&r é o mais fraco deles.'
+            ''
+            'Olhe para um Podrito de longe. Depois decida se enfrenta ou foge.'
+            ''
+            'Objetivo: olhar para um Podrito.'
+        ); olhaBicho = 'undergarden:rotling' }
         @{ t = 'Estilingue'; depois = 'Entrar no Undergarden'; d = @(
-            'O &eestilingue&r atira pedrinhas, frutas e outras coisas que você acha por lá.'
+            'O &eEstilingue&r atira &eseixos&r e outras munições que você acha por lá. Ele faz o dano de longe.'
+            ''
+            'A receita pede um &eGalho Retorcido&r (cai das folhas de madeira ondulante) e gravetos. Aperte &eR&r no JEI.'
+            ''
+            'Objetivo: fazer o Estilingue.'
         ); item = 'undergarden:slingshot' }
-        @{ t = 'Feijões'; depois = 'Entrar no Undergarden'; opcional = $true; d = @(
-            'Colha um pé de &efeijões do Undergarden&r: comida para a viagem.'
-        ); conquista = 'undergarden:undergarden/underbeans' }
-        @{ t = 'Abóbora roxa'; depois = 'Entrar no Undergarden'; opcional = $true; d = @(
-            'Plante uma semente de &egloomgourd&r, a abóbora roxa do Undergarden.'
-        ); conquista = 'undergarden:undergarden/plant_gloomgourd' }
-        @{ t = 'Negociar com Stoneborn'; depois = 'Entrar no Undergarden'; opcional = $true; d = @(
-            'Os &eStoneborn&r são gigantes de pedra que negociam. Troque algo com um deles.'
-        ); conquista = 'undergarden:undergarden/stoneborn_trade' }
-        @{ t = 'Cloggrum'; depois = 'Entrar no Undergarden'; d = @(
-            'O &ecloggrum&r é o primeiro metal do Undergarden: ferramentas e armadura.'
+        @{ t = 'Primeiro tiro'; depois = 'Estilingue'; d = @(
+            'Segure o &ebotão direito&r para esticar o estilingue e solte para atirar. Os &eseixos de rocha das profundezas&r são a munição mais fácil.'
+            ''
+            'Objetivo: atirar um seixo em algo.'
+        ); conquista = 'undergarden:undergarden/shoot_slingshot' }
+        @{ t = 'Minério'; depois = 'Entrar no Undergarden'; d = @(
+            'A pedra do Undergarden se chama &eRocha das Profundezas&r e guarda minérios que não existem lá em cima. Cave com a sua melhor picareta.'
+            ''
+            'Objetivo: pegar qualquer minério do Undergarden.'
+        ); conquista = 'undergarden:undergarden/mine_ore' }
+        @{ t = 'Cloggrum'; depois = 'Minério'; marco = $true; sub = 'Metais do Undergarden'; d = @(
+            '{image:undergarden:textures/item/cloggrum_ingot.png width:32 height:32 align:center}'
+            'O &eObstrúmio&r é o primeiro metal do Undergarden. O minério solta obstrúmio bruto: leve ao forno ou à fornalha de minérios.'
+            ''
+            'Com ele você faz ferramentas, armadura e um escudo.'
+            ''
+            'Objetivo: 4 lingotes de obstrúmio.'
         ); item = 'undergarden:cloggrum_ingot'; q = 4 }
-        @{ t = 'Froststeel'; depois = 'Cloggrum'; d = @(
-            'O &efroststeel&r é um metal gelado: as armas &adeixam o inimigo lento&r.'
+        @{ t = 'Armadura de cloggrum'; depois = 'Cloggrum'; d = @(
+            'Faça &ecapacete, peitoral, calças e botas&r de obstrúmio. Aperte &eR&r em cada peça no JEI.'
+            ''
+            'Objetivo: vestir a armadura de obstrúmio completa.'
+        ); conquista = 'undergarden:undergarden/cloggrum_armor' }
+        @{ t = 'Froststeel'; depois = 'Armadura de cloggrum'; d = @(
+            'O &eAço Gélido&r vem de um minério que fica na &ePedra dos Calafrios&r (bioma gelado). Derreta o bruto como o obstrúmio.'
+            ''
+            'Objetivo: 1 lingote de aço gélido.'
         ); item = 'undergarden:froststeel_ingot' }
         @{ t = 'Utherium'; depois = 'Cloggrum'; d = @(
-            'O cristal de &eutherium&r faz armas &afortes contra as criaturas podres&r.'
+            'O minério de &eutherium&r solta um &eAglomerado Utárico&r. Você também faz um juntando 9 &eFragmentos Utáricos&r na bancada.'
             ''
-            '&cCuidado:&r mexer com utherium pode passar a &einfecção utérica&r. Ache um jeito de segurar ela.'
-        ); item = 'undergarden:utherium_crystal' }
+            '&cCuidado:&r o Undergarden tem uma &einfecção utárica&r. Fique longe dos blocos de crescimento de utherium.'
+            ''
+            'Objetivo: pegar 1 aglomerado utárico.'
+        ); item = 'undergarden:utheric_cluster' }
         @{ t = 'Tocha de fragmento'; depois = 'Utherium'; opcional = $true; d = @(
-            'A &etocha de fragmento&r machuca as criaturas podres que chegam perto.'
+            'A &eTocha de Fragmento&r leva um Fragmento Utárico e um graveto. Aperte &eR&r no item no JEI.'
+            ''
+            'Objetivo: fazer uma Tocha de Fragmento.'
         ); item = 'undergarden:shard_torch' }
         @{ t = 'Catacumbas'; depois = 'Cloggrum'; d = @(
-            'Ache as &ecatacumbas&r: corredores antigos guardados pelos &eesquecidos&r.'
-        ); conquista = 'undergarden:undergarden/catacombs' }
-        @{ t = 'Guardião esquecido'; depois = 'Catacumbas'; marco = $true; sub = 'Chefe'; d = @(
-            'Vença um &eGuardião Esquecido&r. Ele deixa pepitas para o &elingote esquecido&r.'
-        ); conquista = 'undergarden:undergarden/kill_forgotten_guardian' }
+            'As &eCatacumbas&r são corredores antigos com baús de tesouro. Dentro vivem os &eEsquecidos&r.'
+            ''
+            '&cLeve armadura boa:&r eles batem forte.'
+            ''
+            'Objetivo: achar as Catacumbas.'
+        ); estrutura = 'undergarden:catacombs' }
+        @{ t = 'Molde de ferreiro'; depois = 'Catacumbas'; d = @(
+            'Nos baús das catacumbas dá para achar o &eMolde de Ferraria&r esquecido. Ele é usado na &emesa de ferraria&r para melhorar ferramentas de obstrúmio.'
+            ''
+            'Objetivo: pegar o Molde de Ferraria esquecido.'
+        ); item = 'undergarden:forgotten_upgrade_smithing_template' }
+        @{ t = 'Guardião esquecido'; depois = 'Molde de ferreiro'; marco = $true; forma = 'diamond'; sub = 'Chefe'; d = @(
+            'O &eGuardião Esquecido&r protege as catacumbas. É um chefe perigoso: leve armadura, poções e use o estilingue de longe.'
+            ''
+            'Se você matar ele, ele solta de 4 a 16 &epepitas esquecidas&r.'
+            ''
+            'Objetivo: derrotar um Guardião Esquecido.'
+        ); mata = 'undergarden:forgotten_guardian' }
         @{ t = 'Lingote esquecido'; depois = 'Guardião esquecido'; d = @(
-            'O &elingote esquecido&r melhora as ferramentas de cloggrum: as &aferramentas esquecidas&r são as melhores do Undergarden.'
+            'Junte 9 pepitas do guardião na bancada para fazer o &eLingote Esquecido&r.'
+            ''
+            'Objetivo: fazer 1 Lingote Esquecido.'
         ); item = 'undergarden:forgotten_ingot' }
-        @{ t = 'As profundezas'; depois = 'Lingote esquecido'; marco = $true; d = @(
-            'Quebre a barreira de &edreadrock&r no fundo do Undergarden e entre nas &eprofundezas&r.'
-        ); conquista = 'undergarden:undergarden/enter_depths' }
-        @{ t = 'Infusor'; depois = 'As profundezas'; d = @(
-            'O &einfusor&r é a máquina das profundezas. Veja o que ele faz com &eU&r no JEI.'
+        @{ t = 'Picareta esquecida'; depois = 'Lingote esquecido'; d = @(
+            'Na &emesa de ferraria&r, ponha o molde, uma picareta de obstrúmio e o lingote esquecido. A &ePicareta Esquecida&r quebra blocos que as outras não quebram.'
+            ''
+            'Objetivo: fazer uma Picareta Esquecida.'
+        ); item = 'undergarden:forgotten_pickaxe' }
+        @{ t = 'As profundezas'; depois = 'Lingote esquecido'; marco = $true; sub = 'O fundo do mundo'; d = @(
+            'No fundo do Undergarden há uma barreira de &ePavorrocha&r. Só ferramentas esquecidas quebram ela. Quebre e entre nas &eProfundezas&r.'
+            ''
+            'Lá tem minérios raros. &cOs podres são mais fortes.&r'
+            ''
+            'Objetivo: entrar nas Profundezas.'
+        ); bioma = 'undergarden:depths' }
+        @{ t = 'Rogdorium'; depois = 'As profundezas'; d = @(
+            'O &eRogdório&r vem de um minério em &ePavorrocha&r, e só ferramentas esquecidas quebram ela. Ele é usado no infusor.'
+            ''
+            'Objetivo: pegar 1 rogdório.'
+        ); item = 'undergarden:rogdorium' }
+        @{ t = 'Infusor'; depois = 'Rogdorium'; marco = $true; sub = 'Purificar e infundir'; d = @(
+            '{image:undergarden:textures/block/infuser_inactive.png width:48 height:48 align:center}'
+            'O &eInfusor&r usa rogdório para transformar itens. Ele leva um &eAglomerado Utárico&r, pavorrocha e rogdório para ser feito.'
+            ''
+            'Veja o que ele faz apertando &eU&r no JEI.'
+            ''
+            'Objetivo: fazer o Infusor.'
         ); item = 'undergarden:infuser' }
+        @{ t = 'Cristal de utherium'; depois = 'Infusor'; d = @(
+            'Ponha o &eAglomerado Utárico&r no infusor junto com o rogdório. O resultado é o &eCristal de Utherium&r.'
+            ''
+            'Objetivo: 1 cristal de utherium.'
+        ); item = 'undergarden:utherium_crystal' }
         @{ t = 'Acampamento dos Denizens'; depois = 'As profundezas'; opcional = $true; d = @(
-            'Ache um acampamento dos &eDenizens&r, o povo das profundezas.'
-        ); conquista = 'undergarden:undergarden/enter_denizen_camp' }
+            'Os &eCidadãos&r (Denizens) são o povo do Undergarden. Procure um acampamento deles.'
+            ''
+            '&cNão quebre a fogueira:&r eles ficam bravos.'
+            ''
+            'Objetivo: achar um acampamento de Cidadãos.'
+        ); estrutura = 'undergarden:denizen_camp' }
+        @{ t = 'Feijões'; depois = 'Entrar no Undergarden'; opcional = $true; forma = 'heart'; d = @(
+            'O &eFeijão Subterrâneo&r cresce em &earbustos&r e serve de comida para a viagem.'
+            ''
+            'Objetivo: achar um arbusto de feijões subterrâneos.'
+        ); conquista = 'undergarden:undergarden/underbeans' }
+        @{ t = 'Abóbora roxa'; depois = 'Feijões'; opcional = $true; d = @(
+            'O &eJerimum Deprimido&r é a abóbora do Undergarden. Plante a semente como a de abóbora e espere o talo crescer.'
+            ''
+            'Objetivo: plantar uma semente de jerimum deprimido.'
+        ); conquista = 'undergarden:undergarden/plant_gloomgourd' }
+        @{ t = 'Negociar com Stoneborn'; depois = 'Entrar no Undergarden'; opcional = $true; d = @(
+            'Os &ePedrudos&r (Stoneborn) fazem trocas. Clique com o botão direito em um deles para ver o que ele quer.'
+            ''
+            'Objetivo: fazer uma troca com um Pedrudo.'
+        ); conquista = 'undergarden:undergarden/stoneborn_trade' }
     ) }
-    @{ t = 'Espaço'; g = 'Dimensões'; icone = 'ad_astra:tier_1_rocket'; sub = 'Foguetes, oxigênio e outros planetas'; m = @(
-        @{ t = 'Gerador a carvão'; marco = $true; sub = 'Energia'; d = @(
-            'As máquinas do &eAd Astra&r gastam energia. O começo mais simples é o &egerador a carvão&r.'
+    @{ t = 'Espaço'; g = 'Dimensões'; icone = 'ad_astra:tier_1_rocket'; sub = 'Energia, aço, combustível e o primeiro foguete'; m = @(
+        @{ t = 'Rumo ao espaço'; marco = $true; sub = 'Ad Astra'; d = @(
+            'O &eAd Astra&r leva você para fora do planeta. O caminho é: &benergia&r, chapas, &eaço&r, combustível, &efoguete&r e Lua.'
             ''
-            'Ligue as máquinas com cabos e veja as receitas com &eR&r no JEI.'
-        ); item = 'ad_astra:coal_generator' }
-        @{ t = 'Astrodux'; depois = 'Gerador a carvão'; opcional = $true; sub = 'Tutorial do Ad Astra'; d = @(
-            'O &eAstrodux&r é o manual do Ad Astra: foguetes, combustível, trajes, estações e cada planeta.'
+            'É um capítulo longo: faça uma missão por vez. O capítulo seguinte continua até os outros planetas.'
             ''
-            'Pegue o seu como prêmio desta missão.'
+            'Os nomes dos itens do Ad Astra aparecem em inglês no jogo. Aperte &eR&r em um item no JEI para ver a receita.'
+            ''
+            'Quando terminar de ler, clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Astrodux'; depois = 'Rumo ao espaço'; opcional = $true; sub = 'Tutorial do Ad Astra'; d = @(
+            'O &eAstrodux&r é o livro-guia do Ad Astra: o primeiro lançamento, a Lua, Marte e os planetas quentes.'
+            ''
+            'Pegue o seu como prêmio desta missão. Clique direito com o livro na mão para abrir.'
+            ''
+            'Clique em &aConcluir&r.'
         ); p = 'patchouli:guide_book'; livro = 'ad_astra:astrodux' }
-        @{ t = 'Compressor'; depois = 'Gerador a carvão'; d = @(
-            'O &ecompressor&r transforma lingotes em &echapas&r, usadas em quase tudo do foguete.'
-        ); item = 'ad_astra:compressor' }
-        @{ t = 'Aço'; depois = 'Compressor'; d = @(
-            'O &ealto-forno etriônico&r usa energia para fazer &elingote de aço&r.'
-        ); item = 'ad_astra:steel_ingot'; q = 8 }
-        @{ t = 'Bancada da NASA'; depois = 'Aço'; marco = $true; d = @(
-            'A &ebancada da NASA&r monta os foguetes.'
-        ); item = 'ad_astra:nasa_workbench' }
-        @{ t = 'Petróleo'; depois = 'Gerador a carvão'; d = @(
-            'Encha um balde com &epetróleo&r: ele aparece em poças no oceano.'
-        ); item = 'ad_astra:oil_bucket' }
-        @{ t = 'Combustível'; depois = 'Petróleo'; d = @(
-            'A &erefinaria&r transforma petróleo em &ecombustível de foguete&r.'
-        ); item = 'ad_astra:fuel_bucket' }
-        @{ t = 'Traje espacial'; depois = 'Aço'; d = @(
-            'Fora da Terra não tem ar. Faça o traje completo: &ecapacete, traje, calças e botas espaciais&r.'
+        @{ t = 'Gerador a carvão'; depois = 'Rumo ao espaço'; marco = $true; sub = 'Energia'; d = @(
+            'As máquinas do Ad Astra gastam &benergia&r. O jeito mais simples de fazer é o &egerador a carvão&r (Coal Generator).'
             ''
-            'O &ecarregador de oxigênio&r enche o traje.'
+            'Ponha dentro dele algo que queima, como carvão ou madeira, e ele gera energia. Ponha o gerador encostado na máquina e confira a barra de energia na tela dela.'
+            ''
+            'Aperte &eR&r no gerador no JEI para ver a receita.'
+            ''
+            'Objetivo: fazer o gerador a carvão.'
+        ); item = 'ad_astra:coal_generator' }
+        @{ t = 'Compressor'; depois = 'Gerador a carvão'; d = @(
+            'O &ecompressor&r (Compressor) transforma lingotes e blocos em &echapas&r. As chapas entram em quase tudo do foguete.'
+            ''
+            'Ele precisa de &benergia&r: ligue ao gerador. Aperte &eR&r no compressor no JEI para ver a receita.'
+            ''
+            'Objetivo: fazer o compressor.'
+        ); item = 'ad_astra:compressor' }
+        @{ t = 'Chapas de ferro'; depois = 'Compressor'; d = @(
+            'Ponha um &elingote de ferro&r no compressor, com o gerador ligado. Sai 1 &echapa de ferro&r (Iron Plate).'
+            ''
+            'Um bloco de ferro dá 9 chapas de uma vez.'
+            ''
+            'Objetivo: 8 chapas de ferro.'
+        ); item = 'ad_astra:iron_plate'; q = 8 }
+        @{ t = 'Alto-forno etriônico'; depois = 'Chapas de ferro'; d = @(
+            'O &ealto-forno etriônico&r (Etrionic Blast Furnace) é um alto-forno que gasta &benergia&r e tem 4 espaços. É nele que se faz o &eaço&r.'
+            ''
+            'A receita pede chapas de ferro, um alto-forno e redstone. Aperte &eR&r no JEI para ver.'
+            ''
+            'Objetivo: fazer o alto-forno etriônico.'
+        ); item = 'ad_astra:etrionic_blast_furnace' }
+        @{ t = 'Aço'; depois = 'Alto-forno etriônico'; d = @(
+            'O alto-forno etriônico tem dois modos: &eBlasting&r (derrete, como um alto-forno) e &eAlloying&r (liga dois materiais). O modo aparece na tela da máquina.'
+            ''
+            'Troque para &eAlloying&r. Ponha &e1 lingote de ferro&r e &e1 carvão&r para sair 1 &elingote de aço&r. Ligue a máquina na energia.'
+            ''
+            'Objetivo: 8 lingotes de aço.'
+        ); item = 'ad_astra:steel_ingot'; q = 8 }
+        @{ t = 'Bancada da NASA'; depois = 'Aço'; marco = $true; sub = 'Onde nascem os foguetes'; d = @(
+            'A &ebancada da NASA&r (NASA Workbench) é a mesa de fazer foguetes. Clique direito para abrir.'
+            ''
+            'Ela pede &echapas de aço&r, um bloco de aço, mesa de trabalho, tochas de redstone e hastes de ferro. Aperte &eR&r no JEI para ver a receita.'
+            ''
+            'Objetivo: fazer a bancada da NASA.'
+        ); item = 'ad_astra:nasa_workbench' }
+        @{ t = 'Petróleo'; depois = 'Aço'; d = @(
+            'O &epetróleo&r jorra em &epoços de petróleo&r (oil wells) em cima do oceano. Use um balde vazio no petróleo.'
+            ''
+            'Ele não se renova e cada viagem gasta bastante. Junte pelo menos 6 baldes: 3 para ir e 3 para voltar.'
+            ''
+            'Objetivo: encher um balde de petróleo.'
+        ); item = 'ad_astra:oil_bucket' }
+        @{ t = 'Refinaria'; depois = 'Petróleo'; d = @(
+            'A &erefinaria&r (Fuel Refinery) transforma petróleo em combustível. Ligue na energia e ponha o petróleo no espaço da esquerda.'
+            ''
+            'Aperte &eR&r no JEI para ver a receita.'
+            ''
+            'Objetivo: fazer a refinaria.'
+        ); item = 'ad_astra:fuel_refinery' }
+        @{ t = 'Combustível'; depois = 'Refinaria'; d = @(
+            'Refine o petróleo na refinaria e pegue o combustível com um balde vazio (Fuel Bucket).'
+            ''
+            'Para ir e voltar da Lua, você usa 6 baldes: 3 para a ida e 3 para guardar no foguete para a volta.'
+            ''
+            'Objetivo: encher um balde de combustível.'
+        ); item = 'ad_astra:fuel_bucket' }
+        @{ t = 'Plataforma de lançamento'; depois = 'Bancada da NASA'; d = @(
+            'A &eplataforma de lançamento&r (Launch Pad) é onde o foguete decola. Ponha em um lugar aberto, com espaço livre acima.'
+            ''
+            'Fique com uma sobrando: você vai precisar levar uma para a volta da Lua. Se você ligar redstone na plataforma, o foguete abastecido lança sozinho.'
+            ''
+            'Objetivo: fazer a plataforma de lançamento.'
+        ); item = 'ad_astra:launch_pad' }
+        @{ t = 'Traje espacial'; depois = 'Aço'; d = @(
+            'Fora da Terra não tem ar. O &etraje espacial&r (Space Suit) dá oxigênio e protege do frio extremo do espaço.'
+            ''
+            'São 4 peças: capacete (Space Helmet), traje (Space Suit), calças (Space Pants) e botas (Space Boots). Aperte &eR&r no JEI para ver cada receita. O objetivo pede o traje (peitoral).'
+            ''
+            'Objetivo: fazer o traje espacial.'
         ); item = 'ad_astra:space_suit' }
         @{ t = 'Carregador de oxigênio'; depois = 'Traje espacial'; d = @(
-            'Encha o tanque do traje no &ecarregador de oxigênio&r antes de cada viagem.'
-        ); item = 'ad_astra:oxygen_loader' }
-        @{ t = 'Foguete nível 1'; depois = 'Bancada da NASA'; marco = $true; d = @(
-            'Monte o &efoguete nível 1&r, ponha em uma &eplataforma de lançamento&r e abasteça com combustível.'
+            'O &ecarregador de oxigênio&r (Oxygen Loader) transforma &eágua&r em &boxigênio&r. Ponha água no tanque da esquerda e ligue na energia.'
             ''
-            'Entre e aperte espaço para decolar. Ele vai até a &eLua&r.'
+            'Pegue o oxigênio com o traje, um tanque de gás (Gas Tank) ou um balde. Repita até encher.'
+            ''
+            'Objetivo: fazer o carregador de oxigênio.'
+        ); item = 'ad_astra:oxygen_loader' }
+        @{ t = 'Foguete nível 1'; depois = 'Plataforma de lançamento'; marco = $true; sub = 'Decolar'; d = @(
+            'Na bancada da NASA monte o &efoguete nível 1&r: 1 cone, 4 aletas, 2 tanques de aço, 1 motor de aço e 6 blocos de aço. Aperte &eR&r no JEI em cada peça para ver a receita.'
+            ''
+            '{@pagebreak}'
+            'Ponha o foguete no centro da plataforma. Abra com &eShift&r + clique direito, ponha 3 baldes de combustível na entrada e 3 dentro do inventário do foguete (para a volta). Leve também uma plataforma e comida.'
+            ''
+            'Entre no foguete e aperte &eEspaço&r para decolar.'
+            ''
+            'Objetivo: fazer o foguete nível 1.'
         ); item = 'ad_astra:tier_1_rocket' }
         @{ t = 'Lua'; depois = 'Foguete nível 1'; marco = $true; sub = 'Um pequeno passo'; d = @(
-            'Chegue na &eLua&r. A gravidade é baixa: os pulos ficam enormes.'
+            'Chegue na &eLua&r. Lá não tem ar e faz muito frio: &cSem traje com oxigênio você morre.&r Tochas comuns apagam: use tochas de alma ou glowstone. Água congela e plantas morrem.'
             ''
-            'Lá tem &edesh&r, o metal do próximo foguete.'
+            'O &edesh&r, metal do próximo foguete, fica embaixo da terra.'
+            ''
+            'Para voltar: &eShift&r + clique direito no foguete, pegue o foguete, o combustível e a plataforma, monte tudo e aperte &eEspaço&r.'
+            ''
+            'Objetivo: chegar na Lua.'
         ); dim = 'ad_astra:moon' }
+        @{ t = 'Rastejador estelar'; depois = 'Lua'; d = @(
+            'O &erastejador estelar&r (Star Crawler) é um bicho que nasce na Lua, no bioma Lunar Wastelands.'
+            ''
+            'Chegue perto com cuidado e olhe para um. Ele vive sem oxigênio.'
+            ''
+            'Objetivo: olhar para um rastejador estelar.'
+        ); olhaBicho = 'ad_astra:star_crawler' }
         @{ t = 'Vila lunar'; depois = 'Lua'; opcional = $true; d = @(
-            'Os &elunarianos&r têm vilas na Lua e trocam itens como aldeões.'
+            'Os &elunarianos&r têm vilas grandes e subterrâneas na Lua, no bioma Lunar Wastelands. Eles vivem sem oxigênio e trocam itens como aldeões.'
+            ''
+            'Se não achar, procure em outro lugar da Lua. Esta missão é opcional.'
+            ''
+            'Objetivo: achar uma vila lunar.'
         ); estrutura = 'ad_astra:lunarian_village' }
-        @{ t = 'Painel solar'; depois = 'Lua'; opcional = $true; d = @(
-            'O &epainel solar&r gera energia de graça com a luz do Sol.'
+    ) }
+    @{ t = 'Espaço: outros planetas'; g = 'Dimensões'; icone = 'ad_astra:tier_3_rocket'; sub = 'Marte, Vênus, Mercúrio e Glacio'; m = @(
+        @{ t = 'Mais longe'; depois = 'Espaço > Lua'; marco = $true; sub = 'Cada planeta, um foguete'; d = @(
+            'Cada foguete chega mais longe: o &enível 2&r vai a Marte, o &enível 3&r a Vênus e Mercúrio, o &enível 4&r a Glacio.'
+            ''
+            'Cada planeta dá um metal novo que faz o foguete seguinte: &edesh&r (Lua), &eostrum&r (Marte) e &ecalorite&r (Vênus). O foguete novo usa as mesmas peças, só trocando o aço pelo metal novo.'
+            ''
+            'Quando terminar de ler, clique em &aConcluir&r.'
+        ) }
+        @{ t = 'Desh'; depois = 'Mais longe'; d = @(
+            'O &edesh&r (Desh Ingot) vem do minério de desh da Lua, embaixo da terra. Quebre o minério e derreta em uma fornalha ou alto-forno.'
+            ''
+            'Com ele você faz o foguete nível 2 e novas máquinas.'
+            ''
+            'Objetivo: 8 lingotes de desh.'
+        ); item = 'ad_astra:desh_ingot'; q = 8 }
+        @{ t = 'Painel solar'; depois = 'Desh'; opcional = $true; d = @(
+            'O &epainel solar&r (Solar Panel) gera &benergia&r com a luz do Sol, sem combustível. A quantidade depende do planeta.'
+            ''
+            'Veja a receita com &eR&r no JEI. Esta missão é opcional.'
+            ''
+            'Objetivo: fazer um painel solar.'
         ); item = 'ad_astra:solar_panel' }
         @{ t = 'Distribuidor de oxigênio'; depois = 'Painel solar'; opcional = $true; d = @(
-            'O &edistribuidor de oxigênio&r enche uma sala fechada de ar: dá para morar em outro planeta sem traje.'
+            'O &edistribuidor de oxigênio&r (Oxygen Distributor) enche uma sala fechada de ar: dentro dela você vive sem traje.'
+            ''
+            'Ponha água no tanque e ligue na energia. A sala precisa ser &eselada&r, sem buracos. Cabo não fecha a parede: use o duto de cabo (Cable Duct).'
+            ''
+            'Objetivo: fazer um distribuidor de oxigênio.'
         ); item = 'ad_astra:oxygen_distributor' }
-        @{ t = 'Desh'; depois = 'Lua'; d = @(
-            'Com &edesh&r você faz o &efoguete nível 2&r.'
-        ); item = 'ad_astra:desh_ingot' }
-        @{ t = 'Marte'; depois = 'Desh'; marco = $true; d = @(
-            'O foguete nível 2 leva até &eMarte&r. Lá tem &eostrum&r, o metal do nível 3.'
+        @{ t = 'Foguete nível 2'; depois = 'Desh'; d = @(
+            'Monte o &efoguete nível 2&r na bancada da NASA. A receita é igual à do nível 1, mas com peças de desh. Aperte &eR&r no JEI para ver.'
+            ''
+            'Objetivo: fazer o foguete nível 2.'
+        ); item = 'ad_astra:tier_2_rocket' }
+        @{ t = 'Marte'; depois = 'Foguete nível 2'; marco = $true; sub = 'O planeta vermelho'; d = @(
+            'Chegue em &eMarte&r. Também não tem ar: leve o traje com oxigênio.'
+            ''
+            'Lá fica o &eostrum&r, o metal do nível 3. Leve combustível, plataforma e oxigênio para a volta.'
+            ''
+            'Objetivo: chegar em Marte.'
         ); dim = 'ad_astra:mars' }
-        @{ t = 'Traje de netherite'; depois = 'Marte'; d = @(
-            'O &etraje espacial de netherite&r aguenta calor extremo. É preciso para Vênus e Mercúrio.'
+        @{ t = 'Raptor marciano'; depois = 'Marte'; d = @(
+            'O &eraptor marciano&r (Martian Raptor) nasce em Marte, nos biomas Martian Wastelands, Canyon Creek e Polar Caps.'
+            ''
+            'Olhe para um com cuidado.'
+            ''
+            'Objetivo: olhar para um raptor marciano.'
+        ); olhaBicho = 'ad_astra:martian_raptor' }
+        @{ t = 'Templo marciano'; depois = 'Marte'; opcional = $true; d = @(
+            'Os &etemplos de Marte&r (Mars Temple) aparecem nos biomas Martian Wastelands e Martian Canyon Creek.'
+            ''
+            'Esta missão é opcional.'
+            ''
+            'Objetivo: achar um templo marciano.'
+        ); estrutura = 'ad_astra:mars_temple' }
+        @{ t = 'Ostrum'; depois = 'Marte'; d = @(
+            'O &eostrum&r (Ostrum Ingot) é o metal de Marte. Quebre o minério de ostrum e derreta.'
+            ''
+            'Faz o foguete nível 3 e o traje de netherite.'
+            ''
+            'Objetivo: 8 lingotes de ostrum.'
+        ); item = 'ad_astra:ostrum_ingot'; q = 8 }
+        @{ t = 'Traje de netherite'; depois = 'Ostrum'; d = @(
+            'Vênus e Mercúrio queimam &cquem entrar sem o traje certo&r. O &etraje espacial de netherite&r (Netherite Space Suit) dá resistência ao fogo.'
+            ''
+            'Faça as 4 peças: capacete, traje, calças e botas. Cada uma leva a peça de netherite correspondente, chapas de ostrum e itens do traje comum. Aperte &eR&r no JEI. O objetivo pede o traje (peitoral).'
+            ''
+            'Objetivo: fazer o traje espacial de netherite.'
         ); item = 'ad_astra:netherite_space_suit' }
         @{ t = 'Foguete nível 3'; depois = 'Traje de netherite'; d = @(
-            'Com &eostrum&r monte o &efoguete nível 3&r.'
+            'Com &eostrum&r monte o &efoguete nível 3&r na bancada da NASA, igual aos anteriores. Aperte &eR&r no JEI.'
+            ''
+            'Objetivo: fazer o foguete nível 3.'
         ); item = 'ad_astra:tier_3_rocket' }
-        @{ t = 'Vênus'; depois = 'Foguete nível 3'; d = @(
-            'Vênus é &equente e ácida&r. Lá tem &ecalorite&r, o metal do nível 4.'
+        @{ t = 'Vênus'; depois = 'Foguete nível 3'; marco = $true; sub = 'Quente e ácido'; d = @(
+            'Vênus é muito quente e tem chuva ácida. &cA chuva ácida mata&r: fique perto de abrigo. Precisa do traje de netherite.'
+            ''
+            'Lá fica a &ecalorite&r, o metal do nível 4.'
+            ''
+            'Objetivo: chegar em Vênus.'
         ); dim = 'ad_astra:venus' }
-        @{ t = 'Mercúrio'; depois = 'Foguete nível 3'; opcional = $true; d = @(
-            'O planeta mais perto do Sol.'
-        ); dim = 'ad_astra:mercury' }
-        @{ t = 'Traje a jato'; depois = 'Vênus'; opcional = $true; d = @(
-            'O &etraje a jato&r empurra você para a frente com força.'
+        @{ t = 'Creeper de enxofre'; depois = 'Vênus'; d = @(
+            'O &ecreeper de enxofre&r (Sulfur Creeper) nasce em Vênus, nos biomas Venus Wastelands e Infernal Venus Barrens.'
+            ''
+            'Por ser um creeper, olhe de longe.'
+            ''
+            'Objetivo: olhar para um creeper de enxofre.'
+        ); olhaBicho = 'ad_astra:sulfur_creeper' }
+        @{ t = 'Calorite'; depois = 'Vênus'; d = @(
+            'A &ecalorite&r (Calorite Ingot) é o metal de Vênus. Quebre o minério e derreta.'
+            ''
+            'Faz o foguete nível 4.'
+            ''
+            'Objetivo: 8 lingotes de calorite.'
+        ); item = 'ad_astra:calorite_ingot'; q = 8 }
+        @{ t = 'Traje a jato'; depois = 'Calorite'; opcional = $true; d = @(
+            'O &etraje a jato&r (Jet Suit) é o netherite com jatos. Pulo sobe e Pulo + correr dá impulso. Ele gasta &benergia&r: carregue em um energizador. Ligue e desligue o voo com a tecla &eToggle Suit Flight&r.'
+            ''
+            'É caro. Veja as peças com &eR&r no JEI. Esta missão é opcional.'
+            ''
+            'Objetivo: fazer o traje a jato.'
         ); item = 'ad_astra:jet_suit' }
-        @{ t = 'Foguete nível 4'; depois = 'Vênus'; d = @(
-            'Com &ecalorite&r monte o &efoguete nível 4&r, o mais forte.'
+        @{ t = 'Mercúrio'; depois = 'Foguete nível 3'; opcional = $true; d = @(
+            'Mercúrio fica perto do Sol. Entre com o traje de netherite, como em Vênus, e o foguete nível 3.'
+            ''
+            'Esta missão é opcional.'
+            ''
+            'Objetivo: chegar em Mercúrio.'
+        ); dim = 'ad_astra:mercury' }
+        @{ t = 'Foguete nível 4'; depois = 'Calorite'; marco = $true; sub = 'O mais forte'; d = @(
+            'Com &ecalorite&r monte o &efoguete nível 4&r. É o mais forte do mod. Aperte &eR&r no JEI.'
+            ''
+            'Objetivo: fazer o foguete nível 4.'
         ); item = 'ad_astra:tier_4_rocket' }
         @{ t = 'Glacio'; depois = 'Foguete nível 4'; marco = $true; sub = 'Outro sistema solar'; d = @(
-            'O foguete nível 4 chega em &eGlacio&r, o planeta gelado de outro sistema solar.'
+            'O foguete nível 4 leva a &eGlacio&r, um planeta de outro sistema solar (Proxima Centauri).'
+            ''
+            'Lá tem ar, então não precisa de oxigênio, mas o frio é extremo.'
+            ''
+            'Objetivo: chegar em Glacio.'
         ); dim = 'ad_astra:glacio' }
+        @{ t = 'Carneiro glacial'; depois = 'Glacio'; d = @(
+            'O &ecarneiro glacial&r (Glacian Ram) nasce em Glacio, nos biomas Ice Peaks e Snowy Barrens.'
+            ''
+            'Olhe para um.'
+            ''
+            'Objetivo: olhar para um carneiro glacial.'
+        ); olhaBicho = 'ad_astra:glacian_ram' }
     ) }
     @{ t = 'Utilidades'; g = 'Começo'; icone = 'ironfurnaces:iron_furnace'; sub = 'Ferramentas e truques que facilitam a vida'; m = @(
         @{ t = 'Minerar em bloco'; mod = @('cf:386134'); marco = $true; sub = 'FTB Ultimine'; d = @(
