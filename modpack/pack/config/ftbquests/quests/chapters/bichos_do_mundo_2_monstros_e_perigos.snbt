@@ -5,7 +5,7 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "minecraft:spider_eye" }
 	id: "282CF2B5910F7D68"
-	order_index: 25
+	order_index: 16
 	quest_links: [ ]
 	quests: [
 		{
