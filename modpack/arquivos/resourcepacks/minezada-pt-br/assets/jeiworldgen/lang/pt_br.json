@@ -1,0 +1,13 @@
+{
+  "emi.category.jeiworldgen.world_generation": "Geração de Mundo",
+  "jeiwg.title": "Geração de Mundo",
+  "jeiwg.biomes": "Biomas:",
+  "jeiwg.biome_search": "Buscar biomas",
+  "jeiwg.no_data": "O JEI WorldGen não conseguiu carregar os dados de geração de mundo. Se você está jogando em um servidor, provavelmente ele não tem o JEI WorldGen instalado. Instale o JEI WorldGen no servidor ou entre antes em um mundo de um jogador para consultar os dados.",
+  "jeiwg.biome_tooltip.view_more_biomes": " + %s (clique para ver a lista completa)",
+  "jeiwg.spawnattempts": "Máximo de tentativas de geração: %s",
+  "jeiwg.maxblobsize": "Tamanho máximo da veia: %s",
+  "jeiwg.loot_info.fortune": "Aumentado por Fortuna",
+  "jeiwg.loot_info.silk_touch": "Com Toque Suave",
+  "jeiwg.loot_info.count": "%s a %s"
+}

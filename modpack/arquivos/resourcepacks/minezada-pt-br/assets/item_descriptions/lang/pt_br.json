@@ -124,7 +124,7 @@
   "enchantment.minecraft.riptide.description": "Um encantamento que permite ao Tridente lançar você para a frente quando você está na chuva ou na água.",
   "enchantment.minecraft.sharpness.description": "Um encantamento que aumenta o dano geral desta arma.",
   "enchantment.minecraft.silk_touch.description": "Um encantamento que faz blocos como minérios, e blocos frágeis como o Vidro, soltarem o próprio bloco ao serem minerados com esta ferramenta.",
-  "enchantment.minecraft.smite.description": "Um encantamento que aumenta o dano desta arma contra mortos-vivos.",
+  "enchantment.minecraft.smite.description": "Um encantamento que aumenta o dano desta arma contra mortos-com vida.",
   "enchantment.minecraft.soul_speed.description": "Um encantamento que aumenta muito a velocidade com que você anda na Areia das Almas e no Solo das Almas.",
   "enchantment.minecraft.sweeping.description": "Um encantamento que aumenta o dano nos inimigos atingidos pelo ataque em arco desta espada.",
   "enchantment.minecraft.sweeping_edge.description": "Um encantamento que aumenta o dano nos inimigos atingidos pelo ataque em arco desta espada.",
