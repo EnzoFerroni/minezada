@@ -62,7 +62,7 @@
 	quest.712E2F6300ED0812.title: "Se você morrer"
 	quest.712E2F6300ED0812.quest_desc: ["Morreu? Seus itens ficam guardados em um &ecorpo&r no lugar da morte.", "", "Volte lá e clique no corpo com o botão direito para pegar tudo.", "", "Esqueceu onde foi? &eAlt + U&r abre o histórico de mortes, com o lugar de cada uma.", "", "Clique em &aConcluir&r."]
 	quest.3772DD21EE451560.title: "Cozinha"
-	quest.3772DD21EE451560.quest_desc: ["&eFarmer's Delight&r traz &ePanela&r, &eFrigideira&r, &eTábua de corte&r e dezenas de comidas.", "", "Comer comidas &ediferentes&r dá &acorações extras de vida&r (Spice of Life): você ganha 1 coração a mais ao provar 2, 7, 13 comidas diferentes e assim por diante, até 40 corações extras.", "", "O capítulo &eCozinha e fazenda&r explica tudo. Aperte &eR&r na panela para ver a receita.", "", "Objetivo: fazer a panela de cozinha."]
+	quest.3772DD21EE451560.quest_desc: ["&eFarmer's Delight&r traz &ePanela&r, &eFrigideira&r, &eTábua de corte&r e dezenas de comidas.", "", "Comer comidas &ediferentes&r dá &acorações extras de vida&r (Spice of Life): você ganha 1 coração a mais ao provar 2, 7, 13 comidas diferentes e assim por diante, até 40 corações extras.", "", "O capítulo &eCozinha e fazenda 1: o básico&r explica tudo. Aperte &eR&r na panela para ver a receita.", "", "Objetivo: fazer a panela de cozinha."]
 	quest.611F5DC7B7E656E5.title: "Carregar baús e bichos"
 	quest.611F5DC7B7E656E5.quest_subtitle: "Carry On"
 	quest.611F5DC7B7E656E5.quest_desc: ["Com as &emãos vazias&r, segure &eShift&r (a tecla &eCarry&r, em Controles) e clique com o botão direito em um baú: você carrega ele inteiro, com os itens dentro. Para soltar, clique com o botão direito em um bloco.", "", "Funciona com alguns bichos também. Alguns blocos de mods não podem ser carregados.", "", "Clique em &aConcluir&r."]
@@ -88,13 +88,13 @@
 	quest.6063A19F9B00AC8A.quest_desc: ["Este capítulo é a &elinha principal&r: as eras do Minecraft, da madeira ao End.", "", "Cada era tem, logo depois dela, missões que começam com &e>&r. Elas são &aatalhos&r: clique em uma para ir direto para o capítulo que faz sentido nessa era.", "{@pagebreak}", "Nada fica trancado: todos os capítulos estão abertos desde o começo. A Jornada só diz &e\"isso fica mais fácil agora\"&r.", "", "Joga em grupo? Cada um pode seguir uma era diferente e trocar o que achar.", "", "Clique em &aConcluir&r."]
 	quest.5CB511B856F31CDE.title: "Era da madeira"
 	quest.5CB511B856F31CDE.quest_subtitle: "Ferramentas, comida e um lugar para guardar"
-	quest.5CB511B856F31CDE.quest_desc: ["Para começar: junte madeira, faça uma mesa de trabalho e depois uma picareta (aperte &eR&r na picareta no JEI para ver a receita). Nesta era vale ver:", "", "&aMochila e baús&r para não perder tempo com inventário cheio, &aConstruir&r para a primeira casa, &aCozinha e fazenda&r para comer bem e &aAnimais&r para conhecer os bichos novos.", "", "Objetivo: 1 picareta de madeira."]
+	quest.5CB511B856F31CDE.quest_desc: ["Para começar: junte madeira, faça uma mesa de trabalho e depois uma picareta (aperte &eR&r na picareta no JEI para ver a receita). Nesta era vale ver:", "", "&aMochila e baús&r para não perder tempo com inventário cheio, &aConstruir&r para a primeira casa, &aCozinha e fazenda 1: o básico&r para comer bem e &aAnimais&r para conhecer os bichos novos.", "", "Objetivo: 1 picareta de madeira."]
 	quest.26841F09E16D314E.title: "Era da pedra"
 	quest.26841F09E16D314E.quest_subtitle: "Minerar e sair por aí"
-	quest.26841F09E16D314E.quest_desc: ["Com pedra você já minera de verdade. Segure a tecla &eao lado do 1&r (acento grave) enquanto quebra um minério para pegar o veio inteiro de uma vez.", "", "Bom momento para &aUtilidades&r (ferramentas que poupam tempo), &aExplorar&r (bússolas que ajudam a achar estruturas) e &aDecorar&r.", "", "Objetivo: 1 picareta de pedra."]
+	quest.26841F09E16D314E.quest_desc: ["Com pedra você já minera de verdade. Segure a tecla &eao lado do 1&r (acento grave) enquanto quebra um minério para pegar o veio inteiro de uma vez.", "", "Bom momento para &aUtilidades 1: mineração e ajudas&r (ferramentas que poupam tempo), &aExplorar&r (bússolas que ajudam a achar estruturas) e &aDecorar 1: móveis e interior&r.", "", "Objetivo: 1 picareta de pedra."]
 	quest.7E40AE3AF9C30450.title: "Era do ferro"
 	quest.7E40AE3AF9C30450.quest_subtitle: "Primeiras máquinas"
-	quest.7E40AE3AF9C30450.quest_desc: ["Ferro é a porta da tecnologia. O &aCreate&r começa aqui: engrenagens, rotação e máquinas que você vê funcionando. Aperte &eW&r em um item do Create no JEI para ver uma animação de como usar.", "", "Também é hora de &aFornalhas&r melhores, de procurar &aBichos do mundo&r e de abrir os primeiros baús de &aMasmorras e tesouros&r.", "", "Objetivo: 1 picareta de ferro."]
+	quest.7E40AE3AF9C30450.quest_desc: ["Ferro é a porta da tecnologia. O &aCreate&r começa aqui: engrenagens, rotação e máquinas que você vê funcionando. Aperte &eW&r em um item do Create no JEI para ver uma animação de como usar.", "", "Também é hora de &aFornalhas&r melhores, de procurar &aBichos do mundo 1: domar e caçar&r e de abrir os primeiros baús de &aMasmorras e tesouros&r.", "", "Objetivo: 1 picareta de ferro."]
 	quest.30AE63A83C0A6D50.title: "Era do latão"
 	quest.30AE63A83C0A6D50.quest_subtitle: "Máquinas que se ajudam"
 	quest.30AE63A83C0A6D50.quest_desc: ["Latão abre as máquinas espertas do Create. Ele sai da &eBatedeira Mecânica&r com uma barra de cobre e uma de zinco, com fogo embaixo (aquecido). Aperte &eR&r na barra de latão no JEI para ver a receita.", "", "Com ele: o &aCreate 3&r, a &aenergia elétrica do Create&r, as sementes de minério da &aAgricultura mística&r e viagens pelas vilas novas em &aPelo mundo&r.", "", "Objetivo: 8 barras de latão."]
@@ -532,156 +532,160 @@
 	quest.02E8329E24B3169C.quest_desc: ["Os baús do Iron Chests vão do ferro ao &ediamante&r, depois &ecristal&r e &eobsidiana&r. O de diamante sai do de ouro (aperte &eR&r para ver).", "", "Objetivo: 1 baú de diamante."]
 	quest.6564B0FD60FACAA9.title: "Melhorar baú colocado"
 	quest.6564B0FD60FACAA9.quest_desc: ["Clique com a melhoria em um baú já colocado: ele sobe de nível sem tirar nada de dentro. A de madeira para ferro leva 8 barras de ferro e 1 tábua.", "", "Objetivo: 1 melhoria de baú de madeira para ferro."]
-	chapter.45E0B2A3B1354CC1.title: "Cozinha e fazenda"
-	chapter.45E0B2A3B1354CC1.chapter_subtitle: ["Comer bem deixa você mais forte"]
-	quest.1A06C261319C8017.title: "Variedade dá vida"
-	quest.1A06C261319C8017.quest_subtitle: "Spice of Life"
-	quest.1A06C261319C8017.quest_desc: ["Comer sempre a mesma coisa não ajuda. Cada comida &enova&r que você prova pela primeira vez conta para ganhar &acorações extras&r (mod Spice of Life).", "", "Passe o mouse em uma comida no inventário: o texto diz se você já comeu e se ela ajuda a ganhar corações.", "", "Segure uma comida para ver na barra de fome quanto ela enche (&eAppleSkin&r).", "", "Duas receitas com os mesmos ingredientes? Um botão aparece perto do resultado para escolher qual fazer (&ePolymorph&r).", "", "Clique em &aConcluir&r."]
-	quest.09D9269EAADC7829.title: "Livro do Croptopia"
-	quest.09D9269EAADC7829.quest_subtitle: "Tutorial do mod"
-	quest.09D9269EAADC7829.quest_desc: ["O &eguia do Croptopia&r lista as plantações novas, onde achar cada semente e as receitas.", "", "Pegue o seu como prêmio desta missão. Para fazer outro: mesa de trabalho com 3 plantações e 1 livro.", "", "Clique em &aConcluir&r."]
-	quest.444ED84B583BF94C.title: "Faca"
-	quest.444ED84B583BF94C.quest_subtitle: "Farmer's Delight"
-	quest.444ED84B583BF94C.quest_desc: ["A cozinha do &eFarmers Delight&r começa com uma &efaca&r. A mais simples é a &eFaca de sílex&r: na mesa de trabalho, 1 sílex em cima de 1 graveto.", "", "Quebre &egrama alta&r, trigo maduro ou arroz maduro com a faca para ter chance de ganhar &aPalha&r. Com a mão não cai.", "", "Aperte &eR&r na faca para ver a receita no JEI.", "", "Objetivo: fazer 1 Faca de sílex."]
-	quest.76DC6C83A5F3D648.title: "Tábua de corte"
-	quest.76DC6C83A5F3D648.quest_desc: ["Na mesa de trabalho, ponha 2 gravetos na coluna da esquerda e 4 tábuas ao lado (2 por fileira). Sai a &eTábua de corte&r.", "", "Coloque a tábua no chão, clique com um ingrediente para deixar em cima e clique de novo com a &efaca&r na mão para fatiar carne, peixe e verdura.", "", "Com um &emachado&r no lugar da faca, um tronco vira tábuas e casca de árvore.", "", "Objetivo: fazer 1 Tábua de corte."]
-	quest.2E7513D1359CBC3D.title: "Fogão"
-	quest.2E7513D1359CBC3D.quest_desc: ["Faça o &eFogão&r na mesa de trabalho: 3 barras de ferro em cima, blocos de tijolos em volta e 1 fogueira embaixo, no meio.", "", "Ele assa comidas em cima, sem gastar carvão em cada uma. A Panela e a Frigideira funcionam em cima dele.", "", "Aperte &eR&r no Fogão para ver a receita.", "", "Objetivo: fazer 1 Fogão."]
-	quest.0A7828646B97BEF9.title: "Cozinha"
-	quest.0A7828646B97BEF9.quest_subtitle: "A panela"
-	quest.0A7828646B97BEF9.quest_desc: ["A &ePanela&r cozinha vários ingredientes juntos e precisa de calor embaixo dela. Serve o &eFogão&r, a magma ou um caldeirão de lava.", "", "Para fazer: 1 pá de madeira, 1 balde de água, tijolos e barras de ferro. Aperte &eR&r na Panela para ver o desenho.", "", "Abra a Panela, ponha os ingredientes e, se a receita pedir, uma tigela ou garrafa no espaço de recipiente.", "", "Quebrou a Panela com comida dentro? A comida vai junto no item.", "", "Objetivo: fazer 1 Panela."]
-	quest.681E9E63CB9E3256.title: "Frigideira"
-	quest.681E9E63CB9E3256.quest_desc: ["A &eFrigideira&r frita uma comida por vez. Receita: 4 barras de ferro e 1 tijolo na mesa de trabalho (aperte &eR&r para ver).", "", "Ela precisa de calor embaixo, como o &eFogão&r. Coloque-a em cima, abra e ponha a comida.", "", "Objetivo: fazer 1 Frigideira."]
-	quest.1FD0527105F03C4B.title: "Banquete"
-	quest.1FD0527105F03C4B.quest_desc: ["Alguns pratos grandes viram um &ebloco&r para dividir. O &eFrango recheado&r pede cebola, ovo, pão, 2 cenouras, frango assado, 2 batatas assadas e uma tigela.", "", "Coloque o bloco na mesa e clique com uma &etigela&r vazia para servir uma porção.", "", "Aperte &eR&r no item para ver todos os ingredientes.", "", "Objetivo: fazer 1 Frango recheado."]
-	quest.5FD2BAC2E30B4AA8.title: "Terra rica"
-	quest.5FD2BAC2E30B4AA8.quest_subtitle: "Plantas crescem mais rápido"
-	quest.5FD2BAC2E30B4AA8.quest_desc: ["O &eComposto orgânico&r vira &aSolo rico&r quando fica um tempo no chão. Receita: terra, restos de comida e palha, mais farinha de osso (aperte &eR&r para ver a lista).", "", "O Solo rico dá uma chance de acelerar o que está plantado nele e não vira terra seca se alguém pisar.", "", "Objetivo: fazer 1 Composto orgânico."]
-	quest.37A3ECE29F59CBA3.title: "Colônia de cogumelos"
-	quest.37A3ECE29F59CBA3.quest_desc: ["Plante um cogumelo no &eSolo rico&r em lugar escuro: ele pode virar uma &eColônia de cogumelos&r.", "", "Use a &etesoura&r na colônia para colher sem destruir.", "", "Não deu certo? Escureça o lugar e aperte &eU&r na colônia no JEI para ver como ela aparece.", "", "Objetivo: ter 1 Colônia de cogumelos marrons."]
-	quest.14EA467B6FBF8668.title: "Arroz e tomate"
-	quest.14EA467B6FBF8668.quest_subtitle: "Plantas diferentes"
-	quest.14EA467B6FBF8668.quest_desc: ["O &eArroz&r se planta na terra &edebaixo de água rasa&r: ponha a semente no fundo de um espaço com 1 bloco de água.", "", "Colha quando estiver crescido e ganhe também palha com a faca.", "", "Objetivo: 4 Arroz."]
-	quest.6D670C80EE92F848.title: "Tomate na corda"
-	quest.6D670C80EE92F848.quest_desc: ["O &eTomate&r cresce em &eCorda&r: pendure a corda em cima do pé e o tomate sobe por ela.", "", "Corda: 2 palhas na mesa de trabalho, uma em cima da outra, dão 4 cordas. Ponha em cima da muda.", "", "Clique em &aConcluir&r."]
-	quest.569DF5B660B84CED.title: "Estações do ano"
-	quest.569DF5B660B84CED.quest_subtitle: "Serene Seasons"
-	quest.569DF5B660B84CED.quest_desc: ["O mundo tem &eprimavera, verão, outono e inverno&r. As plantas só crescem bem em certas estações: passe o mouse na semente para ver quais.", "", "Truque: um bloco de &evidro&r em cima da plantação (estufa) deixa ela crescer o ano todo.", "", "O &eCalendário&r mostra a estação. Receita: 1 relógio no meio e 8 papéis em volta.", "", "Objetivo: fazer 1 Calendário."]
-	quest.58F6C1361EC81ECA.title: "Sensor de estação"
-	quest.58F6C1361EC81ECA.quest_desc: ["O &eSensor de estações&r manda sinal de redstone conforme a estação. Serve para ligar luzes ou máquinas na época certa.", "", "Receita: precisa de 1 Calendário, 3 vidros, 2 quartzos e 3 lajes de pedra. Aperte &eR&r para ver.", "", "Objetivo: fazer 1 Sensor de estações."]
-	quest.4EBD5BC9FC0C21E4.title: "Frutas do mundo"
-	quest.4EBD5BC9FC0C21E4.quest_subtitle: "Croptopia"
-	quest.4EBD5BC9FC0C21E4.quest_desc: ["O &eCroptopia&r espalha frutas, verduras e árvores frutíferas pelos biomas. Coloque a fruta na mesa de trabalho para fazer a muda.", "", "O &eSalt&r (sal) aparece em muitas receitas. Para fazer: derreta uma &eWater Bottle&r do Croptopia no forno ou no defumador.", "", "Não achou a garrafa? Aperte &eR&r no Salt e siga a receita no JEI.", "", "Objetivo: 4 Salt."]
-	quest.6B2F90350C948BE0.title: "Utensílios que não quebram"
-	quest.6B2F90350C948BE0.quest_subtitle: "Croptopia"
-	quest.6B2F90350C948BE0.quest_desc: ["O Croptopia cozinha na &emesa de trabalho&r com utensílios: Mortar and Pestle, Frying Pan, Cooking Pot, Food Press e outros.", "", "O &eMortar and Pestle&r é o mais simples: 1 tigela com 1 graveto em cima. Aperte &eR&r nos outros para ver as receitas.", "", "Objetivo: fazer 1 Mortar and Pestle."]
-	quest.69A299D53718CCB7.title: "Comida do mundo todo"
-	quest.69A299D53718CCB7.quest_subtitle: "Cultural Delights"
-	quest.69A299D53718CCB7.quest_desc: ["O &eCultural Delights&r traz milho, pepino, berinjela e abacate, achados em vários biomas.", "", "O &eTonel&r tem 3 modos conforme o calor embaixo: fermentar (normal), destilar (quente) e esfriar (frio). Aperte &eU&r no Tonel para ver as receitas.", "", "Receita do Tonel: barras de ferro, lajes e tábuas de madeira e 1 favo de mel (aperte &eR&r).", "", "Objetivo: fazer 1 Tonel."]
-	quest.230395E0CA029A36.title: "Armários de cozinha"
-	quest.230395E0CA029A36.quest_subtitle: "Storage Delight"
-	quest.230395E0CA029A36.quest_desc: ["Gavetas, armários com porta de vidro e estantes do &eStorage Delight&r, em todas as madeiras.", "", "Para o armário com portas de vidro: lajes de madeira em volta, 1 alçapão no meio e vidraças dos lados.", "", "Objetivo: fazer 1 Gaveta de Carvalho."]
-	quest.4B167245EDBCA310.title: "Cozinha montada"
-	quest.4B167245EDBCA310.quest_subtitle: "Cooking for Blockheads"
-	quest.4B167245EDBCA310.quest_desc: ["A &eMesa de Culinária&r (Cooking for Blockheads) mostra tudo o que dá para cozinhar com o que há nos blocos da cozinha ao redor.", "", "Receita: 3 pedras, terracotta e o livro &eCulinária para Quadradões II&r no meio. Aperte &eR&r para ver.", "", "Encoste a &eGeladeira&r, Bancadas e o resto na Mesa. Para longe ou em cantos, use o &eConector de Cozinha&r e o &ePiso de Cozinha&r.", "", "Abra a Mesa, clique em um prato para ver a receita e clique de novo para fazer.", "", "Objetivo: fazer 1 Mesa de Culinária."]
-	quest.46998D37F658FFCC.title: "Água e leite sem fim"
-	quest.46998D37F658FFCC.quest_desc: ["A &ePia&r ligada à cozinha fornece água para as receitas. Receita: balde de água, terracotta e barras de ferro (aperte &eR&r).", "", "Para leite, faça uma &eJarra de Leite&r: vidro, tábua e 1 balde de leite.", "", "Ideia: coloque a Jarra no chão, ponha uma vaca em cima e derrube uma bigorna nela. Vira &eVaca em um pote&r, que gera leite devagar.", "", "Objetivo: fazer 1 Pia."]
-	quest.331FAE9299EA6A9F.title: "Melhorias da geladeira"
-	quest.331FAE9299EA6A9F.quest_desc: ["A &eUnidade de Gelo&r dá neve e gelo para as receitas. Ela é uma melhoria: ponha na Geladeira da cozinha.", "", "Receita: 3 bolas de neve, 2 barras de ferro e 1 comparador.", "", "Veja as outras melhorias com &eU&r no item (a Unidade de Aquecimento esquenta o forno com energia).", "", "Objetivo: fazer 1 Unidade de Gelo."]
-	quest.560E86939E9F32B8.title: "Vaso de planta"
-	quest.560E86939E9F32B8.quest_subtitle: "Botany Pots"
-	quest.560E86939E9F32B8.quest_desc: ["O &eVaso de Botânica&r planta lavoura e até árvore em &aum bloco só&r, sem precisar de água do lado.", "", "Coloque o vaso, clique com terra (areia para cacto) e depois com a semente. Quando crescer, clique para colher.", "", "Receita: 5 terracotta em volta de 1 vaso de flor (aperte &eR&r para ver o desenho).", "", "Objetivo: fazer 1 Vaso de Botânica."]
-	quest.06056D73419282AF.title: "Vaso que colhe sozinho"
-	quest.06056D73419282AF.quest_subtitle: "Botany Pots"
-	quest.06056D73419282AF.quest_desc: ["O &eVaso de Botânica com Funil&r joga a colheita para um baú colocado embaixo ou ao lado.", "", "Para fazer: 1 Vaso de Botânica e 1 funil, juntos na mesa de trabalho.", "", "Dez vasos assim em cima de baús viram uma fazenda que não precisa de você.", "", "Objetivo: fazer 1 Vaso de Botânica com Funil."]
-	quest.1FF26F89EA731135.title: "Comida de viagem"
-	quest.1FF26F89EA731135.quest_subtitle: "Ocean's, End's e Twilight Delight"
-	quest.1FF26F89EA731135.quest_desc: ["Explorar libera pratos novos de vários mods:", "", "&eOceans Delight&r: pratos do mar, como lula.", "", "&eEnds Delight&r: pratos do End.", "", "&eTwilight Delight&r: comidas da Twilight Forest.", "", "Aperte &eR&r em um prato no JEI para ver os ingredientes e o fogo (Panela, Fogão).", "", "Objetivo: ter 1 Squid Rings."]
-	quest.7CE52A154AEA62ED.title: "Cortadora do Create"
-	quest.7CE52A154AEA62ED.quest_subtitle: "Slice and Dice"
-	quest.7CE52A154AEA62ED.quest_desc: ["O &eFatiador&r (Slicer) faz o trabalho da tábua de corte usando a rotação do Create. Receita: engrenagem, caixa de andesito e mesa giratória (aperte &eR&r).", "", "Dê a ele uma &efaca&r clicando com o botão direito. Segure &eW&r em cima do bloco para ver o tutorial (Ponder).", "", "Objetivo: fazer 1 Fatiador."]
-	quest.1F62223CE0EDAEE2.title: "Aspersor"
-	quest.1F62223CE0EDAEE2.quest_subtitle: "Slice and Dice"
-	quest.1F62223CE0EDAEE2.quest_desc: ["O &eAspersor&r fica embaixo de um cano com líquido e espalha esse líquido em volta. Com água, molha a plantação.", "", "Segure &eW&r no Aspersor para ver o tutorial.", "", "Receita: barras de ferro e 4 placas de cobre com um cano de fluido (aperte &eR&r).", "", "Objetivo: fazer 1 Aspersor."]
-	quest.7D237BC6C11B4564.title: "Cozinha automática"
-	quest.7D237BC6C11B4564.quest_subtitle: "Create: Central Kitchen"
-	quest.7D237BC6C11B4564.quest_desc: ["O &eCreate: Central Kitchen&r deixa as máquinas do Create ajudarem na cozinha, como braço mecânico e depositante em volta das panelas do Farmers Delight.", "", "Veja os itens do mod no JEI (aperte &eU&r em uma panela). Se o item tiver tutorial, segure &eW&r para ver.", "", "Clique em &aConcluir&r."]
-	quest.12B3F56B552344DD.title: "Plantar minério"
-	quest.12B3F56B552344DD.quest_subtitle: "Mystical Agriculture"
-	quest.12B3F56B552344DD.quest_desc: ["O &eMystical Agriculture&r planta minério como se fosse trigo.", "", "Comece com a &eEssência de Inferium&r: ela sai ao fundir o minério de inferium no forno e de outras fontes. Aperte &eU&r no item para ver o caminho todo.", "", "Objetivo: 8 Essências de Inferium."]
-	quest.5D5FDA3F71806D9B.title: "Diário de comidas"
-	quest.5D5FDA3F71806D9B.quest_subtitle: "Spice of Life"
-	quest.5D5FDA3F71806D9B.quest_desc: ["O &eFood Book&r mostra quantas comidas você já provou e quantas faltam para o próximo coração extra.", "", "Receita: 1 livro e 1 cenoura na mesa de trabalho.", "", "Objetivo: fazer 1 Food Book."]
-	quest.318DEE7044BAC077.title: "Corações extras"
-	quest.318DEE7044BAC077.quest_subtitle: "Mais vida"
-	quest.318DEE7044BAC077.quest_desc: ["Conforme você prova comidas diferentes, ganha &acorações extras&r de vida. Uma mensagem avisa quando isso acontece.", "", "Comer a mesma coisa de novo não conta. Abra o Food Book para ver quantas faltam.", "", "Ganhou o primeiro coração extra? Clique em &aConcluir&r."]
-	quest.4637478245D3A9B1.title: "Prensa de comida"
-	quest.4637478245D3A9B1.quest_desc: ["A &eAll Purpose Food Press&r do Croptopia faz óleo, suco e massa. Receita: 1 funil no meio e 1 pistão em cima e embaixo.", "", "Objetivo: fazer 1 All Purpose Food Press."]
-	quest.35617065D32E313A.title: "Queijo"
-	quest.35617065D32E313A.quest_desc: ["O &eCheese&r entra em pizza e outras receitas. Na mesa de trabalho: 1 Cooking Pot do Croptopia, 1 leite e 1 sal (Salt).", "", "Aperte &eR&r no queijo para ver o que mais pode ser usado.", "", "Objetivo: 4 Cheese."]
-	quest.6FA72C7367DB1381.title: "Pizza"
-	quest.6FA72C7367DB1381.quest_desc: ["Uma das comidas que mais enchem. Na mesa de trabalho: massa, queijo, tomate e a Frying Pan do Croptopia.", "", "Se faltar massa, aperte &eR&r na Pizza e siga a receita no JEI.", "", "Objetivo: fazer 1 Pizza."]
-	quest.7ACBD6C0402F56E2.title: "Balcão e torradeira"
-	quest.7ACBD6C0402F56E2.quest_desc: ["A &eBancada de Cozinha&r guarda ingredientes e conta como parte da cozinha.", "", "Receita: 3 pedras em cima, 1 baú de madeira e terracotta em volta (aperte &eR&r).", "", "Objetivo: fazer 1 Bancada de Cozinha."]
-	quest.22007A0E0BAD5BE3.title: "Torradeira"
-	quest.22007A0E0BAD5BE3.quest_desc: ["A &eTorradeira&r transforma pão em torrada.", "", "Receita: ferro, 1 alçapão de ferro, 1 balde de lava e 1 botão de pedra. Aperte &eR&r para ver o desenho.", "", "Objetivo: fazer 1 Torradeira."]
-	quest.66D61A7E0836E177.title: "Porta-temperos"
-	quest.66D61A7E0836E177.quest_desc: ["O &ePorta-temperos&r guarda temperos e ingredientes ao alcance da cozinha.", "", "Receita: 2 lajes de madeira lado a lado.", "", "Objetivo: fazer 1 Porta-temperos."]
-	quest.53F6268AC93A55DA.title: "Gavetas"
-	quest.53F6268AC93A55DA.quest_desc: ["As &eGavetas&r do Storage Delight guardam itens e enfeitam a cozinha. Cada madeira tem a sua.", "", "Receita da com porta: 5 lajes e 4 alçapões de carvalho (aperte &eR&r para ver o desenho).", "", "Objetivo: fazer 1 Gaveta de Carvalho com Porta."]
-	quest.61AB9B3901B02FD3.title: "Estante com porta"
-	quest.61AB9B3901B02FD3.quest_desc: ["Estantes e armários com porta para o escritório e a biblioteca.", "", "Receita: uma estante de livros, 1 alçapão e lajes de carvalho em volta (aperte &eR&r).", "", "Objetivo: fazer 1 Estante de Livros de Carvalho com Porta."]
-	quest.7ACB8EA174016BDE.title: "Vaso bonito"
-	quest.7ACB8EA174016BDE.quest_desc: ["O Vaso de Botânica existe em &etijolos&r, pedra, deepslate e outros materiais.", "", "Troque o terracotta da receita por tijolos (aperte &eR&r para ver o desenho).", "", "Objetivo: fazer 1 Vaso de Botânica de Tijolos."]
-	quest.4EFB5B7375D35B91.title: "Vaso de pedra"
-	quest.4EFB5B7375D35B91.quest_desc: ["Faça um Vaso de Botânica de &etijolos de pedra&r com funil para decorar o porão.", "", "Na mesa de trabalho: o vaso de tijolos de pedra e 1 funil juntos.", "", "Objetivo: fazer 1 Vaso de Botânica com Funil de Tijolos de Pedra."]
-	quest.1EC3804928398A39.title: "Fazendeiros espertos"
-	quest.1EC3804928398A39.quest_subtitle: "Smarter Farmers"
-	quest.1EC3804928398A39.quest_desc: ["O mod &eSmarter Farmers&r deixa os &efazendeiros das vilas&r mais espertos no trabalho com as plantações.", "", "Visite uma vila e observe um fazendeiro trabalhando.", "", "Clique em &aConcluir&r."]
-	quest.00EF23C8D83C6AA9.title: "Uva de vinhedo"
-	quest.00EF23C8D83C6AA9.quest_subtitle: "Let's Do Vinery"
-	quest.00EF23C8D83C6AA9.quest_desc: ["O &eVinery&r traz uvas, maçãs e vinhos.", "", "Colha uma &eUva Vermelha&r de uma videira e coloque na mesa de trabalho para fazer a muda. Aperte &eR&r na muda para ver a receita.", "", "Objetivo: 1 Sementes de Uva Vermelha."]
-	quest.0EE10A6EDEDED6B2.title: "Cacho de uva"
-	quest.0EE10A6EDEDED6B2.quest_desc: ["Plante as mudas e colha as uvas quando crescerem.", "", "Objetivo: 8 Uvas Vermelhas."]
-	quest.65AAE7E29589DF90.title: "Parreira"
-	quest.65AAE7E29589DF90.quest_desc: ["O &eCaule de Videira&r deixa a uva crescer em altura, como em um vinhedo.", "", "Receita: 2 troncos de qualquer madeira, um em cima do outro, dão 4 caules.", "", "Objetivo: fazer 1 Caule de Videira."]
-	quest.0E7D533AD4D4E662.title: "Prensa de frutas"
-	quest.0E7D533AD4D4E662.quest_desc: ["A &ePrensa de Maçã&r amassa a fruta. Receita: 1 alçapão de ferro em cima, 1 barril no meio e gravetos dos lados (aperte &eR&r).", "", "Coloque a prensa, clique com maçãs para virar purê e depois ferva no Barril de Fermentação.", "", "Objetivo: fazer 1 Prensa de Maçã."]
-	quest.747ACAD1CE3769EC.title: "Suco de maçã"
-	quest.747ACAD1CE3769EC.quest_desc: ["O suco sai assim: maçã na Prensa vira purê, e o purê com uma garrafa de vidro vai ao Barril de Fermentação.", "", "Se não sair, aperte &eR&r no Suco de Maçã para ver a receita.", "", "Objetivo: fazer 1 Suco de Maçã."]
-	quest.412871AC5DD4EDAD.title: "Barril de fermentação"
-	quest.412871AC5DD4EDAD.quest_desc: ["O &eBarril de Fermentação&r transforma suco em vinho. Receita: 1 barril entre 2 gravetos (aperte &eR&r para ver).", "", "Objetivo: fazer 1 Barril de Fermentação."]
-	quest.0AEB649D650A688B.title: "Vinho tinto"
-	quest.0AEB649D650A688B.quest_subtitle: "Let's Do Vinery"
-	quest.0AEB649D650A688B.quest_desc: ["No Barril de Fermentação, ponha suco de uva, 1 açúcar e 1 garrafa de vidro.", "", "Espere a fermentação e retire o &eVinho Tinto&r. Aperte &eR&r no vinho para ver como fazer o suco de uva.", "", "Objetivo: fazer 1 Vinho Tinto."]
-	quest.55D7197ECF64608C.title: "Caixa de vinho"
-	quest.55D7197ECF64608C.quest_desc: ["A &eCaixa de Vinho&r guarda e enfeita as garrafas.", "", "Receita: 5 lajes de madeira e 1 vidraça no meio da fileira de cima (aperte &eR&r).", "", "Objetivo: fazer 1 Caixa de Vinho."]
-	quest.79C332B9913573CA.title: "Chapéu de palha"
-	quest.79C332B9913573CA.quest_desc: ["O &eChapéu de Palha&r do vinicultor. Receita: trigo e 1 lã vermelha (aperte &eR&r).", "", "Objetivo: fazer 1 Chapéu de Palha."]
-	quest.304F58739B982A37.title: "Avental de vinicultor"
-	quest.304F58739B982A37.quest_desc: ["Complete o visual com o &eAvental de Vinicultor&r: 7 lãs vermelhas no formato do avental (aperte &eR&r).", "", "Objetivo: fazer 1 Avental de Vinicultor."]
-	quest.704826B4F7F1958C.title: "Arroz para sushi"
-	quest.704826B4F7F1958C.quest_subtitle: "Sushi Go Crafting"
-	quest.704826B4F7F1958C.quest_desc: ["O &eSushi Go Crafting&r monta sushi peça por peça.", "", "Plante a semente de arroz e colha &eRice&r. A &eRice Cooker&r (panela de arroz) cozinha o arroz: aperte &eR&r nela para ver como fazer.", "", "Objetivo: 1 Rice."]
-	quest.0D1A6C8D707FBB80.title: "Tábua de sushi"
-	quest.0D1A6C8D707FBB80.quest_desc: ["A &eCutting Board&r do Sushi Go Crafting fatia peixe e legumes.", "", "Receita: 3 troncos embaixo e 3 lajes em cima (aperte &eR&r).", "", "Objetivo: fazer 1 Cutting Board."]
-	quest.3950C98DF1201BE0.title: "Esteira de sushi"
-	quest.3950C98DF1201BE0.quest_desc: ["O &eRoller&r enrola os ingredientes no formato do sushi.", "", "Receita: 6 bambus e 3 linhas (barbante) no meio (aperte &eR&r para ver o desenho).", "", "Objetivo: fazer 1 Roller."]
-	quest.6F60659C60943F4A.title: "Oniguiri"
-	quest.6F60659C60943F4A.quest_desc: ["Um &eOnigiri&r simples de arroz. Aperte &eR&r no item para ver como montar.", "", "Objetivo: fazer 1 Onigiri."]
-	quest.262001BF33EC26C6.title: "Niguiri de salmão"
-	quest.262001BF33EC26C6.quest_desc: ["Monte um &eSalmon Nigiri&r. Aperte &eR&r no item para ver como montar.", "", "Objetivo: fazer 1 Salmon Nigiri."]
-	quest.6F2878F164945860.title: "Vara de pescador"
-	quest.6F2878F164945860.quest_subtitle: "Aquaculture"
-	quest.6F2878F164945860.quest_desc: ["O &eAquaculture&r tem peixes novos, varas melhores e iscas.", "", "Receita da &eVara de Pesca de Ferro&r: 2 barras de ferro, 1 graveto e 2 linhas (aperte &eR&r para ver o desenho).", "", "Objetivo: fazer 1 Vara de Pesca de Ferro."]
-	quest.1F11E6493AD4DA2A.title: "Minhoca"
-	quest.1F11E6493AD4DA2A.quest_desc: ["A &eMinhoca&r é isca. A &eFazenda de Minhocas&r produz minhocas. Receita: cercas, terra e tábuas (aperte &eR&r).", "", "Objetivo: fazer 1 Fazenda de Minhocas."]
-	quest.747BD59E994E766A.title: "Caixa de pesca"
-	quest.747BD59E994E766A.quest_desc: ["A &eCaixa de apetrechos de pesca&r guarda iscas, anzóis e linhas para trocar na vara.", "", "Receita: barras de ferro, 1 bloco de ferro, 1 baú e 2 tinturas verdes (aperte &eR&r para ver o desenho).", "", "Objetivo: fazer 1 Caixa de apetrechos de pesca."]
-	quest.65053C4E9400CF3C.title: "Filé de peixe"
-	quest.65053C4E9400CF3C.quest_desc: ["Para tirar &eFilé de Peixe Cru&r, faça uma &efaca de filé&r (existe de madeira, pedra, ferro e outras) e combine com um peixe na mesa de trabalho.", "", "Aperte &eR&r no Filé de Peixe Cru para ver como.", "", "Objetivo: 4 Filés de Peixe Cru."]
-	quest.73A9F4F11857E8A7.title: "Netúnio"
-	quest.73A9F4F11857E8A7.quest_desc: ["Pescando, às vezes aparece uma &eRecompensa de Netuno&r. Abra ela para achar barras de netúnio, um metal para ferramentas e armadura.", "", "Barras também vêm de 9 pepitas na mesa de trabalho.", "", "Objetivo: 1 Barra de Netúnio."]
+	chapter.37FE8692E27E8347.title: "Cozinha e fazenda 1: o básico"
+	chapter.37FE8692E27E8347.chapter_subtitle: ["Comer bem deixa você mais forte"]
+	quest.0A565C2269B9F7C8.title: "Variedade dá vida"
+	quest.0A565C2269B9F7C8.quest_subtitle: "Spice of Life"
+	quest.0A565C2269B9F7C8.quest_desc: ["Comer sempre a mesma coisa não ajuda. Cada comida &enova&r que você prova pela primeira vez conta para ganhar &acorações extras&r (mod Spice of Life).", "", "Passe o mouse em uma comida no inventário: o texto diz se você já comeu e se ela ajuda a ganhar corações.", "", "Segure uma comida para ver na barra de fome quanto ela enche (&eAppleSkin&r).", "", "Duas receitas com os mesmos ingredientes? Um botão aparece perto do resultado para escolher qual fazer (&ePolymorph&r).", "", "Clique em &aConcluir&r."]
+	quest.6EE6037AE605555F.title: "Diário de comidas"
+	quest.6EE6037AE605555F.quest_subtitle: "Spice of Life"
+	quest.6EE6037AE605555F.quest_desc: ["O &eFood Book&r mostra quantas comidas você já provou e quantas faltam para o próximo coração extra.", "", "Receita: 1 livro e 1 cenoura na mesa de trabalho.", "", "Objetivo: fazer 1 Food Book."]
+	quest.1AF7DF1023538F3D.title: "Corações extras"
+	quest.1AF7DF1023538F3D.quest_subtitle: "Mais vida"
+	quest.1AF7DF1023538F3D.quest_desc: ["Conforme você prova comidas diferentes, ganha &acorações extras&r de vida. Uma mensagem avisa quando isso acontece.", "", "Comer a mesma coisa de novo não conta. Abra o Food Book para ver quantas faltam.", "", "Ganhou o primeiro coração extra? Clique em &aConcluir&r."]
+	quest.29A58947F00C532A.title: "Estações do ano"
+	quest.29A58947F00C532A.quest_subtitle: "Serene Seasons"
+	quest.29A58947F00C532A.quest_desc: ["O mundo tem &eprimavera, verão, outono e inverno&r. As plantas só crescem bem em certas estações: passe o mouse na semente para ver quais.", "", "Truque: um bloco de &evidro&r em cima da plantação (estufa) deixa ela crescer o ano todo.", "", "O &eCalendário&r mostra a estação. Receita: 1 relógio no meio e 8 papéis em volta.", "", "Objetivo: fazer 1 Calendário."]
+	quest.0BB16937B3652041.title: "Sensor de estação"
+	quest.0BB16937B3652041.quest_desc: ["O &eSensor de estações&r manda sinal de redstone conforme a estação. Serve para ligar luzes ou máquinas na época certa.", "", "Receita: precisa de 1 Calendário, 3 vidros, 2 quartzos e 3 lajes de pedra. Aperte &eR&r para ver.", "", "Objetivo: fazer 1 Sensor de estações."]
+	quest.51DB0E522BDF02BD.title: "Faca"
+	quest.51DB0E522BDF02BD.quest_subtitle: "Farmer's Delight"
+	quest.51DB0E522BDF02BD.quest_desc: ["A cozinha do &eFarmers Delight&r começa com uma &efaca&r. A mais simples é a &eFaca de sílex&r: na mesa de trabalho, 1 sílex em cima de 1 graveto.", "", "Quebre &egrama alta&r, trigo maduro ou arroz maduro com a faca para ter chance de ganhar &aPalha&r. Com a mão não cai.", "", "Aperte &eR&r na faca para ver a receita no JEI.", "", "Objetivo: fazer 1 Faca de sílex."]
+	quest.0C69E4A6DD6C80C4.title: "Tábua de corte"
+	quest.0C69E4A6DD6C80C4.quest_desc: ["Na mesa de trabalho, ponha 2 gravetos na coluna da esquerda e 4 tábuas ao lado (2 por fileira). Sai a &eTábua de corte&r.", "", "Coloque a tábua no chão, clique com um ingrediente para deixar em cima e clique de novo com a &efaca&r na mão para fatiar carne, peixe e verdura.", "", "Com um &emachado&r no lugar da faca, um tronco vira tábuas e casca de árvore.", "", "Objetivo: fazer 1 Tábua de corte."]
+	quest.57E7CCABB18FE490.title: "Fogão"
+	quest.57E7CCABB18FE490.quest_desc: ["Faça o &eFogão&r na mesa de trabalho: 3 barras de ferro em cima, blocos de tijolos em volta e 1 fogueira embaixo, no meio.", "", "Ele assa comidas em cima, sem gastar carvão em cada uma. A Panela e a Frigideira funcionam em cima dele.", "", "Aperte &eR&r no Fogão para ver a receita.", "", "Objetivo: fazer 1 Fogão."]
+	quest.17489CD6E3FA0B0C.title: "Cozinha"
+	quest.17489CD6E3FA0B0C.quest_subtitle: "A panela"
+	quest.17489CD6E3FA0B0C.quest_desc: ["A &ePanela&r cozinha vários ingredientes juntos e precisa de calor embaixo dela. Serve o &eFogão&r, a magma ou um caldeirão de lava.", "", "Para fazer: 1 pá de madeira, 1 balde de água, tijolos e barras de ferro. Aperte &eR&r na Panela para ver o desenho.", "", "Abra a Panela, ponha os ingredientes e, se a receita pedir, uma tigela ou garrafa no espaço de recipiente.", "", "Quebrou a Panela com comida dentro? A comida vai junto no item.", "", "Objetivo: fazer 1 Panela."]
+	quest.515FAAC871994F1F.title: "Frigideira"
+	quest.515FAAC871994F1F.quest_desc: ["A &eFrigideira&r frita uma comida por vez. Receita: 4 barras de ferro e 1 tijolo na mesa de trabalho (aperte &eR&r para ver).", "", "Ela precisa de calor embaixo, como o &eFogão&r. Coloque-a em cima, abra e ponha a comida.", "", "Objetivo: fazer 1 Frigideira."]
+	quest.13DD88CFBFBD1E94.title: "Banquete"
+	quest.13DD88CFBFBD1E94.quest_desc: ["Alguns pratos grandes viram um &ebloco&r para dividir. O &eFrango recheado&r pede cebola, ovo, pão, 2 cenouras, frango assado, 2 batatas assadas e uma tigela.", "", "Coloque o bloco na mesa e clique com uma &etigela&r vazia para servir uma porção.", "", "Aperte &eR&r no item para ver todos os ingredientes.", "", "Objetivo: fazer 1 Frango recheado."]
+	quest.7A31D924FF08504B.title: "Terra rica"
+	quest.7A31D924FF08504B.quest_subtitle: "Plantas crescem mais rápido"
+	quest.7A31D924FF08504B.quest_desc: ["O &eComposto orgânico&r vira &aSolo rico&r quando fica um tempo no chão. Receita: terra, restos de comida e palha, mais farinha de osso (aperte &eR&r para ver a lista).", "", "O Solo rico dá uma chance de acelerar o que está plantado nele e não vira terra seca se alguém pisar.", "", "Objetivo: fazer 1 Composto orgânico."]
+	quest.5EFEF7CE6259DFCE.title: "Colônia de cogumelos"
+	quest.5EFEF7CE6259DFCE.quest_desc: ["Plante um cogumelo no &eSolo rico&r em lugar escuro: ele pode virar uma &eColônia de cogumelos&r.", "", "Use a &etesoura&r na colônia para colher sem destruir.", "", "Não deu certo? Escureça o lugar e aperte &eU&r na colônia no JEI para ver como ela aparece.", "", "Objetivo: ter 1 Colônia de cogumelos marrons."]
+	quest.6DD672512943E5B2.title: "Arroz e tomate"
+	quest.6DD672512943E5B2.quest_subtitle: "Plantas diferentes"
+	quest.6DD672512943E5B2.quest_desc: ["O &eArroz&r se planta na terra &edebaixo de água rasa&r: ponha a semente no fundo de um espaço com 1 bloco de água.", "", "Colha quando estiver crescido e ganhe também palha com a faca.", "", "Objetivo: 4 Arroz."]
+	quest.2B5BBEE260676729.title: "Tomate na corda"
+	quest.2B5BBEE260676729.quest_desc: ["O &eTomate&r cresce em &eCorda&r: pendure a corda em cima do pé e o tomate sobe por ela.", "", "Corda: 2 palhas na mesa de trabalho, uma em cima da outra, dão 4 cordas. Ponha em cima da muda.", "", "Clique em &aConcluir&r."]
+	quest.4B97F423F29DAE9F.title: "Cozinha montada"
+	quest.4B97F423F29DAE9F.quest_subtitle: "Cooking for Blockheads"
+	quest.4B97F423F29DAE9F.quest_desc: ["A &eMesa de Culinária&r (Cooking for Blockheads) mostra tudo o que dá para cozinhar com o que há nos blocos da cozinha ao redor.", "", "Receita: 3 pedras, terracotta e o livro &eCulinária para Quadradões II&r no meio. Aperte &eR&r para ver.", "", "Encoste a &eGeladeira&r, Bancadas e o resto na Mesa. Para longe ou em cantos, use o &eConector de Cozinha&r e o &ePiso de Cozinha&r.", "", "Abra a Mesa, clique em um prato para ver a receita e clique de novo para fazer.", "", "Objetivo: fazer 1 Mesa de Culinária."]
+	quest.3F7A2453F866936B.title: "Água e leite sem fim"
+	quest.3F7A2453F866936B.quest_desc: ["A &ePia&r ligada à cozinha fornece água para as receitas. Receita: balde de água, terracotta e barras de ferro (aperte &eR&r).", "", "Para leite, faça uma &eJarra de Leite&r: vidro, tábua e 1 balde de leite.", "", "Ideia: coloque a Jarra no chão, ponha uma vaca em cima e derrube uma bigorna nela. Vira &eVaca em um pote&r, que gera leite devagar.", "", "Objetivo: fazer 1 Pia."]
+	quest.540443C29C0C5FC0.title: "Melhorias da geladeira"
+	quest.540443C29C0C5FC0.quest_desc: ["A &eUnidade de Gelo&r dá neve e gelo para as receitas. Ela é uma melhoria: ponha na Geladeira da cozinha.", "", "Receita: 3 bolas de neve, 2 barras de ferro e 1 comparador.", "", "Veja as outras melhorias com &eU&r no item (a Unidade de Aquecimento esquenta o forno com energia).", "", "Objetivo: fazer 1 Unidade de Gelo."]
+	chapter.3D82B6A4CE7C6265.title: "Cozinha e fazenda 2: receitas e armários"
+	chapter.3D82B6A4CE7C6265.chapter_subtitle: ["Comidas do mundo, armários e vasos"]
+	quest.1605DC346F41FE67.title: "Frutas do mundo"
+	quest.1605DC346F41FE67.quest_subtitle: "Croptopia"
+	quest.1605DC346F41FE67.quest_desc: ["O &eCroptopia&r espalha frutas, verduras e árvores frutíferas pelos biomas. Coloque a fruta na mesa de trabalho para fazer a muda.", "", "O &eSalt&r (sal) aparece em muitas receitas. Para fazer: derreta uma &eWater Bottle&r do Croptopia no forno ou no defumador.", "", "Não achou a garrafa? Aperte &eR&r no Salt e siga a receita no JEI.", "", "Objetivo: 4 Salt."]
+	quest.6B95B1D93DE23DC4.title: "Livro do Croptopia"
+	quest.6B95B1D93DE23DC4.quest_subtitle: "Tutorial do mod"
+	quest.6B95B1D93DE23DC4.quest_desc: ["O &eguia do Croptopia&r lista as plantações novas, onde achar cada semente e as receitas.", "", "Pegue o seu como prêmio desta missão. Para fazer outro: mesa de trabalho com 3 plantações e 1 livro.", "", "Clique em &aConcluir&r."]
+	quest.3C256C8932172266.title: "Utensílios que não quebram"
+	quest.3C256C8932172266.quest_subtitle: "Croptopia"
+	quest.3C256C8932172266.quest_desc: ["O Croptopia cozinha na &emesa de trabalho&r com utensílios: Mortar and Pestle, Frying Pan, Cooking Pot, Food Press e outros.", "", "O &eMortar and Pestle&r é o mais simples: 1 tigela com 1 graveto em cima. Aperte &eR&r nos outros para ver as receitas.", "", "Objetivo: fazer 1 Mortar and Pestle."]
+	quest.62A920E594613542.title: "Prensa de comida"
+	quest.62A920E594613542.quest_desc: ["A &eAll Purpose Food Press&r do Croptopia faz óleo, suco e massa. Receita: 1 funil no meio e 1 pistão em cima e embaixo.", "", "Objetivo: fazer 1 All Purpose Food Press."]
+	quest.641F8A44DA4F348B.title: "Queijo"
+	quest.641F8A44DA4F348B.quest_desc: ["O &eCheese&r entra em pizza e outras receitas. Na mesa de trabalho: 1 Cooking Pot do Croptopia, 1 leite e 1 sal (Salt).", "", "Aperte &eR&r no queijo para ver o que mais pode ser usado.", "", "Objetivo: 4 Cheese."]
+	quest.011FCD20B4598F2A.title: "Pizza"
+	quest.011FCD20B4598F2A.quest_desc: ["Uma das comidas que mais enchem. Na mesa de trabalho: massa, queijo, tomate e a Frying Pan do Croptopia.", "", "Se faltar massa, aperte &eR&r na Pizza e siga a receita no JEI.", "", "Objetivo: fazer 1 Pizza."]
+	quest.350FEB02B4277035.title: "Comida do mundo todo"
+	quest.350FEB02B4277035.quest_subtitle: "Cultural Delights"
+	quest.350FEB02B4277035.quest_desc: ["O &eCultural Delights&r traz milho, pepino, berinjela e abacate, achados em vários biomas.", "", "O &eTonel&r tem 3 modos conforme o calor embaixo: fermentar (normal), destilar (quente) e esfriar (frio). Aperte &eU&r no Tonel para ver as receitas.", "", "Receita do Tonel: barras de ferro, lajes e tábuas de madeira e 1 favo de mel (aperte &eR&r).", "", "Objetivo: fazer 1 Tonel."]
+	quest.5EA19F0DF9042DDE.title: "Comida de viagem"
+	quest.5EA19F0DF9042DDE.quest_subtitle: "Ocean's, End's e Twilight Delight"
+	quest.5EA19F0DF9042DDE.quest_desc: ["Explorar libera pratos novos de vários mods:", "", "&eOceans Delight&r: pratos do mar, como lula.", "", "&eEnds Delight&r: pratos do End.", "", "&eTwilight Delight&r: comidas da Twilight Forest.", "", "Aperte &eR&r em um prato no JEI para ver os ingredientes e o fogo (Panela, Fogão).", "", "Objetivo: ter 1 Squid Rings."]
+	quest.7DD58545DD338727.title: "Armários de cozinha"
+	quest.7DD58545DD338727.quest_subtitle: "Storage Delight"
+	quest.7DD58545DD338727.quest_desc: ["Gavetas, armários com porta de vidro e estantes do &eStorage Delight&r, em todas as madeiras.", "", "Para o armário com portas de vidro: lajes de madeira em volta, 1 alçapão no meio e vidraças dos lados.", "", "Objetivo: fazer 1 Gaveta de Carvalho."]
+	quest.064340FEB8805A99.title: "Balcão e torradeira"
+	quest.064340FEB8805A99.quest_desc: ["A &eBancada de Cozinha&r guarda ingredientes e conta como parte da cozinha.", "", "Receita: 3 pedras em cima, 1 baú de madeira e terracotta em volta (aperte &eR&r).", "", "Objetivo: fazer 1 Bancada de Cozinha."]
+	quest.320E23FC7CE2E244.title: "Torradeira"
+	quest.320E23FC7CE2E244.quest_desc: ["A &eTorradeira&r transforma pão em torrada.", "", "Receita: ferro, 1 alçapão de ferro, 1 balde de lava e 1 botão de pedra. Aperte &eR&r para ver o desenho.", "", "Objetivo: fazer 1 Torradeira."]
+	quest.4D74510034C65CE1.title: "Porta-temperos"
+	quest.4D74510034C65CE1.quest_desc: ["O &ePorta-temperos&r guarda temperos e ingredientes ao alcance da cozinha.", "", "Receita: 2 lajes de madeira lado a lado.", "", "Objetivo: fazer 1 Porta-temperos."]
+	quest.15917D4170073341.title: "Gavetas"
+	quest.15917D4170073341.quest_desc: ["As &eGavetas&r do Storage Delight guardam itens e enfeitam a cozinha. Cada madeira tem a sua.", "", "Receita da com porta: 5 lajes e 4 alçapões de carvalho (aperte &eR&r para ver o desenho).", "", "Objetivo: fazer 1 Gaveta de Carvalho com Porta."]
+	quest.308CB3986053A160.title: "Estante com porta"
+	quest.308CB3986053A160.quest_desc: ["Estantes e armários com porta para o escritório e a biblioteca.", "", "Receita: uma estante de livros, 1 alçapão e lajes de carvalho em volta (aperte &eR&r).", "", "Objetivo: fazer 1 Estante de Livros de Carvalho com Porta."]
+	quest.521DF31DC000E22C.title: "Cortadora do Create"
+	quest.521DF31DC000E22C.quest_subtitle: "Slice and Dice"
+	quest.521DF31DC000E22C.quest_desc: ["O &eFatiador&r (Slicer) faz o trabalho da tábua de corte usando a rotação do Create. Receita: engrenagem, caixa de andesito e mesa giratória (aperte &eR&r).", "", "Dê a ele uma &efaca&r clicando com o botão direito. Segure &eW&r em cima do bloco para ver o tutorial (Ponder).", "", "Objetivo: fazer 1 Fatiador."]
+	quest.59F6AE879DC3D954.title: "Aspersor"
+	quest.59F6AE879DC3D954.quest_subtitle: "Slice and Dice"
+	quest.59F6AE879DC3D954.quest_desc: ["O &eAspersor&r fica embaixo de um cano com líquido e espalha esse líquido em volta. Com água, molha a plantação.", "", "Segure &eW&r no Aspersor para ver o tutorial.", "", "Receita: barras de ferro e 4 placas de cobre com um cano de fluido (aperte &eR&r).", "", "Objetivo: fazer 1 Aspersor."]
+	quest.65BC63D16F7CBCEC.title: "Cozinha automática"
+	quest.65BC63D16F7CBCEC.quest_subtitle: "Create: Central Kitchen"
+	quest.65BC63D16F7CBCEC.quest_desc: ["O &eCreate: Central Kitchen&r deixa as máquinas do Create ajudarem na cozinha, como braço mecânico e depositante em volta das panelas do Farmers Delight.", "", "Veja os itens do mod no JEI (aperte &eU&r em uma panela). Se o item tiver tutorial, segure &eW&r para ver.", "", "Clique em &aConcluir&r."]
+	quest.4D593288245BC93B.title: "Vaso de planta"
+	quest.4D593288245BC93B.quest_subtitle: "Botany Pots"
+	quest.4D593288245BC93B.quest_desc: ["O &eVaso de Botânica&r planta lavoura e até árvore em &aum bloco só&r, sem precisar de água do lado.", "", "Coloque o vaso, clique com terra (areia para cacto) e depois com a semente. Quando crescer, clique para colher.", "", "Receita: 5 terracotta em volta de 1 vaso de flor (aperte &eR&r para ver o desenho).", "", "Objetivo: fazer 1 Vaso de Botânica."]
+	quest.127A94F295A5E774.title: "Vaso que colhe sozinho"
+	quest.127A94F295A5E774.quest_subtitle: "Botany Pots"
+	quest.127A94F295A5E774.quest_desc: ["O &eVaso de Botânica com Funil&r joga a colheita para um baú colocado embaixo ou ao lado.", "", "Para fazer: 1 Vaso de Botânica e 1 funil, juntos na mesa de trabalho.", "", "Dez vasos assim em cima de baús viram uma fazenda que não precisa de você.", "", "Objetivo: fazer 1 Vaso de Botânica com Funil."]
+	quest.3E69BFD467BA7C12.title: "Vaso bonito"
+	quest.3E69BFD467BA7C12.quest_desc: ["O Vaso de Botânica existe em &etijolos&r, pedra, deepslate e outros materiais.", "", "Troque o terracotta da receita por tijolos (aperte &eR&r para ver o desenho).", "", "Objetivo: fazer 1 Vaso de Botânica de Tijolos."]
+	quest.1B4EDD418916C639.title: "Vaso de pedra"
+	quest.1B4EDD418916C639.quest_desc: ["Faça um Vaso de Botânica de &etijolos de pedra&r com funil para decorar o porão.", "", "Na mesa de trabalho: o vaso de tijolos de pedra e 1 funil juntos.", "", "Objetivo: fazer 1 Vaso de Botânica com Funil de Tijolos de Pedra."]
+	quest.78BBE2ABFC15DC55.title: "Plantar minério"
+	quest.78BBE2ABFC15DC55.quest_subtitle: "Mystical Agriculture"
+	quest.78BBE2ABFC15DC55.quest_desc: ["O &eMystical Agriculture&r planta minério como se fosse trigo.", "", "Comece com a &eEssência de Inferium&r: ela sai ao fundir o minério de inferium no forno e de outras fontes. Aperte &eU&r no item para ver o caminho todo.", "", "Objetivo: 8 Essências de Inferium."]
+	quest.7248C3E39785FC2F.title: "Fazendeiros espertos"
+	quest.7248C3E39785FC2F.quest_subtitle: "Smarter Farmers"
+	quest.7248C3E39785FC2F.quest_desc: ["O mod &eSmarter Farmers&r deixa os &efazendeiros das vilas&r mais espertos no trabalho com as plantações.", "", "Visite uma vila e observe um fazendeiro trabalhando.", "", "Clique em &aConcluir&r."]
+	chapter.2042597CC1A96E42.title: "Cozinha e fazenda 3: vinho, sushi e pesca"
+	chapter.2042597CC1A96E42.chapter_subtitle: ["Vinho, sushi e peixes"]
+	quest.576080C5CFED18AC.title: "Uva de vinhedo"
+	quest.576080C5CFED18AC.quest_subtitle: "Let's Do Vinery"
+	quest.576080C5CFED18AC.quest_desc: ["O &eVinery&r traz uvas, maçãs e vinhos.", "", "Colha uma &eUva Vermelha&r de uma videira e coloque na mesa de trabalho para fazer a muda. Aperte &eR&r na muda para ver a receita.", "", "Objetivo: 1 Sementes de Uva Vermelha."]
+	quest.6181584EFE210C06.title: "Cacho de uva"
+	quest.6181584EFE210C06.quest_desc: ["Plante as mudas e colha as uvas quando crescerem.", "", "Objetivo: 8 Uvas Vermelhas."]
+	quest.275B19F6949F9E6B.title: "Parreira"
+	quest.275B19F6949F9E6B.quest_desc: ["O &eCaule de Videira&r deixa a uva crescer em altura, como em um vinhedo.", "", "Receita: 2 troncos de qualquer madeira, um em cima do outro, dão 4 caules.", "", "Objetivo: fazer 1 Caule de Videira."]
+	quest.0BE2DBAF3DCCC9C2.title: "Prensa de frutas"
+	quest.0BE2DBAF3DCCC9C2.quest_desc: ["A &ePrensa de Maçã&r amassa a fruta. Receita: 1 alçapão de ferro em cima, 1 barril no meio e gravetos dos lados (aperte &eR&r).", "", "Coloque a prensa, clique com maçãs para virar purê e depois ferva no Barril de Fermentação.", "", "Objetivo: fazer 1 Prensa de Maçã."]
+	quest.58EB885CF6A9E178.title: "Suco de maçã"
+	quest.58EB885CF6A9E178.quest_desc: ["O suco sai assim: maçã na Prensa vira purê, e o purê com uma garrafa de vidro vai ao Barril de Fermentação.", "", "Se não sair, aperte &eR&r no Suco de Maçã para ver a receita.", "", "Objetivo: fazer 1 Suco de Maçã."]
+	quest.005D30705E3EB7FC.title: "Barril de fermentação"
+	quest.005D30705E3EB7FC.quest_desc: ["O &eBarril de Fermentação&r transforma suco em vinho. Receita: 1 barril entre 2 gravetos (aperte &eR&r para ver).", "", "Objetivo: fazer 1 Barril de Fermentação."]
+	quest.1BE2BF5FDF26A658.title: "Vinho tinto"
+	quest.1BE2BF5FDF26A658.quest_subtitle: "Let's Do Vinery"
+	quest.1BE2BF5FDF26A658.quest_desc: ["No Barril de Fermentação, ponha suco de uva, 1 açúcar e 1 garrafa de vidro.", "", "Espere a fermentação e retire o &eVinho Tinto&r. Aperte &eR&r no vinho para ver como fazer o suco de uva.", "", "Objetivo: fazer 1 Vinho Tinto."]
+	quest.000E28874054A1BF.title: "Caixa de vinho"
+	quest.000E28874054A1BF.quest_desc: ["A &eCaixa de Vinho&r guarda e enfeita as garrafas.", "", "Receita: 5 lajes de madeira e 1 vidraça no meio da fileira de cima (aperte &eR&r).", "", "Objetivo: fazer 1 Caixa de Vinho."]
+	quest.685B706000504761.title: "Chapéu de palha"
+	quest.685B706000504761.quest_desc: ["O &eChapéu de Palha&r do vinicultor. Receita: trigo e 1 lã vermelha (aperte &eR&r).", "", "Objetivo: fazer 1 Chapéu de Palha."]
+	quest.614B28BF33BE4D58.title: "Avental de vinicultor"
+	quest.614B28BF33BE4D58.quest_desc: ["Complete o visual com o &eAvental de Vinicultor&r: 7 lãs vermelhas no formato do avental (aperte &eR&r).", "", "Objetivo: fazer 1 Avental de Vinicultor."]
+	quest.3013EA0B5B5E5542.title: "Arroz para sushi"
+	quest.3013EA0B5B5E5542.quest_subtitle: "Sushi Go Crafting"
+	quest.3013EA0B5B5E5542.quest_desc: ["O &eSushi Go Crafting&r monta sushi peça por peça.", "", "Plante a semente de arroz e colha &eRice&r. A &eRice Cooker&r (panela de arroz) cozinha o arroz: aperte &eR&r nela para ver como fazer.", "", "Objetivo: 1 Rice."]
+	quest.43D14AC85B16FBA8.title: "Tábua de sushi"
+	quest.43D14AC85B16FBA8.quest_desc: ["A &eCutting Board&r do Sushi Go Crafting fatia peixe e legumes.", "", "Receita: 3 troncos embaixo e 3 lajes em cima (aperte &eR&r).", "", "Objetivo: fazer 1 Cutting Board."]
+	quest.4319AC2E22640CD6.title: "Esteira de sushi"
+	quest.4319AC2E22640CD6.quest_desc: ["O &eRoller&r enrola os ingredientes no formato do sushi.", "", "Receita: 6 bambus e 3 linhas (barbante) no meio (aperte &eR&r para ver o desenho).", "", "Objetivo: fazer 1 Roller."]
+	quest.1E5FCEF013696B5D.title: "Oniguiri"
+	quest.1E5FCEF013696B5D.quest_desc: ["Um &eOnigiri&r simples de arroz. Aperte &eR&r no item para ver como montar.", "", "Objetivo: fazer 1 Onigiri."]
+	quest.0511704D3714FF4C.title: "Niguiri de salmão"
+	quest.0511704D3714FF4C.quest_desc: ["Monte um &eSalmon Nigiri&r. Aperte &eR&r no item para ver como montar.", "", "Objetivo: fazer 1 Salmon Nigiri."]
+	quest.3B339BEABDA23130.title: "Vara de pescador"
+	quest.3B339BEABDA23130.quest_subtitle: "Aquaculture"
+	quest.3B339BEABDA23130.quest_desc: ["O &eAquaculture&r tem peixes novos, varas melhores e iscas.", "", "Receita da &eVara de Pesca de Ferro&r: 2 barras de ferro, 1 graveto e 2 linhas (aperte &eR&r para ver o desenho).", "", "Objetivo: fazer 1 Vara de Pesca de Ferro."]
+	quest.375AB97CFB178580.title: "Minhoca"
+	quest.375AB97CFB178580.quest_desc: ["A &eMinhoca&r é isca. A &eFazenda de Minhocas&r produz minhocas. Receita: cercas, terra e tábuas (aperte &eR&r).", "", "Objetivo: fazer 1 Fazenda de Minhocas."]
+	quest.4F4C0558A7658C4F.title: "Caixa de pesca"
+	quest.4F4C0558A7658C4F.quest_desc: ["A &eCaixa de apetrechos de pesca&r guarda iscas, anzóis e linhas para trocar na vara.", "", "Receita: barras de ferro, 1 bloco de ferro, 1 baú e 2 tinturas verdes (aperte &eR&r para ver o desenho).", "", "Objetivo: fazer 1 Caixa de apetrechos de pesca."]
+	quest.0BC54B4648036CF1.title: "Filé de peixe"
+	quest.0BC54B4648036CF1.quest_desc: ["Para tirar &eFilé de Peixe Cru&r, faça uma &efaca de filé&r (existe de madeira, pedra, ferro e outras) e combine com um peixe na mesa de trabalho.", "", "Aperte &eR&r no Filé de Peixe Cru para ver como.", "", "Objetivo: 4 Filés de Peixe Cru."]
+	quest.40BBE54EED5A5184.title: "Netúnio"
+	quest.40BBE54EED5A5184.quest_desc: ["Pescando, às vezes aparece uma &eRecompensa de Netuno&r. Abra ela para achar barras de netúnio, um metal para ferramentas e armadura.", "", "Barras também vêm de 9 pepitas na mesa de trabalho.", "", "Objetivo: 1 Barra de Netúnio."]
 	chapter.64B22B4BB373E79A.title: "Agricultura mística"
 	chapter.64B22B4BB373E79A.chapter_subtitle: ["Mystical Agriculture: plantar minério"]
 	quest.18C4838499E4AB07.title: "Minério que se planta"
@@ -817,207 +821,213 @@
 	quest.4942FB4BC222CF0A.quest_desc: ["Receita: 1 tocha no meio, 1 carvão embaixo dela e 7 barras de ferro em volta. Aperte &eR&r para ver.", "", "Objetivo: 1 lâmpada do Twigs."]
 	quest.26593D2705E3622A.title: "Xisto"
 	quest.26593D2705E3622A.quest_desc: ["O &existo&r é uma pedra nova que aparece no subsolo, em veios como um minério (até a altura 128, em certos biomas). Cave e procure.", "", "Objetivo: 8 xistos."]
-	chapter.7B3C540516C4A30E.title: "Decorar"
-	chapter.7B3C540516C4A30E.chapter_subtitle: ["Móveis, telhados, janelas, portas e enfeites"]
-	quest.3A96F0EDB3B0AC47.title: "Casa com cara de casa"
-	quest.3A96F0EDB3B0AC47.quest_subtitle: "Comece por aqui"
-	quest.3A96F0EDB3B0AC47.quest_desc: ["O pack tem &emuitos blocos de decoração&r: móveis, telhados, janelas, portas, pontes, cercas e enfeites.", "", "Quase tudo sai da &emesa de trabalho&r com madeira, pedra e vidro. Peças de pedra saem do &ecortador de pedras&r.", "", "No JEI, digite &e@macaw&r, &e@handcrafted&r ou &e@beautify&r para ver cada mod. Aperte &eR&r em um item para ver a receita.", "", "O &eBubblellaneous&r é diferente: os blocos dele não aparecem no JEI. Jogue uma &efrasco de vidro&r (tecla Q) em cima de uma &emesa de trabalho&r para virar o &eBubble Bench&r. Clique com o botão direito nele para escolher o que fazer (comida, móveis e outros). Se faltar material, o jogo avisa no chat.", "", "Escolha um ramo deste capítulo e comece. Não precisa fazer tudo.", "", "Clique em &aConcluir&r."]
-	quest.79F414218E7B00ED.title: "Telhado de verdade"
-	quest.79F414218E7B00ED.quest_subtitle: "Macaw's Roofs"
-	quest.79F414218E7B00ED.quest_desc: ["O &eMacaw's Roofs&r tem telhados em várias formas, de várias madeiras e de pedra.", "", "Na &emesa de trabalho&r, junte &e2 troncos de carvalho&r e &e1 graveto&r. Rende 2 &eTelhados de Carvalho&r. Aperte &eR&r no item no JEI para ver o desenho.", "", "Para outra madeira, troque o tronco pelo da madeira que quiser.", "", "Objetivo: 8 telhados de carvalho."]
-	quest.7AD3E3506F12C0B5.title: "Sótão"
-	quest.7AD3E3506F12C0B5.quest_desc: ["O &eTelhado de Sótão de Carvalho&r tem janela, para o quarto debaixo do telhado.", "", "Na &emesa de trabalho&r: &e2 troncos de carvalho&r e &e1 vidro&r. Rende 2.", "", "Objetivo: 1 telhado de sótão."]
-	quest.52363ED3D21DD7FD.title: "Cumeeira"
-	quest.52363ED3D21DD7FD.quest_desc: ["O &eTopo de Telhado de Carvalho&r fecha a parte de cima, onde os dois lados do telhado se encontram.", "", "Na &emesa de trabalho&r, em uma linha: &etronco, graveto, tronco&r. Rende 2.", "", "Objetivo: 1 cumeeira."]
-	quest.52968B695E9FCBF6.title: "Telhado íngreme"
-	quest.52968B695E9FCBF6.quest_desc: ["O &eTelhado de Base Íngreme de Carvalho&r sobe mais rápido que o comum.", "", "Na &emesa de trabalho&r: &e4 troncos de carvalho&r e &e1 graveto&r. Rende 4.", "", "Objetivo: 1 telhado íngreme."]
-	quest.4AC3BE6694AAFA61.title: "Beiral"
-	quest.4AC3BE6694AAFA61.quest_desc: ["O &eTelhado de Base Inferior de Carvalho&r é uma peça mais baixa, boa para a beirada.", "", "Na &emesa de trabalho&r: &e4 troncos de carvalho&r e &e1 graveto&r. Rende 4.", "", "Objetivo: 1 telhado de baixo."]
-	quest.466F77A8420092F0.title: "Íngreme com degrau"
-	quest.466F77A8420092F0.quest_desc: ["O &eTelhado de Topo Íngreme de Carvalho&r combina com o telhado íngreme. Coloque um perto do outro para ver como encaixam.", "", "Na &emesa de trabalho&r: &e3 troncos de carvalho&r e &e1 graveto&r. Rende 3.", "", "Objetivo: 1 telhado íngreme com degrau."]
-	quest.0CFC9B574D6EC884.title: "Telhado de tábuas"
-	quest.0CFC9B574D6EC884.quest_desc: ["O &eTelhado de Tábuas de Carvalho&r tem a textura de tábuas.", "", "Na &emesa de trabalho&r: &e2 tábuas de carvalho&r e &e1 graveto&r. Rende 2.", "", "Objetivo: 1 telhado de tábuas."]
-	quest.2D7C54CDE1BB8B9C.title: "Telhado de pedra"
-	quest.2D7C54CDE1BB8B9C.quest_desc: ["O &eTelhado de Pedra&r serve para castelos e casas mais fortes.", "", "Ponha &e1 pedra&r no &ecortador de pedras&r e pegue o telhado. Rende 1.", "", "Objetivo: 1 telhado de pedra."]
-	quest.619CF7F06ACADB1E.title: "Sótão escuro"
-	quest.619CF7F06ACADB1E.quest_desc: ["O sótão também existe em outras madeiras. Faça o &eTelhado de Sótão de Carvalho Escuro&r.", "", "Na &emesa de trabalho&r: &e2 troncos de carvalho escuro&r e &e1 vidro&r. Rende 2.", "", "Objetivo: 1 sótão de carvalho escuro."]
-	quest.4151F85EB6C77FE3.title: "Sótão de pedra"
-	quest.4151F85EB6C77FE3.quest_desc: ["O &eTelhado de Sótão de Pedra&r é o sótão em pedra.", "", "Ponha &e1 pedra&r no &ecortador de pedras&r e pegue o telhado. Rende 1.", "", "Objetivo: 1 sótão de pedra."]
-	quest.5098BD8F697EC7AD.title: "Móveis"
-	quest.5098BD8F697EC7AD.quest_subtitle: "Macaw's Furniture"
-	quest.5098BD8F697EC7AD.quest_desc: ["O &eMacaw's Furniture&r tem guarda-roupas, gaveteiros, mesas, cadeiras e balcões. Guarda-roupas e gaveteiros guardam itens.", "", "Primeiro faça a &ePorta de Armário&r na &emesa de trabalho&r: &e7 gravetos&r, &e1 baú&r e &e1 pepita de ferro&r.", "", "Depois ponha a porta no meio e &e8 troncos de carvalho&r em volta. Rende 4 &eGuarda-Roupas de Carvalho&r.", "", "Objetivo: 1 guarda-roupa de carvalho."]
-	quest.0CECA9F57B766449.title: "Gaveta"
-	quest.0CECA9F57B766449.quest_desc: ["O &eGaveteiro de Carvalho&r guarda itens e serve de criado-mudo.", "", "Faça antes a &eGaveta de Armário&r na &emesa de trabalho&r: &e4 gravetos&r, &e1 baú&r e &e1 pepita de ferro&r.", "", "Depois ponha a gaveta no meio e &e8 troncos de carvalho&r em volta. Rende 4.", "", "Objetivo: 1 gaveta."]
-	quest.4F0B5A25EFD6BBDF.title: "Mesa"
-	quest.4F0B5A25EFD6BBDF.quest_desc: ["A &eMesa de Carvalho&r fica em cima de uma cerca. Faça antes a &eMesa de Centro de Carvalho&r.", "", "Na &emesa de trabalho&r: &e1 tronco de carvalho&r em cima de &e1 cerca de carvalho&r faz a mesa de centro.", "", "Depois ponha a mesa de centro em cima de &e1 cerca de carvalho&r. Pronto, uma mesa.", "", "Objetivo: 1 mesa."]
-	quest.163DADF546B4048E.title: "Cadeira"
-	quest.163DADF546B4048E.quest_desc: ["A &eCadeira de Carvalho&r combina com a mesa.", "", "Na &emesa de trabalho&r: &e2 troncos de carvalho&r, &e1 laje de carvalho&r e &e2 cercas de carvalho&r. Rende 1. Confira o desenho com &eR&r no JEI.", "", "Objetivo: 4 cadeiras."]
-	quest.1F1BA899FCBB419B.title: "Estante"
-	quest.1F1BA899FCBB419B.quest_desc: ["A &eEstante de Carvalho&r é uma estante de livros para a sala.", "", "Na &emesa de trabalho&r: &e6 troncos de carvalho&r em cima e embaixo e &e3 livros&r no meio. Rende 4.", "", "Objetivo: 1 estante."]
-	quest.1ACA797AC773565A.title: "Escrivaninha"
-	quest.1ACA797AC773565A.quest_desc: ["A &eEscrivaninha de Carvalho&r é boa para o escritório.", "", "Na &emesa de trabalho&r: &e3 troncos de carvalho&r em linha e &e2 cercas de carvalho&r embaixo, nas pontas. Rende 2.", "", "Objetivo: 1 escrivaninha."]
-	quest.17B9EF4FBCB3F66E.title: "Balcão"
-	quest.17B9EF4FBCB3F66E.quest_desc: ["O &eBalcão de Carvalho&r monta a cozinha.", "", "Na &emesa de trabalho&r: &e1 laje de carvalho&r em cima de &e1 tronco de carvalho&r. Rende 1.", "", "Objetivo: 4 balcões."]
-	quest.5F3FBE2BC8F68EE7.title: "Balcão com gavetas"
-	quest.5F3FBE2BC8F68EE7.quest_desc: ["O &eBalcão com Gavetas de Carvalho&r também guarda itens, como o gaveteiro.", "", "Na &emesa de trabalho&r: &e1 laje de carvalho&r em cima de &e1 Gaveteiro de Carvalho&r.", "", "Objetivo: 1 balcão com gavetas."]
-	quest.47BD86FF90B2FB6F.title: "Mesinha de centro"
-	quest.47BD86FF90B2FB6F.quest_desc: ["A &eMesa de Centro de Carvalho&r é uma mesa baixa para a sala.", "", "Na &emesa de trabalho&r: &e1 tronco de carvalho&r em cima de &e1 cerca de carvalho&r.", "", "Objetivo: 1 mesinha de centro."]
-	quest.47808FABC0689684.title: "Janela"
-	quest.47808FABC0689684.quest_subtitle: "Macaw's Windows"
-	quest.47808FABC0689684.quest_desc: ["O &eMacaw's Windows&r tem janelas, persianas, portinholas e parapeitos.", "", "Primeiro faça a &eBase de Janela&r na &emesa de trabalho&r: &e8 gravetos&r em volta de &e1 vidro&r. Rende 4.", "", "Depois ponha &e4 bases&r em cruz com &e1 tronco de carvalho&r no meio. Rende 4 &eJanelas Redimensionáveis de Carvalho&r.", "", "Objetivo: 4 janelas de carvalho."]
-	quest.164455D52F0A588D.title: "Janela de quatro"
-	quest.164455D52F0A588D.quest_desc: ["A &eJanela de Quatro Painéis de Carvalho&r tem quatro vidros.", "", "Junte &e2 Bases de Janela&r para fazer &e2 Bases de Meio Painel&r. Junte 2 delas para fazer &e2 Bases de Quatro Painéis&r (tudo sem forma, na mesa de trabalho).", "", "Então ponha &e8 bases de quatro painéis&r em volta de &e1 tronco de carvalho&r. Rende 8.", "", "Objetivo: 1 janela de quatro."]
-	quest.6B59744AAF897C9D.title: "Janela de pedra"
-	quest.6B59744AAF897C9D.quest_desc: ["A &eJanela Redimensionável de Pedra&r tem moldura de pedra.", "", "Na &emesa de trabalho&r: &e4 Bases de Janela&r em cruz com &e1 pedra&r no meio. Rende 4.", "", "Objetivo: 1 janela de pedra."]
-	quest.77D13B2F07A86EE7.title: "Persiana"
-	quest.77D13B2F07A86EE7.quest_desc: ["As &ePersianas de Carvalho&r abrem e fecham. Veja como se comportam ao clicar nelas depois de colocar.", "", "Na &emesa de trabalho&r: &e3 lajes de carvalho&r em cima e &e6 gravetos&r embaixo. Rende 3.", "", "Objetivo: 1 persiana."]
-	quest.29DC40CFDFD4C956.title: "Veneziana"
-	quest.29DC40CFDFD4C956.quest_desc: ["A &ePersiana de Carvalho&r (no singular) é a portinhola de janela. Ela tem estado aberto e fechado, como um alçapão.", "", "Na &emesa de trabalho&r: &e3 alçapões de carvalho&r em coluna. Rende 3.", "", "Objetivo: 1 veneziana."]
-	quest.0782822DA83CBE93.title: "Seteira"
-	quest.0782822DA83CBE93.quest_desc: ["A &eSeteira de Tijolos de Pedra&r é a fresta estreita dos castelos.", "", "Na &emesa de trabalho&r: &e4 tijolos de pedra&r e &e2 lajes de tijolos de pedra&r. Rende 3. Veja o desenho com &eR&r no JEI.", "", "Objetivo: 1 seteira."]
-	quest.285B9735B443B1F7.title: "Janela gótica"
-	quest.285B9735B443B1F7.quest_desc: ["A &eJanela Gótica de Tijolos de Pedra&r é boa para igrejas e castelos.", "", "Na &emesa de trabalho&r: &e4 tijolos de pedra&r em cruz com &e1 vidraça&r no meio. Rende 4.", "", "Objetivo: 1 janela gótica."]
-	quest.2129A63E4E908AE8.title: "Parapeito"
-	quest.2129A63E4E908AE8.quest_desc: ["O &eParapeito de Tábuas de Carvalho&r vai embaixo da janela.", "", "Na &emesa de trabalho&r: &e5 gravetos&r e &e1 tábua de carvalho&r. Rende 5. Veja o desenho com &eR&r no JEI.", "", "Objetivo: 1 parapeito."]
-	quest.3D99EB5B11F6E1C3.title: "Janela de tronco"
-	quest.3D99EB5B11F6E1C3.quest_desc: ["A &eJanela Redimensionável de Carvalho Descascado&r usa o tronco descascado.", "", "Na &emesa de trabalho&r: &e4 Bases de Janela&r em cruz com &e1 tronco de carvalho descascado&r no meio. Rende 4.", "", "Objetivo: 1 janela de tronco."]
-	quest.1648D93341544E0B.title: "Porta nova"
-	quest.1648D93341544E0B.quest_subtitle: "Macaw's Doors"
-	quest.1648D93341544E0B.quest_desc: ["O &eMacaw's Doors&r tem portas de vários estilos, de várias madeiras. Cada porta usa uma &eestampa&r.", "", "Faça a &ePorta de Chalé com Estampa&r na &emesa de trabalho&r: &e4 papéis&r em cruz com &e1 porta de abeto&r no meio. Rende 4.", "", "Depois: &e1 tábua de carvalho&r em cima, &e1 estampa&r no meio e &e1 tábua&r embaixo. Pronto, uma &ePorta de Chalé de Carvalho&r.", "", "Objetivo: 1 porta de casa de campo."]
-	quest.0CEF5541B4A96DA1.title: "Porta de celeiro"
-	quest.0CEF5541B4A96DA1.quest_desc: ["A &ePorta de Celeiro de Carvalho&r é larga e rústica.", "", "Na &emesa de trabalho&r: &e2 gravetos&r em cima e &e4 tábuas de carvalho&r embaixo. Rende 2.", "", "Objetivo: 1 porta de celeiro."]
-	quest.0519E8674B0DE837.title: "Porta japonesa"
-	quest.0519E8674B0DE837.quest_desc: ["A &ePorta Shoji de Carvalho&r imita as portas de papel do Japão.", "", "Na &emesa de trabalho&r: &e4 papéis&r em cima e &e2 tábuas de carvalho&r embaixo. Rende 3.", "", "Objetivo: 1 porta japonesa."]
-	quest.0FA45431C8DBBDBE.title: "Porta moderna"
-	quest.0FA45431C8DBBDBE.quest_desc: ["A &ePorta Moderna de Carvalho&r tem vidro.", "", "Na &emesa de trabalho&r: &e4 tábuas de carvalho&r e &e2 vidraças&r. Rende 3. Veja o desenho com &eR&r no JEI.", "", "Objetivo: 1 porta moderna."]
-	quest.33585EE60B7F1861.title: "Porta de vidro"
-	quest.33585EE60B7F1861.quest_desc: ["A &ePorta de Celeiro Envidraçada de Carvalho&r deixa a luz passar.", "", "Na &emesa de trabalho&r: &e2 vidraças&r em cima e &e4 tábuas de carvalho&r embaixo. Rende 3.", "", "Objetivo: 1 porta de vidro."]
-	quest.6D0EAADCE75CE6A2.title: "Porta de praia"
-	quest.6D0EAADCE75CE6A2.quest_desc: ["A &ePorta de Praia de Carvalho&r é leve, para casa de praia.", "", "Faça a &ePorta de Praia com Estampa&r como a estampa de chalé, mas com &e1 porta da selva&r no meio de &e4 papéis&r.", "", "Depois: &e1 tábua&r, &e1 estampa&r e &e1 tábua&r em coluna.", "", "Objetivo: 1 porta de praia."]
-	quest.6F0E635139E7C1FB.title: "Porta de papel"
-	quest.6F0E635139E7C1FB.quest_desc: ["A &ePorta de Papel de Carvalho&r é outra porta no estilo japonês.", "", "Faça a &ePorta de Papel com Estampa&r: &e4 papéis&r em cruz com &e1 porta de bétula&r no meio. Depois: &e1 tábua&r, &e1 estampa&r e &e1 tábua&r em coluna.", "", "Objetivo: 1 porta de papel."]
-	quest.0493D460FE6A264F.title: "Porta de quatro painéis"
-	quest.0493D460FE6A264F.quest_desc: ["A &ePorta de Quatro Painéis de Carvalho&r é clássica.", "", "Faça a &ePorta de Quatro Painéis com Estampa&r: &e4 papéis&r em cruz com &e1 porta de carvalho escuro&r no meio. Depois: &e1 tábua&r, &e1 estampa&r e &e1 tábua&r em coluna.", "", "Objetivo: 1 porta de quatro painéis."]
-	quest.77B6E4C7348A242D.title: "Porta escura"
-	quest.77B6E4C7348A242D.quest_desc: ["A &ePorta Moderna de Carvalho Escuro&r é a moderna em outra madeira.", "", "Na &emesa de trabalho&r: &e4 tábuas de carvalho escuro&r e &e2 vidraças&r. Rende 3.", "", "Objetivo: 1 porta escura."]
-	quest.09857CF0DD66F498.title: "Ponte"
-	quest.09857CF0DD66F498.quest_subtitle: "Macaw's Bridges"
-	quest.09857CF0DD66F498.quest_desc: ["O &eMacaw's Bridges&r tem pontes de corda, de madeira, de pedra e de ferro. Pontes de corda e de madeira também têm a versão em escada.", "", "Na &emesa de trabalho&r: &e2 linhas&r nos cantos de cima e &e3 lajes de carvalho&r embaixo. Rende 4 &ePontes de Corda de Carvalho&r.", "", "Objetivo: 8 pontes de corda."]
-	quest.5E910C03CBF9E518.title: "Ponte de tronco"
-	quest.5E910C03CBF9E518.quest_desc: ["A &ePonte de Carvalho&r é de madeira, com corrimão de cerca.", "", "Na &emesa de trabalho&r: &e2 cercas de carvalho&r nos cantos de cima e &e3 lajes de carvalho&r embaixo. Rende 4.", "", "Objetivo: 1 ponte de tronco."]
-	quest.6DD9930A5129B5EB.title: "Ponte de pedra"
-	quest.6DD9930A5129B5EB.quest_desc: ["A &ePonte de Tijolos de Pedra&r é mais firme.", "", "Ponha &e1 tijolo de pedra&r no &ecortador de pedras&r e pegue a ponte. Ou, na mesa de trabalho: &e2 muros de tijolos de pedra&r em cima e &e3 lajes de tijolos de pedra&r embaixo.", "", "Objetivo: 1 ponte de pedra."]
-	quest.06027DEBCD68255A.title: "Pilar de ponte"
-	quest.06027DEBCD68255A.quest_desc: ["O &eSuporte de Ponte de Pedra&r segura a ponte por baixo.", "", "Ponha &e1 tijolo de pedra&r no &ecortador de pedras&r. Ou, na mesa de trabalho: &e1 muro de tijolos de pedra&r no meio, com &e1 tijolo de pedra&r de cada lado.", "", "Objetivo: 1 pilar de ponte."]
-	quest.191FBD4D1861C146.title: "Escada de ponte"
-	quest.191FBD4D1861C146.quest_desc: ["As &eEscadas de Ponte de Tijolos de Pedra&r ligam a ponte ao chão.", "", "Ponha &e1 tijolo de pedra&r no &ecortador de pedras&r. Ou, na mesa de trabalho, faça em forma de escada com &e6 pontes de tijolos de pedra&r.", "", "Objetivo: 1 escada de ponte."]
-	quest.0E9B76BC76BAA4C6.title: "Ponte de ferro"
-	quest.0E9B76BC76BAA4C6.quest_desc: ["A &ePonte de Ferro&r é reforçada.", "", "Na &emesa de trabalho&r: &e4 pepitas de ferro&r e &e3 lingotes de ferro&r. Rende 1. Veja o desenho com &eR&r no JEI.", "", "Objetivo: 1 ponte de ferro."]
-	quest.59BD8F91CBE1E5E5.title: "Ponte de vidro"
-	quest.59BD8F91CBE1E5E5.quest_desc: ["A &ePonte de Vidro&r deixa ver por baixo.", "", "Na &emesa de trabalho&r: &e2 vidraças&r nos cantos de cima e &e3 vidros&r embaixo. Rende 4.", "", "Objetivo: 1 ponte de vidro."]
-	quest.43621896BEFECC90.title: "Ponte de trilho"
-	quest.43621896BEFECC90.quest_desc: ["A &ePonte de Corrimão de Carvalho&r tem corrimão dos dois lados.", "", "Na &emesa de trabalho&r: &e4 cercas de carvalho&r e &e1 laje de carvalho&r. Rende 4. Veja o desenho com &eR&r no JEI.", "", "Objetivo: 1 ponte de trilho."]
-	quest.363BE0AFEACF5AFB.title: "Ponte de tijolos"
-	quest.363BE0AFEACF5AFB.quest_desc: ["A &ePonte de Tijolos&r usa tijolos comuns.", "", "Na &emesa de trabalho&r: &e2 muros de tijolos&r nos cantos de cima e &e3 lajes de tijolos&r embaixo. Rende 4.", "", "Objetivo: 1 ponte de tijolos."]
-	quest.59651CAF5A3B7F5D.title: "Cerca de estacas"
-	quest.59651CAF5A3B7F5D.quest_subtitle: "Macaw's Fences and Walls"
-	quest.59651CAF5A3B7F5D.quest_desc: ["O &eMacaw's Fences and Walls&r tem cercas, muros e portões de vários estilos.", "", "Na &emesa de trabalho&r: &e4 troncos de carvalho&r, &e1 tábua de carvalho&r e &e1 graveto&r. Rende 3 &eCercas de Estacas de Carvalho&r. Veja o desenho com &eR&r no JEI.", "", "Objetivo: 8 cercas de estacas."]
-	quest.0EFAF6677B5F0290.title: "Paliçada"
-	quest.0EFAF6677B5F0290.quest_desc: ["A &eCerca de Paliçada de Carvalho&r é alta e fechada.", "", "Na &emesa de trabalho&r: &e4 troncos de carvalho&r e &e2 tábuas de carvalho&r. Rende 3.", "", "Objetivo: 1 paliçada."]
-	quest.54E6FBCB219A63FB.title: "Cerca de cavalo"
-	quest.54E6FBCB219A63FB.quest_desc: ["A &eCerca de Cavalos de Carvalho&r tem travessas cruzadas.", "", "Na &emesa de trabalho&r: &e3 troncos de carvalho&r e &e3 gravetos&r. Rende 3.", "", "Objetivo: 1 cerca de cavalo."]
-	quest.16740B58FC5CA75C.title: "Cerca de arame"
-	quest.16740B58FC5CA75C.quest_desc: ["A &eCerca de Arame de Carvalho&r leva grade de ferro.", "", "Na &emesa de trabalho&r: &e4 gravetos&r, &e1 barra de ferro&r e &e1 tronco de carvalho&r. Rende 3.", "", "Objetivo: 1 cerca de arame."]
-	quest.144B733553BADF22.title: "Portão"
-	quest.144B733553BADF22.quest_desc: ["O &ePortão Curvo de Carvalho&r combina com as cercas.", "", "Na &emesa de trabalho&r: &e2 troncos de carvalho&r e &e3 tábuas de carvalho&r. Rende 4. Veja o desenho com &eR&r no JEI.", "", "Objetivo: 1 portão."]
-	quest.3355283E842F6F4F.title: "Cerca viva"
-	quest.3355283E842F6F4F.quest_desc: ["A &eCerca Viva de Carvalho&r é feita de folhas.", "", "Na &emesa de trabalho&r: &e4 folhas de carvalho&r em quadrado. Rende 4.", "", "Objetivo: 1 cerca viva."]
-	quest.11BF109F4034BD87.title: "Muro de pedra"
-	quest.11BF109F4034BD87.quest_desc: ["O &eMuro de Pilares de Pedra&r serve para cercar o terreno.", "", "Na &emesa de trabalho&r: &e3 tijolos de pedra&r em linha e &e2 pedregulhos&r embaixo, nas pontas. Rende 5.", "", "Objetivo: 1 muro de pedra."]
-	quest.094571EF2119B98F.title: "Muro com grama"
-	quest.094571EF2119B98F.quest_desc: ["O &eMuro de Pedra com Topo de Grama&r tem terra e grama em cima.", "", "Na &emesa de trabalho&r: &e3 tijolos de pedra&r embaixo, &e1 terra&r no meio de cima e &e2 pedregulhos&r nos cantos de cima. Rende 6.", "", "Objetivo: 1 muro com grama."]
-	quest.63A807B2251AC5C0.title: "Portão pirâmide"
-	quest.63A807B2251AC5C0.quest_desc: ["O &ePortão Pirâmide de Carvalho&r é um portão em forma de pirâmide.", "", "Na &emesa de trabalho&r: &e4 gravetos&r, &e1 tronco de carvalho&r e &e1 tábua de carvalho&r. Veja o desenho com &eR&r no JEI.", "", "Objetivo: 1 portão pirâmide."]
-	quest.15691675E696E283.title: "Feito à mão"
-	quest.15691675E696E283.quest_subtitle: "Handcrafted"
-	quest.15691675E696E283.quest_desc: ["O &eHandcrafted&r tem móveis com almofada, louças, troféus e enfeites. Clique com o botão direito em um bloco com uma &ealmofada&r na mão para mudar a aparência dele.", "", "Faça as &ealmofadas&r na &emesa de trabalho&r: &e6 lãs&r da mesma cor e &e3 penas&r. Rende 16.", "", "Depois, o &eSofá de Carvalho&r: &elã, almofada, lã&r em cima e &e3 tábuas de carvalho&r embaixo. Rende 2.", "", "Objetivo: 1 sofá de carvalho."]
-	quest.52F508E293C7B570.title: "Cama chique"
-	quest.52F508E293C7B570.quest_desc: ["A &eCama Detalhada de Carvalho&r usa almofada e lençol. Clique nela com um lençol para trocar a roupa de cama.", "", "Faça o &elençol&r com &e3 lãs&r (sem forma, rende 8). Na &emesa de trabalho&r: &e1 almofada&r, &e1 lençol&r, &e2 lãs&r e &e4 tábuas de carvalho&r. Veja o desenho com &eR&r no JEI.", "", "Objetivo: 1 cama chique."]
-	quest.0946641425FA884E.title: "Criado-mudo"
-	quest.0946641425FA884E.quest_desc: ["O &eCriado-Mudo de Carvalho&r vai ao lado da cama.", "", "Na &emesa de trabalho&r: &e5 tábuas de carvalho&r e &e1 baú&r no meio de baixo. Rende 2.", "", "Objetivo: 1 criado-mudo."]
-	quest.7F69F27620C0BA14.title: "Banco de jantar"
-	quest.7F69F27620C0BA14.quest_desc: ["O &eBanco de Jantar de Carvalho&r combina com a mesa.", "", "Na &emesa de trabalho&r: &e3 lajes de carvalho&r em cima e &e2 tábuas de carvalho&r embaixo, nas pontas. Rende 2.", "", "Objetivo: 1 banco de jantar."]
-	quest.6472AB034451BA74.title: "Prateleira"
-	quest.6472AB034451BA74.quest_desc: ["A &ePrateleira de Carvalho&r vai na parede e leva enfeites.", "", "Na &emesa de trabalho&r: &e6 lajes de carvalho&r, &e2 tábuas de carvalho&r e &e1 baú&r. Rende 2. Veja o desenho com &eR&r no JEI.", "", "Objetivo: 1 prateleira."]
-	quest.6F1D620B27D63E52.title: "Coifa"
-	quest.6F1D620B27D63E52.quest_desc: ["A &eCoifa&r completa a cozinha.", "", "Faça o &eDuto da Coifa&r na &emesa de trabalho&r: &e6 barras de ferro&r em duas colunas.", "", "Depois ponha o duto em cima de &e3 barras de ferro&r em linha.", "", "Objetivo: 1 coifa."]
-	quest.6D4961EB3A946D0C.title: "Acabamento de pilar"
-	quest.6D4961EB3A946D0C.quest_desc: ["A &eMoldura de Pilar de Carvalho&r enfeita as colunas.", "", "Na &emesa de trabalho&r: &e3 tábuas de carvalho&r em coluna. Rende 4.", "", "Objetivo: 1 acabamento de pilar."]
-	quest.07ADD643BBA3923A.title: "Vaso dourado"
-	quest.07ADD643BBA3923A.quest_desc: ["O &eVaso Largo de Ouro&r é um vaso de enfeite.", "", "Faça o &eVaso Largo de Terracota&r na &emesa de trabalho&r: &e5 terracotas&r em V. Rende 3.", "", "Depois junte &e1 bloco de ouro&r e o vaso (sem forma).", "", "Objetivo: 1 vaso dourado."]
-	quest.282758B7A6250D3B.title: "Troféu"
-	quest.282758B7A6250D3B.quest_desc: ["O &eTroféu de Raposa&r fica pendurado na parede.", "", "Na &emesa de trabalho&r: &e8 tábuas&r (qualquer madeira) em volta de &e1 baga doce&r. Rende 1.", "", "Objetivo: 1 troféu de raposa."]
-	quest.5A158B930213B529.title: "Luminária"
-	quest.5A158B930213B529.quest_subtitle: "Beautify"
-	quest.5A158B930213B529.quest_desc: ["O &eBeautify&r tem enfeites para a casa: luminárias, vasos, molduras e livros.", "", "Para a &eLâmpada de Essência de Glowstone&r, junte &e1 pó de pedra-luminosa&r e &e1 frasco de vidro&r na &emesa de trabalho&r (sem forma).", "", "Objetivo: 1 luminária de pote."]
-	quest.3D3BE8E128549914.title: "Vaso pendurado"
-	quest.3D3BE8E128549914.quest_desc: ["O &eVaso Pendurado&r fica preso ao teto por uma corda.", "", "Faça a &ecorda&r na &emesa de trabalho&r: &e3 linhas&r em coluna. Depois ponha a corda em cima de &e1 vaso de flor&r.", "", "Objetivo: 1 vaso pendurado."]
-	quest.6B82D89FFACE37C5.title: "Quadro"
-	quest.6B82D89FFACE37C5.quest_desc: ["A &eMoldura de Carvalho&r é o quadro de parede.", "", "Na &emesa de trabalho&r: &e2 lajes de carvalho&r, &e1 lã branca&r e &e1 graveto&r. Veja o desenho com &eR&r no JEI.", "", "Objetivo: 1 moldura de quadro."]
-	quest.0C627A67A001D22B.title: "Pilha de livros"
-	quest.0C627A67A001D22B.quest_desc: ["A &ePilha de Livros&r enfeita estantes e mesas.", "", "Na &emesa de trabalho&r, junte &e3 livros&r (sem forma).", "", "Objetivo: 1 pilha de livros."]
-	quest.2BD8DB9F1B40877B.title: "Treliça"
-	quest.2BD8DB9F1B40877B.quest_desc: ["A &eTreliça de Carvalho&r é uma grade de madeira de enfeite.", "", "Na &emesa de trabalho&r: &e4 gravetos&r nos cantos e &e1 tronco de carvalho&r no meio. Rende 4.", "", "Objetivo: 1 treliça."]
-	quest.75C374BE2B147B58.title: "Gadget de construção"
-	quest.75C374BE2B147B58.quest_subtitle: "Building Gadgets"
-	quest.75C374BE2B147B58.quest_desc: ["O &eDispositivo de Construção&r coloca vários blocos de uma vez. Ele precisa de &eenergia (FE)&r: o tooltip mostra &eEnergia: x/y&r.", "", "Na &emesa de trabalho&r: &e4 lingotes de ferro&r, &e2 diamantes&r, &e2 pós de redstone&r e &e1 lápis-lazúli&r. Veja o desenho com &eR&r no JEI.", "", "Para usar: carregue com uma máquina de energia, &eShift + botão direito&r em um bloco para escolher o que construir, e botão direito para colocar. O jogo avisa &eGadget sem energia!&r se faltar. Segure &eShift + Y&r para abrir as configurações.", "", "Objetivo: 1 gadget de construção."]
-	quest.72F80661E49CF371.title: "Livro dos gadgets"
-	quest.72F80661E49CF371.quest_subtitle: "Tutorial do Building Gadgets"
-	quest.72F80661E49CF371.quest_desc: ["O livro tem os capítulos &eGadgets&r, &eModos&r, &eMecânicas&r e &eModelos&r.", "", "Pegue o livro como prêmio desta missão e clique nele com o botão direito para abrir.", "", "Clique em &aConcluir&r e pegue o livro de prêmio."]
-	quest.5B6DF40C6895EC24.title: "Copiar e colar"
-	quest.5B6DF40C6895EC24.quest_desc: ["O &eDispositivo de Copiar e Colar&r copia uma construção e cola em outro lugar.", "", "Na &emesa de trabalho&r: &e4 lingotes de ferro&r, &e2 esmeraldas&r, &e2 pós de redstone&r e &e1 lápis-lazúli&r.", "", "Para usar, no modo &eCopiar&r: botão direito em um canto da construção e &eShift + botão direito&r no canto oposto. Troque para o modo &eColar&r, veja a prévia e clique com o botão direito. Os itens saem do seu inventário.", "", "Objetivo: 1 gadget de copiar e colar."]
-	quest.526C7A5E7065F886.title: "Gadget de destruição"
-	quest.526C7A5E7065F886.quest_desc: ["O &eDispositivo de Destruição&r apaga uma área de blocos de uma vez, sem devolver itens.", "", "Na &emesa de trabalho&r: &e4 lingotes de ferro&r, &e2 pérolas de Ender&r, &e2 pós de redstone&r e &e1 lápis-lazúli&r.", "", "Abra as configurações (&eShift + Y&r) para ajustar a área, depois botão direito em um bloco. Dá para desfazer.", "", "Objetivo: 1 gadget de destruição."]
-	quest.20EF887D3EB46825.title: "Poste de rua"
-	quest.20EF887D3EB46825.quest_subtitle: "Macaw's Lights and Lamps"
-	quest.20EF887D3EB46825.quest_desc: ["O &eMacaw's Lights and Lamps&r tem postes, lustres, tochas tiki e luminárias de jardim.", "", "Na &emesa de trabalho&r, em coluna: &e1 lampião&r, &e1 cerca de madeira&r e &e1 muro de tijolos de pedra&r. Rende 3 &ePostes de Luz&r.", "", "Objetivo: 1 poste de rua clássico."]
-	quest.56894576A8AD681C.title: "Tocha tiki"
-	quest.56894576A8AD681C.quest_desc: ["A &eTocha Tiki de Carvalho&r é uma tocha alta de jardim.", "", "Na &emesa de trabalho&r: &e1 tocha&r em cima de &e1 cerca de carvalho&r. Rende 1.", "", "Objetivo: 4 tochas tiki."]
-	quest.2A1BBFBBE1A2CDCC.title: "Lustre"
-	quest.2A1BBFBBE1A2CDCC.quest_desc: ["O &eCandelabro de Ferro&r pendura no teto.", "", "Na &emesa de trabalho&r: &e4 lingotes de ferro&r, &e2 favos de mel&r e &e2 linhas&r. Veja o desenho com &eR&r no JEI.", "", "Objetivo: 1 lustre."]
-	quest.5EB847822379A5B0.title: "Ventilador de teto"
-	quest.5EB847822379A5B0.quest_desc: ["O &eVentilador de Teto com Luz de Carvalho&r tem luz.", "", "Na &emesa de trabalho&r: &e1 pepita de ferro&r, &e2 lingotes de ferro&r, &e1 laje de carvalho&r e &e1 pó de pedra-luminosa&r. Veja o desenho com &eR&r no JEI.", "", "Objetivo: 1 ventilador de teto."]
-	quest.34D3A42744D4E59D.title: "Luz de jardim"
-	quest.34D3A42744D4E59D.quest_desc: ["A &eLuz de Jardim&r ilumina caminhos.", "", "Na &emesa de trabalho&r: &e3 pepitas de ferro&r, &e1 pó de pedra-luminosa&r e &e1 lingote de ferro&r. Veja o desenho com &eR&r no JEI.", "", "Objetivo: 4 luzes de jardim."]
-	quest.6A6A560F50CFF306.title: "Caminho de tábuas"
-	quest.6A6A560F50CFF306.quest_subtitle: "Macaw's Paths and Pavings"
-	quest.6A6A560F50CFF306.quest_desc: ["O &eMacaw's Paths and Pavings&r tem caminhos e pisos de vários materiais.", "", "Na &emesa de trabalho&r, ponha &e1 laje de carvalho&r (sem forma). Rende 3 &eCaminhos de Tábuas de Carvalho&r.", "", "Objetivo: 8 caminhos de tábuas."]
-	quest.2A1B902AD9D6BE86.title: "Calçamento"
-	quest.2A1B902AD9D6BE86.quest_desc: ["O &ePavimento Quadrado de Pedregulho&r é um piso de pedra.", "", "Ponha &e1 pedregulho&r no &ecortador de pedras&r. Rende 4.", "", "Objetivo: 8 calçamentos de pedregulho."]
-	quest.59109C1078FE4F2D.title: "Laje de pedra"
-	quest.59109C1078FE4F2D.quest_desc: ["O &eLadrilho de Pedra&r é um piso de pedra liso.", "", "Ponha &e1 tijolo de pedra&r no &ecortador de pedras&r.", "", "Objetivo: 8 lajes de pedra."]
-	quest.5D1D0646CC8DE443.title: "Trilha de terra"
-	quest.5D1D0646CC8DE443.quest_desc: ["O &eBloco de Caminho de Terra&r é um caminho de terra de bloco inteiro.", "", "Ponha &e1 terra&r no &ecortador de pedras&r.", "", "Objetivo: 8 trilhas de terra."]
-	quest.56CAD99B0E32925B.title: "Árvore de Natal"
-	quest.56CAD99B0E32925B.quest_subtitle: "Macaw's Holidays"
-	quest.56CAD99B0E32925B.quest_desc: ["O &eMacaw's Holidays&r tem decoração de Natal, Halloween e outras datas.", "", "Para a &eBase de Árvore de Natal&r, na &emesa de trabalho&r: &e4 folhas de abeto&r e &e1 tronco de abeto&r. Veja o desenho com &eR&r no JEI.", "", "Objetivo: 1 base de árvore de Natal."]
-	quest.497DD6AC330A7C4B.title: "Guirlanda"
-	quest.497DD6AC330A7C4B.quest_desc: ["O &eFestão&r enfeita paredes e portas.", "", "Na &emesa de trabalho&r: &e3 folhas de abeto&r em linha. Rende 9.", "", "Objetivo: 1 guirlanda."]
-	quest.24482C6BF0733E22.title: "Abóbora esculpida"
-	quest.24482C6BF0733E22.quest_desc: ["A &eAbóbora Esculpida Amigável&r é uma abóbora de Halloween.", "", "Na &emesa de trabalho&r: &e8 abóboras&r em volta de &e1 picareta de madeira&r. Rende 8.", "", "Objetivo: 1 abóbora esculpida."]
-	quest.21F5F4B8D7F7BA30.title: "Lápide"
-	quest.21F5F4B8D7F7BA30.quest_desc: ["A &eLápide&r enfeita cemitérios e casas assombradas.", "", "Ponha &e1 pedra&r no &ecortador de pedras&r.", "", "Objetivo: 1 lápide."]
-	quest.425CCB27A21D3571.title: "Vidro limpo"
-	quest.425CCB27A21D3571.quest_subtitle: "Connected Glass"
-	quest.425CCB27A21D3571.quest_desc: ["O &eConnected Glass&r tem vidros que se conectam ao vidro vizinho, sem moldura entre eles.", "", "Primeiro faça o &eVidro Conectado&r: &e4 vidros&r em quadrado na &emesa de trabalho&r. Rende 4.", "", "Depois &e4 Vidros Conectados&r em quadrado fazem &e4 Vidros Límpidos&r.", "", "Objetivo: 8 vidros limpos."]
-	quest.7BD0797A71041C8F.title: "Vidro sem borda"
-	quest.7BD0797A71041C8F.quest_desc: ["O &eVidro Conectado&r junta com os vizinhos e forma uma janela só.", "", "Na &emesa de trabalho&r: &e4 vidros&r em quadrado. Rende 4.", "", "Objetivo: 8 vidros sem borda."]
-	quest.34E042F4CEE256C2.title: "Vidro arranhado"
-	quest.34E042F4CEE256C2.quest_desc: ["O &eVidro Arranhado&r tem riscos na textura.", "", "Na &emesa de trabalho&r: &e4 Vidros Límpidos&r em quadrado. Rende 4.", "", "Objetivo: 8 vidros arranhados."]
-	quest.5024E309886EBF30.title: "Painel limpo"
-	quest.5024E309886EBF30.quest_desc: ["A &eVidraça Límpida&r é a versão fina do vidro.", "", "Na &emesa de trabalho&r: &e6 Vidros Límpidos&r (duas fileiras de 3). Rende 16.", "", "Objetivo: 8 painéis de vidro limpo."]
-	quest.43D161AAA85B0F53.title: "Vidro azul conectado"
-	quest.43D161AAA85B0F53.quest_desc: ["O &eVidro Azul Conectado&r tem cor e também se conecta.", "", "Na &emesa de trabalho&r: &e4 vidros azuis&r em quadrado. Rende 4. Ou ponha 1 corante azul no meio de 8 Vidros Conectados.", "", "Objetivo: 8 vidros azuis conectados."]
+	chapter.3048495F49580FBD.title: "Decorar 1: móveis e interior"
+	chapter.3048495F49580FBD.chapter_subtitle: ["Móveis, peças feitas à mão e luminárias"]
+	quest.46E70C32234E4245.title: "Casa com cara de casa"
+	quest.46E70C32234E4245.quest_subtitle: "Comece por aqui"
+	quest.46E70C32234E4245.quest_desc: ["O pack tem &emuitos blocos de decoração&r: móveis, telhados, janelas, portas, pontes, cercas e enfeites.", "", "Quase tudo sai da &emesa de trabalho&r com madeira, pedra e vidro. Peças de pedra saem do &ecortador de pedras&r.", "", "No JEI, digite &e@macaw&r, &e@handcrafted&r ou &e@beautify&r para ver cada mod. Aperte &eR&r em um item para ver a receita.", "", "O &eBubblellaneous&r é diferente: os blocos dele não aparecem no JEI. Jogue uma &efrasco de vidro&r (tecla Q) em cima de uma &emesa de trabalho&r para virar o &eBubble Bench&r. Clique com o botão direito nele para escolher o que fazer (comida, móveis e outros). Se faltar material, o jogo avisa no chat.", "", "Escolha um ramo deste capítulo e comece. Não precisa fazer tudo.", "", "Clique em &aConcluir&r."]
+	quest.240592376ED76A1E.title: "Móveis"
+	quest.240592376ED76A1E.quest_subtitle: "Macaw's Furniture"
+	quest.240592376ED76A1E.quest_desc: ["O &eMacaw's Furniture&r tem guarda-roupas, gaveteiros, mesas, cadeiras e balcões. Guarda-roupas e gaveteiros guardam itens.", "", "Primeiro faça a &ePorta de Armário&r na &emesa de trabalho&r: &e7 gravetos&r, &e1 baú&r e &e1 pepita de ferro&r.", "", "Depois ponha a porta no meio e &e8 troncos de carvalho&r em volta. Rende 4 &eGuarda-Roupas de Carvalho&r.", "", "Objetivo: 1 guarda-roupa de carvalho."]
+	quest.41235532F6991E99.title: "Gaveta"
+	quest.41235532F6991E99.quest_desc: ["O &eGaveteiro de Carvalho&r guarda itens e serve de criado-mudo.", "", "Faça antes a &eGaveta de Armário&r na &emesa de trabalho&r: &e4 gravetos&r, &e1 baú&r e &e1 pepita de ferro&r.", "", "Depois ponha a gaveta no meio e &e8 troncos de carvalho&r em volta. Rende 4.", "", "Objetivo: 1 gaveta."]
+	quest.619C186D2CBC336A.title: "Mesa"
+	quest.619C186D2CBC336A.quest_desc: ["A &eMesa de Carvalho&r fica em cima de uma cerca. Faça antes a &eMesa de Centro de Carvalho&r.", "", "Na &emesa de trabalho&r: &e1 tronco de carvalho&r em cima de &e1 cerca de carvalho&r faz a mesa de centro.", "", "Depois ponha a mesa de centro em cima de &e1 cerca de carvalho&r. Pronto, uma mesa.", "", "Objetivo: 1 mesa."]
+	quest.65A9C15C8141C4DB.title: "Cadeira"
+	quest.65A9C15C8141C4DB.quest_desc: ["A &eCadeira de Carvalho&r combina com a mesa.", "", "Na &emesa de trabalho&r: &e2 troncos de carvalho&r, &e1 laje de carvalho&r e &e2 cercas de carvalho&r. Rende 1. Confira o desenho com &eR&r no JEI.", "", "Objetivo: 4 cadeiras."]
+	quest.359283A088FD1046.title: "Estante"
+	quest.359283A088FD1046.quest_desc: ["A &eEstante de Carvalho&r é uma estante de livros para a sala.", "", "Na &emesa de trabalho&r: &e6 troncos de carvalho&r em cima e embaixo e &e3 livros&r no meio. Rende 4.", "", "Objetivo: 1 estante."]
+	quest.67ECA8429DB884DB.title: "Escrivaninha"
+	quest.67ECA8429DB884DB.quest_desc: ["A &eEscrivaninha de Carvalho&r é boa para o escritório.", "", "Na &emesa de trabalho&r: &e3 troncos de carvalho&r em linha e &e2 cercas de carvalho&r embaixo, nas pontas. Rende 2.", "", "Objetivo: 1 escrivaninha."]
+	quest.1740D76C9DC5F2A9.title: "Balcão"
+	quest.1740D76C9DC5F2A9.quest_desc: ["O &eBalcão de Carvalho&r monta a cozinha.", "", "Na &emesa de trabalho&r: &e1 laje de carvalho&r em cima de &e1 tronco de carvalho&r. Rende 1.", "", "Objetivo: 4 balcões."]
+	quest.573B70BB723A6205.title: "Balcão com gavetas"
+	quest.573B70BB723A6205.quest_desc: ["O &eBalcão com Gavetas de Carvalho&r também guarda itens, como o gaveteiro.", "", "Na &emesa de trabalho&r: &e1 laje de carvalho&r em cima de &e1 Gaveteiro de Carvalho&r.", "", "Objetivo: 1 balcão com gavetas."]
+	quest.73770B863564762A.title: "Mesinha de centro"
+	quest.73770B863564762A.quest_desc: ["A &eMesa de Centro de Carvalho&r é uma mesa baixa para a sala.", "", "Na &emesa de trabalho&r: &e1 tronco de carvalho&r em cima de &e1 cerca de carvalho&r.", "", "Objetivo: 1 mesinha de centro."]
+	quest.17F5EB0F8B13EBC5.title: "Feito à mão"
+	quest.17F5EB0F8B13EBC5.quest_subtitle: "Handcrafted"
+	quest.17F5EB0F8B13EBC5.quest_desc: ["O &eHandcrafted&r tem móveis com almofada, louças, troféus e enfeites. Clique com o botão direito em um bloco com uma &ealmofada&r na mão para mudar a aparência dele.", "", "Faça as &ealmofadas&r na &emesa de trabalho&r: &e6 lãs&r da mesma cor e &e3 penas&r. Rende 16.", "", "Depois, o &eSofá de Carvalho&r: &elã, almofada, lã&r em cima e &e3 tábuas de carvalho&r embaixo. Rende 2.", "", "Objetivo: 1 sofá de carvalho."]
+	quest.392D6EB286D5B1F2.title: "Cama chique"
+	quest.392D6EB286D5B1F2.quest_desc: ["A &eCama Detalhada de Carvalho&r usa almofada e lençol. Clique nela com um lençol para trocar a roupa de cama.", "", "Faça o &elençol&r com &e3 lãs&r (sem forma, rende 8). Na &emesa de trabalho&r: &e1 almofada&r, &e1 lençol&r, &e2 lãs&r e &e4 tábuas de carvalho&r. Veja o desenho com &eR&r no JEI.", "", "Objetivo: 1 cama chique."]
+	quest.4BD1416B17ADFF44.title: "Criado-mudo"
+	quest.4BD1416B17ADFF44.quest_desc: ["O &eCriado-Mudo de Carvalho&r vai ao lado da cama.", "", "Na &emesa de trabalho&r: &e5 tábuas de carvalho&r e &e1 baú&r no meio de baixo. Rende 2.", "", "Objetivo: 1 criado-mudo."]
+	quest.4D3E812E048C80B9.title: "Banco de jantar"
+	quest.4D3E812E048C80B9.quest_desc: ["O &eBanco de Jantar de Carvalho&r combina com a mesa.", "", "Na &emesa de trabalho&r: &e3 lajes de carvalho&r em cima e &e2 tábuas de carvalho&r embaixo, nas pontas. Rende 2.", "", "Objetivo: 1 banco de jantar."]
+	quest.20227248151DD44A.title: "Prateleira"
+	quest.20227248151DD44A.quest_desc: ["A &ePrateleira de Carvalho&r vai na parede e leva enfeites.", "", "Na &emesa de trabalho&r: &e6 lajes de carvalho&r, &e2 tábuas de carvalho&r e &e1 baú&r. Rende 2. Veja o desenho com &eR&r no JEI.", "", "Objetivo: 1 prateleira."]
+	quest.7459064FCE35FEAD.title: "Coifa"
+	quest.7459064FCE35FEAD.quest_desc: ["A &eCoifa&r completa a cozinha.", "", "Faça o &eDuto da Coifa&r na &emesa de trabalho&r: &e6 barras de ferro&r em duas colunas.", "", "Depois ponha o duto em cima de &e3 barras de ferro&r em linha.", "", "Objetivo: 1 coifa."]
+	quest.5B39406FF7D76C75.title: "Acabamento de pilar"
+	quest.5B39406FF7D76C75.quest_desc: ["A &eMoldura de Pilar de Carvalho&r enfeita as colunas.", "", "Na &emesa de trabalho&r: &e3 tábuas de carvalho&r em coluna. Rende 4.", "", "Objetivo: 1 acabamento de pilar."]
+	quest.57399C20A7835749.title: "Vaso dourado"
+	quest.57399C20A7835749.quest_desc: ["O &eVaso Largo de Ouro&r é um vaso de enfeite.", "", "Faça o &eVaso Largo de Terracota&r na &emesa de trabalho&r: &e5 terracotas&r em V. Rende 3.", "", "Depois junte &e1 bloco de ouro&r e o vaso (sem forma).", "", "Objetivo: 1 vaso dourado."]
+	quest.704DBAD6EC0CF89B.title: "Troféu"
+	quest.704DBAD6EC0CF89B.quest_desc: ["O &eTroféu de Raposa&r fica pendurado na parede.", "", "Na &emesa de trabalho&r: &e8 tábuas&r (qualquer madeira) em volta de &e1 baga doce&r. Rende 1.", "", "Objetivo: 1 troféu de raposa."]
+	quest.4B12C600D51320C5.title: "Luminária"
+	quest.4B12C600D51320C5.quest_subtitle: "Beautify"
+	quest.4B12C600D51320C5.quest_desc: ["O &eBeautify&r tem enfeites para a casa: luminárias, vasos, molduras e livros.", "", "Para a &eLâmpada de Essência de Glowstone&r, junte &e1 pó de pedra-luminosa&r e &e1 frasco de vidro&r na &emesa de trabalho&r (sem forma).", "", "Objetivo: 1 luminária de pote."]
+	quest.51943E1C521F2483.title: "Vaso pendurado"
+	quest.51943E1C521F2483.quest_desc: ["O &eVaso Pendurado&r fica preso ao teto por uma corda.", "", "Faça a &ecorda&r na &emesa de trabalho&r: &e3 linhas&r em coluna. Depois ponha a corda em cima de &e1 vaso de flor&r.", "", "Objetivo: 1 vaso pendurado."]
+	quest.64F06221CA0E995E.title: "Quadro"
+	quest.64F06221CA0E995E.quest_desc: ["A &eMoldura de Carvalho&r é o quadro de parede.", "", "Na &emesa de trabalho&r: &e2 lajes de carvalho&r, &e1 lã branca&r e &e1 graveto&r. Veja o desenho com &eR&r no JEI.", "", "Objetivo: 1 moldura de quadro."]
+	quest.22A394E271A9FD1B.title: "Pilha de livros"
+	quest.22A394E271A9FD1B.quest_desc: ["A &ePilha de Livros&r enfeita estantes e mesas.", "", "Na &emesa de trabalho&r, junte &e3 livros&r (sem forma).", "", "Objetivo: 1 pilha de livros."]
+	quest.088BE1C3A9D7ED83.title: "Treliça"
+	quest.088BE1C3A9D7ED83.quest_desc: ["A &eTreliça de Carvalho&r é uma grade de madeira de enfeite.", "", "Na &emesa de trabalho&r: &e4 gravetos&r nos cantos e &e1 tronco de carvalho&r no meio. Rende 4.", "", "Objetivo: 1 treliça."]
+	chapter.44B532610F7DDDD9.title: "Decorar 2: telhados, janelas e vidros"
+	chapter.44B532610F7DDDD9.chapter_subtitle: ["Telhados, janelas e vidros conectados"]
+	quest.04EB0D0B409672D4.title: "Telhado de verdade"
+	quest.04EB0D0B409672D4.quest_subtitle: "Macaw's Roofs"
+	quest.04EB0D0B409672D4.quest_desc: ["O &eMacaw's Roofs&r tem telhados em várias formas, de várias madeiras e de pedra.", "", "Na &emesa de trabalho&r, junte &e2 troncos de carvalho&r e &e1 graveto&r. Rende 2 &eTelhados de Carvalho&r. Aperte &eR&r no item no JEI para ver o desenho.", "", "Para outra madeira, troque o tronco pelo da madeira que quiser.", "", "Objetivo: 8 telhados de carvalho."]
+	quest.3B0ABB13CA0361AC.title: "Sótão"
+	quest.3B0ABB13CA0361AC.quest_desc: ["O &eTelhado de Sótão de Carvalho&r tem janela, para o quarto debaixo do telhado.", "", "Na &emesa de trabalho&r: &e2 troncos de carvalho&r e &e1 vidro&r. Rende 2.", "", "Objetivo: 1 telhado de sótão."]
+	quest.60F1411CCC414DFF.title: "Cumeeira"
+	quest.60F1411CCC414DFF.quest_desc: ["O &eTopo de Telhado de Carvalho&r fecha a parte de cima, onde os dois lados do telhado se encontram.", "", "Na &emesa de trabalho&r, em uma linha: &etronco, graveto, tronco&r. Rende 2.", "", "Objetivo: 1 cumeeira."]
+	quest.070257F350B7B447.title: "Telhado íngreme"
+	quest.070257F350B7B447.quest_desc: ["O &eTelhado de Base Íngreme de Carvalho&r sobe mais rápido que o comum.", "", "Na &emesa de trabalho&r: &e4 troncos de carvalho&r e &e1 graveto&r. Rende 4.", "", "Objetivo: 1 telhado íngreme."]
+	quest.373C3B5DEE30485D.title: "Beiral"
+	quest.373C3B5DEE30485D.quest_desc: ["O &eTelhado de Base Inferior de Carvalho&r é uma peça mais baixa, boa para a beirada.", "", "Na &emesa de trabalho&r: &e4 troncos de carvalho&r e &e1 graveto&r. Rende 4.", "", "Objetivo: 1 telhado de baixo."]
+	quest.407BAA17518D622E.title: "Íngreme com degrau"
+	quest.407BAA17518D622E.quest_desc: ["O &eTelhado de Topo Íngreme de Carvalho&r combina com o telhado íngreme. Coloque um perto do outro para ver como encaixam.", "", "Na &emesa de trabalho&r: &e3 troncos de carvalho&r e &e1 graveto&r. Rende 3.", "", "Objetivo: 1 telhado íngreme com degrau."]
+	quest.06C03F3304D7958B.title: "Telhado de tábuas"
+	quest.06C03F3304D7958B.quest_desc: ["O &eTelhado de Tábuas de Carvalho&r tem a textura de tábuas.", "", "Na &emesa de trabalho&r: &e2 tábuas de carvalho&r e &e1 graveto&r. Rende 2.", "", "Objetivo: 1 telhado de tábuas."]
+	quest.70AAB943F95F4589.title: "Telhado de pedra"
+	quest.70AAB943F95F4589.quest_desc: ["O &eTelhado de Pedra&r serve para castelos e casas mais fortes.", "", "Ponha &e1 pedra&r no &ecortador de pedras&r e pegue o telhado. Rende 1.", "", "Objetivo: 1 telhado de pedra."]
+	quest.468C0790DDCB5EC2.title: "Sótão escuro"
+	quest.468C0790DDCB5EC2.quest_desc: ["O sótão também existe em outras madeiras. Faça o &eTelhado de Sótão de Carvalho Escuro&r.", "", "Na &emesa de trabalho&r: &e2 troncos de carvalho escuro&r e &e1 vidro&r. Rende 2.", "", "Objetivo: 1 sótão de carvalho escuro."]
+	quest.461AF38E4F1E4771.title: "Sótão de pedra"
+	quest.461AF38E4F1E4771.quest_desc: ["O &eTelhado de Sótão de Pedra&r é o sótão em pedra.", "", "Ponha &e1 pedra&r no &ecortador de pedras&r e pegue o telhado. Rende 1.", "", "Objetivo: 1 sótão de pedra."]
+	quest.6B0036453CCC487C.title: "Janela"
+	quest.6B0036453CCC487C.quest_subtitle: "Macaw's Windows"
+	quest.6B0036453CCC487C.quest_desc: ["O &eMacaw's Windows&r tem janelas, persianas, portinholas e parapeitos.", "", "Primeiro faça a &eBase de Janela&r na &emesa de trabalho&r: &e8 gravetos&r em volta de &e1 vidro&r. Rende 4.", "", "Depois ponha &e4 bases&r em cruz com &e1 tronco de carvalho&r no meio. Rende 4 &eJanelas Redimensionáveis de Carvalho&r.", "", "Objetivo: 4 janelas de carvalho."]
+	quest.31976AB8115A95EC.title: "Janela de quatro"
+	quest.31976AB8115A95EC.quest_desc: ["A &eJanela de Quatro Painéis de Carvalho&r tem quatro vidros.", "", "Junte &e2 Bases de Janela&r para fazer &e2 Bases de Meio Painel&r. Junte 2 delas para fazer &e2 Bases de Quatro Painéis&r (tudo sem forma, na mesa de trabalho).", "", "Então ponha &e8 bases de quatro painéis&r em volta de &e1 tronco de carvalho&r. Rende 8.", "", "Objetivo: 1 janela de quatro."]
+	quest.7346A1DDFB0E3F53.title: "Janela de pedra"
+	quest.7346A1DDFB0E3F53.quest_desc: ["A &eJanela Redimensionável de Pedra&r tem moldura de pedra.", "", "Na &emesa de trabalho&r: &e4 Bases de Janela&r em cruz com &e1 pedra&r no meio. Rende 4.", "", "Objetivo: 1 janela de pedra."]
+	quest.6819E38A5E21E0EA.title: "Persiana"
+	quest.6819E38A5E21E0EA.quest_desc: ["As &ePersianas de Carvalho&r abrem e fecham. Veja como se comportam ao clicar nelas depois de colocar.", "", "Na &emesa de trabalho&r: &e3 lajes de carvalho&r em cima e &e6 gravetos&r embaixo. Rende 3.", "", "Objetivo: 1 persiana."]
+	quest.4D3717BC5931678A.title: "Veneziana"
+	quest.4D3717BC5931678A.quest_desc: ["A &ePersiana de Carvalho&r (no singular) é a portinhola de janela. Ela tem estado aberto e fechado, como um alçapão.", "", "Na &emesa de trabalho&r: &e3 alçapões de carvalho&r em coluna. Rende 3.", "", "Objetivo: 1 veneziana."]
+	quest.35F6663202CFA946.title: "Seteira"
+	quest.35F6663202CFA946.quest_desc: ["A &eSeteira de Tijolos de Pedra&r é a fresta estreita dos castelos.", "", "Na &emesa de trabalho&r: &e4 tijolos de pedra&r e &e2 lajes de tijolos de pedra&r. Rende 3. Veja o desenho com &eR&r no JEI.", "", "Objetivo: 1 seteira."]
+	quest.368D4BA0D79EB8E0.title: "Janela gótica"
+	quest.368D4BA0D79EB8E0.quest_desc: ["A &eJanela Gótica de Tijolos de Pedra&r é boa para igrejas e castelos.", "", "Na &emesa de trabalho&r: &e4 tijolos de pedra&r em cruz com &e1 vidraça&r no meio. Rende 4.", "", "Objetivo: 1 janela gótica."]
+	quest.0D87E5C2A3BF92FE.title: "Parapeito"
+	quest.0D87E5C2A3BF92FE.quest_desc: ["O &eParapeito de Tábuas de Carvalho&r vai embaixo da janela.", "", "Na &emesa de trabalho&r: &e5 gravetos&r e &e1 tábua de carvalho&r. Rende 5. Veja o desenho com &eR&r no JEI.", "", "Objetivo: 1 parapeito."]
+	quest.00972D8B14CA7B22.title: "Janela de tronco"
+	quest.00972D8B14CA7B22.quest_desc: ["A &eJanela Redimensionável de Carvalho Descascado&r usa o tronco descascado.", "", "Na &emesa de trabalho&r: &e4 Bases de Janela&r em cruz com &e1 tronco de carvalho descascado&r no meio. Rende 4.", "", "Objetivo: 1 janela de tronco."]
+	quest.01A8DA32C39D71C3.title: "Vidro limpo"
+	quest.01A8DA32C39D71C3.quest_subtitle: "Connected Glass"
+	quest.01A8DA32C39D71C3.quest_desc: ["O &eConnected Glass&r tem vidros que se conectam ao vidro vizinho, sem moldura entre eles.", "", "Primeiro faça o &eVidro Conectado&r: &e4 vidros&r em quadrado na &emesa de trabalho&r. Rende 4.", "", "Depois &e4 Vidros Conectados&r em quadrado fazem &e4 Vidros Límpidos&r.", "", "Objetivo: 8 vidros limpos."]
+	quest.1D43CAC887FA70FE.title: "Vidro sem borda"
+	quest.1D43CAC887FA70FE.quest_desc: ["O &eVidro Conectado&r junta com os vizinhos e forma uma janela só.", "", "Na &emesa de trabalho&r: &e4 vidros&r em quadrado. Rende 4.", "", "Objetivo: 8 vidros sem borda."]
+	quest.2B2F9B70F6195A1C.title: "Vidro arranhado"
+	quest.2B2F9B70F6195A1C.quest_desc: ["O &eVidro Arranhado&r tem riscos na textura.", "", "Na &emesa de trabalho&r: &e4 Vidros Límpidos&r em quadrado. Rende 4.", "", "Objetivo: 8 vidros arranhados."]
+	quest.0997963BCE21BC81.title: "Painel limpo"
+	quest.0997963BCE21BC81.quest_desc: ["A &eVidraça Límpida&r é a versão fina do vidro.", "", "Na &emesa de trabalho&r: &e6 Vidros Límpidos&r (duas fileiras de 3). Rende 16.", "", "Objetivo: 8 painéis de vidro limpo."]
+	quest.10A9FB621C7496EB.title: "Vidro azul conectado"
+	quest.10A9FB621C7496EB.quest_desc: ["O &eVidro Azul Conectado&r tem cor e também se conecta.", "", "Na &emesa de trabalho&r: &e4 vidros azuis&r em quadrado. Rende 4. Ou ponha 1 corante azul no meio de 8 Vidros Conectados.", "", "Objetivo: 8 vidros azuis conectados."]
+	chapter.0DE84273BF36D1C9.title: "Decorar 3: portas, pontes e gadgets"
+	chapter.0DE84273BF36D1C9.chapter_subtitle: ["Portas, pontes e ferramentas de construção"]
+	quest.20E1D56756C23546.title: "Porta nova"
+	quest.20E1D56756C23546.quest_subtitle: "Macaw's Doors"
+	quest.20E1D56756C23546.quest_desc: ["O &eMacaw's Doors&r tem portas de vários estilos, de várias madeiras. Cada porta usa uma &eestampa&r.", "", "Faça a &ePorta de Chalé com Estampa&r na &emesa de trabalho&r: &e4 papéis&r em cruz com &e1 porta de abeto&r no meio. Rende 4.", "", "Depois: &e1 tábua de carvalho&r em cima, &e1 estampa&r no meio e &e1 tábua&r embaixo. Pronto, uma &ePorta de Chalé de Carvalho&r.", "", "Objetivo: 1 porta de casa de campo."]
+	quest.40B8D0164C9FCED0.title: "Porta de celeiro"
+	quest.40B8D0164C9FCED0.quest_desc: ["A &ePorta de Celeiro de Carvalho&r é larga e rústica.", "", "Na &emesa de trabalho&r: &e2 gravetos&r em cima e &e4 tábuas de carvalho&r embaixo. Rende 2.", "", "Objetivo: 1 porta de celeiro."]
+	quest.1C399CDE3A82D06B.title: "Porta japonesa"
+	quest.1C399CDE3A82D06B.quest_desc: ["A &ePorta Shoji de Carvalho&r imita as portas de papel do Japão.", "", "Na &emesa de trabalho&r: &e4 papéis&r em cima e &e2 tábuas de carvalho&r embaixo. Rende 3.", "", "Objetivo: 1 porta japonesa."]
+	quest.26F5BB57E049E69A.title: "Porta moderna"
+	quest.26F5BB57E049E69A.quest_desc: ["A &ePorta Moderna de Carvalho&r tem vidro.", "", "Na &emesa de trabalho&r: &e4 tábuas de carvalho&r e &e2 vidraças&r. Rende 3. Veja o desenho com &eR&r no JEI.", "", "Objetivo: 1 porta moderna."]
+	quest.04695A22288C8152.title: "Porta de vidro"
+	quest.04695A22288C8152.quest_desc: ["A &ePorta de Celeiro Envidraçada de Carvalho&r deixa a luz passar.", "", "Na &emesa de trabalho&r: &e2 vidraças&r em cima e &e4 tábuas de carvalho&r embaixo. Rende 3.", "", "Objetivo: 1 porta de vidro."]
+	quest.6AC9AC8E63559DAD.title: "Porta de praia"
+	quest.6AC9AC8E63559DAD.quest_desc: ["A &ePorta de Praia de Carvalho&r é leve, para casa de praia.", "", "Faça a &ePorta de Praia com Estampa&r como a estampa de chalé, mas com &e1 porta da selva&r no meio de &e4 papéis&r.", "", "Depois: &e1 tábua&r, &e1 estampa&r e &e1 tábua&r em coluna.", "", "Objetivo: 1 porta de praia."]
+	quest.3A229BC1C19FBC47.title: "Porta de papel"
+	quest.3A229BC1C19FBC47.quest_desc: ["A &ePorta de Papel de Carvalho&r é outra porta no estilo japonês.", "", "Faça a &ePorta de Papel com Estampa&r: &e4 papéis&r em cruz com &e1 porta de bétula&r no meio. Depois: &e1 tábua&r, &e1 estampa&r e &e1 tábua&r em coluna.", "", "Objetivo: 1 porta de papel."]
+	quest.3766EDEC4DD4592E.title: "Porta de quatro painéis"
+	quest.3766EDEC4DD4592E.quest_desc: ["A &ePorta de Quatro Painéis de Carvalho&r é clássica.", "", "Faça a &ePorta de Quatro Painéis com Estampa&r: &e4 papéis&r em cruz com &e1 porta de carvalho escuro&r no meio. Depois: &e1 tábua&r, &e1 estampa&r e &e1 tábua&r em coluna.", "", "Objetivo: 1 porta de quatro painéis."]
+	quest.7BF05268193B30D2.title: "Porta escura"
+	quest.7BF05268193B30D2.quest_desc: ["A &ePorta Moderna de Carvalho Escuro&r é a moderna em outra madeira.", "", "Na &emesa de trabalho&r: &e4 tábuas de carvalho escuro&r e &e2 vidraças&r. Rende 3.", "", "Objetivo: 1 porta escura."]
+	quest.3133694B2F9038FB.title: "Ponte"
+	quest.3133694B2F9038FB.quest_subtitle: "Macaw's Bridges"
+	quest.3133694B2F9038FB.quest_desc: ["O &eMacaw's Bridges&r tem pontes de corda, de madeira, de pedra e de ferro. Pontes de corda e de madeira também têm a versão em escada.", "", "Na &emesa de trabalho&r: &e2 linhas&r nos cantos de cima e &e3 lajes de carvalho&r embaixo. Rende 4 &ePontes de Corda de Carvalho&r.", "", "Objetivo: 8 pontes de corda."]
+	quest.3924273E4194B0EA.title: "Ponte de tronco"
+	quest.3924273E4194B0EA.quest_desc: ["A &ePonte de Carvalho&r é de madeira, com corrimão de cerca.", "", "Na &emesa de trabalho&r: &e2 cercas de carvalho&r nos cantos de cima e &e3 lajes de carvalho&r embaixo. Rende 4.", "", "Objetivo: 1 ponte de tronco."]
+	quest.4B6407115C35C5DF.title: "Ponte de pedra"
+	quest.4B6407115C35C5DF.quest_desc: ["A &ePonte de Tijolos de Pedra&r é mais firme.", "", "Ponha &e1 tijolo de pedra&r no &ecortador de pedras&r e pegue a ponte. Ou, na mesa de trabalho: &e2 muros de tijolos de pedra&r em cima e &e3 lajes de tijolos de pedra&r embaixo.", "", "Objetivo: 1 ponte de pedra."]
+	quest.5402CB81D1F4739B.title: "Pilar de ponte"
+	quest.5402CB81D1F4739B.quest_desc: ["O &eSuporte de Ponte de Pedra&r segura a ponte por baixo.", "", "Ponha &e1 tijolo de pedra&r no &ecortador de pedras&r. Ou, na mesa de trabalho: &e1 muro de tijolos de pedra&r no meio, com &e1 tijolo de pedra&r de cada lado.", "", "Objetivo: 1 pilar de ponte."]
+	quest.41B1C6DD24E40CC2.title: "Escada de ponte"
+	quest.41B1C6DD24E40CC2.quest_desc: ["As &eEscadas de Ponte de Tijolos de Pedra&r ligam a ponte ao chão.", "", "Ponha &e1 tijolo de pedra&r no &ecortador de pedras&r. Ou, na mesa de trabalho, faça em forma de escada com &e6 pontes de tijolos de pedra&r.", "", "Objetivo: 1 escada de ponte."]
+	quest.52EAD66E527A5C3F.title: "Ponte de ferro"
+	quest.52EAD66E527A5C3F.quest_desc: ["A &ePonte de Ferro&r é reforçada.", "", "Na &emesa de trabalho&r: &e4 pepitas de ferro&r e &e3 lingotes de ferro&r. Rende 1. Veja o desenho com &eR&r no JEI.", "", "Objetivo: 1 ponte de ferro."]
+	quest.1B964CCE468DC958.title: "Ponte de vidro"
+	quest.1B964CCE468DC958.quest_desc: ["A &ePonte de Vidro&r deixa ver por baixo.", "", "Na &emesa de trabalho&r: &e2 vidraças&r nos cantos de cima e &e3 vidros&r embaixo. Rende 4.", "", "Objetivo: 1 ponte de vidro."]
+	quest.4DEEB91B0DA2A01B.title: "Ponte de trilho"
+	quest.4DEEB91B0DA2A01B.quest_desc: ["A &ePonte de Corrimão de Carvalho&r tem corrimão dos dois lados.", "", "Na &emesa de trabalho&r: &e4 cercas de carvalho&r e &e1 laje de carvalho&r. Rende 4. Veja o desenho com &eR&r no JEI.", "", "Objetivo: 1 ponte de trilho."]
+	quest.67DD9CD2ED3227F1.title: "Ponte de tijolos"
+	quest.67DD9CD2ED3227F1.quest_desc: ["A &ePonte de Tijolos&r usa tijolos comuns.", "", "Na &emesa de trabalho&r: &e2 muros de tijolos&r nos cantos de cima e &e3 lajes de tijolos&r embaixo. Rende 4.", "", "Objetivo: 1 ponte de tijolos."]
+	quest.06909E9BE559946B.title: "Gadget de construção"
+	quest.06909E9BE559946B.quest_subtitle: "Building Gadgets"
+	quest.06909E9BE559946B.quest_desc: ["O &eDispositivo de Construção&r coloca vários blocos de uma vez. Ele precisa de &eenergia (FE)&r: o tooltip mostra &eEnergia: x/y&r.", "", "Na &emesa de trabalho&r: &e4 lingotes de ferro&r, &e2 diamantes&r, &e2 pós de redstone&r e &e1 lápis-lazúli&r. Veja o desenho com &eR&r no JEI.", "", "Para usar: carregue com uma máquina de energia, &eShift + botão direito&r em um bloco para escolher o que construir, e botão direito para colocar. O jogo avisa &eGadget sem energia!&r se faltar. Segure &eShift + Y&r para abrir as configurações.", "", "Objetivo: 1 gadget de construção."]
+	quest.2AA22E9445A3C4C0.title: "Livro dos gadgets"
+	quest.2AA22E9445A3C4C0.quest_subtitle: "Tutorial do Building Gadgets"
+	quest.2AA22E9445A3C4C0.quest_desc: ["O livro tem os capítulos &eGadgets&r, &eModos&r, &eMecânicas&r e &eModelos&r.", "", "Pegue o livro como prêmio desta missão e clique nele com o botão direito para abrir.", "", "Clique em &aConcluir&r e pegue o livro de prêmio."]
+	quest.64A39B816D12A19B.title: "Copiar e colar"
+	quest.64A39B816D12A19B.quest_desc: ["O &eDispositivo de Copiar e Colar&r copia uma construção e cola em outro lugar.", "", "Na &emesa de trabalho&r: &e4 lingotes de ferro&r, &e2 esmeraldas&r, &e2 pós de redstone&r e &e1 lápis-lazúli&r.", "", "Para usar, no modo &eCopiar&r: botão direito em um canto da construção e &eShift + botão direito&r no canto oposto. Troque para o modo &eColar&r, veja a prévia e clique com o botão direito. Os itens saem do seu inventário.", "", "Objetivo: 1 gadget de copiar e colar."]
+	quest.28D0C7E1182F1CC8.title: "Gadget de destruição"
+	quest.28D0C7E1182F1CC8.quest_desc: ["O &eDispositivo de Destruição&r apaga uma área de blocos de uma vez, sem devolver itens.", "", "Na &emesa de trabalho&r: &e4 lingotes de ferro&r, &e2 pérolas de Ender&r, &e2 pós de redstone&r e &e1 lápis-lazúli&r.", "", "Abra as configurações (&eShift + Y&r) para ajustar a área, depois botão direito em um bloco. Dá para desfazer.", "", "Objetivo: 1 gadget de destruição."]
+	chapter.0C4457EE43307267.title: "Decorar 4: cercas, luzes e festas"
+	chapter.0C4457EE43307267.chapter_subtitle: ["Cercas, luzes, caminhos e enfeites de festa"]
+	quest.189B55507FA50B8A.title: "Cerca de estacas"
+	quest.189B55507FA50B8A.quest_subtitle: "Macaw's Fences and Walls"
+	quest.189B55507FA50B8A.quest_desc: ["O &eMacaw's Fences and Walls&r tem cercas, muros e portões de vários estilos.", "", "Na &emesa de trabalho&r: &e4 troncos de carvalho&r, &e1 tábua de carvalho&r e &e1 graveto&r. Rende 3 &eCercas de Estacas de Carvalho&r. Veja o desenho com &eR&r no JEI.", "", "Objetivo: 8 cercas de estacas."]
+	quest.4B89EBAEDA5A7EFB.title: "Paliçada"
+	quest.4B89EBAEDA5A7EFB.quest_desc: ["A &eCerca de Paliçada de Carvalho&r é alta e fechada.", "", "Na &emesa de trabalho&r: &e4 troncos de carvalho&r e &e2 tábuas de carvalho&r. Rende 3.", "", "Objetivo: 1 paliçada."]
+	quest.107496E37E5940B2.title: "Cerca de cavalo"
+	quest.107496E37E5940B2.quest_desc: ["A &eCerca de Cavalos de Carvalho&r tem travessas cruzadas.", "", "Na &emesa de trabalho&r: &e3 troncos de carvalho&r e &e3 gravetos&r. Rende 3.", "", "Objetivo: 1 cerca de cavalo."]
+	quest.1EEC998B48AB471F.title: "Cerca de arame"
+	quest.1EEC998B48AB471F.quest_desc: ["A &eCerca de Arame de Carvalho&r leva grade de ferro.", "", "Na &emesa de trabalho&r: &e4 gravetos&r, &e1 barra de ferro&r e &e1 tronco de carvalho&r. Rende 3.", "", "Objetivo: 1 cerca de arame."]
+	quest.3C33235EF71397FB.title: "Portão"
+	quest.3C33235EF71397FB.quest_desc: ["O &ePortão Curvo de Carvalho&r combina com as cercas.", "", "Na &emesa de trabalho&r: &e2 troncos de carvalho&r e &e3 tábuas de carvalho&r. Rende 4. Veja o desenho com &eR&r no JEI.", "", "Objetivo: 1 portão."]
+	quest.5347D4BB9D1BF8F3.title: "Cerca viva"
+	quest.5347D4BB9D1BF8F3.quest_desc: ["A &eCerca Viva de Carvalho&r é feita de folhas.", "", "Na &emesa de trabalho&r: &e4 folhas de carvalho&r em quadrado. Rende 4.", "", "Objetivo: 1 cerca viva."]
+	quest.614DA037F7F6FA31.title: "Muro de pedra"
+	quest.614DA037F7F6FA31.quest_desc: ["O &eMuro de Pilares de Pedra&r serve para cercar o terreno.", "", "Na &emesa de trabalho&r: &e3 tijolos de pedra&r em linha e &e2 pedregulhos&r embaixo, nas pontas. Rende 5.", "", "Objetivo: 1 muro de pedra."]
+	quest.0F329556D000426E.title: "Muro com grama"
+	quest.0F329556D000426E.quest_desc: ["O &eMuro de Pedra com Topo de Grama&r tem terra e grama em cima.", "", "Na &emesa de trabalho&r: &e3 tijolos de pedra&r embaixo, &e1 terra&r no meio de cima e &e2 pedregulhos&r nos cantos de cima. Rende 6.", "", "Objetivo: 1 muro com grama."]
+	quest.47969BF2D5DF4260.title: "Portão pirâmide"
+	quest.47969BF2D5DF4260.quest_desc: ["O &ePortão Pirâmide de Carvalho&r é um portão em forma de pirâmide.", "", "Na &emesa de trabalho&r: &e4 gravetos&r, &e1 tronco de carvalho&r e &e1 tábua de carvalho&r. Veja o desenho com &eR&r no JEI.", "", "Objetivo: 1 portão pirâmide."]
+	quest.2CE01E50F5A5E304.title: "Poste de rua"
+	quest.2CE01E50F5A5E304.quest_subtitle: "Macaw's Lights and Lamps"
+	quest.2CE01E50F5A5E304.quest_desc: ["O &eMacaw's Lights and Lamps&r tem postes, lustres, tochas tiki e luminárias de jardim.", "", "Na &emesa de trabalho&r, em coluna: &e1 lampião&r, &e1 cerca de madeira&r e &e1 muro de tijolos de pedra&r. Rende 3 &ePostes de Luz&r.", "", "Objetivo: 1 poste de rua clássico."]
+	quest.79D4708621F94BC1.title: "Tocha tiki"
+	quest.79D4708621F94BC1.quest_desc: ["A &eTocha Tiki de Carvalho&r é uma tocha alta de jardim.", "", "Na &emesa de trabalho&r: &e1 tocha&r em cima de &e1 cerca de carvalho&r. Rende 1.", "", "Objetivo: 4 tochas tiki."]
+	quest.238E8171A9307810.title: "Lustre"
+	quest.238E8171A9307810.quest_desc: ["O &eCandelabro de Ferro&r pendura no teto.", "", "Na &emesa de trabalho&r: &e4 lingotes de ferro&r, &e2 favos de mel&r e &e2 linhas&r. Veja o desenho com &eR&r no JEI.", "", "Objetivo: 1 lustre."]
+	quest.7E4BB0F471BEC8A2.title: "Ventilador de teto"
+	quest.7E4BB0F471BEC8A2.quest_desc: ["O &eVentilador de Teto com Luz de Carvalho&r tem luz.", "", "Na &emesa de trabalho&r: &e1 pepita de ferro&r, &e2 lingotes de ferro&r, &e1 laje de carvalho&r e &e1 pó de pedra-luminosa&r. Veja o desenho com &eR&r no JEI.", "", "Objetivo: 1 ventilador de teto."]
+	quest.254ED52DC4E79775.title: "Luz de jardim"
+	quest.254ED52DC4E79775.quest_desc: ["A &eLuz de Jardim&r ilumina caminhos.", "", "Na &emesa de trabalho&r: &e3 pepitas de ferro&r, &e1 pó de pedra-luminosa&r e &e1 lingote de ferro&r. Veja o desenho com &eR&r no JEI.", "", "Objetivo: 4 luzes de jardim."]
+	quest.798AFB73C3E7025F.title: "Caminho de tábuas"
+	quest.798AFB73C3E7025F.quest_subtitle: "Macaw's Paths and Pavings"
+	quest.798AFB73C3E7025F.quest_desc: ["O &eMacaw's Paths and Pavings&r tem caminhos e pisos de vários materiais.", "", "Na &emesa de trabalho&r, ponha &e1 laje de carvalho&r (sem forma). Rende 3 &eCaminhos de Tábuas de Carvalho&r.", "", "Objetivo: 8 caminhos de tábuas."]
+	quest.2887FFBAB5CBA41A.title: "Calçamento"
+	quest.2887FFBAB5CBA41A.quest_desc: ["O &ePavimento Quadrado de Pedregulho&r é um piso de pedra.", "", "Ponha &e1 pedregulho&r no &ecortador de pedras&r. Rende 4.", "", "Objetivo: 8 calçamentos de pedregulho."]
+	quest.43DB83733ECC2F84.title: "Laje de pedra"
+	quest.43DB83733ECC2F84.quest_desc: ["O &eLadrilho de Pedra&r é um piso de pedra liso.", "", "Ponha &e1 tijolo de pedra&r no &ecortador de pedras&r.", "", "Objetivo: 8 lajes de pedra."]
+	quest.340813D2EF3BE3D4.title: "Trilha de terra"
+	quest.340813D2EF3BE3D4.quest_desc: ["O &eBloco de Caminho de Terra&r é um caminho de terra de bloco inteiro.", "", "Ponha &e1 terra&r no &ecortador de pedras&r.", "", "Objetivo: 8 trilhas de terra."]
+	quest.1AE5033718FD7E81.title: "Árvore de Natal"
+	quest.1AE5033718FD7E81.quest_subtitle: "Macaw's Holidays"
+	quest.1AE5033718FD7E81.quest_desc: ["O &eMacaw's Holidays&r tem decoração de Natal, Halloween e outras datas.", "", "Para a &eBase de Árvore de Natal&r, na &emesa de trabalho&r: &e4 folhas de abeto&r e &e1 tronco de abeto&r. Veja o desenho com &eR&r no JEI.", "", "Objetivo: 1 base de árvore de Natal."]
+	quest.623A16A592D0FFFF.title: "Guirlanda"
+	quest.623A16A592D0FFFF.quest_desc: ["O &eFestão&r enfeita paredes e portas.", "", "Na &emesa de trabalho&r: &e3 folhas de abeto&r em linha. Rende 9.", "", "Objetivo: 1 guirlanda."]
+	quest.09FC88B21884855D.title: "Abóbora esculpida"
+	quest.09FC88B21884855D.quest_desc: ["A &eAbóbora Esculpida Amigável&r é uma abóbora de Halloween.", "", "Na &emesa de trabalho&r: &e8 abóboras&r em volta de &e1 picareta de madeira&r. Rende 8.", "", "Objetivo: 1 abóbora esculpida."]
+	quest.6D6C9D1E5B7CEFAA.title: "Lápide"
+	quest.6D6C9D1E5B7CEFAA.quest_desc: ["A &eLápide&r enfeita cemitérios e casas assombradas.", "", "Ponha &e1 pedra&r no &ecortador de pedras&r.", "", "Objetivo: 1 lápide."]
 	chapter.0681A168F2C7C697.title: "Animais"
 	chapter.0681A168F2C7C697.chapter_subtitle: ["Bichos novos, pets e dragões"]
 	quest.709A1A630889A48A.title: "Dicionário animal"
@@ -1122,96 +1132,98 @@
 	quest.26D706CA18886782.quest_desc: ["As melhorias vão no espaço de &eMelhoria&r da fazenda. O &eAprimoramento de Experiência&r faz a fazenda coletar orbes de experiência como frascos.", "", "Receita: 4 lápis-lazúli e 1 quartzo. A dica do item mostra a chance e o mínimo de experiência que o bicho precisa dar.", "", "Objetivo: fazer o Aprimoramento de Experiência."]
 	quest.37D0F9CF8FE3DEEC.title: "Fichário de cartões"
 	quest.37D0F9CF8FE3DEEC.quest_desc: ["O &eFichário de Cartões&r guarda seus cartões de captura em um item só.", "", "Receita: 6 couros, 2 fios e 1 livro. Aperte &eR&r no item para ver.", "", "Objetivo: fazer o Fichário de Cartões."]
-	chapter.5032C0A113D33DAD.title: "Bichos do mundo"
-	chapter.5032C0A113D33DAD.chapter_subtitle: ["Mais bichos para achar, domar e enfrentar"]
-	quest.52B47CC5963D1FCD.title: "Safári"
-	quest.52B47CC5963D1FCD.quest_subtitle: "Comece por aqui"
-	quest.52B47CC5963D1FCD.quest_desc: ["Além do capítulo &eAnimais&r, vários mods colocam bichos pelo mundo: insetos, peixes, dinossauros, monstros do mar e chefes.", "", "Mire em um bicho para ver o nome e o mod (&eJade&r). Para saber o que ele come ou deixa cair, aperte &eU&r no item no JEI.", "", "Quando terminar de ler, clique em &aConcluir&r."]
-	quest.0232C38C50F51A62.title: "Carpa no balde"
-	quest.0232C38C50F51A62.quest_subtitle: "Critters and Companions"
-	quest.0232C38C50F51A62.quest_desc: ["O &eCritters and Companions&r traz bichos pequenos: carpas, lontras, joaninhas, caracóis e pandas-vermelhos.", "", "A &eCarpa Koi&r vive na água. Com um balde de água na mão, clique com o botão direito nela. Também dá para pescar uma.", "", "Objetivo: 1 Balde com Carpa Koi."]
-	quest.3E45635319345653.title: "Coelho-do-mar"
-	quest.3E45635319345653.quest_desc: ["A &eLebre-do-mar&r é uma lesma marinha pequena. Com um balde de água na mão, clique com o botão direito nela.", "", "Objetivo: 1 Balde com Lebre-do-mar."]
-	quest.5FB8537851048BA8.title: "Pérola"
-	quest.5FB8537851048BA8.quest_desc: ["A &ePérola&r aparece em baús de naufrágios e de ruínas submarinas. Aperte &eU&r no item para ver para que ela serve, como colar de pérolas.", "", "Objetivo: 1 Pérola."]
-	quest.53C9ED8FA52B183C.title: "Guia de seda"
-	quest.53C9ED8FA52B183C.quest_desc: ["A &eGuia de Seda&r leva bichos como a corda comum. Aperte &eR&r no item para ver a receita: ela leva seda e uma bola de slime.", "", "&7A seda vem de casulos de seda. Aperte &eU&r nela no JEI.", "", "Objetivo: 1 Guia de Seda."]
-	quest.6D250650292CBCDD.title: "Chapéu de bolota"
-	quest.6D250650292CBCDD.quest_desc: ["O &eChapéu de Bolota&r só enfeita a cabeça. Aperte &eR&r no item para ver a receita: leva bolotas.", "", "Objetivo: 1 Chapéu de Bolota."]
-	quest.42B8E44EF1E15B98.title: "Quadro de recompensas"
-	quest.42B8E44EF1E15B98.quest_subtitle: "Let's Do Wilder Nature"
-	quest.42B8E44EF1E15B98.quest_desc: ["O &eWilder Nature&r traz bisões, cervos, corujas, guaxinins, pinguins e mais.", "", "O &eMural de Recompensas&r dá &econtratos&r de caça com prêmio, como caçar javalis ou peixes. Aperte &eR&r no item para ver a receita: leva tábuas e gravetos.", "", "Clique com o botão direito no mural para pegar um contrato. Termine no mesmo mural em que começou.", "", "Objetivo: 1 Mural de Recompensas."]
-	quest.100545150409230F.title: "Carne de cervo"
-	quest.100545150409230F.quest_desc: ["Os cervos do Wilder Nature soltam &eCarne de Cervo&r. Cozinhe na fornalha, no defumador ou na fogueira antes de comer.", "", "Objetivo: 1 Carne de Cervo."]
-	quest.4684CF049A9837E8.title: "Bacamarte"
-	quest.4684CF049A9837E8.quest_desc: ["O &eBacamarte&r é uma arma de caça. Ele não tem receita: sai como prêmio de alguns contratos do mural. Aperte &eU&r no item para ver mais.", "", "Objetivo: 1 Bacamarte."]
-	quest.36F6090101B38AB6.title: "Capa de pele"
-	quest.36F6090101B38AB6.quest_desc: ["A &eCapa de Pele&r é uma peça de roupa de caçador. Aperte &eR&r e &eU&r no item no JEI para ver de onde ela vem.", "", "Objetivo: 1 Capa de Pele."]
-	quest.25A65F84EF038316.title: "Trufa"
-	quest.25A65F84EF038316.quest_desc: ["A &eTrufa&r é prêmio do contrato dos javalis. Junte a trufa com uma comida pronta para deixar ela melhor (+20% de fome e saturação). Aperte &eU&r no item para ver.", "", "Objetivo: 1 Trufa."]
-	quest.2C6C8CDEBB173A35.title: "Dinossauros"
-	quest.2C6C8CDEBB173A35.quest_subtitle: "Archie's Dinosaurs"
-	quest.2C6C8CDEBB173A35.quest_desc: ["Os dinossauros do &eArchies Dinosaurs&r vivem em biomas certos. O &eTherimoss&r mora na selva: ache um.", "", "Dica: esses bichos comem certas comidas. O Therimoss gosta de frutas, melão e cogumelos.", "", "Objetivo: achar um Therimoss."]
-	quest.45E1C2B82BB3F6A7.title: "Lushsaur domado"
-	quest.45E1C2B82BB3F6A7.quest_desc: ["O &eLushsaur&r vive nas cavernas exuberantes. Ele come &ebagas brilhantes&r (glow berries): ofereça para ganhar a confiança dele.", "", "Objetivo: domar um Lushsaur."]
-	quest.4CC210A6A2127398.title: "Coralossauro"
-	quest.4CC210A6A2127398.quest_desc: ["O &eCoralosaur&r vive no oceano morno. Ele come ensopado de coral (&eCoral Stew&r). Aperte &eR&r no item para ver como fazer.", "", "Objetivo: achar um Coralosaur."]
-	quest.5B0264C193E9F09E.title: "Obsidiceratops"
-	quest.5B0264C193E9F09E.quest_desc: ["O &eObsidiceratops&r vive na floresta carmesim do Nether. Ele come blocos de magma.", "", "&cLeve armadura e poção de resistência ao fogo: o Nether é perigoso.&r", "", "Objetivo: achar um Obsidiceratops."]
-	quest.272A055296CBA45B.title: "Sculkraptor"
-	quest.272A055296CBA45B.quest_desc: ["O &eSculkraptor&r vive na escuridão profunda (Deep Dark). Vença um.", "", "&cLeve armadura e cuidado com o Warden.&r", "", "Objetivo: derrotar um Sculkraptor."]
-	quest.115415CF65764BEB.title: "Planta carnívora"
-	quest.115415CF65764BEB.quest_subtitle: "Mowzie's Mobs"
-	quest.115415CF65764BEB.quest_desc: ["A &eFoliata&r (Foliaath) parece uma planta, mas morde. Mantenha distância e vença uma.", "", "Objetivo: derrotar uma Foliata."]
-	quest.676D606DFE788CAF.title: "Disfarce"
-	quest.676D606DFE788CAF.quest_desc: ["Vista uma máscara de &eUmvuthana&r (como a Máscara do Medo) e entre em um bosque deles sem ser visto. Aperte &eU&r na máscara para ver como conseguir.", "", "Objetivo: entrar disfarçado em um bosque dos Umvuthana."]
-	quest.0CE291BDF217950D.title: "Labirinto de gelo"
-	quest.0CE291BDF217950D.quest_subtitle: "Aquamirae"
-	quest.0CE291BDF217950D.quest_desc: ["O &eAquamirae&r tem um labirinto de gelo no bioma Oceano Congelado Profundo, cheio de navios afundados.", "", "&cLeve armadura, comida e roupa para o frio.&r", "", "Objetivo: entrar no labirinto de gelo."]
-	quest.099A8D75685EE7F8.title: "Corneta de concha"
-	quest.099A8D75685EE7F8.quest_desc: ["Procure um &eChifre de Concha&r nos navios piratas congelados.", "", "Objetivo: pegar um Chifre de Concha."]
-	quest.1E446EC8E523F132.title: "Chave congelada"
-	quest.1E446EC8E523F132.quest_desc: ["O Fantasma da &eCapitã Cornelia&r guarda uma &eChave Congelada&r. Vença ele para pegar a chave.", "", "&cLeve armadura boa: é um chefe.&r", "", "Objetivo: pegar a Chave Congelada."]
-	quest.54F229E270C65B26.title: "Montaria de casco"
-	quest.54F229E270C65B26.quest_desc: ["Crie um &eScuttler&r até virar um &eShellback&r e domine ele para montar. Aperte &eU&r no Shellback no JEI para ver como.", "", "Objetivo: domar um Shellback."]
-	quest.6F5AF0578D0A0629.title: "Iceologer"
-	quest.6F5AF0578D0A0629.quest_subtitle: "Friends and Foes"
-	quest.6F5AF0578D0A0629.quest_desc: ["O &eIceologer&r é um mago de gelo. Ele mora em cabanas dos biomas de neve. Vença um.", "", "&cLeve armadura e comida: ele usa magia.&r", "", "Objetivo: derrotar um Iceologer."]
-	quest.3A81261A35DF0746.title: "Esconde-esconde"
-	quest.3A81261A35DF0746.quest_desc: ["O &eRascal&r vive em minas abandonadas e brinca de esconde-esconde. Ache ele três vezes e ele dá um prêmio.", "", "Objetivo: ganhar o esconde-esconde do Rascal."]
-	quest.02A5548273EA6953.title: "Wildfire"
-	quest.02A5548273EA6953.quest_desc: ["O &eIncêndio&r (Wildfire) mora nas cidadelas do Nether. Vença um.", "", "&cLeve armadura, resistência ao fogo e comida.&r", "", "Objetivo: derrotar um Incêndio."]
-	quest.570F915C71A954F2.title: "Beija-flor"
-	quest.570F915C71A954F2.quest_subtitle: "Alex's Mobs"
-	quest.570F915C71A954F2.quest_desc: ["Dois &eBeija-Flores&r procriam quando você dá flores para os dois. Aperte &eU&r no beija-flor no JEI para ver o que ele come.", "", "Objetivo: criar um filhote de beija-flor."]
-	quest.05CCA6AB4D7BD4C2.title: "Camarão-louva-a-deus"
-	quest.05CCA6AB4D7BD4C2.quest_desc: ["A &eLagosta-Boxeadora&r (camarão-mantis) soca forte. Dê peixes tropicais a ela, várias vezes, para domar.", "", "Objetivo: domar uma Lagosta-Boxeadora."]
-	quest.7AB97B587CF8C279.title: "Sapo do Nether"
-	quest.7AB97B587CF8C279.quest_desc: ["O &eSapo Deformado&r é a defesa perfeita contra insetos grandes. A conquista pede para domar, com larvas.", "", "Objetivo: domar um Sapo Deformado."]
-	quest.5174A1C84A1A7798.title: "Armadura de crocodilo"
-	quest.5174A1C84A1A7798.quest_desc: ["O crocodilo solta &eEscamas de Crocodilo&r. Junte várias na mesa de trabalho para fazer o &ePeitoral de Crocodilo&r. Aperte &eR&r no item para ver a receita.", "", "Objetivo: fazer o Peitoral de Crocodilo."]
-	quest.2F8B2DB82E39BDFA.title: "Ovo estranho"
-	quest.2F8B2DB82E39BDFA.quest_subtitle: "Dragon Mounts"
-	quest.2F8B2DB82E39BDFA.quest_desc: ["Os &eovos de dragão&r (Dragon Mounts) ficam escondidos em estruturas pelo mundo. Ache um e leve com você.", "", "Objetivo: achar um ovo de dragão."]
-	quest.3129EBE4A72E01AB.title: "Cinco dragões"
-	quest.3129EBE4A72E01AB.quest_desc: ["Para chocar, coloque o ovo no chão e clique com o botão direito nele. O ovo muda de tipo conforme o lugar.", "", "Objetivo: chocar 5 ovos de dragão."]
-	quest.76B9FFC6D25ECFA1.title: "Creeper do deserto"
-	quest.76B9FFC6D25ECFA1.quest_subtitle: "Creeper Overhaul"
-	quest.76B9FFC6D25ECFA1.quest_desc: ["O &eCreeper Overhaul&r troca o creeper por versões de cada bioma, com ataques diferentes. Procure no deserto.", "", "&cMantenha distância: creepers explodem.&r", "", "Objetivo: derrotar um Creeper do Deserto."]
-	quest.02141A42105E798E.title: "Creeper da selva"
-	quest.02141A42105E798E.quest_desc: ["O &eCreeper da Selva&r é mais um da família. Procure na selva.", "", "Objetivo: derrotar um Creeper da Selva."]
-	quest.7302C29E0BF6BF66.title: "Creeper da caverna"
-	quest.7302C29E0BF6BF66.quest_desc: ["O &eCreeper da Caverna&r espera no escuro, nas cavernas. Leve tochas e olhe os cantos.", "", "Objetivo: derrotar um Creeper da Caverna."]
-	quest.38D22863993BC909.title: "Esqueleto gélido"
-	quest.38D22863993BC909.quest_subtitle: "Variants and Ventures"
-	quest.38D22863993BC909.quest_desc: ["O &eVariants and Ventures&r traz novas versões de monstros para cada bioma. O &eGelido&r é a versão do esqueleto nos lugares de neve e gelo.", "", "Objetivo: derrotar um Gelido."]
-	quest.360F539596142164.title: "Monstro do pântano"
-	quest.360F539596142164.quest_desc: ["O &eAfundado&r (Murk) é uma versão de esqueleto dos oceanos mornos. Vença um.", "", "Objetivo: derrotar um Afundado."]
-	quest.2A5FED3A0C9E1054.title: "Monstro da mata"
-	quest.2A5FED3A0C9E1054.quest_desc: ["O &eVerdejante&r (Thicket) vive nas selvas. Vença um.", "", "Objetivo: derrotar um Verdejante."]
-	quest.55BF6B872C9771B0.title: "Aranhas que escalam"
-	quest.55BF6B872C9771B0.quest_subtitle: "Nyf's Spiders"
-	quest.55BF6B872C9771B0.quest_desc: ["As &earanhas&r agora andam pelas paredes e pelo teto. Elas também acham o caminho em volta de obstáculos.", "", "Olhe para cima antes de entrar em caverna. Clique em &aConcluir&r."]
+	chapter.52E20992E3F1267A.title: "Bichos do mundo 1: domar e caçar"
+	chapter.52E20992E3F1267A.chapter_subtitle: ["Bichos para achar, domar e caçar"]
+	quest.11717F7E6DBA17ED.title: "Safári"
+	quest.11717F7E6DBA17ED.quest_subtitle: "Comece por aqui"
+	quest.11717F7E6DBA17ED.quest_desc: ["Além do capítulo &eAnimais&r, vários mods colocam bichos pelo mundo: insetos, peixes, dinossauros, monstros do mar e chefes.", "", "Mire em um bicho para ver o nome e o mod (&eJade&r). Para saber o que ele come ou deixa cair, aperte &eU&r no item no JEI.", "", "Quando terminar de ler, clique em &aConcluir&r."]
+	quest.59FE0C61F3CCDDD0.title: "Carpa no balde"
+	quest.59FE0C61F3CCDDD0.quest_subtitle: "Critters and Companions"
+	quest.59FE0C61F3CCDDD0.quest_desc: ["O &eCritters and Companions&r traz bichos pequenos: carpas, lontras, joaninhas, caracóis e pandas-vermelhos.", "", "A &eCarpa Koi&r vive na água. Com um balde de água na mão, clique com o botão direito nela. Também dá para pescar uma.", "", "Objetivo: 1 Balde com Carpa Koi."]
+	quest.5C55071B1E50454F.title: "Coelho-do-mar"
+	quest.5C55071B1E50454F.quest_desc: ["A &eLebre-do-mar&r é uma lesma marinha pequena. Com um balde de água na mão, clique com o botão direito nela.", "", "Objetivo: 1 Balde com Lebre-do-mar."]
+	quest.27BE60D46F513F67.title: "Pérola"
+	quest.27BE60D46F513F67.quest_desc: ["A &ePérola&r aparece em baús de naufrágios e de ruínas submarinas. Aperte &eU&r no item para ver para que ela serve, como colar de pérolas.", "", "Objetivo: 1 Pérola."]
+	quest.12A22F5FD487C0A6.title: "Guia de seda"
+	quest.12A22F5FD487C0A6.quest_desc: ["A &eGuia de Seda&r leva bichos como a corda comum. Aperte &eR&r no item para ver a receita: ela leva seda e uma bola de slime.", "", "&7A seda vem de casulos de seda. Aperte &eU&r nela no JEI.", "", "Objetivo: 1 Guia de Seda."]
+	quest.79ACD34CDB42EC61.title: "Chapéu de bolota"
+	quest.79ACD34CDB42EC61.quest_desc: ["O &eChapéu de Bolota&r só enfeita a cabeça. Aperte &eR&r no item para ver a receita: leva bolotas.", "", "Objetivo: 1 Chapéu de Bolota."]
+	quest.061A17F495C56EAC.title: "Quadro de recompensas"
+	quest.061A17F495C56EAC.quest_subtitle: "Let's Do Wilder Nature"
+	quest.061A17F495C56EAC.quest_desc: ["O &eWilder Nature&r traz bisões, cervos, corujas, guaxinins, pinguins e mais.", "", "O &eMural de Recompensas&r dá &econtratos&r de caça com prêmio, como caçar javalis ou peixes. Aperte &eR&r no item para ver a receita: leva tábuas e gravetos.", "", "Clique com o botão direito no mural para pegar um contrato. Termine no mesmo mural em que começou.", "", "Objetivo: 1 Mural de Recompensas."]
+	quest.12843FAB97AE19B0.title: "Carne de cervo"
+	quest.12843FAB97AE19B0.quest_desc: ["Os cervos do Wilder Nature soltam &eCarne de Cervo&r. Cozinhe na fornalha, no defumador ou na fogueira antes de comer.", "", "Objetivo: 1 Carne de Cervo."]
+	quest.7FFB36EC4E5A15E2.title: "Bacamarte"
+	quest.7FFB36EC4E5A15E2.quest_desc: ["O &eBacamarte&r é uma arma de caça. Ele não tem receita: sai como prêmio de alguns contratos do mural. Aperte &eU&r no item para ver mais.", "", "Objetivo: 1 Bacamarte."]
+	quest.6E43998609131B73.title: "Capa de pele"
+	quest.6E43998609131B73.quest_desc: ["A &eCapa de Pele&r é uma peça de roupa de caçador. Aperte &eR&r e &eU&r no item no JEI para ver de onde ela vem.", "", "Objetivo: 1 Capa de Pele."]
+	quest.46AEE289C78AB285.title: "Trufa"
+	quest.46AEE289C78AB285.quest_desc: ["A &eTrufa&r é prêmio do contrato dos javalis. Junte a trufa com uma comida pronta para deixar ela melhor (+20% de fome e saturação). Aperte &eU&r no item para ver.", "", "Objetivo: 1 Trufa."]
+	quest.0EC0DAF679D03C91.title: "Dinossauros"
+	quest.0EC0DAF679D03C91.quest_subtitle: "Archie's Dinosaurs"
+	quest.0EC0DAF679D03C91.quest_desc: ["Os dinossauros do &eArchies Dinosaurs&r vivem em biomas certos. O &eTherimoss&r mora na selva: ache um.", "", "Dica: esses bichos comem certas comidas. O Therimoss gosta de frutas, melão e cogumelos.", "", "Objetivo: achar um Therimoss."]
+	quest.29FACC2E6DA5A95D.title: "Lushsaur domado"
+	quest.29FACC2E6DA5A95D.quest_desc: ["O &eLushsaur&r vive nas cavernas exuberantes. Ele come &ebagas brilhantes&r (glow berries): ofereça para ganhar a confiança dele.", "", "Objetivo: domar um Lushsaur."]
+	quest.17102C76A11A184F.title: "Coralossauro"
+	quest.17102C76A11A184F.quest_desc: ["O &eCoralosaur&r vive no oceano morno. Ele come ensopado de coral (&eCoral Stew&r). Aperte &eR&r no item para ver como fazer.", "", "Objetivo: achar um Coralosaur."]
+	quest.33F333A9982ABB11.title: "Obsidiceratops"
+	quest.33F333A9982ABB11.quest_desc: ["O &eObsidiceratops&r vive na floresta carmesim do Nether. Ele come blocos de magma.", "", "&cLeve armadura e poção de resistência ao fogo: o Nether é perigoso.&r", "", "Objetivo: achar um Obsidiceratops."]
+	quest.22C452F0A83CCDEA.title: "Sculkraptor"
+	quest.22C452F0A83CCDEA.quest_desc: ["O &eSculkraptor&r vive na escuridão profunda (Deep Dark). Vença um.", "", "&cLeve armadura e cuidado com o Warden.&r", "", "Objetivo: derrotar um Sculkraptor."]
+	quest.43FC286F6B2E036D.title: "Beija-flor"
+	quest.43FC286F6B2E036D.quest_subtitle: "Alex's Mobs"
+	quest.43FC286F6B2E036D.quest_desc: ["Dois &eBeija-Flores&r procriam quando você dá flores para os dois. Aperte &eU&r no beija-flor no JEI para ver o que ele come.", "", "Objetivo: criar um filhote de beija-flor."]
+	quest.37B64CFBC5A3E7B9.title: "Camarão-louva-a-deus"
+	quest.37B64CFBC5A3E7B9.quest_desc: ["A &eLagosta-Boxeadora&r (camarão-mantis) soca forte. Dê peixes tropicais a ela, várias vezes, para domar.", "", "Objetivo: domar uma Lagosta-Boxeadora."]
+	quest.7E70444407EFCE7A.title: "Sapo do Nether"
+	quest.7E70444407EFCE7A.quest_desc: ["O &eSapo Deformado&r é a defesa perfeita contra insetos grandes. A conquista pede para domar, com larvas.", "", "Objetivo: domar um Sapo Deformado."]
+	quest.43295E55DA6965A3.title: "Armadura de crocodilo"
+	quest.43295E55DA6965A3.quest_desc: ["O crocodilo solta &eEscamas de Crocodilo&r. Junte várias na mesa de trabalho para fazer o &ePeitoral de Crocodilo&r. Aperte &eR&r no item para ver a receita.", "", "Objetivo: fazer o Peitoral de Crocodilo."]
+	quest.1A17A240C903B661.title: "Ovo estranho"
+	quest.1A17A240C903B661.quest_subtitle: "Dragon Mounts"
+	quest.1A17A240C903B661.quest_desc: ["Os &eovos de dragão&r (Dragon Mounts) ficam escondidos em estruturas pelo mundo. Ache um e leve com você.", "", "Objetivo: achar um ovo de dragão."]
+	quest.0A0E6E53C41A658D.title: "Cinco dragões"
+	quest.0A0E6E53C41A658D.quest_desc: ["Para chocar, coloque o ovo no chão e clique com o botão direito nele. O ovo muda de tipo conforme o lugar.", "", "Objetivo: chocar 5 ovos de dragão."]
+	chapter.282CF2B5910F7D68.title: "Bichos do mundo 2: monstros e perigos"
+	chapter.282CF2B5910F7D68.chapter_subtitle: ["Monstros novos para enfrentar"]
+	quest.547522CFA8F0C438.title: "Labirinto de gelo"
+	quest.547522CFA8F0C438.quest_subtitle: "Aquamirae"
+	quest.547522CFA8F0C438.quest_desc: ["O &eAquamirae&r tem um labirinto de gelo no bioma Oceano Congelado Profundo, cheio de navios afundados.", "", "&cLeve armadura, comida e roupa para o frio.&r", "", "Objetivo: entrar no labirinto de gelo."]
+	quest.767101F83A4A266F.title: "Corneta de concha"
+	quest.767101F83A4A266F.quest_desc: ["Procure um &eChifre de Concha&r nos navios piratas congelados.", "", "Objetivo: pegar um Chifre de Concha."]
+	quest.1FA6141C6CCC66CF.title: "Chave congelada"
+	quest.1FA6141C6CCC66CF.quest_desc: ["O Fantasma da &eCapitã Cornelia&r guarda uma &eChave Congelada&r. Vença ele para pegar a chave.", "", "&cLeve armadura boa: é um chefe.&r", "", "Objetivo: pegar a Chave Congelada."]
+	quest.45CC4711659789CE.title: "Montaria de casco"
+	quest.45CC4711659789CE.quest_desc: ["Crie um &eScuttler&r até virar um &eShellback&r e domine ele para montar. Aperte &eU&r no Shellback no JEI para ver como.", "", "Objetivo: domar um Shellback."]
+	quest.7BDA7D54BE931EC1.title: "Iceologer"
+	quest.7BDA7D54BE931EC1.quest_subtitle: "Friends and Foes"
+	quest.7BDA7D54BE931EC1.quest_desc: ["O &eIceologer&r é um mago de gelo. Ele mora em cabanas dos biomas de neve. Vença um.", "", "&cLeve armadura e comida: ele usa magia.&r", "", "Objetivo: derrotar um Iceologer."]
+	quest.62A9D5CD6955188D.title: "Esconde-esconde"
+	quest.62A9D5CD6955188D.quest_desc: ["O &eRascal&r vive em minas abandonadas e brinca de esconde-esconde. Ache ele três vezes e ele dá um prêmio.", "", "Objetivo: ganhar o esconde-esconde do Rascal."]
+	quest.4CDA5B48BD55FA68.title: "Wildfire"
+	quest.4CDA5B48BD55FA68.quest_desc: ["O &eIncêndio&r (Wildfire) mora nas cidadelas do Nether. Vença um.", "", "&cLeve armadura, resistência ao fogo e comida.&r", "", "Objetivo: derrotar um Incêndio."]
+	quest.54B3009DF47EC508.title: "Planta carnívora"
+	quest.54B3009DF47EC508.quest_subtitle: "Mowzie's Mobs"
+	quest.54B3009DF47EC508.quest_desc: ["A &eFoliata&r (Foliaath) parece uma planta, mas morde. Mantenha distância e vença uma.", "", "Objetivo: derrotar uma Foliata."]
+	quest.35845196EA60A07A.title: "Disfarce"
+	quest.35845196EA60A07A.quest_desc: ["Vista uma máscara de &eUmvuthana&r (como a Máscara do Medo) e entre em um bosque deles sem ser visto. Aperte &eU&r na máscara para ver como conseguir.", "", "Objetivo: entrar disfarçado em um bosque dos Umvuthana."]
+	quest.006F04BEE481AA5E.title: "Creeper do deserto"
+	quest.006F04BEE481AA5E.quest_subtitle: "Creeper Overhaul"
+	quest.006F04BEE481AA5E.quest_desc: ["O &eCreeper Overhaul&r troca o creeper por versões de cada bioma, com ataques diferentes. Procure no deserto.", "", "&cMantenha distância: creepers explodem.&r", "", "Objetivo: derrotar um Creeper do Deserto."]
+	quest.7B1DF2A5D53DF6A1.title: "Creeper da selva"
+	quest.7B1DF2A5D53DF6A1.quest_desc: ["O &eCreeper da Selva&r é mais um da família. Procure na selva.", "", "Objetivo: derrotar um Creeper da Selva."]
+	quest.6F92A31D9E1FEF24.title: "Creeper da caverna"
+	quest.6F92A31D9E1FEF24.quest_desc: ["O &eCreeper da Caverna&r espera no escuro, nas cavernas. Leve tochas e olhe os cantos.", "", "Objetivo: derrotar um Creeper da Caverna."]
+	quest.28F83BB4FF3751AB.title: "Esqueleto gélido"
+	quest.28F83BB4FF3751AB.quest_subtitle: "Variants and Ventures"
+	quest.28F83BB4FF3751AB.quest_desc: ["O &eVariants and Ventures&r traz novas versões de monstros para cada bioma. O &eGelido&r é a versão do esqueleto nos lugares de neve e gelo.", "", "Objetivo: derrotar um Gelido."]
+	quest.12E124EB950F0C32.title: "Monstro do pântano"
+	quest.12E124EB950F0C32.quest_desc: ["O &eAfundado&r (Murk) é uma versão de esqueleto dos oceanos mornos. Vença um.", "", "Objetivo: derrotar um Afundado."]
+	quest.4A8FE2582735F6E8.title: "Monstro da mata"
+	quest.4A8FE2582735F6E8.quest_desc: ["O &eVerdejante&r (Thicket) vive nas selvas. Vença um.", "", "Objetivo: derrotar um Verdejante."]
+	quest.631A76E80116E67E.title: "Aranhas que escalam"
+	quest.631A76E80116E67E.quest_subtitle: "Nyf's Spiders"
+	quest.631A76E80116E67E.quest_desc: ["As &earanhas&r agora andam pelas paredes e pelo teto. Elas também acham o caminho em volta de obstáculos.", "", "Olhe para cima antes de entrar em caverna. Clique em &aConcluir&r."]
 	chapter.79135E8160B07546.title: "Mekanism 1: começo"
 	chapter.79135E8160B07546.chapter_subtitle: ["Máquinas elétricas e aço"]
 	quest.0AC3BC569A4CB669.title: "O que é o Mekanism"
@@ -1654,128 +1666,130 @@
 	quest.6D006D3D25BE95FA.title: "Glacio"
 	quest.6D006D3D25BE95FA.quest_subtitle: "Outro sistema solar"
 	quest.6D006D3D25BE95FA.quest_desc: ["O foguete nível 4 chega em &eGlacio&r, o planeta gelado de outro sistema solar."]
-	chapter.1EDB32752725DDCA.title: "Utilidades"
-	chapter.1EDB32752725DDCA.chapter_subtitle: ["Ferramentas e truques que facilitam a vida"]
-	quest.493065C7669E9089.title: "Minerar em bloco"
-	quest.493065C7669E9089.quest_subtitle: "FTB Ultimine"
-	quest.493065C7669E9089.quest_desc: ["Equipe uma ferramenta, segure a &etecla Ultimine&r (a tecla ao lado do 1, a crase) e quebre um bloco: os blocos iguais grudados vêm junto, até 64. Funciona com minério, tronco e outros.", "", "Um contorno mostra o que vai quebrar. Com a tecla segurada, &erole o mouse&r (ou use as setas &eCima/Baixo&r) para trocar o formato, como &eTúnel Pequeno&r e &eQuadrado Pequeno (3x3)&r. Segurar &eShift&r abre o menu de formatos.", "", "Se a tecla for outra no seu jogo, procure &eFTB Ultimine&r em &eOpções > Controles&r.", "", "Quando tiver testado, clique em &aConcluir&r."]
-	quest.7E4DAE33D3D9C431.title: "Ultimine cansa"
-	quest.7E4DAE33D3D9C431.quest_desc: ["Quebrar muitos blocos de uma vez com o &eUltimine&r gasta &efome&r em cada bloco. Leve comida.", "", "Os itens e o XP caem juntos no lugar do primeiro bloco.", "", "Clique em &aConcluir&r."]
-	quest.73D4274DF4F494A1.title: "Fornalha rápida"
-	quest.73D4274DF4F494A1.quest_subtitle: "Iron Furnaces"
-	quest.73D4274DF4F494A1.quest_desc: ["A &eIron Furnace&r é uma fornalha de ferro. Receita: 8 lingotes de ferro em volta de uma fornalha comum. Aperte &eR&r no item para ver.", "", "Dá para subir de nível: existem fornalhas de ouro, diamante, esmeralda, obsidiana, cristal e netherite. Cada subida usa um item &eUpgrade&r (por exemplo &eStone to Iron Furnace Upgrade&r): segure o item e clique com o botão direito &eagachado&r na fornalha.", "", "Objetivo: fazer a Iron Furnace."]
-	quest.454093E878F435FA.title: "Altura dos minérios"
-	quest.454093E878F435FA.quest_subtitle: "Just Enough Resources"
-	quest.454093E878F435FA.quest_desc: ["No JEI, aperte &eU&r em cima de um minério: aparecem as abas do &eJust Enough Resources&r. A aba de geração do mundo mostra &aem que altura o minério aparece&r.", "", "Em cima de um bicho ou monstro, a aba &eMob Drops&r mostra o que ele solta, a experiência e os biomas onde aparece.", "", "Clique em &aConcluir&r."]
-	quest.1486A30A2C662DEA.title: "Encantamentos explicados"
-	quest.1486A30A2C662DEA.quest_subtitle: "Enchantment Descriptions"
-	quest.1486A30A2C662DEA.quest_desc: ["Passe o mouse em um livro encantado: aparece uma frase explicando o que &ecada encantamento faz&r.", "", "O &eEasy Anvils&r deixa a bigorna melhor: os itens ficam nela quando você fecha a tela, e a etiqueta de nome (name tag) pode ser renomeada sem bigorna.", "", "Clique em &aConcluir&r."]
-	quest.13F461A43F86ABF6.title: "Encantar sem surpresa"
-	quest.13F461A43F86ABF6.quest_subtitle: "Easy Magic"
-	quest.13F461A43F86ABF6.quest_desc: ["Na &emesa de encantamento&r, os itens ficam guardados quando você fecha a tela (&eEasy Magic&r). O &elápis-lazúli&r é o item que paga o encantamento.", "", "Não gostou das opções? O botão &eReroll enchantments&r troca as ofertas e gasta &eestilhaços de ametista&r.", "", "O livro encantado muda de cor conforme o que ele encanta (&eEnchanted Book Redesign&r).", "", "Clique em &aConcluir&r."]
-	quest.75C49B79D4A6A1E8.title: "Tirar e passar encantamentos"
-	quest.75C49B79D4A6A1E8.quest_subtitle: "Grind Enchantments"
-	quest.75C49B79D4A6A1E8.quest_desc: ["&eNa bigorna&r: ponha um item encantado e um livro comum. A saída é um livro com os encantamentos, e o jogo cobra XP. Passe o mouse no livro de saída para ver o que volta e se o item original some.", "", "&eNo rebolo (grindstone)&r: o &eGrind Enchantments&r também mexe nele. Teste com um item encantado e um livro comum.", "", "Depois junte o livro com outro item na bigorna. Clique em &aConcluir&r."]
-	quest.1DF15A7537E1459C.title: "Saco de dormir"
-	quest.1DF15A7537E1459C.quest_subtitle: "Comforts"
-	quest.1DF15A7537E1459C.quest_desc: ["O &esaco de dormir&r serve para dormir fora de casa. Receita: 3 lãs brancas em coluna na mesa de trabalho. Dá para tingir com corante.", "", "O mod também tem a &erede de dormir&r (&ePano de Rede&r). Aperte &eU&r nos itens para ver o uso.", "", "Objetivo: fazer o saco de dormir."]
-	quest.051B132375F0969D.title: "Zoom"
-	quest.051B132375F0969D.quest_subtitle: "Ok Zoomer"
-	quest.051B132375F0969D.quest_desc: ["O &eOk Zoomer&r dá zoom. Procure a tecla na categoria &eZoom&r em &eOpções > Controles&r. Neste pack ela costuma ser &eC&r.", "", "Segure a tecla para aproximar e role o mouse para ajustar.", "", "Clique em &aConcluir&r."]
-	quest.7AA61CED22BB0609.title: "Tocha na mão"
-	quest.7AA61CED22BB0609.quest_subtitle: "Dynamic Torches"
-	quest.7AA61CED22BB0609.quest_desc: ["O &eDynamic Torches&r faz itens que brilham ficarem acesos na sua mão: segure uma &etocha&r e ela ilumina em volta de você. Bom para explorar caverna sem pôr tocha em todo lugar.", "", "Objetivo: 16 tochas."]
-	quest.737CADF831F74384.title: "Baús de saque"
-	quest.737CADF831F74384.quest_subtitle: "Lootr"
-	quest.737CADF831F74384.quest_desc: ["Os baús de saque de estruturas (masmorras, templos, vilas) são do &eLootr&r: cada jogador tem o &aseu próprio saque&r. Todo mundo pode abrir o mesmo baú e ganhar itens.", "", "Esses baús não quebram (o jogo avisa na tela). Os que você ainda não abriu soltam partículas.", "", "Clique em &aConcluir&r."]
-	quest.1B2A7FBEB0D7E424.title: "Trocar ofertas do aldeão"
-	quest.1B2A7FBEB0D7E424.quest_subtitle: "Trade Cycling"
-	quest.1B2A7FBEB0D7E424.quest_desc: ["Aldeão com ofertas ruins? Na tela de troca tem o botão &eAlterar Trocas&r, que sorteia ofertas novas. Também existe uma tecla com o mesmo nome em &eOpções > Controles&r.", "", "O botão só funciona em aldeão que ainda não negociou com ninguém.", "", "Clique em &aConcluir&r."]
-	quest.205E6C0F5C30753E.title: "Netherite melhor"
-	quest.205E6C0F5C30753E.quest_subtitle: "Advanced Netherite"
-	quest.205E6C0F5C30753E.quest_desc: ["O &eAdvanced Netherite&r tem lingotes de netherite melhorados, cada um com ferramentas e armaduras próprias. A receita é sem forma: um lingote da etapa anterior e &e4 itens do material&r.", "", "Na ordem do pack: netherite, ferro, ouro, esmeralda e diamante. Aperte &eR&r no lingote para ver a receita e &eU&r para ver o uso.", "", "Objetivo: fazer o lingote de netherite com diamante."]
-	quest.1596C6927B92A5F7.title: "Lingote de netherita com ferro"
-	quest.1596C6927B92A5F7.quest_desc: ["Este é o primeiro degrau. A receita usa um lingote de netherite e 4 lingotes de ferro, sem forma na mesa de trabalho.", "", "Aperte &eR&r no lingote para ver a receita.", "", "Objetivo: fazer o lingote de netherita com ferro."]
-	quest.4BB47944D1A879F4.title: "Picareta de netherita com diamante"
-	quest.4BB47944D1A879F4.quest_desc: ["Uma das picaretas mais fortes do jogo. Faça na &emesa de ferraria&r: modelo de netherite, a picareta do degrau anterior (esmeralda) e o lingote de netherite com diamante.", "", "Projeto para o fim. Aperte &eR&r na picareta para ver.", "", "Objetivo: fazer a picareta de netherita com diamante."]
-	quest.1F472D77AC4B59EA.title: "Construção gigante"
-	quest.1F472D77AC4B59EA.quest_subtitle: "Building Gadgets"
-	quest.1F472D77AC4B59EA.quest_desc: ["O &eBuilding Gadget&r coloca vários blocos de uma vez, e o gadget de cópia copia e cola construções (botões &eCopiar&r e &eColar&r).", "", "Eles gastam energia (FE): sem energia, o jogo avisa &eEnergia insuficiente&r. A tecla &eAlternar Modos&r muda o modo.", "", "Receita: ferro, lápis-lazúli, redstone e diamante. Aperte &eR&r para ver.", "", "Objetivo: fazer o gadget de construção."]
-	quest.029100AF745CC64D.title: "Portal gun"
-	quest.029100AF745CC64D.quest_subtitle: "Aperture Innovations"
-	quest.029100AF745CC64D.quest_desc: ["A &ePortal Gun&r do jogo Portal: atire um portal &bazul&r e um &6laranja&r e atravesse de um para o outro. O modo &ePaired&r liga os dois.", "", "Ela usa energia: a dica do item mostra &eEnergy&r. Receita: estrela do Nether, lingote de netherite, olho do Ender, ametista e ferro.", "", "Objetivo: fazer a portal gun."]
-	quest.18A687E7D569A71A.title: "Botas de queda longa"
-	quest.18A687E7D569A71A.quest_desc: ["As &eLong Fall Boots&r evitam o dano de queda. Combinam com a portal gun.", "", "Receita: botas de netherite, 2 blocos de ferro, 2 lingotes de ferro e 2 lãs pretas. Aperte &eR&r no item para ver.", "", "Objetivo: fazer as botas de queda longa."]
-	quest.16658B7CF020A208.title: "Cubo companheiro"
-	quest.16658B7CF020A208.quest_desc: ["Faça um &eWeighted Storage Cube&r (aperte &eR&r no item). O mod tem também o &eWeighted Companion Cube&r, o cubo com coração.", "", "Clique em &aConcluir&r."]
-	quest.08B06B2679D02B1D.title: "Fumar"
-	quest.08B06B2679D02B1D.quest_subtitle: "Tobacconist"
-	quest.08B06B2679D02B1D.quest_desc: ["O &eTobacconist&r é só diversão: plante tabaco, seque as folhas e fume no cachimbo. Cada tipo de folha tem um efeito.", "", "O jogo traz um livro, o &eManual do Tabaqueiro&r, com tudo explicado. A missão &aGuia do tabaco&r ensina a fazer o livro.", "", "Clique em &aConcluir&r."]
-	quest.092A7681E594A743.title: "Cachimbo de madeira"
-	quest.092A7681E594A743.quest_desc: ["O &eCachimbo de madeira&r é o primeiro cachimbo. Aperte &eR&r no item para ver como fazer.", "", "Objetivo: fazer o cachimbo de madeira."]
-	quest.05D8F27C20DA114B.title: "Plantar tabaco"
-	quest.05D8F27C20DA114B.quest_desc: ["Plante as &esementes de tabaco&r como qualquer semente e seque as folhas (veja como no JEI).", "", "Objetivo: 4 sementes de tabaco."]
-	quest.727825825196664A.title: "Guia do tabaco"
-	quest.727825825196664A.quest_desc: ["O &eManual do Tabaqueiro&r explica os tipos de tabaco, cachimbos e charutos.", "", "Receita: 1 livro e 1 cachimbo de madeira, sem forma na mesa de trabalho.", "", "Objetivo: fazer o guia do tabaco."]
-	quest.1AE5A9B4C8BBF28C.title: "Cachimbo de ouro"
-	quest.1AE5A9B4C8BBF28C.quest_desc: ["Cachimbos melhores duram mais. O de ouro é feito com 4 lingotes de ouro em volta de um cachimbo de madeira. Também há de cobre, ferro e cravejados de gema.", "", "Objetivo: fazer o cachimbo de ouro."]
-	quest.67D7F29FD5DBE305.title: "Charuto"
-	quest.67D7F29FD5DBE305.quest_desc: ["O &echaruto&r tem receita especial: aperte &eR&r no item no JEI para ver como montar com a folha seca.", "", "Objetivo: fazer um charuto."]
-	quest.4B4E0CC94EB4459F.title: "Cigarro"
-	quest.4B4E0CC94EB4459F.quest_desc: ["O &ecigarro&r também tem receita especial. Aperte &eR&r no item no JEI para ver os ingredientes.", "", "Objetivo: fazer um cigarro."]
-	quest.27A6EBF11F723069.title: "Bancada que mostra"
-	quest.27A6EBF11F723069.quest_subtitle: "Visual Workbench"
-	quest.27A6EBF11F723069.quest_desc: ["No &eVisual Workbench&r, os itens que você coloca na &emesa de trabalho&r ficam guardados dentro dela e aparecem em cima.", "", "Objetivo: fazer uma mesa de trabalho."]
-	quest.496880B12AC87BFF.title: "Atravessar a grama"
-	quest.496880B12AC87BFF.quest_subtitle: "Cut Through"
-	quest.496880B12AC87BFF.quest_desc: ["O &eCut Through&r deixa você &eatacar bichos atrás de blocos transparentes&r, como grama alta, sem quebrar o bloco.", "", "Clique em &aConcluir&r."]
-	quest.49428CA5618A1135.title: "Posto de troca"
-	quest.49428CA5618A1135.quest_subtitle: "Bartering Station"
-	quest.49428CA5618A1135.quest_desc: ["O &ePosto de troca&r (Bartering Station) faz a troca de ouro com os &epiglins&r por perto. A tela diz quantos piglins ele achou.", "", "Receita: 2 lingotes de ouro e 4 tábuas. Aperte &eR&r no item para ver.", "", "Objetivo: fazer o posto de troca."]
-	quest.426975B5C4793529.title: "Ouro na troca"
-	quest.426975B5C4793529.quest_desc: ["Ponha &elingotes de ouro&r no posto com um piglin por perto e pegue o que ele dá em troca.", "", "Objetivo: 16 lingotes de ouro."]
-	quest.1F2F77E640EF7F36.title: "Troca automática"
-	quest.1F2F77E640EF7F36.quest_desc: ["Ligue funis no posto de troca: um para pôr ouro e outro para tirar os itens sozinho.", "", "Clique em &aConcluir&r."]
-	quest.27004EC7F18F0DA4.title: "Novas profissões"
-	quest.27004EC7F18F0DA4.quest_subtitle: "Villagers Plus"
-	quest.27004EC7F18F0DA4.quest_desc: ["O &eVillagers Plus&r dá novas profissões aos aldeões. Cada uma tem a sua estação de trabalho.", "", "Faça uma &eBacia encantada&r, a estação do ocultista. Receita: calcita, bloco de ametista e basalto liso.", "", "Objetivo: fazer a bacia encantada."]
-	quest.47882A8D5308FF14.title: "Aquário"
-	quest.47882A8D5308FF14.quest_desc: ["O &eAquário&r é a estação do oceanógrafo. Receita: 8 vidros em volta de um espaço vazio, na mesa de trabalho.", "", "Objetivo: fazer o aquário."]
-	quest.5FF5C46683B7D3E3.title: "Canteiro de flores"
-	quest.5FF5C46683B7D3E3.quest_desc: ["A &eJardineira de carvalho&r é a estação do horticultor. Receita: 5 troncos de carvalho sem casca e 1 terra. Aperte &eR&r no item para ver.", "", "Objetivo: fazer a jardineira de carvalho."]
-	quest.52BE112230E94F8A.title: "Alaúde"
-	quest.52BE112230E94F8A.quest_subtitle: "Immersive Melodies"
-	quest.52BE112230E94F8A.quest_desc: ["O &eImmersive Melodies&r tem instrumentos para tocar músicas, sozinho ou com os amigos.", "", "Receita do alaúde: 3 tábuas, 1 fio e 1 graveto. Segure o alaúde e clique com o botão direito para abrir a tela do instrumento.", "", "Objetivo: fazer o alaúde."]
-	quest.0B45991F8193371A.title: "Flauta"
-	quest.0B45991F8193371A.quest_desc: ["A &eflauta&r é simples. Receita: 1 osso e 2 gravetos. Segure e clique com o botão direito.", "", "Objetivo: fazer a flauta."]
-	quest.000B26750F9C765B.title: "Piano"
-	quest.000B26750F9C765B.quest_desc: ["O &epiano&r tem uma opção de tocar com o teclado do computador (&ePlay with your keyboard!&r). Receita: 3 ossos e 3 blocos de nota.", "", "Objetivo: fazer o piano."]
-	quest.4AF108CAF9E6A3F4.title: "Troféu de bicho"
-	quest.4AF108CAF9E6A3F4.quest_subtitle: "Jonn's Trophies"
-	quest.4AF108CAF9E6A3F4.quest_desc: ["O &eJonn's Trophies&r tem troféus de bichos. O dragão do End sempre solta o seu. Aperte &eR&r no troféu no JEI para ver a receita de fazer um.", "", "Objetivo: pegar um troféu."]
-	quest.64585A9610BCAA62.title: "Estante de troféus"
-	quest.64585A9610BCAA62.quest_desc: ["Os troféus são blocos: coloque eles no chão ou sobre uma laje e monte a sua coleção.", "", "Clique em &aConcluir&r."]
-	quest.4534409E2DE4F1A9.title: "Troféu de chefe"
-	quest.4534409E2DE4F1A9.quest_desc: ["Os &echefes&r podem soltar troféus. O dragão do End sempre solta o dele.", "", "Clique em &aConcluir&r."]
-	quest.6CF3B0904CFF5369.title: "Guardas da vila"
-	quest.6CF3B0904CFF5369.quest_subtitle: "Guard Villagers"
-	quest.6CF3B0904CFF5369.quest_desc: ["O &eGuard Villagers&r traz &eguardas&r para as vilas. Eles ficam agressivos contra mobs que atacam os aldeões.", "", "Os &eclérigos&r da vila podem curar você e os aldeões.", "", "Clique em &aConcluir&r."]
-	quest.1688BCE995719CF1.title: "Armar um guarda"
-	quest.1688BCE995719CF1.quest_desc: ["Para virar guarda, o aldeão precisa receber uma arma. Segure uma &eespada&r e tente com o botão direito no aldeão (agachado). Se nada acontecer, aperte &eU&r na espada no JEI e veja o texto do mod.", "", "Objetivo: ter uma espada de ferro no inventário."]
-	quest.434662E9600256AA.title: "Guarda ferido"
-	quest.434662E9600256AA.quest_desc: ["Os &eclérigos&r da vila podem curar jogadores e aldeões (ligado na configuração do mod).", "", "Clique em &aConcluir&r."]
-	quest.4CF4EFC79D85E908.title: "Folhas somem"
-	quest.4CF4EFC79D85E908.quest_subtitle: "Leaves Be Gone"
-	quest.4CF4EFC79D85E908.quest_desc: ["Corte o tronco de uma árvore: as &efolhas&r somem rápido, sem esperar elas apodrecerem.", "", "Corte uma árvore inteira e clique em &aConcluir&r."]
-	quest.1AD5C2AA96CE775A.title: "Clique através da grama"
-	quest.1AD5C2AA96CE775A.quest_subtitle: "Reach Behind"
-	quest.1AD5C2AA96CE775A.quest_desc: ["O &eReach Behind&r faz o clique &aatravessar&r decorações (como placas e itens colocados) e acertar o bloco de trás.", "", "Teste em uma placa ou moldura e clique em &aConcluir&r."]
-	quest.13A0BFF7FA066122.title: "Onde eu morri"
-	quest.13A0BFF7FA066122.quest_subtitle: "Death Finder"
-	quest.13A0BFF7FA066122.quest_desc: ["A mensagem de morte no chat mostra as &ecoordenadas&r do lugar onde você morreu (&eDeath Finder&r). Anote ou copie.", "", "Seus itens ficam no chão e somem depois de 5 minutos: volte rápido.", "", "Clique em &aConcluir&r."]
-	quest.471FEAF5F258228D.title: "Barco e cama"
-	quest.471FEAF5F258228D.quest_subtitle: "Correções pequenas"
-	quest.471FEAF5F258228D.quest_desc: ["O &ebarco&r não quebra mais ao cair de certas alturas (&eBoat Break Fix&r), e as &ecamas&r ficam desenhadas como blocos, sem custo de desempenho (&eBetter Beds&r).", "", "Nada para fazer: só saber. Clique em &aConcluir&r."]
+	chapter.6DE8CFFE1B0FFFF7.title: "Utilidades 1: mineração e ajudas"
+	chapter.6DE8CFFE1B0FFFF7.chapter_subtitle: ["Ferramentas e truques que facilitam a vida"]
+	quest.722272C94722AFAA.title: "Minerar em bloco"
+	quest.722272C94722AFAA.quest_subtitle: "FTB Ultimine"
+	quest.722272C94722AFAA.quest_desc: ["Equipe uma ferramenta, segure a &etecla Ultimine&r (a tecla ao lado do 1, a crase) e quebre um bloco: os blocos iguais grudados vêm junto, até 64. Funciona com minério, tronco e outros.", "", "Um contorno mostra o que vai quebrar. Com a tecla segurada, &erole o mouse&r (ou use as setas &eCima/Baixo&r) para trocar o formato, como &eTúnel Pequeno&r e &eQuadrado Pequeno (3x3)&r. Segurar &eShift&r abre o menu de formatos.", "", "Se a tecla for outra no seu jogo, procure &eFTB Ultimine&r em &eOpções > Controles&r.", "", "Quando tiver testado, clique em &aConcluir&r."]
+	quest.5B14A2A520FF8EE2.title: "Ultimine cansa"
+	quest.5B14A2A520FF8EE2.quest_desc: ["Quebrar muitos blocos de uma vez com o &eUltimine&r gasta &efome&r em cada bloco. Leve comida.", "", "Os itens e o XP caem juntos no lugar do primeiro bloco.", "", "Clique em &aConcluir&r."]
+	quest.12740543A98D8EE8.title: "Fornalha rápida"
+	quest.12740543A98D8EE8.quest_subtitle: "Iron Furnaces"
+	quest.12740543A98D8EE8.quest_desc: ["A &eIron Furnace&r é uma fornalha de ferro. Receita: 8 lingotes de ferro em volta de uma fornalha comum. Aperte &eR&r no item para ver.", "", "Dá para subir de nível: existem fornalhas de ouro, diamante, esmeralda, obsidiana, cristal e netherite. Cada subida usa um item &eUpgrade&r (por exemplo &eStone to Iron Furnace Upgrade&r): segure o item e clique com o botão direito &eagachado&r na fornalha.", "", "Objetivo: fazer a Iron Furnace."]
+	quest.44105CAAA94EC834.title: "Altura dos minérios"
+	quest.44105CAAA94EC834.quest_subtitle: "Just Enough Resources"
+	quest.44105CAAA94EC834.quest_desc: ["No JEI, aperte &eU&r em cima de um minério: aparecem as abas do &eJust Enough Resources&r. A aba de geração do mundo mostra &aem que altura o minério aparece&r.", "", "Em cima de um bicho ou monstro, a aba &eMob Drops&r mostra o que ele solta, a experiência e os biomas onde aparece.", "", "Clique em &aConcluir&r."]
+	quest.099B8BCABBD120A7.title: "Encantamentos explicados"
+	quest.099B8BCABBD120A7.quest_subtitle: "Enchantment Descriptions"
+	quest.099B8BCABBD120A7.quest_desc: ["Passe o mouse em um livro encantado: aparece uma frase explicando o que &ecada encantamento faz&r.", "", "O &eEasy Anvils&r deixa a bigorna melhor: os itens ficam nela quando você fecha a tela, e a etiqueta de nome (name tag) pode ser renomeada sem bigorna.", "", "Clique em &aConcluir&r."]
+	quest.1DDA765ED69053FE.title: "Encantar sem surpresa"
+	quest.1DDA765ED69053FE.quest_subtitle: "Easy Magic"
+	quest.1DDA765ED69053FE.quest_desc: ["Na &emesa de encantamento&r, os itens ficam guardados quando você fecha a tela (&eEasy Magic&r). O &elápis-lazúli&r é o item que paga o encantamento.", "", "Não gostou das opções? O botão &eReroll enchantments&r troca as ofertas e gasta &eestilhaços de ametista&r.", "", "O livro encantado muda de cor conforme o que ele encanta (&eEnchanted Book Redesign&r).", "", "Clique em &aConcluir&r."]
+	quest.2460C724CC2E986A.title: "Tirar e passar encantamentos"
+	quest.2460C724CC2E986A.quest_subtitle: "Grind Enchantments"
+	quest.2460C724CC2E986A.quest_desc: ["&eNa bigorna&r: ponha um item encantado e um livro comum. A saída é um livro com os encantamentos, e o jogo cobra XP. Passe o mouse no livro de saída para ver o que volta e se o item original some.", "", "&eNo rebolo (grindstone)&r: o &eGrind Enchantments&r também mexe nele. Teste com um item encantado e um livro comum.", "", "Depois junte o livro com outro item na bigorna. Clique em &aConcluir&r."]
+	quest.179ABB21BEE64DDF.title: "Saco de dormir"
+	quest.179ABB21BEE64DDF.quest_subtitle: "Comforts"
+	quest.179ABB21BEE64DDF.quest_desc: ["O &esaco de dormir&r serve para dormir fora de casa. Receita: 3 lãs brancas em coluna na mesa de trabalho. Dá para tingir com corante.", "", "O mod também tem a &erede de dormir&r (&ePano de Rede&r). Aperte &eU&r nos itens para ver o uso.", "", "Objetivo: fazer o saco de dormir."]
+	quest.65610FCC9936E817.title: "Zoom"
+	quest.65610FCC9936E817.quest_subtitle: "Ok Zoomer"
+	quest.65610FCC9936E817.quest_desc: ["O &eOk Zoomer&r dá zoom. Procure a tecla na categoria &eZoom&r em &eOpções > Controles&r. Neste pack ela costuma ser &eC&r.", "", "Segure a tecla para aproximar e role o mouse para ajustar.", "", "Clique em &aConcluir&r."]
+	quest.453B655BFBC84E32.title: "Tocha na mão"
+	quest.453B655BFBC84E32.quest_subtitle: "Dynamic Torches"
+	quest.453B655BFBC84E32.quest_desc: ["O &eDynamic Torches&r faz itens que brilham ficarem acesos na sua mão: segure uma &etocha&r e ela ilumina em volta de você. Bom para explorar caverna sem pôr tocha em todo lugar.", "", "Objetivo: 16 tochas."]
+	quest.1138F5B7796AFF1E.title: "Baús de saque"
+	quest.1138F5B7796AFF1E.quest_subtitle: "Lootr"
+	quest.1138F5B7796AFF1E.quest_desc: ["Os baús de saque de estruturas (masmorras, templos, vilas) são do &eLootr&r: cada jogador tem o &aseu próprio saque&r. Todo mundo pode abrir o mesmo baú e ganhar itens.", "", "Esses baús não quebram (o jogo avisa na tela). Os que você ainda não abriu soltam partículas.", "", "Clique em &aConcluir&r."]
+	quest.6769BB8BDB9FB348.title: "Trocar ofertas do aldeão"
+	quest.6769BB8BDB9FB348.quest_subtitle: "Trade Cycling"
+	quest.6769BB8BDB9FB348.quest_desc: ["Aldeão com ofertas ruins? Na tela de troca tem o botão &eAlterar Trocas&r, que sorteia ofertas novas. Também existe uma tecla com o mesmo nome em &eOpções > Controles&r.", "", "O botão só funciona em aldeão que ainda não negociou com ninguém.", "", "Clique em &aConcluir&r."]
+	quest.56AC9DA7D76CB4FD.title: "Netherite melhor"
+	quest.56AC9DA7D76CB4FD.quest_subtitle: "Advanced Netherite"
+	quest.56AC9DA7D76CB4FD.quest_desc: ["O &eAdvanced Netherite&r tem lingotes de netherite melhorados, cada um com ferramentas e armaduras próprias. A receita é sem forma: um lingote da etapa anterior e &e4 itens do material&r.", "", "Na ordem do pack: netherite, ferro, ouro, esmeralda e diamante. Aperte &eR&r no lingote para ver a receita e &eU&r para ver o uso.", "", "Objetivo: fazer o lingote de netherite com diamante."]
+	quest.1053DFC9464F68F9.title: "Lingote de netherita com ferro"
+	quest.1053DFC9464F68F9.quest_desc: ["Este é o primeiro degrau. A receita usa um lingote de netherite e 4 lingotes de ferro, sem forma na mesa de trabalho.", "", "Aperte &eR&r no lingote para ver a receita.", "", "Objetivo: fazer o lingote de netherita com ferro."]
+	quest.0F194C405D4B558E.title: "Picareta de netherita com diamante"
+	quest.0F194C405D4B558E.quest_desc: ["Uma das picaretas mais fortes do jogo. Faça na &emesa de ferraria&r: modelo de netherite, a picareta do degrau anterior (esmeralda) e o lingote de netherite com diamante.", "", "Projeto para o fim. Aperte &eR&r na picareta para ver.", "", "Objetivo: fazer a picareta de netherita com diamante."]
+	quest.12F3C2799BB6561D.title: "Construção gigante"
+	quest.12F3C2799BB6561D.quest_subtitle: "Building Gadgets"
+	quest.12F3C2799BB6561D.quest_desc: ["O &eBuilding Gadget&r coloca vários blocos de uma vez, e o gadget de cópia copia e cola construções (botões &eCopiar&r e &eColar&r).", "", "Eles gastam energia (FE): sem energia, o jogo avisa &eEnergia insuficiente&r. A tecla &eAlternar Modos&r muda o modo.", "", "Receita: ferro, lápis-lazúli, redstone e diamante. Aperte &eR&r para ver.", "", "Objetivo: fazer o gadget de construção."]
+	quest.56750E78612A049B.title: "Bancada que mostra"
+	quest.56750E78612A049B.quest_subtitle: "Visual Workbench"
+	quest.56750E78612A049B.quest_desc: ["No &eVisual Workbench&r, os itens que você coloca na &emesa de trabalho&r ficam guardados dentro dela e aparecem em cima.", "", "Objetivo: fazer uma mesa de trabalho."]
+	quest.71280177F5EB8B5B.title: "Atravessar a grama"
+	quest.71280177F5EB8B5B.quest_subtitle: "Cut Through"
+	quest.71280177F5EB8B5B.quest_desc: ["O &eCut Through&r deixa você &eatacar bichos atrás de blocos transparentes&r, como grama alta, sem quebrar o bloco.", "", "Clique em &aConcluir&r."]
+	quest.6FD7B78E88727E4D.title: "Folhas somem"
+	quest.6FD7B78E88727E4D.quest_subtitle: "Leaves Be Gone"
+	quest.6FD7B78E88727E4D.quest_desc: ["Corte o tronco de uma árvore: as &efolhas&r somem rápido, sem esperar elas apodrecerem.", "", "Corte uma árvore inteira e clique em &aConcluir&r."]
+	quest.2507C323E98DA536.title: "Clique através da grama"
+	quest.2507C323E98DA536.quest_subtitle: "Reach Behind"
+	quest.2507C323E98DA536.quest_desc: ["O &eReach Behind&r faz o clique &aatravessar&r decorações (como placas e itens colocados) e acertar o bloco de trás.", "", "Teste em uma placa ou moldura e clique em &aConcluir&r."]
+	quest.309DE8242174BCDC.title: "Onde eu morri"
+	quest.309DE8242174BCDC.quest_subtitle: "Death Finder"
+	quest.309DE8242174BCDC.quest_desc: ["A mensagem de morte no chat mostra as &ecoordenadas&r do lugar onde você morreu (&eDeath Finder&r). Anote ou copie.", "", "Seus itens ficam no chão e somem depois de 5 minutos: volte rápido.", "", "Clique em &aConcluir&r."]
+	quest.6174656E875E4EBA.title: "Barco e cama"
+	quest.6174656E875E4EBA.quest_subtitle: "Correções pequenas"
+	quest.6174656E875E4EBA.quest_desc: ["O &ebarco&r não quebra mais ao cair de certas alturas (&eBoat Break Fix&r), e as &ecamas&r ficam desenhadas como blocos, sem custo de desempenho (&eBetter Beds&r).", "", "Nada para fazer: só saber. Clique em &aConcluir&r."]
+	chapter.54EDD8A489B76494.title: "Utilidades 2: trocas, vilas e música"
+	chapter.54EDD8A489B76494.chapter_subtitle: ["Trocas, vilas, troféus, tabaco e música"]
+	quest.678EDFCF66DD7FB0.title: "Posto de troca"
+	quest.678EDFCF66DD7FB0.quest_subtitle: "Bartering Station"
+	quest.678EDFCF66DD7FB0.quest_desc: ["O &ePosto de troca&r (Bartering Station) faz a troca de ouro com os &epiglins&r por perto. A tela diz quantos piglins ele achou.", "", "Receita: 2 lingotes de ouro e 4 tábuas. Aperte &eR&r no item para ver.", "", "Objetivo: fazer o posto de troca."]
+	quest.1E08A0E94D6BA67D.title: "Ouro na troca"
+	quest.1E08A0E94D6BA67D.quest_desc: ["Ponha &elingotes de ouro&r no posto com um piglin por perto e pegue o que ele dá em troca.", "", "Objetivo: 16 lingotes de ouro."]
+	quest.226C0B2AC0D98DAB.title: "Troca automática"
+	quest.226C0B2AC0D98DAB.quest_desc: ["Ligue funis no posto de troca: um para pôr ouro e outro para tirar os itens sozinho.", "", "Clique em &aConcluir&r."]
+	quest.61FE8977BFD63E24.title: "Novas profissões"
+	quest.61FE8977BFD63E24.quest_subtitle: "Villagers Plus"
+	quest.61FE8977BFD63E24.quest_desc: ["O &eVillagers Plus&r dá novas profissões aos aldeões. Cada uma tem a sua estação de trabalho.", "", "Faça uma &eBacia encantada&r, a estação do ocultista. Receita: calcita, bloco de ametista e basalto liso.", "", "Objetivo: fazer a bacia encantada."]
+	quest.73BFEDEBDA7A66A6.title: "Aquário"
+	quest.73BFEDEBDA7A66A6.quest_desc: ["O &eAquário&r é a estação do oceanógrafo. Receita: 8 vidros em volta de um espaço vazio, na mesa de trabalho.", "", "Objetivo: fazer o aquário."]
+	quest.527C6445BC11466E.title: "Canteiro de flores"
+	quest.527C6445BC11466E.quest_desc: ["A &eJardineira de carvalho&r é a estação do horticultor. Receita: 5 troncos de carvalho sem casca e 1 terra. Aperte &eR&r no item para ver.", "", "Objetivo: fazer a jardineira de carvalho."]
+	quest.045C95E7F8F81873.title: "Portal gun"
+	quest.045C95E7F8F81873.quest_subtitle: "Aperture Innovations"
+	quest.045C95E7F8F81873.quest_desc: ["A &ePortal Gun&r do jogo Portal: atire um portal &bazul&r e um &6laranja&r e atravesse de um para o outro. O modo &ePaired&r liga os dois.", "", "Ela usa energia: a dica do item mostra &eEnergy&r. Receita: estrela do Nether, lingote de netherite, olho do Ender, ametista e ferro.", "", "Objetivo: fazer a portal gun."]
+	quest.036A3BB03FAD6805.title: "Botas de queda longa"
+	quest.036A3BB03FAD6805.quest_desc: ["As &eLong Fall Boots&r evitam o dano de queda. Combinam com a portal gun.", "", "Receita: botas de netherite, 2 blocos de ferro, 2 lingotes de ferro e 2 lãs pretas. Aperte &eR&r no item para ver.", "", "Objetivo: fazer as botas de queda longa."]
+	quest.54F7EC9C6902B99F.title: "Cubo companheiro"
+	quest.54F7EC9C6902B99F.quest_desc: ["Faça um &eWeighted Storage Cube&r (aperte &eR&r no item). O mod tem também o &eWeighted Companion Cube&r, o cubo com coração.", "", "Clique em &aConcluir&r."]
+	quest.30CF715B97482E91.title: "Fumar"
+	quest.30CF715B97482E91.quest_subtitle: "Tobacconist"
+	quest.30CF715B97482E91.quest_desc: ["O &eTobacconist&r é só diversão: plante tabaco, seque as folhas e fume no cachimbo. Cada tipo de folha tem um efeito.", "", "O jogo traz um livro, o &eManual do Tabaqueiro&r, com tudo explicado. A missão &aGuia do tabaco&r ensina a fazer o livro.", "", "Clique em &aConcluir&r."]
+	quest.0CAEDF4BFC222AD3.title: "Cachimbo de madeira"
+	quest.0CAEDF4BFC222AD3.quest_desc: ["O &eCachimbo de madeira&r é o primeiro cachimbo. Aperte &eR&r no item para ver como fazer.", "", "Objetivo: fazer o cachimbo de madeira."]
+	quest.53D36765C3C2D4D3.title: "Plantar tabaco"
+	quest.53D36765C3C2D4D3.quest_desc: ["Plante as &esementes de tabaco&r como qualquer semente e seque as folhas (veja como no JEI).", "", "Objetivo: 4 sementes de tabaco."]
+	quest.50DDC5B6EB47DC8C.title: "Guia do tabaco"
+	quest.50DDC5B6EB47DC8C.quest_desc: ["O &eManual do Tabaqueiro&r explica os tipos de tabaco, cachimbos e charutos.", "", "Receita: 1 livro e 1 cachimbo de madeira, sem forma na mesa de trabalho.", "", "Objetivo: fazer o guia do tabaco."]
+	quest.6592149AFCCCE5A6.title: "Cachimbo de ouro"
+	quest.6592149AFCCCE5A6.quest_desc: ["Cachimbos melhores duram mais. O de ouro é feito com 4 lingotes de ouro em volta de um cachimbo de madeira. Também há de cobre, ferro e cravejados de gema.", "", "Objetivo: fazer o cachimbo de ouro."]
+	quest.4DAF5A361FFEB988.title: "Charuto"
+	quest.4DAF5A361FFEB988.quest_desc: ["O &echaruto&r tem receita especial: aperte &eR&r no item no JEI para ver como montar com a folha seca.", "", "Objetivo: fazer um charuto."]
+	quest.1403B9339362AB18.title: "Cigarro"
+	quest.1403B9339362AB18.quest_desc: ["O &ecigarro&r também tem receita especial. Aperte &eR&r no item no JEI para ver os ingredientes.", "", "Objetivo: fazer um cigarro."]
+	quest.28128D049190BE9D.title: "Alaúde"
+	quest.28128D049190BE9D.quest_subtitle: "Immersive Melodies"
+	quest.28128D049190BE9D.quest_desc: ["O &eImmersive Melodies&r tem instrumentos para tocar músicas, sozinho ou com os amigos.", "", "Receita do alaúde: 3 tábuas, 1 fio e 1 graveto. Segure o alaúde e clique com o botão direito para abrir a tela do instrumento.", "", "Objetivo: fazer o alaúde."]
+	quest.6E077CB4976E0798.title: "Flauta"
+	quest.6E077CB4976E0798.quest_desc: ["A &eflauta&r é simples. Receita: 1 osso e 2 gravetos. Segure e clique com o botão direito.", "", "Objetivo: fazer a flauta."]
+	quest.1F09F510D3710C01.title: "Piano"
+	quest.1F09F510D3710C01.quest_desc: ["O &epiano&r tem uma opção de tocar com o teclado do computador (&ePlay with your keyboard!&r). Receita: 3 ossos e 3 blocos de nota.", "", "Objetivo: fazer o piano."]
+	quest.51C07D0701B1003D.title: "Troféu de bicho"
+	quest.51C07D0701B1003D.quest_subtitle: "Jonn's Trophies"
+	quest.51C07D0701B1003D.quest_desc: ["O &eJonn's Trophies&r tem troféus de bichos. O dragão do End sempre solta o seu. Aperte &eR&r no troféu no JEI para ver a receita de fazer um.", "", "Objetivo: pegar um troféu."]
+	quest.1DFCC1DB9E206E2C.title: "Estante de troféus"
+	quest.1DFCC1DB9E206E2C.quest_desc: ["Os troféus são blocos: coloque eles no chão ou sobre uma laje e monte a sua coleção.", "", "Clique em &aConcluir&r."]
+	quest.1A61D13CC37ADD2D.title: "Troféu de chefe"
+	quest.1A61D13CC37ADD2D.quest_desc: ["Os &echefes&r podem soltar troféus. O dragão do End sempre solta o dele.", "", "Clique em &aConcluir&r."]
+	quest.13666A7B942A18A7.title: "Guardas da vila"
+	quest.13666A7B942A18A7.quest_subtitle: "Guard Villagers"
+	quest.13666A7B942A18A7.quest_desc: ["O &eGuard Villagers&r traz &eguardas&r para as vilas. Eles ficam agressivos contra mobs que atacam os aldeões.", "", "Os &eclérigos&r da vila podem curar você e os aldeões.", "", "Clique em &aConcluir&r."]
+	quest.579B2A5DE10FF9E5.title: "Armar um guarda"
+	quest.579B2A5DE10FF9E5.quest_desc: ["Para virar guarda, o aldeão precisa receber uma arma. Segure uma &eespada&r e tente com o botão direito no aldeão (agachado). Se nada acontecer, aperte &eU&r na espada no JEI e veja o texto do mod.", "", "Objetivo: ter uma espada de ferro no inventário."]
+	quest.5872C5F7E47ACE6C.title: "Guarda ferido"
+	quest.5872C5F7E47ACE6C.quest_desc: ["Os &eclérigos&r da vila podem curar jogadores e aldeões (ligado na configuração do mod).", "", "Clique em &aConcluir&r."]
 	chapter.4336DF8ADFC764BF.title: "Create: energia"
 	chapter.4336DF8ADFC764BF.chapter_subtitle: ["Create Crafts and Additions: eletricidade"]
 	quest.047025B1EE2634F3.title: "Giro vira energia"
