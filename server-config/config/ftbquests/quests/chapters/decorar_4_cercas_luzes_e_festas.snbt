@@ -1,0 +1,200 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "decorar_4_cercas_luzes_e_festas"
+	group: "2A64FDD2182C23F1"
+	icon: { id: "mcwfences:oak_picket_fence" }
+	id: "0C4457EE43307267"
+	order_index: 22
+	quest_links: [ ]
+	quests: [
+		{
+			id: "189B55507FA50B8A"
+			rewards: [{ id: "3C5A52F068AFC563", type: "xp", xp: 75 }, { id: "7A500221352DFF5E", table_id: 5197494948713895702L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "779F890DC94284B0", item: { count: 8, id: "mcwfences:oak_picket_fence" }, type: "item" }]
+			x: 0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["189B55507FA50B8A"]
+			id: "4B89EBAEDA5A7EFB"
+			rewards: [{ id: "18C4B84FB9BD1E0F", type: "xp", xp: 15 }]
+			tasks: [{ id: "6E2E346493FE0D10", item: { count: 1, id: "mcwfences:oak_stockade_fence" }, type: "item" }]
+			x: 2d
+			y: 0.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["189B55507FA50B8A"]
+			id: "107496E37E5940B2"
+			rewards: [{ id: "53F5174B1D56E472", type: "xp", xp: 15 }]
+			tasks: [{ id: "785B197C0D6ABA93", item: { count: 1, id: "mcwfences:oak_horse_fence" }, type: "item" }]
+			x: 3.5d
+			y: 0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["189B55507FA50B8A"]
+			id: "1EEC998B48AB471F"
+			rewards: [{ id: "2250195A960A74F5", type: "xp", xp: 15 }]
+			tasks: [{ id: "38FDBCA874C8A244", item: { count: 1, id: "mcwfences:oak_wired_fence" }, type: "item" }]
+			x: 5d
+			y: 0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["189B55507FA50B8A"]
+			id: "3C33235EF71397FB"
+			rewards: [{ id: "3EE0E67B01DF558E", type: "xp", xp: 15 }]
+			tasks: [{ id: "17F61DBDB5B82324", item: { count: 1, id: "mcwfences:oak_curved_gate" }, type: "item" }]
+			x: 2d
+			y: 1.5d
+		}
+		{
+			dependencies: ["189B55507FA50B8A"]
+			id: "5347D4BB9D1BF8F3"
+			rewards: [{ id: "1F18ABCC6FCB3514", type: "xp", xp: 15 }]
+			optional: true
+			tasks: [{ id: "2D99753F31E85F16", item: { count: 1, id: "mcwfences:oak_hedge" }, type: "item" }]
+			x: 6.5d
+			y: 0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["189B55507FA50B8A"]
+			id: "614DA037F7F6FA31"
+			rewards: [{ id: "018C18F8D696AFAE", type: "xp", xp: 15 }]
+			optional: true
+			tasks: [{ id: "0C2EDC6EA431DC18", item: { count: 1, id: "mcwfences:stone_pillar_wall" }, type: "item" }]
+			x: 2d
+			y: 3.0d
+		}
+		{
+			dependencies: ["614DA037F7F6FA31"]
+			id: "0F329556D000426E"
+			rewards: [{ id: "1B48072900CC24BA", type: "xp", xp: 15 }]
+			optional: true
+			tasks: [{ id: "26EE5A70E4F05067", item: { count: 1, id: "mcwfences:stone_grass_topped_wall" }, type: "item" }]
+			x: 4d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3C33235EF71397FB"]
+			id: "47969BF2D5DF4260"
+			rewards: [{ id: "1DC418336A5F0F97", type: "xp", xp: 15 }]
+			optional: true
+			tasks: [{ id: "4289F739DA65D1B4", item: { count: 1, id: "mcwfences:oak_pyramid_gate" }, type: "item" }]
+			x: 4d
+			y: 1.5d
+		}
+		{
+			id: "2CE01E50F5A5E304"
+			rewards: [{ id: "730A866AC76F377D", type: "xp", xp: 75 }, { id: "7AA41E2986DC0A4B", table_id: 5197494948713895702L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "46767B946E4E2B13", item: { count: 1, id: "mcwlights:classic_street_lamp" }, type: "item" }]
+			x: 0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["2CE01E50F5A5E304"]
+			id: "79D4708621F94BC1"
+			rewards: [{ id: "200D147CCE0371A8", type: "xp", xp: 15 }]
+			tasks: [{ id: "4F5B2DA0F646969F", item: { count: 4, id: "mcwlights:oak_tiki_torch" }, type: "item" }]
+			x: 2d
+			y: 5.0d
+		}
+		{
+			dependencies: ["2CE01E50F5A5E304"]
+			id: "238E8171A9307810"
+			rewards: [{ id: "4F83AFE6934A6D8E", type: "xp", xp: 15 }]
+			tasks: [{ id: "3C20A4113E83B218", item: { count: 1, id: "mcwlights:iron_chandelier" }, type: "item" }]
+			x: 2d
+			y: 8.0d
+		}
+		{
+			dependencies: ["238E8171A9307810"]
+			id: "7E4BB0F471BEC8A2"
+			rewards: [{ id: "3F072E837C1D8573", type: "xp", xp: 15 }]
+			tasks: [{ id: "21E7EAF10B1803A8", item: { count: 1, id: "mcwlights:oak_ceiling_fan_light" }, type: "item" }]
+			x: 4d
+			y: 8.0d
+		}
+		{
+			dependencies: ["2CE01E50F5A5E304"]
+			id: "254ED52DC4E79775"
+			rewards: [{ id: "20F5D16C8833F1AC", type: "xp", xp: 15 }]
+			tasks: [{ id: "044BD5A66E8B5112", item: { count: 4, id: "mcwlights:garden_light" }, type: "item" }]
+			x: 2d
+			y: 6.5d
+		}
+		{
+			id: "798AFB73C3E7025F"
+			rewards: [{ id: "40BFEAE1B07C5148", type: "xp", xp: 15 }]
+			tasks: [{ id: "5F5DCAD3B76F7F60", item: { count: 8, id: "mcwpaths:oak_planks_path" }, type: "item" }]
+			x: 0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["798AFB73C3E7025F"]
+			id: "2887FFBAB5CBA41A"
+			rewards: [{ id: "18F4FC3D2C1228F1", type: "xp", xp: 15 }]
+			tasks: [{ id: "06D3556A6FF9AB5B", item: { count: 8, id: "mcwpaths:cobblestone_square_paving" }, type: "item" }]
+			x: 2d
+			y: 10.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["798AFB73C3E7025F"]
+			id: "43DB83733ECC2F84"
+			rewards: [{ id: "7D98800948E18C0A", type: "xp", xp: 15 }]
+			tasks: [{ id: "7591FF2A6E748B43", item: { count: 8, id: "mcwpaths:stone_flagstone" }, type: "item" }]
+			x: 3.5d
+			y: 10.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["798AFB73C3E7025F"]
+			id: "340813D2EF3BE3D4"
+			rewards: [{ id: "59B8B2A827D4A95D", type: "xp", xp: 15 }]
+			optional: true
+			tasks: [{ id: "2EA67E046C4DD5DA", item: { count: 8, id: "mcwpaths:dirt_path_block" }, type: "item" }]
+			x: 5d
+			y: 10.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1AE5033718FD7E81"
+			rewards: [{ id: "041C69F1EA8FB22F", type: "xp", xp: 15 }]
+			tasks: [{ id: "25A3F9BF19A56E2C", item: { count: 1, id: "mcwholidays:christmas_tree_base" }, type: "item" }]
+			x: 0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["1AE5033718FD7E81"]
+			id: "623A16A592D0FFFF"
+			rewards: [{ id: "3A9AA9AF94A89738", type: "xp", xp: 15 }]
+			tasks: [{ id: "21DE769CFEA70F21", item: { count: 1, id: "mcwholidays:garland" }, type: "item" }]
+			x: 2d
+			y: 12.0d
+		}
+		{
+			id: "09FC88B21884855D"
+			rewards: [{ id: "1BE7F003F427D8BA", type: "xp", xp: 15 }]
+			tasks: [{ id: "25A4EBDF3E0954A2", item: { count: 1, id: "mcwholidays:carved_friendly_pumpkin" }, type: "item" }]
+			x: 0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["09FC88B21884855D"]
+			id: "6D6C9D1E5B7CEFAA"
+			rewards: [{ id: "1D4F13B8B07F375A", type: "xp", xp: 15 }]
+			optional: true
+			tasks: [{ id: "24432819ECEC41C0", item: { count: 1, id: "mcwholidays:gravestone" }, type: "item" }]
+			x: 2d
+			y: 14.0d
+		}
+	]
+}
