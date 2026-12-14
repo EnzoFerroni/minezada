@@ -1,0 +1,6 @@
+{
+  "tooltip.enchantmenttransfer.returned": "Devolvido ao inventário:",
+  "tooltip.enchantmenttransfer.stack": "%s × %s",
+  "tooltip.enchantmenttransfer.cleaned": "Todos os encantamentos removidos",
+  "tooltip.enchantmenttransfer.consumed": "Item de origem consumido"
+}

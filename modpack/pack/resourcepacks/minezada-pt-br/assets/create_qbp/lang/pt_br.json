@@ -1,0 +1,14 @@
+{
+  "itemGroup.create_qbp": "Materiais de Projeto Visual",
+  "gui.create_qbp.no_blueprint": "Nenhuma prancheta com projeto válido",
+  "gui.create_qbp.empty_blueprint": "O projeto não tem materiais",
+  "gui.create_qbp.materials": "Materiais",
+  "key.create_qbp.move": "Alternar modo de edição",
+  "key.categories.create_qbp": "Materiais de Projeto Visual",
+  "key.create_qbp.move_up": "Mover botão para cima",
+  "key.create_qbp.move_down": "Mover botão para baixo",
+  "key.create_qbp.move_left": "Mover botão para a esquerda",
+  "key.create_qbp.move_right": "Mover botão para a direita",
+  "config.create_qbp.button.movePanelX": "Mover o botão para a esquerda/direita também move o painel",
+  "config.create_qbp.button.movePanelY": "Mover o botão para cima/baixo também move o painel"
+}
