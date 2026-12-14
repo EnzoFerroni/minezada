@@ -135,6 +135,71 @@ function Iniciar-Cloudflare($pasta) {
     $p
 }
 
+# rclone: fala direto com a API do Drive (sem esperar o app sincronizar). Login em segredos/rclone.conf (escopo
+# drive.file: so ve a pasta minezada-mundo, que ele mesmo criou). Sem o login, o mundo segue pelo app do Drive.
+# Devolve o comando (exe e opcoes) ou $null.
+function Preparar-Rclone($pasta) {
+    $conf = if ($pasta) { Join-Path $pasta 'segredos/rclone.conf' }
+    if (-not ($conf -and (Test-Path $conf)) -or $env:SEM_RCLONE -eq '1') { return $null }
+    $dir = Join-Path $tools 'rclone'
+    $exe = Join-Path $dir 'rclone.exe'
+    # Versao fixa com o SHA-256 do SHA256SUMS oficial. Atualizar: trocar a versao e o hash.
+    $sha = 'DD427474E0CDB8BF1461C742340C893F153EC7BEDE92E5C1C80659248EC1DFA8'
+    if ((Get-Content (Join-Path $dir 'versao') -ErrorAction SilentlyContinue) -ne '1.76.1' -or -not (Test-Path $exe)) {
+        Write-Host 'Baixando o rclone...'
+        New-Item -ItemType Directory -Force $dir | Out-Null
+        $zip = Join-Path $dir 'rc.zip'
+        try { Invoke-WebRequest 'https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-windows-amd64.zip' -OutFile $zip }
+        catch { Write-Warning "Nao baixei o rclone: $($_.Exception.Message)"; return $null }
+        if ((Get-FileHash $zip -Algorithm SHA256).Hash -ne $sha) {
+            Remove-Item $zip; Write-Warning 'Checksum do rclone nao confere; mundo segue pelo app do Drive.'; return $null
+        }
+        $tmp = Join-Path $dir 'rc'
+        Remove-Item -Recurse -Force $tmp -ErrorAction SilentlyContinue
+        Expand-Archive $zip $tmp
+        Move-Item -Force (Get-ChildItem $tmp -Recurse -Filter 'rclone.exe' | Select-Object -First 1).FullName $exe
+        Remove-Item -Recurse -Force $tmp, $zip
+        Set-Content (Join-Path $dir 'versao') '1.76.1'
+    }
+    # Copia local: o rclone regrava o token ao renovar, e dois hosts nao devem escrever no mesmo arquivo do Drive.
+    Copy-Item -Force $conf (Join-Path $dir 'rclone.conf')
+    , @($exe, '--config', (Join-Path $dir 'rclone.conf'), '--drive-use-trash=false')
+}
+
+function Remoto-Mundo { if ($env:MUNDO_REMOTO) { $env:MUNDO_REMOTO } else { 'minezada:minezada-mundo' } }
+
+# Baixa minezada-mundo (rclone) para o espelho local server/.espelho: so os obj/ que faltam, a lista por ultimo.
+# Devolve $false se o rclone falhar.
+function Baixar-Rclone($rc) {
+    $esp = Join-Path $server '.espelho'
+    $remoto = Remoto-Mundo
+    $r = $rc[1..($rc.Count - 1)]
+    New-Item -ItemType Directory -Force (Join-Path $esp 'mundo') | Out-Null
+    Remove-Item (Join-Path $esp 'mundo.lista') -ErrorAction SilentlyContinue
+    # Pasta ainda vazia (primeiro envio nao aconteceu): nada a baixar, o mundo vem da pasta do app.
+    $tem = & $rc[0] @r lsf "$($remoto.Split(':')[0]):" --dirs-only --include "/$($remoto.Split(':', 2)[1])/"
+    if ($LASTEXITCODE) { return $false }
+    if (-not $tem) { return $true }
+    & $rc[0] @r sync $remoto (Join-Path $esp 'mundo') --exclude /mundo.lista | Out-Host
+    if ($LASTEXITCODE) { return $false }
+    if (& $rc[0] @r lsf $remoto --files-only --include /mundo.lista) {
+        & $rc[0] @r copyto "$remoto/mundo.lista" (Join-Path $esp 'mundo.lista') | Out-Host
+        if ($LASTEXITCODE) { return $false }
+    }
+    $true
+}
+
+# Sobe o espelho local para minezada-mundo: obj/ novos (e apaga os velhos, sem lixeira), a lista por ultimo.
+function Enviar-Rclone($rc) {
+    $esp = Join-Path $server '.espelho'
+    $remoto = Remoto-Mundo
+    $r = $rc[1..($rc.Count - 1)]
+    & $rc[0] @r sync (Join-Path $esp 'mundo') $remoto --exclude /mundo.lista | Out-Host
+    if ($LASTEXITCODE) { return $false }
+    & $rc[0] @r copyto (Join-Path $esp 'mundo.lista') "$remoto/mundo.lista" | Out-Host
+    -not $LASTEXITCODE
+}
+
 function Achar-Drive {
     Get-PSDrive -PSProvider FileSystem |
         ForEach-Object { "$($_.Root)Meu Drive\minezada"; "$($_.Root)My Drive\minezada" } |
@@ -309,12 +374,17 @@ if (-not $Rodar) {
         }
         # Trava ja era desta maquina = ultima sessao caiu sem enviar; o mundo local e o mais novo.
         $origem = $null
+        $rc = Preparar-Rclone $sync
         if ($dono -ne $eu) {
+            if ($rc -and -not (Baixar-Rclone $rc)) { Write-Warning 'O rclone nao baixou o mundo; uso a pasta do app do Drive.'; $rc = $null }
             $bk = Join-Path $sync 'backups'
             # Espelho (mundo.lista) ganha do mundo.tar.gz de antes dele, se for mais novo.
             $lista = Get-Item (Join-Path $sync 'mundo.lista') -ErrorAction SilentlyContinue
             $tarItem = Get-Item $estado -ErrorAction SilentlyContinue
-            if ($lista -and (-not $tarItem -or $lista.LastWriteTimeUtc -gt $tarItem.LastWriteTimeUtc)) { $origem = $lista }
+            # Espelho do rclone (ja baixado para server/.espelho) ganha de tudo que esta na pasta do app.
+            $listaRc = if ($rc) { Get-Item (Join-Path $server '.espelho/mundo.lista') -ErrorAction SilentlyContinue }
+            if ($listaRc) { $origem = $listaRc }
+            elseif ($lista -and (-not $tarItem -or $lista.LastWriteTimeUtc -gt $tarItem.LastWriteTimeUtc)) { $origem = $lista }
             elseif (Test-Path $estado) {
                 $origem = Get-Item $estado
                 # Copia da sessao (a cada 30 min) mais nova que o mundo.tar.gz = o ultimo host caiu antes do stop.
@@ -356,7 +426,7 @@ if (-not $Rodar) {
                 Remove-Item -Recurse -Force $novo
                 $fim = (Get-Date).AddSeconds(1200)
                 while ($true) {
-                    & $cfg.JAVA (Join-Path $PSScriptRoot 'MundoDrive.java') baixar $sync $novo $server | Out-Host
+                    & $cfg.JAVA (Join-Path $PSScriptRoot 'MundoDrive.java') baixar (Split-Path $origem) $novo $server | Out-Host
                     if (-not $LASTEXITCODE) { break }
                     if ($LASTEXITCODE -ne 3 -or (Get-Date) -gt $fim) {
                         throw 'Nao deu para baixar o mundo do Drive. Espere o icone parar de sincronizar e rode de novo.'
@@ -583,14 +653,32 @@ finally {
         catch { Write-Warning "Nao guardei os logs: $($_.Exception.Message)" }
     }
     if ($sync) {
-        Write-Host 'Enviando mundo para a pasta sincronizada...'
         # Espelho: so os arquivos que mudaram (MundoDrive.java); a versao antiga de cada um vai para backups/espelho-*.
-        & $cfg.JAVA (Join-Path $PSScriptRoot 'MundoDrive.java') enviar $server $sync | Out-Host
-        if ($LASTEXITCODE) {
+        # Com rclone, o espelho fica em server/.espelho e sobe pela API; sem ele (ou se falhar), vai pela pasta do app.
+        $ok = $false
+        $rc = Preparar-Rclone $sync  # -Rodar e outro processo: prepara de novo
+        if ($rc) {
+            Write-Host 'Enviando mundo para o Drive (rclone)...'
+            & $cfg.JAVA (Join-Path $PSScriptRoot 'MundoDrive.java') enviar $server (Join-Path $server '.espelho') | Out-Host
+            if (-not $LASTEXITCODE -and (Enviar-Rclone $rc)) {
+                $ok = $true
+                # O espelho antigo do app do Drive sai: a copia certa agora e a minezada-mundo.
+                Remove-Item -Recurse -Force (Join-Path $sync 'mundo'), (Join-Path $sync 'mundo.lista'), (Join-Path $sync 'mundo.sha256') -ErrorAction SilentlyContinue
+            }
+            else { Write-Warning 'O rclone falhou; enviando pela pasta do app do Drive.' }
+        }
+        if (-not $ok) {
+            Write-Host 'Enviando mundo para a pasta sincronizada...'
+            & $cfg.JAVA (Join-Path $PSScriptRoot 'MundoDrive.java') enviar $server $sync | Out-Host
+            if (-not $LASTEXITCODE) {
+                $ok = $true
+                Set-Content (Join-Path $sync 'mundo.sha256') (Get-FileHash (Join-Path $sync 'mundo.lista')).Hash
+            }
+        }
+        if (-not $ok) {
             Write-Warning "Falha ao enviar o mundo. Trava mantida em $eu; rode de novo nesta maquina."
         }
         else {
-            Set-Content (Join-Path $sync 'mundo.sha256') (Get-FileHash (Join-Path $sync 'mundo.lista')).Hash
             # O mundo.tar.gz de antes do espelho vira backup (o Drive so renomeia); sessao-atual e de versoes antigas.
             $bk = Join-Path $sync 'backups'
             New-Item -ItemType Directory -Force $bk | Out-Null

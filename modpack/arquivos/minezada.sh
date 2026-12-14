@@ -59,6 +59,44 @@ key_gui.xaero_pac_key_open_party_screen key.keyboard.g key.keyboard.comma:SHIFT
 key_key.adorablehamsterpets.throw_hamster key.keyboard.g key.keyboard.semicolon
 key_key.buildinggadgets2.settings_menu key.keyboard.g key.keyboard.y:SHIFT
 key_aperture_innovations.portal_gun.pick_up key.keyboard.g key.keyboard.o:SHIFT
+key_key.fieldguide.open key.keyboard.b key.keyboard.f:ALT
+key_key.bestiary.open key.keyboard.b key.keyboard.unknown
+key_key.mekanism.feet_mode key.keyboard.b key.keyboard.unknown
+key_key.buildprint.open key.keyboard.b key.keyboard.p:ALT
+key_key.deeperdarker.boost key.keyboard.b key.keyboard.x:SHIFT
+key_key.camping.open key.keyboard.b key.keyboard.c:ALT
+key_key.buildinggadgets2.anchor key.keyboard.h key.keyboard.h:SHIFT
+key_key.mekanism.key_hud key.keyboard.h key.keyboard.unknown
+key_key.buildprint.editor_card key.keyboard.h key.keyboard.unknown
+key_key.tobacconistmod.smoke_mouth_item key.keyboard.h key.keyboard.unknown
+key_key.hats.open_menu key.keyboard.h key.keyboard.apostrophe
+key_key.saveToolbarActivator key.keyboard.c key.keyboard.unknown
+key_key.easy_villagers.cycle_trades key.keyboard.c key.keyboard.unknown
+key_key.sophisticatedbackpacks.inventory_interaction key.keyboard.c key.keyboard.unknown
+key_key.twilightforest.item_display_map_cycle key.keyboard.c key.keyboard.unknown
+key_key.easy_villagers.pick_up key.keyboard.v key.keyboard.unknown
+key_key.mekanism.head_mode key.keyboard.v key.keyboard.unknown
+key_key.twilightforest.swap_hotbar key.keyboard.v key.keyboard.unknown
+key_key.deeperdarker.transmit key.keyboard.v key.keyboard.unknown
+key_key.dungeonconfig.open key.keyboard.k key.keyboard.unknown
+key_key.justenoughstructures.open key.keyboard.k key.keyboard.unknown
+key_key.buildprint.focus_held key.keyboard.k key.keyboard.unknown
+key_aperture_innovations.portal_gun.reset key.keyboard.r key.keyboard.unknown
+key_key.buildinggadgets2.range key.keyboard.r key.keyboard.r:SHIFT
+key_key.createrailwaysnavigator.route_overlay_options key.keyboard.r key.keyboard.unknown
+key_key.buildprint.editor key.keyboard.g key.keyboard.unknown
+key_key.mekanism.legs_mode key.keyboard.j key.keyboard.unknown
+key_key.buildprint.materials key.keyboard.j key.keyboard.unknown
+key_key.mekanism.mode key.keyboard.n key.keyboard.n:ALT
+key_key.buildprint.assist key.keyboard.n key.keyboard.unknown
+key_key.shouldersurfing.swap_shoulder key.keyboard.u key.keyboard.unknown
+key_key.buildinggadgets2.undo key.keyboard.u key.keyboard.u:SHIFT
+key_ec_ad.armor key.keyboard.i key.keyboard.i:SHIFT
+key_key.biologydictionary.open_handbook key.keyboard.grave.accent key.keyboard.unknown
+key_key.buildprint.slice_up key.keyboard.period key.keyboard.unknown
+key_key.buildprint.slice_down key.keyboard.comma key.keyboard.unknown
+key_key.twilightforest.zoom key.keyboard.z key.keyboard.unknown
+key_key.shouldersurfing.free_look key.keyboard.left.alt key.keyboard.unknown
 FIM
   # Padroes recomendados, uma vez so por jogador (marcador): brilho no maximo, sem pulo automatico, dica avancada nos itens.
   # Depois disso o jogador muda e fica como ele deixou.
@@ -182,8 +220,11 @@ pack="https://raw.githubusercontent.com/EnzoFerroni/minezada/$ref/modpack/pack/p
 # shortcut: arquivo de mod apagado a mao so volta quando o pack mudar; o jogar.sh reinstala se precisar.
 h="$(curl -fsSL --max-time 10 "$pack" 2>/dev/null | shasum -a 256 2>/dev/null | awk '{print $1}')" || h=
 salvo="$(sed -nE 's/.*"packFileHash":\{"type":"sha256","value":"([0-9a-f]{64})".*/\1/p' packwiz.json 2>/dev/null)" || salvo=
+antes="$(cksum < "$0")"
 [ -n "${MINEZADA_SEM_PACKWIZ:-}" ] || { [ -n "$h" ] && [ "$h" = "$salvo" ]; } || "$java" -jar packwiz-installer-bootstrap.jar --bootstrap-no-update --bootstrap-main-jar packwiz-installer.jar -t 0 "$pack" \
   || echo "AVISO: pack nao atualizado (sem internet?). Abrindo com os mods atuais." >&2
+# O packwiz trouxe uma versao nova deste script: roda ela agora (teclas e ajustes novos ja nesta abertura). Uma vez so.
+if [ -z "${MINEZADA_DE_NOVO:-}" ] && [ "$(cksum < "$0")" != "$antes" ]; then MINEZADA_DE_NOVO=1 exec bash "$0" "$@"; fi
 # Mundo novo no servidor (scripts/resetar troca o mundo-id.txt): mapas e marcadores do Xaero e cache do DH do
 # mundo velho saem, senao aparecem por cima do novo. Na primeira vez so grava o id.
 # shortcut: apaga os mapas de todo servidor (Multiplayer_*), nao so o Minezada; serve enquanto o pack e so dele.

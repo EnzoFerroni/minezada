@@ -250,7 +250,7 @@ if (Test-Path $soltos) {
         if ($rel -like 'config/ftbquests/*') { [IO.File]::WriteAllText($dest, [IO.File]::ReadAllText($dest).Replace("`r`n", "`n"), (New-Object Text.UTF8Encoding $false)) }
         # minezada.ps1/.sh (rodam antes de abrir), o texto do Ultimine (fora de baixo do minimapa), o Crash Assistant (pt-BR, sem dados para terceiros) e os pacotes de
         # recursos proprios (resourcepacks/) sempre atualizam: sem preserve.
-        $pres = if ($rel -like 'minezada.*' -or $rel -like 'moonlight-global-datapacks/minezada-*' -or $rel -eq 'config/ftbultimine-client.snbt' -or $rel -eq 'config/crash_assistant/config.toml' -or $rel -like 'resourcepacks/*' -or $rel -like 'config/ftbquests/*' -or $rel -eq 'mundo-id.txt') { '' } else { "preserve = true`n" }
+        $pres = if ($rel -like 'minezada.*' -or $rel -like 'moonlight-global-datapacks/minezada-*' -or $rel -eq 'config/ftbultimine-client.snbt' -or $rel -eq 'config/crash_assistant/config.toml' -or $rel -eq 'config/buildprint/config.pack.json' -or $rel -like 'resourcepacks/*' -or $rel -like 'config/ftbquests/*' -or $rel -eq 'mundo-id.txt') { '' } else { "preserve = true`n" }
         $idx += "`n[[files]]`nfile = $(Toml $rel)`nhash = `"$(Sha256 $dest)`"`n$pres"
     }
 }

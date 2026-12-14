@@ -1,0 +1,8 @@
+{
+  "enchantment.usefulspyglass.marking": "Marcação",
+  "enchantment.usefulspyglass.marking.desc": "Pressionar a tecla de ataque marca os mobs vistos pela luneta.",
+  "enchantment.usefulspyglass.precision": "Precisão",
+  "enchantment.usefulspyglass.precision.desc": "Com uma luneta na mão secundária, agachar ao usar uma arma de longo alcance dá zoom. Os projéteis ganham precisão perfeita e causam dano extra.",
+  "enchantment.usefulspyglass.spotter": "Observador",
+  "enchantment.usefulspyglass.spotter.desc": "Pressionar a tecla de ataque ao olhar pela luneta invoca um olho do End que marca constantemente as entidades perto da posição mirada."
+}
