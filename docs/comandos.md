@@ -75,6 +75,12 @@ minutos. Com `--esperar` ou `-Esperar` ele só fica de prontidão e assume quand
 | `auth remove Nick` | Apagar o cadastro de senha |
 | `chunky radius 1000` e `chunky start` | Gerar o terreno antes, para travar menos. Use `VAZIO_MINUTOS=0` enquanto isso |
 | `spark profiler start`, 1 minuto, `spark profiler stop` | Servidor lento: gera um link mostrando o que pesa |
+| `reload` | Aplicar datapacks, receitas, loot, tags e o livro de missões sem reiniciar |
+| `biologydictionary config reload` | Aplicar o `config/biologydictionary.yml` sem reiniciar |
+
+Config `.toml` de mod (em `config/` e `world/serverconfig/`) vale ao salvar o arquivo. Mod novo, mod removido e `server.properties` precisam reiniciar.
+
+No Mac e no Linux dá para mandar um comando de outro terminal e ver a resposta: `scripts/servidor.sh "list"` (segundo argumento: segundos de espera, padrão 3).
 
 ## Opções
 
