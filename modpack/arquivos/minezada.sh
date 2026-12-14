@@ -59,6 +59,44 @@ key_gui.xaero_pac_key_open_party_screen key.keyboard.g key.keyboard.comma:SHIFT
 key_key.adorablehamsterpets.throw_hamster key.keyboard.g key.keyboard.semicolon
 key_key.buildinggadgets2.settings_menu key.keyboard.g key.keyboard.y:SHIFT
 key_aperture_innovations.portal_gun.pick_up key.keyboard.g key.keyboard.o:SHIFT
+key_key.fieldguide.open key.keyboard.b key.keyboard.f:ALT
+key_key.bestiary.open key.keyboard.b key.keyboard.unknown
+key_key.mekanism.feet_mode key.keyboard.b key.keyboard.unknown
+key_key.buildprint.open key.keyboard.b key.keyboard.p:ALT
+key_key.deeperdarker.boost key.keyboard.b key.keyboard.x:SHIFT
+key_key.camping.open key.keyboard.b key.keyboard.c:ALT
+key_key.buildinggadgets2.anchor key.keyboard.h key.keyboard.h:SHIFT
+key_key.mekanism.key_hud key.keyboard.h key.keyboard.unknown
+key_key.buildprint.editor_card key.keyboard.h key.keyboard.unknown
+key_key.tobacconistmod.smoke_mouth_item key.keyboard.h key.keyboard.unknown
+key_key.hats.open_menu key.keyboard.h key.keyboard.apostrophe
+key_key.saveToolbarActivator key.keyboard.c key.keyboard.unknown
+key_key.easy_villagers.cycle_trades key.keyboard.c key.keyboard.unknown
+key_key.sophisticatedbackpacks.inventory_interaction key.keyboard.c key.keyboard.unknown
+key_key.twilightforest.item_display_map_cycle key.keyboard.c key.keyboard.unknown
+key_key.easy_villagers.pick_up key.keyboard.v key.keyboard.unknown
+key_key.mekanism.head_mode key.keyboard.v key.keyboard.unknown
+key_key.twilightforest.swap_hotbar key.keyboard.v key.keyboard.unknown
+key_key.deeperdarker.transmit key.keyboard.v key.keyboard.unknown
+key_key.dungeonconfig.open key.keyboard.k key.keyboard.unknown
+key_key.justenoughstructures.open key.keyboard.k key.keyboard.unknown
+key_key.buildprint.focus_held key.keyboard.k key.keyboard.unknown
+key_aperture_innovations.portal_gun.reset key.keyboard.r key.keyboard.unknown
+key_key.buildinggadgets2.range key.keyboard.r key.keyboard.r:SHIFT
+key_key.createrailwaysnavigator.route_overlay_options key.keyboard.r key.keyboard.unknown
+key_key.buildprint.editor key.keyboard.g key.keyboard.unknown
+key_key.mekanism.legs_mode key.keyboard.j key.keyboard.unknown
+key_key.buildprint.materials key.keyboard.j key.keyboard.unknown
+key_key.mekanism.mode key.keyboard.n key.keyboard.n:ALT
+key_key.buildprint.assist key.keyboard.n key.keyboard.unknown
+key_key.shouldersurfing.swap_shoulder key.keyboard.u key.keyboard.unknown
+key_key.buildinggadgets2.undo key.keyboard.u key.keyboard.u:SHIFT
+key_ec_ad.armor key.keyboard.i key.keyboard.i:SHIFT
+key_key.biologydictionary.open_handbook key.keyboard.grave.accent key.keyboard.unknown
+key_key.buildprint.slice_up key.keyboard.period key.keyboard.unknown
+key_key.buildprint.slice_down key.keyboard.comma key.keyboard.unknown
+key_key.twilightforest.zoom key.keyboard.z key.keyboard.unknown
+key_key.shouldersurfing.free_look key.keyboard.left.alt key.keyboard.unknown
 FIM
   # Padroes recomendados, uma vez so por jogador (marcador): brilho no maximo, sem pulo automatico, dica avancada nos itens.
   # Depois disso o jogador muda e fica como ele deixou.
