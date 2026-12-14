@@ -1,0 +1,6 @@
+{
+  "key.categories.reachbehind": "Reach Behind",
+  "key.toggle_reaching_behind_blocks": "Alternar alcance atrás de blocos",
+  "key.toggle_reaching_behind_blocks.message": "Alcance atrás de blocos: %s",
+  "key.toggle_reaching_behind_blocks.unavailable": "O alcance atrás de blocos é controlado pelo servidor."
+}

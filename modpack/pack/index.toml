@@ -2195,11 +2195,11 @@ preserve = true
 
 [[files]]
 file = "minezada.ps1"
-hash = "211e34a7c436f3d3058f74868d54f30355d97ffa29efd994e714025719d59067"
+hash = "b1a03cc2467f1becb44b21d54d9a9b28ae073f370603a01fc4a139a5364f68f5"
 
 [[files]]
 file = "minezada.sh"
-hash = "d5adf2d0f5ef58e46afaa374a4e57e85a0a94f60902c5f6c4e64668dfc1a7493"
+hash = "6d889b0f781834dec93afafed0d9cfddc6f262b34b6e7e23ca3e28de1259b001"
 
 [[files]]
 file = "modflared/forced_tunnels.json"
@@ -2445,7 +2445,7 @@ hash = "9ca5313decfe1b73cab4e61bbd3d3b5a13b481175d91407b8c37a067a74bbd4b"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/aether/lang/pt_br.json"
-hash = "3a032acfb7cd01bbfd510fdcd2d918ee888617034ba4033128eb39a659697e17"
+hash = "0f7827a49571e45228a5ee8f60596dd857d97a88bd68064382c8773738eb9508"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/alexsmobs/lang/pt_br.json"
@@ -2461,11 +2461,27 @@ hash = "dea438fd6ef0eaa51674b8ac8ac58b0c832a581986c9b2a2a4083363ee52b4ff"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/aperture_innovations/lang/pt_br.json"
-hash = "735452b4c78dc8e49ee7932c6c052704c81b95f2cbfbc6c310f1abee9dd616f2"
+hash = "6096fffacde91fa8da2d7c0d8f3bbafcbd19c88d603382cd46f1d8b50c5d7548"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/aquamirae/lang/pt_br.json"
 hash = "047aecd6a256134e2e01d5e941f6fbb22f6138b28d4bef83d8bcbfd019d3b5b9"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/araxers_bestiary/lang/pt_br.json"
+hash = "1ec60e21f4d98223eb3e8464d9631077c73f1bc81dbe15c0ba72aebacef2cc80"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/atmospheric/lang/pt_br.json"
+hash = "4126c76a4d85609fff5ffd1266c76cda54e7363715fc7062315829b2b12a4964"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/autumnity/lang/pt_br.json"
+hash = "5664eebeae95dc92b1ada0df51afc4bd5b892ee5e002b214f7fe175e7bc115d1"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/awi/lang/pt_br.json"
+hash = "cd50ba45ad6b67a7ed03215dc952488cedab0d59b9a038c007cb172ba79c3eb1"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/beautify/lang/pt_br.json"
@@ -2476,6 +2492,34 @@ file = "resourcepacks/minezada-pt-br/assets/bestinpack/lang/pt_br.json"
 hash = "e3a4ce0bb23b1145e43d2826e7e740d7d7574ebc30b0e0ea59712050ab3dd11f"
 
 [[files]]
+file = "resourcepacks/minezada-pt-br/assets/betterstats/lang/pt_br.json"
+hash = "d8b1ab144793f3e311f89317c27da066ac9232c3f3beead8db054eec7ae1aece"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/biologydictionary/lang/pt_br.json"
+hash = "db7fbbb344bc44e99fd6a415848d47488b251a54e2e9869a082c0e98d56fc43f"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/biomesoplenty/lang/pt_br.json"
+hash = "c1e1852f335bb0bd6dd1163e4ecc05e6438bc3dc62a3c886ae87f03b2650d66f"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/bloomingnature/lang/pt_br.json"
+hash = "5b14c03e2c238d9ea5cd2c6b98542fd6244bde06a3b389da01d71a0d0ebcb055"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/buildprint/lang/pt_br.json"
+hash = "915e60f29f2aae44e726b10ca9952e59ff1c40b3a3214732ba4d593b68f1f9bc"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/camping/lang/pt_br.json"
+hash = "edbf03799b5661e0748f278d2efaa78a540387a8bf846ff4403ad2d433052fa7"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/certain_questing_additions/lang/pt_br.json"
+hash = "76b00daba2baaca9fee413b4c18412e2dc836b6a07965caa4d798d136c984221"
+
+[[files]]
 file = "resourcepacks/minezada-pt-br/assets/completionistsindex/lang/pt_br.json"
 hash = "7ef3f52245b58439edc5b37f0422c8cfa7b28e0823311916972247c042667987"
 
@@ -2484,12 +2528,20 @@ file = "resourcepacks/minezada-pt-br/assets/corpse/lang/pt_br.json"
 hash = "49a5cf73cf96c0cce81718a42dbda6d7303dfec9b93bb83676ee70884978b717"
 
 [[files]]
+file = "resourcepacks/minezada-pt-br/assets/create_blueprint_tweaks/lang/pt_br.json"
+hash = "3a1730455646048258d7472acf8436e73944f4dd8c71b7995b0589188377e491"
+
+[[files]]
 file = "resourcepacks/minezada-pt-br/assets/create_connected/lang/pt_br.json"
 hash = "87deb47428492e2882c406fa2bde28d65c6f5316264282767477d8bdc7c6f834"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/create_jetpack/lang/pt_br.json"
 hash = "402caa4a4df5ede4dde43a255357d5a1e7f58b0c1e931f17b4943944ddd141c8"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/create_qbp/lang/pt_br.json"
+hash = "37aa8c3f3646122b87fa9ec6d285e8d543c5840c08dc99238df92851f996e2b4"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/createcontraptionterminals/lang/pt_br.json"
@@ -2508,6 +2560,10 @@ file = "resourcepacks/minezada-pt-br/assets/createrailwaysnavigator/lang/pt_br.j
 hash = "68b582e3cb6b7a9d292deb08711a3ac27d230bf07f6b5b1eed81d949b3cb53bd"
 
 [[files]]
+file = "resourcepacks/minezada-pt-br/assets/createschematicchecker/lang/pt_br.json"
+hash = "40d317b76aefb99545588e27ee29deeab619643c54b6359201335f682340b255"
+
+[[files]]
 file = "resourcepacks/minezada-pt-br/assets/crittersandcompanions/lang/pt_br.json"
 hash = "c5da766cfb8cbed38e7d8188af20f1ad4912d56fdb1ab90ec4f966e74fa65891"
 
@@ -2518,6 +2574,10 @@ hash = "ba42f258934f1ca8d0095c96fea8ee1fa71b5ddadcfd6f1bd6436ee278e00500"
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/cwb/lang/pt_br.json"
 hash = "30b5a3e25fbf8a5951916c4594f89bc3455682e3564dea3093a7f7e2d1e410e5"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/deathfinder/lang/pt_br.json"
+hash = "0c94a0ca56eb02b76b76f3c28377b2fb4ed0e389d9f7dd7accc80db8c8e0522d"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/displaydelight/lang/pt_br.json"
@@ -2532,6 +2592,10 @@ file = "resourcepacks/minezada-pt-br/assets/dndesires/lang/pt_br.json"
 hash = "39eefabf7052fac977aee15f028d361556004adf0066448b12df214df8a1d19c"
 
 [[files]]
+file = "resourcepacks/minezada-pt-br/assets/easy_mob_farm/lang/pt_br.json"
+hash = "fce8c8572f75ce836ffede9773869803e4a8012fd828495c35b9c7e7fed68100"
+
+[[files]]
 file = "resourcepacks/minezada-pt-br/assets/ec_ad/lang/pt_br.json"
 hash = "546922f4b285cb6054e26329c80c2bbe407b71e14d1ca80e56694105354ce35d"
 
@@ -2544,12 +2608,28 @@ file = "resourcepacks/minezada-pt-br/assets/emotecraft/lang/pt_br.json"
 hash = "f65e04bb3c792b539fbd61ffa455e9a20130283a51bfad7eed7876ce5a7abb72"
 
 [[files]]
+file = "resourcepacks/minezada-pt-br/assets/enchantmenttransfer/lang/pt_br.json"
+hash = "35963e72c2505ff90974b2475741ece05b9c6804934c8cef5177a0a4b4e284e5"
+
+[[files]]
 file = "resourcepacks/minezada-pt-br/assets/ends_delight/lang/pt_br.json"
 hash = "bce532e6b85cb69742856a97d7a1d9f35d78ce853f09b6138bae3e7d9ab1f183"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/entity_model_features/lang/pt_br.json"
 hash = "7eb92b2ea7e534ea058ef0485591b4f88632e7b079dfb2bc5b208979c39dd787"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/environmental/lang/pt_br.json"
+hash = "28e92747f9eda1ebb00c6f610a8632b9b5e57f56dc3c876b1679e26c076ba115"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/extraquests/lang/pt_br.json"
+hash = "5fc3bf3d42409e0b0d1ddfb6341e28a0135fe0830b09f70a8ba9a5b34be43304"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/fieldguide/lang/pt_br.json"
+hash = "a343540299de7c301851f1b99373d56b6dd9eded3907e7f76169decff9e13b68"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/ftbfiltersystem/lang/pt_br.json"
@@ -2580,8 +2660,12 @@ file = "resourcepacks/minezada-pt-br/assets/hats/lang/pt_br.json"
 hash = "72c54d5600a5c19a61d7af52dd70ac9bec43ae5629e4173972fadb3c63bd4dc2"
 
 [[files]]
+file = "resourcepacks/minezada-pt-br/assets/herbalbrews/lang/pt_br.json"
+hash = "632bd279013526d2a3a27c093dcb9d8e2403bf02f3db014f220b44513c47a18f"
+
+[[files]]
 file = "resourcepacks/minezada-pt-br/assets/item_descriptions/lang/pt_br.json"
-hash = "040e202d240a84838d7b52cde07a08def0ee30af87baeb212db32383625da65d"
+hash = "7d7b4b5c88d8cf8d9ffc918d6895a5ff637b6515a8b12c339b3d72e52c29790a"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/jea/lang/pt_br.json"
@@ -2589,23 +2673,47 @@ hash = "34e71e32ff85b355daa24eb574e46720f4afc44825b9c9ad48541c10ce68382e"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/jeed/lang/pt_br.json"
-hash = "1eff448d62b419469dd51fec343a0b1b5a5c94d7616869752ea06567bc929c9b"
+hash = "3d48933e4aadc41c0f82a812fc3738d4c06d13d94b60eae29275260789b4c236"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/jefa/lang/pt_br.json"
+hash = "70d52f2ce069cfb6c41e50e012663499c457a5f0c83c9164c744cb203b2d06a5"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/jei/lang/pt_br.json"
 hash = "36420ee8b1fe8f97904e290c9af67fd147d4e4ab5930ad7abacd12708f512cff"
 
 [[files]]
+file = "resourcepacks/minezada-pt-br/assets/jei_integration_reborn/lang/pt_br.json"
+hash = "85cfec5a85ab36abb21fd48442be85b71a5765251ec412cd7f2fb43e83a0bd37"
+
+[[files]]
 file = "resourcepacks/minezada-pt-br/assets/jeict/lang/pt_br.json"
 hash = "9222e24f9051f59cf759503f194a1434950aa0daaa22eb2692e5bd69bb4fd701"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/jeioptimizer/lang/pt_br.json"
+hash = "de27ff660211f3a91bac8c18ece03ca1e1a571aaa5a3f5d3e9c09caf29ac123c"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/jeiworldgen/lang/pt_br.json"
+hash = "07ef7bed0360d35d4c6ee33585a1d20114e12daaaf56f297db9b8ecd993b6f15"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/just_enough_beacons/lang/pt_br.json"
 hash = "cbace3c317c72532e3791a31f4e7efb371388fb9946fe0a6350e85c016684cce"
 
 [[files]]
+file = "resourcepacks/minezada-pt-br/assets/justenoughstructures/lang/pt_br.json"
+hash = "d821beae6bacdd95d7f3b06f9a64bf10759b130b1b96d33b97f578ac7b09dfb8"
+
+[[files]]
 file = "resourcepacks/minezada-pt-br/assets/lanvexpigeon/lang/pt_br.json"
 hash = "9cc5f2f6927118ec45158ab831fe05bd5b5112a3a4f788b0c34861bd202127d9"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/legendarytooltips/lang/pt_br.json"
+hash = "6722d3fcc943874b0d888ee16cb71a1d131d50b2eb9529126d961635c4bcc80e"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/macos_input_fixes/lang/pt_br.json"
@@ -2624,8 +2732,28 @@ file = "resourcepacks/minezada-pt-br/assets/minezada/lang/pt_br.json"
 hash = "078c1da20280fe12161a1c3e1e772879b5a916ad81db726885cdcc49db5c6069"
 
 [[files]]
+file = "resourcepacks/minezada-pt-br/assets/minihud/lang/pt_br.json"
+hash = "cf99c5eac6ff4d61c1c35cd614f161274f5480d1269b62fa33a137882158a2eb"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/mmv/lang/pt_br.json"
+hash = "3f83a3fd3d8570e54d9fb9b5972fd61eb120a0f69b82d0c2d22fdade7de91d83"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/mobcapturingtool/lang/pt_br.json"
+hash = "d8a6a36404716813ab3a511517ff11e95132f8068ab92be44c2b0077c7910eb3"
+
+[[files]]
 file = "resourcepacks/minezada-pt-br/assets/modflared/lang/pt_br.json"
 hash = "e42c93e03c10dd936562da095f4bfa75c2efbb269697b446ecea2477c3f9cf27"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/modonomicon/lang/pt_br.json"
+hash = "0a93967ac7e309558da7726e451d204f5f25aac8a905543259e36c58e7ab9889"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/moogs_paths/lang/pt_br.json"
+hash = "a44af15c7db02a2fe32e590d30fdf3bb225a77eb0dfafb413776e8deae7ee841"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/mvs/lang/pt_br.json"
@@ -2634,6 +2762,10 @@ hash = "e1ef90aa06653c3f7856c5fdeec63829e4f118cce3c6d63140351622120f79c7"
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/naturalist/lang/pt_br.json"
 hash = "b5e16c957c61b333a03f061cee861ac476c27de579c4e984a1923621db719576"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/nomansland/lang/pt_br.json"
+hash = "56b5e865f7976a31cf635205f14730dc027fc937ee2a8496a0b440f406c4f861"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/notenoughanimations/lang/pt_br.json"
@@ -2648,12 +2780,28 @@ file = "resourcepacks/minezada-pt-br/assets/optionsprofiles/lang/pt_br.json"
 hash = "cc4330f09e5ac3889f70d85ec72cc9f753ed29e255fcccea75219fbe98428698"
 
 [[files]]
+file = "resourcepacks/minezada-pt-br/assets/quark/lang/pt_br.json"
+hash = "faaf1025eb39d5509a1bb159b6bc54a859cefee57c7a5bc6518d77764536d062"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/reachbehind/lang/pt_br.json"
+hash = "ac5969f5190f6eafb1d6285277fa08d04b93ea8ec0c56fd591905fb8f2f71b28"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/shouldersurfing/lang/pt_br.json"
+hash = "ab0f1330ce94dd5eccb48b7addcc121ac7a01e020f2f49b16cef195ba3ee3dcc"
+
+[[files]]
 file = "resourcepacks/minezada-pt-br/assets/sliceanddice/lang/pt_br.json"
 hash = "ac410544f83c3e12c00162b27f8c74ac055d2a73346b59ce936a322b52b50b57"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/smokingpipe/lang/pt_br.json"
 hash = "2003d168af18d50d4e8a7b4008a1d0796b72d15bf98d216d41aeeffb736a12da"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/sophisticated_jei_index/lang/pt_br.json"
+hash = "16e05e3a444120a920ac5390740d6473826b29ee9214f683d29b6d86faf7c742"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/sophisticatedbackpacks/lang/pt_br.json"
@@ -2680,12 +2828,24 @@ file = "resourcepacks/minezada-pt-br/assets/twilightdelight/lang/pt_br.json"
 hash = "876bf72516e087878e42a388efc14dc6054cee6c5585b4b89ff8da5221f215d8"
 
 [[files]]
+file = "resourcepacks/minezada-pt-br/assets/uei/lang/pt_br.json"
+hash = "052eae48526ac9b2fe2b5e9d0bc3bbb74c5f159b735e53b1cdc2cf43a377f637"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/usefulspyglass/lang/pt_br.json"
+hash = "2e89a9732ae7f16074adf54c8b39952663409b334117d011b85142c814d80c11"
+
+[[files]]
 file = "resourcepacks/minezada-pt-br/assets/waystones/lang/pt_br.json"
 hash = "a43feae3d42ad691dba4fff163fdf1fe2ea1538286e48e3b4e916fec95d808e5"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/wildernature/lang/pt_br.json"
 hash = "bf4433cc4de664948b4ba98fc87d90c4c56bcbe7eee2696c911a143d41ba396c"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/windswept/lang/pt_br.json"
+hash = "df3771cfcfb002c6459e1537f5692ddfe0b78ef116a3a41a4947bf687e9b0262"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/yungscavebiomes/lang/pt_br.json"
@@ -2838,7 +2998,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "03f92f4cce3bfcdf9290bc2a7cbc4b072336f646366bfb57c2f1cd1b1068922f"
+hash = "ffb94a2e0c3b93e3b62a93888977e1d7a31a05d829cb9c71d4bebd50285afd3b"
 
 [[files]]
 file = "servers.dat"
