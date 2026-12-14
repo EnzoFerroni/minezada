@@ -110,6 +110,8 @@ config/DistantHorizons.toml|showLowMemoryWarningOnStartup|false
 config/DistantHorizons.toml|showPoolInsufficientMemoryWarning|false
 config/terralith.json|intro_message|false
 config/minihud.json|hudAlignment|"top_right"
+config/bestinpack/bestinpack.json|keyConflictWarning|false
+config/bestinpack/bestinpack.json|welcomeMessage|false
 config/adorablehamsterpets/ui.toml|enableNotificationIcons|false
 config/adorablehamsterpets/ui.toml|serverDisableAnnouncements|true
 config/adorablehamsterpets/ui.toml|enableAutoGuidebookDelivery|false
