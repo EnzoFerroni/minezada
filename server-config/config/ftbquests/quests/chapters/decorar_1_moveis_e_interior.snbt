@@ -5,7 +5,7 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "mcwfurnitures:oak_wardrobe" }
 	id: "3048495F49580FBD"
-	order_index: 17
+	order_index: 18
 	quest_links: [ ]
 	quests: [
 		{

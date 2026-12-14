@@ -609,6 +609,48 @@
 	quest.0BC54B4648036CF1.quest_desc: ["Para tirar &eFilé de Peixe Cru&r, faça uma &efaca de filé&r (existe de madeira, pedra, ferro e outras) e combine com um peixe na mesa de trabalho.", "", "Aperte &eR&r no Filé de Peixe Cru para ver como.", "", "Objetivo: 4 Filés de Peixe Cru."]
 	quest.40BBE54EED5A5184.title: "Netúnio"
 	quest.40BBE54EED5A5184.quest_desc: ["Pescando, às vezes aparece uma &eRecompensa de Netuno&r. Abra ela para achar barras de netúnio, um metal para ferramentas e armadura.", "", "Barras também vêm de 9 pepitas na mesa de trabalho.", "", "Objetivo: 1 Barra de Netúnio."]
+	chapter.75F494A44E62AE97.title: "Pesca 2: anzóis e tesouros"
+	chapter.75F494A44E62AE97.chapter_subtitle: ["Varas melhores, anzóis, peixes por bioma, tesouros e netúnio"]
+	quest.63B9AD0235D9035E.title: "Pesca para quem já pesca"
+	quest.63B9AD0235D9035E.quest_subtitle: "Aquaculture"
+	quest.63B9AD0235D9035E.quest_desc: ["Aqui você melhora a pesca do &eAquaculture&r: varas de outros materiais, &eanzóis&r que mudam como a vara se comporta, tesouros e o metal &enetúnio&r.", "", "Cada anzol faz uma coisa. Você troca de anzol conforme o que quer pescar.", "", "Quando terminar de ler, clique em &aConcluir&r."]
+	quest.65D18989D4DEFAB0.title: "Vara de diamante"
+	quest.65D18989D4DEFAB0.quest_desc: ["A vara de ouro e a de diamante usam o mesmo desenho da de ferro. Só muda o material.", "", "Receita da &eVara de Pesca de Diamante&r: 2 diamantes, 1 graveto e 2 linhas (aperte &eR&r no item). Para a de ouro, troque os diamantes por barras de ouro.", "", "Objetivo: fazer 1 Vara de Pesca de Diamante."]
+	quest.402A6014925AFB10.title: "Linha e boia"
+	quest.402A6014925AFB10.quest_desc: ["A &eLinha de Pesca&r e a &eBóia de Pesca&r são peças da vara. Elas têm as próprias receitas.", "", "Linha: 4 linhas (o fio da aranha) e 1 barra de ferro em cruz. Bóia: 2 bolas de argila e 1 concha de náutilo, em coluna. Aperte &eR&r para ver os desenhos.", "", "Objetivo: fazer 1 Linha de Pesca."]
+	quest.4FB71E8B8969A1B0.title: "Anzol de ferro"
+	quest.4FB71E8B8969A1B0.quest_subtitle: "Anzóis"
+	quest.4FB71E8B8969A1B0.quest_desc: ["O &eAnzol&r é a peça que muda o jeito de pescar. O de ferro é o mais simples e vira a base de quase todos os outros.", "", "Receita: 4 pepitas de ferro em formato de anzol. Ele tem &e20%&r de chance de não gastar durabilidade.", "", "Objetivo: fazer 1 Anzol de Ferro."]
+	quest.07EC66751473822F.title: "Anzol de ouro"
+	quest.07EC66751473822F.quest_desc: ["O &eAnzol de Ouro&r aumenta a sua &esorte&r na pesca.", "", "Receita: 1 Anzol de Ferro no meio e 4 pepitas de ouro em volta.", "", "Objetivo: fazer 1 Anzol de Ouro."]
+	quest.0833BF2700954638.title: "Anzol de diamante"
+	quest.0833BF2700954638.quest_desc: ["O &eAnzol de Diamante&r tem &e50%&r de chance de não gastar durabilidade. Dura muito mais que o de ferro.", "", "Receita: 1 Anzol de Ferro no meio e 4 diamantes em volta.", "", "Objetivo: fazer 1 Anzol de Diamante."]
+	quest.492D416BB247A1B6.title: "Anzol leve"
+	quest.492D416BB247A1B6.quest_desc: ["O &eAnzol Leve&r faz a linha ir mais longe. O &eAnzol Pesado&r faz o contrário: o alcance diminui.", "", "Receita do leve: 1 Anzol de Ferro e 4 penas em volta. O pesado usa 4 pepitas de ferro no lugar das penas.", "", "Objetivo: fazer 1 Anzol Leve."]
+	quest.5222F598AF7FB5C2.title: "Anzol duplo"
+	quest.5222F598AF7FB5C2.quest_desc: ["O &eAnzol Duplo&r dá chance de pescar &eduas coisas&r de uma vez.", "", "Receita: 2 Anzóis de Ferro juntos, em qualquer lugar da mesa.", "", "Objetivo: fazer 1 Anzol Duplo."]
+	quest.4E521097104274F0.title: "Anzol de redstone"
+	quest.4E521097104274F0.quest_desc: ["O &eAnzol de Redstone&r aumenta o tempo que você tem para puxar o peixe depois que ele fisga.", "", "Receita: 1 Anzol de Ferro e 4 pós de redstone em volta.", "", "Tem também o &eAnzol Musical&r: 1 Anzol de Ferro e 1 bloco musical, juntos. Ele toca um &ealarme&r quando um peixe chega perto.", "", "Objetivo: fazer 1 Anzol de Redstone."]
+	quest.3207849F8A4E958B.title: "Estrela do Nether"
+	quest.3207849F8A4E958B.quest_desc: ["O &eAnzol da Estrela do Nether&r é o mais forte: &e50%&r de chance de não gastar durabilidade e mais sorte.", "", "Receita: 1 Anzol de Diamante e 1 estrela do Nether, juntos.", "", "O mod tem ainda anzóis de obsidiana, quartzo, pedra luminosa e areia das almas. Aperte &eR&r em cada um no JEI para ver como fazer.", "", "Objetivo: fazer 1 Anzol da Estrela do Nether."]
+	quest.15363B4D0ECAC4EC.title: "Peixes por bioma"
+	quest.15363B4D0ECAC4EC.quest_subtitle: "Peixes"
+	quest.15363B4D0ECAC4EC.quest_desc: ["Os peixes do &eAquaculture&r mudam de lugar para lugar.", "", "&eOceano e praia frios&r: Bacalhau-do-Atlântico, Tautoga, Linguado-do-Pacífico.", "", "&eOceano e praia&r: Atum, Água-viva.", "", "&eSelva&r: Piranha e Pirarucu.", "", "&eRio&r: Truta-Arco-Íris.", "", "Cuidado com a piranha: ela vive em bando.", "", "Objetivo: pescar 1 Atum."]
+	quest.2AB236FD90E1D374.title: "Sopa de tartaruga"
+	quest.2AB236FD90E1D374.quest_desc: ["Existem três tartarugas no mod: &eTartaruga-de-Caixa&r (vive em pântano), &eTartaruga-da-Amazônia&r e &eTartaruga-Estrelada&r. Qualquer uma serve na receita.", "", "Receita da &eSopa de Tartaruga&r: 1 tartaruga, 1 balde de água e 1 tigela, juntos (aperte &eR&r).", "", "Objetivo: fazer 1 Sopa de Tartaruga."]
+	quest.212C1AE104018C0A.title: "Caixa e cofre"
+	quest.212C1AE104018C0A.quest_desc: ["Pescando, às vezes sai &eCaixa&r, &eCofre&r ou &eMensagem na Garrafa&r no lugar de um peixe. Abra para ver o que tem dentro.", "", "&eCaixa&r: coisas simples (pedra, terra, tábuas, couro, carvão). &eCofre&r: coisas melhores (barras de ferro e ouro, maçã dourada, redstone, livro, bússola, relógio, quartzo).", "", "Objetivo: pescar 1 Cofre."]
+	quest.327D9B564B6B780D.title: "Baú do tesouro"
+	quest.327D9B564B6B780D.quest_desc: ["O &eBaú do Tesouro&r é o mais raro dos três. Pode ter barras de ferro e ouro, &ediamante&r e &eesmeralda&r.", "", "Aumentar a sorte da pesca (anzol de ouro, por exemplo) ajuda a ter mais chance.", "", "Objetivo: pescar 1 Baú do Tesouro."]
+	quest.64035E039CA04DC6.title: "Recompensa de Netuno"
+	quest.64035E039CA04DC6.quest_desc: ["A &eRecompensa de Netuno&r pode aparecer na pesca. Dentro vêm peças de &enetúnio&r: barra, ferramentas, armadura, vara, faca de corte e arco.", "", "Barras de netúnio também se fazem com 9 pepitas na mesa de trabalho.", "", "Objetivo: pescar 1 Recompensa de Netuno."]
+	quest.62BC15C207165535.title: "Vara de netúnio"
+	quest.62BC15C207165535.quest_desc: ["A &eVara de Pesca de Netúnio&r tem a habilidade &eMelodia de Netuno&r: a chance de fisgar peixes aumenta.", "", "Receita: 2 barras de netúnio, 1 graveto e 2 linhas, no mesmo desenho das outras varas.", "", "Objetivo: fazer 1 Vara de Pesca de Netúnio."]
+	quest.67C75F1C8984C7E0.title: "Ferramentas de netúnio"
+	quest.67C75F1C8984C7E0.quest_desc: ["Cada peça de netúnio ganha uma habilidade. Você lê todas no texto do item.", "", "&ePicareta e pá&r: a mineração não fica lenta debaixo da água. &eEspada e machado&r: mais dano em inimigos dentro da água. &eEnxada&r: a terra arada fica úmida. &eArco&r: a flecha atravessa a água sem perder rumo. &eFaca de corte&r: mais filés por peixe.", "", "Objetivo: fazer 1 Picareta de Netúnio."]
+	quest.581DFA961811873D.title: "Armadura de Netuno"
+	quest.581DFA961811873D.quest_subtitle: "Fim do mod"
+	quest.581DFA961811873D.quest_desc: ["A armadura de netúnio é feita para o mar.", "", "&eCapacete&r: melhora a visão debaixo da água. &ePeitoral&r: deixa respirar debaixo da água. &eCalças&r: ficam extremamente leves debaixo da água. &eBotas&r: nadam mais rápido.", "", "Receita do peitoral: barras de netúnio no formato de peitoral (aperte &eR&r).", "", "Objetivo: fazer 1 Peitoral de Netúnio."]
 	chapter.64B22B4BB373E79A.title: "Agricultura mística"
 	chapter.64B22B4BB373E79A.chapter_subtitle: ["Mystical Agriculture: plantar minério"]
 	quest.18C4838499E4AB07.title: "Minério que se planta"

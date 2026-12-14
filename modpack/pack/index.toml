@@ -271,6 +271,11 @@ hash = "b02636d288b4871a313a3d76cef16060ef17fac46ba6280d91c674a65a047cdc"
 metafile = true
 
 [[files]]
+file = "mods/certain-questing-additions.pw.toml"
+hash = "8297abae730de50f4e125a82dd45e32143a882506fd4f19987909a3861a58bc0"
+metafile = true
+
+[[files]]
 file = "mods/chat-heads.pw.toml"
 hash = "e2ef12a257b286a7d757d4c26aa26cd387f6121bc50db41718c4d0fc2da73a8d"
 metafile = true
@@ -656,6 +661,16 @@ hash = "dce5bcf1cd03b38505ad36b6e1654d3f356699cd6844ab45b272ebefb7c12cb0"
 metafile = true
 
 [[files]]
+file = "mods/extralib.pw.toml"
+hash = "8e7a2695222e3dd3689ee35b9b816bac06e85298ab140b64ab74ab67100a4913"
+metafile = true
+
+[[files]]
+file = "mods/extraquests.pw.toml"
+hash = "29790b8fb270aeffa6b2667b919af3831a2cd3beb8bf13b482b023e2ef6b8385"
+metafile = true
+
+[[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "8b102ca83c7f50dc729b206e1bcbe472807d32e8fa2e80165aa4012af2966eb8"
 metafile = true
@@ -733,6 +748,11 @@ metafile = true
 [[files]]
 file = "mods/ftb-quests-forge.pw.toml"
 hash = "7f1e6b63220a928de45e01ad08eeec4135689bd452462bd1ef69d432294569cd"
+metafile = true
+
+[[files]]
+file = "mods/ftb-quests-optimizer.pw.toml"
+hash = "698b90806e6002fba9d816ed329235ac121d520feda5957ce3243fa66e8a26f6"
 metafile = true
 
 [[files]]
@@ -2798,7 +2818,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "dfd2b8580588ee37999e72bd666e6f248443fe6f8fa7337d251abe2b86d016ce"
+hash = "70982919061e91753cf1eb3e2ddd1e05133e5a05228155012561f4dd54ab6cbd"
 
 [[files]]
 file = "servers.dat"
