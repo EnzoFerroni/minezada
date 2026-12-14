@@ -1,0 +1,100 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mekanism_5_reatores"
+	group: "75C4FBF5BDDE1148"
+	icon: { id: "mekanismgenerators:fission_reactor_casing" }
+	id: "5991059045FAF716"
+	order_index: 25
+	quest_links: [ ]
+	quests: [
+		{
+			id: "745D7C2ACA5436BA"
+			rewards: [{ id: "1B2D93C1A9ECFA9C", type: "xp", xp: 500 }, { id: "7FB575C545801FD4", table_id: 4641684571452036406L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "1BDA34E54238E2FD", type: "checkmark" }]
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["745D7C2ACA5436BA"]
+			id: "1D9546AA7FCDD72E"
+			rewards: [{ id: "3D007EB682B8559E", type: "xp", xp: 500 }, { id: "34D8B0B29E8CE079", table_id: 4641684571452036406L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "7044C271823BA5DE", item: { count: 1, id: "mekanismgenerators:fission_reactor_casing" }, type: "item" }]
+			x: 2d
+			y: 0d
+		}
+		{
+			dependencies: ["1D9546AA7FCDD72E"]
+			id: "7D7FDD97BCD0033E"
+			rewards: [{ id: "0047F31F03951BB0", type: "xp", xp: 100 }]
+			tasks: [{ id: "5F30EA70404A2B55", item: { count: 1, id: "mekanismgenerators:fission_reactor_port" }, type: "item" }]
+			x: 4d
+			y: 0d
+		}
+		{
+			dependencies: ["7D7FDD97BCD0033E"]
+			id: "17163A502F16D83F"
+			rewards: [{ id: "122DA18964684A27", type: "xp", xp: 100 }]
+			tasks: [{ id: "647485F533867DC7", item: { count: 1, id: "mekanismgenerators:reactor_glass" }, type: "item" }]
+			x: 6d
+			y: 0d
+		}
+		{
+			dependencies: ["17163A502F16D83F"]
+			id: "3910E17CE5F97982"
+			rewards: [{ id: "410F53EC0D1D5889", type: "xp", xp: 100 }]
+			tasks: [{ id: "01403DA1C945574F", item: { count: 1, id: "mekanismgenerators:fission_reactor_logic_adapter" }, type: "item" }]
+			x: 8d
+			y: 0d
+		}
+		{
+			dependencies: ["3910E17CE5F97982"]
+			id: "6053DC4408C578D3"
+			rewards: [{ id: "4944727AD6CC6C9B", type: "xp", xp: 100 }]
+			tasks: [{ id: "51774426E610F372", item: { count: 1, id: "mekanismgenerators:control_rod_assembly" }, type: "item" }]
+			x: 10d
+			y: 0d
+		}
+		{
+			dependencies: ["6053DC4408C578D3"]
+			id: "680602A6D2C339B5"
+			rewards: [{ id: "373548E269B42F99", type: "xp", xp: 100 }]
+			tasks: [{ id: "6B439795BD2EFE62", item: { count: 1, id: "mekanismgenerators:fission_fuel_assembly" }, type: "item" }]
+			x: 12d
+			y: 0d
+		}
+		{
+			dependencies: ["680602A6D2C339B5"]
+			id: "334004D829A6214E"
+			rewards: [{ id: "4F78F9A48633A89E", type: "xp", xp: 500 }, { id: "256D91CEC176195B", table_id: 4641684571452036406L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
+			optional: true
+			tasks: [{ id: "28DFB636124E8FF5", item: { count: 1, id: "mekanismgenerators:fusion_reactor_controller" }, type: "item" }]
+			x: 14d
+			y: 0d
+		}
+		{
+			dependencies: ["334004D829A6214E"]
+			id: "697322DC4F141222"
+			rewards: [{ id: "7FBAB0516940585D", type: "xp", xp: 100 }]
+			optional: true
+			tasks: [{ id: "3A75864F13D84415", item: { count: 1, id: "mekanism:laser" }, type: "item" }]
+			x: 16d
+			y: 0d
+		}
+		{
+			dependencies: ["697322DC4F141222"]
+			id: "2327CD6DFFDE57E3"
+			rewards: [{ id: "74F07C5A84316ED1", type: "xp", xp: 100 }]
+			optional: true
+			tasks: [{ id: "2CE00BB033064A3C", item: { count: 1, id: "mekanismgenerators:hohlraum" }, type: "item" }]
+			x: 18d
+			y: 0d
+		}
+	]
+}
