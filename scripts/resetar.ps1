@@ -44,6 +44,15 @@ $mundo = Join-Path $sync 'mundo.tar.gz'
 $sessao = Join-Path $sync 'backups\sessao-atual.tar.gz'
 if (Test-Path $mundo) { Guardar $mundo "mundo-antes-do-reset-$data.tar.gz"; $guardou = $true }
 if (Test-Path $sessao) { Guardar $sessao "sessao-antes-do-reset-$data.tar.gz"; $guardou = $true }
+# Espelho (mundo\ e mundo.lista): mover dentro do Drive so renomeia, sem subir nada.
+$lista = Join-Path $sync 'mundo.lista'
+if (Test-Path $lista) {
+    $esp = Join-Path $sync "arquivo\espelho-antes-do-reset-$data"
+    New-Item -ItemType Directory -Force $esp | Out-Null
+    Move-Item $lista $esp
+    if (Test-Path (Join-Path $sync 'mundo')) { Move-Item (Join-Path $sync 'mundo') $esp }
+    Write-Host "Guardado: arquivo\espelho-antes-do-reset-$data"; $guardou = $true
+}
 # Sem mundo no Drive (host sem Drive ate agora): guarda o mundo local.
 if (-not $guardou -and (Test-Path (Join-Path $server 'world'))) {
     & tar -czf (Join-Path $arquivo "mundo-antes-do-reset-$data.tar.gz") --exclude session.lock -C $server world
@@ -51,7 +60,7 @@ if (-not $guardou -and (Test-Path (Join-Path $server 'world'))) {
     Write-Host "Guardado: arquivo\mundo-antes-do-reset-$data.tar.gz (mundo local)"
 }
 
-Remove-Item $mundo -Force -ErrorAction SilentlyContinue
+Remove-Item $mundo, (Join-Path $sync 'mundo.sha256') -Force -ErrorAction SilentlyContinue
 Remove-Item (Join-Path $sync 'backups') -Recurse -Force -ErrorAction SilentlyContinue
 Remove-Item (Join-Path $server 'world') -Recurse -Force -ErrorAction SilentlyContinue
 Write-Host 'Apagados: mundo.tar.gz e backups\ do Drive, server\world desta maquina.'
