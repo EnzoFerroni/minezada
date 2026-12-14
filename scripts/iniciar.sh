@@ -143,7 +143,7 @@ main() {
       elif ! cat "$origem" > "$server/.mundo.tar.gz"; then
         rm -rf "$novo" "$server/.mundo.tar.gz"
         die "O Drive ainda esta baixando o mundo. Espere o icone parar de sincronizar e rode de novo."
-      elif ! tar -xzf "$server/.mundo.tar.gz" -C "$novo" || [ ! -d "$novo/world" ]; then
+      elif ! tar -xf "$server/.mundo.tar.gz" -C "$novo" || [ ! -d "$novo/world" ]; then
         rm -rf "$novo" "$server/.mundo.tar.gz"
         die "Mundo corrompido ($origem). Copie o mais novo de $SYNC_DIR/backups por cima do mundo.tar.gz e rode com --sem-github."
       fi
@@ -304,7 +304,7 @@ avisar_selo() {
 # "Saved the game" em um minuto, desiste. Sem segredos/github.txt no Drive, nada.
 foto_do_mundo() {
   [ -n "${SYNC_DIR:-}" ] && [ -f "$SYNC_DIR/segredos/github.txt" ] || return 0
-  local log="$server/logs/latest.log" foto="$server/logs/mundo-agora.tar.gz" antes f itens=() ok=1
+  local log="$server/logs/latest.log" foto="$server/logs/mundo-agora.tar" antes f itens=() ok=1
   antes="$(grep -c 'Saved the game' "$log" 2>/dev/null)" || true
   { echo "save-off"; echo "save-all flush"; } >&4 2>/dev/null || return 0
   for _ in $(seq 1 60); do
@@ -315,12 +315,24 @@ foto_do_mundo() {
   done
   if [ $ok -eq 0 ]; then
     for f in world ops.json whitelist.json banned-players.json banned-ips.json; do [ -e "$server/$f" ] && itens+=("$f"); done
-    COPYFILE_DISABLE=1 tar -czf "$foto.tmp" -C "$server" "${itens[@]}" || ok=1
+    # Sem compressao durante o save-off: so copia (1-2 s no SSD); comprime depois, com o servidor salvando de novo.
+    rm -f "$foto".*
+    COPYFILE_DISABLE=1 tar -cf "$foto" --exclude session.lock -C "$server" "${itens[@]}" || ok=1
   fi
   echo "save-on" >&4 2>/dev/null || true
-  [ $ok -eq 0 ] && mv -f "$foto.tmp" "$foto" || { rm -f "$foto.tmp"; return 0; }
+  [ $ok -eq 0 ] || { rm -f "$foto"; return 0; }
+  foto="$(compactar "$foto")" || { rm -f "$server/logs/mundo-agora".tar*; return 0; }
   # So para o GitHub: copias de 500 MB no Drive enchiam a lixeira dele. Se a maquina cair, o proximo host baixa de la.
   "${JAVA:-java}" "$(dirname "${BASH_SOURCE[0]}")/MundoGithub.java" "$foto" "$SYNC_DIR" > /dev/null || true
+}
+
+# Comprime um .tar e escreve o caminho final: zstd se houver (bem mais rapido, mesmo tamanho), senao gzip.
+compactar() {
+  if command -v zstd > /dev/null; then
+    zstd -q -T0 -f --rm "$1" -o "$1.zst" && echo "$1.zst"
+  else
+    gzip -f "$1" && echo "$1.gz"
+  fi
 }
 
 # Logs da sessao no Drive: latest.log, erros.txt, logs da virada do dia (.log.gz), crash reports e hs_err da sessao (sem inicio: ultimas 12 h).
@@ -403,13 +415,14 @@ escolher_mundo() {
     reset="$(date -j -f '%Y%m%d-%H%M%S' "${id}00" +%s 2>/dev/null || date -d "${id%-*} ${id#*-}" +%s)"
     [ "$reset" -le "$depois" ] || depois="$reset"
   fi
+  command -v zstd > /dev/null || export MUNDO_SO_GZ=1
   "${JAVA:-java}" "$(dirname "${BASH_SOURCE[0]}")/MundoGithub.java" --baixar "$SYNC_DIR" "$gh" "$depois" || true
   [ ! -f "$gh" ] || origem="$gh"
 }
 
 # Envia o mundo para o espelho da pasta sincronizada (so o que mudou; MundoDrive.java) e libera a trava.
 enviar_mundo() {
-  local copia="$server/.mundo-envio.tar.gz" f itens
+  local copia="$server/.mundo-envio.tar" f itens
   itens=()
   [ -z "${foto_pid:-}" ] || wait "$foto_pid" 2>/dev/null || true
   echo "Enviando mundo para a pasta sincronizada..."
@@ -425,10 +438,11 @@ enviar_mundo() {
     # Depois da trava: a copia inteira vai ao GitHub (6 ficam). Sem segredos/github.txt, o MundoGithub nao faz nada.
     for f in world ops.json whitelist.json banned-players.json banned-ips.json; do [ -e "$server/$f" ] && itens+=("$f"); done
     # COPYFILE_DISABLE: o tar do macOS nao embute arquivos ._* (metadados) que iriam parar no Windows.
-    if COPYFILE_DISABLE=1 tar -czf "$copia" --exclude session.lock -C "$server" "${itens[@]}"; then
+    if COPYFILE_DISABLE=1 tar -cf "$copia" --exclude session.lock -C "$server" "${itens[@]}" \
+      && copia="$(compactar "$copia")"; then
       "${JAVA:-java}" "$(dirname "${BASH_SOURCE[0]}")/MundoGithub.java" "$copia" "$SYNC_DIR" || true
     fi
-    rm -f "$copia"
+    rm -f "$server/.mundo-envio".tar*
   else
     echo "AVISO: falha ao enviar o mundo. Trava mantida em $eu; rode de novo nesta maquina." >&2
   fi
