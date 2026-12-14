@@ -1891,6 +1891,10 @@ hash = "36563c265fc144d007b64cfb73191e67451d268d7b795aca9e8d0a55fda55d6f"
 metafile = true
 
 [[files]]
+file = "config/buildprint/config.pack.json"
+hash = "e60d3b970f63ad37294107580d772d05d5194adb0043f6f002c790d5045757c8"
+
+[[files]]
 file = "config/crash_assistant/config.toml"
 hash = "edd498bad57381381bd495b8d46164701903e6ea4a1bb1f122fdd97d7c9c0a26"
 
@@ -2834,7 +2838,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "916bab9b1db027725c7b7cfbc01c8d66e4dcb5aa3c9bb9b00930611d413e08d3"
+hash = "03f92f4cce3bfcdf9290bc2a7cbc4b072336f646366bfb57c2f1cd1b1068922f"
 
 [[files]]
 file = "servers.dat"
