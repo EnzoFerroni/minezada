@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-59 capitulos, 1006 missoes. Mods: 182 ok, 0 abaixo da meta, 0 faltando, 128 sem necessidade de missao. Traducao: 30 mods abaixo de 100% em pt-BR.
+59 capitulos, 1006 missoes. Mods: 182 ok, 0 abaixo da meta, 0 faltando, 129 sem necessidade de missao. Traducao: 30 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
