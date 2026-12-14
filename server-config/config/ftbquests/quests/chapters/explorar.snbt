@@ -138,6 +138,7 @@
 			rewards: [{ id: "3465D5949210A261", type: "xp", xp: 75 }, { id: "5B8EBAFF7ED92416", table_id: 5197494948713895702L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "1C430A5B6E65503C", item: { count: 1, id: "comforts:sleeping_bag_white" }, type: "item" }]
 			x: 2d
 			y: 10d

@@ -24,6 +24,7 @@
 			rewards: [{ id: "063E0113B2E724E5", type: "xp", xp: 75 }, { id: "08B9FB861BBB8B5F", table_id: 5197494948713895702L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "5C9F610D85768A95", item: { count: 8, id: "mcwroofs:oak_roof" }, type: "item" }]
 			x: 2d
 			y: 3.75d
@@ -112,6 +113,7 @@
 			rewards: [{ id: "5E7D50F6B3955DBD", type: "xp", xp: 75 }, { id: "52563567C04FB909", table_id: 5197494948713895702L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "203C3D43B5098109", item: { count: 1, id: "mcwfurnitures:oak_wardrobe" }, type: "item" }]
 			x: 2d
 			y: 11.75d
@@ -121,6 +123,7 @@
 			dependencies: ["5098BD8F697EC7AD"]
 			id: "0CECA9F57B766449"
 			rewards: [{ id: "47FE1FC1C1B51D28", type: "xp", xp: 15 }]
+			min_width: 220
 			tasks: [{ id: "531E29ACA04A7938", item: { count: 1, id: "mcwfurnitures:oak_drawer" }, type: "item" }]
 			x: 4d
 			y: 9.5d
@@ -130,6 +133,7 @@
 			dependencies: ["5098BD8F697EC7AD"]
 			id: "4F0B5A25EFD6BBDF"
 			rewards: [{ id: "2814A68B039316B3", type: "xp", xp: 15 }]
+			min_width: 220
 			tasks: [{ id: "54227BC8B4E19DB8", item: { count: 1, id: "mcwfurnitures:oak_table" }, type: "item" }]
 			x: 4d
 			y: 11.75d
@@ -193,6 +197,7 @@
 			rewards: [{ id: "10A59440A33A2F7A", type: "xp", xp: 75 }, { id: "0B4192DC7818B271", table_id: 5197494948713895702L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "08AB5B25B1883AB9", item: { count: 4, id: "mcwwindows:oak_window" }, type: "item" }]
 			x: 14d
 			y: 2.25d
@@ -202,6 +207,7 @@
 			dependencies: ["47808FABC0689684"]
 			id: "164455D52F0A588D"
 			rewards: [{ id: "47C5EA6F8D5D0FAA", type: "xp", xp: 15 }]
+			min_width: 220
 			tasks: [{ id: "0E4647DD1288286F", item: { count: 1, id: "mcwwindows:oak_four_window" }, type: "item" }]
 			x: 16d
 			y: 0.0d
@@ -273,6 +279,7 @@
 			dependencies: ["3A96F0EDB3B0AC47"]
 			id: "1648D93341544E0B"
 			rewards: [{ id: "23D967B770939EE4", type: "xp", xp: 15 }]
+			min_width: 220
 			tasks: [{ id: "5DB40C8CB608AD3A", item: { count: 1, id: "mcwdoors:oak_cottage_door" }, type: "item" }]
 			x: 14d
 			y: 9.5d
@@ -315,6 +322,7 @@
 			dependencies: ["1648D93341544E0B"]
 			id: "6D0EAADCE75CE6A2"
 			rewards: [{ id: "353BDAA15D4A20A7", type: "xp", xp: 15 }]
+			min_width: 220
 			optional: true
 			tasks: [{ id: "7C6C0B1B1920B674", item: { count: 1, id: "mcwdoors:oak_beach_door" }, type: "item" }]
 			x: 16d
@@ -518,6 +526,7 @@
 			rewards: [{ id: "091A1B9A4A271E33", type: "xp", xp: 75 }, { id: "5A22AA49912344AD", table_id: 5197494948713895702L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "5628C2DA7131DEB4", item: { count: 1, id: "handcrafted:oak_couch" }, type: "item" }]
 			x: 26d
 			y: 9.25d
@@ -563,6 +572,7 @@
 			dependencies: ["15691675E696E283"]
 			id: "6F1D620B27D63E52"
 			rewards: [{ id: "47FEAAC6228E85AB", type: "xp", xp: 15 }]
+			min_width: 220
 			tasks: [{ id: "7305CB49C5424E57", item: { count: 1, id: "handcrafted:kitchen_hood" }, type: "item" }]
 			x: 28d
 			y: 10.0d
@@ -582,6 +592,7 @@
 			dependencies: ["15691675E696E283"]
 			id: "07ADD643BBA3923A"
 			rewards: [{ id: "688CAFB5B958051A", type: "xp", xp: 15 }]
+			min_width: 220
 			optional: true
 			tasks: [{ id: "4B92B8517C11EACF", item: { count: 1, id: "handcrafted:golden_wide_pot" }, type: "item" }]
 			x: 31d
@@ -651,6 +662,7 @@
 			rewards: [{ id: "2D3879D3219F03D9", type: "xp", xp: 75 }, { id: "1026A764888D5B99", table_id: 5197494948713895702L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "080F537ED9CBA002", item: { count: 1, id: "buildinggadgets2:gadget_building" }, type: "item" }]
 			x: 26d
 			y: 14.0d
@@ -670,6 +682,7 @@
 			dependencies: ["75C374BE2B147B58"]
 			id: "5B6DF40C6895EC24"
 			rewards: [{ id: "6FACB31E0AD73411", type: "xp", xp: 15 }]
+			min_width: 220
 			tasks: [{ id: "3F1169F2F742637C", item: { count: 1, id: "buildinggadgets2:gadget_copy_paste" }, type: "item" }]
 			x: 29.5d
 			y: 14.0d
@@ -679,6 +692,7 @@
 			dependencies: ["75C374BE2B147B58"]
 			id: "526C7A5E7065F886"
 			rewards: [{ id: "51716187E953AE13", type: "xp", xp: 15 }]
+			min_width: 220
 			optional: true
 			tasks: [{ id: "2672875448934499", item: { count: 1, id: "buildinggadgets2:gadget_destruction" }, type: "item" }]
 			x: 31d
@@ -804,6 +818,7 @@
 			dependencies: ["3A96F0EDB3B0AC47"]
 			id: "425CCB27A21D3571"
 			rewards: [{ id: "5C76E8C0B5E3F013", type: "xp", xp: 15 }]
+			min_width: 220
 			tasks: [{ id: "731D08919679E0D6", item: { count: 8, id: "connectedglass:clear_glass" }, type: "item" }]
 			x: 38d
 			y: 12.5d

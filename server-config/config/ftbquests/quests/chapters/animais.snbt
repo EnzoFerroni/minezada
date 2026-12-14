@@ -13,6 +13,7 @@
 			rewards: [{ id: "6FA6D048FEA823AB", type: "xp", xp: 75 }, { id: "20D535C09462807F", table_id: 5197494948713895702L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "15C2D2BC9DEB8974", item: { count: 1, id: "alexsmobs:animal_dictionary" }, type: "item" }]
 			x: 0d
 			y: 0d
@@ -33,6 +34,7 @@
 			rewards: [{ id: "6A8DF806CAEE5CE3", type: "xp", xp: 75 }, { id: "1D67E840CBA48E5A", item: { count: 8, id: "adorablehamsterpets:sliced_cucumber" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ advancement: "adorablehamsterpets:husbandry/tame_hamster", criterion: "", id: "189ADEBE60CE4380", type: "advancement" }]
 			x: 2d
 			y: 3.75d
@@ -105,6 +107,7 @@
 			dependencies: ["709A1A630889A48A"]
 			id: "6150E244CB3DEF29"
 			rewards: [{ id: "472779BB11FBC78B", type: "xp", xp: 15 }]
+			min_width: 220
 			optional: true
 			tasks: [{ advancement: "alexsmobs:alexsmobs/tame_bald_eagle", criterion: "", id: "36D5A71D8D98F041", type: "advancement" }]
 			x: 6.5d
@@ -226,6 +229,7 @@
 			rewards: [{ id: "30509A5ACBC70FE7", type: "xp", xp: 75 }, { id: "2C4CFC49B3CFFE1A", item: { count: 1, id: "minecraft:saddle" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ advancement: "dmr:tame_dragon", criterion: "", id: "1928DA00DFE011CA", type: "advancement" }]
 			x: 4d
 			y: 17.0d
