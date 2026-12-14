@@ -1,0 +1,70 @@
+"client":
+  "screen_scale": 1.0
+  "first_person_shoulder_entity_position": "bottom"
+  "hide_entity_description_widget_if_not_found": true
+  "show_only_discovered_entities_by_default": false
+"server":
+  "book_item_required": true
+  "give_book_on_first_join": true
+  "book_item_obtainable_from_master_librarian": true
+  "book_item_obtainable_from_wandering_trader": true
+  "entity_spawn_analysis_timeout_seconds": 6
+  "inherit_silent_from_parents": true
+  "allow_stealing_friendly_entity_equipment": false
+  "allow_stealing_enemy_entity_equipment": false
+  "allow_stealing_player_inventory": false
+  "entity_detail_screen_range": 10
+  "highlight_entities_range": 100
+  "telescope_discovery_range": 160
+  "allow_overview_for_undiscovered_entities": false
+  "discovery_strategy": "biology_dictionary"
+  "discovery_global_shared": false
+  "discovery_announcement_limit": 0
+  "discovery_by_detail_screen": true
+  "discovery_by_highlight": true
+  "discovery_by_telescope": true
+  "discovery_by_interact": true
+  "discovery_by_kill": true
+  "discovery_by_killed_by": true
+  "entity_type_blacklist": []
+  "skill_costs":
+    "highlight_entities":
+      "exp_points": 16
+      "items":
+      - "item": "minecraft:ender_eye"
+    "get_spawn_egg":
+      "creative_only": true
+    "set_variant":
+      "creative_only": true
+    "set_invulnerable":
+      "creative_only": true
+    "set_sound":
+      "items":
+      - "item": "minecraft:white_wool"
+    "set_portal_cooldown":
+      "exp_points": 1
+    "set_no_ai":
+      "exp_levels": 5
+      "exp_level_required": 20
+      "items":
+      - "item": "minecraft:totem_of_undying"
+    "force_persistent":
+      "items":
+      - "item": "minecraft:paper"
+      - "item": "minecraft:iron_nugget"
+    "steal_inventory": {}
+    "force_eat_grass": {}
+    "set_forced_age":
+      "items":
+      - "item": "minecraft:dandelion"
+      - "item": "minecraft:gold_nugget"
+        "count": 8
+    "clear_hive":
+      "exp_points": 1
+    "gift_pet": {}
+    "force_restock":
+      "items":
+      - "item": "minecraft:emerald"
+    "retain":
+      "items":
+      - "item": "minecraft:water_bucket"

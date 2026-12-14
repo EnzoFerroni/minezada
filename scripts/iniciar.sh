@@ -263,7 +263,7 @@ durante_sessao() {
     pronto=$n
     avisar_selo ligou &
     # Explosao dropa tudo que quebra (creeper, TNT, cama no Nether). Vale no mundo; reaplicado a cada partida.
-    { echo "gamerule mobExplosionDropDecay false"; echo "gamerule tntExplosionDropDecay false"; echo "gamerule blockExplosionDropDecay false"; echo "gamerule playersSleepingPercentage 1"; } >&4 2>/dev/null || true
+    { echo "gamerule mobExplosionDropDecay false"; echo "gamerule tntExplosionDropDecay false"; echo "gamerule blockExplosionDropDecay false"; echo "gamerule playersSleepingPercentage 1"; echo "gamerule showDeathMessages true"; } >&4 2>/dev/null || true
     return 0
   fi
   t=$((n - pronto))
@@ -359,7 +359,7 @@ guardar_logs() {
 # backup novos; folga de 4 mundos, no minimo 2 GB.
 conferir_espaco() {
   local p livre mundo precisa
-  mundo="$(wc -c < "$SYNC_DIR/mundo.tar.gz" 2>/dev/null || echo 0)"
+  mundo="$(wc -c 2>/dev/null < "$SYNC_DIR/mundo.tar.gz" || echo 0)"
   precisa=$((mundo * 4 / 1024)); [ "$precisa" -ge "${minimo_kb:-2097152}" ] || precisa=${minimo_kb:-2097152}
   for p in "$@"; do
     mkdir -p "$p" 2>/dev/null || true
