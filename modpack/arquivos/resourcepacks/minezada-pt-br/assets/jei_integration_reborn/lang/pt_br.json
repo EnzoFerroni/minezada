@@ -1,0 +1,16 @@
+{
+  "_comment": "Tooltips",
+  "key.jei_integration_reborn": "Teclas do JEI Integration Reborn",
+  "key.jei_integration_reborn.copy_id_key": "Copiar ID do item",
+  "tooltip.jei_integration_reborn.burnTime": "Tempo de queima:",
+  "tooltip.jei_integration_reborn.burnTime.suffix": "ticks",
+  "tooltip.jei_integration_reborn.durability": "Durabilidade:",
+  "tooltip.jei_integration_reborn.enchantability": "Encantabilidade:",
+  "tooltip.jei_integration_reborn.hunger": "Fome:",
+  "tooltip.jei_integration_reborn.saturation": "Saturação:",
+  "tooltip.jei_integration_reborn.maxStackSize": "Tamanho máximo da pilha:",
+  "tooltip.jei_integration_reborn.data_components": "Componentes de dados:",
+  "tooltip.jei_integration_reborn.registryName": "ID:",
+  "tooltip.jei_integration_reborn.tags": "Tags:",
+  "tooltip.jei_integration_reborn.translationKey": "Chave de tradução:"
+}

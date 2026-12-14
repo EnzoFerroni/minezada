@@ -1,0 +1,22 @@
+{
+  "jefa.category.piglin_trade": "Escambo com Piglins",
+  "jefa.category.vault_loot": "Saque de Cofres",
+  "jefa.category.trial_spawner_loot": "Saque de Geradores de Desafio",
+  "jefa.category.cat_gift": "Presente de Manhã do Gato",
+  "jefa.lore.chance": "Chance",
+  "jefa.lore.unknown_loot_function": "A tabela de saque aplica modificadores de dados do item que o mod não lê",
+  "jefa.lore.damaged": "O item pode estar danificado",
+  "jefa.lore.enchantment.random_level": "nível aleatório",
+  "jefa.lore.enchantment.add": "pode ter mais encantamentos",
+  "jefa.lore.quantity.random": "Quantidade aleatória",
+  "jefa.lore.quantity": "Quantidade",
+  "jefa.lore.enchantment.random": "Encantamento aleatório",
+  "jefa.lore.enchantment.level": "nível",
+  "jefa.lore.enchantment.random_valid": "qualquer válido",
+  "jefa.lore.literal.between": "entre",
+  "jefa.lore.ominous_amplifier": "Efeito de poção sinistro",
+  "jefa.category.fishing_loot": "Saque de Pesca (sem Sorte do Mar)",
+  "jefa.lore.enchantment.max_level": "nível máximo",
+  "jefa.category.mob_interaction": "Interação com Criaturas",
+  "jefa.category.hero_loot": "Presentes de Herói da Vila"
+}

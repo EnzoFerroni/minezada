@@ -1,0 +1,6 @@
+{
+  "item.mobcapturingtool.mob_capturing_tool": "Ferramenta de Captura de Criaturas",
+  "tooltip.mobcapturingtool.blacklisted": "Criaturas do tipo %s estão bloqueadas e não podem ser capturadas.",
+  "tooltip.mobcapturingtool.captured_entity": "Criatura: %s",
+  "tooltip.mobcapturingtool.captured_entity.health": "Vida: %s"
+}
