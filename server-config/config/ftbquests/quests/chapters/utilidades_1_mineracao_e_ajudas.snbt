@@ -5,7 +5,7 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "ironfurnaces:iron_furnace" }
 	id: "6DE8CFFE1B0FFFF7"
-	order_index: 40
+	order_index: 6
 	quest_links: [ ]
 	quests: [
 		{

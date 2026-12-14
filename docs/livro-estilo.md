@@ -1,6 +1,6 @@
 # Guia de estilo do livro de missões
 
-O livro sai de `scripts/missoes.ps1`. Este guia diz como escrever cada capítulo para quem nunca jogou Minecraft. Modelo pronto: capítulo "Nunca joguei Minecraft". Pesquisa que deu origem: issue #150.
+O livro sai de `scripts/missoes.ps1`, com um arquivo por capítulo em `scripts/livro/<grupo>/`: o número no começo do nome é a ordem no livro (deixe intervalo de 10 para encaixar capítulo novo). Este guia diz como escrever cada capítulo para quem nunca jogou Minecraft. Modelo pronto: capítulo "Nunca joguei Minecraft". Pesquisa que deu origem: issue #150.
 
 ## Capítulo
 
@@ -81,6 +81,12 @@ Nunca usar `&` fora de código de cor: escrever "e".
 - Marco ganha 5x o XP e o jogador **escolhe 1 de 3 itens da era** (`$eraEscolha`, prêmio `choice`), a menos que tenha `p` próprio.
 - `p`/`n` só quando o item ajuda na próxima missão (cabos antes da máquina, couro antes da mochila). Não dar item raro fora de marco.
 - `xp` fixo só em fim de capítulo ou chefe.
+
+## Como trabalhar em um capítulo
+
+1. Abra só o arquivo do capítulo em `scripts/livro/`.
+2. `powershell -File scripts/livro-ficha.ps1 <slug> [filtro]` mostra os itens do mod (id, inglês, português), as conquistas e quais capítulos já usam o mod. Não precisa abrir o jar.
+3. Um capítulo por vez, testado no jogo antes do próximo.
 
 ## Antes de mandar
 
