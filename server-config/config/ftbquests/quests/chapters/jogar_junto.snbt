@@ -23,6 +23,7 @@
 			rewards: [{ id: "6B3E42FC80AC7F9C", type: "xp", xp: 75 }, { id: "71AF7BEECB530297", table_id: 5197494948713895702L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "2F254D3BF54F421B", type: "checkmark" }]
 			x: 2d
 			y: 1.5d
@@ -33,6 +34,7 @@
 			rewards: [{ id: "08E358109C29D199", type: "xp", xp: 75 }, { id: "43744674BC22307D", table_id: 5197494948713895702L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "41D9422F66648E3C", type: "checkmark" }]
 			x: 4d
 			y: 1.5d
@@ -62,6 +64,7 @@
 			dependencies: ["7D21D0370D9584DF"]
 			id: "5441376D6D4E0E30"
 			rewards: [{ id: "59EBE8E714CB3D6C", type: "xp", xp: 15 }]
+			min_width: 220
 			tasks: [{ id: "2E2E91569C8B49DB", type: "checkmark" }]
 			x: 5d
 			y: 0d

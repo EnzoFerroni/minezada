@@ -140,7 +140,7 @@
 			dependencies: ["33993A261AD763B4"]
 			id: "281948E0C5CF0B8C"
 			rewards: [{ id: "20D3D7A9D2083452", type: "xp", xp: 60 }]
-			tasks: [{ id: "29F27C7B04978B6B", structure: "dungeons_arise:mining_system", type: "structure" }]
+			tasks: [{ id: "29F27C7B04978B6B", structure: "dungeons_arise:mining_complex", type: "structure" }]
 			x: 2d
 			y: 10d
 			hide_dependency_lines: true

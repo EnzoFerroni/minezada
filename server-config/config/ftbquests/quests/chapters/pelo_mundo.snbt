@@ -13,6 +13,7 @@
 			rewards: [{ id: "74D44EA24B7B50E2", type: "xp", xp: 150 }, { id: "5B107A1096552610", table_id: 2055784547218021831L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "3C6F872C128B95F2", type: "checkmark" }]
 			x: 0d
 			y: 5.25d
