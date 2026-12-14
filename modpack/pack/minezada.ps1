@@ -1,6 +1,6 @@
 # Roda antes de cada abertura do jogo (PreLaunchCommand da instancia, na pasta .minecraft).
 # Vem pelo pack: uma mudanca aqui chega em todos sem rodar o comando de jogar de novo (vale a partir da
-# abertura seguinte, porque o packwiz troca este arquivo enquanto ele roda).
+# mesma abertura: depois do packwiz, se este arquivo mudou, ele roda de novo a versao nova).
 # java.exe no lugar do javaw.exe: o PowerShell so espera programa de console terminar. (Start-Process -Wait
 # da "Acesso negado" quando o Prism roda este script.)
 # Perfis que sairam do pack (o packwiz nao apaga arquivo com preserve). Em 26/11 a escala virou 1 a 7 para PC e Mac.
@@ -43,7 +43,46 @@ $teclas = @(
     @('key_key.adorablehamsterpets.throw_hamster', 'key.keyboard.g', 'key.keyboard.semicolon'),
     @('key_key.buildinggadgets2.settings_menu', 'key.keyboard.g', 'key.keyboard.y:SHIFT'),
     @('key_aperture_innovations.portal_gun.pick_up', 'key.keyboard.g', 'key.keyboard.o:SHIFT'),
-    @('key_gui.xaero_pac_key_open_menu', 'key.keyboard.apostrophe', 'key.keyboard.comma')
+    @('key_gui.xaero_pac_key_open_menu', 'key.keyboard.apostrophe', 'key.keyboard.comma'),
+    # 14/12: o resto dos conflitos (B, H, C, V, K, R...): fica a acao mais usada; as raras ficam sem tecla (Controles).
+    @('key_key.fieldguide.open', 'key.keyboard.b', 'key.keyboard.f:ALT'),
+    @('key_key.bestiary.open', 'key.keyboard.b', 'key.keyboard.unknown'),
+    @('key_key.mekanism.feet_mode', 'key.keyboard.b', 'key.keyboard.unknown'),
+    @('key_key.buildprint.open', 'key.keyboard.b', 'key.keyboard.p:ALT'),
+    @('key_key.deeperdarker.boost', 'key.keyboard.b', 'key.keyboard.x:SHIFT'),
+    @('key_key.camping.open', 'key.keyboard.b', 'key.keyboard.c:ALT'),
+    @('key_key.buildinggadgets2.anchor', 'key.keyboard.h', 'key.keyboard.h:SHIFT'),
+    @('key_key.mekanism.key_hud', 'key.keyboard.h', 'key.keyboard.unknown'),
+    @('key_key.buildprint.editor_card', 'key.keyboard.h', 'key.keyboard.unknown'),
+    @('key_key.tobacconistmod.smoke_mouth_item', 'key.keyboard.h', 'key.keyboard.unknown'),
+    @('key_key.hats.open_menu', 'key.keyboard.h', 'key.keyboard.apostrophe'),
+    @('key_key.saveToolbarActivator', 'key.keyboard.c', 'key.keyboard.unknown'),
+    @('key_key.easy_villagers.cycle_trades', 'key.keyboard.c', 'key.keyboard.unknown'),
+    @('key_key.sophisticatedbackpacks.inventory_interaction', 'key.keyboard.c', 'key.keyboard.unknown'),
+    @('key_key.twilightforest.item_display_map_cycle', 'key.keyboard.c', 'key.keyboard.unknown'),
+    @('key_key.easy_villagers.pick_up', 'key.keyboard.v', 'key.keyboard.unknown'),
+    @('key_key.mekanism.head_mode', 'key.keyboard.v', 'key.keyboard.unknown'),
+    @('key_key.twilightforest.swap_hotbar', 'key.keyboard.v', 'key.keyboard.unknown'),
+    @('key_key.deeperdarker.transmit', 'key.keyboard.v', 'key.keyboard.unknown'),
+    @('key_key.dungeonconfig.open', 'key.keyboard.k', 'key.keyboard.unknown'),
+    @('key_key.justenoughstructures.open', 'key.keyboard.k', 'key.keyboard.unknown'),
+    @('key_key.buildprint.focus_held', 'key.keyboard.k', 'key.keyboard.unknown'),
+    @('key_aperture_innovations.portal_gun.reset', 'key.keyboard.r', 'key.keyboard.unknown'),
+    @('key_key.buildinggadgets2.range', 'key.keyboard.r', 'key.keyboard.r:SHIFT'),
+    @('key_key.createrailwaysnavigator.route_overlay_options', 'key.keyboard.r', 'key.keyboard.unknown'),
+    @('key_key.buildprint.editor', 'key.keyboard.g', 'key.keyboard.unknown'),
+    @('key_key.mekanism.legs_mode', 'key.keyboard.j', 'key.keyboard.unknown'),
+    @('key_key.buildprint.materials', 'key.keyboard.j', 'key.keyboard.unknown'),
+    @('key_key.mekanism.mode', 'key.keyboard.n', 'key.keyboard.n:ALT'),
+    @('key_key.buildprint.assist', 'key.keyboard.n', 'key.keyboard.unknown'),
+    @('key_key.shouldersurfing.swap_shoulder', 'key.keyboard.u', 'key.keyboard.unknown'),
+    @('key_key.buildinggadgets2.undo', 'key.keyboard.u', 'key.keyboard.u:SHIFT'),
+    @('key_ec_ad.armor', 'key.keyboard.i', 'key.keyboard.i:SHIFT'),
+    @('key_key.biologydictionary.open_handbook', 'key.keyboard.grave.accent', 'key.keyboard.unknown'),
+    @('key_key.buildprint.slice_up', 'key.keyboard.period', 'key.keyboard.unknown'),
+    @('key_key.buildprint.slice_down', 'key.keyboard.comma', 'key.keyboard.unknown'),
+    @('key_key.twilightforest.zoom', 'key.keyboard.z', 'key.keyboard.unknown'),
+    @('key_key.shouldersurfing.free_look', 'key.keyboard.left.alt', 'key.keyboard.unknown')
 )
 # Jogo em portugues por padrao: so quando ainda nao tem idioma (quem trocou para ingles continua em ingles).
 if (-not (Select-String -Path options.txt -Pattern "^lang:" -Quiet -ErrorAction SilentlyContinue)) { Add-Content options.txt "lang:pt_br" -Encoding ASCII }
@@ -184,11 +223,14 @@ $igual = try {
     $h = -join ([Security.Cryptography.SHA256]::Create().ComputeHash($b) | ForEach-Object { $_.ToString('x2') })
     $h -eq (Get-Content packwiz.json -Raw -ErrorAction Stop | ConvertFrom-Json).packFileHash.value
 } catch { $false }
+$antes = (Get-FileHash $PSCommandPath).Hash
 if (-not $env:MINEZADA_SEM_PACKWIZ -and -not $igual) {
     & $java -jar packwiz-installer-bootstrap.jar --bootstrap-no-update --bootstrap-main-jar packwiz-installer.jar -t 0 $pack
     # Sem internet ou GitHub fora: abre com os mods de antes (mundo sozinho funciona; servidor recusa se mudou).
     if ($LASTEXITCODE) { Write-Warning 'Pack nao atualizado (sem internet?): abrindo com os mods de antes.' }
 }
+# O packwiz trouxe uma versao nova deste script: roda ela agora (teclas e ajustes novos ja nesta abertura). Uma vez so.
+if (-not $env:MINEZADA_DE_NOVO -and (Get-FileHash $PSCommandPath).Hash -ne $antes) { $env:MINEZADA_DE_NOVO = 1; & $PSCommandPath @args; exit $LASTEXITCODE }
 # Mundo novo no servidor (scripts/resetar troca o mundo-id.txt): mapas e marcadores do Xaero e cache do DH do
 # mundo velho saem, senao aparecem por cima do novo. Na primeira vez so grava o id.
 # shortcut: apaga os mapas de todo servidor (Multiplayer_*), nao so o Minezada; serve enquanto o pack e so dele.

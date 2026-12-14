@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-60 capitulos, 1024 missoes. Mods: 182 ok, 0 abaixo da meta, 0 faltando, 132 sem necessidade de missao. Traducao: 32 mods abaixo de 100% em pt-BR.
+60 capitulos, 1024 missoes. Mods: 182 ok, 0 abaixo da meta, 0 faltando, 132 sem necessidade de missao. Traducao: 0 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -11,28 +11,28 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Categoria | Mod | Itens | Missoes/meta | Status | pt-BR | Capitulos |
 |---|---|---|---|---|---|---|
 | Aprender e guias | Advanced Loot Info (ALI) (`advanced-loot-info`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
-| Aprender e guias | Advanced Worldgen Info (AWI) (`advanced-worldgen-info`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 0% |  |
+| Aprender e guias | Advanced Worldgen Info (AWI) (`advanced-worldgen-info`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Akashic Tome (`akashic-tome`) | 1 | 1/1 | ok | 100% | Primeiros passos |
 | Aprender e guias | AppleSkin (`appleskin`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
-| Aprender e guias | Araxer's Bestiary (`araxers-bestiary`) | 1 | 0/3 | nao precisa (funciona sozinho ou so muda a tela) | 0% |  |
+| Aprender e guias | Araxer's Bestiary (`araxers-bestiary`) | 1 | 0/3 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Aprender e guias | Best in Pack (`cf:1733311`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Better Advancements (`better-advancements`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Aprender e guias | Better Search (`bettersearch`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Aprender e guias | BetterF3 (`betterf3`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
-| Aprender e guias | Biology Dictionary (`biology-dictionary`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 0% |  |
-| Aprender e guias | BoccHUD (`bocchud`) | 0 | 1/1 | ok | 0% | Configurar o jogo |
-| Aprender e guias | BuildPrint - Schematics & Printer (Litematica Alternative) (`buildprint`) | 3 | 0/3 | nao precisa (funciona sozinho ou so muda a tela) | 0% |  |
-| Aprender e guias | Certain Questing Additions (`certain-questing-additions`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 86% |  |
+| Aprender e guias | Biology Dictionary (`biology-dictionary`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
+| Aprender e guias | BoccHUD (`bocchud`) | 0 | 1/1 | ok | 100% | Configurar o jogo |
+| Aprender e guias | BuildPrint - Schematics & Printer (Litematica Alternative) (`buildprint`) | 3 | 0/3 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
+| Aprender e guias | Certain Questing Additions (`certain-questing-additions`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Aprender e guias | Completionist's Index (`completionists-index`) | 0 | 2/1 | ok | 100% | Colecionador, Configurar o jogo |
 | Aprender e guias | Create JEI Compat (`create-jei-compat`) | 0 | 0/1 | nao precisa (ajuda no JEI) | - |  |
-| Aprender e guias | create-blueprint-tweaks (`create-blueprint-tweaks`) | 1 | 0/3 | nao precisa (funciona sozinho ou so muda a tela) | 0% |  |
+| Aprender e guias | create-blueprint-tweaks (`create-blueprint-tweaks`) | 1 | 0/3 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Aprender e guias | Create: Bright Ponders (`create-bright-ponders`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | - |  |
-| Aprender e guias | Create: SchematicChecker (`createschematicchecker`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 0% |  |
+| Aprender e guias | Create: SchematicChecker (`createschematicchecker`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Aprender e guias | Durability Tooltip (`durability-tooltip`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Enchantment Descriptions (`enchantment-descriptions`) | 0 | 1/1 | ok | 100% | Utilidades 1: mineração e ajudas |
-| Aprender e guias | ExtraQuests [FTB Quests] (`extraquests`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 0% |  |
+| Aprender e guias | ExtraQuests [FTB Quests] (`extraquests`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Aprender e guias | Fast IP Ping (`fast-ip-ping`) | 0 | 0/1 | nao precisa (ajuda no JEI) | - |  |
-| Aprender e guias | Field Guide (`field-guide`) | 3 | 41/3 | ok | 0% | Animais, Bichos do mundo 1: domar e caçar, Construir, Cozinha e fazenda 1: o básico, Estrela da Minezada, Primeiros passos, Volta ao mundo |
+| Aprender e guias | Field Guide (`field-guide`) | 3 | 41/3 | ok | 100% | Animais, Bichos do mundo 1: domar e caçar, Construir, Cozinha e fazenda 1: o básico, Estrela da Minezada, Primeiros passos, Volta ao mundo |
 | Aprender e guias | FTB Filter System (`cf:943925`) | 1 | 0/3 | nao precisa (biblioteca) | 100% |  |
 | Aprender e guias | FTB Library (NeoForge) (`cf:404465`) | 2 | 0/3 | nao precisa (biblioteca) | 100% |  |
 | Aprender e guias | FTB Quests (NeoForge) (`cf:289412`) | 18 | 0/3 | nao precisa (o proprio livro) | 100% |  |
@@ -44,34 +44,34 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | Item Descriptions (`item-descriptions`) | 1 | 1/1 | ok | 100% | Primeiros passos |
 | Aprender e guias | Jade Addons (Neo/Forge) (`jade-addons-forge`) | 0 | 1/1 | ok | 100% | Primeiros passos |
 | Aprender e guias | Jade 🔍 (`jade`) | 0 | 1/1 | ok | 100% | Primeiros passos |
-| Aprender e guias | JEI / REI / EMI WorldGen (`jei-worldgen`) | 0 | 53/1 | ok | 0% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |
+| Aprender e guias | JEI / REI / EMI WorldGen (`jei-worldgen`) | 0 | 53/1 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |
 | Aprender e guias | JEI Crafting Tree (`jei-crafting-tree`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
-| Aprender e guias | JEI Integration: Reborn (`jei-integration-reborn`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 0% |  |
+| Aprender e guias | JEI Integration: Reborn (`jei-integration-reborn`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | JEI Trim Hider (`jei-trim-hider`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
-| Aprender e guias | JEIOptimizer (`jeioptimizer`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 0% |  |
+| Aprender e guias | JEIOptimizer (`jeioptimizer`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Advancements (JEA) (`jea`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Archaeology (`just-enough-archaeology`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Beacons Reforged (`just-enough-beacons-reforged`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Breeding (JEBr) (`justenoughbreeding`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Effect Descriptions (JEED) (`just-enough-effect-descriptions-jeed`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
-| Aprender e guias | Just Enough Freaky Additions (JEFA) (`jefa`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 0% |  |
+| Aprender e guias | Just Enough Freaky Additions (JEFA) (`jefa`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Items (JEI) (`jei`) | 0 | 1/1 | ok | 100% | Primeiros passos |
 | Aprender e guias | Just Enough Mekanism Multiblocks (`just-enough-mekanism-multiblocks`) | 0 | 53/1 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |
 | Aprender e guias | Just Enough Professions (JEP) (`just-enough-professions-jep`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Repair Materials (JERM) (`jerm`) | 0 | 0/1 | nao precisa (ajuda no JEI) | - |  |
 | Aprender e guias | Just Enough Resources (JER) (`just-enough-resources-jer`) | 0 | 1/1 | ok | 100% | Utilidades 1: mineração e ajudas |
-| Aprender e guias | Just Enough Structures (`just-enough-structures`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 0% |  |
+| Aprender e guias | Just Enough Structures (`just-enough-structures`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Mekanism: Ponders (`mekanism-ponders`) | 0 | 75/1 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |
-| Aprender e guias | Modonomicon (`modonomicon`) | 1 | 0/3 | nao precisa (biblioteca) | 99% |  |
+| Aprender e guias | Modonomicon (`modonomicon`) | 1 | 0/3 | nao precisa (biblioteca) | 100% |  |
 | Aprender e guias | More Overlays Updated (`more-overlays-updated`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | NetherPortalFix (`netherportalfix`) | 0 | 0/1 | nao precisa (ajuda no JEI) | - |  |
 | Aprender e guias | Searchables (`searchables`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
-| Aprender e guias | Sophisticated JEI Index (`sophisticated-jei-index`) | 1 | 15/3 | ok | 0% | Mochila e baús, Primeiros passos |
+| Aprender e guias | Sophisticated JEI Index (`sophisticated-jei-index`) | 1 | 15/3 | ok | 100% | Mochila e baús, Primeiros passos |
 | Aprender e guias | Tips (`tips`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | TrashSlot (`trashslot`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
-| Aprender e guias | Universal Enchantment Info (JEI/REI/EMI/RRV) (`uei`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 0% |  |
-| Aprender e guias | Useful Spyglass (`useful-spyglass`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 0% |  |
-| Aprender e guias | Visual Blueprint Materials (`visual-blueprint-materials`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 0% |  |
+| Aprender e guias | Universal Enchantment Info (JEI/REI/EMI/RRV) (`uei`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
+| Aprender e guias | Useful Spyglass (`useful-spyglass`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
+| Aprender e guias | Visual Blueprint Materials (`visual-blueprint-materials`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Aventura e chefes | Artifacts (`artifacts`) | 49 | 5/5 | ok | 100% | Masmorras e tesouros |
 | Aventura e chefes | Better Archeology (`better-archeology`) | 92 | 5/5 | ok | 100% | Explorar |
 | Aventura e chefes | Jonn's Trophies (`jonns-trophies`) | 1 | 3/3 | ok | 100% | Utilidades 2: trocas, vilas e música |
@@ -88,8 +88,8 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Biomas, terreno e cavernas | Tectonic (`tectonic`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Biomas, terreno e cavernas | Terralith (`terralith`) | 0 | 10/1 | ok | 100% | Cozinha e fazenda 1: o básico, Volta ao mundo |
 | Biomas, terreno e cavernas | YUNG's Cave Biomes (`yungs-cave-biomes`) | 32 | 5/5 | ok | 100% | Volta ao mundo |
-| Comida e fazenda | [Let's Do] Camping (`lets-do-camping`) | 48 | 7/5 | ok | 0% | Explorar |
-| Comida e fazenda | [Let's Do] HerbalBrews (`lets-do-herbalbrews`) | 45 | 10/5 | ok | 0% | Cozinha e fazenda 1: o básico, Primeiros passos |
+| Comida e fazenda | [Let's Do] Camping (`lets-do-camping`) | 48 | 7/5 | ok | 100% | Explorar |
+| Comida e fazenda | [Let's Do] HerbalBrews (`lets-do-herbalbrews`) | 45 | 10/5 | ok | 100% | Cozinha e fazenda 1: o básico, Primeiros passos |
 | Comida e fazenda | [Let's Do] Vinery (`lets-do-vinery`) | 182 | 10/10 | ok | 100% | Cozinha e fazenda 3: vinho, sushi e pesca |
 | Comida e fazenda | Botany Pots (`botany-pots`) | 183 | 4/4 | ok | 100% | Cozinha e fazenda 2: receitas e armários |
 | Comida e fazenda | Cooking for Blockheads (`cf:231484`) | 146 | 6/5 | ok | 100% | Cozinha e fazenda 1: o básico, Cozinha e fazenda 2: receitas e armários |
@@ -159,9 +159,9 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Estruturas | Explorify (`explorify`) | 0 | 2/1 | ok | - | Pelo mundo |
 | Estruturas | Formations Nether (`formations-nether`) | 0 | 1/1 | ok | - | Nether e End |
 | Estruturas | MES - Moog's End Structures (`mes-moogs-end-structures`) | 0 | 1/1 | ok | 100% | Nether e End |
-| Estruturas | MMV - Moog's Missing Villages (`mmv-moogs-missing-villages`) | 0 | 1/1 | ok | 31% | Explorar |
+| Estruturas | MMV - Moog's Missing Villages (`mmv-moogs-missing-villages`) | 0 | 1/1 | ok | 100% | Explorar |
 | Estruturas | MNS - Moog's Nether Structures (`mns-moogs-nether-structures`) | 0 | 1/1 | ok | 100% | Nether e End |
-| Estruturas | MP - Moog's Paths (`mp-moogs-paths`) | 0 | 1/1 | ok | 0% | Explorar |
+| Estruturas | MP - Moog's Paths (`mp-moogs-paths`) | 0 | 1/1 | ok | 100% | Explorar |
 | Estruturas | MVS - Moog's Voyager Structures (`moogs-voyager-structures`) | 0 | 1/1 | ok | 100% | Pelo mundo |
 | Estruturas | Repurposed Structures - Neoforge/Forge (`repurposed-structures-forge`) | 0 | 1/1 | ok | 100% | Nether e End |
 | Estruturas | Structory (`structory`) | 0 | 2/1 | ok | - | Pelo mundo |
@@ -207,11 +207,11 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Mobs e animais | Creeper Overhaul (`creeper-overhaul`) | 18 | 3/3 | ok | 100% | Bichos do mundo 2: monstros e perigos |
 | Mobs e animais | Critters and Companions (`critters-and-companions`) | 39 | 6/5 | ok | 100% | Animais, Bichos do mundo 1: domar e caçar |
 | Mobs e animais | Dragon Mounts Remastered (`dmr`) | 2 | 4/3 | ok | 100% | Animais, Bichos do mundo 1: domar e caçar |
-| Mobs e animais | Easy Mob Farm (`easy-mob-farm`) | 67 | 7/4 | ok | 68% | Bichos em um bloco |
+| Mobs e animais | Easy Mob Farm (`easy-mob-farm`) | 67 | 7/4 | ok | 100% | Bichos em um bloco |
 | Mobs e animais | Easy Villagers (`easy-villagers`) | 10 | 7/3 | ok | 100% | Bichos em um bloco |
 | Mobs e animais | Friends&Foes (Forge/NeoForge) (`cf:602059`) | 83 | 6/5 | ok | 100% | Animais, Bichos do mundo 2: monstros e perigos |
 | Mobs e animais | Guard Villagers (`guard-villagers`) | 4 | 3/3 | ok | 100% | Utilidades 2: trocas, vilas e música |
-| Mobs e animais | Mob Capturing Tool (`cf:630272`) | 1 | 1/1 | ok | 0% | Bichos em um bloco |
+| Mobs e animais | Mob Capturing Tool (`cf:630272`) | 1 | 1/1 | ok | 100% | Bichos em um bloco |
 | Mobs e animais | Mowzie's Mobs (`mowzies-mobs`) | 57 | 6/5 | ok | 100% | Bichos do mundo 2: monstros e perigos, Caçador de chefes |
 | Mobs e animais | Naturalist (`naturalist`) | 151 | 15/10 | ok | 100% | Animais, Bichos do mundo 1: domar e caçar, Estrela da Minezada |
 | Mobs e animais | Nyf's Spiders (`nyfs-spiders`) | 0 | 1/1 | ok | - | Bichos do mundo 2: monstros e perigos |
@@ -221,26 +221,26 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Mobs e animais | VillagersPlus (`villagersplus`) | 18 | 3/3 | ok | 100% | Utilidades 2: trocas, vilas e música |
 | Qualidade de vida | Bartering Station (`bartering-station`) | 1 | 3/3 | ok | 100% | Utilidades 2: trocas, vilas e música |
 | Qualidade de vida | Better Beds (`better-beds`) | 0 | 1/1 | ok | - | Utilidades 1: mineração e ajudas |
-| Qualidade de vida | Better Statistics Screen (`better-stats`) | 0 | 1/1 | ok | 38% | Configurar o jogo |
+| Qualidade de vida | Better Statistics Screen (`better-stats`) | 0 | 1/1 | ok | 100% | Configurar o jogo |
 | Qualidade de vida | Boat Break Fix (`boat-break-fix`) | 0 | 1/1 | ok | - | Utilidades 1: mineração e ajudas |
 | Qualidade de vida | Carry On (`carry-on`) | 0 | 1/1 | ok | 100% | Primeiros passos |
 | Qualidade de vida | Clumps (`clumps`) | 0 | 0/1 | nao precisa (desempenho) | - |  |
 | Qualidade de vida | Comforts (`comforts`) | 34 | 5/5 | ok | 100% | Explorar, Utilidades 1: mineração e ajudas |
 | Qualidade de vida | Corpse (`corpse`) | 0 | 1/1 | ok | 100% | Primeiros passos |
 | Qualidade de vida | Cut Through (`cut-through`) | 0 | 1/1 | ok | - | Utilidades 1: mineração e ajudas |
-| Qualidade de vida | Death Finder (`death-finder`) | 0 | 1/1 | ok | 0% | Utilidades 1: mineração e ajudas |
+| Qualidade de vida | Death Finder (`death-finder`) | 0 | 1/1 | ok | 100% | Utilidades 1: mineração e ajudas |
 | Qualidade de vida | Double Doors (`double-doors`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | - |  |
 | Qualidade de vida | Easy Anvils (`easy-anvils`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Qualidade de vida | Easy Magic (`easy-magic`) | 0 | 1/1 | ok | 100% | Utilidades 1: mineração e ajudas |
 | Qualidade de vida | Emotecraft (`emotecraft`) | 0 | 1/1 | ok | 100% | Jogar junto |
 | Qualidade de vida | Enchanted Book Redesign (`enchanted-book-redesign`) | 0 | 1/1 | ok | - | Utilidades 1: mineração e ajudas |
-| Qualidade de vida | Enchantment Transfer (`enchantment-transfer`) | 0 | 1/1 | ok | 0% | Utilidades 1: mineração e ajudas |
+| Qualidade de vida | Enchantment Transfer (`enchantment-transfer`) | 0 | 1/1 | ok | 100% | Utilidades 1: mineração e ajudas |
 | Qualidade de vida | Grind enchantments (`grind-enchantments`) | 0 | 1/1 | ok | - | Utilidades 1: mineração e ajudas |
 | Qualidade de vida | Item Borders (`item-borders`) | 0 | 1/1 | ok | - | Configurar o jogo |
 | Qualidade de vida | Leaves Be Gone (`leaves-be-gone`) | 0 | 1/1 | ok | - | Utilidades 1: mineração e ajudas |
-| Qualidade de vida | Legendary Tooltips (`legendary-tooltips`) | 0 | 1/1 | ok | 0% | Configurar o jogo |
-| Qualidade de vida | Reach Behind (`reach-behind`) | 0 | 1/1 | ok | 0% | Utilidades 1: mineração e ajudas |
-| Qualidade de vida | Shoulder Surfing Reloaded (`shoulder-surfing-reloaded`) | 0 | 1/1 | ok | 0% | Configurar o jogo |
+| Qualidade de vida | Legendary Tooltips (`legendary-tooltips`) | 0 | 1/1 | ok | 100% | Configurar o jogo |
+| Qualidade de vida | Reach Behind (`reach-behind`) | 0 | 1/1 | ok | 100% | Utilidades 1: mineração e ajudas |
+| Qualidade de vida | Shoulder Surfing Reloaded (`shoulder-surfing-reloaded`) | 0 | 1/1 | ok | 100% | Configurar o jogo |
 | Qualidade de vida | Trade Cycling (`trade-cycling`) | 0 | 1/1 | ok | 100% | Utilidades 1: mineração e ajudas |
 | Qualidade de vida | Visual Workbench (`visual-workbench`) | 0 | 1/1 | ok | 100% | Utilidades 1: mineração e ajudas |
 | Servidor e login | BlueMap (`bluemap`) | 0 | 0/1 | nao precisa (servidor, login ou skin) | - |  |

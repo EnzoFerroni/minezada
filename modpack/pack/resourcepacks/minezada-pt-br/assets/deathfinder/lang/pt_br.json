@@ -1,0 +1,16 @@
+{
+  "death.message.dimension": "na dimensão %s",
+  "death.message.distance.blocks": "a %s blocos de distância",
+  "death.message.distance.close": "muito perto",
+  "death.message.distance.dimension": "muito longe",
+  "death.message.position": "em %s",
+  "death.message.teleport.already_used": "Você já se teletransportou para um ponto de morte",
+  "death.message.teleport.missing_permissions": "Você não tem permissão para se teletransportar",
+  "death.message.teleport.not_most_recent": "Este não é o seu ponto de morte mais recente",
+  "death.message.teleport.not_yours": "Este não é o seu ponto de morte",
+  "death.message.teleport.other_problem": "Teletransportar para pontos de morte não é permitido neste servidor",
+  "death.message.teleport.too_long_ago": "Esta morte aconteceu há muito tempo",
+  "death.screen.position": "X: %s Y: %s Z: %s",
+  "item.minecraft.recovery_compass.dimension": "Dimensão: %s",
+  "item.minecraft.recovery_compass.position": "X: %s Y: %s Z: %s"
+}
