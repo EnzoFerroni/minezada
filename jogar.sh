@@ -222,6 +222,9 @@ fi
 echo "$hash" > "$inst/minezada-zip.txt"
 fi
 rm -rf "$tmp"
+# Script de antes de abrir sempre o da main: mudanca no pack vale ja nesta abertura (o packwiz so traria na seguinte).
+curl -fsSL --max-time 15 -o "$inst/.minecraft/minezada.sh.novo" https://raw.githubusercontent.com/EnzoFerroni/minezada/main/modpack/pack/minezada.sh \
+  && mv -f "$inst/.minecraft/minezada.sh.novo" "$inst/.minecraft/minezada.sh" || rm -f "$inst/.minecraft/minezada.sh.novo"
 
 # 4. Atalho opcional na Mesa (Mac). Quem ja tem o atalho ganha a versao nova sem pergunta.
 # O atalho baixa este script a cada abertura (--abrir) e atualiza o que mudou; sem internet, abre o launcher direto.
