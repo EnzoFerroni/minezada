@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-59 capitulos, 1006 missoes. Mods: 182 ok, 0 abaixo da meta, 0 faltando, 132 sem necessidade de missao. Traducao: 32 mods abaixo de 100% em pt-BR.
+60 capitulos, 1024 missoes. Mods: 182 ok, 0 abaixo da meta, 0 faltando, 132 sem necessidade de missao. Traducao: 32 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -201,7 +201,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Mobs e animais | [Let's Do] WilderNature (`lets-do-wildernature`) | 53 | 6/5 | ok | 100% | Animais, Bichos do mundo 1: domar e caçar |
 | Mobs e animais | Adorable Hamster Pets (`adorable-hamster-pets`) | 54 | 19/5 | ok | 100% | Animais, Construir, Cozinha e fazenda 1: o básico, Cozinha e fazenda 2: receitas e armários, Volta ao mundo |
 | Mobs e animais | Alex's Mobs Continued (`cf:1635121`) | 294 | 12/10 | ok | 100% | Animais, Bichos do mundo 1: domar e caçar, Estrela da Minezada |
-| Mobs e animais | Aquaculture 2 (`aquaculture`) | 129 | 5/5 | ok | 100% | Cozinha e fazenda 3: vinho, sushi e pesca |
+| Mobs e animais | Aquaculture 2 (`aquaculture`) | 129 | 23/5 | ok | 100% | Cozinha e fazenda 3: vinho, sushi e pesca, Pesca 2: anzóis e tesouros |
 | Mobs e animais | Aquamirae (`aquamirae`) | 80 | 6/5 | ok | 100% | Bichos do mundo 2: monstros e perigos, Caçador de chefes |
 | Mobs e animais | Archie's Dinosaurs (`archies-dinosaurs`) | 78 | 6/5 | ok | 100% | Animais, Bichos do mundo 1: domar e caçar |
 | Mobs e animais | Creeper Overhaul (`creeper-overhaul`) | 18 | 3/3 | ok | 100% | Bichos do mundo 2: monstros e perigos |

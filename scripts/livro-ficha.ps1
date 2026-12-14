@@ -2,6 +2,7 @@
 # ja usa o mod. Le os jars de tools/jars (baixados pelo montar-pack). Uso: livro-ficha.ps1 <slug> [filtro]
 param([Parameter(Mandatory)] [string] $Slug, [string] $Filtro = '')
 $ErrorActionPreference = 'Stop'
+[Console]::OutputEncoding = [Text.Encoding]::UTF8
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 $root = Split-Path $PSScriptRoot -Parent
 $toml = [IO.File]::ReadAllText((Join-Path $root "modpack/pack/mods/$Slug.pw.toml"))
