@@ -563,13 +563,17 @@ finally {
             Write-Warning "Falha ao enviar o mundo. Trava mantida em $eu; rode de novo nesta maquina."
         }
         else {
-            Move-Item -Force "$estado.tmp" $estado
-            Set-Content (Join-Path $sync 'mundo.sha256') (Get-FileHash $estado).Hash
-            # Guarda os 3 ultimos mundos com data, caso um envio saia corrompido (o GitHub guarda mais 6).
+            # Guarda os 3 mundos anteriores, caso um envio saia corrompido (o GitHub guarda mais 6). O anterior e
+            # movido, nao copiado: o Drive so renomeia, sem subir o mundo duas vezes nem encher a lixeira.
             # Apaga a sessao-atual que versoes antigas do script deixavam no Drive (a foto de 30 min agora so vai ao GitHub).
             $bk = Join-Path $sync 'backups'
             New-Item -ItemType Directory -Force $bk | Out-Null
-            Copy-Item $estado (Join-Path $bk "mundo-$(Get-Date -Format yyyyMMdd-HHmm).tar.gz")
+            if (Test-Path $estado) {
+                $antes = (Get-Item $estado).LastWriteTime.ToString('yyyyMMdd-HHmm')
+                Move-Item -Force $estado (Join-Path $bk "mundo-$antes.tar.gz")
+            }
+            Move-Item -Force "$estado.tmp" $estado
+            Set-Content (Join-Path $sync 'mundo.sha256') (Get-FileHash $estado).Hash
             Get-ChildItem $bk -Filter 'mundo-*.tar.gz' | Sort-Object Name -Descending | Select-Object -Skip 3 | Remove-Item
             Remove-Item (Join-Path $bk 'sessao-atual.tar.gz') -ErrorAction SilentlyContinue
             Remove-Item $lock

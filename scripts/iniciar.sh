@@ -404,13 +404,14 @@ enviar_mundo() {
   for f in world ops.json whitelist.json banned-players.json banned-ips.json; do [ -e "$server/$f" ] && itens+=("$f"); done
   # COPYFILE_DISABLE: o tar do macOS nao embute arquivos ._* (metadados) que iriam parar no Windows.
   if COPYFILE_DISABLE=1 tar -czf "$estado.tmp" -C "$server" "${itens[@]}"; then
-    mv -f "$estado.tmp" "$estado"
-    sha256 "$estado" > "$SYNC_DIR/mundo.sha256"
-    # Guarda os 3 ultimos mundos com data, caso um envio saia corrompido (o GitHub guarda mais 6).
+    # Guarda os 3 mundos anteriores, caso um envio saia corrompido (o GitHub guarda mais 6). O anterior e movido,
+    # nao copiado: o Drive so renomeia, sem subir o mundo duas vezes nem encher a lixeira.
     # Apaga a sessao-atual que versoes antigas do script deixavam no Drive (a foto de 30 min agora so vai ao GitHub).
     mkdir -p "$SYNC_DIR/backups"
-    cp "$estado" "$SYNC_DIR/backups/mundo-$(date +%Y%m%d-%H%M).tar.gz"
-    ls -1 "$SYNC_DIR"/backups/mundo-*.tar.gz | sort -r | tail -n +4 | while read -r f; do rm -f "$f"; done
+    [ ! -f "$estado" ] || mv -f "$estado" "$SYNC_DIR/backups/mundo-$(date -r "$estado" +%Y%m%d-%H%M).tar.gz"
+    mv -f "$estado.tmp" "$estado"
+    sha256 "$estado" > "$SYNC_DIR/mundo.sha256"
+    ls -1 "$SYNC_DIR"/backups/mundo-*.tar.gz 2>/dev/null | sort -r | tail -n +4 | while read -r f; do rm -f "$f"; done || true
     rm -f "$SYNC_DIR/backups/sessao-atual.tar.gz"
     rm -f "$SYNC_DIR/host.lock"
     echo "Pronto. Outro host ja pode iniciar."
