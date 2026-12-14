@@ -1,0 +1,8 @@
+name = "Visual Blueprint Materials"
+filename = "create_qbp-neoforge-1.21.1-1.2.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Vz1gqZy0/versions/mX43MLJP/create_qbp-neoforge-1.21.1-1.2.1.jar"
+hash-format = "sha1"
+hash = "5b2f19785d1ea4fe027c9b9b6a750e68593062b8"

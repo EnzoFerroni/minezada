@@ -1,0 +1,8 @@
+name = "Useful Spyglass"
+filename = "usefulspyglass-neoforge-1.21.1-1.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XwvK7Tzg/versions/z8KTN2Qn/usefulspyglass-neoforge-1.21.1-1.0.2.jar"
+hash-format = "sha1"
+hash = "3d5a19f762bb098900066b4d8ec34654e92cb24b"

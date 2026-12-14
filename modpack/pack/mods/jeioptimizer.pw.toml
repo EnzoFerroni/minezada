@@ -1,0 +1,8 @@
+name = "JEIOptimizer"
+filename = "jeioptimizer-1.21.1-1.2.3-19.76.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/GRvMb5oF/versions/EaulIFkA/jeioptimizer-1.21.1-1.2.3-19.76.jar"
+hash-format = "sha1"
+hash = "e9e76c0d03172bf43ab20fa819b36c3115fc8ccf"

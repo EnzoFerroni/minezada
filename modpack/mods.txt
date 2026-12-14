@@ -29,6 +29,28 @@ guideme | Biblioteca de livros de guia (com cenas 3D) usada por alguns mods.
 modonomicon | Biblioteca de livros de guia usada por alguns mods.
 guide-shelf | Botão no inventário para abrir os livros de guia dos mods sem carregar o livro.
 item-descriptions | Segure Ctrl com o mouse em um item, bloco ou bicho e veja uma explicação curta do que ele faz.
+mekanism-ponders | Animações que mostram passo a passo como montar e usar as máquinas do Mekanism (segure W no item).
+jei-worldgen | No JEI, mostra em que altura e bioma cada minério e estrutura aparecem.
+field-guide | Enciclopédia de plantas, bichos e monstros: olhe para eles com a luneta para descobrir e colecionar.
+araxers-bestiary | Guia de cada mob: vida, dano, onde nasce e o que deixa cair.
+biology-dictionary | Dicionário dos bichos do jogo e dos mods, com informações de cada um.
+useful-spyglass | Olhar um bicho ou jogador com a luneta mostra a vida e outras informações dele.
+jeioptimizer | Deixa o JEI mais rápido para montar a lista de itens ao entrar no mundo.
+just-enough-structures | No JEI, lista todas as estruturas do jogo e dos mods, com o que tem em cada uma.
+advanced-worldgen-info | No JEI, mais detalhes de onde cada coisa aparece no mundo.
+create-jei-compat | Mostra melhor no JEI as receitas das máquinas do Create.
+uei | No JEI, explica cada encantamento: níveis, itens que aceitam e com quais não combina.
+jei-integration-reborn | Mais dicas no texto dos itens (comida, ferramenta, durabilidade e outros).
+jefa | Sete categorias novas no JEI (como compostar, combustível, pá na grama e outras).
+jerm | No JEI, mostra com que material consertar cada item na bigorna.
+sophisticated-jei-index | Leva os itens de uma receita do JEI direto da mochila.
+jei-trim-hider | Esconde do JEI as milhares de combinações de armadura com acabamento.
+forgematica | Mostra um esquema (.litematic ou .nbt) como fantasma no mundo para construir bloco por bloco, com lista de materiais.
+buildprint | Construa qualquer esquema no sobrevivência: um fantasma no mundo mostra o que falta e onde colocar.
+createschematicchecker | Corrige problemas de esquemas do Create e dos addons (blocos que não saíam no Schematicannon).
+create-blueprint-tweaks | Melhorias no Blueprint do Create (copiar e preencher receitas mais fácil).
+visual-blueprint-materials | Lista visual dos materiais que faltam para um esquema do Create, conferindo o inventário.
+create-bright-ponders | Deixa as animações Ponder do Create sempre claras, fáceis de ver.
 more-overlays-updated | Por tecla, marca no chão onde monstros podem nascer (lugar escuro) e mostra as bordas dos chunks.
 betterf3 | Tela do F3 organizada e colorida, mais fácil de ler.
 bocchud | Mostra na tela coordenadas, direção, bioma, velocidade e outras informações que você escolher (versão do MiniHUD). Aperte H para ligar e H+C para escolher o que aparece.

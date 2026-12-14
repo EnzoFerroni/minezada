@@ -36,6 +36,11 @@ hash = "f779495a23d9fa1c80a941d6790db86f7cabedaca1b8e3331b4d6235cfcf1209"
 metafile = true
 
 [[files]]
+file = "mods/advanced-worldgen-info.pw.toml"
+hash = "9455ecc1e8a41422ae808a7aff00d9e9535246188d1214cd85aa949afea3125f"
+metafile = true
+
+[[files]]
 file = "mods/aether.pw.toml"
 hash = "ee0793ec5d025f9101737934684bd5a16ca64843f460df7053b05c9a5f8830cb"
 metafile = true
@@ -106,6 +111,11 @@ hash = "07e57c4bcd6676948c04ecdbbfa93da85424f156f8f11bf9a358756bd2d429c7"
 metafile = true
 
 [[files]]
+file = "mods/araxers-bestiary.pw.toml"
+hash = "30eedb7ef82c94c6e0fce0936ed91e4ee8da1c7a90a346349ce89f3c48dbef6f"
+metafile = true
+
+[[files]]
 file = "mods/archies-dinosaurs.pw.toml"
 hash = "af8c93247bd58f4f6ff64121d07c140af5a14cf01de9e3293887f2b89172069f"
 metafile = true
@@ -118,6 +128,11 @@ metafile = true
 [[files]]
 file = "mods/artifacts.pw.toml"
 hash = "ba312d0e92fc59786dd7d4d08197ddda52ab10049450e5332610d262c8a4466c"
+metafile = true
+
+[[files]]
+file = "mods/asphodel-api.pw.toml"
+hash = "66238662b0341ba93bb88045b30c4a3d30f8c263de018348f971f1d51ef02cbb"
 metafile = true
 
 [[files]]
@@ -196,6 +211,11 @@ hash = "49f25a6dfce4910b7065cf38fb75f92a37c7e566db63f14d2158f380d946195c"
 metafile = true
 
 [[files]]
+file = "mods/biology-dictionary.pw.toml"
+hash = "0ea8eb5d325d5005674e4c52f3fcde22f210a0c55a70f22dc96f93a3a2e94d36"
+metafile = true
+
+[[files]]
 file = "mods/biomes-o-plenty.pw.toml"
 hash = "a87d279e84e6abc8b7d682ce806235c3338b1a8c459bc219178051c99b748571"
 metafile = true
@@ -228,6 +248,11 @@ metafile = true
 [[files]]
 file = "mods/building-gadgets.pw.toml"
 hash = "ca46a93db74816eeeb181f88ffaf42a295f28835a20398f01cccff7d41c839c1"
+metafile = true
+
+[[files]]
+file = "mods/buildprint.pw.toml"
+hash = "9f88da9086febf03e08278865e1fcd89e39f3b9f4857fc9c44e6ebeed4b0e836"
 metafile = true
 
 [[files]]
@@ -346,6 +371,16 @@ hash = "5c468fde9301c74eca1d5bda7fd367ccc5152ccf0b5798e28280b3851d1aec2a"
 metafile = true
 
 [[files]]
+file = "mods/create-blueprint-tweaks.pw.toml"
+hash = "459d48b8bad24bdf9af5b860fdecb61352d7c8c7ef13684d49c652724d7d76dc"
+metafile = true
+
+[[files]]
+file = "mods/create-bright-ponders.pw.toml"
+hash = "769127dcda7a4cc5a95d364aebe88c2764362574436cc00bb91f99d8ee822019"
+metafile = true
+
+[[files]]
 file = "mods/create-central-kitchen.pw.toml"
 hash = "fc48a65d1cb1c11a410bad02de3d4758b511597962acbf8a41a70937ecffc83f"
 metafile = true
@@ -386,6 +421,11 @@ hash = "eac04f1f1aa008c77bb12c5e71e0932b39950a8b82a267bd903125125a3a67c2"
 metafile = true
 
 [[files]]
+file = "mods/create-jei-compat.pw.toml"
+hash = "8f017d26443ecff729dcf7bbecefc74e4d1fe500e5795777191dda6ef9d621ca"
+metafile = true
+
+[[files]]
 file = "mods/create-jetpack.pw.toml"
 hash = "dec822b9d9f03600a4823bce191597989c1e803edd2f1d607c995450b6e6623e"
 metafile = true
@@ -408,6 +448,11 @@ metafile = true
 [[files]]
 file = "mods/createbetterfps.pw.toml"
 hash = "4a5f7a1eb43a685b82d5feeda80a9e577965bdc1308ce75490f61edb9bc195af"
+metafile = true
+
+[[files]]
+file = "mods/createschematicchecker.pw.toml"
+hash = "d7a16198b0fc4abcfb47b3789e282f00ed03c00d933e93922cddf28fc3e2f7ec"
 metafile = true
 
 [[files]]
@@ -641,6 +686,16 @@ hash = "4c13074da31dae6cb05af0e0693390f8c20c4b7cf9208b63e7800fffdcaa233e"
 metafile = true
 
 [[files]]
+file = "mods/field-guide.pw.toml"
+hash = "75030e8f1e1bcbfd880a6d8d3ac4da0464a082466d4a53d3b9c1be6c2ed2a3cf"
+metafile = true
+
+[[files]]
+file = "mods/forgematica.pw.toml"
+hash = "08fb1c7b25eadf67e716421368dc0b319eed69c43574b4aff0835f8b414d8f3c"
+metafile = true
+
+[[files]]
 file = "mods/formations.pw.toml"
 hash = "f4dab5047bfef880e8e515d61ea8804b290da911feeb01d3bc535e153a097c10"
 metafile = true
@@ -776,6 +831,11 @@ hash = "b1b3480b3e2aef3f3a876d91eae5a35f82a76394bf27043b37cb64d615579120"
 metafile = true
 
 [[files]]
+file = "mods/immersive-overlays.pw.toml"
+hash = "b71b8fe9fe72c3c7ea08dc40c21cf01b3dd2324edff1232351439bd85537fd52"
+metafile = true
+
+[[files]]
 file = "mods/incendium.pw.toml"
 hash = "9afc05e4e90e14dccb89d3cc34af2fb9b189ce86967fce980b07aa138240887d"
 metafile = true
@@ -812,7 +872,7 @@ metafile = true
 
 [[files]]
 file = "mods/item-descriptions.pw.toml"
-hash = "8bd80682df0c0c623f8680662cb6ceb45db2a78c8032c14f655ba2a446f53946"
+hash = "d1bc1837a07dfc8c631c3db4f2fab3d33c5ae8ba2f98de16aef57afd931584e3"
 metafile = true
 
 [[files]]
@@ -831,6 +891,11 @@ hash = "f8e7818188363101f75329eaabe5c3ea5e2d1c3e6c0ba5c9dd9b64bac792d6b6"
 metafile = true
 
 [[files]]
+file = "mods/jefa.pw.toml"
+hash = "26662cc1062e15dd8b6dee6b7ebcdd99a369d89e38f4309036e5e753f811764c"
+metafile = true
+
+[[files]]
 file = "mods/jei.pw.toml"
 hash = "7718617b38c1d0985a6d701b7247357e9860d6d8495d83a72bfd68105200db62"
 metafile = true
@@ -838,6 +903,31 @@ metafile = true
 [[files]]
 file = "mods/jei-crafting-tree.pw.toml"
 hash = "a9f20cd74c21e970580973b04620daf2339dee602ca4dbe3c305e9c624f92351"
+metafile = true
+
+[[files]]
+file = "mods/jei-integration-reborn.pw.toml"
+hash = "5984940dd47e3208b8a1f64ce117e412439ab304256695a4c9507f856f0ee0be"
+metafile = true
+
+[[files]]
+file = "mods/jei-trim-hider.pw.toml"
+hash = "1981af386451458fda71acf60ed6145306aee0d465aa5408400d86436c02fcba"
+metafile = true
+
+[[files]]
+file = "mods/jei-worldgen.pw.toml"
+hash = "f34df37c70d2a1599016c177cc4ec6ec3039f3115b1e300a2210295d9c779dba"
+metafile = true
+
+[[files]]
+file = "mods/jeioptimizer.pw.toml"
+hash = "fa5d57d8dfef93e079168ce096533dfc034c5e29b535490edc2eae1e3de0f367"
+metafile = true
+
+[[files]]
+file = "mods/jerm.pw.toml"
+hash = "ccd57bb0e35428c754d6cf0a86b3e45c645dfd0a2dec8f5e231b82129f7ae1a6"
 metafile = true
 
 [[files]]
@@ -873,6 +963,11 @@ metafile = true
 [[files]]
 file = "mods/just-enough-resources-jer.pw.toml"
 hash = "d7d1ed62baa783e5bff07390c9a15a0576c29233df0441f485d43c7fa23f6bb5"
+metafile = true
+
+[[files]]
+file = "mods/just-enough-structures.pw.toml"
+hash = "0a87bc0338b3a70ea9585318fb40b048272b8c6426beebf4672ec046277567eb"
 metafile = true
 
 [[files]]
@@ -1023,6 +1118,11 @@ metafile = true
 [[files]]
 file = "mods/mekanism-generators.pw.toml"
 hash = "a56428e8411cf1b5ffebc01c2442c0410a8de32c0b7ff181df801665f1dbc2e1"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-ponders.pw.toml"
+hash = "fa5913a17c084f6132d752ca826e6c258fb758b93b26959a5d50f03a13d78778"
 metafile = true
 
 [[files]]
@@ -1376,6 +1476,11 @@ hash = "0f52ef4a4492dc9fabbb22e81d46dc75af7cb16057c6134d4de0d9fac85adbcd"
 metafile = true
 
 [[files]]
+file = "mods/sophisticated-jei-index.pw.toml"
+hash = "c1f930d58868659abf0ce48eab8da3c0b2ec50a3f05144d043a703624c2edc9b"
+metafile = true
+
+[[files]]
 file = "mods/sophisticated-storage.pw.toml"
 hash = "0dd8fd7b0c61f568333b605992abed50d28e4e33f24c714dc3ba47c18625c5bf"
 metafile = true
@@ -1521,8 +1626,18 @@ hash = "79af1f1da0ce1d74c7cec23e72d28d3eed45baf6ffc27b732800b6988522b534"
 metafile = true
 
 [[files]]
+file = "mods/uei.pw.toml"
+hash = "1e061d90bc77ade947e97e6fa2fc4aa8dddaa827580ef06a9aff3c991d34d620"
+metafile = true
+
+[[files]]
 file = "mods/underlay.pw.toml"
 hash = "568b7aa0c62e8dc5170257f155070e4c958525076d55abe6d67422974bafd8be"
+metafile = true
+
+[[files]]
+file = "mods/useful-spyglass.pw.toml"
+hash = "ebabd465614493c0dc76ae0a080a0fa50469cdb3ba5a92d34044fc04c1ef4cab"
 metafile = true
 
 [[files]]
@@ -1543,6 +1658,11 @@ metafile = true
 [[files]]
 file = "mods/villagerstradingplus.pw.toml"
 hash = "cca0ad64d725979c86b001ecd8bc91870e71bc01e08afdcf6dea2def32425c17"
+metafile = true
+
+[[files]]
+file = "mods/visual-blueprint-materials.pw.toml"
+hash = "4e746800bb04417f36a47a9a322b05acb4c9c4f40da74e26979ced1d48dd443c"
 metafile = true
 
 [[files]]
@@ -2059,12 +2179,20 @@ hash = "8a13467bbf686a8cb225d9adecbe040d935fd8521cc162cf9600fa32d7177dda"
 preserve = true
 
 [[files]]
+file = "moonlight-global-datapacks/minezada-chapeus/data/minecraft/tags/function/load.json"
+hash = "43fc91ee91276f528854220b10845cc5e1a1693df2a3caaf39f07471e5b46d5e"
+
+[[files]]
 file = "moonlight-global-datapacks/minezada-chapeus/data/minezada/advancement/chapeus.json"
 hash = "33983343f13addf446d90126b71ec4824028883830287c4fe54690d963f7dad0"
 
 [[files]]
 file = "moonlight-global-datapacks/minezada-chapeus/data/minezada/function/chapeus.mcfunction"
 hash = "456d0986874537436b04e718873d92ba6178dc76f3da0da736354e049cab6fa1"
+
+[[files]]
+file = "moonlight-global-datapacks/minezada-chapeus/data/minezada/function/chapeus_mobs.mcfunction"
+hash = "0e264ae4cd8684c48a93432c7d5a6acd841034c515f4de0bd4db89b35c141ed5"
 
 [[files]]
 file = "moonlight-global-datapacks/minezada-chapeus/pack.mcmeta"

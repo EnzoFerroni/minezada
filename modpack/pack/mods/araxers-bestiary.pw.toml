@@ -1,0 +1,8 @@
+name = "Araxer's Bestiary"
+filename = "AraxersBestiary-1.21.1-neoforge-2.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/KAz571bx/versions/bS52Wb0j/AraxersBestiary-1.21.1-neoforge-2.1.0.jar"
+hash-format = "sha1"
+hash = "a8d8a2494f0b70e3a693e8f1a84778cdc9ed4d28"
