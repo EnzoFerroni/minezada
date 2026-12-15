@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-73 capitulos, 1341 missoes. Mods: 212 ok, 0 abaixo da meta, 0 faltando, 135 sem necessidade de missao. Traducao: 6 mods abaixo de 100% em pt-BR.
+74 capitulos, 1361 missoes. Mods: 212 ok, 0 abaixo da meta, 0 faltando, 135 sem necessidade de missao. Traducao: 6 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -44,7 +44,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | Item Descriptions (`item-descriptions`) | 1 | 1/1 | ok | 100% | Primeiros passos |
 | Aprender e guias | Jade Addons (Neo/Forge) (`jade-addons-forge`) | 0 | 1/1 | ok | 100% | Primeiros passos |
 | Aprender e guias | Jade 🔍 (`jade`) | 0 | 1/1 | ok | 100% | Primeiros passos |
-| Aprender e guias | JEI / REI / EMI WorldGen (`jei-worldgen`) | 0 | 53/1 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |
+| Aprender e guias | JEI / REI / EMI WorldGen (`jei-worldgen`) | 0 | 66/1 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores, Minério multiplicado |
 | Aprender e guias | JEI Crafting Tree (`jei-crafting-tree`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | JEI Integration: Reborn (`jei-integration-reborn`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | JEI Trim Hider (`jei-trim-hider`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
@@ -56,12 +56,12 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | Just Enough Effect Descriptions (JEED) (`just-enough-effect-descriptions-jeed`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Freaky Additions (JEFA) (`jefa`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Items (JEI) (`jei`) | 0 | 1/1 | ok | 100% | Primeiros passos |
-| Aprender e guias | Just Enough Mekanism Multiblocks (`just-enough-mekanism-multiblocks`) | 0 | 53/1 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |
+| Aprender e guias | Just Enough Mekanism Multiblocks (`just-enough-mekanism-multiblocks`) | 0 | 66/1 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores, Minério multiplicado |
 | Aprender e guias | Just Enough Professions (JEP) (`just-enough-professions-jep`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Repair Materials (JERM) (`jerm`) | 0 | 0/1 | nao precisa (ajuda no JEI) | - |  |
 | Aprender e guias | Just Enough Resources (JER) (`just-enough-resources-jer`) | 0 | 1/1 | ok | 100% | Utilidades 1: mineração e ajudas |
 | Aprender e guias | Just Enough Structures (`just-enough-structures`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
-| Aprender e guias | Mekanism: Ponders (`mekanism-ponders`) | 0 | 75/1 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |
+| Aprender e guias | Mekanism: Ponders (`mekanism-ponders`) | 0 | 88/1 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores, Minério multiplicado |
 | Aprender e guias | Modonomicon (`modonomicon`) | 1 | 0/3 | nao precisa (biblioteca) | 100% |  |
 | Aprender e guias | More Overlays Updated (`more-overlays-updated`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | NetherPortalFix (`netherportalfix`) | 0 | 0/1 | nao precisa (ajuda no JEI) | - |  |
@@ -171,7 +171,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Create: addons | Sophisticated Backpacks Create Integration (`sophisticated-backpacks-create-integration`) | 0 | 11/1 | ok | - | Mochila e baús, Primeiros passos |
 | Create: addons | Sophisticated Storage Create Integration (`sophisticated-storage-create-integration`) | 0 | 6/1 | ok | - | Mochila e baús |
 | Create: addons | Waystones: Sable (Create Aeronautics Addon) (`waystones-sable`) | 0 | 5/1 | ok | 100% | Explorar, Primeiros passos |
-| Dimensões | Ad Astra (`ad-astra`) | 416 | 89/10 | ok | 100% | Dimensões, Espaço, Espaço: outros planetas, Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |
+| Dimensões | Ad Astra (`ad-astra`) | 416 | 102/10 | ok | 100% | Dimensões, Espaço, Espaço: outros planetas, Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores, Minério multiplicado |
 | Dimensões | Ad-Astra: Giselle Addon (`ad-astra-giselle-addon`) | 12 | 40/3 | ok | 100% | Dimensões, Espaço, Espaço: outros planetas, Estrela da Minezada |
 | Dimensões | Aether Addon: Protect Your Moa (`aether-protect-your-moa`) | 6 | 26/3 | ok | 100% | Aether, Dimensões, Estrela da Minezada |
 | Dimensões | Aether Villages (`aether-villages`) | 0 | 1/1 | ok | - | Aether |
@@ -283,11 +283,11 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Servidor e login | Open Parties and Claims (`open-parties-and-claims`) | 0 | 2/1 | ok | 100% | Jogar junto |
 | Servidor e login | Skin Restorer (`skinrestorer`) | 0 | 0/1 | nao precisa (servidor, login ou skin) | 100% |  |
 | Servidor e login | Yeetus Experimentus (`yeetus-experimentus`) | 0 | 0/1 | nao precisa (desempenho) | - |  |
-| Tecnologia | Create (`create`) | 742 | 96/10 | ok | 100% | Create 1: o básico, Create 2: primeiras máquinas, Create 3: era do latão, Create 4: fluidos e vapor, Create 5: trens, Create 6: logística, Create: addons, Create: ferramentas, Desafios, Estrela da Minezada |
+| Tecnologia | Create (`create`) | 742 | 98/10 | ok | 100% | Create 1: o básico, Create 2: primeiras máquinas, Create 3: era do latão, Create 4: fluidos e vapor, Create 5: trens, Create 6: logística, Create: addons, Create: ferramentas, Desafios, Estrela da Minezada, Minério multiplicado |
 | Tecnologia | Iron Furnaces (`iron-furnaces`) | 44 | 15/5 | ok | 100% | Fornalhas, Utilidades 1: mineração e ajudas |
-| Tecnologia | Mekanism (`cf:268560`) | 368 | 53/10 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |
-| Tecnologia | Mekanism Generators (`cf:268566`) | 35 | 75/5 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |
-| Tecnologia | Mekanism Tools (`cf:268567`) | 72 | 54/5 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |
+| Tecnologia | Mekanism (`cf:268560`) | 368 | 66/10 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores, Minério multiplicado |
+| Tecnologia | Mekanism Generators (`cf:268566`) | 35 | 88/5 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores, Minério multiplicado |
+| Tecnologia | Mekanism Tools (`cf:268567`) | 72 | 67/5 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores, Minério multiplicado |
 | Visual e ambiente | 3D Skin Layers (`3dskinlayers`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
 | Visual e ambiente | [EMF] Entity Model Features (`entity-model-features`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
 | Visual e ambiente | AmbientSounds (`ambientsounds`) | 0 | 0/1 | nao precisa (visual ou som) | - |  |

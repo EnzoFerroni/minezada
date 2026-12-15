@@ -2,7 +2,7 @@
 	id: "07E825C4EA82802F"
 	loot_crate: { color: 14211288, drops: { boss: 0, monster: 0, passive: 0 }, glow: false, item_name: "Sacola comum: Twilight Forest", string_id: "minezada_twilight_comum_4" }
 	loot_size: 2
-	order_index: 37
+	order_index: 38
 	rewards: [
 		{ count: 16, id: "5C4CC9BB066B2AF1", item: { count: 1, id: "twilightforest:torchberries" }, weight: 10.0f }
 		{ count: 16, id: "575D2C412B91B854", item: { count: 1, id: "twilightforest:twilight_oak_log" }, weight: 10.0f }
