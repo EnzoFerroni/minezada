@@ -85,7 +85,6 @@ inventory-essentials |
 options-profiles | https://cdn.modrinth.com/data/DnyS3EEW/images/71b7b1a5907926f9fe28b018d2b0fb4f81b3b17a_350.webp
 sodium-extra | 
 dynamic-fps | https://cdn.modrinth.com/data/LQ3K71Q1/images/e8cc9af2ed7fced3b342f82e94f65fdde63eca17.png
-moreculling | https://cdn.modrinth.com/data/51shyZVL/images/4c966271f02d0a7713069e94c933406e8e5b9097_350.webp
 chunky | 
 spark | 
 sodium | https://cdn.modrinth.com/data/AANobbMI/images/5ca2e8f6c72f3d543dd3dc95b706964c5678d80e_350.webp
