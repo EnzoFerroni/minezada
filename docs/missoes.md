@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-71 capitulos, 1321 missoes. Mods: 211 ok, 0 abaixo da meta, 0 faltando, 134 sem necessidade de missao. Traducao: 1 mods abaixo de 100% em pt-BR.
+73 capitulos, 1354 missoes. Mods: 212 ok, 0 abaixo da meta, 0 faltando, 135 sem necessidade de missao. Traducao: 2 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -104,7 +104,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Comida e fazenda | End's Delight (`ends-delight`) | 63 | 10/5 | ok | 100% | Cozinha e fazenda 1: o básico, Primeiros passos |
 | Comida e fazenda | EpheroLib (`cf:885449`) | 0 | 0/1 | nao precisa (biblioteca) | - |  |
 | Comida e fazenda | Farmer's (Delight) Croptopia (`cf:1132546`) | 0 | 25/1 | ok | - | Cozinha e fazenda 1: o básico, Cozinha e fazenda 2: receitas e armários, Cozinha e fazenda 4: queijo, Nether e bebidas, Primeiros passos |
-| Comida e fazenda | Farmer's Delight (`farmers-delight`) | 227 | 25/10 | ok | 100% | Cozinha e fazenda 1: o básico, Create: energia, Primeiros passos, Volta ao mundo |
+| Comida e fazenda | Farmer's Delight (`farmers-delight`) | 227 | 57/10 | ok | 100% | Cozinha e fazenda 1: o básico, Create: energia, Primeiros passos, Tinkers 1: ferramentas, Tinkers 2: Nether e slime, Volta ao mundo |
 | Comida e fazenda | Farming for Blockheads (`farming-for-blockheads`) | 11 | 73/3 | ok | 100% | Construir 2: enfeites e blocos, Cozinha e fazenda 1: o básico, Cozinha e fazenda 2: receitas e armários, Cozinha e fazenda 4: queijo, Nether e bebidas, Dimensões, Estrela da Minezada, Primeiros passos, Twilight Forest, Twilight Forest 2: torres e gelo, Volta ao mundo |
 | Comida e fazenda | My Nether's Delight (`my-nethers-delight`) | 116 | 17/5 | ok | 100% | Cozinha e fazenda 1: o básico, Cozinha e fazenda 4: queijo, Nether e bebidas, Primeiros passos |
 | Comida e fazenda | Mystical Agradditions (`mystical-agradditions`) | 59 | 24/5 | ok | 100% | Agricultura mística, Agricultura mística 2: addons, Cozinha e fazenda 2: receitas e armários |
@@ -209,6 +209,8 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Ferramentas | Advanced Netherite (`advanced-netherite`) | 44 | 3/3 | ok | 100% | Utilidades 1: mineração e ajudas |
 | Ferramentas | Aperture Innovations - Portal Gun (`aperture-innovations`) | 21 | 3/3 | ok | 100% | Utilidades 2: trocas, vilas e música |
 | Ferramentas | FTB Ultimine (NeoForge) (`cf:386134`) | 1 | 2/2 | ok | 100% | Utilidades 1: mineração e ajudas |
+| Ferramentas | Neo Mantle (`cf:1809664`) | 0 | 0/1 | nao precisa (biblioteca) | - |  |
+| Ferramentas | Neo Tinkers' (`cf:1809650`) | 762 | 74/10 | ok | 77% | Dimensões, Estrela da Minezada, Tinkers 1: ferramentas, Tinkers 2: Nether e slime, Twilight Forest, Twilight Forest 2: torres e gelo |
 | Interface e controles | Chat Heads (`chat-heads`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
 | Interface e controles | Controlling (`controlling`) | 0 | 2/1 | ok | 100% | Configurar o jogo, Primeiros passos |
 | Interface e controles | Cubes Without Borders (`cubes-without-borders`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |

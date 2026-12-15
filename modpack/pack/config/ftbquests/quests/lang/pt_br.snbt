@@ -720,85 +720,93 @@
 	chapter.64B22B4BB373E79A.chapter_subtitle: ["Mystical Agriculture: plantar minério"]
 	quest.18C4838499E4AB07.title: "Minério que se planta"
 	quest.18C4838499E4AB07.quest_subtitle: "Comece por aqui"
-	quest.18C4838499E4AB07.quest_desc: ["O &eMystical Agriculture&r faz &esementes de recursos&r: ferro, carvão, diamante e até bichos. Elas crescem como trigo e dão o recurso de volta.", "", "Tudo começa com a &eEssência de Inferium&r. Procure o &eMinério de Inferium&r nas cavernas (de Y -32 a 64) ou mate bichos: eles também soltam essência.", "", "Aperte &eU&r em uma essência, no JEI, para ver para que ela serve.", "", "Objetivo: 16 Essências de Inferium."]
+	quest.18C4838499E4AB07.quest_desc: ["O &eMystical Agriculture&r faz &esementes de recursos&r: ferro, carvão, diamante e até bichos. Elas crescem como trigo e dão o recurso de volta.", "", "Tudo começa com a &eEssência de Infério&r. Ache o &eMinério de Infério&r no mundo, entre Y -32 e 64, ou mate criaturas: elas também soltam essência.", "", "Os níveis se chamam Infério, Prudênio, Tértio, Imperita e Suprêmio. Os títulos das missões usam o nome em inglês (Inferium, Prudentium, Tertium, Imperium e Supremium).", "", "Aperte &eU&r em uma essência, no JEI, para ver para que ela serve.", "", "Objetivo: 16 Essências de Infério."]
 	quest.428E5846FA966742.title: "Livro da agricultura"
 	quest.428E5846FA966742.quest_subtitle: "Tutorial do mod"
 	quest.428E5846FA966742.quest_desc: ["O &eguia do Mystical Agriculture&r mostra as sementes, as essências, as máquinas e como subir de nível.", "", "Pegue o seu como prêmio desta missão e clique com o botão direito para abrir.", "", "Clique em &aConcluir&r."]
 	quest.0795287AFA07A7F3.title: "Prosperidade"
-	quest.0795287AFA07A7F3.quest_desc: ["O &eMinério de Prosperidade&r fica fundo, de Y -60 a 24. Ele solta &eFragmentos de Prosperidade&r.", "", "Na mesa de trabalho, 4 fragmentos em cruz em volta de uma semente de trigo fazem a &eBase de Semente de Prosperidade&r, o corpo de toda semente de recurso.", "", "Objetivo: 8 Fragmentos de Prosperidade."]
+	quest.0795287AFA07A7F3.quest_desc: ["O &eMinério de Prosperita&r fica fundo, entre Y -60 e 24. Fundido na fornalha, ele dá &eFragmentos de Prosperita&r.", "", "Os fragmentos entram em quase tudo: a &eSemente Base de Prosperita&r, o corpo de toda semente de recurso, leva 4 deles em volta de uma semente de trigo.", "", "Objetivo: 8 Fragmentos de Prosperita."]
 	quest.3E70F75BC8D4CC9A.title: "Cristal de infusão"
 	quest.3E70F75BC8D4CC9A.quest_subtitle: "Subir de nível"
-	quest.3E70F75BC8D4CC9A.quest_desc: ["O &eCristal de Infusão&r faz a essência subir de nível. Aperte &eR&r nele, no JEI, para ver a receita (leva fragmentos, essências e um diamante).", "", "Para subir: na mesa de trabalho, ponha &e4 essências do mesmo nível&r em cruz (cima, baixo e lados) e o cristal no meio. Sai 1 essência do nível seguinte.", "", "Os níveis: &eInferium&r, &ePrudentium&r, &eTertium&r, &eImperium&r e &eSupremium&r.", "", "O cristal comum gasta com o uso. O &eCristal de Infusão Mestre&r, mais tarde, tem durabilidade infinita.", "", "Objetivo: fazer 1 Cristal de Infusão."]
+	quest.3E70F75BC8D4CC9A.quest_desc: ["O Cristal de Infusão original foi trocado por &eum cristal para cada nível&r: Infério, Prudênio, Tértio, Imperita e Suprêmio.", "", "O primeiro é o &eCristal de Infério&r. A receita passa por uma Gema de Infério, que leva uma Gema de Prosperita (e ela pede um diamante). Aperte &eR&r no cristal, no JEI, para ver tudo.", "", "Para subir de nível, cada essência pede o cristal do nível anterior. Os próximos cristais estão no capítulo &aAgricultura mística 2: addons&r.", "", "Objetivo: fazer 1 Cristal de Infério."]
 	quest.086D2DB909945B49.title: "Altar de infusão"
 	quest.086D2DB909945B49.quest_subtitle: "Onde as sementes nascem"
-	quest.086D2DB909945B49.quest_desc: ["O &eAltar de Infusão&r é o centro de uma estrutura com &e8 Pedestais de Infusão&r em volta. Aperte &eR&r no altar para ver a receita (pedra, lã vermelha e ouro).", "", "Ponha o altar no chão: o jogo mostra onde vão os pedestais. Você ganha 8 pedestais de prêmio.", "", "Ponha o item principal da receita no altar e os ingredientes nos pedestais.", "", "Objetivo: fazer 1 Altar de Infusão."]
+	quest.086D2DB909945B49.quest_desc: ["O &eAltar de Infusão&r é uma estrutura de fabricação, usada para criar as sementes de recurso. Ele fica no centro de &e8 Pedestais de Infusão&r.", "", "Ponha o altar no chão: o jogo mostra onde vão os pedestais. Você ganha 8 pedestais de prêmio.", "", "Aperte &eR&r no altar para ver a receita.", "", "Objetivo: fazer 1 Altar de Infusão."]
 	quest.205FBAC55E572EB9.title: "Varinha"
-	quest.205FBAC55E572EB9.quest_desc: ["A &eVarinha&r liga o altar: com a receita montada, clique com o botão direito no altar. Um sinal de redstone também liga.", "", "Receita: um graveto, uma pedra e uma Essência de Inferium (aperte &eR&r no item).", "", "Objetivo: fazer 1 Varinha."]
+	quest.205FBAC55E572EB9.quest_desc: ["A &eVarinha&r liga o altar: com a receita montada, clique com o botão direito no altar. Um sinal de redstone também liga.", "", "Aperte &eR&r na varinha, no JEI, para ver a receita.", "", "Objetivo: fazer 1 Varinha."]
 	quest.64A1CBD6FB1C171D.title: "Primeira semente"
 	quest.64A1CBD6FB1C171D.quest_subtitle: "A primeira colheita"
-	quest.64A1CBD6FB1C171D.quest_desc: ["Comece pela &eSemente de Inferium&r: 8 Essências de Inferium em volta de 1 semente de trigo, na mesa de trabalho. Ela dá mais essência.", "", "Para uma semente de recurso (ferro, carvão), aperte &eR&r na semente, no JEI. A receita na mesa leva a Base de Semente de Prosperidade no meio, o material e a essência em volta.", "", "Plante em terra arada e espere crescer. Colha a planta pronta e a essência do recurso cai.", "", "Colheu a primeira? Clique em &aConcluir&r."]
+	quest.64A1CBD6FB1C171D.quest_desc: ["Comece pela &eSemente de Infério&r, que dá mais essência. Plante em qualquer terra arada e espere crescer.", "", "Depois faça uma semente de recurso (ferro, carvão): aperte &eR&r na semente, no JEI. Ela usa o material do recurso, a essência dele e uma Semente Base de Prosperita. Na planta pronta, o recurso cai.", "", "Colheu a primeira? Clique em &aConcluir&r."]
 	quest.1B74729726BC7695.title: "Prudentium"
-	quest.1B74729726BC7695.quest_desc: ["O segundo nível de essência. Receita: 4 Essências de Inferium em cruz e um Cristal de Infusão no meio, na mesa de trabalho.", "", "Sementes melhores pedem essência de nível mais alto. Aperte &eU&r na essência para ver quais.", "", "Objetivo: 8 Essências de Prudentium."]
+	quest.1B74729726BC7695.quest_desc: ["Prudênio é o segundo nível de essência. Para subir, você usa o &eCristal de Infério&r junto de essências de Infério. Aperte &eR&r na essência, no JEI, para ver a receita.", "", "Sementes melhores pedem essência de nível mais alto. Aperte &eU&r na essência para ver quais.", "", "Objetivo: 8 Essências de Prudênio."]
 	quest.30E2B009E644D444.title: "Tertium"
-	quest.30E2B009E644D444.quest_desc: ["O terceiro nível. Receita: 4 Essências de Prudentium em cruz e o cristal no meio.", "", "Objetivo: 8 Essências de Tertium."]
+	quest.30E2B009E644D444.quest_desc: ["Tértio é o terceiro nível. Ele pede o &eCristal de Prudênio&r, que fica no capítulo &aAgricultura mística 2: addons&r.", "", "Aperte &eR&r na essência, no JEI, para ver a receita.", "", "Objetivo: 8 Essências de Tértio."]
 	quest.7AF9455D41DFCE8D.title: "Imperium"
-	quest.7AF9455D41DFCE8D.quest_desc: ["O quarto nível. Receita: 4 Essências de Tertium em cruz e o cristal no meio.", "", "Objetivo: 8 Essências de Imperium."]
+	quest.7AF9455D41DFCE8D.quest_desc: ["Imperita é o quarto nível. Ela pede o &eCristal de Tértio&r, do capítulo &aAgricultura mística 2: addons&r.", "", "Aperte &eR&r na essência, no JEI, para ver a receita.", "", "Objetivo: 8 Essências de Imperita."]
 	quest.4684EB204EC58BEB.title: "Supremium"
-	quest.4684EB204EC58BEB.quest_desc: ["O nível mais alto comum. Receita: 4 Essências de Imperium em cruz e o cristal no meio.", "", "Com essência de Supremium você faz o &eCristal de Infusão Mestre&r (aperte &eR&r nele). Ele nunca gasta.", "", "Objetivo: 8 Essências de Supremium."]
+	quest.4684EB204EC58BEB.quest_desc: ["Suprêmio é o nível mais alto comum. Ele pede o &eCristal de Imperita&r, do capítulo &aAgricultura mística 2: addons&r.", "", "Com essência de Suprêmio você faz o bloco para o Suprêmio Desperto, mais adiante. O Cristal de Infusão Mestre, que nunca gasta, também vem do capítulo dos addons.", "", "Objetivo: 8 Essências de Suprêmio."]
 	quest.7EE69E94160A1599.title: "Terra mística"
-	quest.7EE69E94160A1599.quest_desc: ["A &eTerra Arada de Inferium&r rende mais. Para fazer, clique com uma Essência de Inferium em uma terra arada, ou junte as duas na mesa de trabalho.", "", "Plantas na terra arada têm chance de soltar uma segunda semente. A terra do mesmo nível da semente rende ainda mais.", "", "Objetivo: 4 Terras Aradas de Inferium."]
+	quest.7EE69E94160A1599.quest_desc: ["A &eTerra Arada de Infério&r rende mais. Clique com uma Essência de Infério em uma terra arada no mundo, ou faça na mesa de trabalho.", "", "Plantas em qualquer terra arada de essência têm 10% de chance de soltar uma segunda semente. Na terra do mesmo nível da semente, são mais 10%.", "", "Objetivo: 4 Terras Aradas de Infério."]
 	quest.5792473F28CC4DA1.title: "Acelerador"
-	quest.5792473F28CC4DA1.quest_desc: ["O &eAcelerador de Crescimento&r faz a planta crescer mais rápido. Ponha ele &eembaixo da terra arada&r, dentro do alcance.", "", "Dá para empilhar vários. Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 Acelerador de Crescimento de Inferium."]
+	quest.5792473F28CC4DA1.quest_desc: ["O &eAcelerador de Crescimento&r faz a planta que fica acima dele crescer mais rápido. Ponha ele &eembaixo da terra arada&r, dentro do alcance que o item mostra.", "", "Dá para empilhar vários. Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 Acelerador de Crescimento de Infério."]
 	quest.6D51DAA2524EFA51.title: "Fertilizante místico"
-	quest.6D51DAA2524EFA51.quest_desc: ["O &eFertilizante Místico&r faz uma planta crescer na hora, até as sementes de recurso. Use com clique direito na planta.", "", "Receita: farinha de osso, Essência de Inferium e um diamante. Sai 4 de cada vez.", "", "Objetivo: 4 Fertilizantes Místicos."]
+	quest.6D51DAA2524EFA51.quest_desc: ["O &eFertilizante Místico&r faz uma plantação ou muda crescer na hora, até as sementes de recurso. Use na planta.", "", "Aperte &eR&r no item, no JEI, para ver a receita. Cada receita rende 4.", "", "Objetivo: 4 Fertilizantes Místicos."]
 	quest.23679B379BD7D916.title: "Ferramentas de essência"
-	quest.23679B379BD7D916.quest_desc: ["A &eFoice&r colhe uma área grande de plantas de uma vez. Quanto maior o nível, maior a área.", "", "A Foice de Inferium se faz a partir de uma Foice de Diamante, mais Gemas e Lingotes de Inferium (aperte &eR&r no item).", "", "Objetivo: fazer 1 Foice de Inferium."]
+	quest.23679B379BD7D916.quest_desc: ["A &eFoice&r colhe ou destrói uma área de plantas de uma vez. Foices de nível mais alto têm área maior.", "", "A Foice de Infério se faz a partir de uma &eFoice de Diamante&r, com gemas e lingotes de Infério. Aperte &eR&r no item, no JEI.", "", "Objetivo: fazer 1 Foice de Infério."]
 	quest.5E9396AF5661178A.title: "Mesa de melhorias"
-	quest.5E9396AF5661178A.quest_desc: ["Na &eMesa de Modificações&r você põe &eaumentos&r nas ferramentas e armaduras de essência. Cada ferramenta tem 1 espaço.", "", "Receita: pedra e Pó de Soulium (aperte &eR&r no item).", "", "Objetivo: fazer 1 Mesa de Modificações."]
+	quest.5E9396AF5661178A.quest_desc: ["A &eMesa de Ajustes&r põe &eaprimoramentos&r nas ferramentas e armaduras de essência.", "", "Ela leva &ePó de Almalio&r, que sai de fundir o Minério de Almalio. Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 Mesa de Ajustes."]
 	quest.519F78B29C5976A2.title: "Sementes de bichos"
 	quest.519F78B29C5976A2.quest_subtitle: "Almas"
-	quest.519F78B29C5976A2.quest_desc: ["Sementes de bichos (vaca, zumbi, blaze) pedem &ealmas&r. Mate o bicho com a &eAdaga de Soulium&r tendo um &eFrasco de Almas&r no inventário.", "", "O soulium vem do &eMinério de Soulium&r, que nasce dentro da &ePedra da Alma&r no Nether. Fundir o minério dá Pó de Soulium.", "", "Aperte &eR&r no frasco e na adaga, no JEI, para ver as receitas.", "", "Objetivo: fazer 1 Frasco de Almas."]
+	quest.519F78B29C5976A2.quest_desc: ["Sementes de bichos (vaca, creeper, blaze) pedem &ealmas&r. A &eAdaga de Almalio&r coleta a alma da criatura que ela mata, e o &eJarro de Almas&r guarda. Um jarro cheio vira semente do bicho.", "", "O &eMinério de Almalio&r nasce em veios de Pedra das Almas, no Nether. Fundido, dá Pó de Almalio.", "", "Aperte &eR&r no jarro e na adaga, no JEI, para ver as receitas.", "", "Objetivo: fazer 1 Jarro de Almas."]
 	quest.578BE3719C0828EF.title: "Fábrica de essência"
-	quest.578BE3719C0828EF.quest_desc: ["A &eColheitadeira&r colhe as plantas prontas em volta e planta de novo sozinha. Ela funciona com &ecombustível sólido&r (carvão, por exemplo), não com energia.", "", "O &eReprocessador de Sementes&r transforma semente sobrando em essência. Também usa combustível sólido.", "", "Os dois levam uma Estrutura de Máquina na receita (aperte &eR&r no item).", "", "Objetivo: fazer 1 Colheitadeira."]
+	quest.578BE3719C0828EF.quest_desc: ["A &eColheitadeira&r colhe sozinha as plantas prontas e planta de novo. Ela funciona com &ecombustível sólido&r e guarda tudo em um inventário próprio.", "", "Leva uma &eEstrutura de Máquina&r e duas Gadanhas de Diamante na receita. Aperte &eR&r no item, no JEI.", "", "Objetivo: fazer 1 Colheitadeira."]
+	quest.221CEA081801BBC5.title: "Reprocessador de sementes"
+	quest.221CEA081801BBC5.quest_desc: ["O &eReprocessador de Semente&r transforma semente sobrando em essência. Ele também usa combustível sólido.", "", "Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 Reprocessador de Semente."]
 	quest.65C46D5EE9D2F700.title: "Supremium desperto"
 	quest.65C46D5EE9D2F700.quest_subtitle: "O fim do mod"
-	quest.65C46D5EE9D2F700.quest_desc: ["O &eSupremium Desperto&r é o material mais forte do mod. Ele sai do &eAltar do Despertar&r: um altar, 4 pedestais do despertar e 4 receptáculos de essência em volta.", "", "Receita: um Bloco de Supremium e 4 &ePó Cognitivo&r. O pó cai ao matar o Wither ou o Dragão do End com uma arma de essência encantada com Iluminação Mística.", "", "Aperte &eR&r no Bloco de Supremium Desperto para ver tudo o que a receita pede. Desfazer o bloco dá 9 essências.", "", "Objetivo: fazer 1 Essência de Supremium Desperto."]
+	quest.65C46D5EE9D2F700.quest_desc: ["O &eSuprêmio Desperto&r é o material mais forte do mod. Ele sai do &eAltar de Despertar&r, uma estrutura com 4 Pedestais de Despertar e 4 Recipientes de Essência em volta.", "", "Você infunde um &eBloco de Suprêmio&r com 4 &ePó Cognitivo&r e 10 essências de cada elemento (Ar, Terra, Água e Fogo). O pó cai do Wither e do Dragão do Ender mortos com uma arma de essência encantada com Iluminação Mística.", "", "Desfazer o Bloco de Suprêmio Desperto dá 9 essências. Aperte &eR&r no bloco, no JEI, para ver tudo.", "", "Objetivo: fazer 1 Essência de Suprêmio Desperto."]
 	chapter.349FF9CC05BA27C3.title: "Agricultura mística 2: addons"
 	chapter.349FF9CC05BA27C3.chapter_subtitle: ["Vasos, Create, cozinha e o nível 6"]
 	quest.1596320769463733.title: "Agricultura conectada"
 	quest.1596320769463733.quest_subtitle: "Comece por aqui"
-	quest.1596320769463733.quest_desc: ["Faça antes o capítulo &aAgricultura mística&r até ter a primeira semente.", "", "Aqui as sementes se ligam aos outros mods: &evasos&r, máquinas do &eCreate&r e a cozinha do &eFarmer's Delight&r. No fim vem o &enível 6&r.", "", "Quando terminar de ler, clique em &aConcluir&r."]
+	quest.1596320769463733.quest_desc: ["Faça antes o capítulo &aAgricultura mística&r até ter a primeira semente.", "", "Aqui as sementes se ligam aos outros mods: o &eVaso de Botânica&r, as máquinas do &eCreate&r e a cozinha do &eFarmer's Delight&r. Também ficam aqui os cristais de cada nível e o &enível 6&r.", "", "Quando terminar de ler, clique em &aConcluir&r."]
 	quest.297C7628AC184CD5.title: "Semente no vaso"
 	quest.297C7628AC184CD5.quest_subtitle: "Botany Pots"
-	quest.297C7628AC184CD5.quest_desc: ["As sementes do Mystical Agriculture crescem no &evaso&r do Botany Pots.", "", "O solo do vaso precisa ser do &emesmo nível&r da semente ou maior. Exemplo: semente de nível 2 pede Terra de Prudentium.", "", "Objetivo: colher uma semente mística em um vaso e clicar em &aConcluir&r."]
+	quest.297C7628AC184CD5.quest_desc: ["As sementes do Mystical Agriculture crescem no &eVaso de Botânica&r.", "", "O solo do vaso é uma &eTerra Arada&r de essência. A terra de um nível serve para sementes daquele nível e de níveis abaixo.", "", "Objetivo: colher uma planta mística em um vaso e clicar em &aConcluir&r."]
 	quest.3BFCEC578D56343D.title: "Triturar no Create"
 	quest.3BFCEC578D56343D.quest_subtitle: "Create"
-	quest.3BFCEC578D56343D.quest_desc: ["As &erodas de trituração&r do Create dão mais essência por minério de Inferium e mais fragmentos por minério de Prosperidade.", "", "Semente sobrando? A &emó&r transforma cada uma em &e2 essências&r dela.", "", "Objetivo: moer uma semente e clicar em &aConcluir&r."]
+	quest.3BFCEC578D56343D.quest_desc: ["As &eRodas Moedoras&r do Create moem o Minério de Infério em 3 essências (com chance de mais uma) e o Minério de Prosperita em 2 fragmentos (com chance de mais um).", "", "Semente de recurso sobrando? O &eMoedor&r transforma cada uma em &e2 essências&r dela.", "", "Objetivo: moer uma semente no Moedor e clicar em &aConcluir&r."]
 	quest.77473CD1C5AD6B79.title: "Cristal por nível"
 	quest.77473CD1C5AD6B79.quest_subtitle: "Tiered Crystals"
-	quest.77473CD1C5AD6B79.quest_desc: ["Agora cada nível de essência tem o seu &ecristal de infusão&r. Cada cristal pede o anterior na receita.", "", "Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 cristal de Inferium."]
+	quest.77473CD1C5AD6B79.quest_desc: ["Cada nível de essência tem o seu &ecristal&r: Infério, Prudênio, Tértio, Imperita e Suprêmio. O de cada nível pede o cristal do nível anterior na receita.", "", "O cristal de um nível é o que faz a essência do nível seguinte (o de Prudênio faz a essência de Tértio, e assim por diante). Aperte &eR&r no item, no JEI, para ver a receita.", "", "Você já fez o Cristal de Infério no capítulo anterior. Quando terminar de ler, clique em &aConcluir&r."]
 	quest.0B7F5A0DFC24936B.title: "Cristal de Prudentium"
-	quest.0B7F5A0DFC24936B.quest_desc: ["O próximo da fila. Aperte &eU&r no cristal, no JEI, para ver quais essências ele faz.", "", "Objetivo: fazer 1 cristal de Prudentium."]
+	quest.0B7F5A0DFC24936B.quest_desc: ["O segundo cristal leva essências de Prudênio e o Cristal de Infério. Com ele você faz Essência de Tértio.", "", "Aperte &eU&r no cristal, no JEI, para ver o que ele faz.", "", "Objetivo: fazer 1 Cristal de Prudênio."]
+	quest.51E8D66D9185701C.title: "Cristal de Tertium"
+	quest.51E8D66D9185701C.quest_desc: ["O terceiro cristal leva essências de Tértio e o Cristal de Prudênio. Com ele você faz Essência de Imperita.", "", "Aperte &eR&r no cristal, no JEI, para ver a receita.", "", "Objetivo: fazer 1 Cristal de Tértio."]
+	quest.122834326AF86D57.title: "Cristal de Imperium"
+	quest.122834326AF86D57.quest_desc: ["O quarto cristal leva essências de Imperita e o Cristal de Tértio. Com ele você faz Essência de Suprêmio.", "", "Aperte &eR&r no cristal, no JEI, para ver a receita.", "", "Objetivo: fazer 1 Cristal de Imperita."]
 	quest.7CA54DE098F561E7.title: "Cristal de Supremium"
-	quest.7CA54DE098F561E7.quest_desc: ["O último cristal da fila. Antes dele vêm o de Tertium e o de Imperium.", "", "Objetivo: fazer 1 cristal de Supremium."]
+	quest.7CA54DE098F561E7.quest_desc: ["O último cristal da fila leva essências de Suprêmio e o Cristal de Imperita. Com ele você faz Essência de Insânio.", "", "Aperte &eR&r no cristal, no JEI, para ver a receita.", "", "Objetivo: fazer 1 Cristal de Suprêmio."]
 	quest.67572E5C5FBB82ED.title: "Faca de essência"
 	quest.67572E5C5FBB82ED.quest_subtitle: "Mystical Delight"
-	quest.67572E5C5FBB82ED.quest_desc: ["A &efaca de Inferium&r corta na tábua do Farmer's Delight. Há uma faca para cada nível de essência.", "", "Objetivo: fazer 1 faca de Inferium."]
+	quest.67572E5C5FBB82ED.quest_desc: ["A &eFaca de Inferium&r corta na tábua de corte do Farmer's Delight. Há uma faca para cada nível de essência.", "", "Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 Faca de Inferium."]
 	quest.4ABFC009EED88088.title: "Torta de essência"
-	quest.4ABFC009EED88088.quest_desc: ["Cada nível de essência tem uma &etorta&r. As de nível maior dão efeitos mais fortes.", "", "Objetivo: fazer 1 torta de Inferium."]
+	quest.4ABFC009EED88088.quest_desc: ["Cada nível de essência tem uma &etorta&r. A &eTorta de Inferium&r é um bloco: corte com uma faca e saem 4 fatias.", "", "Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 Torta de Inferium."]
 	quest.3692A708A74BA96E.title: "Ingredientes plantados"
-	quest.3692A708A74BA96E.quest_desc: ["O &eaglomerado de colheita&r é o material da semente que dá ingredientes de cozinha.", "", "Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 aglomerado de colheita."]
+	quest.3692A708A74BA96E.quest_desc: ["O &eAglomerado do Fazendeiro&r junta quatro plantações do Farmer's Delight (arroz, tomate, repolho e cebola). Ele é o material de uma semente que dá esses ingredientes.", "", "Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 Aglomerado do Fazendeiro."]
 	quest.711259CAD7887B2E.title: "Insanium"
 	quest.711259CAD7887B2E.quest_subtitle: "Mystical Agradditions"
-	quest.711259CAD7887B2E.quest_desc: ["&eInsanium&r é o nível 6, acima do Supremium.", "", "Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 Essência de Insanium."]
+	quest.711259CAD7887B2E.quest_desc: ["A &eEssência de Insânio&r é o nível 6, acima de Suprêmio. Ela se faz com essências de Suprêmio e o Cristal de Suprêmio.", "", "Plantas de nível 6 não soltam segunda semente e não crescem com Fertilizante Místico. Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 Essência de Insânio."]
+	quest.5C649CCB5A70EC5E.title: "Cristal mestre"
+	quest.5C649CCB5A70EC5E.quest_desc: ["O &eCristal de Infusão Mestre&r tem durabilidade infinita e serve no lugar do cristal de qualquer nível.", "", "Neste pacote ele se faz com o Cristal de Suprêmio e essências de Insânio. Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 Cristal de Infusão Mestre."]
 	quest.48A57D974E62E656.title: "Terra de Insanium"
-	quest.48A57D974E62E656.quest_desc: ["A &eterra de Insanium&r é o melhor solo para as sementes místicas.", "", "Objetivo: ter 1 terra de Insanium."]
+	quest.48A57D974E62E656.quest_desc: ["A &eTerra Arada de Insânio&r é o solo do nível 6. Clique com uma Essência de Insânio em uma terra arada no mundo, ou faça na mesa de trabalho.", "", "Objetivo: ter 1 Terra Arada de Insânio."]
 	quest.10B73BC1465CD6B1.title: "Plantar Estrela do Nether"
-	quest.10B73BC1465CD6B1.quest_desc: ["Sementes de nível 6 crescem em cima de um &enúcleo&r próprio. O &enúcleo da Estrela do Nether&r é o bloco da semente de Estrela do Nether.", "", "Objetivo: fazer 1 núcleo da Estrela do Nether."]
+	quest.10B73BC1465CD6B1.quest_desc: ["Sementes de nível 6 só crescem com um &eCatalisador&r embaixo da terra arada. O &eCatalisador de Estrela do Nether&r é o da semente de Estrela do Nether.", "", "Ele pede Estrelas do Nether, Almas do Wither (o Wither larga ao morrer) e um bloco de diamante. Aperte &eR&r no item, no JEI.", "", "Objetivo: fazer 1 Catalisador de Estrela do Nether."]
 	quest.47915F3DB52AA9A0.title: "Paxel"
-	quest.47915F3DB52AA9A0.quest_desc: ["O &epaxel&r é picareta, machado e pá em uma ferramenta só.", "", "Objetivo: fazer 1 paxel de Inferium."]
+	quest.47915F3DB52AA9A0.quest_desc: ["O &ePacachado&r é picareta, machado e pá em uma ferramenta só. O de Infério junta as três ferramentas de Infério.", "", "Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 Pacachado de Infério."]
 	quest.2D84AE3BF7C56D11.title: "Carvão de essência"
-	quest.2D84AE3BF7C56D11.quest_desc: ["O &ecarvão de Inferium&r cozinha mais itens que o carvão comum.", "", "Objetivo: fazer 1 carvão de Inferium."]
+	quest.2D84AE3BF7C56D11.quest_desc: ["O &eCarvão de Infério&r é um combustível feito de carvão com Essência de Infério. Há um carvão para cada nível.", "", "Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 Carvão de Infério."]
 	chapter.0681A168F2C7C697.title: "Animais"
 	chapter.0681A168F2C7C697.chapter_subtitle: ["Bichos novos, pets e dragões"]
 	quest.709A1A630889A48A.title: "Dicionário animal"
@@ -1921,6 +1929,79 @@
 	quest.697322DC4F141222.quest_desc: ["O &elaser&r aquece o combustível da fusão até começar a reação. Gasta muita &benergia&r de uma vez.", "", "Objetivo: fazer um laser."]
 	quest.2327CD6DFFDE57E3.title: "Hohlraum"
 	quest.2327CD6DFFDE57E3.quest_desc: ["O &ehohlraum&r é a cápsula que o laser acende para dar a partida no reator de fusão. Vazio ele não liga o reator.", "", "Misture &bdeutério&r e &btrítio&r no &einfusor químico&r para fazer &bcombustível D-T&r e encha o hohlraum antes de pôr no controlador (aperte &eR&r no combustível D-T).", "", "Objetivo: fazer o hohlraum."]
+	chapter.3B4791ECC714DD92.title: "Tinkers 1: ferramentas"
+	chapter.3B4791ECC714DD92.chapter_subtitle: ["Neo Tinkers': ferramentas montadas por partes"]
+	quest.7331C590B886BEF5.title: "O que é o Tinkers"
+	quest.7331C590B886BEF5.quest_subtitle: "Comece por aqui"
+	quest.7331C590B886BEF5.quest_desc: ["No &eTinkers&r você monta ferramentas e armas por partes: cabeça, cabo e amarração. Cada parte pode ser de um material, e cada material dá um efeito.", "", "A ferramenta não quebra de vez: quando a durabilidade acaba, ela para de funcionar e você conserta.", "", "Objetivo: fazer o livro &eMateriais e Você&r. Aperte &eR&r nele para ver a receita."]
+	quest.2FF5D4B329CBCD77.title: "Montador de peças"
+	quest.2FF5D4B329CBCD77.quest_desc: ["O &eMontador de Peças&r transforma um &ePadrão&r e um material (madeira, pedra, osso) em uma peça de ferramenta.", "", "Objetivo: fazer o Montador de Peças."]
+	quest.76C629FB372E37B6.title: "Primeira peça"
+	quest.76C629FB372E37B6.quest_desc: ["Coloque um &ePadrão&r e o material no Montador de Peças e escolha a peça na lista do lado.", "", "Passe o mouse sobre o material para ver os números de cada um.", "", "Objetivo: fazer uma peça de ferramenta."]
+	quest.6C2C2A4CDDE190EE.title: "Estação do Tinker"
+	quest.6C2C2A4CDDE190EE.quest_desc: ["A &eEstação do Tinker&r junta as peças em uma ferramenta pronta. Escolha a ferramenta na lista e coloque as peças nos espaços.", "", "Objetivo: fazer a Estação do Tinker."]
+	quest.6C89C60A08D3136E.title: "Primeira ferramenta"
+	quest.6C89C60A08D3136E.quest_desc: ["Monte uma &ePicareta&r, uma &eespada&r ou outra ferramenta pequena na Estação do Tinker.", "", "Para consertar, coloque a ferramenta e o mesmo material da cabeça na Estação.", "", "Objetivo: fazer uma ferramenta do Tinkers."]
+	quest.7735839E56D07F3A.title: "Modificador"
+	quest.7735839E56D07F3A.quest_desc: ["Modificadores dão poderes a uma ferramenta: mais velocidade, mais dano, mais alcance. Cada ferramenta tem espaços de melhoria limitados.", "", "Coloque a ferramenta e o item do modificador na Estação. Segure &eShift&r sobre a ferramenta para ver os espaços livres.", "", "Objetivo: aplicar um modificador."]
+	quest.67996BAF4724EC3E.title: "Todas as pequenas"
+	quest.67996BAF4724EC3E.quest_desc: ["Faça uma de cada ferramenta pequena do Tinkers. Veja a lista na Estação do Tinker.", "", "Objetivo: fazer uma de cada ferramenta pequena."]
+	quest.6059758D5D2C2CA1.title: "Fundição frágil"
+	quest.6059758D5D2C2CA1.quest_subtitle: "Metal derretido"
+	quest.6059758D5D2C2CA1.quest_desc: ["Para usar metais nas peças, é preciso derretê-los. O livro &eFundições Frágeis&r ensina o primeiro passo.", "", "Os blocos carbonizados saem da &eArgamassa&r queimada na fornalha.", "", "Objetivo: fazer o livro Fundições Frágeis."]
+	quest.45073CA9723F401B.title: "Derretedor"
+	quest.45073CA9723F401B.quest_desc: ["Monte o &eFundidor Carbonizado&r em cima de um &eAquecedor Carbonizado&r com combustível, uma &eTorneira Carbonizada&r do lado e uma &eMesa de Fundição Carbonizada&r embaixo da torneira.", "", "Coloque metal no fundidor e clique com o direito na torneira para despejar.", "", "Objetivo: montar o derretedor completo."]
+	quest.7D8DDB816CE1437F.title: "Molde de areia"
+	quest.7D8DDB816CE1437F.quest_desc: ["Um molde de areia dá forma ao metal, mas some depois de um uso.", "", "Objetivo: fazer um molde de areia."]
+	quest.42709CB8DF5177AD.title: "Molde de ouro"
+	quest.42709CB8DF5177AD.quest_desc: ["O molde de ouro nunca gasta. Faça uma peça sobre a mesa e despeje ouro derretido em cima.", "", "Objetivo: fazer um molde de ouro."]
+	quest.3A781523A873E6BA.title: "Todos os moldes"
+	quest.3A781523A873E6BA.quest_desc: ["Junte um molde de ouro de cada tipo.", "", "Objetivo: ter um de cada molde de ouro."]
+	quest.7438D5CB8CED1065.title: "Fundição poderosa"
+	quest.7438D5CB8CED1065.quest_subtitle: "A fundição grande"
+	quest.7438D5CB8CED1065.quest_desc: ["A &eFundição&r grande derrete vários metais ao mesmo tempo e mistura ligas. O livro &eFundições Poderosas&r mostra como montar.", "", "Objetivo: fazer o livro Fundições Poderosas."]
+	quest.14BB48FACB3E222F.title: "Controlador da Fundição"
+	quest.14BB48FACB3E222F.quest_desc: ["O &eControlador da Fundição&r é feito despejando &ecobre derretido&r. Monte a estrutura com tijolos carbonizados, um &eDreno Carbonizado&r e um &eTanque de Combustível Carbonizado&r com lava.", "", "Veja o desenho no livro Fundições Poderosas.", "", "Objetivo: montar a fundição e abrir a tela dela."]
+	quest.7695E219FBE79729.title: "Bigorna do Tinker"
+	quest.7695E219FBE79729.quest_desc: ["A &eBigorna do Tinker&r faz as ferramentas grandes, como o martelo e o cutelo. Ela pede uma liga feita na fundição.", "", "Objetivo: fazer a Bigorna do Tinker."]
+	quest.112153C572755DB2.title: "Ferramentas grandes"
+	quest.112153C572755DB2.quest_desc: ["Forje uma de cada ferramenta grande na bigorna.", "", "Objetivo: fazer uma de cada ferramenta grande."]
+	quest.1D9852998E57726F.title: "Nível netherita"
+	quest.1D9852998E57726F.quest_desc: ["Algumas peças minam até blocos de nível netherita. Passe o mouse no material da cabeça para ver o nível.", "", "Objetivo: fazer uma ferramenta com nível de mineração netherita."]
+	quest.0A2595DB5C02898D.title: "Equipamento de viajante"
+	quest.0A2595DB5C02898D.quest_desc: ["O equipamento de viajante é uma armadura do Tinkers que aceita modificadores, igual às ferramentas.", "", "Objetivo: fazer o conjunto completo de viajante."]
+	chapter.3DA0A5246288DA62.title: "Tinkers 2: Nether e slime"
+	chapter.3DA0A5246288DA62.chapter_subtitle: ["Neo Tinkers': fundição do Nether e aparelhos"]
+	quest.71F63497279EA2E3.title: "Fundição fantástica"
+	quest.71F63497279EA2E3.quest_subtitle: "Comece por aqui"
+	quest.71F63497279EA2E3.quest_desc: ["A &eFundição do Nether&r usa tijolos chamuscados e dobra o metal de cada minério. O livro &eFundição Fantástica&r ensina a montar.", "", "Objetivo: fazer o livro Fundição Fantástica."]
+	quest.71DE1CE9803DD47F.title: "Fundidor de liga"
+	quest.71DE1CE9803DD47F.quest_desc: ["O fundidor de liga mistura metais derretidos sem precisar da fundição grande. Ele usa um tanque de combustível e tanques com os metais.", "", "Objetivo: montar o fundidor de liga."]
+	quest.2B1B43C66DFC5D09.title: "Controlador de Fundição"
+	quest.2B1B43C66DFC5D09.quest_desc: ["O &eControlador de Fundição&r do Nether é feito despejando metal em &eobsidiana&r. Monte a estrutura e abra a tela.", "", "Objetivo: montar a fundição do Nether."]
+	quest.2DE99E0470A78C24.title: "Sangue de Blaze"
+	quest.2DE99E0470A78C24.quest_desc: ["O &bsangue de blaze&r é um combustível mais quente que a lava.", "", "Objetivo: encher um tanque com sangue de blaze."]
+	quest.373EF47560C6FD96.title: "Armadura de placa"
+	quest.373EF47560C6FD96.quest_desc: ["A &earmadura de placa&r é a armadura mais forte do Tinkers e aceita modificadores.", "", "Objetivo: fazer o conjunto completo de armadura de placa."]
+	quest.17DB22906ED14F5F.title: "Manyullyn"
+	quest.17DB22906ED14F5F.quest_desc: ["O &eManyullyn&r é uma liga de &eCobalto&r, um dos melhores materiais de ferramenta. Aperte &eR&r no lingote para ver a mistura.", "", "Objetivo: ter 1 &eLingote de Manyullyn&r."]
+	quest.76EBC0823B5B7332.title: "Um tiro"
+	quest.76EBC0823B5B7332.quest_desc: ["Monte uma arma que mate um monstro comum em um golpe só, sem crítico.", "", "Objetivo: fazer a arma de um golpe."]
+	quest.1C41929E8746DA73.title: "Aparelhos do Tinker"
+	quest.1C41929E8746DA73.quest_subtitle: "Explorar"
+	quest.1C41929E8746DA73.quest_desc: ["O livro &eAparelhos do Tinker&r mostra os itens de slime e as ilhas de slime do mundo.", "", "Objetivo: fazer o livro Aparelhos do Tinker."]
+	quest.70D8417C007DB19C.title: "Ilha de slime da terra"
+	quest.70D8417C007DB19C.quest_desc: ["Ilhas de slime verde boiam no oceano.", "", "Objetivo: achar uma ilha de slime da terra."]
+	quest.1E30BB6B6336E6E0.title: "Ilha de slime do céu"
+	quest.1E30BB6B6336E6E0.quest_desc: ["Ilhas de slime azul flutuam no céu do mundo normal.", "", "Objetivo: achar uma ilha de slime do céu."]
+	quest.2872E867998BFDEA.title: "Ilha de sangue"
+	quest.2872E867998BFDEA.quest_desc: ["No &cNether&r, ilhas de sangue ficam no oceano de lava.", "", "Objetivo: achar uma ilha de sangue."]
+	quest.18C179680029E12E.title: "Ilha de slime do End"
+	quest.18C179680029E12E.quest_desc: ["Nas ilhas de fora do End há ilhas de slime roxo.", "", "Objetivo: achar uma ilha de slime do End."]
+	quest.20E31948E6753384.title: "Mochila de porco"
+	quest.20E31948E6753384.quest_desc: ["Com a &eMochila de Porco&r na mão, clique com o direito em um porco para carregá-lo nas costas.", "", "Objetivo: pegar um porco com a mochila."]
+	quest.6866FB7A7AD2DB40.title: "Traje de slime"
+	quest.6866FB7A7AD2DB40.quest_desc: ["O traje de slime é feito com materiais das ilhas de slime.", "", "Objetivo: fazer o traje de slime completo."]
 	chapter.3AFA20A348928003.title: "Dimensões"
 	chapter.3AFA20A348928003.chapter_subtitle: ["Outros mundos para visitar"]
 	quest.36676C6CCD56E1A0.title: "Além do mundo normal"
@@ -3189,6 +3270,8 @@
 	reward_table.588E30A52CE6198C.title: "Sacola comum: Cozinha e fazenda"
 	reward_table.40920326935FA55A.title: "Sacola comum: Cozinha e fazenda"
 	reward_table.7BBE30F0968A98D4.title: "Sacola épica: Cozinha e fazenda"
+	reward_table.3F4963B9E2080428.title: "Sacola épica: Cozinha e fazenda"
+	reward_table.66CEB27A10533863.title: "Sacola épica: Cozinha e fazenda"
 	reward_table.20D9FF8FD800CAA7.title: "Sacola comum: Create"
 	reward_table.4E3443D48C9C1512.title: "Sacola comum: Create"
 	reward_table.65BE8AD2DE1362B9.title: "Sacola comum: Create"
