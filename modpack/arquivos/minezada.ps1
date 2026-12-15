@@ -241,6 +241,9 @@ if (-not $env:MINEZADA_SEM_PACKWIZ -and -not $igual) {
 }
 # O packwiz trouxe uma versao nova deste script: roda ela agora (teclas e ajustes novos ja nesta abertura). Uma vez so.
 if (-not $env:MINEZADA_DE_NOVO -and (Get-FileHash $PSCommandPath).Hash -ne $antes) { $env:MINEZADA_DE_NOVO = 1; & $PSCommandPath @args; exit $LASTEXITCODE }
+# Distant Horizons saiu do pack (2026-12-15). O packwiz apaga o jar que ele baixou, mas esta versao antiga sobrou em um PC.
+Remove-Item -LiteralPath mods/DistantHorizons-3.4.0-1.21.1.jar -Force -ErrorAction SilentlyContinue
+
 # Mundo novo no servidor (scripts/resetar troca o mundo-id.txt): mapas e marcadores do Xaero e cache do DH do
 # mundo velho saem, senao aparecem por cima do novo. Na primeira vez so grava o id.
 # shortcut: apaga os mapas de todo servidor (Multiplayer_*), nao so o Minezada; serve enquanto o pack e so dele.

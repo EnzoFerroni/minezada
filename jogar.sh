@@ -166,11 +166,6 @@ if [ -n "$mem" ]; then
 fi
 # Antes de abrir roda o minezada.sh (vem pelo pack): atualiza os mods e o que fica fora do pack.
 sed -i.bak 's|^PreLaunchCommand=.*|PreLaunchCommand=/bin/bash minezada.sh|' "$inst/instance.cfg" && rm -f "$inst/instance.cfg.bak"
-# Mac: Distant Horizons desligado ja na primeira abertura (o minezada.sh garante nas seguintes). Com a
-# escolha salva, a lista de opcionais nem mostra o DH.
-if [ "$(uname -s)" = "Darwin" ] && [ ! -f "$inst/.minecraft/packwiz.json" ]; then
-  printf '{"cachedFiles":{"mods/distanthorizons.pw.toml":{"isOptional":true,"optionValue":false}}}' > "$inst/.minecraft/packwiz.json"
-fi
 # Mac Apple Silicon: o Modflared so baixa o cloudflared Intel, que sem Rosetta da "Bad CPU type".
 # Ele prefere o "cloudflared" do PATH, entao o Prism recebe a pasta com o binario ARM.
 # O download (versao fixa e SHA-256) fica no minezada.sh, que tambem atualiza o binario antes de cada abertura.

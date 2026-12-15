@@ -101,11 +101,6 @@ hash = "342b4b0a88972f244aa1d279ecf800775db2bda6a6f3a4a66a080c4c625ac949"
 metafile = true
 
 [[files]]
-file = "mods/ambientsounds.pw.toml"
-hash = "98d46cb48ac2abcdc0a853d1ef756152afa22e7c135071e6911b6bf85a9836f4"
-metafile = true
-
-[[files]]
 file = "mods/amendments.pw.toml"
 hash = "d63ecbbf294ed7f3270eaa4e85637fdf0d7591432d80d091d41bb3e09e493a7c"
 metafile = true
@@ -536,11 +531,6 @@ hash = "d7a16198b0fc4abcfb47b3789e282f00ed03c00d933e93922cddf28fc3e2f7ec"
 metafile = true
 
 [[files]]
-file = "mods/creativecore.pw.toml"
-hash = "50f363b584fe9f3424ef6007a572c39199f268e807cbf7b58f565084885c0277"
-metafile = true
-
-[[files]]
 file = "mods/creeper-overhaul.pw.toml"
 hash = "797e931430d0bdf62b6ce09c8ff2424c7cd8857f79b956103d27b3de0e3422ae"
 metafile = true
@@ -613,11 +603,6 @@ metafile = true
 [[files]]
 file = "mods/display-delight.pw.toml"
 hash = "306e95bf9f9d7979c964d064d72d35dd9873d0c8dbb58b4c44dd578a6e53fd32"
-metafile = true
-
-[[files]]
-file = "mods/distanthorizons.pw.toml"
-hash = "ae4b333a654829a0027e770c01a7a096f0296a89af98c12c8872a7e680c01712"
 metafile = true
 
 [[files]]
@@ -728,16 +713,6 @@ metafile = true
 [[files]]
 file = "mods/explorify.pw.toml"
 hash = "dce5bcf1cd03b38505ad36b6e1654d3f356699cd6844ab45b272ebefb7c12cb0"
-metafile = true
-
-[[files]]
-file = "mods/extralib.pw.toml"
-hash = "8e7a2695222e3dd3689ee35b9b816bac06e85298ab140b64ab74ab67100a4913"
-metafile = true
-
-[[files]]
-file = "mods/extraquests.pw.toml"
-hash = "29790b8fb270aeffa6b2667b919af3831a2cd3beb8bf13b482b023e2ef6b8385"
 metafile = true
 
 [[files]]
@@ -893,11 +868,6 @@ metafile = true
 [[files]]
 file = "mods/guide-shelf.pw.toml"
 hash = "0e106fe3802fea3031648c5ea06ec392caf8083879677cdb6d75891d0ffd9d2a"
-metafile = true
-
-[[files]]
-file = "mods/guideme.pw.toml"
-hash = "9ffb4fa57443ffef4d9f425efcb5cf84bcd36f87003d11e96f3511630a636e52"
 metafile = true
 
 [[files]]
@@ -1073,11 +1043,6 @@ metafile = true
 [[files]]
 file = "mods/just-enough-resources-jer.pw.toml"
 hash = "d7d1ed62baa783e5bff07390c9a15a0576c29233df0441f485d43c7fa23f6bb5"
-metafile = true
-
-[[files]]
-file = "mods/just-enough-structures.pw.toml"
-hash = "0a87bc0338b3a70ea9585318fb40b048272b8c6426beebf4672ec046277567eb"
 metafile = true
 
 [[files]]
@@ -1306,11 +1271,6 @@ hash = "8093c6fa9f1ef586787cc114924876f2f990ffc0ab7a400685ed801c18a7250c"
 metafile = true
 
 [[files]]
-file = "mods/modonomicon.pw.toml"
-hash = "1692b1124fed789ec83965e443c6af4fc8a89061ef266c044c4b39e471dd1aec"
-metafile = true
-
-[[files]]
 file = "mods/moogs-structure-lib.pw.toml"
 hash = "c87798d566024285d49022609904664ff8d5e0fcad122ea80b739aac54314822"
 metafile = true
@@ -1328,11 +1288,6 @@ metafile = true
 [[files]]
 file = "mods/more-overlays-updated.pw.toml"
 hash = "219e78113d00b29db6c1def972f7cbb07704984603cbe3ad8a88a5d2a74467c8"
-metafile = true
-
-[[files]]
-file = "mods/moreculling.pw.toml"
-hash = "2958b29655a4a380b46ed7ee3464dd08a5f13af019826f455bc1d3d6dcb2bd1a"
 metafile = true
 
 [[files]]
@@ -1668,11 +1623,6 @@ metafile = true
 [[files]]
 file = "mods/sophisticated-storage-create-integration.pw.toml"
 hash = "4bf96030a92d3d7b346c7d2590ca0f02d9e0c0800b7fedac48b6ff735d3f4a8b"
-metafile = true
-
-[[files]]
-file = "mods/sound-physics-remastered.pw.toml"
-hash = "c3a2795af8575cde2f6ec1d3067a36c56f84529a039eda42fe9b0501867d4f0d"
 metafile = true
 
 [[files]]
@@ -2567,7 +2517,7 @@ preserve = true
 
 [[files]]
 file = "minezada.ps1"
-hash = "2a26603d41c46b55e8414a565fdd35b7a37f2d38f707d28615e2a003c8ac29c8"
+hash = "e4e1cec8832c08d1774f6f39af5dfa74f61ae83d5a6860768e6580f41dc53096"
 
 [[files]]
 file = "minezada.sh"
@@ -2972,10 +2922,6 @@ file = "resourcepacks/minezada-pt-br/assets/displaydelight/lang/pt_br.json"
 hash = "6ff0a7532087f82275e869219b74d914627c1d3d19785f92bca5079a0b5471e8"
 
 [[files]]
-file = "resourcepacks/minezada-pt-br/assets/distanthorizons/lang/pt_br.json"
-hash = "973d7ca7f24909bc0fd96dcd593924a84fb1dc1ac732a72fe4c4b77d2124bcd8"
-
-[[files]]
 file = "resourcepacks/minezada-pt-br/assets/dndesires/lang/pt_br.json"
 hash = "39eefabf7052fac977aee15f028d361556004adf0066448b12df214df8a1d19c"
 
@@ -3014,10 +2960,6 @@ hash = "28e92747f9eda1ebb00c6f610a8632b9b5e57f56dc3c876b1679e26c076ba115"
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/everycomp/lang/pt_br.json"
 hash = "86ffcd9d102dbad91d3898025f68cf6a0b46cc8b48dc415917b71477e047deb1"
-
-[[files]]
-file = "resourcepacks/minezada-pt-br/assets/extraquests/lang/pt_br.json"
-hash = "5fc3bf3d42409e0b0d1ddfb6341e28a0135fe0830b09f70a8ba9a5b34be43304"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/fieldguide/lang/pt_br.json"
@@ -3096,10 +3038,6 @@ file = "resourcepacks/minezada-pt-br/assets/just_enough_beacons/lang/pt_br.json"
 hash = "cbace3c317c72532e3791a31f4e7efb371388fb9946fe0a6350e85c016684cce"
 
 [[files]]
-file = "resourcepacks/minezada-pt-br/assets/justenoughstructures/lang/pt_br.json"
-hash = "d821beae6bacdd95d7f3b06f9a64bf10759b130b1b96d33b97f578ac7b09dfb8"
-
-[[files]]
 file = "resourcepacks/minezada-pt-br/assets/lanvexpigeon/lang/pt_br.json"
 hash = "9cc5f2f6927118ec45158ab831fe05bd5b5112a3a4f788b0c34861bd202127d9"
 
@@ -3150,10 +3088,6 @@ hash = "d8a6a36404716813ab3a511517ff11e95132f8068ab92be44c2b0077c7910eb3"
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/modflared/lang/pt_br.json"
 hash = "e42c93e03c10dd936562da095f4bfa75c2efbb269697b446ecea2477c3f9cf27"
-
-[[files]]
-file = "resourcepacks/minezada-pt-br/assets/modonomicon/lang/pt_br.json"
-hash = "0a93967ac7e309558da7726e451d204f5f25aac8a905543259e36c58e7ab9889"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/moogs_paths/lang/pt_br.json"
@@ -3430,7 +3364,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "60a036fd44cadc2280872d35fbf0845e31b20c753f71d09a1245d44ddc578ef1"
+hash = "bdbcc395f6649d56c05000e0e35998c77e9819842f3abbfcc715798c75176347"
 
 [[files]]
 file = "servers.dat"
