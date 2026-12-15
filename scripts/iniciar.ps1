@@ -610,6 +610,8 @@ try {
     $psi.UseShellExecute = $false
     $psi.RedirectStandardInput = $true
     $proc = [Diagnostics.Process]::Start($psi)
+    # Quem hospeda e usa o PC junto: o servidor passa na frente dos outros programas.
+    try { $proc.PriorityClass = 'AboveNormal' } catch { }
     $wl = Join-Path $PSScriptRoot 'Whitelist.java'
     $datas = { param($arqs) ($arqs | ForEach-Object { if (Test-Path $_) { (Get-Item $_).LastWriteTimeUtc.Ticks } }) -join ',' }
     $jsons = (Join-Path $server 'whitelist.json'), (Join-Path $server 'ops.json')
