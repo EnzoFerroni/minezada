@@ -150,9 +150,18 @@ Drive: o mundo fica na pasta `minezada-mundo` da raiz do Drive (só ela é visí
 pela API e não depende do app terminar de sincronizar. A cópia de trabalho fica em `server/.espelho`, e as versões
 antigas de cada sessão também ficam só nela. Se o rclone falhar, o `iniciar` volta ao app do Drive sozinho.
 
-Se o host cair antes do `stop`, o próximo `iniciar` usa a cópia de 30 minutos do GitHub quando ela é mais nova que o
-mundo do Drive. Essa cópia não vai para o Drive: cada arquivo substituído lá vai para a lixeira, que conta na cota por
-30 dias. Com o Drive cheio, esvazie a lixeira em drive.google.com/drive/trash.
+Com o servidor ligado, o `iniciar` copia para `server/.espelho` o que mudou no mundo, logo ao abrir e a cada 10
+minutos. Com o rclone, a cópia também sobe para o Drive, a no máximo 2 MB/s para não travar quem está jogando.
+
+Se a máquina cair antes do `stop` (falta de luz, por exemplo):
+
+- **Na mesma máquina:** o `iniciar` confere o mundo e troca só os arquivos estragados pela última cópia. Os estragados
+  ficam guardados em `server/corrompidos/`. No Windows com o bot (`docs/bot.md`), o servidor reabre sozinho uns 3
+  minutos depois que o PC liga, se não houver outro aberto.
+- **Em outra máquina:** com `-Forcar` / `--forcar`, ela pega a cópia mais nova entre a do Drive e a do GitHub.
+
+A cópia do GitHub sai a cada 30 minutos e não passa pelo Drive: cada arquivo substituído pelo app do Drive vai para a
+lixeira, que conta na cota por 30 dias. Com o Drive cheio, esvazie a lixeira em drive.google.com/drive/trash.
 
 ## Drive cheio ou sem sincronizar
 
@@ -161,7 +170,7 @@ faltar. No Windows vale para o disco e para o Drive. No Mac só o disco é confe
 [one.google.com/storage](https://one.google.com/storage) antes de hospedar.
 
 O mundo também vai para um repositório privado no GitHub (a cada 30 minutos e no `stop`; ficam as seis últimas
-cópias), que não ocupa o Drive de ninguém. Ao iniciar, se essa cópia for mais nova que a do Drive, o `iniciar` baixa
+cópias e a última de cada um dos 7 dias mais novos), que não ocupa o Drive de ninguém. Ao iniciar, se essa cópia for mais nova que a do Drive, o `iniciar` baixa
 ela sozinho: é o que salva a sessão quando o Drive de quem hospedou está cheio. Se o Drive não tiver mundo nenhum
 e a máquina tiver um mundo antigo, ele para e avisa.
 
@@ -195,9 +204,9 @@ pré-gerar o mundo).
 ## Trocar de host
 
 - Espere o Drive sincronizar antes de iniciar em outra máquina.
-- Máquina caiu sem `stop`? Rode de novo nela: o mundo local é mantido e enviado no próximo `stop`.
+- Máquina caiu sem `stop`? Rode de novo nela: o mundo local é conferido, reparado se preciso e enviado no próximo `stop`.
 - Só use `iniciar.bat -Forcar` / `iniciar.command --forcar` em outra máquina se a original não tiver
-  volta (perde no máximo os 30 minutos desde a última cópia da sessão).
+  volta (perde o que mudou desde a última cópia que subiu: uns 10 minutos com o rclone, 30 sem ele).
 
 ## Segurança
 

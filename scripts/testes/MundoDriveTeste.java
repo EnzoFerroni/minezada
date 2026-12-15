@@ -78,6 +78,39 @@ public class MundoDriveTeste {
         }
         confere(rodar("baixar", drive, ruim) == 3, "zip faltando sai com 3");
 
+        // Queda de energia: o conferir troca so o que estragou pela versao do espelho e deixa o resto como esta.
+        Path q = t.resolve("queda"), esp = q.resolve(".espelho"), reg = q.resolve("world/region"), dat = q.resolve("world/playerdata/a.dat");
+        Files.createDirectories(reg);
+        Files.createDirectories(dat.getParent());
+        byte[] boa = regiaoBoa(), boaDat = gzip("jogador");
+        for (String r : List.of("r.0.0.mca", "r.0.1.mca", "r.0.2.mca", "r.0.3.mca")) {
+            Files.write(reg.resolve(r), boa);
+        }
+        Files.write(reg.resolve("r.9.9.mca"), new byte[0]);
+        Files.write(dat, boaDat);
+        Files.write(q.resolve("world/level.dat"), gzip("antes"));
+        confere(rodar("enviar", q, esp) == 0, "copia da sessao");
+        confere(rodar("conferir", q, esp) == 0 && !Files.exists(q.resolve("corrompidos")), "mundo bom nao muda");
+        Files.write(reg.resolve("r.0.0.mca"), new byte[boa.length]);
+        byte[] meio = boa.clone();
+        java.util.Arrays.fill(meio, 8192 + 20, 8192 + 60, (byte) 0);
+        Files.write(reg.resolve("r.0.1.mca"), meio);
+        Files.write(reg.resolve("r.0.2.mca"), java.util.Arrays.copyOf(boa, 8192 + 30));
+        Files.write(reg.resolve("r.5.5.mca"), meio);
+        Files.write(dat, new byte[boaDat.length]);
+        byte[] depois = gzip("depois");
+        Files.write(q.resolve("world/level.dat"), depois);
+        confere(rodar("conferir", q, esp) == 0, "conferir depois da queda");
+        for (String r : List.of("r.0.1.mca", "r.0.2.mca", "r.0.3.mca")) {
+            confere(java.util.Arrays.equals(Files.readAllBytes(reg.resolve(r)), boa), "region recuperada: " + r);
+        }
+        confere(java.util.Arrays.equals(Files.readAllBytes(dat), boaDat), "jogador recuperado");
+        confere(java.util.Arrays.equals(Files.readAllBytes(q.resolve("world/level.dat")), depois), "arquivo bom e mais novo fica");
+        confere(java.util.Arrays.equals(Files.readAllBytes(reg.resolve("r.5.5.mca")), meio), "sem copia no espelho fica como estava");
+        try (var l = Files.walk(q.resolve("corrompidos"))) {
+            confere(l.filter(Files::isRegularFile).count() == 4, "estragados guardados em corrompidos/");
+        }
+
         if (erros.isEmpty()) {
             System.out.println("ok: MundoDrive");
         }
@@ -85,6 +118,29 @@ public class MundoDriveTeste {
             erros.forEach(e -> System.out.println("FALHA " + e));
             System.exit(1);
         }
+    }
+
+    // Region com um pedaco zlib no setor 2.
+    static byte[] regiaoBoa() throws Exception {
+        byte[] dados = new byte[6000];
+        new Random(2).nextBytes(dados);
+        var saida = new java.io.ByteArrayOutputStream();
+        try (var z = new java.util.zip.DeflaterOutputStream(saida)) {
+            z.write(dados);
+        }
+        var b = java.nio.ByteBuffer.allocate(8192 + 8192);
+        b.putInt(0, 2 << 8 | 2);
+        b.position(8192);
+        b.putInt(saida.size() + 1).put((byte) 2).put(saida.toByteArray());
+        return b.array();
+    }
+
+    static byte[] gzip(String s) throws Exception {
+        var saida = new java.io.ByteArrayOutputStream();
+        try (var z = new java.util.zip.GZIPOutputStream(saida)) {
+            z.write(s.getBytes());
+        }
+        return saida.toByteArray();
     }
 
     static String sha(byte[] b) throws Exception {

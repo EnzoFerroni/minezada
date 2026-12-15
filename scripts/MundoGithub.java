@@ -13,9 +13,11 @@ import java.time.Instant;
 import java.time.ZoneOffset;
 import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
+import java.util.HashSet;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 
 // Sobe o mundo para o repositorio do mundo no GitHub, de onde a Action da pagina tira o mapa e o placar.
 // O iniciar.sh e o iniciar.ps1 rodam depois de enviar o mundo para o Drive, com o Java do servidor:
@@ -23,7 +25,7 @@ import java.util.Map;
 // segredos/github.txt na pasta do Drive: na primeira linha o token (fine-grained, Contents: read and write so no
 // repositorio do mundo); numa segunda linha opcional, outro repositorio no lugar de EnzoFerroni/minezada-mundo.
 // Sem segredos/github.txt nao faz nada. Cada envio vira um arquivo mundo-AAAAMMDD-HHMMSS.tar.gz ou .tar.zst (data do arquivo, UTC)
-// no release "mundo"; os seis mais novos ficam e o resto e apagado. Tambem e a reserva do Drive: se o envio de um
+// no release "mundo"; ficam os seis mais novos e o ultimo de cada um dos 7 dias mais novos. Tambem e a reserva do Drive: se o envio de um
 // host para o Drive nao sobe (Drive cheio), o proximo host baixa a copia mais nova daqui:
 //   java scripts/MundoGithub.java --baixar PASTA_DO_DRIVE DESTINO DEPOIS_DE
 // DESTINO so aparece se houver copia mais de 2 minutos mais nova que DEPOIS_DE (segundos desde 1970).
@@ -31,7 +33,7 @@ import java.util.Map;
 public class MundoGithub {
     static final String REPO = "EnzoFerroni/minezada-mundo";
     static final String TAG = "mundo";
-    static final int FICAM = 6;
+    static final int FICAM = 6, DIAS = 7;
     static final DateTimeFormatter DATA = DateTimeFormatter.ofPattern("yyyyMMdd-HHmmss").withZone(ZoneOffset.UTC);
     static final HttpClient HTTP = HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(15))
         .followRedirects(HttpClient.Redirect.NEVER).build();
@@ -68,7 +70,12 @@ public class MundoGithub {
         if (r.statusCode() != 201) falha("o GitHub recusou o arquivo (HTTP " + r.statusCode() + "): " + curto(r.body()));
 
         List<Map<String, Object>> velhos = mundos(repo, rel);
-        for (Map<String, Object> a : velhos.subList(Math.min(FICAM, velhos.size()), velhos.size())) {
+        Set<String> dias = new HashSet<>();
+        for (int i = 0; i < velhos.size(); i++) {
+            Map<String, Object> a = velhos.get(i);
+            // A lista vem do mais novo para o mais velho: o primeiro de cada dia e o ultimo daquele dia.
+            boolean ultimoDoDia = dias.add(((String) a.get("name")).substring(6, 14)) && dias.size() <= DIAS;
+            if (i < FICAM || ultimoDoDia) continue;
             HttpResponse<String> d = HTTP.send(pedido(API + "/repos/" + repo + "/releases/assets/" + num(a.get("id"))).DELETE().build(),
                 HttpResponse.BodyHandlers.ofString());
             if (d.statusCode() != 204) System.out.println("AVISO: nao consegui apagar " + a.get("name") + " (HTTP " + d.statusCode() + ").");
