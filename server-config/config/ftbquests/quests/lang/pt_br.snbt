@@ -262,19 +262,25 @@
 	quest.5B14A2A520FF8EE2.quest_desc: ["Quebrar muitos blocos de uma vez com o &eUltimine&r gasta &efome&r em cada bloco. Leve comida.", "", "Os itens e o XP caem juntos no lugar do primeiro bloco.", "", "Clique em &aConcluir&r."]
 	quest.12740543A98D8EE8.title: "Fornalha rápida"
 	quest.12740543A98D8EE8.quest_subtitle: "Iron Furnaces"
-	quest.12740543A98D8EE8.quest_desc: ["A &eIron Furnace&r é uma fornalha de ferro. Receita: 8 lingotes de ferro em volta de uma fornalha comum. Aperte &eR&r no item para ver.", "", "Dá para subir de nível: existem fornalhas de ouro, diamante, esmeralda, obsidiana, cristal e netherite. Cada subida usa um item &eUpgrade&r (por exemplo &eStone to Iron Furnace Upgrade&r): segure o item e clique com o botão direito &eagachado&r na fornalha.", "", "Objetivo: fazer a Iron Furnace."]
+	quest.12740543A98D8EE8.quest_desc: ["A &eFornalha de Ferro&r é uma fornalha mais rápida que a comum. Ela leva lingotes de ferro e uma fornalha comum: aperte &eR&r no item para ver a receita.", "", "Dá para subir de nível: existem fornalhas de ouro, diamante, esmeralda, obsidiana, cristal e netherita. Cada subida usa um &eAprimoramento&r (por exemplo &eAprimoramento de Fornalha de Pedra para Ferro&r): segure o item e clique com o botão direito &eagachado&r na fornalha.", "", "Objetivo: fazer a Fornalha de Ferro."]
 	quest.44105CAAA94EC834.title: "Altura dos minérios"
 	quest.44105CAAA94EC834.quest_subtitle: "Just Enough Resources"
 	quest.44105CAAA94EC834.quest_desc: ["No JEI, aperte &eU&r em cima de um minério: aparecem as abas do &eJust Enough Resources&r. A aba de geração do mundo mostra &aem que altura o minério aparece&r.", "", "Em cima de um bicho ou monstro, a aba &eMob Drops&r mostra o que ele solta, a experiência e os biomas onde aparece.", "", "Clique em &aConcluir&r."]
 	quest.099B8BCABBD120A7.title: "Encantamentos explicados"
 	quest.099B8BCABBD120A7.quest_subtitle: "Enchantment Descriptions"
-	quest.099B8BCABBD120A7.quest_desc: ["Passe o mouse em um livro encantado: aparece uma frase explicando o que &ecada encantamento faz&r.", "", "O &eEasy Anvils&r deixa a bigorna melhor: os itens ficam nela quando você fecha a tela, e a etiqueta de nome (name tag) pode ser renomeada sem bigorna.", "", "Clique em &aConcluir&r."]
+	quest.099B8BCABBD120A7.quest_desc: ["Passe o mouse em um livro encantado: aparece uma frase explicando o que &ecada encantamento faz&r.", "", "Clique em &aConcluir&r."]
+	quest.21729E55399BF513.title: "Bigorna melhor"
+	quest.21729E55399BF513.quest_subtitle: "Easy Anvils"
+	quest.21729E55399BF513.quest_desc: ["O &eEasy Anvils&r muda a bigorna: os itens ficam nela quando você fecha a tela.", "", "Ele também deixa renomear a &eEtiqueta&r sem bigorna. O jogo mostra a tecla no texto do item.", "", "Clique em &aConcluir&r."]
 	quest.1DDA765ED69053FE.title: "Encantar sem surpresa"
 	quest.1DDA765ED69053FE.quest_subtitle: "Easy Magic"
-	quest.1DDA765ED69053FE.quest_desc: ["Na &emesa de encantamento&r, os itens ficam guardados quando você fecha a tela (&eEasy Magic&r). O &elápis-lazúli&r é o item que paga o encantamento.", "", "Não gostou das opções? O botão &eReroll enchantments&r troca as ofertas e gasta &eestilhaços de ametista&r.", "", "O livro encantado muda de cor conforme o que ele encanta (&eEnchanted Book Redesign&r).", "", "Clique em &aConcluir&r."]
+	quest.1DDA765ED69053FE.quest_desc: ["Na &emesa de encantamento&r, os itens ficam guardados quando você fecha a tela (&eEasy Magic&r). O &elápis-lazúli&r é o item que paga o encantamento.", "", "Não gostou das opções? O botão &eReroll enchantments&r (trocar encantamentos) troca as ofertas e gasta &eFragmentos de Ametista&r.", "", "O livro encantado muda de cor conforme o que ele encanta (&eEnchanted Book Redesign&r).", "", "Clique em &aConcluir&r."]
 	quest.2460C724CC2E986A.title: "Tirar e passar encantamentos"
-	quest.2460C724CC2E986A.quest_subtitle: "Grind Enchantments"
-	quest.2460C724CC2E986A.quest_desc: ["&eNa bigorna&r: ponha um item encantado e um livro comum. A saída é um livro com os encantamentos, e o jogo cobra XP. Passe o mouse no livro de saída para ver o que volta e se o item original some.", "", "&eNo rebolo (grindstone)&r: o &eGrind Enchantments&r também mexe nele. Teste com um item encantado e um livro comum.", "", "Depois junte o livro com outro item na bigorna. Clique em &aConcluir&r."]
+	quest.2460C724CC2E986A.quest_subtitle: "Enchantment Transfer"
+	quest.2460C724CC2E986A.quest_desc: ["&eNa bigorna&r: ponha um item encantado e um livro comum. A saída é um livro com os encantamentos, e o jogo cobra XP. Passe o mouse no livro de saída para ver o que volta e se o item original some.", "", "Depois junte o livro com outro item na bigorna para passar os encantamentos. Clique em &aConcluir&r."]
+	quest.6CD7F4AE0D65948F.title: "Rebolo com encantamento"
+	quest.6CD7F4AE0D65948F.quest_subtitle: "Grind Enchantments"
+	quest.6CD7F4AE0D65948F.quest_desc: ["O &eRebolo&r (grindstone) ganhou funções novas com o &eGrind Enchantments&r.", "", "Teste com um item encantado e um livro comum e passe o mouse no resultado.", "", "Clique em &aConcluir&r."]
 	quest.179ABB21BEE64DDF.title: "Saco de dormir"
 	quest.179ABB21BEE64DDF.quest_subtitle: "Comforts"
 	quest.179ABB21BEE64DDF.quest_desc: ["O &esaco de dormir&r serve para dormir fora de casa. Receita: 3 lãs brancas em coluna na mesa de trabalho. Dá para tingir com corante.", "", "O mod também tem a &erede de dormir&r (&ePano de Rede&r). Aperte &eU&r nos itens para ver o uso.", "", "Objetivo: fazer o saco de dormir."]
@@ -282,8 +288,8 @@
 	quest.65610FCC9936E817.quest_subtitle: "Ok Zoomer"
 	quest.65610FCC9936E817.quest_desc: ["O &eOk Zoomer&r dá zoom. Procure a tecla na categoria &eZoom&r em &eOpções > Controles&r. Neste pack ela costuma ser &eC&r.", "", "Segure a tecla para aproximar e role o mouse para ajustar.", "", "Clique em &aConcluir&r."]
 	quest.453B655BFBC84E32.title: "Tocha na mão"
-	quest.453B655BFBC84E32.quest_subtitle: "Dynamic Torches"
-	quest.453B655BFBC84E32.quest_desc: ["O &eDynamic Torches&r faz itens que brilham ficarem acesos na sua mão: segure uma &etocha&r e ela ilumina em volta de você. Bom para explorar caverna sem pôr tocha em todo lugar.", "", "Objetivo: 16 tochas."]
+	quest.453B655BFBC84E32.quest_subtitle: "Sodium Dynamic Lights"
+	quest.453B655BFBC84E32.quest_desc: ["O &eSodium Dynamic Lights&r faz itens que brilham iluminarem o ambiente enquanto estão na sua mão: segure uma &etocha&r e o lugar fica claro. Bom para explorar caverna sem pôr tocha em todo lugar.", "", "Objetivo: 16 tochas."]
 	quest.1138F5B7796AFF1E.title: "Baús de saque"
 	quest.1138F5B7796AFF1E.quest_subtitle: "Lootr"
 	quest.1138F5B7796AFF1E.quest_desc: ["Os baús de saque de estruturas (masmorras, templos, vilas) são do &eLootr&r: cada jogador tem o &aseu próprio saque&r. Todo mundo pode abrir o mesmo baú e ganhar itens.", "", "Esses baús não quebram (o jogo avisa na tela). Os que você ainda não abriu soltam partículas.", "", "Clique em &aConcluir&r."]
@@ -292,14 +298,16 @@
 	quest.6769BB8BDB9FB348.quest_desc: ["Aldeão com ofertas ruins? Na tela de troca tem o botão &eAlterar Trocas&r, que sorteia ofertas novas. Também existe uma tecla com o mesmo nome em &eOpções > Controles&r.", "", "O botão só funciona em aldeão que ainda não negociou com ninguém.", "", "Clique em &aConcluir&r."]
 	quest.56AC9DA7D76CB4FD.title: "Netherite melhor"
 	quest.56AC9DA7D76CB4FD.quest_subtitle: "Advanced Netherite"
-	quest.56AC9DA7D76CB4FD.quest_desc: ["O &eAdvanced Netherite&r tem lingotes de netherite melhorados, cada um com ferramentas e armaduras próprias. A receita é sem forma: um lingote da etapa anterior e &e4 itens do material&r.", "", "Na ordem do pack: netherite, ferro, ouro, esmeralda e diamante. Aperte &eR&r no lingote para ver a receita e &eU&r para ver o uso.", "", "Objetivo: fazer o lingote de netherite com diamante."]
+	quest.56AC9DA7D76CB4FD.quest_desc: ["O &eAdvanced Netherite&r tem lingotes de netherita melhorados, cada um com ferramentas e armaduras próprias.", "", "Os degraus seguem uma ordem: netherita, ferro, ouro, esmeralda e diamante. Aperte &eR&r no lingote para ver a receita e &eU&r para ver o uso.", "", "Clique em &aConcluir&r."]
 	quest.1053DFC9464F68F9.title: "Lingote de netherita com ferro"
-	quest.1053DFC9464F68F9.quest_desc: ["Este é o primeiro degrau. A receita usa um lingote de netherite e 4 lingotes de ferro, sem forma na mesa de trabalho.", "", "Aperte &eR&r no lingote para ver a receita.", "", "Objetivo: fazer o lingote de netherita com ferro."]
+	quest.1053DFC9464F68F9.quest_desc: ["Este é o primeiro degrau. A receita é sem forma na bancada de trabalho: um lingote de netherita e 4 lingotes de ferro.", "", "Aperte &eR&r no lingote para ver a receita.", "", "Objetivo: fazer o Lingote de Netherita-Ferro."]
+	quest.4E25D3987557CE6E.title: "Lingote de netherita com diamante"
+	quest.4E25D3987557CE6E.quest_desc: ["O último degrau usa o lingote do degrau anterior (esmeralda) e 4 diamantes, sem forma na bancada de trabalho. Os degraus do meio (ouro e esmeralda) seguem a mesma ideia, com 4 itens do material.", "", "Objetivo: fazer o Lingote de Netherita-Diamante."]
 	quest.0F194C405D4B558E.title: "Picareta de netherita com diamante"
-	quest.0F194C405D4B558E.quest_desc: ["Uma das picaretas mais fortes do jogo. Faça na &emesa de ferraria&r: modelo de netherite, a picareta do degrau anterior (esmeralda) e o lingote de netherite com diamante.", "", "Projeto para o fim. Aperte &eR&r na picareta para ver.", "", "Objetivo: fazer a picareta de netherita com diamante."]
+	quest.0F194C405D4B558E.quest_desc: ["Uma das picaretas mais fortes do jogo. Faça na &eBancada de Ferraria&r: o molde de netherita, a picareta do degrau anterior (esmeralda) e o Lingote de Netherita-Diamante.", "", "Projeto para o fim. Aperte &eR&r na picareta para ver.", "", "Objetivo: fazer a Picareta de Netherita-Diamante."]
 	quest.12F3C2799BB6561D.title: "Construção gigante"
 	quest.12F3C2799BB6561D.quest_subtitle: "Building Gadgets"
-	quest.12F3C2799BB6561D.quest_desc: ["O &eBuilding Gadget&r coloca vários blocos de uma vez, e o gadget de cópia copia e cola construções (botões &eCopiar&r e &eColar&r).", "", "Eles gastam energia (FE): sem energia, o jogo avisa &eEnergia insuficiente&r. A tecla &eAlternar Modos&r muda o modo.", "", "Receita: ferro, lápis-lazúli, redstone e diamante. Aperte &eR&r para ver.", "", "Objetivo: fazer o gadget de construção."]
+	quest.12F3C2799BB6561D.quest_desc: ["O &eDispositivo de Construção&r coloca vários blocos de uma vez, e o gadget de cópia copia e cola construções (botões &eCopiar&r e &eColar&r).", "", "Eles gastam energia (FE): sem energia, o jogo avisa &eDispositivo sem energia!&r. A tecla &eAlternar Modos&r muda o modo.", "", "Receita: ferro, lápis-lazúli, redstone e diamante. Aperte &eR&r para ver.", "", "Objetivo: fazer o Dispositivo de Construção."]
 	quest.56750E78612A049B.title: "Bancada que mostra"
 	quest.56750E78612A049B.quest_subtitle: "Visual Workbench"
 	quest.56750E78612A049B.quest_desc: ["No &eVisual Workbench&r, os itens que você coloca na &emesa de trabalho&r ficam guardados dentro dela e aparecem em cima.", "", "Objetivo: fazer uma mesa de trabalho."]
@@ -322,61 +330,61 @@
 	chapter.54EDD8A489B76494.chapter_subtitle: ["Trocas, vilas, troféus, tabaco e música"]
 	quest.678EDFCF66DD7FB0.title: "Posto de troca"
 	quest.678EDFCF66DD7FB0.quest_subtitle: "Bartering Station"
-	quest.678EDFCF66DD7FB0.quest_desc: ["O &ePosto de troca&r (Bartering Station) faz a troca de ouro com os &epiglins&r por perto. A tela diz quantos piglins ele achou.", "", "Receita: 2 lingotes de ouro e 4 tábuas. Aperte &eR&r no item para ver.", "", "Objetivo: fazer o posto de troca."]
+	quest.678EDFCF66DD7FB0.quest_desc: ["A &eEstação de Trocas&r (Bartering Station) faz a troca de ouro com os &epiglins&r por perto, sem você precisar ficar parado. A tela diz quantos piglins ela achou.", "", "Receita: 2 lingotes de ouro e 4 tábuas. Aperte &eR&r no item para ver.", "", "Objetivo: fazer a Estação de Trocas."]
 	quest.1E08A0E94D6BA67D.title: "Ouro na troca"
-	quest.1E08A0E94D6BA67D.quest_desc: ["Ponha &elingotes de ouro&r no posto com um piglin por perto e pegue o que ele dá em troca.", "", "Objetivo: 16 lingotes de ouro."]
+	quest.1E08A0E94D6BA67D.quest_desc: ["Ponha &elingotes de ouro&r na estação com um piglin por perto e pegue o que ele dá em troca.", "", "Objetivo: 16 lingotes de ouro."]
 	quest.226C0B2AC0D98DAB.title: "Troca automática"
-	quest.226C0B2AC0D98DAB.quest_desc: ["Ligue funis no posto de troca: um para pôr ouro e outro para tirar os itens sozinho.", "", "Clique em &aConcluir&r."]
+	quest.226C0B2AC0D98DAB.quest_desc: ["Ligue funis na estação: um para pôr ouro e outro para tirar os itens que o piglin dá em troca.", "", "Clique em &aConcluir&r."]
 	quest.61FE8977BFD63E24.title: "Novas profissões"
 	quest.61FE8977BFD63E24.quest_subtitle: "Villagers Plus"
-	quest.61FE8977BFD63E24.quest_desc: ["O &eVillagers Plus&r dá novas profissões aos aldeões. Cada uma tem a sua estação de trabalho.", "", "Faça uma &eBacia encantada&r, a estação do ocultista. Receita: calcita, bloco de ametista e basalto liso.", "", "Objetivo: fazer a bacia encantada."]
+	quest.61FE8977BFD63E24.quest_desc: ["O &eVillagers Plus&r dá novas profissões aos aldeões. Cada uma tem a sua estação de trabalho.", "", "Faça uma &eBacia encantada&r, a estação de trabalho do ocultista. Receita: 3 calcitas, 1 bloco de ametista e 3 basaltos lisos. Aperte &eR&r no item para ver.", "", "Objetivo: fazer a bacia encantada."]
 	quest.73BFEDEBDA7A66A6.title: "Aquário"
-	quest.73BFEDEBDA7A66A6.quest_desc: ["O &eAquário&r é a estação do oceanógrafo. Receita: 8 vidros em volta de um espaço vazio, na mesa de trabalho.", "", "Objetivo: fazer o aquário."]
+	quest.73BFEDEBDA7A66A6.quest_desc: ["O &eAquário&r é a estação de trabalho do oceanógrafo. Receita: 8 vidros em volta de um espaço vazio, na bancada de trabalho.", "", "Objetivo: fazer o aquário."]
 	quest.527C6445BC11466E.title: "Canteiro de flores"
-	quest.527C6445BC11466E.quest_desc: ["A &eJardineira de carvalho&r é a estação do horticultor. Receita: 5 troncos de carvalho sem casca e 1 terra. Aperte &eR&r no item para ver.", "", "Objetivo: fazer a jardineira de carvalho."]
+	quest.527C6445BC11466E.quest_desc: ["A &eJardineira de carvalho&r é a estação de trabalho do horticultor. Receita: 5 troncos de carvalho sem casca e 1 terra. Aperte &eR&r no item para ver.", "", "Objetivo: fazer a jardineira de carvalho."]
 	quest.045C95E7F8F81873.title: "Portal gun"
 	quest.045C95E7F8F81873.quest_subtitle: "Aperture Innovations"
-	quest.045C95E7F8F81873.quest_desc: ["A &ePortal Gun&r do jogo Portal: atire um portal &bazul&r e um &6laranja&r e atravesse de um para o outro. O modo &ePaired&r liga os dois.", "", "Ela usa energia: a dica do item mostra &eEnergy&r. Receita: estrela do Nether, lingote de netherite, olho do Ender, ametista e ferro.", "", "Objetivo: fazer a portal gun."]
+	quest.045C95E7F8F81873.quest_desc: ["A &ePortal Gun&r do jogo Portal: atire dois portais e atravesse de um para o outro.", "", "Ela usa energia: a dica do item mostra &eEnergy&r. Receita: estrela do Nether, lingote de netherita, olho do Ender, fragmentos de ametista e lingotes de ferro. Aperte &eR&r no item para ver.", "", "Objetivo: fazer a Portal Gun."]
 	quest.036A3BB03FAD6805.title: "Botas de queda longa"
-	quest.036A3BB03FAD6805.quest_desc: ["As &eLong Fall Boots&r evitam o dano de queda. Combinam com a portal gun.", "", "Receita: botas de netherite, 2 blocos de ferro, 2 lingotes de ferro e 2 lãs pretas. Aperte &eR&r no item para ver.", "", "Objetivo: fazer as botas de queda longa."]
+	quest.036A3BB03FAD6805.quest_desc: ["As &eBotas de Queda Longa&r evitam o dano de queda e também usam energia. Combinam com a Portal Gun.", "", "Receita: botas de netherita, 2 blocos de ferro, 2 lingotes de ferro e 2 lãs pretas. Aperte &eR&r no item para ver.", "", "Objetivo: fazer as Botas de Queda Longa."]
 	quest.54F7EC9C6902B99F.title: "Cubo companheiro"
-	quest.54F7EC9C6902B99F.quest_desc: ["Faça um &eWeighted Storage Cube&r (aperte &eR&r no item). O mod tem também o &eWeighted Companion Cube&r, o cubo com coração.", "", "Clique em &aConcluir&r."]
+	quest.54F7EC9C6902B99F.quest_desc: ["Faça um &eCubo de Armazenamento Ponderado&r (aperte &eR&r no item). O mod tem também o &eCubo de Companhia Ponderado&r, o cubo com coração.", "", "Clique em &aConcluir&r."]
 	quest.30CF715B97482E91.title: "Fumar"
 	quest.30CF715B97482E91.quest_subtitle: "Tobacconist"
 	quest.30CF715B97482E91.quest_desc: ["O &eTobacconist&r é só diversão: plante tabaco, seque as folhas e fume no cachimbo. Cada tipo de folha tem um efeito.", "", "O jogo traz um livro, o &eManual do Tabaqueiro&r, com tudo explicado. A missão &aGuia do tabaco&r ensina a fazer o livro.", "", "Clique em &aConcluir&r."]
 	quest.0CAEDF4BFC222AD3.title: "Cachimbo de madeira"
-	quest.0CAEDF4BFC222AD3.quest_desc: ["O &eCachimbo de madeira&r é o primeiro cachimbo. Aperte &eR&r no item para ver como fazer.", "", "Objetivo: fazer o cachimbo de madeira."]
+	quest.0CAEDF4BFC222AD3.quest_desc: ["O &eCachimbo de madeira&r é o primeiro cachimbo. Aperte &eR&r no item para ver como fazer.", "", "Objetivo: fazer o Cachimbo de madeira."]
 	quest.53D36765C3C2D4D3.title: "Plantar tabaco"
-	quest.53D36765C3C2D4D3.quest_desc: ["Plante as &esementes de tabaco&r como qualquer semente e seque as folhas (veja como no JEI).", "", "Objetivo: 4 sementes de tabaco."]
+	quest.53D36765C3C2D4D3.quest_desc: ["Plante as &eSementes de tabaco Virgínia&r como qualquer semente. As folhas precisam secar antes de fumar: o &eManual do Tabaqueiro&r explica como.", "", "Objetivo: ter 4 Sementes de tabaco Virgínia."]
 	quest.50DDC5B6EB47DC8C.title: "Guia do tabaco"
-	quest.50DDC5B6EB47DC8C.quest_desc: ["O &eManual do Tabaqueiro&r explica os tipos de tabaco, cachimbos e charutos.", "", "Receita: 1 livro e 1 cachimbo de madeira, sem forma na mesa de trabalho.", "", "Objetivo: fazer o guia do tabaco."]
+	quest.50DDC5B6EB47DC8C.quest_desc: ["O &eManual do Tabaqueiro&r explica os tipos de tabaco, cachimbos e charutos.", "", "Receita: 1 livro e 1 cachimbo de madeira, sem forma na bancada de trabalho.", "", "Objetivo: fazer o Manual do Tabaqueiro."]
 	quest.6592149AFCCCE5A6.title: "Cachimbo de ouro"
-	quest.6592149AFCCCE5A6.quest_desc: ["Cachimbos melhores duram mais. O de ouro é feito com 4 lingotes de ouro em volta de um cachimbo de madeira. Também há de cobre, ferro e cravejados de gema.", "", "Objetivo: fazer o cachimbo de ouro."]
+	quest.6592149AFCCCE5A6.quest_desc: ["Cachimbos melhores duram mais. O de ouro é feito com 4 lingotes de ouro em volta de um cachimbo de madeira. Também há de cobre e de ferro, com a mesma receita.", "", "Objetivo: fazer o Cachimbo de ouro."]
 	quest.4DAF5A361FFEB988.title: "Charuto"
 	quest.4DAF5A361FFEB988.quest_desc: ["O &echaruto&r tem receita especial: aperte &eR&r no item no JEI para ver como montar com a folha seca.", "", "Objetivo: fazer um charuto."]
 	quest.1403B9339362AB18.title: "Cigarro"
 	quest.1403B9339362AB18.quest_desc: ["O &ecigarro&r também tem receita especial. Aperte &eR&r no item no JEI para ver os ingredientes.", "", "Objetivo: fazer um cigarro."]
 	quest.28128D049190BE9D.title: "Alaúde"
 	quest.28128D049190BE9D.quest_subtitle: "Immersive Melodies"
-	quest.28128D049190BE9D.quest_desc: ["O &eImmersive Melodies&r tem instrumentos para tocar músicas, sozinho ou com os amigos.", "", "Receita do alaúde: 3 tábuas, 1 fio e 1 graveto. Segure o alaúde e clique com o botão direito para abrir a tela do instrumento.", "", "Objetivo: fazer o alaúde."]
+	quest.28128D049190BE9D.quest_desc: ["O &eImmersive Melodies&r tem instrumentos para tocar músicas, sozinho ou com os amigos.", "", "Receita do alaúde: 3 tábuas, 1 barbante e 1 graveto. Segure o alaúde e clique com o botão direito para abrir a tela do instrumento.", "", "Objetivo: fazer o Alaúde."]
 	quest.6E077CB4976E0798.title: "Flauta"
-	quest.6E077CB4976E0798.quest_desc: ["A &eflauta&r é simples. Receita: 1 osso e 2 gravetos. Segure e clique com o botão direito.", "", "Objetivo: fazer a flauta."]
+	quest.6E077CB4976E0798.quest_desc: ["A &eflauta&r é simples. Receita: 1 osso e 2 gravetos. Segure e clique com o botão direito.", "", "Objetivo: fazer a Flauta."]
 	quest.1F09F510D3710C01.title: "Piano"
-	quest.1F09F510D3710C01.quest_desc: ["O &epiano&r tem uma opção de tocar com o teclado do computador (&ePlay with your keyboard!&r). Receita: 3 ossos e 3 blocos de nota.", "", "Objetivo: fazer o piano."]
+	quest.1F09F510D3710C01.quest_desc: ["O &epiano&r tem uma opção de tocar com o teclado do computador (&ePlay with your keyboard!&r). Receita: 3 ossos e 3 blocos de nota.", "", "Objetivo: fazer o Piano."]
 	quest.51C07D0701B1003D.title: "Troféu de bicho"
 	quest.51C07D0701B1003D.quest_subtitle: "Jonn's Trophies"
-	quest.51C07D0701B1003D.quest_desc: ["O &eJonn's Trophies&r tem troféus de bichos. O dragão do End sempre solta o seu. Aperte &eR&r no troféu no JEI para ver a receita de fazer um.", "", "Objetivo: pegar um troféu."]
+	quest.51C07D0701B1003D.quest_desc: ["O &eJonn's Trophies&r tem troféus de bichos e de itens. Aperte &eR&r no troféu no JEI para ver como fazer um troféu de item.", "", "Objetivo: pegar um troféu."]
 	quest.1DFCC1DB9E206E2C.title: "Estante de troféus"
-	quest.1DFCC1DB9E206E2C.quest_desc: ["Os troféus são blocos: coloque eles no chão ou sobre uma laje e monte a sua coleção.", "", "Clique em &aConcluir&r."]
+	quest.1DFCC1DB9E206E2C.quest_desc: ["Os troféus são blocos: coloque um no chão e clique com o botão direito. Abre uma tela com um controle de rotação.", "", "Clique em &aConcluir&r."]
 	quest.1A61D13CC37ADD2D.title: "Troféu de chefe"
-	quest.1A61D13CC37ADD2D.quest_desc: ["Os &echefes&r podem soltar troféus. O dragão do End sempre solta o dele.", "", "Clique em &aConcluir&r."]
+	quest.1A61D13CC37ADD2D.quest_desc: ["O &eDragão de Ender&r sempre solta o troféu dele quando morre. É o desafio do fim do jogo: leve armadura boa, arco e muita comida.", "", "Objetivo: derrotar o Dragão de Ender."]
 	quest.13666A7B942A18A7.title: "Guardas da vila"
 	quest.13666A7B942A18A7.quest_subtitle: "Guard Villagers"
-	quest.13666A7B942A18A7.quest_desc: ["O &eGuard Villagers&r traz &eguardas&r para as vilas. Eles ficam agressivos contra mobs que atacam os aldeões.", "", "Os &eclérigos&r da vila podem curar você e os aldeões.", "", "Clique em &aConcluir&r."]
+	quest.13666A7B942A18A7.quest_desc: ["O &eGuard Villagers&r traz &eguardas&r para as vilas. Eles ficam agressivos contra mobs que atacam os aldeões.", "", "Eles ajudam a defender a vila. Veja como recrutar um na próxima missão.", "", "Clique em &aConcluir&r."]
 	quest.579B2A5DE10FF9E5.title: "Armar um guarda"
-	quest.579B2A5DE10FF9E5.quest_desc: ["Para virar guarda, o aldeão precisa receber uma arma. Segure uma &eespada&r e tente com o botão direito no aldeão (agachado). Se nada acontecer, aperte &eU&r na espada no JEI e veja o texto do mod.", "", "Objetivo: ter uma espada de ferro no inventário."]
+	quest.579B2A5DE10FF9E5.quest_desc: ["Para virar guarda, um aldeão &edesempregado&r (sem profissão) precisa receber uma &eespada&r. Dê a espada a ele e ele passa a defender a vila.", "", "Objetivo: ter uma espada de ferro no inventário."]
 	quest.5872C5F7E47ACE6C.title: "Guarda ferido"
-	quest.5872C5F7E47ACE6C.quest_desc: ["Os &eclérigos&r da vila podem curar jogadores e aldeões (ligado na configuração do mod).", "", "Clique em &aConcluir&r."]
+	quest.5872C5F7E47ACE6C.quest_desc: ["Os &eclérigos&r da vila podem curar jogadores, aldeões e guardas feridos (se estiver ligado na configuração do mod). Fique perto de um clérigo depois de uma luta.", "", "Clique em &aConcluir&r."]
 	chapter.1CC3B8CA7BE5A04E.title: "Construir"
 	chapter.1CC3B8CA7BE5A04E.chapter_subtitle: ["Casas bonitas com móveis de verdade"]
 	quest.24EE59817D3CC496.title: "Varinha de construção"
@@ -654,42 +662,48 @@
 	quest.63B9AD0235D9035E.quest_subtitle: "Aquaculture"
 	quest.63B9AD0235D9035E.quest_desc: ["Aqui você melhora a pesca do &eAquaculture&r: varas de outros materiais, &eanzóis&r que mudam como a vara se comporta, tesouros e o metal &enetúnio&r.", "", "Cada anzol faz uma coisa. Você troca de anzol conforme o que quer pescar.", "", "Quando terminar de ler, clique em &aConcluir&r."]
 	quest.65D18989D4DEFAB0.title: "Vara de diamante"
-	quest.65D18989D4DEFAB0.quest_desc: ["A vara de ouro e a de diamante usam o mesmo desenho da de ferro. Só muda o material.", "", "Receita da &eVara de Pesca de Diamante&r: 2 diamantes, 1 graveto e 2 linhas (aperte &eR&r no item). Para a de ouro, troque os diamantes por barras de ouro.", "", "Objetivo: fazer 1 Vara de Pesca de Diamante."]
+	quest.65D18989D4DEFAB0.quest_desc: ["A &eVara de Pesca Dourada&r e a &eVara de Pesca de Diamante&r usam o mesmo desenho da de ferro. Só muda o material.", "", "Receita da &eVara de Pesca de Diamante&r: 2 diamantes, 1 graveto e 2 linhas (aperte &eR&r no item). Para a dourada, troque os diamantes por lingotes de ouro.", "", "Objetivo: fazer 1 Vara de Pesca de Diamante."]
 	quest.402A6014925AFB10.title: "Linha e boia"
-	quest.402A6014925AFB10.quest_desc: ["A &eLinha de Pesca&r e a &eBóia de Pesca&r são peças da vara. Elas têm as próprias receitas.", "", "Linha: 4 linhas (o fio da aranha) e 1 barra de ferro em cruz. Bóia: 2 bolas de argila e 1 concha de náutilo, em coluna. Aperte &eR&r para ver os desenhos.", "", "Objetivo: fazer 1 Linha de Pesca."]
+	quest.402A6014925AFB10.quest_desc: ["A &eLinha de Pesca&r é uma peça da vara e tem receita própria.", "", "Receita: 4 linhas (o fio da aranha) em cruz em volta de 1 lingote de ferro. Aperte &eR&r para ver o desenho.", "", "Objetivo: fazer 1 Linha de Pesca."]
+	quest.2FDF3E6383EF0F5F.title: "Bóia de pesca"
+	quest.2FDF3E6383EF0F5F.quest_desc: ["A &eBóia de Pesca&r é a outra peça da vara.", "", "Receita: 2 bolas de argila e 1 concha de náutilo, em coluna. Aperte &eR&r para ver o desenho.", "", "Objetivo: fazer 1 Bóia de Pesca."]
 	quest.4FB71E8B8969A1B0.title: "Anzol de ferro"
 	quest.4FB71E8B8969A1B0.quest_subtitle: "Anzóis"
-	quest.4FB71E8B8969A1B0.quest_desc: ["O &eAnzol&r é a peça que muda o jeito de pescar. O de ferro é o mais simples e vira a base de quase todos os outros.", "", "Receita: 4 pepitas de ferro em formato de anzol. Ele tem &e20%&r de chance de não gastar durabilidade.", "", "Objetivo: fazer 1 Anzol de Ferro."]
+	quest.4FB71E8B8969A1B0.quest_desc: ["O &eAnzol&r é a peça que muda o jeito de pescar. O de ferro é o mais simples e vira a base de quase todos os outros.", "", "Receita: 4 pepitas de ferro em formato de anzol (aperte &eR&r para ver). Ele tem &e20%&r de chance de não gastar durabilidade.", "", "Objetivo: fazer 1 Anzol de Ferro."]
 	quest.07EC66751473822F.title: "Anzol de ouro"
 	quest.07EC66751473822F.quest_desc: ["O &eAnzol de Ouro&r aumenta a sua &esorte&r na pesca.", "", "Receita: 1 Anzol de Ferro no meio e 4 pepitas de ouro em volta.", "", "Objetivo: fazer 1 Anzol de Ouro."]
 	quest.0833BF2700954638.title: "Anzol de diamante"
 	quest.0833BF2700954638.quest_desc: ["O &eAnzol de Diamante&r tem &e50%&r de chance de não gastar durabilidade. Dura muito mais que o de ferro.", "", "Receita: 1 Anzol de Ferro no meio e 4 diamantes em volta.", "", "Objetivo: fazer 1 Anzol de Diamante."]
 	quest.492D416BB247A1B6.title: "Anzol leve"
-	quest.492D416BB247A1B6.quest_desc: ["O &eAnzol Leve&r faz a linha ir mais longe. O &eAnzol Pesado&r faz o contrário: o alcance diminui.", "", "Receita do leve: 1 Anzol de Ferro e 4 penas em volta. O pesado usa 4 pepitas de ferro no lugar das penas.", "", "Objetivo: fazer 1 Anzol Leve."]
+	quest.492D416BB247A1B6.quest_desc: ["O &eAnzol Leve&r faz a linha ir mais longe.", "", "Receita: 1 Anzol de Ferro no meio e 4 penas em volta.", "", "Objetivo: fazer 1 Anzol Leve."]
+	quest.6279A36FDB3D2D4B.title: "Anzol pesado"
+	quest.6279A36FDB3D2D4B.quest_desc: ["O &eAnzol Pesado&r faz o contrário do leve: a linha vai menos longe. Serve quando o peixe está perto.", "", "Receita: 1 Anzol de Ferro no meio e 4 pepitas de ferro em volta.", "", "Objetivo: fazer 1 Anzol Pesado."]
 	quest.5222F598AF7FB5C2.title: "Anzol duplo"
-	quest.5222F598AF7FB5C2.quest_desc: ["O &eAnzol Duplo&r dá chance de pescar &eduas coisas&r de uma vez.", "", "Receita: 2 Anzóis de Ferro juntos, em qualquer lugar da mesa.", "", "Objetivo: fazer 1 Anzol Duplo."]
+	quest.5222F598AF7FB5C2.quest_desc: ["O &eAnzol Duplo&r dá chance de pescar &eduas coisas&r de uma vez.", "", "Receita: 2 Anzóis de Ferro juntos, em qualquer lugar da bancada de trabalho.", "", "Objetivo: fazer 1 Anzol Duplo."]
 	quest.4E521097104274F0.title: "Anzol de redstone"
-	quest.4E521097104274F0.quest_desc: ["O &eAnzol de Redstone&r aumenta o tempo que você tem para puxar o peixe depois que ele fisga.", "", "Receita: 1 Anzol de Ferro e 4 pós de redstone em volta.", "", "Tem também o &eAnzol Musical&r: 1 Anzol de Ferro e 1 bloco musical, juntos. Ele toca um &ealarme&r quando um peixe chega perto.", "", "Objetivo: fazer 1 Anzol de Redstone."]
+	quest.4E521097104274F0.quest_desc: ["O &eAnzol de Redstone&r aumenta o tempo que você tem para puxar o peixe depois que ele fisga.", "", "Receita: 1 Anzol de Ferro e 4 pós de redstone em volta.", "", "Objetivo: fazer 1 Anzol de Redstone."]
+	quest.0F9E68E27DF2F7F1.title: "Anzol musical"
+	quest.0F9E68E27DF2F7F1.quest_desc: ["O &eAnzol Musical&r toca um &ealarme&r quando um peixe chega perto. Bom para pescar de olho em outra coisa.", "", "Receita: 1 Anzol de Ferro e 1 bloco musical, juntos.", "", "Objetivo: fazer 1 Anzol Musical."]
 	quest.3207849F8A4E958B.title: "Estrela do Nether"
 	quest.3207849F8A4E958B.quest_desc: ["O &eAnzol da Estrela do Nether&r é o mais forte: &e50%&r de chance de não gastar durabilidade e mais sorte.", "", "Receita: 1 Anzol de Diamante e 1 estrela do Nether, juntos.", "", "O mod tem ainda anzóis de obsidiana, quartzo, pedra luminosa e areia das almas. Aperte &eR&r em cada um no JEI para ver como fazer.", "", "Objetivo: fazer 1 Anzol da Estrela do Nether."]
 	quest.15363B4D0ECAC4EC.title: "Peixes por bioma"
 	quest.15363B4D0ECAC4EC.quest_subtitle: "Peixes"
-	quest.15363B4D0ECAC4EC.quest_desc: ["Os peixes do &eAquaculture&r mudam de lugar para lugar.", "", "&eOceano e praia frios&r: Bacalhau-do-Atlântico, Tautoga, Linguado-do-Pacífico.", "", "&eOceano e praia&r: Atum, Água-viva.", "", "&eSelva&r: Piranha e Pirarucu.", "", "&eRio&r: Truta-Arco-Íris.", "", "Cuidado com a piranha: ela vive em bando.", "", "Objetivo: pescar 1 Atum."]
+	quest.15363B4D0ECAC4EC.quest_desc: ["Os peixes do &eAquaculture&r mudam de lugar para lugar.", "", "&eOceano e praia frios&r: Bacalhau-do-Atlântico, Tautoga, Linguado-do-Pacífico e Truta-Arco-Íris.", "", "&eOceano e praia&r: Atum, Água-viva.", "", "&eSelva&r: Piranha e Pirarucu.", "", "&eRio&r: Truta-Arco-Íris, em rio que não seja quente.", "", "Cuidado com a piranha: ela vive em bando.", "", "Objetivo: pescar 1 Atum."]
 	quest.2AB236FD90E1D374.title: "Sopa de tartaruga"
-	quest.2AB236FD90E1D374.quest_desc: ["Existem três tartarugas no mod: &eTartaruga-de-Caixa&r (vive em pântano), &eTartaruga-da-Amazônia&r e &eTartaruga-Estrelada&r. Qualquer uma serve na receita.", "", "Receita da &eSopa de Tartaruga&r: 1 tartaruga, 1 balde de água e 1 tigela, juntos (aperte &eR&r).", "", "Objetivo: fazer 1 Sopa de Tartaruga."]
+	quest.2AB236FD90E1D374.quest_desc: ["Existem três tartarugas no mod: &eTartaruga-de-Caixa&r (pântano), &eTartaruga-da-Amazônia&r (selva) e &eTartaruga-Estrelada&r (Floresta do Crepúsculo). Qualquer uma serve na receita.", "", "Receita da &eSopa de Tartaruga&r: 1 tartaruga, 1 balde de água e 1 tigela, juntos (aperte &eR&r).", "", "Objetivo: fazer 1 Sopa de Tartaruga."]
 	quest.212C1AE104018C0A.title: "Caixa e cofre"
-	quest.212C1AE104018C0A.quest_desc: ["Pescando, às vezes sai &eCaixa&r, &eCofre&r ou &eMensagem na Garrafa&r no lugar de um peixe. Abra para ver o que tem dentro.", "", "&eCaixa&r: coisas simples (pedra, terra, tábuas, couro, carvão). &eCofre&r: coisas melhores (barras de ferro e ouro, maçã dourada, redstone, livro, bússola, relógio, quartzo).", "", "Objetivo: pescar 1 Cofre."]
+	quest.212C1AE104018C0A.quest_desc: ["Pescando, às vezes sai &eCaixa&r, &eCofre&r ou &eMensagem na Garrafa&r no lugar de um peixe. Abra para ver o que tem dentro.", "", "&eCaixa&r: coisas simples (pedra, terra, tábuas, couro, carvão). &eCofre&r: coisas melhores (lingotes de ferro e ouro, maçã dourada, redstone, livro, bússola, relógio, quartzo).", "", "Objetivo: pescar 1 Cofre."]
 	quest.327D9B564B6B780D.title: "Baú do tesouro"
-	quest.327D9B564B6B780D.quest_desc: ["O &eBaú do Tesouro&r é o mais raro dos três. Pode ter barras de ferro e ouro, &ediamante&r e &eesmeralda&r.", "", "Aumentar a sorte da pesca (anzol de ouro, por exemplo) ajuda a ter mais chance.", "", "Objetivo: pescar 1 Baú do Tesouro."]
+	quest.327D9B564B6B780D.quest_desc: ["O &eBaú do Tesouro&r é o mais raro dos três. Pode ter lingotes de ferro e ouro, &ediamante&r e &eesmeralda&r.", "", "Aumentar a sorte da pesca (anzol de ouro, por exemplo) ajuda a ter mais chance.", "", "Objetivo: pescar 1 Baú do Tesouro."]
 	quest.64035E039CA04DC6.title: "Recompensa de Netuno"
-	quest.64035E039CA04DC6.quest_desc: ["A &eRecompensa de Netuno&r pode aparecer na pesca. Dentro vêm peças de &enetúnio&r: barra, ferramentas, armadura, vara, faca de corte e arco.", "", "Barras de netúnio também se fazem com 9 pepitas na mesa de trabalho.", "", "Objetivo: pescar 1 Recompensa de Netuno."]
+	quest.64035E039CA04DC6.quest_desc: ["A &eRecompensa de Netuno&r pode aparecer na pesca. Dentro vêm peças de &enetúnio&r: barra, ferramentas, armadura, vara, faca de corte e arco.", "", "As &eBarras de Netúnio&r também se fazem com 9 pepitas na bancada de trabalho.", "", "Objetivo: pescar 1 Recompensa de Netuno."]
 	quest.62BC15C207165535.title: "Vara de netúnio"
-	quest.62BC15C207165535.quest_desc: ["A &eVara de Pesca de Netúnio&r tem a habilidade &eMelodia de Netuno&r: a chance de fisgar peixes aumenta.", "", "Receita: 2 barras de netúnio, 1 graveto e 2 linhas, no mesmo desenho das outras varas.", "", "Objetivo: fazer 1 Vara de Pesca de Netúnio."]
+	quest.62BC15C207165535.quest_desc: ["A &eVara de Pesca de Netúnio&r tem a habilidade &eMelodia de Netuno&r: a chance de fisgar peixes aumenta.", "", "Receita: 2 Barras de Netúnio, 1 graveto e 2 linhas, no mesmo desenho das outras varas.", "", "Objetivo: fazer 1 Vara de Pesca de Netúnio."]
 	quest.67C75F1C8984C7E0.title: "Ferramentas de netúnio"
 	quest.67C75F1C8984C7E0.quest_desc: ["Cada peça de netúnio ganha uma habilidade. Você lê todas no texto do item.", "", "&ePicareta e pá&r: a mineração não fica lenta debaixo da água. &eEspada e machado&r: mais dano em inimigos dentro da água. &eEnxada&r: a terra arada fica úmida. &eArco&r: a flecha atravessa a água sem perder rumo. &eFaca de corte&r: mais filés por peixe.", "", "Objetivo: fazer 1 Picareta de Netúnio."]
 	quest.581DFA961811873D.title: "Armadura de Netuno"
 	quest.581DFA961811873D.quest_subtitle: "Fim do mod"
-	quest.581DFA961811873D.quest_desc: ["A armadura de netúnio é feita para o mar.", "", "&eCapacete&r: melhora a visão debaixo da água. &ePeitoral&r: deixa respirar debaixo da água. &eCalças&r: ficam extremamente leves debaixo da água. &eBotas&r: nadam mais rápido.", "", "Receita do peitoral: barras de netúnio no formato de peitoral (aperte &eR&r).", "", "Objetivo: fazer 1 Peitoral de Netúnio."]
+	quest.581DFA961811873D.quest_desc: ["A armadura de netúnio é feita para o mar.", "", "&eCapacete&r: melhora a visão debaixo da água. &ePeitoral&r: deixa respirar debaixo da água. &eCalças&r: ficam extremamente leves debaixo da água. &eBotas&r: nadam mais rápido.", "", "Receita do peitoral: 8 Barras de Netúnio no formato de peitoral (aperte &eR&r).", "", "Objetivo: fazer 1 Peitoral de Netúnio."]
 	chapter.64B22B4BB373E79A.title: "Agricultura mística"
 	chapter.64B22B4BB373E79A.chapter_subtitle: ["Mystical Agriculture: plantar minério"]
 	quest.18C4838499E4AB07.title: "Minério que se planta"
@@ -777,162 +791,162 @@
 	chapter.0681A168F2C7C697.chapter_subtitle: ["Bichos novos, pets e dragões"]
 	quest.709A1A630889A48A.title: "Dicionário animal"
 	quest.709A1A630889A48A.quest_subtitle: "Alex's Mobs"
-	quest.709A1A630889A48A.quest_desc: ["O pack tem muitos bichos novos. O &eDicionário Animal&r do Alexs Mobs explica cada um: onde vive, o que come e como domesticar.", "", "Clique com o botão direito com o livro na mão para abrir e escolha o bicho na lista.", "", "Bicho desconhecido? Mire nele para ver o nome e o mod, ou procure o nome no JEI (aperte &eU&r em um item dele).", "", "Objetivo: pegar o Dicionário Animal. Aperte &eR&r no livro para ver a receita."]
+	quest.709A1A630889A48A.quest_desc: ["O pack tem muitos bichos novos. O &eDicionário de Animais&r do Alex's Mobs é o livro que explica os bichos do mod.", "", "Clique com o botão direito com o livro na mão para abrir e escolha o bicho na lista.", "", "Bicho desconhecido? Mire nele para ver o nome e o mod, ou procure o nome no JEI.", "", "Objetivo: pegar o Dicionário de Animais. Aperte &eR&r no livro para ver a receita."]
 	quest.47398E162CBB6327.title: "Livro dos dinossauros"
 	quest.47398E162CBB6327.quest_subtitle: "Tutorial do Archie's Dinosaurs"
-	quest.47398E162CBB6327.quest_desc: ["O &eGuia do Archie&r mostra cada espécie de dinossauro: onde aparece e o que come.", "", "Pegue o seu como prêmio desta missão. Clique em &aConcluir&r."]
+	quest.47398E162CBB6327.quest_desc: ["O &eGuia do Archie&r é o livro do mod de dinossauros.", "", "Pegue o seu como prêmio desta missão. Clique em &aConcluir&r."]
 	quest.4ADAEBCD1EB47A95.title: "Hamster"
 	quest.4ADAEBCD1EB47A95.quest_subtitle: "Adorable Hamster Pets"
-	quest.4ADAEBCD1EB47A95.quest_desc: ["Hamsters vivem nos campos. Para domesticar, dê &ePepino Fatiado&r.", "", "Aperte &eR&r no Pepino Fatiado, no JEI, para ver como fazer.", "", "O hamster domesticado pode ir para o seu ombro e avisa quando há creeper perto.", "", "Objetivo: domesticar um hamster."]
+	quest.4ADAEBCD1EB47A95.quest_desc: ["Hamsters vivem soltos pelo mundo. Para domesticar, dê &ePepino Fatiado&r a um hamster selvagem.", "", "Aperte &eR&r no Pepino Fatiado, no JEI, para ver como fazer.", "", "Objetivo: domesticar um hamster."]
 	quest.342A03ED32B8AF65.title: "Livro do hamster"
 	quest.342A03ED32B8AF65.quest_subtitle: "Tutorial do mod"
-	quest.342A03ED32B8AF65.quest_desc: ["O guia do hamster explica o mod: domesticar, comidas, camas e armadura.", "", "Pegue o seu como prêmio desta missão. Clique em &aConcluir&r."]
+	quest.342A03ED32B8AF65.quest_desc: ["O guia do hamster é o livro do mod Adorable Hamster Pets.", "", "Pegue o seu como prêmio desta missão. Clique em &aConcluir&r."]
 	quest.61C61A081520CB2D.title: "Hamster no ombro"
-	quest.61C61A081520CB2D.quest_desc: ["Com um hamster domesticado, segure um &equeijo&r e clique com o botão direito nele: ele sobe no seu ombro. Queijo é o item padrão de atração.", "", "Não subiu? Aperte &eU&r no queijo, no JEI, para confirmar o item, e chegue perto do hamster.", "", "Objetivo: colocar um hamster no ombro."]
+	quest.61C61A081520CB2D.quest_desc: ["Com um hamster domesticado, segure um &eQueijo&r e clique com o botão direito nele. O queijo é o item padrão que convence o hamster a subir no seu ombro.", "", "Não subiu? Chegue mais perto do hamster e tente de novo.", "", "Objetivo: colocar um hamster no ombro."]
 	quest.06C980678102C2D1.title: "Banana"
 	quest.06C980678102C2D1.quest_subtitle: "Alex's Mobs"
-	quest.06C980678102C2D1.quest_desc: ["As &eBananas&r caem das &efolhas da selva&r quando você quebra elas. Servem para domesticar macacos e gorilas.", "", "Quebre folhas de árvores da selva até cair uma banana.", "", "Objetivo: 4 Bananas."]
+	quest.06C980678102C2D1.quest_desc: ["A &eBanana&r serve para domesticar macacos e gorilas.", "", "Não achou? Aperte &eU&r na banana, no JEI, para ver de onde ela vem.", "", "Objetivo: 4 Bananas."]
 	quest.3849201631781B1D.title: "Macaco-prego"
-	quest.3849201631781B1D.quest_desc: ["O &eMacaco-prego&r vive na selva. Dê &ebananas&r para domesticar.", "", "Domesticado, ele segue, fica parado ou passeia, e pode subir no seu ombro e jogar pedras nos inimigos.", "", "Objetivo: domesticar um macaco-prego."]
+	quest.3849201631781B1D.quest_desc: ["O &eMacaco-Prego&r é domesticado com &eBananas&r.", "", "Se não achar o macaco, abra o Dicionário de Animais: ele traz a página do bicho.", "", "Objetivo: domesticar um macaco-prego."]
 	quest.49112F4ACB001628.title: "Gorila"
-	quest.49112F4ACB001628.quest_desc: ["O &eGorila&r vive em grupos na selva. Dê &ebananas&r para ele ganhar confiança.", "", "Dando bananas o suficiente, você pode mandar o gorila sentar ou passear, e ele defende você.", "", "Objetivo: domesticar um gorila."]
+	quest.49112F4ACB001628.quest_desc: ["O &eGorila&r também é domesticado com &eBananas&r. Dê várias até ele confiar em você.", "", "Objetivo: domesticar um gorila."]
 	quest.49AB300C67D3AA1F.title: "Urso amigo"
 	quest.49AB300C67D3AA1F.quest_subtitle: "Alex's Mobs"
-	quest.49AB300C67D3AA1F.quest_desc: ["O &eUrso-pardo&r vive em florestas e vira hostil se você chegar perto. Se ele acabou de comer mel (de uma colmeia), fica seguro.", "", "Depois que ele comeu mel, dê &esalmão&r para ele confiar em você. Isso é perigoso: leve armadura.", "", "Objetivo: domesticar um urso-pardo."]
+	quest.49AB300C67D3AA1F.quest_desc: ["O &eUrso-Cinzento&r é domesticado com &eMel&r e &eSalmão&r.", "", "&cUrso selvagem ataca quem chega perto.&r Leve armadura.", "", "Objetivo: domesticar um urso-cinzento."]
 	quest.097CC09B429254A5.title: "Elefante"
 	quest.097CC09B429254A5.quest_subtitle: "Alex's Mobs"
-	quest.097CC09B429254A5.quest_desc: ["O &eElefante&r vive na savana. Elefante selvagem com presas &cnão&r pode ser domesticado: só filhotes e elefantes sem presas.", "", "Dê &eFlores de Acácia&r (raras, caem das acácias). Domesticado, clique nele para montar; com um baú ele carrega itens.", "", "Objetivo: domesticar um elefante."]
+	quest.097CC09B429254A5.quest_desc: ["O &eElefante&r é domesticado com &eFlores de Acácia&r.", "", "Elefante adulto com presas &cnão&r pode ser domesticado. Só filhote com presas, ou elefante sem presas.", "", "Objetivo: domesticar um elefante."]
 	quest.6150E244CB3DEF29.title: "Águia caçadora"
 	quest.6150E244CB3DEF29.quest_subtitle: "Alex's Mobs"
-	quest.6150E244CB3DEF29.quest_desc: ["A &eÁguia-careca&r vive em montanhas com árvores. Para domesticar, use &eÓleo de Peixe&r (Fish Oil).", "", "Depois faça a &eLuva de Falcoaria&r e segure: ela pega a águia na mão. Soque para soltar; se estiver mirando um bicho, a águia ataca.", "", "Aperte &eR&r no Óleo de Peixe para ver a receita.", "", "Objetivo: treinar uma águia-careca."]
+	quest.6150E244CB3DEF29.quest_desc: ["A &eÁguia-de-Cabeça-Branca&r é domesticada com &eÓleo de Peixe&r. Aperte &eR&r no óleo, no JEI, para ver como fazer.", "", "Depois, a &eLuva de Falcoaria&r permite pegar a águia domesticada na mão e lançar.", "", "Objetivo: domesticar uma águia-de-cabeça-branca."]
 	quest.0A838F3BD45A0086.title: "Rede de captura"
 	quest.0A838F3BD45A0086.quest_subtitle: "Naturalist"
-	quest.0A838F3BD45A0086.quest_desc: ["O &eNaturalist&r traz bichos realistas: urso, cervo, leão, elefante, cobra, borboleta.", "", "A &eRede de captura&r pega bichinhos (borboletas, vagalumes, caracóis) para levar para casa. Receita: 4 bambus e 3 linhas (aperte &eR&r para ver o desenho).", "", "Objetivo: fazer 1 Rede de captura."]
+	quest.0A838F3BD45A0086.quest_desc: ["O &eNaturalist&r traz bichos realistas: urso, leão, elefante, girafa, cobra, borboleta e mais.", "", "A &eRede de captura&r serve para pegar bichos pequenos, como borboletas e vagalumes.", "", "Objetivo: fazer 1 Rede de captura. Aperte &eR&r no item para ver a receita."]
 	quest.6D1B85B0167C383F.title: "Urso com mel"
 	quest.6D1B85B0167C383F.quest_subtitle: "Naturalist"
-	quest.6D1B85B0167C383F.quest_desc: ["Os ursos do Naturalist gostam de mel. Segure um &eFavo de mel&r e clique com o botão direito em um urso.", "", "Faça isso de perto, mas com cuidado: ursos selvagens podem atacar.", "", "Objetivo: dar um favo de mel a um urso."]
+	quest.6D1B85B0167C383F.quest_desc: ["Os ursos do Naturalist gostam de mel. Segure um &eFavo de Mel&r e clique com o botão direito em um urso.", "", "&cUrso selvagem pode atacar.&r Chegue com cuidado.", "", "Objetivo: dar um favo de mel a um urso."]
 	quest.44B56177CD82D0CA.title: "Hipopótamo"
 	quest.44B56177CD82D0CA.quest_subtitle: "Naturalist"
-	quest.44B56177CD82D0CA.quest_desc: ["Hipopótamos vivem em rios e pântanos. Segure uma &eMelancia&r e clique com o botão direito em um hipopótamo para dar a ele.", "", "Objetivo: dar uma melancia a um hipopótamo."]
+	quest.44B56177CD82D0CA.quest_desc: ["Segure uma &eMelancia&r (o bloco inteiro) e clique com o botão direito em um &eHipopótamo&r para dar a ele.", "", "Objetivo: dar uma melancia a um hipopótamo."]
 	quest.1BC70B92D74B0EE0.title: "Golem de cobre"
 	quest.1BC70B92D74B0EE0.quest_subtitle: "Friends and Foes"
-	quest.1BC70B92D74B0EE0.quest_desc: ["O &eGolem de cobre&r aperta botões de cobre sozinho. Monte no mundo com blocos de cobre e uma abóbora, como o golem de ferro. Aperte &eU&r em um Bloco de Cobre no JEI para ver mais.", "", "Cuidado: ele enferruja com o tempo.", "", "Objetivo: criar um golem de cobre."]
+	quest.1BC70B92D74B0EE0.quest_desc: ["O &eGolem de Cobre&r é um ajudante do Friends and Foes, parente do golem de ferro.", "", "A conquista do jogo marca quando você invoca um. Procure no JEI como invocar.", "", "Objetivo: invocar um golem de cobre."]
 	quest.1327834361AA2D2E.title: "Moobloom"
 	quest.1327834361AA2D2E.quest_subtitle: "Friends and Foes"
-	quest.1327834361AA2D2E.quest_desc: ["A &eMoobloom&r é uma vaca com flores nas costas. Use a &etesoura&r nela para pegar flores.", "", "Objetivo: tosquiar uma moobloom."]
+	quest.1327834361AA2D2E.quest_desc: ["A &eMoobloom&r é uma vaca com flores nas costas. Use uma &eTesoura&r nela para tosquiar.", "", "Objetivo: tosquiar uma moobloom."]
 	quest.0A85DA39533066FF.title: "Glare"
 	quest.0A85DA39533066FF.quest_subtitle: "Friends and Foes"
-	quest.0A85DA39533066FF.quest_desc: ["O &eGlare&r é um bichinho de musgo que vive em lugares escuros. Dê &eFrutas brilhantes&r (glow berries) para domesticar.", "", "Procure em cavernas com musgo (cavernas exuberantes).", "", "Objetivo: domesticar um glare."]
+	quest.0A85DA39533066FF.quest_desc: ["O &eBrilhoso&r (Glare) é um bichinho de caverna. Para domesticar, dê &eBagas Brilhantes&r a ele.", "", "Procure em cavernas escuras, como as Cavernas verdejantes.", "", "Objetivo: domesticar um brilhoso."]
 	quest.22B41F73D0FF5EEC.title: "Gancho"
 	quest.22B41F73D0FF5EEC.quest_subtitle: "Critters and Companions"
-	quest.22B41F73D0FF5EEC.quest_desc: ["O &eCritters and Companions&r traz lontras, libélulas, furões e outros bichos.", "", "O &eGancho de Escalada&r puxa você até onde ele prender. Receita: 4 sedas (Silk) e 1 barra de ferro (aperte &eR&r para ver o desenho).", "", "Objetivo: fazer 1 Gancho de Escalada."]
+	quest.22B41F73D0FF5EEC.quest_desc: ["O &eCritters and Companions&r traz lontras, libélulas, furões e outros bichos pequenos.", "", "O &eGancho de Escalada&r puxa você até onde ele prender.", "", "Objetivo: fazer 1 Gancho de Escalada. Aperte &eR&r no item para ver a receita."]
 	quest.7E43CEFFCC4BB081.title: "Vila dos sapos"
 	quest.7E43CEFFCC4BB081.quest_subtitle: "Ribbits"
-	quest.7E43CEFFCC4BB081.quest_desc: ["Nos &epântanos&r existem vilas de sapos (Ribbits).", "", "Procure uma vila de sapos andando pelo pântano. O mapa e o JEI ajudam a ver onde ela pode estar.", "", "Objetivo: achar uma vila de sapos."]
+	quest.7E43CEFFCC4BB081.quest_desc: ["O mod Ribbits cria vilas de sapos no mundo.", "", "Procure uma vila andando pelos pântanos.", "", "Objetivo: achar uma vila de sapos."]
 	quest.78FAE471475BB2C4.title: "Troféu de caça"
-	quest.78FAE471475BB2C4.quest_subtitle: "Wilder Nature"
-	quest.78FAE471475BB2C4.quest_desc: ["O &eLets Do Wildernature&r traz bisões, cervos e lobos-vermelhos. O &eTroféu de Cervo&r não tem receita: sai de prêmio de um contrato.", "", "Faça um &eMural de Recompensas&r (6 tábuas e 2 gravetos; aperte &eR&r) e pegue um contrato nível 3 de cervo com arco. É difícil: precisa caçar 50 cervos com arco.", "", "Objetivo: ter 1 Troféu de Cervo."]
+	quest.78FAE471475BB2C4.quest_subtitle: "Let's Do Wilder Nature"
+	quest.78FAE471475BB2C4.quest_desc: ["O &eTroféu de Cervo&r é um bloco de enfeite. Ele sai de prêmio de um contrato do &eMural de Recompensas&r.", "", "O contrato de nível 3 chamado Mestre Arqueiro pede para caçar 50 cervos com arco. É um desafio longo.", "", "Objetivo: ter 1 Troféu de Cervo."]
 	quest.59E080926C5F84D3.title: "Dinossauros"
 	quest.59E080926C5F84D3.quest_subtitle: "Archie's Dinosaurs"
-	quest.59E080926C5F84D3.quest_desc: ["Dinossauros vivem soltos pelo mundo, dos herbívoros grandes aos predadores. &cCuidado&r com os carnívoros.", "", "O Guia do Archie mostra cada espécie.", "", "Quando vir o primeiro, clique em &aConcluir&r."]
+	quest.59E080926C5F84D3.quest_desc: ["O mod Archie's Dinosaurs coloca dinossauros no mundo. Cada espécie vive em um bioma.", "", "&cCuidado com os dinossauros grandes.&r O Guia do Archie mostra cada um.", "", "Quando vir o primeiro, clique em &aConcluir&r."]
 	quest.305C7BD83B1F7E76.title: "Ovo de dragão"
 	quest.305C7BD83B1F7E76.quest_subtitle: "Dragon Mounts"
-	quest.305C7BD83B1F7E76.quest_desc: ["Dragões nascem no mundo normal, no Nether e no End.", "", "Para chocar: coloque o &eOvo de Dragão&r no chão e clique com o botão direito nele. Aperte &eU&r no ovo no JEI para ver de onde ele vem.", "", "Objetivo: chocar um ovo de dragão."]
+	quest.305C7BD83B1F7E76.quest_desc: ["O Dragon Mounts Remaster tem dragões de tipos como fogo, gelo, água e Nether.", "", "Para chocar, coloque o &eOvo de Dragão&r no chão e clique com o botão direito nele. Aperte &eU&r no ovo, no JEI, para ver de onde ele vem.", "", "Objetivo: chocar um ovo de dragão."]
 	quest.72ED106D1CF93B4F.title: "Domar um dragão"
 	quest.72ED106D1CF93B4F.quest_subtitle: "Dragon Mounts"
-	quest.72ED106D1CF93B4F.quest_desc: ["Dragão se doma dando &epeixe&r até aparecerem corações. Depois monte e voe.", "", "Para chamar o dragão de longe, faça o &eApito de Dragão&r (ferro, tábuas e 1 tintura; aperte &eR&r para ver o desenho). Use o apito para ligar ao dragão e depois para chamar.", "", "As teclas (Chamar Dragão, Descer, Ataque, Menu de comandos) estão em &eControles&r > Dragon Mounts Remaster.", "", "Objetivo: domar um dragão."]
+	quest.72ED106D1CF93B4F.quest_desc: ["Dragão se doma dando &ePeixe&r. Depois de domado, dá para montar e voar.", "", "O &eApito de Dragão&r serve para chamar o dragão de longe. As teclas (Chamar Dragão, Descer, Atacar com Dragão) estão em &eControles&r, na categoria Dragon Mounts Remaster.", "", "Objetivo: domar um dragão."]
 	chapter.52E20992E3F1267A.title: "Bichos do mundo 1: domar e caçar"
 	chapter.52E20992E3F1267A.chapter_subtitle: ["Bichos para achar, domar e caçar"]
 	quest.11717F7E6DBA17ED.title: "Safári"
 	quest.11717F7E6DBA17ED.quest_subtitle: "Comece por aqui"
-	quest.11717F7E6DBA17ED.quest_desc: ["Além do capítulo &eAnimais&r, vários mods colocam bichos pelo mundo: insetos, peixes, dinossauros, monstros do mar e chefes.", "", "Mire em um bicho para ver o nome e o mod (&eJade&r). Para saber o que ele come ou deixa cair, aperte &eU&r no item no JEI.", "", "Quando terminar de ler, clique em &aConcluir&r."]
+	quest.11717F7E6DBA17ED.quest_desc: ["Além do capítulo &eAnimais&r, vários mods colocam bichos pelo mundo: bichos pequenos, caça, dinossauros e dragões.", "", "Mire em um bicho para ver o nome e o mod (&eJade&r). Para saber de onde vem um item dele, aperte &eU&r no item, no JEI.", "", "Quando terminar de ler, clique em &aConcluir&r."]
 	quest.59FE0C61F3CCDDD0.title: "Carpa no balde"
 	quest.59FE0C61F3CCDDD0.quest_subtitle: "Critters and Companions"
-	quest.59FE0C61F3CCDDD0.quest_desc: ["O &eCritters and Companions&r traz bichos pequenos: carpas, lontras, joaninhas, caracóis e pandas-vermelhos.", "", "A &eCarpa Koi&r vive na água. Com um balde de água na mão, clique com o botão direito nela. Também dá para pescar uma.", "", "Objetivo: 1 Balde com Carpa Koi."]
+	quest.59FE0C61F3CCDDD0.quest_desc: ["O &eCritters and Companions&r traz bichos pequenos: carpas, lontras, joaninhas, caracóis e pandas-vermelhos.", "", "A &eCarpa Koi&r vive na água. Com um &eBalde&r de água na mão, clique com o botão direito nela.", "", "Objetivo: 1 Balde com Carpa Koi."]
 	quest.5C55071B1E50454F.title: "Coelho-do-mar"
-	quest.5C55071B1E50454F.quest_desc: ["A &eLebre-do-mar&r é uma lesma marinha pequena. Com um balde de água na mão, clique com o botão direito nela.", "", "Objetivo: 1 Balde com Lebre-do-mar."]
+	quest.5C55071B1E50454F.quest_desc: ["A &eLebre-do-mar&r é um bichinho aquático. Com um &eBalde&r de água na mão, clique com o botão direito nela.", "", "Objetivo: 1 Balde com Lebre-do-mar."]
 	quest.27BE60D46F513F67.title: "Pérola"
-	quest.27BE60D46F513F67.quest_desc: ["A &ePérola&r aparece em baús de naufrágios e de ruínas submarinas. Aperte &eU&r no item para ver para que ela serve, como colar de pérolas.", "", "Objetivo: 1 Pérola."]
+	quest.27BE60D46F513F67.quest_desc: ["A &ePérola&r é um item do Critters and Companions. Ela serve para fazer colares de pérolas.", "", "Não achou? Aperte &eU&r na pérola, no JEI, para ver de onde ela vem.", "", "Objetivo: 1 Pérola."]
 	quest.12A22F5FD487C0A6.title: "Guia de seda"
-	quest.12A22F5FD487C0A6.quest_desc: ["A &eGuia de Seda&r leva bichos como a corda comum. Aperte &eR&r no item para ver a receita: ela leva seda e uma bola de slime.", "", "&7A seda vem de casulos de seda. Aperte &eU&r nela no JEI.", "", "Objetivo: 1 Guia de Seda."]
+	quest.12A22F5FD487C0A6.quest_desc: ["A &eGuia de Seda&r leva um bicho domesticado pela coleira, como uma guia comum.", "", "Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 Guia de Seda."]
 	quest.79ACD34CDB42EC61.title: "Chapéu de bolota"
-	quest.79ACD34CDB42EC61.quest_desc: ["O &eChapéu de Bolota&r só enfeita a cabeça. Aperte &eR&r no item para ver a receita: leva bolotas.", "", "Objetivo: 1 Chapéu de Bolota."]
+	quest.79ACD34CDB42EC61.quest_desc: ["O &eChapéu de Bolota&r só enfeita a cabeça. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 Chapéu de Bolota."]
 	quest.061A17F495C56EAC.title: "Quadro de recompensas"
 	quest.061A17F495C56EAC.quest_subtitle: "Let's Do Wilder Nature"
-	quest.061A17F495C56EAC.quest_desc: ["O &eWilder Nature&r traz bisões, cervos, corujas, guaxinins, pinguins e mais.", "", "O &eMural de Recompensas&r dá &econtratos&r de caça com prêmio, como caçar javalis ou peixes. Aperte &eR&r no item para ver a receita: leva tábuas e gravetos.", "", "Clique com o botão direito no mural para pegar um contrato. Termine no mesmo mural em que começou.", "", "Objetivo: 1 Mural de Recompensas."]
+	quest.061A17F495C56EAC.quest_desc: ["O &eWilder Nature&r traz bisões, cervos, corujas, guaxinins, pinguins e mais.", "", "O &eMural de Recompensas&r dá &econtratos&r de caça com prêmio, como caçar javalis. Aperte &eR&r no item para ver a receita.", "", "Clique com o botão direito no mural para pegar um contrato. Termine no mesmo mural em que começou.", "", "Objetivo: 1 Mural de Recompensas."]
 	quest.12843FAB97AE19B0.title: "Carne de cervo"
-	quest.12843FAB97AE19B0.quest_desc: ["Os cervos do Wilder Nature soltam &eCarne de Cervo&r. Cozinhe na fornalha, no defumador ou na fogueira antes de comer.", "", "Objetivo: 1 Carne de Cervo."]
+	quest.12843FAB97AE19B0.quest_desc: ["Os &eCervos&r do Wilder Nature soltam &eCarne de Cervo&r.", "", "Cace um cervo. Um arco ajuda a atirar de longe.", "", "Objetivo: 1 Carne de Cervo."]
 	quest.7FFB36EC4E5A15E2.title: "Bacamarte"
-	quest.7FFB36EC4E5A15E2.quest_desc: ["O &eBacamarte&r é uma arma de caça. Ele não tem receita: sai como prêmio de alguns contratos do mural. Aperte &eU&r no item para ver mais.", "", "Objetivo: 1 Bacamarte."]
+	quest.7FFB36EC4E5A15E2.quest_desc: ["O &eBacamarte&r é a arma de fogo do Wilder Nature. Vários contratos do mural pedem para usar ele.", "", "Aperte &eU&r e &eR&r no item, no JEI, para ver de onde ele vem.", "", "Objetivo: 1 Bacamarte."]
 	quest.6E43998609131B73.title: "Capa de pele"
-	quest.6E43998609131B73.quest_desc: ["A &eCapa de Pele&r é uma peça de roupa de caçador. Aperte &eR&r e &eU&r no item no JEI para ver de onde ela vem.", "", "Objetivo: 1 Capa de Pele."]
+	quest.6E43998609131B73.quest_desc: ["A &eCapa de Pele&r é um item do Wilder Nature.", "", "Aperte &eR&r e &eU&r no item, no JEI, para ver de onde ela vem.", "", "Objetivo: 1 Capa de Pele."]
 	quest.46AEE289C78AB285.title: "Trufa"
-	quest.46AEE289C78AB285.quest_desc: ["A &eTrufa&r é prêmio do contrato dos javalis. Junte a trufa com uma comida pronta para deixar ela melhor (+20% de fome e saturação). Aperte &eU&r no item para ver.", "", "Objetivo: 1 Trufa."]
+	quest.46AEE289C78AB285.quest_desc: ["A &eTrufa&r tem relação com os &eJavalis&r: o contrato Caçador de Trufas pede para caçar 6 javalis.", "", "Aperte &eU&r na trufa, no JEI, para ver de onde ela vem.", "", "Objetivo: 1 Trufa."]
 	quest.0EC0DAF679D03C91.title: "Dinossauros"
 	quest.0EC0DAF679D03C91.quest_subtitle: "Archie's Dinosaurs"
-	quest.0EC0DAF679D03C91.quest_desc: ["Os dinossauros do &eArchies Dinosaurs&r vivem em biomas certos. O &eTherimoss&r mora na selva: ache um.", "", "Dica: esses bichos comem certas comidas. O Therimoss gosta de frutas, melão e cogumelos.", "", "Objetivo: achar um Therimoss."]
+	quest.0EC0DAF679D03C91.quest_desc: ["Os dinossauros do &eArchie's Dinosaurs&r vivem em biomas certos. O &eTherimoss&r aparece na &eSelva&r.", "", "O &eGuia do Archie&r mostra cada espécie. Se ainda não tem, ele é prêmio no capítulo Animais.", "", "Objetivo: achar um Therimoss."]
 	quest.29FACC2E6DA5A95D.title: "Lushsaur domado"
-	quest.29FACC2E6DA5A95D.quest_desc: ["O &eLushsaur&r vive nas cavernas exuberantes. Ele come &ebagas brilhantes&r (glow berries): ofereça para ganhar a confiança dele.", "", "Objetivo: domar um Lushsaur."]
+	quest.29FACC2E6DA5A95D.quest_desc: ["O &eLushsaur&r vive nas &eCavernas verdejantes&r. Para domar, ofereça comida até ele confiar em você. O Guia do Archie diz o que ele come.", "", "Objetivo: domar um Lushsaur."]
 	quest.17102C76A11A184F.title: "Coralossauro"
-	quest.17102C76A11A184F.quest_desc: ["O &eCoralosaur&r vive no oceano morno. Ele come ensopado de coral (&eCoral Stew&r). Aperte &eR&r no item para ver como fazer.", "", "Objetivo: achar um Coralosaur."]
+	quest.17102C76A11A184F.quest_desc: ["O &eCoralosaur&r vive no &eOceano quente&r. Vá de barco ou nade até achar um.", "", "Objetivo: achar um Coralosaur."]
 	quest.33F333A9982ABB11.title: "Obsidiceratops"
-	quest.33F333A9982ABB11.quest_desc: ["O &eObsidiceratops&r vive na floresta carmesim do Nether. Ele come blocos de magma.", "", "&cLeve armadura e poção de resistência ao fogo: o Nether é perigoso.&r", "", "Objetivo: achar um Obsidiceratops."]
+	quest.33F333A9982ABB11.quest_desc: ["O &eObsidiceratops&r vive na &eFloresta carmesim&r do Nether.", "", "&cLeve armadura e poção de resistência ao fogo: o Nether é perigoso.&r", "", "Objetivo: achar um Obsidiceratops."]
 	quest.22C452F0A83CCDEA.title: "Sculkraptor"
-	quest.22C452F0A83CCDEA.quest_desc: ["O &eSculkraptor&r vive na escuridão profunda (Deep Dark). Vença um.", "", "&cLeve armadura e cuidado com o Warden.&r", "", "Objetivo: derrotar um Sculkraptor."]
+	quest.22C452F0A83CCDEA.quest_desc: ["O &eSculkraptor&r vive nas &eProfundezas sombrias&r (Deep Dark). Vença um em combate.", "", "&cLeve armadura e cuidado com o Warden.&r", "", "Objetivo: derrotar um Sculkraptor."]
 	quest.43FC286F6B2E036D.title: "Beija-flor"
 	quest.43FC286F6B2E036D.quest_subtitle: "Alex's Mobs"
-	quest.43FC286F6B2E036D.quest_desc: ["Dois &eBeija-Flores&r procriam quando você dá flores para os dois. Aperte &eU&r no beija-flor no JEI para ver o que ele come.", "", "Objetivo: criar um filhote de beija-flor."]
+	quest.43FC286F6B2E036D.quest_desc: ["Dois &eBeija-Flores&r procriam quando você dá flores para os dois.", "", "Objetivo: criar um filhote de beija-flor."]
 	quest.37B64CFBC5A3E7B9.title: "Camarão-louva-a-deus"
-	quest.37B64CFBC5A3E7B9.quest_desc: ["A &eLagosta-Boxeadora&r (camarão-mantis) soca forte. Dê peixes tropicais a ela, várias vezes, para domar.", "", "Objetivo: domar uma Lagosta-Boxeadora."]
+	quest.37B64CFBC5A3E7B9.quest_desc: ["O &eCamarão-Louva-a-Deus&r é domado com &ePeixes Tropicais&r, em várias alimentações.", "", "Objetivo: domar um Camarão-Louva-a-Deus."]
 	quest.7E70444407EFCE7A.title: "Sapo do Nether"
-	quest.7E70444407EFCE7A.quest_desc: ["O &eSapo Deformado&r é a defesa perfeita contra insetos grandes. A conquista pede para domar, com larvas.", "", "Objetivo: domar um Sapo Deformado."]
+	quest.7E70444407EFCE7A.quest_desc: ["O &eSapo Distorcido&r é domado com larvas. Segundo o mod, é a defesa perfeita contra insetos gigantes.", "", "Objetivo: domar um Sapo Distorcido."]
 	quest.43295E55DA6965A3.title: "Armadura de crocodilo"
-	quest.43295E55DA6965A3.quest_desc: ["O crocodilo solta &eEscamas de Crocodilo&r. Junte várias na mesa de trabalho para fazer o &ePeitoral de Crocodilo&r. Aperte &eR&r no item para ver a receita.", "", "Objetivo: fazer o Peitoral de Crocodilo."]
+	quest.43295E55DA6965A3.quest_desc: ["O &eCrocodilo&r solta &eEscamas de Crocodilo&r. Com muitas escamas, faça o &ePeitoral de Crocodilo&r na &eBancada de Trabalho&r.", "", "Objetivo: fazer o Peitoral de Crocodilo."]
 	quest.1A17A240C903B661.title: "Ovo estranho"
 	quest.1A17A240C903B661.quest_subtitle: "Dragon Mounts"
-	quest.1A17A240C903B661.quest_desc: ["Os &eovos de dragão&r (Dragon Mounts) ficam escondidos em estruturas pelo mundo. Ache um e leve com você.", "", "Objetivo: achar um ovo de dragão."]
+	quest.1A17A240C903B661.quest_desc: ["Os &eovos de dragão&r (Dragon Mounts) aparecem em várias estruturas pelo mundo.", "", "Ache um e leve com você.", "", "Objetivo: achar um ovo de dragão."]
 	quest.0A0E6E53C41A658D.title: "Cinco dragões"
-	quest.0A0E6E53C41A658D.quest_desc: ["Para chocar, coloque o ovo no chão e clique com o botão direito nele. O ovo muda de tipo conforme o lugar.", "", "Objetivo: chocar 5 ovos de dragão."]
+	quest.0A0E6E53C41A658D.quest_desc: ["Para chocar, coloque o ovo no chão, clique com o botão direito nele e espere.", "", "Objetivo: chocar 5 ovos de dragão."]
 	chapter.282CF2B5910F7D68.title: "Bichos do mundo 2: monstros e perigos"
 	chapter.282CF2B5910F7D68.chapter_subtitle: ["Monstros novos para enfrentar"]
 	quest.547522CFA8F0C438.title: "Labirinto de gelo"
 	quest.547522CFA8F0C438.quest_subtitle: "Aquamirae"
-	quest.547522CFA8F0C438.quest_desc: ["O &eAquamirae&r tem um labirinto de gelo no bioma Oceano Congelado Profundo, cheio de navios afundados.", "", "&cLeve armadura, comida e roupa para o frio.&r", "", "Objetivo: entrar no labirinto de gelo."]
+	quest.547522CFA8F0C438.quest_desc: ["O &eAquamirae&r tem um labirinto de gelo que cobre o bioma &eOceano congelado profundo&r, com navios piratas congelados.", "", "&cLeve armadura, comida e roupa para o frio.&r", "", "Objetivo: entrar no labirinto de gelo."]
 	quest.767101F83A4A266F.title: "Corneta de concha"
-	quest.767101F83A4A266F.quest_desc: ["Procure um &eChifre de Concha&r nos navios piratas congelados.", "", "Objetivo: pegar um Chifre de Concha."]
+	quest.767101F83A4A266F.quest_desc: ["O &eChifre de Concha&r pode ser achado nos navios piratas congelados.", "", "Objetivo: pegar um Chifre de Concha."]
 	quest.1FA6141C6CCC66CF.title: "Chave congelada"
-	quest.1FA6141C6CCC66CF.quest_desc: ["O Fantasma da &eCapitã Cornelia&r guarda uma &eChave Congelada&r. Vença ele para pegar a chave.", "", "&cLeve armadura boa: é um chefe.&r", "", "Objetivo: pegar a Chave Congelada."]
+	quest.1FA6141C6CCC66CF.quest_desc: ["O &eFantasma da Capitã Cornelia&r guarda a &eChave Congelada&r. Vença ele para pegar a chave.", "", "&cLeve armadura boa: é um chefe.&r", "", "Objetivo: pegar a Chave Congelada."]
 	quest.45CC4711659789CE.title: "Montaria de casco"
-	quest.45CC4711659789CE.quest_desc: ["Crie um &eScuttler&r até virar um &eShellback&r e domine ele para montar. Aperte &eU&r no Shellback no JEI para ver como.", "", "Objetivo: domar um Shellback."]
+	quest.45CC4711659789CE.quest_desc: ["Um &eScuttler&r pode crescer e virar um &eShellback&r, que serve de montaria. Aperte &eU&r no Shellback, no JEI, para ver como.", "", "Objetivo: domar um Shellback."]
 	quest.7BDA7D54BE931EC1.title: "Iceologer"
 	quest.7BDA7D54BE931EC1.quest_subtitle: "Friends and Foes"
-	quest.7BDA7D54BE931EC1.quest_desc: ["O &eIceologer&r é um mago de gelo. Ele mora em cabanas dos biomas de neve. Vença um.", "", "&cLeve armadura e comida: ele usa magia.&r", "", "Objetivo: derrotar um Iceologer."]
+	quest.7BDA7D54BE931EC1.quest_desc: ["O &eGeleiro&r (Iceologer) é um mago de gelo. Ele fica em uma cabana de gelo.", "", "&cLeve armadura e comida: ele usa magia.&r", "", "Objetivo: derrotar um Geleiro."]
 	quest.62A9D5CD6955188D.title: "Esconde-esconde"
-	quest.62A9D5CD6955188D.quest_desc: ["O &eRascal&r vive em minas abandonadas e brinca de esconde-esconde. Ache ele três vezes e ele dá um prêmio.", "", "Objetivo: ganhar o esconde-esconde do Rascal."]
+	quest.62A9D5CD6955188D.quest_desc: ["O &eMalandro&r (Rascal) brinca de esconde-esconde. Ache ele três vezes no jogo dele.", "", "Objetivo: ganhar o esconde-esconde do Malandro."]
 	quest.4CDA5B48BD55FA68.title: "Wildfire"
-	quest.4CDA5B48BD55FA68.quest_desc: ["O &eIncêndio&r (Wildfire) mora nas cidadelas do Nether. Vença um.", "", "&cLeve armadura, resistência ao fogo e comida.&r", "", "Objetivo: derrotar um Incêndio."]
+	quest.4CDA5B48BD55FA68.quest_desc: ["O &eIncêndio&r (Wildfire) vive no Nether. Vença um.", "", "&cLeve armadura, resistência ao fogo e comida.&r", "", "Objetivo: derrotar um Incêndio."]
 	quest.54B3009DF47EC508.title: "Planta carnívora"
 	quest.54B3009DF47EC508.quest_subtitle: "Mowzie's Mobs"
-	quest.54B3009DF47EC508.quest_desc: ["A &eFoliata&r (Foliaath) parece uma planta, mas morde. Mantenha distância e vença uma.", "", "Objetivo: derrotar uma Foliata."]
+	quest.54B3009DF47EC508.quest_desc: ["A &eFoliata&r (Foliaath) é um monstro do Mowzie's Mobs. Mantenha distância e vença uma.", "", "Objetivo: derrotar uma Foliata."]
 	quest.35845196EA60A07A.title: "Disfarce"
-	quest.35845196EA60A07A.quest_desc: ["Vista uma máscara de &eUmvuthana&r (como a Máscara do Medo) e entre em um bosque deles sem ser visto. Aperte &eU&r na máscara para ver como conseguir.", "", "Objetivo: entrar disfarçado em um bosque dos Umvuthana."]
+	quest.35845196EA60A07A.quest_desc: ["Vista uma máscara dos &eUmvuthana&r e entre em um &eArvoredo Umvuthana&r sem ser visto. Aperte &eU&r em uma máscara, no JEI, para ver como conseguir.", "", "Objetivo: entrar disfarçado em um arvoredo dos Umvuthana."]
 	quest.006F04BEE481AA5E.title: "Creeper do deserto"
 	quest.006F04BEE481AA5E.quest_subtitle: "Creeper Overhaul"
-	quest.006F04BEE481AA5E.quest_desc: ["O &eCreeper Overhaul&r troca o creeper por versões de cada bioma, com ataques diferentes. Procure no deserto.", "", "&cMantenha distância: creepers explodem.&r", "", "Objetivo: derrotar um Creeper do Deserto."]
+	quest.006F04BEE481AA5E.quest_desc: ["O &eCreeper Overhaul&r traz creepers novos, cada um com a cara de um lugar. Procure o &eCreeper do Deserto&r nos desertos.", "", "&cMantenha distância: creepers explodem.&r", "", "Objetivo: derrotar um Creeper do Deserto."]
 	quest.7B1DF2A5D53DF6A1.title: "Creeper da selva"
-	quest.7B1DF2A5D53DF6A1.quest_desc: ["O &eCreeper da Selva&r é mais um da família. Procure na selva.", "", "Objetivo: derrotar um Creeper da Selva."]
+	quest.7B1DF2A5D53DF6A1.quest_desc: ["O &eCreeper da Selva&r é outro da família. Procure na selva.", "", "Objetivo: derrotar um Creeper da Selva."]
 	quest.6F92A31D9E1FEF24.title: "Creeper da caverna"
-	quest.6F92A31D9E1FEF24.quest_desc: ["O &eCreeper da Caverna&r espera no escuro, nas cavernas. Leve tochas e olhe os cantos.", "", "Objetivo: derrotar um Creeper da Caverna."]
+	quest.6F92A31D9E1FEF24.quest_desc: ["O &eCreeper de Caverna&r espera nas cavernas. Leve tochas e olhe os cantos.", "", "Objetivo: derrotar um Creeper de Caverna."]
 	quest.28F83BB4FF3751AB.title: "Esqueleto gélido"
 	quest.28F83BB4FF3751AB.quest_subtitle: "Variants and Ventures"
-	quest.28F83BB4FF3751AB.quest_desc: ["O &eVariants and Ventures&r traz novas versões de monstros para cada bioma. O &eGelido&r é a versão do esqueleto nos lugares de neve e gelo.", "", "Objetivo: derrotar um Gelido."]
+	quest.28F83BB4FF3751AB.quest_desc: ["O &eVariants and Ventures&r traz novas versões de monstros. O &eGélido&r é a versão congelada do zumbi.", "", "Objetivo: derrotar um Gélido."]
 	quest.12E124EB950F0C32.title: "Monstro do pântano"
-	quest.12E124EB950F0C32.quest_desc: ["O &eAfundado&r (Murk) é uma versão de esqueleto dos oceanos mornos. Vença um.", "", "Objetivo: derrotar um Afundado."]
+	quest.12E124EB950F0C32.quest_desc: ["O &eAfundado&r (Murk) é a versão afundada do esqueleto. Ele atira em você.", "", "Objetivo: derrotar um Afundado."]
 	quest.4A8FE2582735F6E8.title: "Monstro da mata"
-	quest.4A8FE2582735F6E8.quest_desc: ["O &eVerdejante&r (Thicket) vive nas selvas. Vença um.", "", "Objetivo: derrotar um Verdejante."]
+	quest.4A8FE2582735F6E8.quest_desc: ["O &eVerdejante&r (Thicket) é a versão do zumbi da selva.", "", "Objetivo: derrotar um Verdejante."]
 	quest.631A76E80116E67E.title: "Aranhas que escalam"
 	quest.631A76E80116E67E.quest_subtitle: "Nyf's Spiders"
-	quest.631A76E80116E67E.quest_desc: ["As &earanhas&r agora andam pelas paredes e pelo teto. Elas também acham o caminho em volta de obstáculos.", "", "Olhe para cima antes de entrar em caverna. Clique em &aConcluir&r."]
+	quest.631A76E80116E67E.quest_desc: ["O mod &eNyf's Spiders&r muda o comportamento das aranhas.", "", "Fique atento ao entrar em caverna. Clique em &aConcluir&r."]
 	chapter.35C8E53E2B59B9B9.title: "Bichos em um bloco"
 	chapter.35C8E53E2B59B9B9.chapter_subtitle: ["Aldeões, golens e fazendas sem bicho solto"]
 	quest.57D6F9512FCCBCB1.title: "Fazenda sem bagunça"
@@ -3165,11 +3179,14 @@
 	reward_table.56244356FF465222.title: "Sacola comum: Começo"
 	reward_table.168FCB4A56D36AC9.title: "Sacola comum: Começo"
 	reward_table.14064278B057B8DA.title: "Sacola comum: Começo"
+	reward_table.58C8FD505D7E7AE3.title: "Sacola épica: Começo"
+	reward_table.26C330ED3711ED73.title: "Sacola épica: Começo"
 	reward_table.67851F6835497480.title: "Sacola comum: Construção"
 	reward_table.5C9D4DC2009E567C.title: "Sacola comum: Cozinha e fazenda"
 	reward_table.0B86DAAF5616141D.title: "Sacola comum: Cozinha e fazenda"
 	reward_table.588E30A52CE6198C.title: "Sacola comum: Cozinha e fazenda"
 	reward_table.40920326935FA55A.title: "Sacola comum: Cozinha e fazenda"
+	reward_table.7BBE30F0968A98D4.title: "Sacola épica: Cozinha e fazenda"
 	reward_table.20D9FF8FD800CAA7.title: "Sacola comum: Create"
 	reward_table.4E3443D48C9C1512.title: "Sacola comum: Create"
 	reward_table.65BE8AD2DE1362B9.title: "Sacola comum: Create"

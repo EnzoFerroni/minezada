@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "709A1A630889A48A"
-			rewards: [{ id: "6FA6D048FEA823AB", type: "xp", xp: 75 }, { id: "443D704C1444D4F1", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "6FA6D048FEA823AB", type: "xp", xp: 75 }, { id: "443D704C1444D4F1", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "20D535C09462807F", item: { count: 8, id: "adorablehamsterpets:sliced_cucumber" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
@@ -32,10 +32,9 @@
 		{
 			dependencies: ["709A1A630889A48A"]
 			id: "4ADAEBCD1EB47A95"
-			rewards: [{ id: "6A8DF806CAEE5CE3", type: "xp", xp: 75 }, { id: "2E91FC8124C47405", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "1D67E840CBA48E5A", item: { count: 8, id: "adorablehamsterpets:sliced_cucumber" }, type: "item" }]
+			rewards: [{ id: "6A8DF806CAEE5CE3", type: "xp", xp: 75 }, { id: "2E91FC8124C47405", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "1D67E840CBA48E5A", item: { count: 2, id: "adorablehamsterpets:cheese" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
-			min_width: 220
 			tasks: [{ advancement: "adorablehamsterpets:husbandry/tame_hamster", criterion: "", id: "189ADEBE60CE4380", type: "advancement" }]
 			x: 2d
 			y: 3.75d
@@ -113,7 +112,6 @@
 			id: "6150E244CB3DEF29"
 			rewards: [{ id: "472779BB11FBC78B", type: "xp", xp: 15 }]
 			shape: "circle"
-			min_width: 220
 			optional: true
 			tasks: [{ advancement: "alexsmobs:alexsmobs/tame_bald_eagle", criterion: "", id: "36D5A71D8D98F041", type: "advancement" }]
 			x: 6.5d
@@ -123,7 +121,7 @@
 		{
 			dependencies: ["709A1A630889A48A"]
 			id: "0A838F3BD45A0086"
-			rewards: [{ id: "6D363F96114148C4", type: "xp", xp: 75 }, { id: "4C17F6B61840FB3D", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "6D363F96114148C4", type: "xp", xp: 75 }, { id: "4C17F6B61840FB3D", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "6751465B23DF85D4", item: { count: 2, id: "minecraft:honeycomb" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "76C1451F34634EFB", item: { count: 1, id: "naturalist:capture_net" }, type: "item" }]
@@ -154,7 +152,7 @@
 		{
 			dependencies: ["709A1A630889A48A"]
 			id: "1BC70B92D74B0EE0"
-			rewards: [{ id: "13015A2454F1D269", type: "xp", xp: 75 }, { id: "0F3FFBCD8E42C107", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "13015A2454F1D269", type: "xp", xp: 75 }, { id: "0F3FFBCD8E42C107", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "05B8FCA753E28DC8", item: { count: 4, id: "minecraft:glow_berries" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ advancement: "friendsandfoes:adventure/summon_copper_golem", criterion: "", id: "17C7D4EF87054972", type: "advancement" }]
@@ -207,8 +205,8 @@
 		{
 			dependencies: ["709A1A630889A48A"]
 			id: "78FAE471475BB2C4"
-			rewards: [{ id: "5F92384B013622CF", type: "xp", xp: 15 }]
-			shape: "circle"
+			rewards: [{ id: "5F92384B013622CF", type: "xp", xp: 15 }, { id: "2F2792B7B3416734", item: { components: { "ftbquests:loot_crate": "minezada_comeco_epica_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "hexagon"
 			optional: true
 			tasks: [{ id: "586CB946C6876E59", item: { count: 1, id: "wildernature:deer_trophy" }, type: "item" }]
 			x: 5d
@@ -229,7 +227,7 @@
 		{
 			dependencies: ["709A1A630889A48A"]
 			id: "305C7BD83B1F7E76"
-			rewards: [{ id: "4E23621DA244FEE9", type: "xp", xp: 75 }, { id: "2656CC6A3E6A5BC8", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "4E23621DA244FEE9", type: "xp", xp: 75 }, { id: "2656CC6A3E6A5BC8", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "78B49E9EDDC675B2", item: { count: 8, id: "minecraft:cod" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ advancement: "dmr:hatch_1_dragon_egg", criterion: "", id: "5951117BBC7ED161", type: "advancement" }]
@@ -240,10 +238,9 @@
 		{
 			dependencies: ["305C7BD83B1F7E76"]
 			id: "72ED106D1CF93B4F"
-			rewards: [{ id: "30509A5ACBC70FE7", type: "xp", xp: 75 }, { id: "240F8ABF18D5A0C6", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "2C4CFC49B3CFFE1A", item: { count: 1, id: "minecraft:saddle" }, type: "item" }]
+			rewards: [{ id: "30509A5ACBC70FE7", type: "xp", xp: 75 }, { id: "240F8ABF18D5A0C6", item: { components: { "ftbquests:loot_crate": "minezada_comeco_epica_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
-			min_width: 220
 			tasks: [{ advancement: "dmr:tame_dragon", criterion: "", id: "1928DA00DFE011CA", type: "advancement" }]
 			x: 4d
 			y: 17.0d

@@ -2,7 +2,7 @@
 	id: "67851F6835497480"
 	loot_crate: { color: 14211288, drops: { boss: 0, monster: 0, passive: 0 }, glow: false, item_name: "Sacola comum: Construção", string_id: "minezada_construcao_comum_1" }
 	loot_size: 2
-	order_index: 13
+	order_index: 15
 	rewards: [
 		{ count: 32, id: "0766DA80970A0F4D", item: { count: 1, id: "minecraft:oak_log" }, weight: 10.0f }
 		{ count: 32, id: "46A05607669F164F", item: { count: 1, id: "minecraft:stone_bricks" }, weight: 10.0f }

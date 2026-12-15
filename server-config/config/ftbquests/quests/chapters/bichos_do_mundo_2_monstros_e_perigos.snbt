@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "547522CFA8F0C438"
-			rewards: [{ id: "0BF8E04D1F86BFEB", type: "xp", xp: 75 }, { id: "571671AA15981F1B", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "0BF8E04D1F86BFEB", type: "xp", xp: 75 }, { id: "571671AA15981F1B", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "19B81E0517F22C6F", item: { count: 8, id: "minecraft:cooked_beef" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ advancement: "aquamirae:adventure/find_ice_maze", criterion: "", id: "24F208DDF3BC1989", type: "advancement" }]
@@ -28,7 +28,8 @@
 		{
 			dependencies: ["767101F83A4A266F"]
 			id: "1FA6141C6CCC66CF"
-			rewards: [{ id: "160A1CAC58E715CD", type: "xp", xp: 15 }]
+			rewards: [{ id: "160A1CAC58E715CD", type: "xp", xp: 15 }, { id: "51D9ECDF91352112", item: { components: { "ftbquests:loot_crate": "minezada_comeco_epica_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "diamond"
 			tasks: [{ advancement: "aquamirae:adventure/obtain_frozen_key", criterion: "", id: "0B07F0B1BD8587DF", type: "advancement" }]
 			x: 4d
 			y: 0d
@@ -61,8 +62,8 @@
 		{
 			dependencies: ["62A9D5CD6955188D"]
 			id: "4CDA5B48BD55FA68"
-			rewards: [{ id: "757E53662B98C5CB", type: "xp", xp: 15 }]
-			shape: "circle"
+			rewards: [{ id: "757E53662B98C5CB", type: "xp", xp: 15 }, { id: "1BC367974AA94F10", item: { components: { "ftbquests:loot_crate": "minezada_comeco_epica_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "hexagon"
 			optional: true
 			tasks: [{ advancement: "friendsandfoes:nether/kill_wildfire", criterion: "", id: "5C946157D1E7A171", type: "advancement" }]
 			x: 4d

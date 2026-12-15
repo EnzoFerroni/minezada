@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-70 capitulos, 1311 missoes. Mods: 210 ok, 0 abaixo da meta, 0 faltando, 135 sem necessidade de missao. Traducao: 1 mods abaixo de 100% em pt-BR.
+70 capitulos, 1317 missoes. Mods: 211 ok, 0 abaixo da meta, 0 faltando, 134 sem necessidade de missao. Traducao: 1 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -229,7 +229,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Mobs e animais | [Let's Do] WilderNature (`lets-do-wildernature`) | 53 | 6/5 | ok | 100% | Animais, Bichos do mundo 1: domar e caçar |
 | Mobs e animais | Adorable Hamster Pets (`adorable-hamster-pets`) | 54 | 19/5 | ok | 100% | Animais, Construir, Cozinha e fazenda 1: o básico, Cozinha e fazenda 2: receitas e armários, Volta ao mundo |
 | Mobs e animais | Alex's Mobs Continued (`alexs-mobs-continued`) | 294 | 12/10 | ok | 100% | Animais, Bichos do mundo 1: domar e caçar, Estrela da Minezada |
-| Mobs e animais | Aquaculture 2 (`aquaculture`) | 129 | 23/5 | ok | 100% | Cozinha e fazenda 3: vinho, sushi e pesca, Pesca 2: anzóis e tesouros |
+| Mobs e animais | Aquaculture 2 (`aquaculture`) | 129 | 26/5 | ok | 100% | Cozinha e fazenda 3: vinho, sushi e pesca, Pesca 2: anzóis e tesouros |
 | Mobs e animais | Aquamirae (`aquamirae`) | 80 | 7/5 | ok | 100% | Bichos do mundo 2: monstros e perigos, Caçador de chefes |
 | Mobs e animais | Archie's Dinosaurs (`archies-dinosaurs`) | 78 | 6/5 | ok | 100% | Animais, Bichos do mundo 1: domar e caçar |
 | Mobs e animais | Creeper Overhaul (`creeper-overhaul`) | 18 | 3/3 | ok | 100% | Bichos do mundo 2: monstros e perigos |
@@ -258,7 +258,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Qualidade de vida | Cut Through (`cut-through`) | 0 | 1/1 | ok | - | Utilidades 1: mineração e ajudas |
 | Qualidade de vida | Death Finder (`death-finder`) | 0 | 1/1 | ok | 100% | Utilidades 1: mineração e ajudas |
 | Qualidade de vida | Double Doors (`double-doors`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | - |  |
-| Qualidade de vida | Easy Anvils (`easy-anvils`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
+| Qualidade de vida | Easy Anvils (`easy-anvils`) | 0 | 1/1 | ok | 100% | Utilidades 1: mineração e ajudas |
 | Qualidade de vida | Easy Magic (`easy-magic`) | 0 | 1/1 | ok | 100% | Utilidades 1: mineração e ajudas |
 | Qualidade de vida | Emotecraft (`emotecraft`) | 0 | 1/1 | ok | 100% | Jogar junto |
 | Qualidade de vida | Enchanted Book Redesign (`enchanted-book-redesign`) | 0 | 1/1 | ok | - | Utilidades 1: mineração e ajudas |

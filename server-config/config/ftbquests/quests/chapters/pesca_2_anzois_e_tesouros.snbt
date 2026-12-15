@@ -10,12 +10,12 @@
 	quests: [
 		{
 			id: "63B9AD0235D9035E"
-			rewards: [{ id: "2EE1E10160B3A126", type: "xp", xp: 150 }, { id: "0F9E44D33744F38A", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "2EE1E10160B3A126", type: "xp", xp: 150 }, { id: "0F9E44D33744F38A", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "64C55837DEFA076A", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "3705EC4FC174277C", type: "checkmark" }]
 			x: 0d
-			y: 1.5d
+			y: 3d
 		}
 		{
 			dependencies: ["63B9AD0235D9035E"]
@@ -23,7 +23,7 @@
 			rewards: [{ id: "3FD1D6769FAF7B80", type: "xp", xp: 30 }]
 			tasks: [{ id: "10EF9CAA103F805F", item: { count: 1, id: "aquaculture:diamond_fishing_rod" }, type: "item" }]
 			x: 2d
-			y: 1.5d
+			y: 3d
 		}
 		{
 			dependencies: ["65D18989D4DEFAB0"]
@@ -31,7 +31,15 @@
 			rewards: [{ id: "7B4B06702C40F763", type: "xp", xp: 30 }, { id: "5997E9B19F996679", item: { count: 4, id: "minecraft:iron_nugget" }, type: "item" }]
 			tasks: [{ id: "7A99AE4AF1A66115", item: { count: 1, id: "aquaculture:fishing_line" }, type: "item" }]
 			x: 4d
-			y: 1.5d
+			y: 3d
+		}
+		{
+			dependencies: ["402A6014925AFB10"]
+			id: "2FDF3E6383EF0F5F"
+			rewards: [{ id: "760EC9350D9B1267", type: "xp", xp: 30 }]
+			tasks: [{ id: "2FEC342A43D0A01A", item: { count: 1, id: "aquaculture:bobber" }, type: "item" }]
+			x: 6d
+			y: 0d
 		}
 		{
 			dependencies: ["402A6014925AFB10"]
@@ -41,7 +49,7 @@
 			size: 1.5d
 			tasks: [{ id: "109A884959961FCF", item: { count: 1, id: "aquaculture:iron_hook" }, type: "item" }]
 			x: 6d
-			y: 1.5d
+			y: 3.75d
 		}
 		{
 			dependencies: ["4FB71E8B8969A1B0"]
@@ -49,7 +57,7 @@
 			rewards: [{ id: "1DCD785F5B24BDA3", type: "xp", xp: 30 }]
 			tasks: [{ id: "7564971306106266", item: { count: 1, id: "aquaculture:gold_hook" }, type: "item" }]
 			x: 8d
-			y: 1.5d
+			y: 3.75d
 		}
 		{
 			dependencies: ["07EC66751473822F"]
@@ -57,7 +65,7 @@
 			rewards: [{ id: "7ADB322EBC1CE055", type: "xp", xp: 30 }]
 			tasks: [{ id: "3D652868B2CB08AE", item: { count: 1, id: "aquaculture:diamond_hook" }, type: "item" }]
 			x: 10d
-			y: 1.5d
+			y: 3.75d
 		}
 		{
 			dependencies: ["0833BF2700954638"]
@@ -65,62 +73,83 @@
 			rewards: [{ id: "4E44B9180299486E", type: "xp", xp: 30 }, { id: "283CDB990B18D993", item: { count: 8, id: "minecraft:iron_nugget" }, type: "item" }]
 			tasks: [{ id: "2216B8D9E2D306A9", item: { count: 1, id: "aquaculture:light_hook" }, type: "item" }]
 			x: 12d
-			y: 1.5d
+			y: 3.75d
 		}
 		{
 			dependencies: ["492D416BB247A1B6"]
+			id: "6279A36FDB3D2D4B"
+			rewards: [{ id: "463457B5365E64BD", type: "xp", xp: 30 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "00D4258507B8DA6E", item: { count: 1, id: "aquaculture:heavy_hook" }, type: "item" }]
+			x: 14d
+			y: 3.75d
+		}
+		{
+			dependencies: ["6279A36FDB3D2D4B"]
 			id: "5222F598AF7FB5C2"
 			rewards: [{ id: "1ACCDF9E58A5377E", type: "xp", xp: 30 }, { id: "5269EFF60A007919", item: { count: 4, id: "minecraft:redstone" }, type: "item" }]
 			tasks: [{ id: "20E17CE0BD6C45AD", item: { count: 1, id: "aquaculture:double_hook" }, type: "item" }]
-			x: 14d
-			y: 1.5d
+			x: 16d
+			y: 3.75d
 		}
 		{
 			dependencies: ["5222F598AF7FB5C2"]
 			id: "4E521097104274F0"
 			rewards: [{ id: "560FACF62AD95E00", type: "xp", xp: 30 }]
-			min_width: 220
 			tasks: [{ id: "4197195A03AC156D", item: { count: 1, id: "aquaculture:redstone_hook" }, type: "item" }]
-			x: 16d
+			x: 18d
+			y: 3.75d
+		}
+		{
+			dependencies: ["4E521097104274F0"]
+			id: "0F9E68E27DF2F7F1"
+			rewards: [{ id: "55EA1B650B89598B", type: "xp", xp: 30 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "3DC4CF8B83E1DB0E", item: { count: 1, id: "aquaculture:note_hook" }, type: "item" }]
+			x: 20d
 			y: 1.5d
 		}
 		{
 			dependencies: ["4E521097104274F0"]
 			id: "3207849F8A4E958B"
-			rewards: [{ id: "48DA767D4DDF5523", type: "xp", xp: 30 }]
-			shape: "circle"
+			rewards: [{ id: "48DA767D4DDF5523", type: "xp", xp: 30 }, { id: "5D7F448B65CB8D39", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_epica_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "hexagon"
 			min_width: 220
 			optional: true
 			tasks: [{ id: "5C87B4096D8A18B9", item: { count: 1, id: "aquaculture:nether_star_hook" }, type: "item" }]
-			x: 18d
-			y: 0d
+			x: 20d
+			y: 3d
 		}
 		{
 			dependencies: ["4E521097104274F0"]
 			id: "15363B4D0ECAC4EC"
-			rewards: [{ id: "04971F53A2CC2CE0", type: "xp", xp: 150 }, { id: "19D47571CAB18DD3", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "04971F53A2CC2CE0", type: "xp", xp: 150 }, { id: "19D47571CAB18DD3", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "5EAF11A93B0F1146", item: { count: 1, id: "minecraft:bowl" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
 			tasks: [{ id: "11421FAD2436E6E0", item: { count: 1, id: "aquaculture:tuna" }, type: "item" }]
-			x: 18d
-			y: 2.25d
+			x: 20d
+			y: 5.25d
 		}
 		{
 			dependencies: ["15363B4D0ECAC4EC"]
 			id: "2AB236FD90E1D374"
 			rewards: [{ id: "564705C633DCB532", type: "xp", xp: 30 }]
+			shape: "circle"
+			optional: true
 			tasks: [{ id: "29ECE378FAF6F401", item: { count: 1, id: "aquaculture:turtle_soup" }, type: "item" }]
-			x: 20d
-			y: 2.25d
+			x: 22d
+			y: 5.25d
 		}
 		{
 			dependencies: ["2AB236FD90E1D374"]
 			id: "212C1AE104018C0A"
 			rewards: [{ id: "103F3C6E0533DD71", type: "xp", xp: 30 }]
 			tasks: [{ id: "15BAD5AAE0FC125A", item: { count: 1, id: "aquaculture:lockbox" }, type: "item" }]
-			x: 22d
-			y: 2.25d
+			x: 24d
+			y: 5.25d
 		}
 		{
 			dependencies: ["212C1AE104018C0A"]
@@ -129,43 +158,43 @@
 			shape: "circle"
 			optional: true
 			tasks: [{ id: "2B146F08631F7300", item: { count: 1, id: "aquaculture:treasure_chest" }, type: "item" }]
-			x: 24d
-			y: 1.5d
+			x: 26d
+			y: 4.5d
 		}
 		{
 			dependencies: ["212C1AE104018C0A"]
 			id: "64035E039CA04DC6"
 			rewards: [{ id: "125D0D18E9AE3997", type: "xp", xp: 30 }]
 			tasks: [{ id: "3CF2F07EFF9CF646", item: { count: 1, id: "aquaculture:neptunes_bounty" }, type: "item" }]
-			x: 24d
-			y: 3d
+			x: 26d
+			y: 6d
 		}
 		{
 			dependencies: ["64035E039CA04DC6"]
 			id: "62BC15C207165535"
 			rewards: [{ id: "280A85B0D7F9046C", type: "xp", xp: 30 }]
 			tasks: [{ id: "3DBDDA26EC69457B", item: { count: 1, id: "aquaculture:neptunium_fishing_rod" }, type: "item" }]
-			x: 26d
-			y: 3d
+			x: 28d
+			y: 6d
 		}
 		{
 			dependencies: ["62BC15C207165535"]
 			id: "67C75F1C8984C7E0"
 			rewards: [{ id: "63B47DCD9372A5A5", type: "xp", xp: 30 }]
 			tasks: [{ id: "71F3B27A8F8E22C7", item: { count: 1, id: "aquaculture:neptunium_pickaxe" }, type: "item" }]
-			x: 28d
-			y: 3d
+			x: 30d
+			y: 6d
 		}
 		{
 			dependencies: ["67C75F1C8984C7E0"]
 			id: "581DFA961811873D"
-			rewards: [{ id: "2F69CA7F454BC82B", type: "xp", xp: 150 }, { id: "4B7ED7CE6AD59E22", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "2F69CA7F454BC82B", type: "xp", xp: 150 }, { id: "4B7ED7CE6AD59E22", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_epica_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
 			tasks: [{ id: "7BD9572FCB62E9B5", item: { count: 1, id: "aquaculture:neptunium_chestplate" }, type: "item" }]
-			x: 30d
-			y: 3d
+			x: 32d
+			y: 6d
 		}
 	]
 }
