@@ -93,9 +93,9 @@
     @{ t = 'Luvas de naga'; depois = 'Armadura de naga'; opcional = $true; sub = 'Umbral Skies'; d = @(
         'O mod &eUmbral Skies&r liga a Twilight Forest ao Aether: ele cria &eluvas&r para cada armadura da floresta. Elas vão no espaço de luvas do Aether.'
         ''
-        'As &eNaga Scale Gloves&r levam 2 &eEscamas de Naga&r. Aperte &eR&r nelas para ver o desenho.'
+        'As &eLuvas de Escama de Naga&r levam 2 &eEscamas de Naga&r. Aperte &eR&r nelas para ver o desenho.'
         ''
-        'Objetivo: fazer as Naga Scale Gloves.'
+        'Objetivo: fazer as Luvas de Escama de Naga.'
     ); item = 'umbral_skies:naga_gloves' }
     @{ t = 'Torre do Lich'; depois = 'Naga'; d = @(
         'A &eTorre do Lich&r é alta e tem uma barreira mágica. Com a Escama da Naga você passa. Suba até o topo.'

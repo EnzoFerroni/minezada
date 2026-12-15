@@ -5,12 +5,12 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "mekanismgenerators:fission_reactor_casing" }
 	id: "5991059045FAF716"
-	order_index: 46
+	order_index: 47
 	quest_links: [ ]
 	quests: [
 		{
 			id: "745D7C2ACA5436BA"
-			rewards: [{ id: "1B2D93C1A9ECFA9C", type: "xp", xp: 500 }, { id: "7FB575C545801FD4", table_id: 4641684571452036406L, type: "choice" }]
+			rewards: [{ id: "1B2D93C1A9ECFA9C", type: "xp", xp: 500 }, { id: "2B8C31F512CD0B4D", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "1BDA34E54238E2FD", type: "checkmark" }]
@@ -20,7 +20,7 @@
 		{
 			dependencies: ["745D7C2ACA5436BA"]
 			id: "1D9546AA7FCDD72E"
-			rewards: [{ id: "3D007EB682B8559E", type: "xp", xp: 500 }, { id: "34D8B0B29E8CE079", table_id: 4641684571452036406L, type: "choice" }]
+			rewards: [{ id: "3D007EB682B8559E", type: "xp", xp: 500 }, { id: "0AD80A9F38F2BDB5", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "7044C271823BA5DE", item: { count: 1, id: "mekanismgenerators:fission_reactor_casing" }, type: "item" }]
@@ -47,6 +47,7 @@
 			dependencies: ["17163A502F16D83F"]
 			id: "3910E17CE5F97982"
 			rewards: [{ id: "410F53EC0D1D5889", type: "xp", xp: 100 }]
+			min_width: 220
 			tasks: [{ id: "01403DA1C945574F", item: { count: 1, id: "mekanismgenerators:fission_reactor_logic_adapter" }, type: "item" }]
 			x: 8d
 			y: 0d
@@ -70,7 +71,7 @@
 		{
 			dependencies: ["680602A6D2C339B5"]
 			id: "334004D829A6214E"
-			rewards: [{ id: "4F78F9A48633A89E", type: "xp", xp: 500 }, { id: "256D91CEC176195B", table_id: 4641684571452036406L, type: "choice" }]
+			rewards: [{ id: "4F78F9A48633A89E", type: "xp", xp: 500 }, { id: "473272B74BDD95DD", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			optional: true
@@ -82,6 +83,7 @@
 			dependencies: ["334004D829A6214E"]
 			id: "697322DC4F141222"
 			rewards: [{ id: "7FBAB0516940585D", type: "xp", xp: 100 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "3A75864F13D84415", item: { count: 1, id: "mekanism:laser" }, type: "item" }]
 			x: 16d
@@ -91,6 +93,7 @@
 			dependencies: ["697322DC4F141222"]
 			id: "2327CD6DFFDE57E3"
 			rewards: [{ id: "74F07C5A84316ED1", type: "xp", xp: 100 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "2CE00BB033064A3C", item: { count: 1, id: "mekanismgenerators:hohlraum" }, type: "item" }]
 			x: 18d

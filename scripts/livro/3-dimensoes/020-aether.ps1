@@ -186,20 +186,20 @@
     @{ t = 'Luvas do crepúsculo'; depois = 'Altar'; opcional = $true; sub = 'Umbral Skies'; d = @(
         'O addon &eUmbral Skies&r liga o Aether à &eTwilight Forest&r. Ele cria luvas, acessórios das armaduras da Twilight Forest.'
         ''
-        'Aperte &eR&r nas Ironwood Gloves no JEI para ver o que elas levam.'
+        'Aperte &eR&r nas Luvas de Madeira de Ferro no JEI para ver o que elas levam.'
         ''
-        'Objetivo: fazer 1 par de Ironwood Gloves.'
+        'Objetivo: fazer 1 par de Luvas de Madeira de Ferro.'
     ); item = 'umbral_skies:ironwood_gloves' }
     @{ t = 'Luvas de Steeleaf'; depois = 'Luvas do crepúsculo'; opcional = $true; sub = 'Umbral Skies'; d = @(
-        'As &eSteeleaf Gloves&r são o acessório do conjunto de Steeleaf, outra armadura da Twilight Forest.'
+        'As &eLuvas de Folha de Aço&r são o acessório do conjunto de Steeleaf, outra armadura da Twilight Forest.'
         ''
-        'Objetivo: fazer 1 par de Steeleaf Gloves.'
+        'Objetivo: fazer 1 par de Luvas de Folha de Aço.'
     ); item = 'umbral_skies:steeleaf_gloves' }
     @{ t = 'Troféu do Slider'; depois = 'Slider'; opcional = $true; sub = 'Umbral Skies'; d = @(
-        'O &eUmbral Skies&r cria troféus de enfeite dos chefes do Aether. O &eSlider Trophy&r é o do Slider.'
+        'O &eUmbral Skies&r cria troféus de enfeite dos chefes do Aether. O &eTroféu do Slider&r é o do Slider.'
         ''
         'Aperte &eR&r ou &eU&r no troféu no JEI para ver como conseguir.'
         ''
-        'Objetivo: ter 1 Slider Trophy.'
+        'Objetivo: ter 1 Troféu do Slider.'
     ); item = 'umbral_skies:slider_trophy' }
 ) }

@@ -36,12 +36,14 @@
     @{ t = 'Gerador a gás'; depois = 'Gerador de calor'; marco = $true; sub = 'Hidrogênio ou etileno'; d = @(
         'O &egerador a gás&r queima &bhidrogênio&r (do separador eletrolítico) ou &betileno&r, que rende muito mais.'
         ''
-        'Cuidado: separar a água gasta mais &benergia&r do que o hidrogênio devolve. O etileno vale a pena.'
+        'Cuidado: separar a água gasta mais &benergia&r do que o hidrogênio devolve. Para fazer &betileno&r, use a &ecâmara de reação pressurizada&r (aperte &eR&r no etileno).'
         ''
         'Objetivo: fazer o gerador a gás.'
     ); item = 'mekanismgenerators:gas_burning_generator' }
     @{ t = 'Caldeira'; depois = 'Gerador a gás'; d = @(
-        'A &ecaldeira&r esquenta &bágua&r e faz &bvapor&r, que gira a turbina. Ela é feita de blocos: carcaça, válvula e elementos de superaquecimento.'
+        'A &ecaldeira&r esquenta &bágua&r e faz &bvapor&r para a turbina. Ela usa carcaça, válvula, elementos de superaquecimento e uma camada fechada de &edispersor de pressão&r (aperte &eR&r nos blocos).'
+        ''
+        'Para aquecer a água, ligue um &eaquecedor resistivo&r com &econdutor termodinâmico&r em uma válvula da caldeira junto com a &bágua&r.'
         ''
         'Objetivo: fazer a carcaça da caldeira.'
     ); item = 'mekanism:boiler_casing' }

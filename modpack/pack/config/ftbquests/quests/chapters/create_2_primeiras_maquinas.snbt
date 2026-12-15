@@ -5,12 +5,12 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "create:mechanical_press" }
 	id: "544787426C85E4FA"
-	order_index: 26
+	order_index: 27
 	quest_links: [ ]
 	quests: [
 		{
 			id: "7C462A98B72B51B6"
-			rewards: [{ id: "2CAA935672E9A446", type: "xp", xp: 150 }, { id: "517C50B484DDE6E6", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "2CAA935672E9A446", type: "xp", xp: 150 }, { id: "3056D38DE47B24A5", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "7A7E17D0ED1C2A8D", type: "checkmark" }]
@@ -28,7 +28,7 @@
 		{
 			dependencies: ["0E9234D0A775C532"]
 			id: "24D45AE531CC8DD4"
-			rewards: [{ id: "0FCAD2150AF12E8C", type: "xp", xp: 150 }, { id: "36E66125C2226676", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "0FCAD2150AF12E8C", type: "xp", xp: 150 }, { id: "7FD195F6D56B5BD9", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "463F5966456D68E9", item: { count: 1, id: "create:mechanical_press" }, type: "item" }]
@@ -38,7 +38,7 @@
 		{
 			dependencies: ["24D45AE531CC8DD4"]
 			id: "0FFB8A4F6D765047"
-			rewards: [{ id: "733B52F45FC64A92", type: "xp", xp: 30 }, { id: "46423D92E5B0ED5B", item: { count: 16, id: "minecraft:iron_ingot" }, type: "item" }]
+			rewards: [{ id: "733B52F45FC64A92", type: "xp", xp: 30 }]
 			tasks: [{ id: "5D7293C06EFCEAD8", item: { count: 16, id: "create:iron_sheet" }, type: "item" }]
 			x: 6d
 			y: 1.5d
@@ -47,6 +47,7 @@
 			dependencies: ["0FFB8A4F6D765047"]
 			id: "7CE4E4F1ED13A0DA"
 			rewards: [{ id: "50438DC68DADF9D1", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "34AF99FA437E6851", item: { count: 4, id: "create:golden_sheet" }, type: "item" }]
 			x: 8d
@@ -55,7 +56,7 @@
 		{
 			dependencies: ["0E9234D0A775C532"]
 			id: "08A9F0D3CB4E4ADF"
-			rewards: [{ id: "2E5FD74E8333C3C1", type: "xp", xp: 150 }, { id: "36A9905058BAB356", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "2E5FD74E8333C3C1", type: "xp", xp: 150 }, { id: "5FE71C14F784DA78", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "0E641DE24165110B", item: { count: 4, id: "create:belt_connector" }, type: "item" }]
@@ -97,7 +98,7 @@
 		{
 			dependencies: ["77552730F917B3A2"]
 			id: "71902CE9B4233470"
-			rewards: [{ id: "57D2AE362B41F45F", type: "xp", xp: 150 }, { id: "38542850FFB82B09", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "57D2AE362B41F45F", type: "xp", xp: 150 }, { id: "319E8DCF28E0B20A", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "40C7DA0A84EB644B", item: { count: 1, id: "create:encased_fan" }, type: "item" }]
@@ -108,6 +109,7 @@
 			dependencies: ["71902CE9B4233470"]
 			id: "44E57A2A09B6F12B"
 			rewards: [{ id: "43FCE58FF3DD3ED5", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "75602EB1BA86FAF9", item: { count: 8, id: "create:dough" }, type: "item" }]
 			x: 10d
@@ -124,7 +126,7 @@
 		{
 			dependencies: ["24D45AE531CC8DD4"]
 			id: "59A226648CAE99CA"
-			rewards: [{ id: "40106640CC130943", type: "xp", xp: 150 }, { id: "4F02FB1048B05EF4", item: { count: 16, id: "create:white_sail" }, type: "item" }]
+			rewards: [{ id: "40106640CC130943", type: "xp", xp: 150 }, { id: "3D45FF7CCE863234", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "4F02FB1048B05EF4", item: { count: 16, id: "create:white_sail" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "17A0C2061CDB8E1D", item: { count: 1, id: "create:windmill_bearing" }, type: "item" }]
@@ -167,6 +169,7 @@
 			dependencies: ["777289BEFC4716B7"]
 			id: "6C16949AF40EC86F"
 			rewards: [{ id: "714B5428A1D3DB57", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "4E9C445F46A54404", item: { count: 1, id: "create:mechanical_plough" }, type: "item" }]
 			x: 14d
@@ -176,6 +179,7 @@
 			dependencies: ["2B88F26A795CAB85"]
 			id: "54B9D99EC3B487D9"
 			rewards: [{ id: "4377D66040C6F494", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "76CC30770E5269F7", item: { count: 1, id: "create:rope_pulley" }, type: "item" }]
 			x: 10d

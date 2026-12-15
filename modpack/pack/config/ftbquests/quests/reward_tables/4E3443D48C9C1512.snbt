@@ -1,0 +1,14 @@
+{
+	id: "4E3443D48C9C1512"
+	loot_crate: { color: 14211288, drops: { boss: 0, monster: 0, passive: 0 }, glow: false, item_name: "Sacola comum: Create", string_id: "minezada_create_comum_3" }
+	loot_size: 2
+	order_index: 19
+	rewards: [
+		{ count: 16, id: "55C408F7303E6391", item: { count: 1, id: "create:andesite_alloy" }, weight: 10.0f }
+		{ count: 8, id: "50A7791F4ED5F9CC", item: { count: 1, id: "create:cogwheel" }, weight: 10.0f }
+		{ count: 16, id: "6B7A25A756BC8157", item: { count: 1, id: "create:shaft" }, weight: 10.0f }
+		{ count: 8, id: "799B9BFB3ABB65DD", item: { count: 1, id: "minecraft:iron_ingot" }, weight: 10.0f }
+		{ count: 6, id: "0BBB1117C7A11F7C", item: { count: 1, id: "create:zinc_ingot" }, weight: 10.0f }
+		{ count: 12, id: "1EBBD2D5E7204387", item: { count: 1, id: "minecraft:copper_ingot" }, weight: 10.0f }
+	]
+}

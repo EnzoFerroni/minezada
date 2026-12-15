@@ -5,12 +5,12 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "mcwfences:oak_picket_fence" }
 	id: "0C4457EE43307267"
-	order_index: 23
+	order_index: 24
 	quest_links: [ ]
 	quests: [
 		{
 			id: "189B55507FA50B8A"
-			rewards: [{ id: "3C5A52F068AFC563", type: "xp", xp: 75 }, { id: "7A500221352DFF5E", table_id: 5197494948713895702L, type: "choice" }]
+			rewards: [{ id: "3C5A52F068AFC563", type: "xp", xp: 75 }, { id: "25BAF6BB630EE061", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "779F890DC94284B0", item: { count: 8, id: "mcwfences:oak_picket_fence" }, type: "item" }]
@@ -56,6 +56,7 @@
 			dependencies: ["189B55507FA50B8A"]
 			id: "5347D4BB9D1BF8F3"
 			rewards: [{ id: "1F18ABCC6FCB3514", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "2D99753F31E85F16", item: { count: 1, id: "mcwfences:oak_hedge" }, type: "item" }]
 			x: 6.5d
@@ -66,6 +67,7 @@
 			dependencies: ["189B55507FA50B8A"]
 			id: "614DA037F7F6FA31"
 			rewards: [{ id: "018C18F8D696AFAE", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "0C2EDC6EA431DC18", item: { count: 1, id: "mcwfences:stone_pillar_wall" }, type: "item" }]
 			x: 2d
@@ -75,6 +77,7 @@
 			dependencies: ["614DA037F7F6FA31"]
 			id: "0F329556D000426E"
 			rewards: [{ id: "1B48072900CC24BA", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "26EE5A70E4F05067", item: { count: 1, id: "mcwfences:stone_grass_topped_wall" }, type: "item" }]
 			x: 4d
@@ -84,6 +87,7 @@
 			dependencies: ["3C33235EF71397FB"]
 			id: "47969BF2D5DF4260"
 			rewards: [{ id: "1DC418336A5F0F97", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "4289F739DA65D1B4", item: { count: 1, id: "mcwfences:oak_pyramid_gate" }, type: "item" }]
 			x: 4d
@@ -91,7 +95,7 @@
 		}
 		{
 			id: "2CE01E50F5A5E304"
-			rewards: [{ id: "730A866AC76F377D", type: "xp", xp: 75 }, { id: "7AA41E2986DC0A4B", table_id: 5197494948713895702L, type: "choice" }]
+			rewards: [{ id: "730A866AC76F377D", type: "xp", xp: 75 }, { id: "605E178E19074DCB", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "46767B946E4E2B13", item: { count: 1, id: "mcwlights:classic_street_lamp" }, type: "item" }]
@@ -159,6 +163,7 @@
 			dependencies: ["798AFB73C3E7025F"]
 			id: "340813D2EF3BE3D4"
 			rewards: [{ id: "59B8B2A827D4A95D", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "2EA67E046C4DD5DA", item: { count: 8, id: "mcwpaths:dirt_path_block" }, type: "item" }]
 			x: 5d
@@ -191,6 +196,7 @@
 			dependencies: ["09FC88B21884855D"]
 			id: "6D6C9D1E5B7CEFAA"
 			rewards: [{ id: "1D4F13B8B07F375A", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "24432819ECEC41C0", item: { count: 1, id: "mcwholidays:gravestone" }, type: "item" }]
 			x: 2d

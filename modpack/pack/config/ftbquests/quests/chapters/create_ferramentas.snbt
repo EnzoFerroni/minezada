@@ -5,12 +5,12 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "create:copper_backtank" }
 	id: "45E8C890F27328E1"
-	order_index: 27
+	order_index: 28
 	quest_links: [ ]
 	quests: [
 		{
 			id: "078FCB844339FE00"
-			rewards: [{ id: "3BB036880BE3145E", type: "xp", xp: 300 }, { id: "6E7CDE591B969ED5", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "3BB036880BE3145E", type: "xp", xp: 300 }, { id: "6286349A62FCC98F", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "4640DD9296695400", type: "checkmark" }]
@@ -20,9 +20,10 @@
 		{
 			dependencies: ["078FCB844339FE00"]
 			id: "1CD64CA9B6660FE5"
-			rewards: [{ id: "2DBB1D0352F064B1", type: "xp", xp: 300 }, { id: "7F6618B0CD06916C", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "2DBB1D0352F064B1", type: "xp", xp: 300 }, { id: "434DABE7FF8D28EC", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "3C13317D3AD16526", item: { count: 1, id: "create:copper_backtank" }, type: "item" }]
 			x: 2d
 			y: 4.5d
@@ -47,6 +48,7 @@
 			dependencies: ["1CD64CA9B6660FE5"]
 			id: "5D35A1A29A61402E"
 			rewards: [{ id: "1C5BF4E2669EA75D", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "7FFCFDF301FEA733", item: { count: 1, id: "create:potato_cannon" }, type: "item" }]
 			x: 4d
@@ -64,6 +66,7 @@
 			dependencies: ["078FCB844339FE00"]
 			id: "468B0A77BDA39056"
 			rewards: [{ id: "34E8B140EC106B7B", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "0AD59073C0AC3D28", item: { count: 1, id: "create:white_toolbox" }, type: "item" }]
 			x: 2d
@@ -73,6 +76,7 @@
 			dependencies: ["078FCB844339FE00"]
 			id: "2D34AA00C9371497"
 			rewards: [{ id: "206C6434F031BCC6", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "12506AB303F3817B", item: { count: 1, id: "create:wand_of_symmetry" }, type: "item" }]
 			x: 2d
@@ -81,9 +85,10 @@
 		{
 			dependencies: ["078FCB844339FE00"]
 			id: "7D151FDC19987794"
-			rewards: [{ id: "26E52DD4737E0BBE", type: "xp", xp: 300 }, { id: "38F8DF706E28EDFB", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "26E52DD4737E0BBE", type: "xp", xp: 300 }, { id: "5B851529D4ACDCDC", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "5051AA12B009389B", item: { count: 1, id: "create:schematic_table" }, type: "item" }]
 			x: 2d
 			y: 8.25d
@@ -92,6 +97,7 @@
 			dependencies: ["7D151FDC19987794"]
 			id: "3EE289BF1361F569"
 			rewards: [{ id: "6921A83767A4D0B1", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "3B8327B221F56EB1", item: { count: 1, id: "create:schematic_and_quill" }, type: "item" }]
 			x: 4d
@@ -100,7 +106,7 @@
 		{
 			dependencies: ["7D151FDC19987794"]
 			id: "5F9C011E549AB5C9"
-			rewards: [{ id: "2A4BAAD3623D1022", type: "xp", xp: 300 }, { id: "3F5C38CA97DFD04D", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "2A4BAAD3623D1022", type: "xp", xp: 300 }, { id: "0C526ACBD1C36C20", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "5730EE1674392C4E", item: { count: 1, id: "create:schematicannon" }, type: "item" }]

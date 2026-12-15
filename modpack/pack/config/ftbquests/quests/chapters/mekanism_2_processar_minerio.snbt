@@ -5,12 +5,12 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "mekanism:enrichment_chamber" }
 	id: "5706583A28DC2AD5"
-	order_index: 43
+	order_index: 44
 	quest_links: [ ]
 	quests: [
 		{
 			id: "398096F2C4654F15"
-			rewards: [{ id: "7D440E3A02D23F1F", type: "xp", xp: 300 }, { id: "592C43DE675ECA60", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "7D440E3A02D23F1F", type: "xp", xp: 300 }, { id: "19627E7FC2E06C69", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
@@ -29,7 +29,7 @@
 		{
 			dependencies: ["78DE4BEFFC4A7372"]
 			id: "40D58A3138AF2C53"
-			rewards: [{ id: "771E0E1D55F073DA", type: "xp", xp: 300 }, { id: "0F32668D3AFEFD42", item: { count: 8, id: "mekanism:basic_universal_cable" }, type: "item" }]
+			rewards: [{ id: "771E0E1D55F073DA", type: "xp", xp: 300 }, { id: "3E1A6EA08C6F617A", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "0F32668D3AFEFD42", item: { count: 8, id: "mekanism:basic_universal_cable" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "1A3213E05B0B602E", item: { count: 1, id: "mekanism:enrichment_chamber" }, type: "item" }]
@@ -48,6 +48,7 @@
 			dependencies: ["7966F2EA3B4D7D13"]
 			id: "1297FB6C582F60AB"
 			rewards: [{ id: "4AFA68BB2549F243", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "75DC6717FCD68413", item: { count: 1, id: "mekanism:seismic_reader" }, type: "item" }]
 			x: 8d
@@ -57,6 +58,7 @@
 			dependencies: ["7966F2EA3B4D7D13"]
 			id: "608558A2D00C24C6"
 			rewards: [{ id: "1A6E1802B8756B18", type: "xp", xp: 60 }]
+			min_width: 220
 			tasks: [{ id: "307BE5B767F45FB9", item: { count: 1, id: "mekanism:electric_pump" }, type: "item" }]
 			x: 8d
 			y: 2.25d
@@ -65,6 +67,7 @@
 			dependencies: ["608558A2D00C24C6"]
 			id: "529B838AFEE25ED9"
 			rewards: [{ id: "63280061D2303228", type: "xp", xp: 60 }, { id: "760E1FF8289CA4FE", item: { count: 16, id: "mekanism:basic_pressurized_tube" }, type: "item" }]
+			min_width: 220
 			tasks: [{ id: "7442E8E8BEE6332F", item: { count: 1, id: "mekanism:electrolytic_separator" }, type: "item" }]
 			x: 10d
 			y: 2.25d
@@ -72,7 +75,7 @@
 		{
 			dependencies: ["529B838AFEE25ED9"]
 			id: "0DBBD8DCA47CD8D1"
-			rewards: [{ id: "71892F242D0855AB", type: "xp", xp: 300 }, { id: "6AA59F92FCBBF453", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "71892F242D0855AB", type: "xp", xp: 300 }, { id: "63FD59D6BE46748C", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "1ABE190A58A581A6", item: { count: 1, id: "mekanism:purification_chamber" }, type: "item" }]
@@ -114,9 +117,10 @@
 		{
 			dependencies: ["7382E9D1E7AE9DE1"]
 			id: "1782A4D3DD51DD51"
-			rewards: [{ id: "5E801DADB1CAD532", type: "xp", xp: 300 }, { id: "72FF0308C55BB6AE", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "5E801DADB1CAD532", type: "xp", xp: 300 }, { id: "436780C2D1F09BC1", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "7805E1A5AC5778A8", item: { count: 1, id: "mekanism:chemical_injection_chamber" }, type: "item" }]
 			x: 20d
 			y: 1.5d
@@ -132,7 +136,7 @@
 		{
 			dependencies: ["4ED2479EDA725088"]
 			id: "6C798E84B1C7EAB5"
-			rewards: [{ id: "49D6FE7F24F0C7A7", type: "xp", xp: 300 }, { id: "5F6F0D1B5E425370", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "49D6FE7F24F0C7A7", type: "xp", xp: 300 }, { id: "1BAE6C04D8F7E88D", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			optional: true
@@ -144,6 +148,7 @@
 			dependencies: ["6C798E84B1C7EAB5"]
 			id: "347B5BB4691227ED"
 			rewards: [{ id: "4992627EFDE15B32", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "21DDD0FB57151D55", item: { count: 20, id: "mekanism:crystal_iron" }, type: "item" }]
 			x: 26d
@@ -153,6 +158,7 @@
 			dependencies: ["525A9AA96E94DF43"]
 			id: "358568BAAEA9B4D6"
 			rewards: [{ id: "39C8B8A67833C1DF", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "651CF31D29DDFCE1", item: { count: 1, id: "mekanism:basic_enriching_factory" }, type: "item" }]
 			x: 16d

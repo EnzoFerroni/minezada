@@ -5,12 +5,12 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "create:steam_engine" }
 	id: "2FAD8A3B450887BF"
-	order_index: 31
+	order_index: 32
 	quest_links: [ ]
 	quests: [
 		{
 			id: "16DD7A9FEEB83380"
-			rewards: [{ id: "71A6E1420BDF3AC8", type: "xp", xp: 300 }, { id: "4AA7DE11F825CB01", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "71A6E1420BDF3AC8", type: "xp", xp: 300 }, { id: "76E1FE966F24219F", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "23914B378A18A86B", type: "checkmark" }]
@@ -28,7 +28,7 @@
 		{
 			dependencies: ["29A5D1D83610A227"]
 			id: "7DF410A08F8BAAB0"
-			rewards: [{ id: "26EDA2365CEDACA2", type: "xp", xp: 300 }, { id: "636867C9029B815D", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "26EDA2365CEDACA2", type: "xp", xp: 300 }, { id: "6B9BDDE99274F0DD", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "106B46DA7A0D5DBF", item: { count: 1, id: "create:mechanical_pump" }, type: "item" }]
@@ -62,7 +62,7 @@
 		{
 			dependencies: ["7DF410A08F8BAAB0"]
 			id: "2646B4220FD325B6"
-			rewards: [{ id: "4D6D909E4291E4F9", type: "xp", xp: 300 }, { id: "20A9F9875435D049", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "4D6D909E4291E4F9", type: "xp", xp: 300 }, { id: "1BD8060D73D2E991", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "71C81402B207A026", item: { count: 1, id: "create:hose_pulley" }, type: "item" }]
@@ -73,6 +73,7 @@
 			dependencies: ["29A5D1D83610A227"]
 			id: "1A5F6B1778F51BEC"
 			rewards: [{ id: "0282CDAC704C8F78", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "6F00C42F61EAC004", item: { count: 1, id: "create:fluid_valve" }, type: "item" }]
 			x: 4d
@@ -89,7 +90,7 @@
 		{
 			dependencies: ["75B4795855AE5F7D"]
 			id: "1615B5298EDF8AEC"
-			rewards: [{ id: "1CE229FFBECD1C03", type: "xp", xp: 300 }, { id: "3EEAFCB0A2DB9563", item: { count: 8, id: "minecraft:coal_block" }, type: "item" }]
+			rewards: [{ id: "1CE229FFBECD1C03", type: "xp", xp: 300 }, { id: "027B1D185C3E702F", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "3EEAFCB0A2DB9563", item: { count: 8, id: "minecraft:coal_block" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "429486278E5C6935", item: { count: 1, id: "create:steam_engine" }, type: "item" }]
@@ -100,6 +101,7 @@
 			dependencies: ["1615B5298EDF8AEC"]
 			id: "0E59C6FFDBA94B98"
 			rewards: [{ id: "0E337AB053B75F9F", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "639FE7C60B3D8F20", item: { count: 1, id: "create:steam_whistle" }, type: "item" }]
 			x: 10d
@@ -109,6 +111,7 @@
 			dependencies: ["35A6D64C2E361449"]
 			id: "758EBB8B17F7AFBE"
 			rewards: [{ id: "27DA77C9262990CA", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "7247318A93203DF3", item: { count: 4, id: "create:bar_of_chocolate" }, type: "item" }]
 			x: 8d

@@ -92,7 +92,7 @@
 		}
 		{
 			id: "064340FEB8805A99"
-			rewards: [{ id: "70F4893E599A846A", type: "xp", xp: 15 }, { id: "2ACD2952DCDA86A3", item: { count: 1, id: "cookingforblockheads:toaster" }, type: "item" }]
+			rewards: [{ id: "70F4893E599A846A", type: "xp", xp: 15 }]
 			tasks: [{ id: "5E51DAC8AD337E25", item: { count: 1, id: "cookingforblockheads:counter" }, type: "item" }]
 			x: 0d
 			y: 10.75d
@@ -137,7 +137,7 @@
 		}
 		{
 			id: "521DF31DC000E22C"
-			rewards: [{ id: "589EEA9C5EBB88EF", type: "xp", xp: 15 }, { id: "34B8BFFCEA6B3A51", item: { count: 2, id: "sliceanddice:sprinkler" }, type: "item" }]
+			rewards: [{ id: "589EEA9C5EBB88EF", type: "xp", xp: 15 }]
 			shape: "circle"
 			optional: true
 			tasks: [{ id: "02BB9D15EC8B5D58", item: { count: 1, id: "sliceanddice:slicer" }, type: "item" }]

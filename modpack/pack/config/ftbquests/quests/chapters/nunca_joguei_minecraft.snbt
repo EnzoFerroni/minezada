@@ -5,12 +5,12 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "minecraft:grass_block" }
 	id: "3E9DF1CCD991257B"
-	order_index: 0
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
 			id: "29FDFF49B2FBA205"
-			rewards: [{ id: "4BDC8D2B63F46E8F", type: "xp", xp: 75 }, { id: "0C5F64ED3F0BDDB1", table_id: 5197494948713895702L, type: "choice" }]
+			rewards: [{ id: "4BDC8D2B63F46E8F", type: "xp", xp: 75 }, { id: "50F29E81B166F337", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "5535A9FDEA198C7E", type: "checkmark" }]
@@ -109,7 +109,7 @@
 		{
 			dependencies: ["5770D4CC48C8D1F0"]
 			id: "40F5CB853E71DE80"
-			rewards: [{ id: "3870A64C554C863A", type: "xp", xp: 75 }, { id: "5930901338049A0C", item: { count: 8, id: "minecraft:bread" }, type: "item" }]
+			rewards: [{ id: "3870A64C554C863A", type: "xp", xp: 75 }, { id: "39E14885862683A0", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "5930901338049A0C", item: { count: 8, id: "minecraft:bread" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ advancement: "minecraft:adventure/sleep_in_bed", criterion: "", id: "50A5F80EF18625A8", type: "advancement" }]
@@ -127,7 +127,7 @@
 		{
 			dependencies: ["5A556840CE58898C", "40F5CB853E71DE80"]
 			id: "23116AB6A77D8ADF"
-			rewards: [{ id: "50B9611198E3C18D", type: "xp", xp: 75 }, { id: "0F86C8FDD55F4330", item: { count: 1, id: "minecraft:shield" }, type: "item" }]
+			rewards: [{ id: "50B9611198E3C18D", type: "xp", xp: 75 }, { id: "7A37F1A44A80BE29", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "0F86C8FDD55F4330", item: { count: 1, id: "minecraft:shield" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "02DEDE43A89A053E", item: { count: 1, id: "minecraft:iron_pickaxe" }, type: "item" }]

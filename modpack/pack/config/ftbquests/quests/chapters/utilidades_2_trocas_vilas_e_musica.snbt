@@ -5,12 +5,12 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "barteringstation:bartering_station" }
 	id: "54EDD8A489B76494"
-	order_index: 7
+	order_index: 8
 	quest_links: [ ]
 	quests: [
 		{
 			id: "678EDFCF66DD7FB0"
-			rewards: [{ id: "43ED88BB3EB1759D", type: "xp", xp: 150 }, { id: "25F17839058D091B", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "43ED88BB3EB1759D", type: "xp", xp: 150 }, { id: "11BE75907FC809A8", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "1D935755E7751856", item: { count: 1, id: "barteringstation:bartering_station" }, type: "item" }]
@@ -29,6 +29,7 @@
 			dependencies: ["1E08A0E94D6BA67D"]
 			id: "226C0B2AC0D98DAB"
 			rewards: [{ id: "494E70F530FA9A27", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "7AB913835E05486A", type: "checkmark" }]
 			x: 4d
@@ -36,7 +37,7 @@
 		}
 		{
 			id: "61FE8977BFD63E24"
-			rewards: [{ id: "43C77F88F8831D85", type: "xp", xp: 150 }, { id: "7964E8C7A6417BBD", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "43C77F88F8831D85", type: "xp", xp: 150 }, { id: "348394EACD913E3E", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "3B23FEEC9BE0ED69", item: { count: 1, id: "villagersplus:occultist_table" }, type: "item" }]
@@ -62,6 +63,7 @@
 		{
 			id: "045C95E7F8F81873"
 			rewards: [{ id: "2F549888B8097A20", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "685695F801A41F99", item: { count: 1, id: "aperture_innovations:portal_gun" }, type: "item" }]
 			x: 0d
@@ -79,6 +81,7 @@
 			dependencies: ["045C95E7F8F81873"]
 			id: "54F7EC9C6902B99F"
 			rewards: [{ id: "3F2C02D6C5150221", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "413529D4FBEB4DF4", type: "checkmark" }]
 			x: 2d
@@ -87,6 +90,7 @@
 		{
 			id: "30CF715B97482E91"
 			rewards: [{ id: "629D8406CD21F305", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "54F2E1D73A9760DB", type: "checkmark" }]
 			x: 0d
@@ -120,6 +124,7 @@
 			dependencies: ["50DDC5B6EB47DC8C"]
 			id: "6592149AFCCCE5A6"
 			rewards: [{ id: "5709F193B60C2BA1", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "21C48CABBDB07C25", item: { count: 1, id: "tobacconistmod:gold_smoking_pipe" }, type: "item" }]
 			x: 6d
@@ -129,6 +134,7 @@
 			dependencies: ["50DDC5B6EB47DC8C"]
 			id: "4DAF5A361FFEB988"
 			rewards: [{ id: "0C6A6291D9E6BF9F", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "08DF660587C802C2", item: { count: 1, id: "tobacconistmod:cigar" }, type: "item" }]
 			x: 6d
@@ -138,6 +144,7 @@
 			dependencies: ["53D36765C3C2D4D3"]
 			id: "1403B9339362AB18"
 			rewards: [{ id: "7BBA9C70C1B536BD", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "03596815152D2E17", item: { count: 1, id: "tobacconistmod:cigarette" }, type: "item" }]
 			x: 4d
@@ -185,6 +192,7 @@
 			dependencies: ["1DFCC1DB9E206E2C"]
 			id: "1A61D13CC37ADD2D"
 			rewards: [{ id: "035E12F914207A88", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "5D2961DB16221F6F", type: "checkmark" }]
 			x: 4d
@@ -192,7 +200,7 @@
 		}
 		{
 			id: "13666A7B942A18A7"
-			rewards: [{ id: "4D1B7E2A66F25516", type: "xp", xp: 150 }, { id: "6637AE8F74B1ECCF", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "4D1B7E2A66F25516", type: "xp", xp: 150 }, { id: "3EFDD52B5B02F4C3", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "0E4F9A0B2C85219E", type: "checkmark" }]
@@ -211,6 +219,7 @@
 			dependencies: ["579B2A5DE10FF9E5"]
 			id: "5872C5F7E47ACE6C"
 			rewards: [{ id: "39CA3CC81C5B83CD", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "4ED3AFF096736894", type: "checkmark" }]
 			x: 13d

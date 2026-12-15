@@ -27,8 +27,10 @@
         ''
         'Objetivo: 1 melhoria de coleta.'
     ); item = 'sophisticatedbackpacks:pickup_upgrade' }
-    @{ t = 'Ímã'; depois = 'Base de melhoria'; d = @(
-        'O &eMódulo de Ímã&r puxa itens de longe para a mochila. Ótimo para minerar e caçar.'
+    @{ t = 'Ímã'; depois = 'Coletar sozinho'; d = @(
+        'O &eMódulo de Ímã&r puxa itens de longe direto para a mochila, sendo uma evolução do &eMódulo de Coleta&r.'
+        ''
+        'Ele é ótimo para minerar e caçar. Aperte &eR&r no item para ver a receita.'
         ''
         'Objetivo: 1 melhoria de ímã.'
     ); item = 'sophisticatedbackpacks:magnet_upgrade' }
@@ -108,13 +110,16 @@
         'Objetivo: 1 terminal de criação.'
     ); item = 'toms_storage:crafting_terminal' }
     @{ t = 'Terminal sem fio'; depois = 'Terminal de itens'; opcional = $true; d = @(
-        'O &eTerminal Sem Fio&r aumenta o alcance para abrir o terminal da rede. Passe o mouse sobre ele para ver o alcance.'
-        'A tecla &eAlt + B&r abre o terminal. A versão avançada se liga a um terminal com Shift e botão direito nele.'
+        'O &eTerminal Sem Fio&r aumenta a distância de onde você consegue abrir o terminal da rede. Passe o mouse sobre ele para ver o alcance.'
+        ''
+        'A versão avançada (&eAdvanced Wireless Terminal&r) se liga a um terminal com &eShift + botão direito&r e abre por uma tecla configurada em &eControles&r. Aperte &eR&r no item para ver a receita.'
         ''
         'Objetivo: 1 terminal sem fio.'
     ); item = 'toms_storage:wireless_terminal' }
     @{ t = 'Barril de ferro'; depois = 'Baú que cresce'; d = @(
-        'Barris e baús do Sophisticated Storage sobem de nível: cobre, ferro, ouro, diamante e netherita. O barril de ferro leva 8 barras de ferro em volta de um barril comum.'
+        'Barris e baús do Sophisticated Storage sobem de nível: cobre, ferro, ouro, diamante e netherita.'
+        ''
+        'O barril de ferro precisa de um barril do próprio &eSophisticated Storage&r como base (um barril comum precisa ser combinado com uma alavanca antes). Aperte &eR&r no item para ver a receita.'
         ''
         'Objetivo: 1 barril de ferro.'
     ); item = 'sophisticatedstorage:iron_barrel' }
@@ -124,7 +129,9 @@
         'Objetivo: 1 fita de empacotar.'
     ); item = 'sophisticatedstorage:packing_tape' }
     @{ t = 'Controlador'; depois = 'Barril de ferro'; marco = $true; sub = 'Organiza tudo sozinho'; d = @(
-        'O &eControlador de Armazenamento&r junta os baús e barris dentro do alcance dele: coloque itens nele e eles vão para onde cabem. Aperte &eR&r no item para ver a receita.'
+        'O &eControlador de Armazenamento&r gerencia os baús e barris conectados a ele em sequência (encostados uns nos outros ou ligados com &eStorage Connector&r).'
+        ''
+        'Coloque itens no controlador para guardá-los automaticamente onde houver espaço. Aperte &eR&r no item para ver a receita.'
         ''
         'Objetivo: 1 controlador.'
     ); item = 'sophisticatedstorage:controller' }

@@ -5,12 +5,12 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "brewinandchewin:keg" }
 	id: "4DD8502356236A51"
-	order_index: 12
+	order_index: 13
 	quest_links: [ ]
 	quests: [
 		{
 			id: "1EA8FD8C6F52FDC6"
-			rewards: [{ id: "12B403AD821D00AD", type: "xp", xp: 150 }, { id: "7526592384C82C57", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "12B403AD821D00AD", type: "xp", xp: 150 }, { id: "00A31379A3AE9F85", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "58D65DA55D024116", type: "checkmark" }]
@@ -20,7 +20,7 @@
 		{
 			dependencies: ["1EA8FD8C6F52FDC6"]
 			id: "637CAEE7FEA9F7E4"
-			rewards: [{ id: "74D841F4580F5EC4", type: "xp", xp: 150 }, { id: "5F350CE2113035C7", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "74D841F4580F5EC4", type: "xp", xp: 150 }, { id: "5CA317254C65CAA7", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "3B587C0A76FD3F83", item: { count: 1, id: "brewinandchewin:keg" }, type: "item" }]
@@ -55,6 +55,7 @@
 			dependencies: ["637CAEE7FEA9F7E4"]
 			id: "73896ACB65B2214B"
 			rewards: [{ id: "0F031CF33B2518DE", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "07A4F1214A06608C", item: { count: 1, id: "brewinandchewin:jerky" }, type: "item" }]
 			x: 4d
@@ -63,7 +64,7 @@
 		{
 			dependencies: ["1EA8FD8C6F52FDC6"]
 			id: "79C548104ABEF098"
-			rewards: [{ id: "17AEC7C3BCDA78B7", type: "xp", xp: 150 }, { id: "5C289A14262A56E8", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "17AEC7C3BCDA78B7", type: "xp", xp: 150 }, { id: "379F426F987C9151", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "654A16FD18D01732", item: { count: 1, id: "mynethersdelight:hoglin_loin" }, type: "item" }]
@@ -81,7 +82,7 @@
 		{
 			dependencies: ["1EA8FD8C6F52FDC6"]
 			id: "7FC502687D4E887D"
-			rewards: [{ id: "16709A45C03111A3", type: "xp", xp: 150 }, { id: "0C33D582E93CAD64", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "16709A45C03111A3", type: "xp", xp: 150 }, { id: "0DB8FEC6CC8B8699", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "6D8E37EE8382C158", item: { count: 1, id: "meadow:cheese_form" }, type: "item" }]

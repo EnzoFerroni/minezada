@@ -5,12 +5,12 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "aquaculture:neptunium_fishing_rod" }
 	id: "75F494A44E62AE97"
-	order_index: 13
+	order_index: 14
 	quest_links: [ ]
 	quests: [
 		{
 			id: "63B9AD0235D9035E"
-			rewards: [{ id: "2EE1E10160B3A126", type: "xp", xp: 150 }, { id: "64C55837DEFA076A", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "2EE1E10160B3A126", type: "xp", xp: 150 }, { id: "0F9E44D33744F38A", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "3705EC4FC174277C", type: "checkmark" }]
@@ -36,7 +36,7 @@
 		{
 			dependencies: ["402A6014925AFB10"]
 			id: "4FB71E8B8969A1B0"
-			rewards: [{ id: "25EE9CBF3D3039B7", type: "xp", xp: 150 }, { id: "426EBE757D8F7EC2", item: { count: 8, id: "minecraft:gold_nugget" }, type: "item" }]
+			rewards: [{ id: "25EE9CBF3D3039B7", type: "xp", xp: 150 }, { id: "43DA3932A3BAD854", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "426EBE757D8F7EC2", item: { count: 8, id: "minecraft:gold_nugget" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "109A884959961FCF", item: { count: 1, id: "aquaculture:iron_hook" }, type: "item" }]
@@ -88,6 +88,7 @@
 			dependencies: ["4E521097104274F0"]
 			id: "3207849F8A4E958B"
 			rewards: [{ id: "48DA767D4DDF5523", type: "xp", xp: 30 }]
+			shape: "circle"
 			min_width: 220
 			optional: true
 			tasks: [{ id: "5C87B4096D8A18B9", item: { count: 1, id: "aquaculture:nether_star_hook" }, type: "item" }]
@@ -97,7 +98,7 @@
 		{
 			dependencies: ["4E521097104274F0"]
 			id: "15363B4D0ECAC4EC"
-			rewards: [{ id: "04971F53A2CC2CE0", type: "xp", xp: 150 }, { id: "5EAF11A93B0F1146", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "04971F53A2CC2CE0", type: "xp", xp: 150 }, { id: "19D47571CAB18DD3", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
@@ -125,6 +126,7 @@
 			dependencies: ["212C1AE104018C0A"]
 			id: "327D9B564B6B780D"
 			rewards: [{ id: "625FF6E308457A54", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "2B146F08631F7300", item: { count: 1, id: "aquaculture:treasure_chest" }, type: "item" }]
 			x: 24d
@@ -157,7 +159,7 @@
 		{
 			dependencies: ["67C75F1C8984C7E0"]
 			id: "581DFA961811873D"
-			rewards: [{ id: "2F69CA7F454BC82B", type: "xp", xp: 150 }, { id: "7F3F96D0D7A3A8EF", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "2F69CA7F454BC82B", type: "xp", xp: 150 }, { id: "4B7ED7CE6AD59E22", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220

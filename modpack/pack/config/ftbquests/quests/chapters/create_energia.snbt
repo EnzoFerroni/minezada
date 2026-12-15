@@ -78,26 +78,7 @@
 			size: 1.5d
 			tasks: [{ id: "28375931C350D770", item: { count: 1, id: "createaddition:electric_motor" }, type: "item" }]
 			x: 14d
-			y: 1.5d
-		}
-		{
-			dependencies: ["63F49B20C1419127"]
-			id: "452D1ED958B227A4"
-			rewards: [{ id: "69802612F2328AB6", type: "xp", xp: 300 }, { id: "55E96B68A9466FB4", table_id: 3468338482626281376L, type: "choice" }]
-			shape: "gear"
-			size: 1.5d
-			tasks: [{ id: "18653D96AECD3AF6", item: { count: 1, id: "createaddition:modular_accumulator" }, type: "item" }]
-			x: 14d
-			y: 3d
-		}
-		{
-			dependencies: ["452D1ED958B227A4"]
-			id: "188F08EF452DF009"
-			rewards: [{ id: "0D5219AE57D1DA28", type: "xp", xp: 60 }]
-			optional: true
-			tasks: [{ id: "26219702EF3F388F", item: { count: 1, id: "createaddition:portable_energy_interface" }, type: "item" }]
-			x: 16d
-			y: 3d
+			y: 2.25d
 		}
 		{
 			dependencies: ["23FB7B97FAF4EC21"]
@@ -107,6 +88,25 @@
 			size: 1.5d
 			tasks: [{ id: "045EACC006EEB799", item: { count: 4, id: "createaddition:electrum_ingot" }, type: "item" }]
 			x: 16d
+			y: 2.25d
+		}
+		{
+			dependencies: ["1DCC81B43BD3F3DF"]
+			id: "452D1ED958B227A4"
+			rewards: [{ id: "69802612F2328AB6", type: "xp", xp: 300 }, { id: "55E96B68A9466FB4", table_id: 3468338482626281376L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "18653D96AECD3AF6", item: { count: 1, id: "createaddition:modular_accumulator" }, type: "item" }]
+			x: 18d
+			y: 1.5d
+		}
+		{
+			dependencies: ["452D1ED958B227A4"]
+			id: "188F08EF452DF009"
+			rewards: [{ id: "0D5219AE57D1DA28", type: "xp", xp: 60 }]
+			optional: true
+			tasks: [{ id: "26219702EF3F388F", item: { count: 1, id: "createaddition:portable_energy_interface" }, type: "item" }]
+			x: 20d
 			y: 1.5d
 		}
 		{
@@ -115,7 +115,7 @@
 			rewards: [{ id: "286992D4B2EB9F02", type: "xp", xp: 60 }]
 			tasks: [{ id: "65CB04F354859A59", item: { count: 2, id: "createaddition:large_connector" }, type: "item" }]
 			x: 18d
-			y: 1.5d
+			y: 3d
 		}
 		{
 			dependencies: ["4E9FAA82C2E43566"]
@@ -124,7 +124,7 @@
 			optional: true
 			tasks: [{ id: "58EFA0ABF4E0F847", item: { count: 1, id: "createaddition:tesla_coil" }, type: "item" }]
 			x: 20d
-			y: 1.5d
+			y: 3d
 		}
 		{
 			dependencies: ["63F49B20C1419127"]
@@ -132,6 +132,7 @@
 			rewards: [{ id: "1398E482BFDD016D", type: "xp", xp: 300 }, { id: "0C023B283498240C", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "2DFC8FD0DF7FC15C", type: "checkmark" }]
 			x: 14d
 			y: 5.25d

@@ -81,7 +81,7 @@
 		{
 			dependencies: ["0A565C2269B9F7C8"]
 			id: "57E7CCABB18FE490"
-			rewards: [{ id: "150383139A8CCD91", type: "xp", xp: 15 }, { id: "793D4138F201640C", item: { count: 8, id: "minecraft:coal" }, type: "item" }]
+			rewards: [{ id: "150383139A8CCD91", type: "xp", xp: 15 }]
 			min_width: 220
 			tasks: [{ id: "7180B217CA6DA79C", item: { count: 1, id: "farmersdelight:stove" }, type: "item" }]
 			x: 2d
@@ -142,6 +142,7 @@
 			dependencies: ["51DB0E522BDF02BD"]
 			id: "6DD672512943E5B2"
 			rewards: [{ id: "4CB26D27693451B1", type: "xp", xp: 15 }, { id: "6A236996698D659D", item: { count: 8, id: "farmersdelight:rope" }, type: "item" }]
+			min_width: 220
 			tasks: [{ id: "3E4868054C4845AE", item: { count: 4, id: "farmersdelight:rice" }, type: "item" }]
 			x: 4d
 			y: 5.5d

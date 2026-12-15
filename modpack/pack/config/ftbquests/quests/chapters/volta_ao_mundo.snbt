@@ -5,14 +5,15 @@
 	group: "0723197381022D89"
 	icon: { id: "minecraft:compass" }
 	id: "6E3919EFC5A2EEF7"
-	order_index: 57
+	order_index: 58
 	quest_links: [ ]
 	quests: [
 		{
 			id: "4C18048CCC7E2F79"
-			rewards: [{ id: "410CDA8C510B8D7D", type: "xp", xp: 300 }, { id: "36FE57243B3EC958", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "410CDA8C510B8D7D", type: "xp", xp: 300 }, { id: "3B4A7D523EB19C08", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "36FE57243B3EC958", item: { count: 1, id: "minecraft:compass" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "570C7DAE5DF19F56", type: "checkmark" }]
 			x: 0d
 			y: 0d
@@ -45,7 +46,7 @@
 		{
 			dependencies: ["03E2F1D49DC8D627"]
 			id: "3A84C45EED62EAFB"
-			rewards: [{ id: "5543287FCAE7ACFE", type: "xp", xp: 300 }, { id: "04BC4DCBE904A145", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "5543287FCAE7ACFE", type: "xp", xp: 300 }, { id: "0B40141DC6657183", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ biome: "terralith:skylands_summer", id: "24FADF19A8B084B2", type: "biome" }]
@@ -56,6 +57,7 @@
 			dependencies: ["3A84C45EED62EAFB"]
 			id: "401E53260B046572"
 			rewards: [{ id: "6379E0FCDC139F54", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ biome: "terralith:white_cliffs", id: "06097BB613525445", type: "biome" }]
 			x: 10d
@@ -65,6 +67,7 @@
 			dependencies: ["401E53260B046572"]
 			id: "09D5A586382C5BAE"
 			rewards: [{ id: "0B9F85B7ADD17572", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ biome: "terralith:desert_oasis", id: "1931B9A292FDB115", type: "biome" }]
 			x: 12d
@@ -99,6 +102,7 @@
 			dependencies: ["3EB32C924FED67C3"]
 			id: "17BDBDBC5BC45F13"
 			rewards: [{ id: "54DA79134A5FB284", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ biome: "biomesoplenty:lavender_field", id: "70EFE203A6936B25", type: "biome" }]
 			x: 8d
@@ -108,6 +112,7 @@
 			dependencies: ["17BDBDBC5BC45F13"]
 			id: "0DECB30F00F11804"
 			rewards: [{ id: "30029B6F3596D22D", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ biome: "biomesoplenty:hot_springs", id: "696931A24F16CFA1", type: "biome" }]
 			x: 10d
@@ -117,6 +122,7 @@
 			dependencies: ["0DECB30F00F11804"]
 			id: "11EEDA407562C864"
 			rewards: [{ id: "21061B402C1E2722", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ biome: "biomesoplenty:origin_valley", id: "414C91617D93321E", type: "biome" }]
 			x: 12d
@@ -126,6 +132,7 @@
 			dependencies: ["11EEDA407562C864"]
 			id: "7993A8F8E6B1E182"
 			rewards: [{ id: "6343F9835970327C", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ biome: "biomesoplenty:volcano", id: "128B8D448EE292A7", type: "biome" }]
 			x: 14d
@@ -135,6 +142,7 @@
 			dependencies: ["7993A8F8E6B1E182"]
 			id: "621BD6D49D51FC75"
 			rewards: [{ id: "028ABC83DBDEF215", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "2CAEB5DC990B69D3", item: { count: 1, id: "biomesoplenty:rose_quartz_chunk" }, type: "item" }]
 			x: 16d
@@ -143,7 +151,7 @@
 		{
 			dependencies: ["4C18048CCC7E2F79"]
 			id: "3B3207C8DEDCCC12"
-			rewards: [{ id: "194D68EAB74E9E78", type: "xp", xp: 300 }, { id: "07CE0F8CCDE4335A", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "194D68EAB74E9E78", type: "xp", xp: 300 }, { id: "51DA618A141E3024", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ biome: "terralith:cave/underground_jungle", id: "29B6045B4877DC5C", type: "biome" }]
@@ -154,7 +162,7 @@
 		{
 			dependencies: ["3B3207C8DEDCCC12"]
 			id: "7BC3B396EEDF2733"
-			rewards: [{ id: "621238F6A0EB17C9", type: "xp", xp: 300 }, { id: "355B5BD9AA629CE0", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "621238F6A0EB17C9", type: "xp", xp: 300 }, { id: "504C5AE86358D95B", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ biome: "galosphere:crystal_canyons", id: "0C4EDC5797880BAD", type: "biome" }]
@@ -165,6 +173,7 @@
 			dependencies: ["7BC3B396EEDF2733"]
 			id: "0B064D049AB97F8A"
 			rewards: [{ id: "118B7A78FF0C5580", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "601E5D320735D87F", item: { count: 1, id: "galosphere:allurite_shard" }, type: "item" }]
 			x: 6d
@@ -198,6 +207,7 @@
 			dependencies: ["7BC3B396EEDF2733"]
 			id: "05DEC6F5A8DA38F6"
 			rewards: [{ id: "68A19683449A736A", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "42D3E49062B6F670", item: { count: 1, id: "galosphere:glow_flare" }, type: "item" }]
 			x: 6d
@@ -215,6 +225,7 @@
 			dependencies: ["18014FAD5C025736"]
 			id: "4B657FA898BB041A"
 			rewards: [{ id: "480563CECF89C731", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "33FEECF9A524A8FE", item: { count: 1, id: "yungscavebiomes:frost_lily" }, type: "item" }]
 			x: 6d
@@ -240,6 +251,7 @@
 			dependencies: ["4B471B0C6B400B1C"]
 			id: "0C86122E5C8E6FB5"
 			rewards: [{ id: "02F668C578A12818", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "7D1B4F0BFE468280", item: { count: 1, id: "yungscavebiomes:prickly_peach" }, type: "item" }]
 			x: 10d
@@ -248,7 +260,7 @@
 		{
 			dependencies: ["4C18048CCC7E2F79"]
 			id: "6841C627B5ED58C3"
-			rewards: [{ id: "3E1980C5656E185D", type: "xp", xp: 300 }, { id: "6D88544188BB0FC6", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "3E1980C5656E185D", type: "xp", xp: 300 }, { id: "4279AACE74092BB3", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ biome: "incendium:inverted_forest", id: "6745A1E322EA08E6", type: "biome" }]
@@ -260,6 +272,7 @@
 			dependencies: ["6841C627B5ED58C3"]
 			id: "40C014566C6CA7D2"
 			rewards: [{ id: "613A8362D80183CD", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ biome: "incendium:weeping_valley", id: "47B34BB1E1B1F28B", type: "biome" }]
 			x: 4d

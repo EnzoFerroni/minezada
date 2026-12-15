@@ -227,20 +227,20 @@
 		}
 		{
 			dependencies: ["20E1D56756C23546"]
-			id: "550760B2EC86C734"
-			rewards: [{ id: "66081F2FE7A9D51B", type: "xp", xp: 75 }, { id: "1C2C5E58918D5685", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
-			shape: "gear"
-			size: 1.5d
-			tasks: [{ id: "36FF10EB0EEA76DA", item: { count: 1, id: "mcwtrpdoors:oak_barn_trapdoor" }, type: "item" }]
+			id: "628D37D9AE2E3548"
+			rewards: [{ id: "3C91B78B1F3F601A", type: "xp", xp: 15 }]
+			tasks: [{ id: "20347471F39F8704", item: { count: 1, id: "mcwtrpdoors:oak_glass_trapdoor" }, type: "item" }]
 			x: 2d
 			y: 9d
 			hide_dependency_lines: true
 		}
 		{
-			dependencies: ["550760B2EC86C734"]
-			id: "628D37D9AE2E3548"
-			rewards: [{ id: "3C91B78B1F3F601A", type: "xp", xp: 15 }]
-			tasks: [{ id: "20347471F39F8704", item: { count: 1, id: "mcwtrpdoors:oak_glass_trapdoor" }, type: "item" }]
+			dependencies: ["628D37D9AE2E3548"]
+			id: "550760B2EC86C734"
+			rewards: [{ id: "66081F2FE7A9D51B", type: "xp", xp: 75 }, { id: "1C2C5E58918D5685", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "36FF10EB0EEA76DA", item: { count: 1, id: "mcwtrpdoors:oak_barn_trapdoor" }, type: "item" }]
 			x: 4d
 			y: 9d
 		}

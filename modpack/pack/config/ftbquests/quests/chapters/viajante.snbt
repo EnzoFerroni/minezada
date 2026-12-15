@@ -1,0 +1,395 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "viajante"
+	group: "694A51B9FC42FD86"
+	icon: { id: "minecraft:grass_block" }
+	id: "498382C5431D989F"
+	order_index: 68
+	quest_links: [ ]
+	quests: [
+		{
+			id: "07E63E7BFCB7D956"
+			rewards: [{ id: "3E61D767F05D9A50", type: "xp", xp: 300 }, { id: "5507E9AB6C44B7E0", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "03AFFD4BC8E26855", item: { count: 1, id: "naturescompass:naturescompass" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "30949A042A88A836", type: "checkmark" }]
+			x: 0d
+			y: 6d
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "75D93DE10A917629"
+			rewards: [{ id: "5889B053C1B71B3D", type: "xp", xp: 60 }, { id: "64F648C95574DD3E", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "ad_astra:glacio_ice_peaks", id: "7383A55932C5ADCB", type: "biome" }, { biome: "ad_astra:glacio_snowy_barrens", id: "0EB7E8CA3EC22D8A", type: "biome" }, { biome: "ad_astra:infernal_venus_barrens", id: "3CE47FD3989A05E4", type: "biome" }, { biome: "ad_astra:lunar_wastelands", id: "520A4BDE00F45728", type: "biome" }, { biome: "ad_astra:martian_canyon_creek", id: "3770CD01571CF4E8", type: "biome" }, { biome: "ad_astra:martian_polar_caps", id: "041A019DDBE22945", type: "biome" }, { biome: "ad_astra:martian_wastelands", id: "33030763B87FFF89", type: "biome" }, { biome: "ad_astra:mercury_deltas", id: "0509D32775B8948A", type: "biome" }, { biome: "ad_astra:orbit", id: "2FC4EA7C967495FD", type: "biome" }, { biome: "ad_astra:venus_wastelands", id: "60E028594A1062D5", type: "biome" }]
+			x: 2d
+			y: 0.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "6505ACAC93ECB27D"
+			rewards: [{ id: "6030B3E465F437C2", type: "xp", xp: 60 }, { id: "29F8F1A5C860A217", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "aether:skyroot_forest", id: "54555D2BE16743AA", type: "biome" }, { biome: "aether:skyroot_grove", id: "4E5B6729D9B07070", type: "biome" }, { biome: "aether:skyroot_meadow", id: "345ABCFFA01F1901", type: "biome" }, { biome: "aether:skyroot_woodland", id: "50A2F59A21979E6C", type: "biome" }]
+			x: 3.5d
+			y: 0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "0159A23EEDC7549F"
+			rewards: [{ id: "3D92AA34CA2E5FE5", type: "xp", xp: 60 }, { id: "69369575F50E1C8E", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "biomesoplenty:aspen_glade", id: "3CB2C494996E6629", type: "biome" }, { biome: "biomesoplenty:auroral_garden", id: "17B817CEACC84AFA", type: "biome" }, { biome: "biomesoplenty:bayou", id: "5FE7DFCAE4EE7EA6", type: "biome" }, { biome: "biomesoplenty:bog", id: "5B3C786B70D32787", type: "biome" }, { biome: "biomesoplenty:cold_desert", id: "33EAB2FA433BE261", type: "biome" }, { biome: "biomesoplenty:coniferous_forest", id: "7D91BF1B0BBB95BA", type: "biome" }, { biome: "biomesoplenty:crag", id: "53F687BF78F69704", type: "biome" }, { biome: "biomesoplenty:crystalline_chasm", id: "4515C4A5A64D338D", type: "biome" }, { biome: "biomesoplenty:dead_forest", id: "574BFE7DBBFEFFD6", type: "biome" }, { biome: "biomesoplenty:dryland", id: "7F87C845190D47DB", type: "biome" }, { biome: "biomesoplenty:dune_beach", id: "4C90AF5588E0B95D", type: "biome" }, { biome: "biomesoplenty:end_corruption", id: "0F7CF5036A13FDC5", type: "biome" }]
+			x: 5d
+			y: 0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "29314792BD44515A"
+			rewards: [{ id: "46BE0DF7003D34E5", type: "xp", xp: 60 }, { id: "4DCFA5872E9F9217", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "biomesoplenty:end_reef", id: "63CF618F91E16A37", type: "biome" }, { biome: "biomesoplenty:end_wilds", id: "4473EE514F5D1D73", type: "biome" }, { biome: "biomesoplenty:erupting_inferno", id: "6A9C0BF36D2A06E4", type: "biome" }, { biome: "biomesoplenty:field", id: "498764C43030BA4F", type: "biome" }, { biome: "biomesoplenty:fir_clearing", id: "4391BBA7C53E98D1", type: "biome" }, { biome: "biomesoplenty:floodplain", id: "178986454BBE943A", type: "biome" }, { biome: "biomesoplenty:forested_field", id: "4A00588BC0C2AFC7", type: "biome" }, { biome: "biomesoplenty:fungal_jungle", id: "12070E552CE86836", type: "biome" }, { biome: "biomesoplenty:glowing_grotto", id: "672C39661BD5062E", type: "biome" }, { biome: "biomesoplenty:grassland", id: "72869F372A12A810", type: "biome" }, { biome: "biomesoplenty:gravel_beach", id: "413CF1F3274E8D49", type: "biome" }, { biome: "biomesoplenty:highland", id: "4E68C3098B8FE3BA", type: "biome" }]
+			x: 6.5d
+			y: 0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "41A03359EA137F9A"
+			rewards: [{ id: "289F4A9F2EEEF755", type: "xp", xp: 60 }, { id: "72F6008435491B86", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "biomesoplenty:hot_springs", id: "261B7D97C79EBA52", type: "biome" }, { biome: "biomesoplenty:jacaranda_glade", id: "7B5A49513DBA867F", type: "biome" }, { biome: "biomesoplenty:jade_cliffs", id: "141554BF26344052", type: "biome" }, { biome: "biomesoplenty:lavender_field", id: "2C5DCCADB20EE918", type: "biome" }, { biome: "biomesoplenty:lush_desert", id: "55491190E3D70D2F", type: "biome" }, { biome: "biomesoplenty:lush_savanna", id: "6A8AE660994C2C1C", type: "biome" }, { biome: "biomesoplenty:maple_woods", id: "7913789A67581A85", type: "biome" }, { biome: "biomesoplenty:marsh", id: "7672D7B0E8092575", type: "biome" }, { biome: "biomesoplenty:mediterranean_forest", id: "70D3A6CCBEBC5784", type: "biome" }, { biome: "biomesoplenty:moor", id: "52A0AF5811040C07", type: "biome" }, { biome: "biomesoplenty:muskeg", id: "052FF1680B1263A4", type: "biome" }, { biome: "biomesoplenty:mystic_grove", id: "7DA0C74E477D7574", type: "biome" }]
+			x: 2d
+			y: 1.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "59AC3A914DE1C4A3"
+			rewards: [{ id: "42EEBA9A5C900FFE", type: "xp", xp: 60 }, { id: "2664DEEC7B271F19", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "biomesoplenty:old_growth_dead_forest", id: "707D7C03C68B97B5", type: "biome" }, { biome: "biomesoplenty:old_growth_woodland", id: "205EA7CDD6E8B466", type: "biome" }, { biome: "biomesoplenty:ominous_woods", id: "73BDFD4B5EF40767", type: "biome" }, { biome: "biomesoplenty:orchard", id: "133D637989C218C2", type: "biome" }, { biome: "biomesoplenty:origin_valley", id: "1E08767D0BA2CD06", type: "biome" }, { biome: "biomesoplenty:overgrown_greens", id: "61CB2336EFC55DBC", type: "biome" }, { biome: "biomesoplenty:pasture", id: "362070FC79C156B9", type: "biome" }, { biome: "biomesoplenty:prairie", id: "5373711D1B62A360", type: "biome" }, { biome: "biomesoplenty:pumpkin_patch", id: "13C216BDDD32D28D", type: "biome" }, { biome: "biomesoplenty:rainforest", id: "25FEEE9DD22B6955", type: "biome" }, { biome: "biomesoplenty:redwood_forest", id: "718AABC4F3E1CEC7", type: "biome" }, { biome: "biomesoplenty:rocky_rainforest", id: "7D94F82515F0B10D", type: "biome" }]
+			x: 3.5d
+			y: 1.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "227CA1F8C4558CED"
+			rewards: [{ id: "54AF25F5D6B75E5D", type: "xp", xp: 60 }, { id: "1B262726770C8832", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "biomesoplenty:rocky_shrubland", id: "68C1116F347F5A9A", type: "biome" }, { biome: "biomesoplenty:scrubland", id: "7AD3F26CFE0D1E66", type: "biome" }, { biome: "biomesoplenty:seasonal_forest", id: "71D5000E271675D8", type: "biome" }, { biome: "biomesoplenty:shrubland", id: "218CE801CEA19DBD", type: "biome" }, { biome: "biomesoplenty:snowblossom_grove", id: "77AF2CF81EF4878E", type: "biome" }, { biome: "biomesoplenty:snowy_coniferous_forest", id: "7C00339D04BD47D8", type: "biome" }, { biome: "biomesoplenty:snowy_fir_clearing", id: "6607F579F91D8814", type: "biome" }, { biome: "biomesoplenty:snowy_maple_woods", id: "4931A4D138F183B8", type: "biome" }, { biome: "biomesoplenty:spider_nest", id: "601E26E354864D53", type: "biome" }, { biome: "biomesoplenty:tropics", id: "53192933A06B3DA1", type: "biome" }, { biome: "biomesoplenty:tundra", id: "25C86ADF6EC3E0E4", type: "biome" }, { biome: "biomesoplenty:undergrowth", id: "3A1BBF6BEF1136E8", type: "biome" }]
+			x: 5d
+			y: 1.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "0972E8E431225D2F"
+			rewards: [{ id: "78A0EA802F4B9F25", type: "xp", xp: 60 }, { id: "778571B1A859E3F6", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "biomesoplenty:visceral_heap", id: "7B7CDD11345866F7", type: "biome" }, { biome: "biomesoplenty:volcanic_plains", id: "4634C01EAB3B61F6", type: "biome" }, { biome: "biomesoplenty:volcano", id: "2B55D23145C8C049", type: "biome" }, { biome: "biomesoplenty:wasteland", id: "2AA0D1FB02114D4C", type: "biome" }, { biome: "biomesoplenty:wasteland_steppe", id: "3F10B1B4A64415D2", type: "biome" }, { biome: "biomesoplenty:wetland", id: "421C5A5D250D8B87", type: "biome" }, { biome: "biomesoplenty:wintry_origin_valley", id: "23E5385EB249551F", type: "biome" }, { biome: "biomesoplenty:withered_abyss", id: "4F3EE82EE82F28CE", type: "biome" }, { biome: "biomesoplenty:woodland", id: "2E6C8AB136E0F737", type: "biome" }]
+			x: 6.5d
+			y: 1.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "28338751BB583E6E"
+			rewards: [{ id: "0AC13BBA4C4C3AD8", type: "xp", xp: 60 }, { id: "304619E4DF232EC6", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "deep_aether:aerglow_forest", id: "33D5D45DDEC59D4F", type: "biome" }, { biome: "deep_aether:aerlavender_fields", id: "37F04D5446194631", type: "biome" }, { biome: "deep_aether:blue_aerglow_forest", id: "77CFBF0A297A91CF", type: "biome" }, { biome: "deep_aether:cloud", id: "0B9C8FBD398C4370", type: "biome" }, { biome: "deep_aether:golden_grove", id: "4A45D4CE56943707", type: "biome" }, { biome: "deep_aether:golden_heights", id: "11FA1F250D459D88", type: "biome" }, { biome: "deep_aether:luminescent_forest", id: "63FCC1523BB5FCA5", type: "biome" }, { biome: "deep_aether:mystic_aerglow_forest", id: "0A86090B3AA6B360", type: "biome" }, { biome: "deep_aether:overgrown_cloud", id: "7D9CB42F828B8F07", type: "biome" }, { biome: "deep_aether:sacred_lands", id: "590866615E6F2FAD", type: "biome" }, { biome: "deep_aether:yagroot_swamp", id: "7B8E7807FDA2302F", type: "biome" }]
+			x: 2d
+			y: 3.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "43EB6D487D3D7AA2"
+			rewards: [{ id: "04351B22E8D2FD6F", type: "xp", xp: 60 }, { id: "52AD062E55D635AD", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "deeperdarker:blooming_caverns", id: "24DF852ED3A3B53E", type: "biome" }, { biome: "deeperdarker:deeplands", id: "4E257D45434A731B", type: "biome" }, { biome: "deeperdarker:echoing_forest", id: "4F0C6DEBEFD8A9B9", type: "biome" }, { biome: "deeperdarker:overcast_columns", id: "780D6AFEA7AE0B02", type: "biome" }]
+			x: 3.5d
+			y: 3d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "303B42DBD48B6531"
+			rewards: [{ id: "4AF440EDB9FCECE1", type: "xp", xp: 60 }, { id: "2B6CCADDCB111B3C", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "dimdungeons:biome_dungeon", id: "0FDBC6AF9F5348D7", type: "biome" }]
+			x: 5d
+			y: 3d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "58E8B69C1A412A08"
+			rewards: [{ id: "7D6CD606D1926DFF", type: "xp", xp: 60 }, { id: "605631648C16A42D", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "eternal_starlight:crystallized_desert", id: "09405CCD65EC8AEF", type: "biome" }, { biome: "eternal_starlight:dark_swamp", id: "3B8F91006E0270A7", type: "biome" }, { biome: "eternal_starlight:ether_river", id: "2577E6D245ED2266", type: "biome" }, { biome: "eternal_starlight:glimmer_scrubland", id: "0BFFAD57E89F68E9", type: "biome" }, { biome: "eternal_starlight:grim_shore", id: "36FDA47F1562B2A6", type: "biome" }, { biome: "eternal_starlight:icy_sea", id: "2A354B0D9151969F", type: "biome" }, { biome: "eternal_starlight:lucent_mycelium_isle", id: "09AB1450B14A8B62", type: "biome" }, { biome: "eternal_starlight:lush_shallow_sea", id: "313C4BE3DB2E3173", type: "biome" }, { biome: "eternal_starlight:permafrost_peaks", id: "3CFE83641F9ADC71", type: "biome" }, { biome: "eternal_starlight:scarlet_forest", id: "531FC3CA24574973", type: "biome" }, { biome: "eternal_starlight:shimmer_river", id: "39F4358BDC4B7FA5", type: "biome" }, { biome: "eternal_starlight:solaris_isles", id: "3859F59C4BBDE66D", type: "biome" }]
+			x: 6.5d
+			y: 3d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "34B2E29BD7078B7B"
+			rewards: [{ id: "6F8A7D58780DD115", type: "xp", xp: 60 }, { id: "4C1F032F174971F7", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "eternal_starlight:spiral_kelp_forest", id: "6F061D8F37A96B6F", type: "biome" }, { biome: "eternal_starlight:starlight_dense_forest", id: "4C358CB9E02F6459", type: "biome" }, { biome: "eternal_starlight:starlight_forest", id: "71907CFD6D2D5105", type: "biome" }, { biome: "eternal_starlight:starlight_permafrost_forest", id: "3DF4A8A0688DEF15", type: "biome" }, { biome: "eternal_starlight:starlight_taiga", id: "12065436BF1857ED", type: "biome" }, { biome: "eternal_starlight:starlit_sea", id: "3F55E555917FCC42", type: "biome" }, { biome: "eternal_starlight:starlit_sky", id: "6D951B7591F49AA1", type: "biome" }, { biome: "eternal_starlight:the_abyss", id: "74AF4596095BCA5D", type: "biome" }, { biome: "eternal_starlight:torreya_forest", id: "68D43D8A8884023C", type: "biome" }, { biome: "eternal_starlight:umbral_plains", id: "63FFEF6BC2C46BC8", type: "biome" }, { biome: "eternal_starlight:warm_shore", id: "0E4EB81CB23E86F1", type: "biome" }]
+			x: 2d
+			y: 4.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "4D1E6494618D313C"
+			rewards: [{ id: "3E1A241EAD702B68", type: "xp", xp: 60 }, { id: "53032F4A60D9B039", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "galosphere:crystal_canyons", id: "6361A22ADF454943", type: "biome" }, { biome: "galosphere:lichen_caves", id: "7E6C43E650C2F56F", type: "biome" }, { biome: "galosphere:pink_salt_caves", id: "31BC1B527EC49401", type: "biome" }]
+			x: 3.5d
+			y: 4.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "32DA86DDCAC79D94"
+			rewards: [{ id: "7BF5D5C76C6EF6FE", type: "xp", xp: 60 }, { id: "704D1182ACBCC1C0", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "incendium:ash_barrens", id: "7D349ACC436B20D0", type: "biome" }, { biome: "incendium:infernal_dunes", id: "00D53C8A05D4B1DA", type: "biome" }, { biome: "incendium:inverted_forest", id: "332910454D8C7937", type: "biome" }, { biome: "incendium:quartz_flats", id: "046C58F74DE421E2", type: "biome" }, { biome: "incendium:toxic_heap", id: "1DB6FCA31FCBD0D4", type: "biome" }, { biome: "incendium:volcanic_deltas", id: "69249FD905A75DA7", type: "biome" }, { biome: "incendium:weeping_valley", id: "577EEC92722C1FBB", type: "biome" }, { biome: "incendium:withered_forest", id: "4A42E18D42AC783B", type: "biome" }]
+			x: 5d
+			y: 4.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "554A9D41D5F663F0"
+			rewards: [{ id: "627048A0D5B217EC", type: "xp", xp: 60 }, { id: "5CFF56734433A863", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "minecraft:badlands", id: "0365E3DA95210B64", type: "biome" }, { biome: "minecraft:basalt_deltas", id: "191CF3989F38C64C", type: "biome" }, { biome: "minecraft:birch_forest", id: "66D87291A071F504", type: "biome" }, { biome: "minecraft:cherry_grove", id: "6D5FD9C20DF63035", type: "biome" }, { biome: "minecraft:crimson_forest", id: "765FD896B9F01ED2", type: "biome" }, { biome: "minecraft:dappled_forest", id: "67E0B8A46D3B3065", type: "biome" }, { biome: "minecraft:dark_forest", id: "031C200089CF75F4", type: "biome" }, { biome: "minecraft:deep_frozen_ocean", id: "09C2F31507593E9A", type: "biome" }, { biome: "minecraft:desert", id: "330E5CFFDD1A468B", type: "biome" }, { biome: "minecraft:dripstone_caves", id: "7A2DBF7AB841FB06", type: "biome" }, { biome: "minecraft:end_barrens", id: "5ACB915C33E2EE80", type: "biome" }, { biome: "minecraft:end_highlands", id: "1041C911D21DB0BA", type: "biome" }]
+			x: 6.5d
+			y: 4.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "36124CD4CCBD5894"
+			rewards: [{ id: "0953A6329ADF13ED", type: "xp", xp: 60 }, { id: "6FB75020C36DA414", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "minecraft:end_midlands", id: "6489B41392DF1721", type: "biome" }, { biome: "minecraft:eroded_badlands", id: "375EAA484DF3E2BE", type: "biome" }, { biome: "minecraft:flower_forest", id: "1688B3D325201667", type: "biome" }, { biome: "minecraft:forest", id: "54005BE3D59FB072", type: "biome" }, { biome: "minecraft:frozen_ocean", id: "15DE3DE96EB11DE4", type: "biome" }, { biome: "minecraft:frozen_peaks", id: "66D50C76E68A8529", type: "biome" }, { biome: "minecraft:frozen_river", id: "7DFE39095EE67A12", type: "biome" }, { biome: "minecraft:grove", id: "4B9648559CB1CF36", type: "biome" }, { biome: "minecraft:ice_spikes", id: "4032F1DB2E688C36", type: "biome" }, { biome: "minecraft:jagged_peaks", id: "1C53E6A4221B456E", type: "biome" }, { biome: "minecraft:jungle", id: "38B5708735678150", type: "biome" }, { biome: "minecraft:lush_caves", id: "5F3DFC01CC3617DE", type: "biome" }]
+			x: 2d
+			y: 6.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "3C2E2A2DC2E7F6DC"
+			rewards: [{ id: "31BF865E4CD15D55", type: "xp", xp: 60 }, { id: "026DC318F535A68F", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "minecraft:meadow", id: "48102FAC8C9103B4", type: "biome" }, { biome: "minecraft:mushroom_fields", id: "3C2EE93FE9196650", type: "biome" }, { biome: "minecraft:nether_wastes", id: "7FB42BC24FD82CB5", type: "biome" }, { biome: "minecraft:old_growth_birch_forest", id: "17FECA6AE3D2481A", type: "biome" }, { biome: "minecraft:old_growth_pine_taiga", id: "758AF598E04C85A2", type: "biome" }, { biome: "minecraft:old_growth_spruce_taiga", id: "435AC52432259061", type: "biome" }, { biome: "minecraft:pale_garden", id: "7699D1D7ADF223EC", type: "biome" }, { biome: "minecraft:plains", id: "65039F434E7EEF30", type: "biome" }, { biome: "minecraft:savanna", id: "7F30DC8F9E142704", type: "biome" }, { biome: "minecraft:savanna_plateau", id: "0BA8B6343035B08F", type: "biome" }, { biome: "minecraft:small_end_islands", id: "6154FDF6065D78F0", type: "biome" }, { biome: "minecraft:snowy_plains", id: "1890736FC51F03F6", type: "biome" }]
+			x: 3.5d
+			y: 6d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "7F9A4D5645784862"
+			rewards: [{ id: "5AE7818D266D2051", type: "xp", xp: 60 }, { id: "465A0B1B30FD1A9B", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "minecraft:snowy_slopes", id: "28217D0308D70EAA", type: "biome" }, { biome: "minecraft:snowy_taiga", id: "509349B161E3A6E2", type: "biome" }, { biome: "minecraft:soul_sand_valley", id: "440FD77C7B54B1B7", type: "biome" }, { biome: "minecraft:stony_peaks", id: "0EE98865E0D4EB27", type: "biome" }, { biome: "minecraft:stony_shore", id: "671380DEC872F85A", type: "biome" }, { biome: "minecraft:sulfur_caves", id: "17B4425A752F936C", type: "biome" }, { biome: "minecraft:sunflower_plains", id: "7402BF2D890EF35D", type: "biome" }, { biome: "minecraft:swamp", id: "54DA213000BB40C7", type: "biome" }, { biome: "minecraft:taiga", id: "3BB2906F09406ABD", type: "biome" }, { biome: "minecraft:the_end", id: "75085984E7884C6B", type: "biome" }, { biome: "minecraft:warped_forest", id: "0217775D52339FC7", type: "biome" }, { biome: "minecraft:wooded_badlands", id: "65745AF776FE66CB", type: "biome" }]
+			x: 5d
+			y: 6d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "1869DC1B0A587FFA"
+			rewards: [{ id: "480A16ECE26DB9F8", type: "xp", xp: 60 }, { id: "59C4623CDCEC0010", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "nullscape:crystal_peaks", id: "3E7D2A5346908A6D", type: "biome" }, { biome: "nullscape:shadowlands", id: "63A712B17C0BDA27", type: "biome" }, { biome: "nullscape:void_barrens", id: "4E7EF51FDF3DBF97", type: "biome" }]
+			x: 6.5d
+			y: 6d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "39D53CE941D2D823"
+			rewards: [{ id: "70509E07D65AC463", type: "xp", xp: 60 }, { id: "44AC511DFA932708", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "terrablender:deferred_placeholder", id: "1DC08F7ACBB87A5C", type: "biome" }]
+			x: 2d
+			y: 7.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "033EFFCE2ACB2758"
+			rewards: [{ id: "4143163E0140CB3C", type: "xp", xp: 60 }, { id: "5068BDDECD2D1EA7", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "terralith:alpha_islands", id: "613315DBE015A11B", type: "biome" }, { biome: "terralith:alpha_islands_winter", id: "057052FB24BD5134", type: "biome" }, { biome: "terralith:alpine_grove", id: "5D6AE163A71CE777", type: "biome" }, { biome: "terralith:alpine_highlands", id: "3F779F2A40F68A44", type: "biome" }, { biome: "terralith:amethyst_canyon", id: "35FFEE63676A3FD2", type: "biome" }, { biome: "terralith:amethyst_rainforest", id: "6BA3E6051D45202F", type: "biome" }, { biome: "terralith:ancient_sands", id: "100B6E580998D31C", type: "biome" }, { biome: "terralith:arid_highlands", id: "2FDE599ABC0D8AB8", type: "biome" }, { biome: "terralith:ashen_savanna", id: "740B99A3610C1273", type: "biome" }, { biome: "terralith:basalt_cliffs", id: "6B4D040E998465B4", type: "biome" }, { biome: "terralith:birch_taiga", id: "4254E6F45F69EC75", type: "biome" }, { biome: "terralith:blooming_plateau", id: "305410B8FB0EE86D", type: "biome" }]
+			x: 3.5d
+			y: 7.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "033D0A666623DAE7"
+			rewards: [{ id: "15A4CC1B4069A0A7", type: "xp", xp: 60 }, { id: "0C953DF90673179F", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "terralith:blooming_valley", id: "0C5AD63291E0BD17", type: "biome" }, { biome: "terralith:brushland", id: "7429D6ED519A2C40", type: "biome" }, { biome: "terralith:bryce_canyon", id: "42AE181424D12372", type: "biome" }, { biome: "terralith:caldera", id: "52381FAB59FFD191", type: "biome" }, { biome: "terralith:cave/andesite_caves", id: "1D5A1D95F41F0A93", type: "biome" }, { biome: "terralith:cave/deep_caves", id: "2B6149EE168A9A55", type: "biome" }, { biome: "terralith:cave/diorite_caves", id: "77E328FDDF57B992", type: "biome" }, { biome: "terralith:cave/frostfire_caves", id: "4F915925F04D35D8", type: "biome" }, { biome: "terralith:cave/fungal_caves", id: "65CF205DDE339158", type: "biome" }, { biome: "terralith:cave/granite_caves", id: "2B9130E412E55247", type: "biome" }, { biome: "terralith:cave/infested_caves", id: "79D7FB3B4E5BFAE2", type: "biome" }, { biome: "terralith:cave/mantle_caves", id: "6CB92A7F76B072CF", type: "biome" }]
+			x: 5d
+			y: 7.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "2CF8E5A44CDCDB97"
+			rewards: [{ id: "78555FEC07D58CA6", type: "xp", xp: 60 }, { id: "33DEB8A32C9E0EF9", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "terralith:cave/thermal_caves", id: "6706FC9C157CA626", type: "biome" }, { biome: "terralith:cave/tuff_caves", id: "036A0B5A4E1AE47B", type: "biome" }, { biome: "terralith:cave/underground_jungle", id: "6DF2BD37EE992796", type: "biome" }, { biome: "terralith:cloud_forest", id: "215CEE0467F80A73", type: "biome" }, { biome: "terralith:cold_shrubland", id: "11613300710B58EF", type: "biome" }, { biome: "terralith:deep_warm_ocean", id: "7B6F666058E976FE", type: "biome" }, { biome: "terralith:desert_canyon", id: "1288986309D6B940", type: "biome" }, { biome: "terralith:desert_oasis", id: "220C6A8E788A2594", type: "biome" }, { biome: "terralith:desert_spires", id: "2C570BB22345611A", type: "biome" }, { biome: "terralith:emerald_peaks", id: "3FA8416DEB678D4D", type: "biome" }, { biome: "terralith:forested_highlands", id: "701CFE1EA67091DB", type: "biome" }, { biome: "terralith:fractured_savanna", id: "39D3BCAC4C132F2D", type: "biome" }]
+			x: 6.5d
+			y: 7.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "50EA8A4BF9CEA80B"
+			rewards: [{ id: "33F2E536F7CF6156", type: "xp", xp: 60 }, { id: "5D7ECE2A79C427B7", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "terralith:frozen_cliffs", id: "02CD617DE414B858", type: "biome" }, { biome: "terralith:glacial_chasm", id: "5540C38030B94125", type: "biome" }, { biome: "terralith:granite_cliffs", id: "7E312DE81CC49999", type: "biome" }, { biome: "terralith:gravel_beach", id: "3E436F42BA9D1EAC", type: "biome" }, { biome: "terralith:gravel_desert", id: "1F595E4ECAF9AE05", type: "biome" }, { biome: "terralith:haze_mountain", id: "782DF9E0E043614C", type: "biome" }, { biome: "terralith:highlands", id: "396B82389EAC7B8A", type: "biome" }, { biome: "terralith:hot_shrubland", id: "12935BEB88AF6FBA", type: "biome" }, { biome: "terralith:ice_marsh", id: "7E85D7A09324BAA1", type: "biome" }, { biome: "terralith:jungle_mountains", id: "026392B9A025D4BB", type: "biome" }, { biome: "terralith:lavender_forest", id: "262C5C65F54305EA", type: "biome" }, { biome: "terralith:lavender_valley", id: "2258296C4092CFEB", type: "biome" }]
+			x: 2d
+			y: 9.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "4BFF61F749E544B0"
+			rewards: [{ id: "0BFD1C6F5A8697C1", type: "xp", xp: 60 }, { id: "6D933D9CDED6CBE4", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "terralith:lush_desert", id: "715F5C3921F6EA14", type: "biome" }, { biome: "terralith:lush_valley", id: "604435882460C917", type: "biome" }, { biome: "terralith:mirage_isles", id: "596C5DE74264F4D7", type: "biome" }, { biome: "terralith:moonlight_grove", id: "60ED69EEE057AD7E", type: "biome" }, { biome: "terralith:moonlight_valley", id: "36AB7EF040785A80", type: "biome" }, { biome: "terralith:orchid_swamp", id: "38888775BADCAE18", type: "biome" }, { biome: "terralith:painted_mountains", id: "62B8C1EBB1484AA3", type: "biome" }, { biome: "terralith:red_oasis", id: "2667E77FA16DC867", type: "biome" }, { biome: "terralith:rocky_jungle", id: "2FFBAB2CCC400D83", type: "biome" }, { biome: "terralith:rocky_mountains", id: "313FED41AADDA72D", type: "biome" }, { biome: "terralith:rocky_shrubland", id: "03B6CE65A15149F4", type: "biome" }, { biome: "terralith:sakura_grove", id: "34DB0F7CE45CD55B", type: "biome" }]
+			x: 3.5d
+			y: 9d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "56AFCCAC8F679465"
+			rewards: [{ id: "79C771EF630A5109", type: "xp", xp: 60 }, { id: "19E49E5245CF7E8E", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "terralith:sakura_valley", id: "772C1B256C5D8323", type: "biome" }, { biome: "terralith:sandstone_valley", id: "688F61240484B629", type: "biome" }, { biome: "terralith:savanna_badlands", id: "01E7A79CBE226F00", type: "biome" }, { biome: "terralith:savanna_slopes", id: "1CC3BA7AC321D222", type: "biome" }, { biome: "terralith:scarlet_mountains", id: "1308EC3A1E4FE828", type: "biome" }, { biome: "terralith:shield", id: "48024732171379C0", type: "biome" }, { biome: "terralith:shield_clearing", id: "3219B9F5C58C11FE", type: "biome" }, { biome: "terralith:shrubland", id: "2F5E34172219B38C", type: "biome" }, { biome: "terralith:siberian_grove", id: "411136CC22884D1F", type: "biome" }, { biome: "terralith:siberian_taiga", id: "62693C3E3922A30D", type: "biome" }, { biome: "terralith:skylands_autumn", id: "799D41CA2A16A5C7", type: "biome" }, { biome: "terralith:skylands_spring", id: "680D97839B4AA095", type: "biome" }]
+			x: 5d
+			y: 9d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "3B72AAD8A4950425"
+			rewards: [{ id: "3ED7FC29B546AE5F", type: "xp", xp: 60 }, { id: "0B911667B912DCC9", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "terralith:skylands_summer", id: "150AD6A7B095C8D1", type: "biome" }, { biome: "terralith:skylands_winter", id: "4D846A398DA2F84A", type: "biome" }, { biome: "terralith:snowy_badlands", id: "4078DD6E60BF477C", type: "biome" }, { biome: "terralith:snowy_cherry_grove", id: "3B57FAD2A59CFB21", type: "biome" }, { biome: "terralith:snowy_maple_forest", id: "20A2B8BCC3CB3FB5", type: "biome" }, { biome: "terralith:snowy_shield", id: "005C1D9E4C7D04EA", type: "biome" }, { biome: "terralith:steppe", id: "56DDF15F8AC264BE", type: "biome" }, { biome: "terralith:stony_spires", id: "1516DDBD53A0CC46", type: "biome" }, { biome: "terralith:temperate_highlands", id: "62A55D5F3E16B403", type: "biome" }, { biome: "terralith:tropical_jungle", id: "70381B668FF0BB60", type: "biome" }, { biome: "terralith:valley_clearing", id: "1B3CD3AB34261C7C", type: "biome" }, { biome: "terralith:volcanic_crater", id: "5C89FC6DE015E21B", type: "biome" }]
+			x: 6.5d
+			y: 9d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "0F23A3D2414476C7"
+			rewards: [{ id: "58229BC447B87BCF", type: "xp", xp: 60 }, { id: "1D3D0AE81F1BDF41", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "terralith:volcanic_peaks", id: "24F785E88286BD76", type: "biome" }, { biome: "terralith:warm_river", id: "7930241A646095DA", type: "biome" }, { biome: "terralith:warped_mesa", id: "351F0E5933BD47A1", type: "biome" }, { biome: "terralith:white_cliffs", id: "1D8D78BBDFCD401C", type: "biome" }, { biome: "terralith:white_mesa", id: "5060D334A96EA0C8", type: "biome" }, { biome: "terralith:windswept_spires", id: "37CF49A56F6EE4F2", type: "biome" }, { biome: "terralith:wintry_forest", id: "056E06F1C264F859", type: "biome" }, { biome: "terralith:wintry_lowlands", id: "20B5C08AF4469AB6", type: "biome" }, { biome: "terralith:yellowstone", id: "2E41EB1775AE700D", type: "biome" }, { biome: "terralith:yosemite_cliffs", id: "14F978ED84FBC050", type: "biome" }, { biome: "terralith:yosemite_lowlands", id: "1483345FF539A75C", type: "biome" }]
+			x: 2d
+			y: 10.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "27EB8AD6019ACDC0"
+			rewards: [{ id: "5421AD0B54D55D88", type: "xp", xp: 60 }, { id: "1EB347B1ADE3D09E", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "twilightforest:clearing", id: "4B22189B823CFB59", type: "biome" }, { biome: "twilightforest:dark_forest", id: "44AAF076F256D38A", type: "biome" }, { biome: "twilightforest:dark_forest_center", id: "5B92116528298E7F", type: "biome" }, { biome: "twilightforest:dense_forest", id: "45D3585C68C0D2C0", type: "biome" }, { biome: "twilightforest:dense_mushroom_forest", id: "73E71CE9D73334FB", type: "biome" }, { biome: "twilightforest:enchanted_forest", id: "235F46F9AB43C31A", type: "biome" }, { biome: "twilightforest:final_plateau", id: "0721E528A045AEF1", type: "biome" }, { biome: "twilightforest:fire_swamp", id: "020C204441987DDE", type: "biome" }, { biome: "twilightforest:firefly_forest", id: "5EFFCC530D8DF4C8", type: "biome" }, { biome: "twilightforest:forest", id: "3110A0878AB01E7F", type: "biome" }, { biome: "twilightforest:glacier", id: "17681323C982F756", type: "biome" }, { biome: "twilightforest:highlands", id: "752A987280B88068", type: "biome" }]
+			x: 3.5d
+			y: 10.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "124AACDF8F1E5C29"
+			rewards: [{ id: "1152831F2F20B023", type: "xp", xp: 60 }, { id: "76CEBA973E15FA12", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "twilightforest:highlands_underground", id: "7BA1A7B7925C6235", type: "biome" }, { biome: "twilightforest:lake", id: "70E787A56AC933AB", type: "biome" }, { biome: "twilightforest:mushroom_forest", id: "2DE50592E3F6604D", type: "biome" }, { biome: "twilightforest:oak_savannah", id: "3C47C7738C5C1786", type: "biome" }, { biome: "twilightforest:snowy_forest", id: "2C7D184EE755BA26", type: "biome" }, { biome: "twilightforest:spooky_forest", id: "4C9018BB4B7C9101", type: "biome" }, { biome: "twilightforest:stream", id: "1E71056E28ADD54C", type: "biome" }, { biome: "twilightforest:swamp", id: "27084625D0EC4C31", type: "biome" }, { biome: "twilightforest:thornlands", id: "12ADD8F45B3BF523", type: "biome" }, { biome: "twilightforest:underground", id: "7C1003952A038037", type: "biome" }]
+			x: 5d
+			y: 10.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "5ACD5187F79D3D09"
+			rewards: [{ id: "4769AAB5A4BB7714", type: "xp", xp: 60 }, { id: "6ED408EEF3E5C5A7", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "undergarden:ancient_sea", id: "2EEF1D58E4A22248", type: "biome" }, { biome: "undergarden:barren_abyss", id: "59424E88D80BB6F5", type: "biome" }, { biome: "undergarden:blood_mushroom_bog", id: "39D47BAB215E7F85", type: "biome" }, { biome: "undergarden:dead_sea", id: "296D88DB7FAF1C56", type: "biome" }, { biome: "undergarden:dense_forest", id: "02F405218889B789", type: "biome" }, { biome: "undergarden:depths", id: "497757B037815002", type: "biome" }, { biome: "undergarden:forgotten_field", id: "517E08228AD3AB82", type: "biome" }, { biome: "undergarden:frostfields", id: "500142E2ABBF3E95", type: "biome" }, { biome: "undergarden:frosty_smogstem_forest", id: "59353EA021C5EA87", type: "biome" }, { biome: "undergarden:gronglegrowth", id: "57F98E38F59799B5", type: "biome" }, { biome: "undergarden:icy_sea", id: "534A103BAE76C80D", type: "biome" }, { biome: "undergarden:indigo_mushroom_bog", id: "08F970EA7216F9C5", type: "biome" }]
+			x: 6.5d
+			y: 10.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "26CA7EA823313B8A"
+			rewards: [{ id: "309A2860AEC7F143", type: "xp", xp: 60 }, { id: "10A30F07585E6900", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "undergarden:infected_depths", id: "6E53D1CCC38583A2", type: "biome" }, { biome: "undergarden:ink_mushroom_bog", id: "5C0B385BACA7D7F9", type: "biome" }, { biome: "undergarden:puff_mushroom_forest", id: "1A615097727EF2B7", type: "biome" }, { biome: "undergarden:rogdorium_grove", id: "31E44C130E7AF4B9", type: "biome" }, { biome: "undergarden:smog_spires", id: "6099FE7BED829C67", type: "biome" }, { biome: "undergarden:smogstem_forest", id: "2C27B8B47672714D", type: "biome" }, { biome: "undergarden:veil_mushroom_bog", id: "1DBC1AA39733B189", type: "biome" }, { biome: "undergarden:wigglewood_forest", id: "60812884494213FC", type: "biome" }]
+			x: 2d
+			y: 12.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["07E63E7BFCB7D956"]
+			id: "3D73E76EF1F0F052"
+			rewards: [{ id: "2E155A781566319B", type: "xp", xp: 60 }, { id: "69D2113E83957387", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ biome: "yungscavebiomes:frosted_caves", id: "5D1FDF91291456D7", type: "biome" }, { biome: "yungscavebiomes:lost_caves", id: "7C078FA4F148D182", type: "biome" }]
+			x: 3.5d
+			y: 12d
+			hide_dependency_lines: true
+		}
+	]
+}

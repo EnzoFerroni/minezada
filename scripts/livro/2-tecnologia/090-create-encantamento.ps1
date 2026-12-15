@@ -1,14 +1,16 @@
 ﻿@{ t = 'Create: encantamento'; g = 'Tecnologia'; icone = 'create_enchantment_industry:blaze_enchanter'; sub = 'Create Enchantment Industry: encantar com XP líquido'; m = @(
     @{ t = 'Encantar com máquinas'; marco = $true; sub = 'Comece por aqui'; d = @(
-        'O &eencantador de blaze&r encanta itens sozinho, usando &eXP líquido&r no lugar da mesa de encantamento.'
+        'O &eencantador de blaze&r encanta itens sozinho, usando &bXP líquido&r no lugar da mesa de encantamento. Ele é feito na mesa de ferraria: aperte &eR&r no item para ver o molde e os materiais.'
         ''
-        'Veja no JEI e no Ponder (&eW&r no item) como juntar o XP líquido e montar a linha.'
+        'Aperte &eW&r no item para ajustar o nível e ligar o &bXP líquido&r (que vem do &eesmeril mecânico&r ou do &eralo&r).'
         ''
         'Objetivo: fazer o encantador de blaze.'
     ); item = 'create_enchantment_industry:blaze_enchanter' }
     @{ t = '> Create 4'; link = 'Create 4: fluidos e vapor > Canos'; depois = 'Encantar com máquinas' }
     @{ t = 'Esmeril mecânico'; depois = 'Encantar com máquinas'; d = @(
-        'O &eesmeril mecânico&r tira os encantos de um item e devolve o XP em líquido.'
+        'O &eesmeril mecânico&r sozinho desencanta e lixa itens à mão. Para devolver o &bXP líquido&r, clique com ele em um &eralo&r e ponha outro &eesmeril mecânico&r em cima.'
+        ''
+        'Aperte &eW&r no item para ver a montagem.'
         ''
         'Objetivo: fazer o esmeril mecânico.'
     ); item = 'create_enchantment_industry:mechanical_grindstone' }

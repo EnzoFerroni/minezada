@@ -1,0 +1,12 @@
+{
+	id: "1E30A499BC6B775C"
+	loot_crate: { color: 14211288, drops: { boss: 0, monster: 0, passive: 0 }, glow: false, item_name: "Sacola comum: Espaço", string_id: "minezada_espaco_comum_5" }
+	loot_size: 2
+	order_index: 22
+	rewards: [
+		{ count: 6, id: "2824873BA03198E8", item: { count: 1, id: "ad_astra:steel_ingot" }, weight: 10.0f }
+		{ count: 4, id: "7A11F3FB4A3EF5ED", item: { count: 1, id: "ad_astra:desh_ingot" }, weight: 10.0f }
+		{ count: 1, id: "1D1CC2EFB00845FE", item: { count: 1, id: "ad_astra:oxygen_gear" }, weight: 10.0f }
+		{ count: 1, id: "5B5A3AF07AF9D427", item: { count: 1, id: "ad_astra:space_painting" }, weight: 10.0f }
+	]
+}

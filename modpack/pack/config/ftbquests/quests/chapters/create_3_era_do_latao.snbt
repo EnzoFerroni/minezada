@@ -5,17 +5,17 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "create:brass_ingot" }
 	id: "5484F5C3EA822981"
-	order_index: 29
+	order_index: 30
 	quest_links: [ ]
 	quests: [
 		{
 			id: "0892D669EF6B9A9B"
-			rewards: [{ id: "7E0C89A71D5707F3", type: "xp", xp: 300 }, { id: "4DF4FD49393E16FA", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "7E0C89A71D5707F3", type: "xp", xp: 300 }, { id: "79AA7070BDF54159", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "75D169768417EB40", type: "checkmark" }]
 			x: 0d
-			y: 4.5d
+			y: 3.75d
 		}
 		{
 			dependencies: ["0892D669EF6B9A9B"]
@@ -23,7 +23,7 @@
 			rewards: [{ id: "48BED07A8B0F7127", type: "xp", xp: 60 }]
 			tasks: [{ id: "13484565F060D517", item: { count: 1, id: "create:basin" }, type: "item" }]
 			x: 2d
-			y: 4.5d
+			y: 3.75d
 		}
 		{
 			dependencies: ["0600E8BC2C175FA0"]
@@ -31,12 +31,13 @@
 			rewards: [{ id: "45EC31B87AC257C6", type: "xp", xp: 60 }]
 			tasks: [{ id: "487149DE30ACA34A", item: { count: 1, id: "create:mechanical_mixer" }, type: "item" }]
 			x: 4d
-			y: 4.5d
+			y: 3.75d
 		}
 		{
 			dependencies: ["0600E8BC2C175FA0"]
 			id: "10CE7A314C216C52"
 			rewards: [{ id: "335BE33A13C4222C", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "4B1AF6F4E8726457", type: "checkmark" }]
 			x: 4d
@@ -48,22 +49,23 @@
 			rewards: [{ id: "40946C6726E8F309", type: "xp", xp: 60 }]
 			tasks: [{ id: "4058370F3B12D734", item: { count: 1, id: "create:empty_blaze_burner" }, type: "item" }]
 			x: 6d
-			y: 4.5d
+			y: 3.75d
 		}
 		{
 			dependencies: ["1906002D6AFF84D2"]
 			id: "35CF7E0EF578B3D8"
-			rewards: [{ id: "1D5D36F30DB21B5A", type: "xp", xp: 300 }, { id: "6C506EC47196E918", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "1D5D36F30DB21B5A", type: "xp", xp: 300 }, { id: "429A9AC06543E62F", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "527710B7FF045108", item: { count: 1, id: "create:blaze_burner" }, type: "item" }]
 			x: 8d
-			y: 4.5d
+			y: 3.75d
 		}
 		{
 			dependencies: ["35CF7E0EF578B3D8"]
 			id: "70E38E7D8B596DC1"
 			rewards: [{ id: "0DE9B236A10EFD11", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "34EDD09046B4CD19", item: { count: 1, id: "create:blaze_cake" }, type: "item" }]
 			x: 10d
@@ -72,12 +74,12 @@
 		{
 			dependencies: ["35CF7E0EF578B3D8"]
 			id: "396A729DC1F49665"
-			rewards: [{ id: "24E9B3875C9EDAAC", type: "xp", xp: 300 }, { id: "512EA5F85E8AE3A2", item: { count: 8, id: "create:brass_ingot" }, type: "item" }]
+			rewards: [{ id: "24E9B3875C9EDAAC", type: "xp", xp: 300 }, { id: "7B1B5F583346FA0A", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "512EA5F85E8AE3A2", item: { count: 8, id: "create:brass_ingot" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "461CDF2655C56C19", item: { count: 16, id: "create:brass_ingot" }, type: "item" }]
 			x: 10d
-			y: 5.25d
+			y: 4.5d
 		}
 		{
 			dependencies: ["396A729DC1F49665"]
@@ -85,7 +87,7 @@
 			rewards: [{ id: "42DC318428B847A2", type: "xp", xp: 60 }]
 			tasks: [{ id: "1F64E50F10DECD3F", item: { count: 4, id: "create:brass_casing" }, type: "item" }]
 			x: 12d
-			y: 6.75d
+			y: 3.75d
 		}
 		{
 			dependencies: ["0600E8BC2C175FA0"]
@@ -93,7 +95,7 @@
 			rewards: [{ id: "1B32D4428C8919DB", type: "xp", xp: 60 }]
 			tasks: [{ id: "5095859CD8745617", item: { count: 4, id: "create:polished_rose_quartz" }, type: "item" }]
 			x: 4d
-			y: 9d
+			y: 7.5d
 		}
 		{
 			dependencies: ["7E1B436601F36D12"]
@@ -101,27 +103,27 @@
 			rewards: [{ id: "5187E8FACB2D390B", type: "xp", xp: 60 }]
 			tasks: [{ id: "397CBC09C3F88A48", item: { count: 4, id: "create:electron_tube" }, type: "item" }]
 			x: 6d
-			y: 9d
+			y: 7.5d
 		}
 		{
-			dependencies: ["39C529A3EA719B53"]
+			dependencies: ["39C529A3EA719B53", "396A729DC1F49665"]
 			id: "5D8954105C424FBC"
-			rewards: [{ id: "502D99716CF60CEC", type: "xp", xp: 300 }, { id: "1179EF81EA06F673", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "502D99716CF60CEC", type: "xp", xp: 300 }, { id: "444CA765F920B6C3", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "0987070ADA5DA452", item: { count: 1, id: "create:deployer" }, type: "item" }]
-			x: 8d
-			y: 9d
+			x: 12d
+			y: 7.5d
 		}
 		{
-			dependencies: ["5D8954105C424FBC", "396A729DC1F49665"]
+			dependencies: ["5D8954105C424FBC"]
 			id: "7C28ABE1AD660519"
-			rewards: [{ id: "414B92E3D25A4AF7", type: "xp", xp: 300 }, { id: "2A06264A7E50727A", item: { count: 2, id: "create:precision_mechanism" }, type: "item" }]
+			rewards: [{ id: "414B92E3D25A4AF7", type: "xp", xp: 300 }, { id: "6659C94D595E293D", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "2A06264A7E50727A", item: { count: 2, id: "create:precision_mechanism" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "4A5017D13EA2CEB7", item: { count: 2, id: "create:precision_mechanism" }, type: "item" }]
-			x: 12d
-			y: 9d
+			x: 14d
+			y: 7.5d
 		}
 		{
 			dependencies: ["4586EE64BB7E2CB4"]
@@ -129,7 +131,7 @@
 			rewards: [{ id: "79D3C18B24177A89", type: "xp", xp: 60 }]
 			tasks: [{ id: "05D77A6EFB814379", item: { count: 2, id: "create:brass_funnel" }, type: "item" }]
 			x: 14d
-			y: 7.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["7BC3C4803FA3464F"]
@@ -137,18 +139,18 @@
 			rewards: [{ id: "4472F5678D749516", type: "xp", xp: 60 }]
 			tasks: [{ id: "290F46D5AB44E573", item: { count: 2, id: "create:brass_tunnel" }, type: "item" }]
 			x: 16d
-			y: 7.5d
+			y: 4.5d
 			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["7C28ABE1AD660519", "7BC3C4803FA3464F"]
 			id: "7B3661BA7ABA28FD"
-			rewards: [{ id: "5A549124A516CBEC", type: "xp", xp: 300 }, { id: "0E0E07B8BD25B111", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "5A549124A516CBEC", type: "xp", xp: 300 }, { id: "4B087B9C030CF85B", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "75A74A35BDCA5C5B", item: { count: 1, id: "create:mechanical_arm" }, type: "item" }]
 			x: 16d
-			y: 9d
+			y: 7.5d
 		}
 		{
 			dependencies: ["396A729DC1F49665"]
@@ -156,17 +158,17 @@
 			rewards: [{ id: "770A01E1209FBB6F", type: "xp", xp: 60 }]
 			tasks: [{ id: "0EC7C4A607FBD86A", item: { count: 9, id: "create:mechanical_crafter" }, type: "item" }]
 			x: 12d
-			y: 3d
+			y: 6d
 		}
 		{
-			dependencies: ["396A729DC1F49665"]
+			dependencies: ["2FFCD2A06A46A4AE"]
 			id: "23F4045B66346133"
-			rewards: [{ id: "6C3AE0FCB032B666", type: "xp", xp: 300 }, { id: "432F65FA06C0243C", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "6C3AE0FCB032B666", type: "xp", xp: 300 }, { id: "05E8A1F504E585B2", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "06CB3310024CDC0F", item: { count: 2, id: "create:crushing_wheel" }, type: "item" }]
-			x: 12d
-			y: 4.5d
+			x: 14d
+			y: 6d
 		}
 		{
 			dependencies: ["4586EE64BB7E2CB4"]
@@ -174,26 +176,28 @@
 			rewards: [{ id: "5649E905E4565F4D", type: "xp", xp: 60 }]
 			tasks: [{ id: "32F49FA192543654", item: { count: 4, id: "create:item_vault" }, type: "item" }]
 			x: 14d
-			y: 6d
+			y: 3d
 		}
 		{
 			dependencies: ["7BC3C4803FA3464F"]
 			id: "6BA48B9F7A4ABD5F"
 			rewards: [{ id: "793CFB4219D2A83D", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "62679D825C24F85E", item: { count: 1, id: "create:smart_chute" }, type: "item" }]
 			x: 17.5d
-			y: 7.5d
+			y: 4.5d
 			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["7BC3C4803FA3464F"]
 			id: "7C4956DBF9F5A5EC"
 			rewards: [{ id: "15B0F29359767EE0", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "56C419DC0BBAFC64", item: { count: 1, id: "create:weighted_ejector" }, type: "item" }]
 			x: 19d
-			y: 7.5d
+			y: 4.5d
 			hide_dependency_lines: true
 		}
 	]

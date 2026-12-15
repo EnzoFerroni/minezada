@@ -7,7 +7,9 @@
         'Quando terminar de ler, clique em &aConcluir&r.'
     ) }
     @{ t = 'Tanque de ar'; depois = 'Equipamentos do Create'; d = @(
-        'O &etanque de ar de cobre&r é uma mochila do Create que guarda ar. Os equipamentos deste capítulo usam esse ar.'
+        'O &etanque de ar de cobre&r ocupa o espaço do peitoral e serve como ingrediente para o &ejetpack&r e o &etanque de diamante&r, que já têm tanque próprio.'
+        ''
+        'Para encher de ar, coloque o tanque no chão e ligue a um giro. O capacete com óculos e os itens de cozinha não usam ar.'
         ''
         'Objetivo: fazer o tanque de ar de cobre.'
     ); item = 'create:copper_backtank' }
@@ -55,7 +57,9 @@
         'Objetivo: fazer a cortadora.'
     ); item = 'sliceanddice:slicer' }
     @{ t = 'Regador'; depois = 'Cortadora'; d = @(
-        'O &eregador&r molha a plantação em volta e faz as plantas crescerem mais rápido.'
+        'O &eregador&r fica embaixo de um cano de fluido com &bágua&r ou &bfertilizante líquido&r para molhar a plantação em volta e fazer as plantas crescerem mais rápido.'
+        ''
+        'Segure &eW&r no item para ver como montar no Ponder.'
         ''
         'Objetivo: fazer o regador.'
     ); item = 'sliceanddice:sprinkler' }

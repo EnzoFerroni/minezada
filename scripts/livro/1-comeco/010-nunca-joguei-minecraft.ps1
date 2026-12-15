@@ -51,8 +51,6 @@
     @{ t = 'Ferramentas de pedra'; depois = 'Pedra'; d = @(
         'Troque as tábuas por pedregulho na receita: a &epicareta de pedra&r dura mais e quebra minério de ferro.'
         ''
-        'Faça também uma &eespada&r de pedra. Ela vai ajudar à noite.'
-        ''
         'Objetivo: fazer a picareta de pedra.'
     ); item = 'minecraft:stone_pickaxe' }
     @{ t = 'Fornalha'; depois = 'Pedra'; d = @(
@@ -72,7 +70,7 @@
     @{ t = 'Comida'; depois = 'Primeira vez?'; d = @(
         'A barra de &ecoxinhas&r embaixo é a fome. Com fome zerada, você perde vida.'
         ''
-        'Carne de vaca, porco e galinha, cozida na fornalha, alimenta bem. Segure o botão direito com a comida na mão para comer.'
+        'Frutas, pão ou carne (cozida quando você fizer uma fornalha) enchem a fome. Segure o botão direito com a comida na mão para comer.'
         ''
         'Objetivo: comer algo e clicar em &aConcluir&r.'
     ) }

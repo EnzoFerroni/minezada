@@ -73,9 +73,9 @@
     @{ t = 'Luvas árticas'; depois = 'Armadura ártica'; opcional = $true; sub = 'Umbral Skies'; d = @(
         'O mod &eUmbral Skies&r liga a Twilight Forest ao Aether e cria &eluvas&r para as armaduras da floresta. Elas vão no espaço de luvas do Aether.'
         ''
-        'As &eArctic Mittens&r levam 2 &ePelos Árticos&r. Aperte &eR&r nelas para ver o desenho.'
+        'As &eLuvas Árticas&r levam 2 &ePelos Árticos&r. Aperte &eR&r nelas para ver o desenho.'
         ''
-        'Objetivo: fazer as Arctic Mittens.'
+        'Objetivo: fazer as Luvas Árticas.'
     ); item = 'umbral_skies:arctic_gloves' }
     @{ t = 'Palácio da Aurora'; depois = 'Yeti alfa'; d = @(
         'O &ePalácio da Aurora&r fica na &eGeleira&r. Explore a neve a pé até achar a estrutura.'
