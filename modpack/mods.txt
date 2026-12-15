@@ -83,6 +83,10 @@ macaws-furniture | Móveis: guarda-roupas, gavetas, cadeiras, mesas, sofás, pia
 macaws-roofs | Telhados de verdade no lugar de escadas.
 macaws-windows | Janelas, vitrais, persianas, venezianas e cortinas.
 macaws-doors | Portas de todas as madeiras e portas diferentes (faroeste, garagem, shoji).
+macaws-trapdoors | Alçapões novos em todas as madeiras.
+macaws-stairs | Escadas, corrimãos e sacadas em todas as madeiras.
+macaws-biomes-o-plenty | Os móveis e construções do Macaw's nas madeiras do Biomes O' Plenty.
+every-compat | Faz móveis e blocos de madeira de um mod existirem nas madeiras dos outros.
 macaws-bridges | Pontes.
 macaws-fences-and-walls | Cercas, muros e portões no estilo vanilla.
 handcrafted | Móveis no estilo vanilla para deixar a casa com cara de lar.
@@ -103,6 +107,10 @@ twigs | Blocos de construção no estilo do jogo: pedrinhas, gravetos, colunas e
 lets-do-herbalbrews | Chás e café: plante, seque e prepare bebidas com efeitos.
 lets-do-camping | Barraca, mochila e churrasqueira para acampar.
 farmers-delight | Culinária: plantações, panela, tábua de corte e dezenas de comidas novas.
+brewin-and-chewin | Addon do Farmer's Delight: barris de fermentação, bebidas, queijos e pizza.
+my-nethers-delight | Addon do Farmer's Delight: cozinha e ingredientes do Nether.
+alexs-mobs-continued-delight | Comidas do Farmer's Delight feitas com os bichos do Alex's Mobs.
+cf:1132546 | Farmer's Croptopia: receitas do Croptopia e do Farmer's Delight funcionam juntas nas mesmas panelas.
 cultural-delights | Addon do Farmer's Delight: comidas de vários lugares do mundo.
 twilight-delight | Addon do Farmer's Delight: comidas e sobremesas da Twilight Forest.
 ends-delight | Addon do Farmer's Delight: comidas com coisas do End.
@@ -114,17 +122,24 @@ cf:231484 | Cooking for Blockheads: cozinha montada em blocos que mostra o que d
 cf:277616 | Spice of Life Carrot Edition: cada comida nova que você prova dá corações extras de vida.
 botany-pots | Vasos que plantam e colhem sozinhos: fazenda compacta em um bloco.
 mystical-agriculture | Plantações que dão minérios e materiais (mais de 150 tipos).
+mystical-agriculture-tiered-crystals | Addon do Mystical Agriculture: um cristal de infusão para cada nível de essência.
+mystical-agradditions | Addon do Mystical Agriculture: nível 6 (Insanium), sementes de itens raros como a Estrela do Nether e ferramenta 3 em 1.
+botany-pots-mystical-agriculture-compat | Planta as sementes do Mystical Agriculture nos vasos do Botany Pots.
+cf:1809837 | Create: Mystical Agriculture Processing: as máquinas do Create trituram os minérios do Mystical Agriculture e transformam sementes sobrando em essência.
+cf:1342057 | Mystical Delight: liga o Mystical Agriculture ao Farmer's Delight, com plantações de ingredientes, facas e tortas de essência.
 cf:896915 | Tobacconist: plantar, curar, misturar e fumar tabaco.
 display-delight | Coloque as comidas do Farmer's Delight em cima da mesa, em 3D.
 farming-for-blockheads | Mercado para comprar sementes, comedouro e regador para animais.
 sushigocrafting | Pesque, plante arroz e monte sushi.
 smarter-farmers-farmers-replant | Aldeão fazendeiro replanta a semente certa depois de colher.
 lets-do-vinery | Vinhedos, uvas, vinho e decoração rústica.
+lets-do-meadow | Vida nas montanhas: queijos, lã colorida e móveis de pinho.
 
 ## Tecnologia
 create | Engrenagens, esteiras, moinhos e máquinas que automatizam fazendas e fábricas. Segure W com o mouse em cima de qualquer item do Create para ver um tutorial animado de como ele funciona.
 cf:268560 | Mekanism: tecnologia com máquinas, energia e processamento de minérios. Mais complexo que o Create.
 cf:268566 | Mekanism Generators: geradores de energia para o Mekanism (calor, solar, vento, gás, turbina, fissão e fusão).
+cf:268567 | Mekanism Tools: Ferramentas, armaduras e escudos com os metais do Mekanism.
 iron-furnaces | Fornalhas de ferro, ouro, diamante e mais: cozinham e derretem mais rápido.
 
 ## Create: addons
@@ -142,6 +157,15 @@ create-central-kitchen | Addon do Create: automatiza com máquinas as comidas de
 create-railways-navigator | Addon do Create: painéis de estação melhores e busca de rotas de trem.
 copycats | Addon do Create: blocos que copiam a textura de qualquer outro (degraus, cercas, painéis) para construir.
 create-deco | Addon do Create: blocos industriais de decoração, como tijolos, grades, portas e luzes de metal.
+create-stuff-additions | Addon do Create: ferramentas, armaduras, exoesqueletos e equipamentos com a energia do Create.
+create-confectionery | Addon do Create: fábrica de chocolate, caramelo e doces.
+create-diesel-generators | Addon do Create: motores a combustível, extração de petróleo e biodiesel.
+rechiseled-create | Variações decorativas dos blocos do Create no cinzel do Rechiseled.
+bellsandwhistles | Addon do Create: degraus, corrimãos e enfeites para trens, estações e fábricas.
+hypertube | Create: Hypertubes: tubos que transportam jogadores em alta velocidade pela base.
+sophisticated-storage-create-integration | Baús do Sophisticated Storage funcionam em trens e máquinas móveis do Create.
+sophisticated-backpacks-create-integration | Mochilas do Sophisticated Backpacks funcionam em trens e máquinas móveis do Create.
+waystones-sable | Pedras de viagem funcionam em cima das naves do Create Aeronautics.
 create-dreams-and-desires | Addon do Create: itens e máquinas variadas no estilo do Create.
 create-ultimate-factory | Addon do Create: mais de 30 receitas novas para as máquinas (redstone, pólvora, diamante, ardósia profunda), para automatizar recursos que só vinham da mineração.
 create-aeronautics-ultimatefactory-recipe-fix | Evita conflito de receitas entre o Ultimate Factory e o Create Aeronautics no servidor.
@@ -160,7 +184,7 @@ aperture-innovations | Portal gun do jogo Portal: atire um portal azul e um lara
 
 ## Mobs e animais
 dmr | Dragões soltos pelo mundo (no mundo normal, no Nether e no End). Dome dando peixe, monte e voe. Faça um apito para chamar o seu dragão de qualquer lugar; ele também carrega baú. Ovo: coloque no chão e clique com o botão direito para chocar. Dragões de biomas diferentes cruzam e geram híbridos.
-cf:1635121 | Alex's Mobs Continued: mais de 85 bichos novos, incluindo gorila e macaco-prego.
+alexs-mobs-continued | Alex's Mobs Continued: mais de 85 bichos novos, incluindo gorila e macaco-prego.
 cf:602059 | Friends&Foes: bichos que perderam as votações da Mojang, como o golem de cobre e o moobloom.
 critters-and-companions | Bichinhos novos para o mundo.
 lets-do-wildernature | Animais selvagens, caça, recompensas e troféus.
@@ -184,9 +208,12 @@ nyfs-spiders | Aranhas sobem e andam pelas paredes de verdade.
 ## Dimensões
 cf:227639 | Twilight Forest: dimensão mágica de floresta eterna, com chefes e uma progressão de aventura.
 aether | Uma dimensão no céu, com ilhas flutuantes, mobs, chefes e itens novos. Portal: moldura de glowstone e um balde de água dentro.
+aether-protect-your-moa | Addon do Aether: armaduras e equipamentos para os Moas.
+cf:855821 | Umbral Skies: junta Twilight Forest e Aether, com itens e materiais dos dois.
 deep-aether | Mais biomas, mobs, chefe e itens dentro do Aether.
 the-undergarden | Dimensão subterrânea escura com minérios, mobs e chefe próprios. Portal: moldura de pedra-abismal (deepslate) acesa com o Catalisador.
 ad-astra | Foguetes e planetas (Lua, Marte, Vênus, Mercúrio) com minérios novos. Precisa montar energia e combustível antes de decolar.
+ad-astra-giselle-addon | Conveniências para o Ad Astra, como recarga automática dos trajes.
 incendium | Nether renovado: biomas, estruturas, mobs e chefes novos.
 nullscape | End renovado: ilhas e terreno novos depois do dragão.
 deeperdarker | Dimensão escondida abaixo da Ancient City, com blocos, mobs e um chefe.

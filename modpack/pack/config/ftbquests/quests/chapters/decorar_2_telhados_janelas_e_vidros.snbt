@@ -5,7 +5,7 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "mcwroofs:oak_roof" }
 	id: "44B532610F7DDDD9"
-	order_index: 19
+	order_index: 21
 	quest_links: [ ]
 	quests: [
 		{
@@ -16,7 +16,7 @@
 			min_width: 220
 			tasks: [{ id: "4EE9380F8E1B9E93", item: { count: 8, id: "mcwroofs:oak_roof" }, type: "item" }]
 			x: 0d
-			y: 3.75d
+			y: 0d
 		}
 		{
 			dependencies: ["04EB0D0B409672D4"]
@@ -25,6 +25,7 @@
 			tasks: [{ id: "1079ACDA3DBF5F8E", item: { count: 1, id: "mcwroofs:oak_attic_roof" }, type: "item" }]
 			x: 2d
 			y: 3d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["04EB0D0B409672D4"]
@@ -40,7 +41,8 @@
 			rewards: [{ id: "597E139CEA085AA4", type: "xp", xp: 15 }]
 			tasks: [{ id: "58FC7664E3FD9176", item: { count: 1, id: "mcwroofs:oak_steep_roof" }, type: "item" }]
 			x: 2d
-			y: 5.25d
+			y: 5.75d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["070257F350B7B447"]
@@ -49,7 +51,7 @@
 			optional: true
 			tasks: [{ id: "7830300F373BC851", item: { count: 1, id: "mcwroofs:oak_lower_roof" }, type: "item" }]
 			x: 4d
-			y: 4.5d
+			y: 5d
 		}
 		{
 			dependencies: ["070257F350B7B447"]
@@ -58,7 +60,7 @@
 			optional: true
 			tasks: [{ id: "0DC6752C8DF2C80A", item: { count: 1, id: "mcwroofs:oak_upper_steep_roof" }, type: "item" }]
 			x: 4d
-			y: 6d
+			y: 6.5d
 		}
 		{
 			dependencies: ["04EB0D0B409672D4"]
@@ -75,7 +77,8 @@
 			rewards: [{ id: "54B3A626E8C0886B", type: "xp", xp: 15 }]
 			tasks: [{ id: "7F33E482CB824EE5", item: { count: 1, id: "mcwroofs:stone_roof" }, type: "item" }]
 			x: 2d
-			y: 7.5d
+			y: 8.5d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["3B0ABB13CA0361AC"]
@@ -93,7 +96,7 @@
 			optional: true
 			tasks: [{ id: "7E76A4FC5525C58E", item: { count: 1, id: "mcwroofs:stone_attic_roof" }, type: "item" }]
 			x: 4d
-			y: 7.5d
+			y: 8.5d
 		}
 		{
 			id: "6B0036453CCC487C"
@@ -103,7 +106,7 @@
 			min_width: 220
 			tasks: [{ id: "4B8D4507CE9FC14A", item: { count: 4, id: "mcwwindows:oak_window" }, type: "item" }]
 			x: 0d
-			y: 11.75d
+			y: 18.25d
 		}
 		{
 			dependencies: ["6B0036453CCC487C"]
@@ -112,7 +115,7 @@
 			min_width: 220
 			tasks: [{ id: "5FDFA6DC96714EC6", item: { count: 1, id: "mcwwindows:oak_four_window" }, type: "item" }]
 			x: 2d
-			y: 9.5d
+			y: 16.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -121,7 +124,7 @@
 			rewards: [{ id: "556148377AF2CB1B", type: "xp", xp: 15 }]
 			tasks: [{ id: "009952F1550A6B02", item: { count: 1, id: "mcwwindows:stone_window" }, type: "item" }]
 			x: 2d
-			y: 11.75d
+			y: 18.25d
 		}
 		{
 			dependencies: ["6B0036453CCC487C"]
@@ -129,7 +132,7 @@
 			rewards: [{ id: "0651A2D53C3279DF", type: "xp", xp: 15 }]
 			tasks: [{ id: "6C315D320303CF22", item: { count: 1, id: "mcwwindows:oak_blinds" }, type: "item" }]
 			x: 2d
-			y: 14d
+			y: 20.5d
 		}
 		{
 			dependencies: ["6819E38A5E21E0EA"]
@@ -137,7 +140,7 @@
 			rewards: [{ id: "1B52D18DA1567A5B", type: "xp", xp: 15 }]
 			tasks: [{ id: "1DB56A5CA2759D65", item: { count: 1, id: "mcwwindows:oak_shutter" }, type: "item" }]
 			x: 4d
-			y: 14d
+			y: 20.5d
 		}
 		{
 			dependencies: ["7346A1DDFB0E3F53"]
@@ -146,7 +149,7 @@
 			optional: true
 			tasks: [{ id: "576996429A33DAEB", item: { count: 1, id: "mcwwindows:stone_brick_arrow_slit" }, type: "item" }]
 			x: 4d
-			y: 11d
+			y: 17.5d
 		}
 		{
 			dependencies: ["7346A1DDFB0E3F53"]
@@ -155,7 +158,7 @@
 			optional: true
 			tasks: [{ id: "6F2F503F03D257AE", item: { count: 1, id: "mcwwindows:stone_brick_gothic" }, type: "item" }]
 			x: 4d
-			y: 12.5d
+			y: 19d
 		}
 		{
 			dependencies: ["6B0036453CCC487C"]
@@ -164,7 +167,7 @@
 			optional: true
 			tasks: [{ id: "7D688A9C644F57D4", item: { count: 1, id: "mcwwindows:oak_plank_parapet" }, type: "item" }]
 			x: 3.5d
-			y: 9.5d
+			y: 16d
 			hide_dependency_lines: true
 		}
 		{
@@ -174,40 +177,41 @@
 			optional: true
 			tasks: [{ id: "0EC16A6260F64DB3", item: { count: 1, id: "mcwwindows:stripped_oak_log_window" }, type: "item" }]
 			x: 5d
-			y: 9.5d
+			y: 16d
 			hide_dependency_lines: true
 		}
 		{
-			id: "01A8DA32C39D71C3"
-			rewards: [{ id: "7F7DBF9B9F3971E8", type: "xp", xp: 15 }]
-			min_width: 220
-			tasks: [{ id: "577BEA439AB66B90", item: { count: 8, id: "connectedglass:clear_glass" }, type: "item" }]
-			x: 0d
-			y: 17.5d
-		}
-		{
-			dependencies: ["01A8DA32C39D71C3"]
+			dependencies: ["04EB0D0B409672D4"]
 			id: "1D43CAC887FA70FE"
 			rewards: [{ id: "5D024643523F1DA1", type: "xp", xp: 15 }]
 			tasks: [{ id: "16F678120B2AECC3", item: { count: 8, id: "connectedglass:borderless_glass" }, type: "item" }]
 			x: 2d
-			y: 19d
+			y: 12d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["1D43CAC887FA70FE"]
+			id: "01A8DA32C39D71C3"
+			rewards: [{ id: "7F7DBF9B9F3971E8", type: "xp", xp: 15 }]
+			tasks: [{ id: "577BEA439AB66B90", item: { count: 8, id: "connectedglass:clear_glass" }, type: "item" }]
+			x: 4d
+			y: 12.75d
 		}
 		{
 			dependencies: ["01A8DA32C39D71C3"]
 			id: "2B2F9B70F6195A1C"
 			rewards: [{ id: "02F20BD1267D1E73", type: "xp", xp: 15 }]
 			tasks: [{ id: "54938C9B77B8F00E", item: { count: 8, id: "connectedglass:scratched_glass" }, type: "item" }]
-			x: 2d
-			y: 16d
+			x: 6d
+			y: 12d
 		}
 		{
 			dependencies: ["01A8DA32C39D71C3"]
 			id: "0997963BCE21BC81"
 			rewards: [{ id: "6C76D62623DC1B3C", type: "xp", xp: 15 }]
 			tasks: [{ id: "0A2AC48666A19569", item: { count: 8, id: "connectedglass:clear_glass_pane" }, type: "item" }]
-			x: 2d
-			y: 17.5d
+			x: 6d
+			y: 13.5d
 		}
 		{
 			dependencies: ["1D43CAC887FA70FE"]
@@ -216,7 +220,7 @@
 			optional: true
 			tasks: [{ id: "46D6957AA6206045", item: { count: 8, id: "connectedglass:borderless_glass_blue" }, type: "item" }]
 			x: 4d
-			y: 19d
+			y: 10.5d
 		}
 	]
 }

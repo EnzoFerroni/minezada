@@ -12,26 +12,30 @@
         'Objetivo: 32 trilhos.'
     ); item = 'create:track'; q = 32; p = 'create:track'; n = 32 }
     @{ t = 'Revestimento de trem'; depois = 'Trilhos'; d = @(
-        'O &erevestimento de trem&r vem da chapa reforçada (feita com o ventilador e lava). Aperte &eR&r no item para ver.'
+        'O &erevestimento de trem&r é feito aplicando &echapa resistente&r em um &erevestimento de latão&r.'
+        ''
+        'A &echapa resistente&r vem de montagem sequenciada (não do ventilador): aperte &eR&r no item para ver as receitas.'
         ''
         'Objetivo: 4 revestimentos de trem.'
     ); item = 'create:railway_casing'; q = 4 }
-    @{ t = 'Truque'; depois = 'Revestimento de trem'; d = @(
-        'O &etruque&r (bogie) são as rodas do trem. Todo vagão precisa de pelo menos um, apoiado no trilho.'
-        ''
-        'Clique com o &erevestimento de trem&r em um trilho: o truque aparece. Em outros cliques ele troca de tamanho.'
-        ''
-        'Objetivo: colocar um truque em um trilho e clicar em &aConcluir&r.'
-    ) }
-    @{ t = 'Estação'; depois = 'Truque'; marco = $true; sub = 'Onde o trem para'; d = @(
+    @{ t = 'Estação'; depois = 'Revestimento de trem'; marco = $true; sub = 'Onde o trem para'; d = @(
         'A &eestação&r fica ao lado do trilho. É onde o trem para e onde ele é montado.'
         ''
         'Clique nela para dar um nome. Nomes diferentes deixam cada parada fácil de achar.'
         ''
         'Objetivo: fazer uma estação.'
     ); item = 'create:track_station' }
+    @{ t = 'Truque'; depois = 'Estação'; d = @(
+        'O &etruque&r (bogie) são as rodas do trem. Todo vagão precisa de pelo menos um, apoiado no trilho.'
+        ''
+        'Na &eestação&r, entre no modo de montagem e clique nos trilhos destacados com o &erevestimento de trem&r para criar o truque. Outros cliques trocam o tamanho dele.'
+        ''
+        'Objetivo: colocar um truque em um trilho e clicar em &aConcluir&r.'
+    ) }
     @{ t = 'Controles'; depois = 'Estação'; d = @(
-        'Os &econtroles&r são o volante do trem. Sem eles, o trem não anda. Sente neles e use &eW A S D&r.'
+        'Os &econtroles&r são o volante do trem e sem eles o trem não anda.'
+        ''
+        'Depois de montar o trem, clique neles com o botão direito para assumir a direção e use &eW A S D&r.'
         ''
         'Objetivo: fazer os controles.'
     ); item = 'create:controls' }

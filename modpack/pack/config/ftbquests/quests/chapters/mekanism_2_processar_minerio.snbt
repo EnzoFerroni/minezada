@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "mekanism:enrichment_chamber" }
 	id: "5706583A28DC2AD5"
-	order_index: 40
+	order_index: 43
 	quest_links: [ ]
 	quests: [
 		{
@@ -57,6 +57,7 @@
 			dependencies: ["7966F2EA3B4D7D13"]
 			id: "608558A2D00C24C6"
 			rewards: [{ id: "1A6E1802B8756B18", type: "xp", xp: 60 }]
+			min_width: 220
 			tasks: [{ id: "307BE5B767F45FB9", item: { count: 1, id: "mekanism:electric_pump" }, type: "item" }]
 			x: 8d
 			y: 2.25d
@@ -65,6 +66,7 @@
 			dependencies: ["608558A2D00C24C6"]
 			id: "529B838AFEE25ED9"
 			rewards: [{ id: "63280061D2303228", type: "xp", xp: 60 }, { id: "760E1FF8289CA4FE", item: { count: 16, id: "mekanism:basic_pressurized_tube" }, type: "item" }]
+			min_width: 220
 			tasks: [{ id: "7442E8E8BEE6332F", item: { count: 1, id: "mekanism:electrolytic_separator" }, type: "item" }]
 			x: 10d
 			y: 2.25d
@@ -117,6 +119,7 @@
 			rewards: [{ id: "5E801DADB1CAD532", type: "xp", xp: 300 }, { id: "72FF0308C55BB6AE", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "7805E1A5AC5778A8", item: { count: 1, id: "mekanism:chemical_injection_chamber" }, type: "item" }]
 			x: 20d
 			y: 1.5d

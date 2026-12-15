@@ -5,7 +5,7 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "aquaculture:neptunium_fishing_rod" }
 	id: "75F494A44E62AE97"
-	order_index: 12
+	order_index: 13
 	quest_links: [ ]
 	quests: [
 		{

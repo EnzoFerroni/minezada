@@ -5,7 +5,7 @@
 	group: "0B7482EA7957301C"
 	icon: { id: "ad_astra:tier_1_rocket" }
 	id: "6CDFF22C3CFE2200"
-	order_index: 50
+	order_index: 53
 	quest_links: [ ]
 	quests: [
 		{
@@ -16,7 +16,7 @@
 			min_width: 220
 			tasks: [{ id: "5B7F1C444A149DD9", type: "checkmark" }]
 			x: 0d
-			y: 3d
+			y: 3.75d
 		}
 		{
 			dependencies: ["51BBD2A5867D2DC1"]
@@ -36,7 +36,7 @@
 			min_width: 220
 			tasks: [{ id: "6074DF160EA401A8", item: { count: 1, id: "ad_astra:coal_generator" }, type: "item" }]
 			x: 2d
-			y: 3.75d
+			y: 5.25d
 		}
 		{
 			dependencies: ["7024745C8C6C2B85"]
@@ -44,7 +44,7 @@
 			rewards: [{ id: "7EF6545F8F1A6D17", type: "xp", xp: 100 }]
 			tasks: [{ id: "2BE730568331C27F", item: { count: 1, id: "ad_astra:compressor" }, type: "item" }]
 			x: 4d
-			y: 3.75d
+			y: 5.25d
 		}
 		{
 			dependencies: ["63EB37EC627A1A03"]
@@ -52,7 +52,7 @@
 			rewards: [{ id: "26C4EB4BEF7C9EE4", type: "xp", xp: 100 }]
 			tasks: [{ id: "5224DFE92E64CE13", item: { count: 8, id: "ad_astra:iron_plate" }, type: "item" }]
 			x: 6d
-			y: 3.75d
+			y: 5.25d
 		}
 		{
 			dependencies: ["6DCBA35CF3910C26"]
@@ -60,7 +60,7 @@
 			rewards: [{ id: "284EB1FCD66BFE16", type: "xp", xp: 100 }]
 			tasks: [{ id: "6CA0CB41F5BF80CA", item: { count: 1, id: "ad_astra:etrionic_blast_furnace" }, type: "item" }]
 			x: 8d
-			y: 3.75d
+			y: 5.25d
 		}
 		{
 			dependencies: ["586912186321949A"]
@@ -68,7 +68,7 @@
 			rewards: [{ id: "3AE9C2CE5BBF68EF", type: "xp", xp: 100 }]
 			tasks: [{ id: "7788BC978132718E", item: { count: 8, id: "ad_astra:steel_ingot" }, type: "item" }]
 			x: 10d
-			y: 3.75d
+			y: 5.25d
 		}
 		{
 			dependencies: ["5AD3F903CD78E4F3"]
@@ -78,7 +78,7 @@
 			size: 1.5d
 			tasks: [{ id: "3E8F08C636B9616C", item: { count: 1, id: "ad_astra:nasa_workbench" }, type: "item" }]
 			x: 12d
-			y: 2.25d
+			y: 3.75d
 		}
 		{
 			dependencies: ["5AD3F903CD78E4F3"]
@@ -86,7 +86,7 @@
 			rewards: [{ id: "2964FD3868728382", type: "xp", xp: 100 }]
 			tasks: [{ id: "4D8FB77DB63640AE", item: { count: 1, id: "ad_astra:oil_bucket" }, type: "item" }]
 			x: 12d
-			y: 4.5d
+			y: 6d
 		}
 		{
 			dependencies: ["2B9EA2C9AC123A6F"]
@@ -94,7 +94,7 @@
 			rewards: [{ id: "66E93C67EC8F90DE", type: "xp", xp: 100 }]
 			tasks: [{ id: "47E032A09E7A3416", item: { count: 1, id: "ad_astra:fuel_refinery" }, type: "item" }]
 			x: 14d
-			y: 4.5d
+			y: 6d
 		}
 		{
 			dependencies: ["0060CDDA03281E9E"]
@@ -102,7 +102,7 @@
 			rewards: [{ id: "0829BB20EF1C6698", type: "xp", xp: 100 }]
 			tasks: [{ id: "1DD71101ACD5F9CF", item: { count: 1, id: "ad_astra:fuel_bucket" }, type: "item" }]
 			x: 16d
-			y: 4.5d
+			y: 6d
 		}
 		{
 			dependencies: ["78643149D88DB1BF"]
@@ -110,7 +110,7 @@
 			rewards: [{ id: "0376206079FAAEBB", type: "xp", xp: 100 }]
 			tasks: [{ id: "4969EF341C8396EE", item: { count: 1, id: "ad_astra:launch_pad" }, type: "item" }]
 			x: 14d
-			y: 2.25d
+			y: 3.75d
 		}
 		{
 			dependencies: ["5AD3F903CD78E4F3"]
@@ -118,7 +118,7 @@
 			rewards: [{ id: "5BAB399D6DB7D532", type: "xp", xp: 100 }]
 			tasks: [{ id: "7096129BE98E7082", item: { count: 1, id: "ad_astra:space_suit" }, type: "item" }]
 			x: 12d
-			y: 6d
+			y: 7.5d
 		}
 		{
 			dependencies: ["7B3831876F704DD4"]
@@ -126,7 +126,7 @@
 			rewards: [{ id: "2D66F27F76C005D7", type: "xp", xp: 100 }]
 			tasks: [{ id: "7553676493F871BC", item: { count: 1, id: "ad_astra:oxygen_loader" }, type: "item" }]
 			x: 14d
-			y: 6d
+			y: 7.5d
 		}
 		{
 			dependencies: ["6C12134BDFD678D1"]
@@ -137,7 +137,7 @@
 			min_width: 220
 			tasks: [{ id: "2E32E65C56838958", item: { count: 1, id: "ad_astra:tier_1_rocket" }, type: "item" }]
 			x: 16d
-			y: 2.25d
+			y: 3.75d
 		}
 		{
 			dependencies: ["69087F843B801DBE"]
@@ -148,7 +148,7 @@
 			min_width: 220
 			tasks: [{ dimension: "ad_astra:moon", id: "6A5D9F836C4598A7", type: "dimension" }]
 			x: 18d
-			y: 2.25d
+			y: 3.75d
 		}
 		{
 			dependencies: ["72366A0DEA4B1515"]
@@ -156,7 +156,7 @@
 			rewards: [{ id: "4898A4AD0CFF5CD6", type: "xp", xp: 100 }]
 			tasks: [{ id: "130A926E681E2009", observe_type: 5, timer: 20L, to_observe: "ad_astra:star_crawler", type: "observation" }]
 			x: 20d
-			y: 1.5d
+			y: 3d
 		}
 		{
 			dependencies: ["72366A0DEA4B1515"]
@@ -165,7 +165,16 @@
 			optional: true
 			tasks: [{ id: "4688C831D293633F", structure: "ad_astra:lunarian_village", type: "structure" }]
 			x: 20d
-			y: 3d
+			y: 4.5d
+		}
+		{
+			dependencies: ["51BBD2A5867D2DC1"]
+			id: "3DA3333CB7C5BDDD"
+			rewards: [{ id: "160F06C93A1AFC4D", type: "xp", xp: 100 }]
+			optional: true
+			tasks: [{ id: "5CBAA6A8E0A07DE4", item: { count: 1, id: "ad_astra_giselle_addon:fuel_loader" }, type: "item" }]
+			x: 2d
+			y: 1.5d
 		}
 	]
 }

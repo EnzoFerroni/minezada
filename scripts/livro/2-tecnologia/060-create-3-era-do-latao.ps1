@@ -34,7 +34,9 @@
         'Objetivo: ter um queimador de blaze.'
     ); item = 'create:blaze_burner' }
     @{ t = 'Superaquecido'; depois = 'Queimador de blaze'; opcional = $true; d = @(
-        'Com &ebolo de blaze&r o queimador fica &csuperaquecido&r, para receitas difíceis. O bolo sai do creme de magma com açúcar e ovo (veja no JEI).'
+        'Com &ebolo de blaze&r o queimador fica &csuperaquecido&r, para receitas difíceis. Ele não usa creme de magma: a base é compactada na bacia e enchida com lava no bico (&aCreate 4&r).'
+        ''
+        'Aperte &eR&r no item para ver a receita no JEI.'
         ''
         'Objetivo: ter um bolo de blaze.'
     ); item = 'create:blaze_cake' }
@@ -49,7 +51,9 @@
         'Objetivo: 4 revestimentos de latão.'
     ); item = 'create:brass_casing'; q = 4 }
     @{ t = 'Quartzo rosa'; depois = 'Bacia'; d = @(
-        'O &equartzo rosa&r nasce de quartzo com redstone. Lixe com a &elixa&r para deixar polido.'
+        'O &equartzo rosa&r precisa ser polido com uma &elixa&r (aperte &eR&r nos itens para ver as receitas).'
+        ''
+        'Segure o quartzo rosa na segunda mão (tecla &eF&r) ou jogue no chão, olhe para ele e segure o botão direito com a &elixa&r na mão principal.'
         ''
         'Objetivo: 4 quartzos rosa polidos.'
     ); item = 'create:polished_rose_quartz'; q = 4 }
@@ -58,15 +62,15 @@
         ''
         'Objetivo: 4 tubos de elétrons.'
     ); item = 'create:electron_tube'; q = 4 }
-    @{ t = 'Deployer'; depois = 'Tubo de elétrons'; marco = $true; sub = 'Uma mão de máquina'; d = @(
+    @{ t = 'Deployer'; depois = @('Tubo de elétrons', 'Latão'); marco = $true; sub = 'Uma mão de máquina'; d = @(
         'O &edeployer&r usa o item da mão dele no bloco da frente, como um jogador. Põe blocos, usa ferramentas, até ataca.'
         ''
-        'É a base da montagem automática.'
+        'Ele precisa de &elatão&r e é a base da montagem automática.'
         ''
         'Objetivo: fazer um deployer.'
     ); item = 'create:deployer' }
-    @{ t = 'Mecanismo de precisão'; depois = @('Deployer', 'Latão'); marco = $true; sub = 'Montagem em sequência'; d = @(
-        'Esta peça sai de uma &emontagem em sequência&r: uma esteira passa o item por vários deployers e uma prensa. Aperte &eR&r no item e veja as etapas no JEI.'
+    @{ t = 'Mecanismo de precisão'; depois = 'Deployer'; marco = $true; sub = 'Montagem em sequência'; d = @(
+        'Esta peça sai de uma &emontagem em sequência&r: a esteira passa a chapa de ouro por três deployers, repetindo 5 vezes, sem prensa. Aperte &eR&r no item para ver as etapas no JEI.'
         ''
         'Algumas peças saem quebradas: é normal, recicle.'
         ''
@@ -94,8 +98,8 @@
         ''
         'Objetivo: 9 crafters mecânicos.'
     ); item = 'create:mechanical_crafter'; q = 9 }
-    @{ t = 'Britadores'; depois = 'Latão'; marco = $true; sub = 'Mais minério por minério'; d = @(
-        'Duas &erodas trituradoras&r girando para dentro moem minério e dão &aminério moído&r e extras.'
+    @{ t = 'Britadores'; depois = 'Crafter mecânico'; marco = $true; sub = 'Mais minério por minério'; d = @(
+        'Junte 21 &ecrafters mecânicos&r em 5x5 para fazer duas &erodas trituradoras&r (aperte &eR&r no item). Coloque uma de frente para a outra girando para dentro e jogue minério por cima.'
         ''
         'Lave o minério moído com o ventilador e água para ganhar pepitas a mais.'
         ''

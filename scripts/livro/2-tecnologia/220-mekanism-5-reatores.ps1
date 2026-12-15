@@ -25,14 +25,18 @@
         'Objetivo: fazer o vidro do reator.'
     ); item = 'mekanismgenerators:reactor_glass' }
     @{ t = 'Adaptador lógico'; depois = 'Vidro do reator'; d = @(
-        'O &eadaptador lógico&r liga o reator à redstone. Com ele, o reator desliga sozinho quando esquentar demais.'
+        'O &eadaptador lógico&r liga o reator à redstone. Um adaptador sozinho não desliga o reator ao esquentar.'
+        ''
+        'Use dois adaptadores: um no modo &eAtivação&r e outro em &eTemperatura&r, ligado por uma tocha de redstone para cortar o sinal se esquentar demais.'
         ''
         'Segurança primeiro: faça antes do combustível.'
         ''
         'Objetivo: fazer o adaptador lógico do reator de fissão.'
     ); item = 'mekanismgenerators:fission_reactor_logic_adapter' }
     @{ t = 'Barras de controle'; depois = 'Adaptador lógico'; d = @(
-        'As &ebarras de controle&r descem entre o combustível e deixam o reator mais frio.'
+        'O &econjunto de barras de controle&r fica sempre no topo de cada coluna de combustível, nunca entre blocos de combustível.'
+        ''
+        'Você controla o calor pela &etaxa de queima&r no painel do reator.'
         ''
         'Objetivo: fazer o conjunto de barras de controle.'
     ); item = 'mekanismgenerators:control_rod_assembly' }
@@ -55,7 +59,9 @@
         'Objetivo: fazer um laser.'
     ); item = 'mekanism:laser' }
     @{ t = 'Hohlraum'; depois = 'Laser'; opcional = $true; d = @(
-        'O &ehohlraum&r é a cápsula que o laser acende para dar a partida no reator de fusão.'
+        'O &ehohlraum&r é a cápsula que o laser acende para dar a partida no reator de fusão. Vazio ele não liga o reator.'
+        ''
+        'Misture &bdeutério&r e &btrítio&r no &einfusor químico&r para fazer &bcombustível D-T&r e encha o hohlraum antes de pôr no controlador (aperte &eR&r no combustível D-T).'
         ''
         'Objetivo: fazer o hohlraum.'
     ); item = 'mekanismgenerators:hohlraum' }

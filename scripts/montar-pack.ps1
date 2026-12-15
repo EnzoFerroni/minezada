@@ -130,7 +130,7 @@ while ($fila.Count) {
     Write-Host ('{0,-30} {1}' -f $p.slug, $v.version_number)
 }
 # Dependencia do CurseForge que o pack ja traz pelo Modrinth (id do CurseForge = id do Modrinth).
-$cfNoModrinth = @{ '419699' = 'lhGA9TYQ'; '531761' = 'MBAkmtvl'; '570073' = 'G1hIVOrD' }  # Architectury API, Balm, Resourceful Lib
+$cfNoModrinth = @{ '419699' = 'lhGA9TYQ'; '531761' = 'MBAkmtvl'; '570073' = 'G1hIVOrD'; '328085' = 'LNytGWDc'; '246640' = 'C95ReXie'; '398521' = 'R2OftAxM'; '255308' = 'YhmgMVyu' }  # Architectury API, Balm, Resourceful Lib, Create, Mystical Agriculture, Farmer's Delight, Aether
 # Mods que o autor bloqueia para outros programas, mas liberou para este pack por mensagem (id do CurseForge).
 $cfPermitidos = @{ '1834655' = 'liberado pelo autor em 2026-12-09' }
 $cfPedidos += @($cfPermitidos.Keys | ForEach-Object { "cf:$_" } | Where-Object { $_ -notin $cfPedidos })
@@ -517,6 +517,8 @@ Write-Host 'Dependencias dos jars: ok'
 # Coberto = mesmo caminho em modo-patinho, ou na lista abaixo (textura que ninguem mais usa ou que nao parece agua-viva).
 $patinho = Join-Path $root 'modpack/arquivos/resourcepacks/modo-patinho'
 $aguaVivaOk = @(
+    'assets/amcdelight/models/item/rainbow_jelly_parfait.json'     # tigela colorida, sem desenho de agua-viva
+    'assets/amcdelight/textures/item/rainbow_jelly_parfait.png'
     'assets/aquamirae/textures/item/jellyfish_jelly.png'          # modelo do item trocado
     'assets/aquamirae/textures/item/jellyfish_jelly.png.mcmeta'
     'assets/naturalist/models/item/jellyfish_spawn_egg.json'      # ovo gerador comum

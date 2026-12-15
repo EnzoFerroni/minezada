@@ -5,7 +5,7 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "mcwdoors:oak_cottage_door" }
 	id: "0DE84273BF36D1C9"
-	order_index: 20
+	order_index: 22
 	quest_links: [ ]
 	quests: [
 		{
@@ -16,7 +16,7 @@
 			min_width: 220
 			tasks: [{ id: "60D9C561985D6040", item: { count: 1, id: "mcwdoors:oak_cottage_door" }, type: "item" }]
 			x: 0d
-			y: 3d
+			y: 0d
 		}
 		{
 			dependencies: ["20E1D56756C23546"]
@@ -25,6 +25,7 @@
 			tasks: [{ id: "6EDFCD2629ACDFB3", item: { count: 1, id: "mcwdoors:oak_barn_door" }, type: "item" }]
 			x: 2d
 			y: 3d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["20E1D56756C23546"]
@@ -32,7 +33,8 @@
 			rewards: [{ id: "570976F1939880BB", type: "xp", xp: 15 }]
 			tasks: [{ id: "48116A91BF95387E", item: { count: 1, id: "mcwdoors:oak_japanese_door" }, type: "item" }]
 			x: 2d
-			y: 4.5d
+			y: 5d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["20E1D56756C23546"]
@@ -40,7 +42,8 @@
 			rewards: [{ id: "265D40B824C30087", type: "xp", xp: 15 }]
 			tasks: [{ id: "3FF22B1CEE3EB360", item: { count: 1, id: "mcwdoors:oak_modern_door" }, type: "item" }]
 			x: 2d
-			y: 6d
+			y: 7d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["40B8D0164C9FCED0"]
@@ -68,7 +71,7 @@
 			optional: true
 			tasks: [{ id: "69F71CC8C941AA89", item: { count: 1, id: "mcwdoors:oak_paper_door" }, type: "item" }]
 			x: 4d
-			y: 4.5d
+			y: 5d
 		}
 		{
 			dependencies: ["20E1D56756C23546"]
@@ -86,14 +89,14 @@
 			optional: true
 			tasks: [{ id: "0B2E569411BC1FB9", item: { count: 1, id: "mcwdoors:dark_oak_modern_door" }, type: "item" }]
 			x: 4d
-			y: 6d
+			y: 7d
 		}
 		{
 			id: "3133694B2F9038FB"
 			rewards: [{ id: "29B0965BFB79173D", type: "xp", xp: 15 }]
 			tasks: [{ id: "3DB2B3D5D1B6D9B0", item: { count: 8, id: "mcwbridges:rope_oak_bridge" }, type: "item" }]
 			x: 0d
-			y: 8.75d
+			y: 14.25d
 		}
 		{
 			dependencies: ["3133694B2F9038FB"]
@@ -101,7 +104,7 @@
 			rewards: [{ id: "4C7EF80682F3554A", type: "xp", xp: 15 }]
 			tasks: [{ id: "7E2ACB1457A3B060", item: { count: 1, id: "mcwbridges:oak_log_bridge_middle" }, type: "item" }]
 			x: 2d
-			y: 8.0d
+			y: 13.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -110,7 +113,7 @@
 			rewards: [{ id: "1B83EFEAFA26862F", type: "xp", xp: 15 }]
 			tasks: [{ id: "5C1FB98D15AD66C6", item: { count: 1, id: "mcwbridges:stone_brick_bridge" }, type: "item" }]
 			x: 2d
-			y: 9.5d
+			y: 15.0d
 		}
 		{
 			dependencies: ["4B6407115C35C5DF"]
@@ -118,7 +121,7 @@
 			rewards: [{ id: "77125C0BF4ADB6DC", type: "xp", xp: 15 }]
 			tasks: [{ id: "52183728CCCFCB0E", item: { count: 1, id: "mcwbridges:stone_bridge_pier" }, type: "item" }]
 			x: 4d
-			y: 9.5d
+			y: 15.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -127,7 +130,7 @@
 			rewards: [{ id: "241A5C32ADA72946", type: "xp", xp: 15 }]
 			tasks: [{ id: "2CB6A273267D5BA0", item: { count: 1, id: "mcwbridges:stone_brick_bridge_stair" }, type: "item" }]
 			x: 5.5d
-			y: 9.5d
+			y: 15.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -137,7 +140,7 @@
 			optional: true
 			tasks: [{ id: "55A714AFEE137FB2", item: { count: 1, id: "mcwbridges:iron_bridge" }, type: "item" }]
 			x: 3.5d
-			y: 8d
+			y: 13.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -147,7 +150,7 @@
 			optional: true
 			tasks: [{ id: "76D99C811650EC29", item: { count: 1, id: "mcwbridges:glass_bridge" }, type: "item" }]
 			x: 5d
-			y: 8d
+			y: 13.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -157,7 +160,7 @@
 			optional: true
 			tasks: [{ id: "072FE06024EAAFA0", item: { count: 1, id: "mcwbridges:oak_rail_bridge" }, type: "item" }]
 			x: 6.5d
-			y: 8d
+			y: 13.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -167,7 +170,7 @@
 			optional: true
 			tasks: [{ id: "0B4EE23D28B36DA0", item: { count: 1, id: "mcwbridges:brick_bridge" }, type: "item" }]
 			x: 7d
-			y: 9.5d
+			y: 15.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -177,8 +180,8 @@
 			size: 1.5d
 			min_width: 220
 			tasks: [{ id: "2CC1A6CB6385218E", item: { count: 1, id: "buildinggadgets2:gadget_building" }, type: "item" }]
-			x: 0d
-			y: 11.5d
+			x: 10d
+			y: 0d
 		}
 		{
 			dependencies: ["06909E9BE559946B"]
@@ -186,8 +189,8 @@
 			rewards: [{ id: "144C50BF28D40838", type: "xp", xp: 15 }, { id: "1E713A9F9D11AAD1", item: { count: 1, components: { "patchouli:book": "buildinggadgets2:buildinggadgets2book" }, id: "patchouli:guide_book" }, type: "item" }]
 			optional: true
 			tasks: [{ id: "15C4A10AD2D931E7", type: "checkmark" }]
-			x: 2d
-			y: 11.5d
+			x: 12d
+			y: 0.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -196,8 +199,8 @@
 			rewards: [{ id: "05F7017D949E0684", type: "xp", xp: 15 }]
 			min_width: 220
 			tasks: [{ id: "71CC755D5E112365", item: { count: 1, id: "buildinggadgets2:gadget_copy_paste" }, type: "item" }]
-			x: 3.5d
-			y: 11.5d
+			x: 13.5d
+			y: 0d
 			hide_dependency_lines: true
 		}
 		{
@@ -207,9 +210,47 @@
 			min_width: 220
 			optional: true
 			tasks: [{ id: "5DA1405C3A729B6B", item: { count: 1, id: "buildinggadgets2:gadget_destruction" }, type: "item" }]
-			x: 5d
-			y: 11.5d
+			x: 15d
+			y: 0d
 			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["20E1D56756C23546"]
+			id: "628D37D9AE2E3548"
+			rewards: [{ id: "3C91B78B1F3F601A", type: "xp", xp: 15 }]
+			tasks: [{ id: "20347471F39F8704", item: { count: 1, id: "mcwtrpdoors:oak_glass_trapdoor" }, type: "item" }]
+			x: 2d
+			y: 9d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["628D37D9AE2E3548"]
+			id: "550760B2EC86C734"
+			rewards: [{ id: "66081F2FE7A9D51B", type: "xp", xp: 75 }, { id: "7B22DAFD4FD5AF32", table_id: 5197494948713895702L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "36FF10EB0EEA76DA", item: { count: 1, id: "mcwtrpdoors:oak_barn_trapdoor" }, type: "item" }]
+			x: 4d
+			y: 9d
+		}
+		{
+			dependencies: ["20E1D56756C23546"]
+			id: "188ECC4E9E9EDF8A"
+			rewards: [{ id: "0DF60EDBF0EB1A28", type: "xp", xp: 75 }, { id: "7908DA5CEC0D0268", table_id: 5197494948713895702L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "44736A8D73F8A12A", item: { count: 1, id: "mcwstairs:oak_compact_stairs" }, type: "item" }]
+			x: 2d
+			y: 11d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["188ECC4E9E9EDF8A"]
+			id: "51E7188D5F617446"
+			rewards: [{ id: "522DB240458415F1", type: "xp", xp: 15 }]
+			tasks: [{ id: "38C6344F5FD3AB63", item: { count: 1, id: "mcwstairs:oak_railing" }, type: "item" }]
+			x: 4d
+			y: 11d
 		}
 	]
 }

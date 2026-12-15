@@ -19,16 +19,16 @@
         'Objetivo: fazer 1 Caule de Videira.'
     ); item = 'vinery:grapevine_stem' }
     @{ t = 'Prensa de frutas'; depois = 'Cacho de uva'; d = @(
-        'A &ePrensa de Maçã&r amassa a fruta. Receita: 1 alçapão de ferro em cima, 1 barril no meio e gravetos dos lados (aperte &eR&r).'
+        'A &ePrensa de Maçã&r amassa maçãs em purê e também fermenta o purê em suco dentro dela mesma. Aperte &eR&r no item para ver a receita.'
         ''
-        'Coloque a prensa, clique com maçãs para virar purê e depois ferva no Barril de Fermentação.'
+        'Coloque a prensa no chão e abra para usar, sem precisar levar o purê ao Barril de Fermentação.'
         ''
         'Objetivo: fazer 1 Prensa de Maçã.'
     ); item = 'vinery:apple_press' }
     @{ t = 'Suco de maçã'; depois = 'Prensa de frutas'; d = @(
-        'O suco sai assim: maçã na Prensa vira purê, e o purê com uma garrafa de vidro vai ao Barril de Fermentação.'
+        'Na própria &ePrensa de Maçã&r, a maçã vira purê e depois fermenta em suco usando uma &eGarrafa de Vinho&r do Vinery.'
         ''
-        'Se não sair, aperte &eR&r no Suco de Maçã para ver a receita.'
+        'Aperte &eR&r no &eSuco de Maçã&r e na &eGarrafa de Vinho&r para ver as receitas.'
         ''
         'Objetivo: fazer 1 Suco de Maçã.'
     ); item = 'vinery:apple_juice' }
@@ -38,9 +38,11 @@
         'Objetivo: fazer 1 Barril de Fermentação.'
     ); item = 'vinery:fermentation_barrel' }
     @{ t = 'Vinho tinto'; marco = $true; depois = 'Barril de fermentação'; sub = 'Let''s Do Vinery'; d = @(
-        'No Barril de Fermentação, ponha suco de uva, 1 açúcar e 1 garrafa de vidro.'
+        'Para fazer o suco de uva, use o &ePote de Videira&r (aperte &eR&r para ver): coloque 6 uvas com o botão direito, pule dentro até virar suco e recolha com uma &eGarrafa de Vinho&r.'
         ''
-        'Espere a fermentação e retire o &eVinho Tinto&r. Aperte &eR&r no vinho para ver como fazer o suco de uva.'
+        'No &eBarril de Fermentação&r, coloque o suco de uva vermelha, açúcar e uma &eGarrafa de Vinho&r (aperte &eR&r nela para ver a receita).'
+        ''
+        'Espere a fermentação e retire o &eVinho Tinto&r. Aperte &eR&r no vinho para ver os detalhes.'
         ''
         'Objetivo: fazer 1 Vinho Tinto.'
     ); item = 'vinery:red_wine' }
@@ -62,28 +64,30 @@
         'Objetivo: fazer 1 Avental de Vinicultor.'
     ); item = 'vinery:winemaker_apron' }
     @{ t = 'Arroz para sushi'; depois = 'Cozinha e fazenda 1: o básico > Variedade dá vida'; sub = 'Sushi Go Crafting'; d = @(
-        'O &eSushi Go Crafting&r monta sushi peça por peça.'
+        'O &eSushi Go Crafting&r monta sushi peça por peça. Quebre grama para conseguir sementes e plante o arroz na terra debaixo da água.'
         ''
-        'Plante a semente de arroz e colha &eRice&r. A &eRice Cooker&r (panela de arroz) cozinha o arroz: aperte &eR&r nela para ver como fazer.'
+        'Depois de colher &eRice&r, cozinhe na &eRice Cooker&r com água e combustível para fazer &eCooked Rice&r (aperte &eR&r nela para ver a receita).'
         ''
         'Objetivo: 1 Rice.'
     ); item = 'sushigocrafting:rice' }
     @{ t = 'Tábua de sushi'; depois = 'Arroz para sushi'; d = @(
-        'A &eCutting Board&r do Sushi Go Crafting fatia peixe e legumes.'
+        'A &eCutting Board&r do Sushi Go Crafting fatia peixe e legumes. Aperte &eR&r no item para ver a receita.'
         ''
-        'Receita: 3 troncos embaixo e 3 lajes em cima (aperte &eR&r).'
+        'Coloque o ingrediente com o botão direito, corte usando uma &eCleaver Knife&r e use &eShift&r com clique direito para tirar.'
         ''
         'Objetivo: fazer 1 Cutting Board.'
     ); item = 'sushigocrafting:cutting_board' }
     @{ t = 'Esteira de sushi'; depois = 'Tábua de sushi'; d = @(
-        'O &eRoller&r enrola os ingredientes no formato do sushi.'
+        'O &eRoller&r enrola os ingredientes no formato do sushi. Aperte &eR&r no item para ver a receita.'
         ''
-        'Receita: 6 bambus e 3 linhas (barbante) no meio (aperte &eR&r para ver o desenho).'
+        'Abra, escolha o tipo de sushi, ponha os ingredientes, ajuste o peso (clique esquerdo aumenta e direito diminui) e clique para rolar.'
         ''
         'Objetivo: fazer 1 Roller.'
     ); item = 'sushigocrafting:roller' }
-    @{ t = 'Oniguiri'; depois = 'Arroz para sushi'; d = @(
-        'Um &eOnigiri&r simples de arroz. Aperte &eR&r no item para ver como montar.'
+    @{ t = 'Oniguiri'; depois = 'Esteira de sushi'; d = @(
+        'Um &eOnigiri&r usa arroz cozido na &eRice Cooker&r e &eNori Sheets&r, montados no &eRoller&r.'
+        ''
+        'Para fazer &eNori Sheets&r, jogue um bloco de alga seca sobre um bloco de ferro e esmague com um pistão. Aperte &eR&r no &eOnigiri&r para conferir.'
         ''
         'Objetivo: fazer 1 Onigiri.'
     ); item = 'sushigocrafting:onigiri' }

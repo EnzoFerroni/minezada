@@ -5,7 +5,7 @@
 	group: "0B7482EA7957301C"
 	icon: { id: "aether:ambrosium_shard" }
 	id: "62BEA1E66A80BAE3"
-	order_index: 45
+	order_index: 48
 	quest_links: [ ]
 	quests: [
 		{
@@ -15,7 +15,7 @@
 			size: 1.5d
 			tasks: [{ id: "7E73ED65E19E39EA", type: "checkmark" }]
 			x: 0d
-			y: 6d
+			y: 6.75d
 		}
 		{
 			dependencies: ["2DAF4161918683F6"]
@@ -234,6 +234,24 @@
 			tasks: [{ id: "708A07E296DBF2C7", structure: "aether_villages:olympic_citadel", type: "structure" }]
 			x: 6d
 			y: 3d
+		}
+		{
+			dependencies: ["2DAF4161918683F6"]
+			id: "559ABC4DFFB484C5"
+			rewards: [{ id: "4B30E3B38E1A6904", type: "xp", xp: 60 }]
+			optional: true
+			tasks: [{ id: "765863405F96D4C0", item: { count: 1, id: "aether_protect_your_moa:iron_moa_armor" }, type: "item" }]
+			x: 2d
+			y: 13.5d
+		}
+		{
+			dependencies: ["559ABC4DFFB484C5"]
+			id: "65A01EDAAD56EC3F"
+			rewards: [{ id: "103642520684E795", type: "xp", xp: 60 }]
+			optional: true
+			tasks: [{ id: "34A662663E57D1B8", item: { count: 1, id: "umbral_skies:ironwood_gloves" }, type: "item" }]
+			x: 4d
+			y: 13.5d
 		}
 	]
 }

@@ -8,12 +8,16 @@
     ); item = 'createrailwaysnavigator:navigator' }
     @{ t = '> Create 5'; link = 'Create 5: trens > Trilhos'; depois = 'Navegador' }
     @{ t = 'Relógio de estação'; depois = 'Navegador'; d = @(
-        'O &erelógio de estação&r mostra os horários e destinos dos trens.'
+        'O &erelógio de estação&r mostra a hora atual na sua estação.'
+        ''
+        'Clique nele com o botão direito para ver a hora acima da barra de itens.'
         ''
         'Objetivo: fazer o relógio de estação.'
     ); item = 'createrailwaysnavigator:train_station_clock' }
     @{ t = 'Painel avançado'; depois = 'Relógio de estação'; opcional = $true; d = @(
-        'Monte um painel de partidas igual ao de estação de verdade.'
+        'Monte um painel de partidas melhor que o comum para mostrar informações dos trens e das estações.'
+        ''
+        'Ligue o painel a uma &eestação&r usando um &elink de display&r e clique nele com a &echave inglesa&r para configurar.'
         ''
         'Objetivo: fazer o painel avançado.'
     ); item = 'createrailwaysnavigator:advanced_display' }
@@ -22,4 +26,29 @@
         ''
         'Objetivo: usar um terminal dentro de um trem e clicar em &aConcluir&r.'
     ) }
+    @{ t = 'Plataforma de metrô'; depois = 'Navegador'; marco = $true; sub = 'Bells e Whistles'; d = @(
+        'Peças para deixar trens e estações mais bonitos. Comece pela &eplataforma de estação&r.'
+        ''
+        'Objetivo: fazer 1 plataforma de estação.'
+    ); item = 'bellsandwhistles:station_platform' }
+    @{ t = 'Farol'; depois = 'Plataforma de metrô'; d = @(
+        'O &efarol&r vai na frente do trem.'
+        ''
+        'Objetivo: fazer 1 farol.'
+    ); item = 'bellsandwhistles:headlight' }
+    @{ t = 'Degrau de porta'; depois = 'Plataforma de metrô'; d = @(
+        'O &edegrau&r ajuda a subir no vagão.'
+        ''
+        'Objetivo: fazer 1 degrau de porta de andesito.'
+    ); item = 'bellsandwhistles:andesite_door_step' }
+    @{ t = 'Barra de apoio'; depois = 'Plataforma de metrô'; d = @(
+        'As &ebarras de apoio&r vão nas paredes do vagão.'
+        ''
+        'Objetivo: fazer 1 barra de apoio de andesito.'
+    ); item = 'bellsandwhistles:andesite_grab_rails' }
+    @{ t = 'Limpa-trilhos'; depois = 'Plataforma de metrô'; d = @(
+        'O &elimpa-trilhos&r é a peça da frente da locomotiva.'
+        ''
+        'Objetivo: fazer 1 limpa-trilhos de metal.'
+    ); item = 'bellsandwhistles:metal_pilot' }
 ) }
