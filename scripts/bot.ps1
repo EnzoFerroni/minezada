@@ -1,0 +1,31 @@
+# Liga o host ao bot do Discord: a cada 30 s pergunta ao Worker se ha pedido para esta maquina.
+# "ligar" abre o iniciar.ps1 -Auto; "desligar" grava pedido.txt no Drive (o iniciar fecha e envia o mundo).
+# Roda escondido pela tarefa "Minezada bot" ao entrar no Windows. Le URL e HOST_TOKEN de segredos/bot-host.txt.
+param([int]$Porta = 25565)
+$ErrorActionPreference = 'Stop'
+[Net.ServicePointManager]::SecurityProtocol = 'Tls12'
+$root = Split-Path $PSScriptRoot
+$cfg = @{}
+Get-Content (Join-Path $root 'config.env') | Where-Object { $_ -match '^\s*(\w+)\s*=\s*"?(.*?)"?\s*$' } | ForEach-Object { $cfg[$Matches[1]] = $Matches[2] }
+$sync = $cfg.SYNC_DIR
+if (-not $sync) { throw 'config.env sem SYNC_DIR.' }
+$log = Join-Path $root 'server\logs\bot.log'
+New-Item -ItemType Directory -Force (Split-Path $log) | Out-Null
+
+while ($true) {
+    try {
+        $seg = @{}
+        Get-Content (Join-Path $sync 'segredos\bot-host.txt') | Where-Object { $_ -match '^\s*(\w+)\s*=\s*(.+?)\s*$' } | ForEach-Object { $seg[$Matches[1]] = $Matches[2] }
+        $rodando = [bool](Get-NetTCPConnection -LocalPort $Porta -State Listen -ErrorAction SilentlyContinue)
+        $r = Invoke-RestMethod "$($seg.URL)/host?nome=pc&rodando=$([int]$rodando)" -Headers @{ Authorization = "Bearer $($seg.HOST_TOKEN)" } -TimeoutSec 20
+        if ($r.acao) { Add-Content $log "$(Get-Date -Format s) $($r.acao) pedido por $($r.quem)" }
+        if ($r.acao -eq 'ligar' -and -not $rodando) {
+            Start-Process powershell -ArgumentList '-ExecutionPolicy', 'Bypass', '-File', (Join-Path $root 'scripts\iniciar.ps1'), '-Auto'
+        } elseif ($r.acao -eq 'desligar' -and $rodando) {
+            Set-Content (Join-Path $sync 'pedido.txt') 'desligar'
+        }
+    } catch {
+        Add-Content $log "$(Get-Date -Format s) erro: $($_.Exception.Message)"
+    }
+    Start-Sleep 30
+}

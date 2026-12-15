@@ -1,0 +1,30 @@
+# Bot do Discord
+
+Liga e fecha o servidor pelo Discord. Roda em um Cloudflare Worker gratis (`bot/`), em `bot.minezada.dpdns.org`.
+
+## Comandos
+
+| Comando | Quem | O que faz |
+|---|---|---|
+| `/ligar` | lista do bot | Servidor fechado e PC desligado: liga a tomada (o PC liga e abre o servidor). PC ligado: pergunta ao dono no canal (Abrir no PC, Abrir no Mac, Recusar). |
+| `/desligar` | lista do bot | Fecha o servidor salvando o mundo. Nao desliga o PC. |
+| `/estado` | lista do bot | Servidor, PC e bloqueio. |
+| `/bloquear`, `/liberar` | dono | Impede ou libera o `/ligar`. |
+
+Cada pessoa espera 2 minutos entre um comando e outro. O bot nunca corta a tomada com o PC ligado (acima de 20 W).
+
+## Como funciona
+
+- O Worker confere a assinatura do Discord em cada comando e so aceita IDs da lista (`AMIGOS`) e do dono (`DONO`).
+- O host roda `scripts/bot.ps1` (tarefa "Minezada bot" ao entrar no Windows). A cada 30 s ele pergunta ao Worker se ha pedido: `ligar` abre `iniciar.ps1 -Auto`; `desligar` grava `pedido.txt` no Drive.
+- O PC so liga sozinho pela tomada inteligente com "Restore on AC Power Loss" em Power On na BIOS e login automatico do Windows.
+- Desligar o PC depois fica com a tarefa de desligar por ociosidade do host.
+
+## Segredos
+
+Ficam so em `segredos/` no Drive e nos segredos do Worker, nunca no repo:
+- `discord.txt`: `APPLICATION_ID`, `PUBLIC_KEY`, `BOT_TOKEN`, `DONO`, `AMIGOS` (IDs separados por virgula), `CANAL`.
+- `tuya.txt`: `ACCESS_ID`, `ACCESS_SECRET`, `DEVICE_ID` (projeto da Tuya no data center Western America).
+- `bot-host.txt`: `URL` e `HOST_TOKEN` (aleatorio, so o host usa).
+
+Mudou a lista de amigos: `npx wrangler secret put AMIGOS` dentro de `bot/`. Mudou o codigo: `npx wrangler deploy` dentro de `bot/`.

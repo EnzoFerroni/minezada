@@ -3,7 +3,7 @@
 # Uso: iniciar.bat   (ou: powershell -ExecutionPolicy Bypass -File scripts\iniciar.ps1 [-Forcar] [-SemGithub] [-Assumir | -Esperar])
 # -Assumir: pede para o host atual desligar e assume quando o mundo chegar. -Esperar: assume quando ele desligar.
 # -SemGithub: usa so o Drive, para voltar a um mundo antigo de proposito.
-param([switch]$Forcar, [switch]$SemGithub, [switch]$Assumir, [switch]$Esperar, [switch]$Rodar)  # -Rodar: etapa do servidor, chamada pelo proprio script
+param([switch]$Forcar, [switch]$SemGithub, [switch]$Assumir, [switch]$Esperar, [switch]$Rodar, [switch]$Auto)  # -Rodar: etapa do servidor; -Auto: sem perguntas, para a tarefa que abre ao ligar o PC
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
 [Net.ServicePointManager]::SecurityProtocol = 'Tls12'
@@ -348,11 +348,13 @@ if (-not $Rodar) {
         # Drive fechado: a pasta some ou fica com a copia velha, e o servidor abriria o mundo antigo e depois
         # o enviaria por cima do bom. Igual ao iniciar.sh: abre o Drive e espera o Enter.
         $app = "$env:ProgramFiles\Google\Drive File Stream\launch.bat"
+        # -Auto logo depois do login: o Drive abre sozinho com o Windows, espera ele em vez de abrir outro.
+        if ($Auto) { for ($i = 0; $i -lt 180 -and -not (Get-Process GoogleDriveFS -ErrorAction SilentlyContinue); $i++) { Start-Sleep 1 } }
         if ($sync -match '\\(Meu|My) Drive\\' -and (Test-Path $app) -and -not (Get-Process GoogleDriveFS -ErrorAction SilentlyContinue)) {
             Write-Host 'O Google Drive estava fechado. Abrindo agora...'
             Start-Process $app
             for ($i = 0; $i -lt 120 -and -not (Test-Path $sync); $i++) { Start-Sleep 1 }
-            Read-Host 'Espere o icone do Drive na bandeja parar de sincronizar e aperte Enter' | Out-Null
+            if ($Auto) { Start-Sleep 90 } else { Read-Host 'Espere o icone do Drive na bandeja parar de sincronizar e aperte Enter' | Out-Null }
         }
         if (-not (Test-Path $sync)) { throw "SYNC_DIR nao existe: $sync" }
         $lock = Join-Path $sync 'host.lock'
