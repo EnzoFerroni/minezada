@@ -3,6 +3,30 @@
 # mesma abertura: depois do packwiz, se este arquivo mudou, ele roda de novo a versao nova).
 # java.exe no lugar do javaw.exe: o PowerShell so espera programa de console terminar. (Start-Process -Wait
 # da "Acesso negado" quando o Prism roda este script.)
+# Segunda metade do envio das pecas (fim deste arquivo): roda sozinha, em segundo plano, com o jogo ja abrindo.
+if ($env:MINEZADA_PECAS) {
+    $erro, $atrasos, $perfil = $env:MINEZADA_PECAS.Split('|')
+    function Texto($s) { $x = (("$s" -replace '\[', '(' -replace '\]', ')' -replace '[^A-Za-z0-9 ._,()@+/-]', '') -replace ' +', ' ').Trim(); $x.Substring(0, [Math]::Min(80, $x.Length)).Trim() }
+    function Linha($arquivo, $re) { if ((Test-Path $arquivo) -and [IO.File]::ReadAllText((Resolve-Path $arquivo)) -match $re) { $matches[1] } else { '' } }
+    $so = Get-CimInstance Win32_OperatingSystem
+    $cpu = @(Get-CimInstance Win32_Processor)
+    $placas = @(Get-CimInstance Win32_VideoController)
+    $tela = $placas | Where-Object CurrentHorizontalResolution | Select-Object -First 1
+    if (-not (Test-Path .minezada-id) -or [IO.File]::ReadAllText("$PWD\.minezada-id") -cnotmatch '^[0-9a-f]{32}$') { [IO.File]::WriteAllText("$PWD\.minezada-id", [Guid]::NewGuid().ToString('N')) }
+    $corpo = '{{"v":1,"id":"{0}","sistema":"{1}","processador":"{2}","nucleos":{3},"ram_mb":{4},"video":"{5}","disco_livre_gb":{6},"tela":"{7}","jogo_mb":{8},"perfil":"{9}","pack":"{10}","erro":{11},"atrasos":{12}}}' -f
+        [IO.File]::ReadAllText("$PWD\.minezada-id"), (Texto "$($so.Caption) $($so.Version) $env:PROCESSOR_ARCHITECTURE"), (Texto $cpu[0].Name),
+        [Environment]::ProcessorCount, [int][Math]::Floor($so.TotalVisibleMemorySize / 1024), (Texto (@($placas | ForEach-Object Name) -join ' + ')),
+        ([int][Math]::Floor((Get-Item .).PSDrive.Free / 10GB) * 10), $(if ($tela) { "$($tela.CurrentHorizontalResolution)x$($tela.CurrentVerticalResolution)" }),
+        [int](Linha ..\instance.cfg '(?m)^MaxMemAlloc=(\d+)'), (Texto $perfil), (Linha config\bcc-common.toml '(?m)^modpackVersion = "([0-9.]*)"'), $erro, $atrasos
+    # Igual ao ultimo aceito: so de novo depois de 30 dias (o bot esquece quem some por 90).
+    $ja = Get-Item .minezada-enviado -ErrorAction SilentlyContinue
+    if ($ja -and $ja.LastWriteTime -gt (Get-Date).AddDays(-30) -and [IO.File]::ReadAllText($ja.FullName).Trim() -ceq $corpo) { exit 0 }
+    try {
+        $r = Invoke-WebRequest $env:MINEZADA_BOT -Method Post -ContentType 'application/json' -Body $corpo -TimeoutSec 8 -UseBasicParsing
+        if ($r.StatusCode -eq 204) { [IO.File]::WriteAllText("$PWD\.minezada-enviado", "$corpo`n") }
+    } catch { exit 0 }
+    exit 0
+}
 # Perfis que sairam do pack (o packwiz nao apaga arquivo com preserve). Em 26/11 a escala virou 1 a 7 para PC e Mac.
 $antigos = 'Shader - Sildurs Vibrant', 'Shader - Super Duper Vanilla', 'Shader - Miniature', 'PC - Solas', 'PC - Rethinking Voxels',
     '3 - Equilibrado', '5 - Bonito Shader', '6 - Muito Alto Shader', '7 - Ultra Shader', '8 - FPS Maximo', '9 - Bateria',
@@ -320,5 +344,34 @@ if ($trocas.Count -and (Test-Path options.txt)) {
         $o[$n] = "${k}:" + (ConvertTo-Json -InputObject $lista -Compress)
     }
     [IO.File]::WriteAllLines("$PWD\options.txt", $o)
+}
+# Pecas do computador para o bot (so o dono ve), para ajustar o pack a quem joga. Sem nick, nome do computador, pastas ou
+# numero de serie. Desliga com um arquivo sem-envio.txt nesta pasta. Formato conferido em bot/worker.js; o minezada.sh manda igual.
+if (-not ($env:MINEZADA_BOT -or $env:CI -or $env:MINEZADA_SEM_PACKWIZ)) { $env:MINEZADA_BOT = 'https://bot.minezada.dpdns.org/computador' }
+if ($env:MINEZADA_BOT -and -not (Test-Path sem-envio.txt)) {
+    # Nada daqui pode impedir o jogo de abrir.
+    try {
+        # Log e opcoes antes de o jogo abrir, porque ele troca o log.
+        $erro = 'null'; $atrasos = 'null'
+        if (Test-Path logs/latest.log) {
+            $erro = if (Select-String -Path logs/latest.log -Pattern 'Stopping!' -SimpleMatch -CaseSensitive -Quiet) { 'false' } else { 'true' }
+            $atrasos = @(Select-String -Path logs/latest.log -Pattern "Can't keep up" -SimpleMatch -CaseSensitive).Count
+        }
+        function Shader($arquivo) {
+            $x = if (Test-Path -LiteralPath $arquivo) { [IO.File]::ReadAllText((Resolve-Path -LiteralPath $arquivo)) } else { '' }
+            if ($x -match '(?m)^enableShaders=true\s*$' -and $x -match '(?m)^shaderPack=([^\r\n]*)') { $matches[1] } else { '' }
+        }
+        $meu = New-Object 'Collections.Generic.HashSet[string]' (, [string[]]@(Get-Content options.txt -Encoding UTF8))
+        $atual = Shader config/iris.properties
+        $perfil = 'personalizado'
+        foreach ($p in @(Get-ChildItem options-profiles -Directory -ErrorAction SilentlyContinue | Sort-Object Name)) {
+            if (-not (Test-Path -LiteralPath "$($p.FullName)\options.txt") -or -not (Test-Path -LiteralPath "$($p.FullName)\iris.properties")) { continue }
+            if (@(Get-Content -LiteralPath "$($p.FullName)\options.txt" -Encoding UTF8 | Where-Object { -not $meu.Contains($_) }).Count) { continue }
+            if ((Shader "$($p.FullName)\iris.properties") -ceq $atual) { $perfil = $p.Name; break }
+        }
+        $env:MINEZADA_PECAS = "$erro|$atrasos|$perfil"
+        # Sem -Wait: no Prism ele da "Acesso negado".
+        Start-Process powershell -WindowStyle Hidden -WorkingDirectory $PWD.Path -ArgumentList "-NoProfile -ExecutionPolicy Bypass -File `"$PSCommandPath`""
+    } catch { Write-Verbose "Pecas nao enviadas: $_" }
 }
 exit 0

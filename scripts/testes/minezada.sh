@@ -88,23 +88,7 @@ confere "pasta do jogador mantida" '[ -d "$mc/resourcepacks/meu" ] && [ ! -e "$m
 confere "pasta de zip que saiu apagada" '[ ! -e "$mc/resourcepacks/velho" ]'
 
 # Pecas do computador: envio em segundo plano para o worker.js de verdade, com o KV na memoria.
-cat > "$tmp/bot.mjs" <<'FIM'
-import { createServer } from 'node:http'
-import { appendFileSync, writeFileSync } from 'node:fs'
-const [, , worker, pasta] = process.argv
-const bot = (await import(worker)).default
-const env = { BOT: { get: async () => null, put: async (k, v) => appendFileSync(`${pasta}/gravado`, `${k} ${v}\n`), list: async () => ({ keys: [] }) } }
-createServer(async (q, s) => {
-  let body = ''
-  for await (const p of q) body += p
-  appendFileSync(`${pasta}/pedidos`, `${q.url}\n`)
-  if (q.url === '/preso') return
-  if (q.url === '/portal') return s.writeHead(200).end('<html>')
-  const r = await bot.fetch(new Request(`http://bot${q.url}`, { method: 'POST', body, headers: { 'content-length': q.headers['content-length'] } }), env, {})
-  s.writeHead(r.status).end()
-}).listen(0, '127.0.0.1', function () { writeFileSync(`${pasta}/porta`, `${this.address().port}\n`) })
-FIM
-node "$tmp/bot.mjs" "file://$raiz/bot/worker.js" "$tmp" &
+node "$raiz/scripts/testes/bot-pecas.mjs" "$tmp" &
 no=$!
 trap 'kill $no 2>/dev/null; rm -rf "$tmp"' EXIT
 espera() { for _ in $(seq 1 100); do if eval "$1"; then return 0; fi; sleep 0.1; done; return 1; }
