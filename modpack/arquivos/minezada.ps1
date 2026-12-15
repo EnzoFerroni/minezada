@@ -82,7 +82,12 @@ $teclas = @(
     @('key_key.buildprint.slice_up', 'key.keyboard.period', 'key.keyboard.unknown'),
     @('key_key.buildprint.slice_down', 'key.keyboard.comma', 'key.keyboard.unknown'),
     @('key_key.twilightforest.zoom', 'key.keyboard.z', 'key.keyboard.unknown'),
-    @('key_key.shouldersurfing.free_look', 'key.keyboard.left.alt', 'key.keyboard.unknown')
+    @('key_key.shouldersurfing.free_look', 'key.keyboard.left.alt', 'key.keyboard.unknown'),
+    # Neo Tinkers (Z e o mapa grande, I sao os acessorios do Aether) e drone do Create Stuff 'N Additions (setas movem a camera).
+    @('key_key.tconstruct.helmet_interact', 'key.keyboard.z', 'key.keyboard.z:ALT'),
+    @('key_key.tconstruct.leggings_interact', 'key.keyboard.i', 'key.keyboard.z:SHIFT'),
+    @('key_key.create_sa.increase_reach', 'key.keyboard.up', 'key.keyboard.up:SHIFT'),
+    @('key_key.create_sa.decrease_reach', 'key.keyboard.down', 'key.keyboard.down:SHIFT')
 )
 # Jogo em portugues por padrao: so quando ainda nao tem idioma (quem trocou para ingles continua em ingles).
 if (-not (Select-String -Path options.txt -Pattern "^lang:" -Quiet -ErrorAction SilentlyContinue)) { Add-Content options.txt "lang:pt_br" -Encoding ASCII }

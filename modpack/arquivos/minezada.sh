@@ -97,6 +97,10 @@ key_key.buildprint.slice_up key.keyboard.period key.keyboard.unknown
 key_key.buildprint.slice_down key.keyboard.comma key.keyboard.unknown
 key_key.twilightforest.zoom key.keyboard.z key.keyboard.unknown
 key_key.shouldersurfing.free_look key.keyboard.left.alt key.keyboard.unknown
+key_key.tconstruct.helmet_interact key.keyboard.z key.keyboard.z:ALT
+key_key.tconstruct.leggings_interact key.keyboard.i key.keyboard.z:SHIFT
+key_key.create_sa.increase_reach key.keyboard.up key.keyboard.up:SHIFT
+key_key.create_sa.decrease_reach key.keyboard.down key.keyboard.down:SHIFT
 FIM
   # Padroes recomendados, uma vez so por jogador (marcador): brilho no maximo, sem pulo automatico, dica avancada nos itens.
   # Depois disso o jogador muda e fica como ele deixou.
