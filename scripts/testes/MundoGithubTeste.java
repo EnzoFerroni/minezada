@@ -24,7 +24,7 @@ public class MundoGithubTeste {
     static final Map<String, byte[]> conteudo = new TreeMap<>();
     static final List<String> erros = new ArrayList<>();
     static int pedidos, paginas;
-    static String base;
+    static String base, parte = "1000000000";
     static Path server, espelho, drive;
 
     public static void main(String[] args) throws Exception {
@@ -134,6 +134,36 @@ public class MundoGithubTeste {
         if (Files.exists(destino.resolve("mundo.lista"))) erros.add("download que falha: ficou com a mundo.lista");
         conteudo.put("mundo-20260402-110000.zip", completa);
 
+        // Copia maior que o limite de um arquivo: completa e pacote em partes, e a juncao bate com a mundo.lista.
+        parte = "110000";
+        for (int i = 0; i < 5; i++) escreve("world/region/r." + i + ".0.mca", 100 + i, 50_000);
+        espelhar("2026-04-03T12:00:00Z");
+        assets.put(91, "mundo-20260403-115500.parte2.zip");  // outro envio ainda no meio
+        assets.put(92, "mundo-20260403-090000.parte2.zip");  // sobra de um envio que caiu
+        espera("partes", 0, enviar());
+        tem("partes", "mundo-20260403-120000.zip", "mundo-20260403-120000.parte2.zip", "mundo-20260403-120000.parte3.zip",
+            "mundo-20260403-120000.lista", "mundo-20260403-115500.parte2.zip");
+        naoTem("partes", "mundo-20260403-090000.parte2.zip");
+        confere("partes", "2026-04-03T12:00:00Z");
+        parte = "40000";
+        for (int i = 0; i < 2; i++) escreve("world/region/r." + i + ".0.mca", 110 + i, 50_000);
+        espelhar("2026-04-03T12:30:00Z");
+        espera("pacote em partes", 0, enviar());
+        tem("pacote em partes", "mundo-20260403-123000-desde-20260403-120000.zip", "mundo-20260403-123000-desde-20260403-120000.parte2.zip");
+        confere("pacote em partes", "2026-04-03T12:30:00Z");
+
+        // Parte corrompida ou faltando: sai com 1 e nao deixa mundo.lista, entao o iniciar nao troca o mundo.
+        String p3 = "mundo-20260403-120000.parte3.zip";
+        byte[] inteira = conteudo.get(p3), ruim = inteira.clone();
+        Arrays.fill(ruim, 200, 400, (byte) 7);
+        conteudo.put(p3, ruim);
+        espera("parte corrompida", 1, baixar(t.resolve("ruim"), 0));
+        if (Files.exists(t.resolve("ruim/mundo.lista"))) erros.add("parte corrompida: ficou com a mundo.lista");
+        conteudo.put(p3, inteira);
+        assets.values().remove(p3);
+        espera("parte faltando", 1, baixar(t.resolve("falta"), 0));
+        if (Files.exists(t.resolve("falta/mundo.lista"))) erros.add("parte faltando: ficou com a mundo.lista");
+
         // Copia de antes do zip: vem o proprio arquivo, com a data do nome.
         assets.clear();
         assets.put(9, "mundo-20260401-120000.tar.gz");
@@ -214,6 +244,7 @@ public class MundoGithubTeste {
         cmd.addAll(Arrays.asList(a));
         ProcessBuilder pb = new ProcessBuilder(cmd).inheritIO();
         pb.environment().put("MINEZADA_API", base);
+        pb.environment().put("MINEZADA_PARTE", parte);
         return pb.start().waitFor();
     }
 

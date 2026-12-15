@@ -40,6 +40,8 @@ import java.util.zip.ZipOutputStream;
 //   mundo-DATA.zip              copia completa, uma por dia: mundo.lista e mundo/obj/ do espelho
 //   mundo-DATA.lista            a mundo.lista dela, para o proximo envio saber o que ja foi
 //   mundo-DATA-desde-BASE.zip   mundo.lista e so os obj/ que nao estao na completa BASE
+//   mundo-DATA.parte2.zip ...   o resto dos obj/, quando nao cabe em um arquivo so (vale tambem para o pacote). As partes
+//                               sobem antes do principal: sem ele, a copia nao existe para quem baixa
 // Ficam os seis envios mais novos e o ultimo de cada um dos 7 dias mais novos, com as completas de que dependem. Tambem
 // e a reserva do Drive: se o envio de um host para o Drive nao sobe (Drive cheio), o proximo host baixa daqui:
 //   java scripts/MundoGithub.java --baixar PASTA_DO_DRIVE DESTINO DEPOIS_DE
@@ -51,7 +53,8 @@ public class MundoGithub {
     static final String REPO = "EnzoFerroni/minezada-mundo";
     static final String TAG = "mundo";
     static final int FICAM = 6, DIAS = 7;
-    static final long LIMITE = 2L << 30;  // o GitHub recusa arquivo de 2 GB ou mais em release
+    // O GitHub recusa arquivo de 2 GB em release: cada parte leva ate 1,5 GB antes de comprimir. MINEZADA_PARTE: so para o teste.
+    static final long PARTE = Long.parseLong(System.getenv().getOrDefault("MINEZADA_PARTE", String.valueOf(1536L << 20)));
     static final DateTimeFormatter DATA = DateTimeFormatter.ofPattern("yyyyMMdd-HHmmss").withZone(ZoneOffset.UTC);
     static final HttpClient HTTP = HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(15))
         .followRedirects(HttpClient.Redirect.NEVER).build();
@@ -112,15 +115,20 @@ public class MundoGithub {
             // Mudou mais da metade: outra completa sai quase pelo mesmo preco, e os proximos pacotes ficam pequenos.
             if (soma(faltam) > soma(objs) / 2) { base = null; faltam = objs; }
         }
-        zipar(arquivo, l, faltam, tmp);
-        if (Files.size(tmp) >= LIMITE) falha("a copia tem " + (Files.size(tmp) >> 20) + " MB, e o GitHub aceita menos de 2048.");
         String nome = "mundo-" + quando + (base == null ? "" : "-desde-" + base) + ".zip";
-        subir(rel, nome, tmp);
+        List<Map<String, Long>> partes = dividir(faltam);
+        long enviados = 0;
+        // Da ultima para a primeira: a principal (com a mundo.lista) so aparece com as outras ja no release.
+        for (int i = partes.size(); i > 0; i--) {
+            zipar(arquivo, i == 1 ? l : null, partes.get(i - 1), tmp);
+            subir(rel, i == 1 ? nome : nome.replace(".zip", ".parte" + i + ".zip"), tmp);
+            enviados += Files.size(tmp);
+        }
         // Depois do zip: completa sem lista so deixa de servir de base.
         if (base == null) subir(rel, "mundo-" + quando + ".lista", HttpRequest.BodyPublishers.ofByteArray(l));
 
-        limpar(repo, assets(repo, rel));
-        System.out.println("Mundo no GitHub: " + nome + " (" + (Files.size(tmp) >> 20) + " MB, "
+        limpar(repo, assets(repo, rel), data);
+        System.out.println("Mundo no GitHub: " + nome + " (" + (enviados >> 20) + " MB, "
             + (base == null ? "copia completa" : "so o que mudou") + ").");
         avisarPagina(Path.of(args[1]).resolve("segredos/dispatch.txt"));
     }
@@ -139,11 +147,28 @@ public class MundoGithub {
 
     static long soma(Map<String, Long> m) { return m.values().stream().mapToLong(Long::longValue).sum(); }
 
+    // Pelo menos uma parte, mesmo vazia: a principal leva a mundo.lista.
+    static List<Map<String, Long>> dividir(Map<String, Long> objs) {
+        List<Map<String, Long>> partes = new ArrayList<>(List.of(new LinkedHashMap<>()));
+        long tamanho = 0;
+        for (Map.Entry<String, Long> o : objs.entrySet()) {
+            if (tamanho > 0 && tamanho + o.getValue() > PARTE) {
+                partes.add(new LinkedHashMap<>());
+                tamanho = 0;
+            }
+            partes.get(partes.size() - 1).put(o.getKey(), o.getValue());
+            tamanho += o.getValue();
+        }
+        return partes;
+    }
+
     static void zipar(Path espelho, byte[] lista, Map<String, Long> objs, Path destino) throws Exception {
         try (ZipOutputStream z = new ZipOutputStream(Files.newOutputStream(destino))) {
             z.setLevel(Deflater.BEST_SPEED);  // as regioes ja sao comprimidas por dentro
-            z.putNextEntry(new ZipEntry("mundo.lista"));
-            z.write(lista);
+            if (lista != null) {
+                z.putNextEntry(new ZipEntry("mundo.lista"));
+                z.write(lista);
+            }
             for (String o : objs.keySet()) {
                 z.putNextEntry(new ZipEntry("mundo/obj/" + o));
                 // Conferido aqui: um arquivo estragado na completa estragaria todos os pacotes do dia.
@@ -175,7 +200,7 @@ public class MundoGithub {
         if (r.statusCode() != 201) falha("o GitHub recusou " + nome + " (HTTP " + r.statusCode() + "): " + curto(r.body()));
     }
 
-    static void limpar(String repo, List<Map<String, Object>> todos) throws Exception {
+    static void limpar(String repo, List<Map<String, Object>> todos, Instant data) throws Exception {
         List<Map<String, Object>> l = mundos(todos);
         Set<String> dias = new HashSet<>(), ficam = new HashSet<>();
         for (int i = 0; i < l.size(); i++) {
@@ -190,7 +215,11 @@ public class MundoGithub {
         }
         for (Map<String, Object> a : todos) {
             String n = nome(a);
-            if (ficam.contains(n) || !n.matches(MUNDO + "|mundo-\\d{8}-\\d{6}\\.lista")) continue;
+            String principal = n.replaceFirst("\\.parte\\d+", "");
+            if (ficam.contains(principal) || !principal.matches(MUNDO + "|mundo-\\d{8}-\\d{6}\\.lista")) continue;
+            // Parte sem a principal: sobra de um envio que caiu, ou outro envio ainda no meio (espera uma hora).
+            if (!n.equals(principal) && achar(todos, principal) == null
+                && DATA.parse(n.substring(6, 21), Instant::from).isAfter(data.minus(Duration.ofHours(1)))) continue;
             HttpResponse<String> d = HTTP.send(pedido(API + "/repos/" + repo + "/releases/assets/" + num(a.get("id"))).DELETE().build(),
                 HttpResponse.BodyHandlers.ofString());
             if (d.statusCode() != 204) System.out.println("AVISO: nao consegui apagar " + n + " (HTTP " + d.statusCode() + ").");
@@ -249,8 +278,14 @@ public class MundoGithub {
         Files.createDirectories(obj);
         // O pacote primeiro: a lista dele diz o que falta tirar da completa.
         Map<String, Long> faltam = null;
+        List<String> zips = new ArrayList<>();
         byte[] itens = null;
         for (String n : nome.contains("-desde-") ? List.of(nome, completa(nome)) : List.of(nome)) {
+            zips.add(n);
+            String parte = n.replace(".zip", ".parte");
+            for (Map<String, Object> a : todos) if (nome(a).startsWith(parte)) zips.add(nome(a));
+        }
+        for (String n : zips) {
             baixarAsset(repo, achar(todos, n), zip);
             try (ZipFile z = new ZipFile(zip.toFile())) {
                 if (faltam == null) {
