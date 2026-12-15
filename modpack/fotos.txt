@@ -40,8 +40,6 @@ explorify | https://cdn.modrinth.com/data/HSfsxuTo/images/ca1549848b1aa4ecfdd8c2
 fresh-animations | https://cdn.modrinth.com/data/50dA9Sha/images/26e5c0a8a65d421b1111e2c68880f1d657fdc920_350.webp
 entity-model-features | https://cdn.modrinth.com/data/4I1XuqiY/images/ba682dbb4d4ff5df8900987e6d8e86f4997fc119_350.webp
 3dskinlayers | 
-ambientsounds | 
-distanthorizons | https://cdn.modrinth.com/data/uCdwusMi/images/04d77db55375ede5d618dcaf681a0ea48b5d9ba0_350.webp
 fresh-animations-extensions | https://cdn.modrinth.com/data/YAVTU8mK/images/c016d26a33cc916aca627c714cff1269a1120e66_350.webp
 low-on-fire | https://cdn.modrinth.com/data/RRxvWKNC/images/67e073e6149cfb9dd46c7a53cf9b8a995f774595_350.webp
 better-leaves | https://cdn.modrinth.com/data/uvpymuxq/images/769f109a7d5a753ea93c8520bbaaace9f3059ea2_350.webp
