@@ -78,7 +78,6 @@ $teclas = @(
     @('key_key.shouldersurfing.swap_shoulder', 'key.keyboard.u', 'key.keyboard.unknown'),
     @('key_key.buildinggadgets2.undo', 'key.keyboard.u', 'key.keyboard.u:SHIFT'),
     @('key_ec_ad.armor', 'key.keyboard.i', 'key.keyboard.i:SHIFT'),
-    @('key_key.biologydictionary.open_handbook', 'key.keyboard.grave.accent', 'key.keyboard.unknown'),
     @('key_key.buildprint.slice_up', 'key.keyboard.period', 'key.keyboard.unknown'),
     @('key_key.buildprint.slice_down', 'key.keyboard.comma', 'key.keyboard.unknown'),
     @('key_key.twilightforest.zoom', 'key.keyboard.z', 'key.keyboard.unknown'),
@@ -148,9 +147,9 @@ $ajustes = @(
     @('config/adorablehamsterpets/ui.toml', 'serverDisableAnnouncements', 'true'),
     @('config/adorablehamsterpets/ui.toml', 'enableAutoGuidebookDelivery', 'false'),
     @('config/adorablehamsterpets/ui.toml', 'enableAutoGuidebookDeliveryFallback', 'false'),
-    @('config/adorablehamsterpets/ui.toml', 'guidebookWarningTimer', '6000'),
     @('config/DistantHorizons.toml', 'showPoolInsufficientMemoryWarning', 'false'),
     @('config/amc.json', 'giveBookOnStartup', 'false'),
+    @('config/tconstruct-common.toml', 'shouldSpawnWithTinkersBook', 'false'),
     @('config/aether-common.toml', 'Show Patreon message', 'false'),
     @('config/codxlib.json', 'updateNotifications', 'false'),
     @('config/supplementaries-common.toml', 'sanity_checks_messages', 'false'),
@@ -200,6 +199,13 @@ foreach ($a in $ajustes) {
     $t = [IO.File]::ReadAllText("$PWD\$($a[0])")
     $n = $t -replace "(?m)^(\s*`"?$($a[1])`"?\s*[=:]\s*)[^\r\n,]*", "`${1}$($a[2])"
     if ($n -ne $t) { [IO.File]::WriteAllText("$PWD\$($a[0])", $n) }
+}
+# Hamster: com este nome na lista, o mod nunca avisa que falta o livro. Fora da tabela: a lista pode ter virgula.
+$hm = 'config/adorablehamsterpets/ui.toml'
+if (Test-Path $hm) {
+    $t = [IO.File]::ReadAllText("$PWD\$hm")
+    $n = $t -replace '(?m)^(playersWhoHaveSeenGuidebookWarning\s*=\s*)\[[^\]\r\n]*\]', '$1[ "john_wayne" ]'
+    if ($n -ne $t) { [IO.File]::WriteAllText("$PWD\$hm", $n) }
 }
 # ModernFix carrega modelos so quando aparecem: 0,6 GB a menos de memoria e o mesmo FPS (benchmark de 29/11).
 # No arquivo padrao a linha vem comentada, entao a tabela acima nao alcanca.

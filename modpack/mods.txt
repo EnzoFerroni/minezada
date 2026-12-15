@@ -31,10 +31,8 @@ mekanism-ponders | Animações que mostram passo a passo como montar e usar as m
 jei-worldgen | No JEI, mostra em que altura e bioma cada minério e estrutura aparecem.
 field-guide | Enciclopédia de plantas, bichos e monstros: olhe para eles com a luneta para descobrir e colecionar.
 araxers-bestiary | Guia de cada mob: vida, dano, onde nasce e o que deixa cair.
-biology-dictionary | Dicionário dos bichos do jogo e dos mods, com informações de cada um.
 useful-spyglass | Olhar um bicho ou jogador com a luneta mostra a vida e outras informações dele.
 jeioptimizer | Deixa o JEI mais rápido para montar a lista de itens ao entrar no mundo.
-advanced-worldgen-info | No JEI, mais detalhes de onde cada coisa aparece no mundo.
 create-jei-compat | Mostra melhor no JEI as receitas das máquinas do Create.
 uei | No JEI, explica cada encantamento: níveis, itens que aceitam e com quais não combina.
 jei-integration-reborn | Mais dicas no texto dos itens (comida, ferramenta, durabilidade e outros).

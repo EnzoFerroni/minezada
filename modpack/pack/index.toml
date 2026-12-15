@@ -46,11 +46,6 @@ hash = "f779495a23d9fa1c80a941d6790db86f7cabedaca1b8e3331b4d6235cfcf1209"
 metafile = true
 
 [[files]]
-file = "mods/advanced-worldgen-info.pw.toml"
-hash = "9455ecc1e8a41422ae808a7aff00d9e9535246188d1214cd85aa949afea3125f"
-metafile = true
-
-[[files]]
 file = "mods/aether.pw.toml"
 hash = "ee0793ec5d025f9101737934684bd5a16ca64843f460df7053b05c9a5f8830cb"
 metafile = true
@@ -228,11 +223,6 @@ metafile = true
 [[files]]
 file = "mods/bettersearch.pw.toml"
 hash = "49f25a6dfce4910b7065cf38fb75f92a37c7e566db63f14d2158f380d946195c"
-metafile = true
-
-[[files]]
-file = "mods/biology-dictionary.pw.toml"
-hash = "0ea8eb5d325d5005674e4c52f3fcde22f210a0c55a70f22dc96f93a3a2e94d36"
 metafile = true
 
 [[files]]
@@ -2078,7 +2068,7 @@ hash = "22bdc609a3f28ed2da108627656a73014f8ddee7c76247560c0e757bd526d6cf"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/configurar_o_jogo.snbt"
-hash = "a66055689f886f68c9e2e00cd6a320da91fc1ff575043a32f62dfc41d416fee8"
+hash = "a93d51f02528c70023f8413fd9c0cc381c94392882b4bd3f44e7f0fe211b9e46"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/construir.snbt"
@@ -2330,11 +2320,11 @@ hash = "40cb38f1c2de90f472336b09a86505c35737cc95a2c14540a32e82bcdb9ce136"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "ff339d60bbd000a63019384c13e9f52224ce4f85ed2a555e6363f62bf1ad833b"
+hash = "961bb2caa91d871504ab815cfc90480309019acae440a3157b7852979d995bc2"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "ff339d60bbd000a63019384c13e9f52224ce4f85ed2a555e6363f62bf1ad833b"
+hash = "961bb2caa91d871504ab815cfc90480309019acae440a3157b7852979d995bc2"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/02136ECDD8AA56BD.snbt"
@@ -2517,11 +2507,11 @@ preserve = true
 
 [[files]]
 file = "minezada.ps1"
-hash = "e4e1cec8832c08d1774f6f39af5dfa74f61ae83d5a6860768e6580f41dc53096"
+hash = "b3f21c2f416589d25b9407723809d35bd3e98254ba636005491ec8ae3bf7206a"
 
 [[files]]
 file = "minezada.sh"
-hash = "f4e12450add10241a23922a0da0eb42e574dc044cac810f0762940180e8899e7"
+hash = "5699b35c9faff2161a018c64a368f2ce2545472bdd42d9a1be10f33fcd26f947"
 
 [[files]]
 file = "modflared/forced_tunnels.json"
@@ -2806,10 +2796,6 @@ file = "resourcepacks/minezada-pt-br/assets/autumnity/lang/pt_br.json"
 hash = "5664eebeae95dc92b1ada0df51afc4bd5b892ee5e002b214f7fe175e7bc115d1"
 
 [[files]]
-file = "resourcepacks/minezada-pt-br/assets/awi/lang/pt_br.json"
-hash = "cd50ba45ad6b67a7ed03215dc952488cedab0d59b9a038c007cb172ba79c3eb1"
-
-[[files]]
 file = "resourcepacks/minezada-pt-br/assets/beautify/lang/pt_br.json"
 hash = "36fe509e2883ad97395eecb98beceb3f951c467d6fde0757f974add2ae6c858c"
 
@@ -2820,10 +2806,6 @@ hash = "e3a4ce0bb23b1145e43d2826e7e740d7d7574ebc30b0e0ea59712050ab3dd11f"
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/betterstats/lang/pt_br.json"
 hash = "d8b1ab144793f3e311f89317c27da066ac9232c3f3beead8db054eec7ae1aece"
-
-[[files]]
-file = "resourcepacks/minezada-pt-br/assets/biologydictionary/lang/pt_br.json"
-hash = "db7fbbb344bc44e99fd6a415848d47488b251a54e2e9869a082c0e98d56fc43f"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/biomesoplenty/lang/pt_br.json"
@@ -2928,10 +2910,6 @@ hash = "39eefabf7052fac977aee15f028d361556004adf0066448b12df214df8a1d19c"
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/easy_mob_farm/lang/pt_br.json"
 hash = "fce8c8572f75ce836ffede9773869803e4a8012fd828495c35b9c7e7fed68100"
-
-[[files]]
-file = "resourcepacks/minezada-pt-br/assets/ec_ad/lang/pt_br.json"
-hash = "546922f4b285cb6054e26329c80c2bbe407b71e14d1ca80e56694105354ce35d"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/effortlessbuilding/lang/pt_br.json"
@@ -3364,7 +3342,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "bdbcc395f6649d56c05000e0e35998c77e9819842f3abbfcc715798c75176347"
+hash = "2e2197790a53a3871be0b038236c3f4077b6aa4089a19e3d54ffe34a409e0fb5"
 
 [[files]]
 file = "servers.dat"

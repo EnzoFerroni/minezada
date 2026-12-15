@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-73 capitulos, 1340 missoes. Mods: 211 ok, 0 abaixo da meta, 0 faltando, 128 sem necessidade de missao. Traducao: 0 mods abaixo de 100% em pt-BR.
+73 capitulos, 1340 missoes. Mods: 211 ok, 0 abaixo da meta, 0 faltando, 126 sem necessidade de missao. Traducao: 0 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -11,7 +11,6 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Categoria | Mod | Itens | Missoes/meta | Status | pt-BR | Capitulos |
 |---|---|---|---|---|---|---|
 | Aprender e guias | Advanced Loot Info (ALI) (`advanced-loot-info`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
-| Aprender e guias | Advanced Worldgen Info (AWI) (`advanced-worldgen-info`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Akashic Tome (`akashic-tome`) | 1 | 1/1 | ok | 100% | Primeiros passos |
 | Aprender e guias | AppleSkin (`appleskin`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Aprender e guias | Araxer's Bestiary (`araxers-bestiary`) | 1 | 0/3 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
@@ -19,7 +18,6 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | Better Advancements (`better-advancements`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Aprender e guias | Better Search (`bettersearch`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Aprender e guias | BetterF3 (`betterf3`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
-| Aprender e guias | Biology Dictionary (`biology-dictionary`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Aprender e guias | BoccHUD (`bocchud`) | 0 | 1/1 | ok | 100% | Configurar o jogo |
 | Aprender e guias | BuildPrint - Schematics & Printer (Litematica Alternative) (`buildprint`) | 3 | 0/3 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Aprender e guias | Certain Questing Additions (`certain-questing-additions`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
