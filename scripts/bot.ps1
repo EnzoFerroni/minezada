@@ -19,7 +19,10 @@ while ($true) {
         $rodando = [bool](Get-NetTCPConnection -LocalPort $Porta -State Listen -ErrorAction SilentlyContinue)
         # Jogadores online pela ultima resposta do 'list' que o iniciar manda a cada 2 min (-1 = nao sei).
         $jogadores = -1
+        # Pronto = o servidor terminou de abrir (a porta abre antes do mundo carregar).
+        $pronto = $false
         if ($rodando) {
+            $pronto = [bool](Select-String -Quiet -Pattern '\]: Done \(' (Join-Path $root 'server\logs\latest.log') -ErrorAction SilentlyContinue)
             $ult = Select-String -Pattern '\]: There are (\d+) of a max' (Join-Path $root 'server\logs\latest.log') -ErrorAction SilentlyContinue | Select-Object -Last 1
             # So vale resposta de ate 200 s (o list vem a cada 2 min; sem ele a contagem velha nao serve). Hora do log = hora local.
             if ($ult -and $ult.Line -match ' (\d\d:\d\d:\d\d)[.,]\d+\]') {
@@ -27,7 +30,7 @@ while ($true) {
                 if ($idade -ge 0 -and $idade -le 200) { $jogadores = [int]$ult.Matches[0].Groups[1].Value }
             }
         }
-        $r = Invoke-RestMethod "$($seg.URL)/host?nome=pc&rodando=$([int]$rodando)&jogadores=$jogadores" -Headers @{ Authorization = "Bearer $($seg.HOST_TOKEN)" } -TimeoutSec 20
+        $r = Invoke-RestMethod "$($seg.URL)/host?nome=pc&rodando=$([int]$rodando)&pronto=$([int]$pronto)&jogadores=$jogadores" -Headers @{ Authorization = "Bearer $($seg.HOST_TOKEN)" } -TimeoutSec 20
         if ($r.acao) { Add-Content $log "$(Get-Date -Format s) $($r.acao) pedido por $($r.quem)" }
         if ($r.acao -eq 'ligar' -and -not $rodando) {
             Start-Process powershell -ArgumentList '-ExecutionPolicy', 'Bypass', '-File', (Join-Path $root 'scripts\iniciar.ps1'), '-Auto'
