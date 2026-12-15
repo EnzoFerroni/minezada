@@ -49,4 +49,4 @@ Estes arquivos são gerados e a próxima montagem apaga a mudança: `modpack/pac
 | Quem joga | [README](../README.md), [lista de mods](mods.md), [requisitos do computador](requisitos.md) |
 | Quem hospeda | [Hospedar o servidor](hospedar.md), [comandos e whitelist](comandos.md), [bot do Discord](bot.md) |
 | Quem mexe no projeto | [Como mexer no projeto](../.github/CONTRIBUTING.md), [decisões](decisoes.md), [estilo do livro](livro-estilo.md), [cobertura do livro](missoes.md) |
-| Dono | [Manutenção](manutencao.md) |
+| Dono | [Manutenção](manutencao.md), [limites dos serviços](limites.md) |
