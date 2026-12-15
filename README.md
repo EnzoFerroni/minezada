@@ -49,6 +49,8 @@ Abra pelo atalho **Minezada** na Área de Trabalho (no Mac, na Mesa). Não preci
 
 Perdido no jogo? Abra o **livro de missões** pelo botão no inventário.
 
+Ao abrir, o jogo envia ao dono do servidor as peças do computador (processador, memória, vídeo, espaço livre, sistema, tela), o perfil de gráfico, a memória do jogo, a versão do pack e se a última partida travou, com um número aleatório e sem nick, nome ou pastas. Para desligar, crie um arquivo vazio chamado `sem-envio.txt` na pasta `.minecraft` da instância.
+
 ## Deu problema?
 
 | O que aconteceu | O que fazer |

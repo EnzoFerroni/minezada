@@ -87,4 +87,63 @@ confere "opcoes apontam para a pasta, sem repetir" 'grep -q "^resourcePacks:\[\"
 confere "pasta do jogador mantida" '[ -d "$mc/resourcepacks/meu" ] && [ ! -e "$mc/resourcepacks/meu/.minezada-zip" ]'
 confere "pasta de zip que saiu apagada" '[ ! -e "$mc/resourcepacks/velho" ]'
 
+# Pecas do computador: envio em segundo plano para o worker.js de verdade, com o KV na memoria.
+cat > "$tmp/bot.mjs" <<'FIM'
+import { createServer } from 'node:http'
+import { appendFileSync, writeFileSync } from 'node:fs'
+const [, , worker, pasta] = process.argv
+const bot = (await import(worker)).default
+const env = { BOT: { get: async () => null, put: async (k, v) => appendFileSync(`${pasta}/gravado`, `${k} ${v}\n`), list: async () => ({ keys: [] }) } }
+createServer(async (q, s) => {
+  let body = ''
+  for await (const p of q) body += p
+  appendFileSync(`${pasta}/pedidos`, `${q.url}\n`)
+  if (q.url === '/preso') return
+  if (q.url === '/portal') return s.writeHead(200).end('<html>')
+  const r = await bot.fetch(new Request(`http://bot${q.url}`, { method: 'POST', body, headers: { 'content-length': q.headers['content-length'] } }), env, {})
+  s.writeHead(r.status).end()
+}).listen(0, '127.0.0.1', function () { writeFileSync(`${pasta}/porta`, `${this.address().port}\n`) })
+FIM
+node "$tmp/bot.mjs" "file://$raiz/bot/worker.js" "$tmp" &
+no=$!
+trap 'kill $no 2>/dev/null; rm -rf "$tmp"' EXIT
+espera() { for _ in $(seq 1 100); do if eval "$1"; then return 0; fi; sleep 0.1; done; return 1; }
+espera '[ -s "$tmp/porta" ]' || { echo "FALHOU: bot falso nao abriu"; exit 1; }
+base="http://127.0.0.1:$(cat "$tmp/porta")"
+abre() { (cd "$mc" && MINEZADA_BOT="$1" MINEZADA_SEM_PACKWIZ=1 INST_JAVA=/nada /bin/bash minezada.sh); }
+confere "sem MINEZADA_BOT o teste nao envia" '[ ! -e "$mc/.minezada-enviado" ] && [ ! -e "$mc/.minezada-id" ]'
+
+: > "$mc/sem-envio.txt"
+abre "$base/computador"; sleep 1
+confere "sem-envio.txt desliga" '[ ! -e "$tmp/pedidos" ] && [ ! -e "$mc/.minezada-id" ]'
+rm "$mc/sem-envio.txt"
+confere "internet desligada: abre igual" 'abre http://127.0.0.1:1/computador'
+abre "$base/portal"; espera '[ -e "$tmp/pedidos" ]'; sleep 0.5
+confere "resposta que nao e do bot nao conta como enviado" '[ ! -e "$mc/.minezada-enviado" ]'
+SECONDS=0
+abre "$base/preso"
+confere "bot preso nao segura o jogo" '[ $SECONDS -lt 5 ]'
+
+mkdir -p "$mc/logs" "$mc/options-profiles/2 - Leve"
+printf 'renderDistance:6\r\nao:true\r\n' > "$mc/options-profiles/2 - Leve/options.txt"
+printf 'enableShaders=false\nshaderPack=\n' > "$mc/options-profiles/2 - Leve/iris.properties"
+printf 'enableShaders=false\nshaderPack=outro.zip\n' > "$mc/config/iris.properties"
+printf 'renderDistance:6\nao:true\n' >> "$o"
+printf "Can't keep up! 1\nCan't keep up! 2\n" > "$mc/logs/latest.log"
+printf 'modpackVersion = "2026.1.2.3"\n' > "$mc/config/bcc-common.toml"
+printf 'MaxMemAlloc=6144\n' > "$tmp/inst/instance.cfg"
+abre "$base/computador"
+confere "pecas aceitas pelo bot" 'espera "[ -s \"$mc/.minezada-enviado\" ]"'
+cat "$mc/.minezada-enviado" || true
+confere "perfil, memoria, pack, erro e atrasos" 'grep -q "\"jogo_mb\":6144,\"perfil\":\"2 - Leve\",\"pack\":\"2026.1.2.3\",\"erro\":true,\"atrasos\":2}" "$mc/.minezada-enviado"'
+confere "processador, nucleos e memoria lidos" 'grep -qE "\"processador\":\"[^\"]+\",\"nucleos\":[1-9][0-9]*,\"ram_mb\":[1-9]" "$mc/.minezada-enviado"'
+confere "sem nome do usuario nem do computador" '! grep -qiwF -e "$(id -un)" -e "$(hostname -s)" "$mc/.minezada-enviado"'
+# shellcheck disable=SC2034 # usado dentro do eval do confere
+antes="$(grep -c computador "$tmp/pedidos")"
+abre "$base/computador"; sleep 2
+confere "igual nao envia de novo" '[ "$(grep -c computador "$tmp/pedidos")" = "$antes" ]'
+printf 'Stopping!\n' >> "$mc/logs/latest.log"
+abre "$base/computador"
+confere "mudou: envia de novo com o mesmo id" 'espera "grep -q erro.:false \"$mc/.minezada-enviado\"" && [ "$(cut -d" " -f1 "$tmp/gravado" | sort -u | wc -l | tr -d " ")" = 1 ]'
+
 exit $falhou

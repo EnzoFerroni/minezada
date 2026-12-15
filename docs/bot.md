@@ -11,6 +11,7 @@ Liga e fecha o servidor pelo Discord. Roda em um Cloudflare Worker gratis (`bot/
 | `/estado` | lista do bot | Servidor, PC, quantos jogando e bloqueio. |
 | `/permissoes` | lista do bot | Quem pode usar o bot e o que cada um pode. |
 | `/bloquear`, `/liberar` | dono | Impede ou libera o `/ligar`. |
+| `/computadores` | dono | Peças dos computadores que abriram o jogo, do que tem menos memória para o que tem mais. Só o dono vê a resposta. |
 | `/adicionar`, `/remover` | dono | Poe ou tira alguem da lista do bot (escolhe a pessoa no Discord). |
 
 Cada pessoa espera 2 minutos entre um comando e outro. O bot nunca corta a tomada com o PC ligado (acima de 20 W).
@@ -24,6 +25,8 @@ O bot avisa no canal quando o servidor termina de abrir e quando fecha. O dono r
 - Se o PC caiu com o servidor aberto (a trava do Drive ainda e dele), o `bot.ps1` reabre o servidor 3 min depois do login, so se o tunel mostrar que nao ha outro aberto.
 - No Mac, `scripts/bot.sh` roda por um LaunchAgent (`org.minezada.bot`). Ele abre um app pequeno feito com `osacompile`, porque o macOS nao deixa um processo do launchd ler a pasta do Google Drive.
 - Sem noticia do host em 10 min, o `/estado` e o `/ligar` conferem pelo tunel se o servidor esta aberto.
+- `POST /computador` recebe as pecas do `minezada.ps1` e do `minezada.sh`. Nao tem senha (o script e publico), entao o Worker so aceita ate 2048 bytes com os campos exatos de `PECAS`, 40 computadores e uma gravacao a cada 3 h por computador. Guarda no KV por 90 dias, em `computador:<numero aleatorio>`, sem IP.
+- O jogo so envia quando algo mudou ou depois de 30 dias. Desliga com `sem-envio.txt` na pasta `.minecraft`. `MINEZADA_BOT` troca o endereco nos testes.
 - O PC so liga sozinho pela tomada inteligente com "Restore on AC Power Loss" em Power On na BIOS e login automatico do Windows.
 - Desligar o PC depois fica com a tarefa de desligar por ociosidade do host.
 
@@ -34,6 +37,6 @@ Ficam so em `segredos/` no Drive e nos segredos do Worker, nunca no repo:
 - `tuya.txt`: `ACCESS_ID`, `ACCESS_SECRET`, `DEVICE_ID` (projeto da Tuya no data center Western America).
 - `bot-host.txt`: `URL` e `HOST_TOKEN` (aleatorio, so o host usa).
 
-Mudou o codigo: `npx wrangler deploy` dentro de `bot/`.
+Mudou o codigo: `npx wrangler deploy` dentro de `bot/`. Comando novo tambem precisa ser registrado uma vez na API do Discord (`POST /applications/APPLICATION_ID/commands`, com `name`, `description` e `type: 1`).
 
 A contagem de jogadores vem da resposta do `list` que o iniciar manda a cada 2 min; resposta com mais de 200 s nao vale (com `VAZIO_MINUTOS=0` o `/desligar` de amigos fica recusado).

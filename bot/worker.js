@@ -152,6 +152,7 @@ async function comando(env, i, ctx) {
     await env.BOT.put('amigos', JSON.stringify(nova))
     return msg(nome === 'adicionar' ? `<@${alvo}> agora pode usar o bot.` : `<@${alvo}> saiu da lista do bot.`)
   }
+  if (nome === 'computadores') return msg(dono ? await resumoComputadores(env) : 'So o dono usa este comando.', true)
   if (nome === 'permissoes') {
     const nomes = amigos.map((id) => `<@${id}>`).join(', ')
     return msg([
@@ -245,10 +246,57 @@ async function host(req, env, ctx) {
   return json({ acao: p?.acao ?? null, quem: p?.quem ?? null })
 }
 
+// Pecas do computador de cada jogador, mandadas pelo minezada.ps1 e minezada.sh. Sem login: so aceita o formato exato, e o
+// resumo (/computadores) e so do dono. O IP nao e lido nem guardado.
+const texto = (v) => typeof v === 'string' && /^[A-Za-z0-9 ._,()@+/-]{0,80}$/.test(v)
+const inteiro = (max) => (v) => Number.isInteger(v) && v >= 0 && v <= max
+const PECAS = {
+  v: (v) => v === 1,
+  id: (v) => typeof v === 'string' && /^[0-9a-f]{32}$/.test(v),
+  sistema: texto, processador: texto, nucleos: inteiro(1024), ram_mb: inteiro(4194304), video: texto, disco_livre_gb: inteiro(1000000),
+  tela: (v) => typeof v === 'string' && /^(\d{3,5}x\d{3,5})?$/.test(v),
+  jogo_mb: inteiro(4194304), perfil: texto,
+  pack: (v) => typeof v === 'string' && /^[0-9.]{0,20}$/.test(v),
+  erro: (v) => v === null || typeof v === 'boolean',
+  atrasos: (v) => v === null || inteiro(1000000)(v),
+}
+async function computador(req, env) {
+  // Sem tamanho declarado nao le o corpo.
+  const tamanho = Number(req.headers.get('content-length') ?? Infinity)
+  if (!(tamanho <= 2048)) return new Response('', { status: 413 })
+  const c = await req.json().catch(() => null)
+  const campos = Object.keys(PECAS)
+  if (!c || typeof c !== 'object' || Object.keys(c).length !== campos.length || !campos.every((k) => Object.hasOwn(c, k) && PECAS[k](c[k]))) return new Response('', { status: 400 })
+  const { v, id, ...pecas } = c
+  const antes = await env.BOT.get(`computador:${id}`, 'json')
+  // O KV gratis tem 1000 gravacoes por dia, divididas com o /host: 40 computadores, uma gravacao a cada 3 h por computador.
+  // shortcut: a lista do KV demora a atualizar e envios ao mesmo tempo podem passar de 40; usar Durable Object se abusarem.
+  if (antes ? Date.now() - antes.t < 3 * 3600000 : (await env.BOT.list({ prefix: 'computador:' })).keys.length >= 40) return new Response('', { status: 429 })
+  await env.BOT.put(`computador:${id}`, JSON.stringify({ t: Date.now(), ...pecas }), { expirationTtl: 90 * 86400 })
+  return new Response(null, { status: 204 })
+}
+async function resumoComputadores(env) {
+  const { keys } = await env.BOT.list({ prefix: 'computador:' })
+  const todos = (await Promise.all(keys.map(async (k) => ({ id: k.name.slice(11, 15), ...(await env.BOT.get(k.name, 'json')) })))).filter((c) => c.t)
+  if (!todos.length) return 'Nenhum computador enviou as pecas ainda.'
+  const gb = (mb) => Math.round(mb / 102.4) / 10
+  // Menos memoria primeiro: o mais fraco define a meta do pack.
+  const linhas = todos.sort((a, b) => a.ram_mb - b.ram_mb).map((c) => [
+    c.id, c.sistema, c.processador, `${c.nucleos} nucleos`, `${gb(c.ram_mb)} GB`, c.video, c.tela, `${c.disco_livre_gb} GB livres`,
+    `jogo ${gb(c.jogo_mb)} GB`, c.perfil, c.pack, c.erro ? 'fechou com erro' : '', c.atrasos ? `${c.atrasos} atrasos` : '',
+    `ha ${Math.floor((Date.now() - c.t) / 86400000)} d`,
+  ].filter(Boolean).join(' | '))
+  // O Discord aceita 2000 caracteres por mensagem.
+  let r = `${todos.length} computadores:`, n = 0
+  for (const l of linhas) { if (r.length + l.length > 1900) break; r += `\n${l}`; n++ }
+  return n < linhas.length ? `${r}\ne mais ${linhas.length - n}.` : r
+}
+
 export default {
   async fetch(req, env, ctx) {
     const u = new URL(req.url)
     if (u.pathname === '/host' && req.method === 'GET') return host(req, env, ctx)
+    if (u.pathname === '/computador' && req.method === 'POST') return computador(req, env)
     if (u.pathname !== '/' || req.method !== 'POST') return new Response('', { status: 404 })
     const corpo = await req.text()
     if (!(await assinaturaOk(req, corpo, env))) return new Response('assinatura invalida', { status: 401 })

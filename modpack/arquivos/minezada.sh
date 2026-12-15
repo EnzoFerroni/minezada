@@ -310,5 +310,58 @@ if command -v unzip > /dev/null; then
     if [ -f "$d/.minezada-zip" ] && [ ! -f "$d.zip" ]; then rm -rf "$d"; fi
   done
 fi
+# Pecas do computador para o bot (so o dono ve), para ajustar o pack a quem joga. Sem nick, nome do computador, pastas ou
+# numero de serie. Desliga com um arquivo sem-envio.txt nesta pasta. Formato conferido em bot/worker.js; o minezada.ps1 manda igual.
+bot="${MINEZADA_BOT:-}"
+[ -n "$bot${CI:-}${MINEZADA_SEM_PACKWIZ:-}" ] || bot=https://bot.minezada.dpdns.org/computador
+if [ -n "$bot" ] && [ ! -e sem-envio.txt ]; then
+  # Log e opcoes antes de o jogo abrir, porque ele troca o log.
+  erro=null atrasos=null
+  if [ -f logs/latest.log ]; then
+    erro=true
+    ! grep -q 'Stopping!' logs/latest.log || erro=false
+    atrasos="$(grep -c "Can't keep up" logs/latest.log || true)"
+  fi
+  shader() { tr -d '\r' < "$1" 2>/dev/null | awk -F= '$1 == "enableShaders" { e = $2 } $1 == "shaderPack" { s = $2 } END { print (e == "true") ? s : "" }'; }
+  perfil=personalizado
+  for p in options-profiles/*/; do
+    [ -f "$p/options.txt" ] && [ -f "$p/iris.properties" ] || continue
+    if [ -z "$(tr -d '\r' < "$p/options.txt" | grep -vxFf <(tr -d '\r' < options.txt))" ] \
+      && [ "$(shader "$p/iris.properties")" = "$(shader config/iris.properties)" ]; then perfil="$(basename "$p")"; break; fi
+  done
+  (
+    set +e
+    export LC_ALL=C
+    texto() { tr '[]\n' '() ' | tr -cd 'A-Za-z0-9 ._,()@+/-' | sed 's/  */ /g; s/^ //' | cut -c1-80 | sed 's/ $//'; }
+    numero() { case "$1" in '' | *[!0-9]*) echo 0 ;; *) echo "$1" ;; esac; }
+    if [ "$(uname -s)" = "Darwin" ]; then
+      sistema="macOS $(sw_vers -productVersion)"
+      cpu="$(sysctl -n machdep.cpu.brand_string)"
+      nucleos="$(sysctl -n hw.logicalcpu)"
+      ram="$(($(sysctl -n hw.memsize) / 1048576))"
+      telas="$(system_profiler SPDisplaysDataType)"
+      video="$(printf '%s\n' "$telas" | sed -n 's/^ *Chipset Model: //p')"
+      tela="$(printf '%s\n' "$telas" | awk '/Resolution:/ { r = $2 "x" $4; if (!t) t = r } /Main Display: Yes/ { t = r } END { print t }')"
+    else
+      sistema="$(. /etc/os-release && echo "$PRETTY_NAME")"
+      cpu="$(sed -n 's/^model name[^:]*: //p' /proc/cpuinfo | head -n 1)"
+      nucleos="$(getconf _NPROCESSORS_ONLN)"
+      ram="$(awk '/^MemTotal:/ { print int($2 / 1024) }' /proc/meminfo)"
+      video="$(lspci | sed -nE 's/^.*(VGA compatible|3D|Display) controller: //p')"
+      tela="$(cat /sys/class/drm/*/modes | head -n 1)"
+    fi
+    case "$tela" in *[!0-9x]* | x* | *x | *x*x*) tela='' ;; esac
+    grep -qE '^[0-9a-f]{32}$' .minezada-id || od -An -N16 -tx1 /dev/urandom | tr -d ' \n' > .minezada-id
+    corpo="$(printf '{"v":1,"id":"%s","sistema":"%s","processador":"%s","nucleos":%s,"ram_mb":%s,"video":"%s","disco_livre_gb":%s,"tela":"%s","jogo_mb":%s,"perfil":"%s","pack":"%s","erro":%s,"atrasos":%s}' \
+      "$(cat .minezada-id)" "$(echo "$sistema $(uname -m)" | texto)" "$(echo "$cpu" | texto)" "$(numero "$nucleos")" "$(numero "$ram")" \
+      "$(echo "$video" | awk 'NF { printf "%s%s", s, $0; s = " + " }' | texto)" "$(df -Pk . | awk 'NR == 2 { print int($4 / 10485760) * 10 }')" "$tela" \
+      "$(numero "$(sed -n 's/^MaxMemAlloc=//p' "$inst/instance.cfg" | tr -d '\r')")" "$(echo "$perfil" | texto)" \
+      "$(sed -n 's/^modpackVersion = "\([0-9.]*\)".*/\1/p' config/bcc-common.toml)" "$erro" "$atrasos")"
+    # Igual ao ultimo aceito: so de novo depois de 30 dias (o bot esquece quem some por 90).
+    if [ "$(cat .minezada-enviado)" = "$corpo" ] && [ -n "$(find .minezada-enviado -mtime -30)" ]; then exit; fi
+    [ "$(curl -s --max-time 8 -o /dev/null -w '%{http_code}' -H 'content-type: application/json' --data "$corpo" "$bot")" = 204 ] \
+      && printf '%s\n' "$corpo" > .minezada-enviado
+  ) < /dev/null > /dev/null 2>&1 &
+fi
 exit 0
 }
