@@ -1,0 +1,3 @@
+[gameplay]
+	# Sem o livro do Tinkers no inventario ao entrar.
+	shouldSpawnWithTinkersBook = false

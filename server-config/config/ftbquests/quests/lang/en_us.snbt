@@ -120,9 +120,6 @@
 	quest.664F6D458BB6D586.title: "Teclas"
 	quest.664F6D458BB6D586.quest_subtitle: "Opções > Controles"
 	quest.664F6D458BB6D586.quest_desc: ["Muitos mods usam teclas. Em &eOpções > Controles > Teclas&r tem busca por nome ou pela própria tecla.", "", "O pack já tirou os conflitos: a ação mais usada fica na tecla sozinha e as outras com &eAlt&r ou &eShift&r.", "", "Clique em &aConcluir&r."]
-	quest.207E1BAD8B7FB39B.title: "Ver mais longe"
-	quest.207E1BAD8B7FB39B.quest_subtitle: "Distant Horizons"
-	quest.207E1BAD8B7FB39B.quest_desc: ["O &aDistant Horizons&r desenha montanhas lá no horizonte. É opcional: o instalador pergunta na primeira vez.", "", "No PC fica bonito com shader. &cNo Mac fica desligado&r, porque ele fechou o jogo nos testes.", "", "Clique em &aConcluir&r."]
 	quest.2E7A69AA5A3421DE.title: "Opções de cada mod"
 	quest.2E7A69AA5A3421DE.quest_subtitle: "Opções > Mods"
 	quest.2E7A69AA5A3421DE.quest_desc: ["Quase todo mod tem opções. No menu, &eMods&r lista todos; escolha um e clique em &eConfig&r.", "", "Mudou algo e ficou estranho? Rode o comando de jogar de novo: ele reaplica o que o pack precisa.", "", "Clique em &aConcluir&r."]
@@ -3088,10 +3085,10 @@
 	quest.1B916D88A6AFD4AA.quest_desc: ["Todas as estruturas. Todas as missões deste capítulo são opcionais e cada uma dá uma sacola.  Passe o mouse nas tarefas para ver o nome de cada coisa.  Clique em &aConcluir&r."]
 	quest.44FF2E507FEFCBF6.title: "ad_astra"
 	quest.44FF2E507FEFCBF6.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
-	quest.352F28750B694275.title: "Aether Villages"
-	quest.352F28750B694275.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (1)."]
 	quest.6383E6086CC0E5D0.title: "The Aether"
 	quest.6383E6086CC0E5D0.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (4)."]
+	quest.352F28750B694275.title: "Aether Villages"
+	quest.352F28750B694275.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (1)."]
 	quest.1E2333CD5A605942.title: "Aquamirae"
 	quest.1E2333CD5A605942.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (6)."]
 	quest.5365F0CA96BFD100.title: "Beautify"
@@ -3154,10 +3151,10 @@
 	quest.14CE66E118CA7232.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
 	quest.13ACB67D31AC9D15.title: "Ribbits"
 	quest.13ACB67D31AC9D15.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (1)."]
-	quest.6AC3AF4935F333E1.title: "Structory: Towers"
-	quest.6AC3AF4935F333E1.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
 	quest.41E8EC501B9AF713.title: "Structory"
 	quest.41E8EC501B9AF713.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
+	quest.6AC3AF4935F333E1.title: "Structory: Towers"
+	quest.6AC3AF4935F333E1.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
 	quest.3AF1549F613BDDF4.title: "Supplementaries"
 	quest.3AF1549F613BDDF4.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (2)."]
 	quest.72513E9A88F8BE92.title: "Neo Tinkers'"

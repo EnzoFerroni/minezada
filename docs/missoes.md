@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-74 capitulos, 1361 missoes. Mods: 212 ok, 0 abaixo da meta, 0 faltando, 135 sem necessidade de missao. Traducao: 6 mods abaixo de 100% em pt-BR.
+74 capitulos, 1360 missoes. Mods: 211 ok, 0 abaixo da meta, 0 faltando, 126 sem necessidade de missao. Traducao: 0 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -11,7 +11,6 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Categoria | Mod | Itens | Missoes/meta | Status | pt-BR | Capitulos |
 |---|---|---|---|---|---|---|
 | Aprender e guias | Advanced Loot Info (ALI) (`advanced-loot-info`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
-| Aprender e guias | Advanced Worldgen Info (AWI) (`advanced-worldgen-info`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Akashic Tome (`akashic-tome`) | 1 | 1/1 | ok | 100% | Primeiros passos |
 | Aprender e guias | AppleSkin (`appleskin`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Aprender e guias | Araxer's Bestiary (`araxers-bestiary`) | 1 | 0/3 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
@@ -19,7 +18,6 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | Better Advancements (`better-advancements`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Aprender e guias | Better Search (`bettersearch`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Aprender e guias | BetterF3 (`betterf3`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
-| Aprender e guias | Biology Dictionary (`biology-dictionary`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Aprender e guias | BoccHUD (`bocchud`) | 0 | 1/1 | ok | 100% | Configurar o jogo |
 | Aprender e guias | BuildPrint - Schematics & Printer (Litematica Alternative) (`buildprint`) | 3 | 0/3 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Aprender e guias | Certain Questing Additions (`certain-questing-additions`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
@@ -30,7 +28,6 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | Create: SchematicChecker (`createschematicchecker`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Aprender e guias | Durability Tooltip (`durability-tooltip`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Enchantment Descriptions (`enchantment-descriptions`) | 0 | 1/1 | ok | 100% | Utilidades 1: mineração e ajudas |
-| Aprender e guias | ExtraQuests [FTB Quests] (`extraquests`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Aprender e guias | Fast IP Ping (`fast-ip-ping`) | 0 | 0/1 | nao precisa (ajuda no JEI) | - |  |
 | Aprender e guias | Field Guide (`field-guide`) | 3 | 41/3 | ok | 100% | Animais, Bichos do mundo 1: domar e caçar, Construir 2: enfeites e blocos, Cozinha e fazenda 1: o básico, Estrela da Minezada, Primeiros passos, Volta ao mundo |
 | Aprender e guias | FTB Filter System (`cf:943925`) | 1 | 0/3 | nao precisa (biblioteca) | 100% |  |
@@ -40,7 +37,6 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | FTB Teams (NeoForge) (`cf:404468`) | 0 | 0/1 | nao precisa (biblioteca) | 100% |  |
 | Aprender e guias | FTB XMod Compat (`cf:889915`) | 0 | 5/1 | ok | - | Explorar, Primeiros passos |
 | Aprender e guias | Guide Shelf (`guide-shelf`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
-| Aprender e guias | GuideME (`guideme`) | 1 | 0/3 | nao precisa (biblioteca) | 100% |  |
 | Aprender e guias | Item Descriptions (`item-descriptions`) | 1 | 1/1 | ok | 100% | Primeiros passos |
 | Aprender e guias | Jade Addons (Neo/Forge) (`jade-addons-forge`) | 0 | 1/1 | ok | 100% | Primeiros passos |
 | Aprender e guias | Jade 🔍 (`jade`) | 0 | 1/1 | ok | 100% | Primeiros passos |
@@ -60,9 +56,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | Just Enough Professions (JEP) (`just-enough-professions-jep`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Repair Materials (JERM) (`jerm`) | 0 | 0/1 | nao precisa (ajuda no JEI) | - |  |
 | Aprender e guias | Just Enough Resources (JER) (`just-enough-resources-jer`) | 0 | 1/1 | ok | 100% | Utilidades 1: mineração e ajudas |
-| Aprender e guias | Just Enough Structures (`just-enough-structures`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Mekanism: Ponders (`mekanism-ponders`) | 0 | 88/1 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores, Minério multiplicado |
-| Aprender e guias | Modonomicon (`modonomicon`) | 1 | 0/3 | nao precisa (biblioteca) | 100% |  |
 | Aprender e guias | More Overlays Updated (`more-overlays-updated`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | NetherPortalFix (`netherportalfix`) | 0 | 0/1 | nao precisa (ajuda no JEI) | - |  |
 | Aprender e guias | Searchables (`searchables`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
@@ -139,8 +133,8 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Construção e decoração | Macaw's Trapdoors (`macaws-trapdoors`) | 199 | 2/2 | ok | 100% | Construir 2: enfeites e blocos |
 | Construção e decoração | Macaw's Windows (`macaws-windows`) | 315 | 10/2 | ok | 100% | Construir, Decorar 2: telhados, janelas e vidros |
 | Construção e decoração | MrCrayfish's Furniture Mod: Refurbished (`cf:897116`) | 473 | 12/10 | ok | 100% | Construir, Cozinha e fazenda 1: o básico, Primeiros passos |
-| Construção e decoração | Rechiseled (`rechiseled`) | 2698 | 2/2 | ok | 89% | Construir 2: enfeites e blocos |
-| Construção e decoração | Supplementaries (`supplementaries`) | 305 | 18/10 | ok | 99% | Construir 2: enfeites e blocos, Cozinha e fazenda 1: o básico, Primeiros passos, Volta ao mundo |
+| Construção e decoração | Rechiseled (`rechiseled`) | 2698 | 2/2 | ok | 100% | Construir 2: enfeites e blocos |
+| Construção e decoração | Supplementaries (`supplementaries`) | 305 | 18/10 | ok | 100% | Construir 2: enfeites e blocos, Cozinha e fazenda 1: o básico, Primeiros passos, Volta ao mundo |
 | Construção e decoração | Supplementaries Squared (`supplementaries-squared`) | 55 | 15/5 | ok | 100% | Construir 2: enfeites e blocos, Cozinha e fazenda 1: o básico, Primeiros passos |
 | Construção e decoração | Twigs (`twigs`) | 260 | 5/5 | ok | 100% | Construir 2: enfeites e blocos |
 | Construção e decoração | Underlay (`underlay`) | 1 | 1/1 | ok | 100% | Construir 2: enfeites e blocos |
@@ -188,7 +182,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Estruturas | Formations Nether (`formations-nether`) | 0 | 1/1 | ok | - | Nether e End |
 | Estruturas | MES - Moog's End Structures (`mes-moogs-end-structures`) | 0 | 1/1 | ok | 100% | Nether e End |
 | Estruturas | MMV - Moog's Missing Villages (`mmv-moogs-missing-villages`) | 0 | 1/1 | ok | 100% | Explorar |
-| Estruturas | MNS - Moog's Nether Structures (`mns-moogs-nether-structures`) | 0 | 1/1 | ok | 25% | Nether e End |
+| Estruturas | MNS - Moog's Nether Structures (`mns-moogs-nether-structures`) | 0 | 1/1 | ok | 100% | Nether e End |
 | Estruturas | MP - Moog's Paths (`mp-moogs-paths`) | 0 | 1/1 | ok | 100% | Explorar |
 | Estruturas | MVS - Moog's Voyager Structures (`moogs-voyager-structures`) | 0 | 1/1 | ok | 100% | Pelo mundo |
 | Estruturas | Repurposed Structures - Neoforge/Forge (`repurposed-structures-forge`) | 0 | 1/1 | ok | 100% | Nether e End |
@@ -210,7 +204,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Ferramentas | Aperture Innovations - Portal Gun (`aperture-innovations`) | 21 | 3/3 | ok | 100% | Utilidades 2: trocas, vilas e música |
 | Ferramentas | FTB Ultimine (NeoForge) (`cf:386134`) | 1 | 2/2 | ok | 100% | Utilidades 1: mineração e ajudas |
 | Ferramentas | Neo Mantle (`cf:1809664`) | 0 | 0/1 | nao precisa (biblioteca) | - |  |
-| Ferramentas | Neo Tinkers' (`cf:1809650`) | 762 | 74/10 | ok | 77% | Dimensões, Estrela da Minezada, Tinkers 1: ferramentas, Tinkers 2: Nether e slime, Twilight Forest, Twilight Forest 2: torres e gelo |
+| Ferramentas | Neo Tinkers' (`cf:1809650`) | 762 | 74/10 | ok | 100% | Dimensões, Estrela da Minezada, Tinkers 1: ferramentas, Tinkers 2: Nether e slime, Twilight Forest, Twilight Forest 2: torres e gelo |
 | Interface e controles | Chat Heads (`chat-heads`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
 | Interface e controles | Controlling (`controlling`) | 0 | 2/1 | ok | 100% | Configurar o jogo, Primeiros passos |
 | Interface e controles | Cubes Without Borders (`cubes-without-borders`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
@@ -247,7 +241,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Mobs e animais | Nyf's Spiders (`nyfs-spiders`) | 0 | 1/1 | ok | - | Bichos do mundo 2: monstros e perigos |
 | Mobs e animais | Ribbits (`ribbits`) | 20 | 14/3 | ok | 100% | Animais, Bichos do mundo 1: domar e caçar, Estrela da Minezada, Pelo mundo |
 | Mobs e animais | Vanilla Backport (`vanillabackport`) | 310 | 11/10 | ok | 100% | Explorar |
-| Mobs e animais | Variants&Ventures (`variants-and-ventures`) | 4 | 3/3 | ok | 89% | Bichos do mundo 2: monstros e perigos |
+| Mobs e animais | Variants&Ventures (`variants-and-ventures`) | 4 | 3/3 | ok | 100% | Bichos do mundo 2: monstros e perigos |
 | Mobs e animais | VillagersPlus (`villagersplus`) | 18 | 3/3 | ok | 100% | Utilidades 2: trocas, vilas e música |
 | Qualidade de vida | Bartering Station (`bartering-station`) | 1 | 3/3 | ok | 100% | Utilidades 2: trocas, vilas e música |
 | Qualidade de vida | Better Beds (`better-beds`) | 0 | 1/1 | ok | - | Utilidades 1: mineração e ajudas |
@@ -290,11 +284,8 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Tecnologia | Mekanism Tools (`cf:268567`) | 72 | 67/5 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores, Minério multiplicado |
 | Visual e ambiente | 3D Skin Layers (`3dskinlayers`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
 | Visual e ambiente | [EMF] Entity Model Features (`entity-model-features`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
-| Visual e ambiente | AmbientSounds (`ambientsounds`) | 0 | 0/1 | nao precisa (visual ou som) | - |  |
-| Visual e ambiente | Distant Horizons (`distanthorizons`) | 0 | 1/1 | ok | 100% | Configurar o jogo |
 | Visual e ambiente | Fresh Animations (`fresh-animations`) | 0 | 1/1 | ok | - | Configurar o jogo |
 | Visual e ambiente | Hats Renewed (`hats-renewed`) | 1 | 3/3 | ok | 100% | Explorar |
 | Visual e ambiente | Not Enough Animations (`not-enough-animations`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
-| Visual e ambiente | Sodium Dynamic Lights (`sodium-dynamic-lights`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 55% |  |
-| Visual e ambiente | Sound Physics Remastered (`sound-physics-remastered`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
+| Visual e ambiente | Sodium Dynamic Lights (`sodium-dynamic-lights`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Visual e ambiente | Traveler's Titles (`travelers-titles`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
