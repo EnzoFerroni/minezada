@@ -85,8 +85,8 @@ h2 { margin: 0 0 12px; font-size: 22px; font-weight: 600; color: var(--texto); }
 .sinal.on i { background: var(--verde); }
 
 /* mapa */
-#mapa { position: relative; height: 62vh; min-height: 320px; overflow: hidden; background: #22262b; }
-#mapa iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+#mapa-quadro { position: relative; height: 62vh; min-height: 320px; overflow: hidden; background: #22262b; }
+#mapa-quadro iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 #mundos, #camadas { margin: 8px 0; }
 img[src^="icones/"] { image-rendering: pixelated; }
 #camadas .botao img { width: 16px; height: 16px; vertical-align: -3px; margin-right: 4px; image-rendering: pixelated; }
@@ -156,7 +156,49 @@ img[src^="icones/"] { image-rendering: pixelated; }
 .nivel { color: #80ff20; font-size: 20px; text-shadow: 2px 2px 0 #1f3f00; }
 .dim { font-size: 15px; padding: 1px 6px; border: 2px solid #000; color: #fff; text-shadow: 1px 1px 0 #000; }
 .dim.superficie { background: #4f8a2a; } .dim.nether { background: #8a1f1f; } .dim.end { background: #5a2a8a; }
+.dim.aether { background: #3f7fb5; } .dim.twilight { background: #2f6b5a; } .dim.undergarden { background: #6a5a1f; }
+.dim.otherside { background: #0d4a55; } .dim.espaco { background: #2a2f4a; }
 .vazio-msg { color: #555; }
+
+/* abas: cada uma tem link proprio (#ranking), e o painel da aba fechada fica escondido */
+.abas { position: sticky; top: 0; z-index: 5; display: flex; gap: 6px; overflow-x: auto; margin: 0 -16px 18px; padding: 10px 16px; background: rgba(0, 0, 0, .72); scrollbar-width: none; }
+.abas a { flex: none; text-decoration: none; }
+.abas a[aria-current="page"] { background: #5d8a3a; box-shadow: inset 2px 2px 0 #8fc068, inset -2px -3px 0 #3c5d22; }
+.abas .salvo { flex: none; margin-left: auto; align-self: center; padding-left: 12px; font-size: 15px; color: #d8d8d8; }
+[data-aba].fechada { display: none; }
+h3.grupo { margin: 20px 0 10px; font-size: 18px; font-weight: 600; }
+
+/* quadro de medalhas e ranking completo */
+.medalhas { width: 100%; border-collapse: collapse; background: #1e1e1e; border: 2px solid #000; color: var(--branco); text-shadow: 2px 2px 0 #000; }
+.medalhas th { font-weight: 400; font-size: 15px; color: var(--cinza); }
+.medalhas th, .medalhas td { padding: 6px 10px; text-align: right; }
+.medalhas th:nth-child(2), .medalhas td:nth-child(2) { text-align: left; width: 100%; }
+.medalhas tr + tr td { border-top: 1px solid #3a3a3a; }
+.medalhas img { width: 24px; height: 24px; vertical-align: -5px; margin-right: 8px; }
+.medalhas .pontos { color: var(--amarelo); }
+.medalha { display: inline-block; width: 14px; height: 14px; border: 2px solid #000; vertical-align: -2px; }
+.medalha.m1 { background: #f5c542; } .medalha.m2 { background: #cfd4da; } .medalha.m3 { background: #c47a3a; }
+.conquista details { grid-column: 1 / -1; font-size: 15px; color: var(--cinza); }
+.conquista summary { cursor: pointer; }
+.conquista ol { margin: 6px 0 0; padding-left: 34px; max-height: 220px; overflow-y: auto; }
+
+/* jogador fechado mostra so o cabecalho */
+.jogador > summary { list-style: none; cursor: pointer; margin: 0; }
+.jogador > summary::-webkit-details-marker { display: none; }
+.jogador[open] > summary { margin-bottom: 10px; }
+.jogador > summary::after { content: "+"; margin-left: auto; font-size: 24px; }
+.jogador[open] > summary::after { content: "-"; }
+
+/* bichos por dono */
+.dono { margin-top: 12px; padding: 12px; background: #b5b5b5; border: 2px solid #000; box-shadow: inset 2px 2px 0 #e0e0e0, inset -2px -2px 0 #6a6a6a; }
+.dono .cab { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; font-size: 20px; font-weight: 600; }
+.dono .cab img { width: 32px; height: 32px; }
+.dono .cab span { font-size: 15px; font-weight: 400; color: #4a4a4a; }
+.especies { display: flex; flex-wrap: wrap; gap: 6px; }
+.especies span { padding: 4px 8px; background: #1e1e1e; border: 2px solid #000; color: var(--branco); font-size: 16px; text-shadow: 2px 2px 0 #000; }
+.especies b { color: var(--amarelo); font-weight: 400; }
+.especies i { color: var(--cinza); font-style: normal; }
+#mundos .separador { align-self: center; padding: 0 4px; font-size: 15px; color: #555; }
 
 /* como entrar e novidades */
 .entrar code { display: block; margin: 6px 0; padding: 6px 8px; background: #1e1e1e; color: var(--verde); border: 2px solid #000; overflow-x: auto; white-space: pre; font: inherit; font-size: 16px; }
@@ -182,55 +224,72 @@ img[src^="icones/"] { image-rendering: pixelated; }
     <div class="extra" id="servidor-extra"></div>
   </div>
 
-  <section class="painel entrar">
+  <nav class="abas" id="abas" aria-label="Partes da página">
+    <a class="botao" href="#inicio">Início</a>
+    <a class="botao" href="#jogadores">Jogadores</a>
+    <a class="botao" href="#ranking">Ranking</a>
+    <a class="botao" href="#bichos">Bichos</a>
+    <a class="botao" href="#mapa">Mapa</a>
+    <a class="botao" href="mods.html">Mods</a>
+    <span class="salvo" id="salvo"></span>
+  </nav>
+
+  <section class="painel entrar" data-aba="inicio">
     <div>Endereço: <span class="end" id="entrar-end">minezada.dpdns.org</span> <button class="botao" id="copiar">Copiar</button></div>
     <p class="nota">Primeira vez? Rode o comando de instalação do <a href="https://github.com/EnzoFerroni/minezada#readme">README</a> uma vez. Depois é só abrir o atalho Minezada.</p>
   </section>
 
-  <section class="painel">
-    <h2>Mapa do mundo</h2>
-    <div class="controles" id="mundos"></div>
-    <div id="mapa" class="slot"><iframe id="mapa-frame" src="mapa/" title="Mapa do mundo (BlueMap)"></iframe></div>
-    <p id="mapa-3d" hidden style="text-align:center"><button class="botao" id="ver-3d" aria-pressed="true">3D em tempo real</button> <button class="botao" id="ver-marcas" aria-pressed="false">Mapa com marcadores</button> <a class="nota" href="https://mapa.minezada.dpdns.org/" target="_blank" rel="noopener">abrir em tela cheia</a></p>
-    <div class="controles" id="camadas"></div>
-    <p class="nota">Arraste para mover; roda do mouse ou dois dedos para aproximar. Os botões ligam e desligam o que aparece. <a href="mapa/">Abrir em tela cheia</a>.</p>
-  </section>
-
-  <section class="painel">
-    <h2>Jogadores</h2>
-    <div class="conquistas" id="conquistas"></div>
-    <div class="jogadores" id="jogadores"></div>
-  </section>
-
-  <section class="painel" id="bichos-painel" hidden>
-    <h2>Bichos da galera</h2>
-    <div class="conquistas" id="bichos"></div>
-  </section>
-
-  <section class="painel" id="diario-painel" hidden>
+  <section class="painel" id="diario-painel" data-aba="inicio" hidden>
     <h2>Diário</h2>
     <ol class="diario" id="diario"></ol>
     <button class="botao" id="diario-mais" hidden>Ver tudo</button>
   </section>
 
-  <section class="painel">
+  <section class="painel" data-aba="inicio">
     <h2>Horas ligado por dia</h2>
     <div id="grafico" class="slot"><canvas id="barras"></canvas></div>
     <div class="eixo"><span id="eixo-ini"></span><span id="eixo-fim"></span></div>
     <p class="nota" id="hist-nota"></p>
   </section>
 
-  <section class="painel">
+  <section class="painel" data-aba="inicio">
     <h2>Novidades <span id="novidades-versao" class="nota" style="margin:0"></span></h2>
     <div class="novidades" id="novidades">Carregando…</div>
     <p class="nota"><a href="https://github.com/EnzoFerroni/minezada/releases">Todas as versões</a></p>
   </section>
 
-  <section class="painel">
+  <section class="painel" data-aba="inicio">
     <h2>Mods do pack</h2>
     <p class="nota" style="margin:0 0 12px">O que tem no jogo, com foto e explicação de cada mod.</p>
     <a class="botao" href="mods.html" style="text-decoration:none">Ver a lista de mods</a>
   </section>
+  <section class="painel" data-aba="jogadores">
+    <h2>Jogadores</h2>
+    <p class="nota" style="margin:0">Clique em um jogador para ver os números dele.</p>
+    <div class="jogadores" id="lista-jogadores"></div>
+  </section>
+
+  <section class="painel" data-aba="ranking">
+    <h2>Quadro de medalhas</h2>
+    <div id="medalhas"></div>
+    <p class="nota">1º lugar vale 4 pontos, 2º vale 2 e 3º vale 1, em cada categoria abaixo. Mortes não contam.</p>
+    <div id="categorias"></div>
+  </section>
+
+  <section class="painel" data-aba="bichos">
+    <h2>Bichos da galera</h2>
+    <div id="lista-bichos"><p class="vazio-msg">Ninguém domesticou um bicho ainda.</p></div>
+  </section>
+
+  <section class="painel" data-aba="mapa">
+    <h2>Mapa do mundo</h2>
+    <div class="controles" id="mundos"></div>
+    <div id="mapa-quadro" class="slot"><iframe id="mapa-frame" title="Mapa do mundo (BlueMap)"></iframe></div>
+    <p id="mapa-3d" hidden style="text-align:center"><button class="botao" id="ver-3d" aria-pressed="true">3D em tempo real</button> <button class="botao" id="ver-marcas" aria-pressed="false">Mapa com marcadores</button> <a class="nota" href="https://mapa.minezada.dpdns.org/" target="_blank" rel="noopener">abrir em tela cheia</a></p>
+    <div class="controles" id="camadas"></div>
+    <p class="nota">Arraste para mover; roda do mouse ou dois dedos para aproximar. Os botões ligam e desligam o que aparece. <a href="mapa/">Abrir em tela cheia</a>.</p>
+  </section>
+
   <p class="nota" style="text-align:center">Ícones: texturas do Minecraft (Mojang). Mapa: <a href="https://bluemap.bluecolored.de/">BlueMap</a>.</p>
 </main>
 <div id="tooltip"></div>
@@ -302,6 +361,7 @@ function ceu(e, grama, tema) {
     document.getElementById("clima").textContent = tema === "nether" ? `Dia ${e.dia} · alguém ficou no Nether` : tema === "end" ? `Dia ${e.dia} · alguém ficou no End`
       : `Dia ${e.dia} · ${nomeHora(t)} · ${trovoada ? "trovoada" : chuva ? "chovendo" : noite ? fases[e.lua] : "céu limpo"}`;
     document.getElementById("quando").textContent = `como o mundo ficou no último salvamento, em ${new Date(e.salvo_em_ms).toLocaleString("pt-BR", { dateStyle: "short", timeStyle: "short", timeZone: "America/Sao_Paulo" })}`;
+    document.getElementById("salvo").textContent = `Mundo salvo ${ha(e.salvo_em_ms)}`;
     if (e.dragao_derrotado) document.getElementById("dragao").hidden = false;
   }
   const imgGrama = new Image(); imgGrama.src = grama;
@@ -485,7 +545,16 @@ const stats = [
   ["dormiu", "cama", "Noites dormidas", num],
   ["baus_abertos", "bau", "Baús abertos", num],
 ];
-const conquistas = ["horas", "mortes", "diamantes", "km_a_pe", "mobs", "minerados", "peixes", "trocas"];
+// Categorias do ranking por tema. Mortes aparece, mas nao da medalha.
+stats.push(["coracoes_causados", "espada", "Dano causado", v => `${num(Math.round(v))} corações`], ["km_total", "barco", "Distância total", v => `${num(v)} km`]);
+const temasDoRanking = [
+  ["Combate", ["mobs", "coracoes_causados", "mortes"]],
+  ["Mineração e construção", ["minerados", "diamantes", "fabricados"]],
+  ["Exploração", ["km_total", "km_a_pe", "baus_abertos", "pulos"]],
+  ["Fazenda e vila", ["animais_cruzados", "peixes", "trocas"]],
+  ["Vida no mundo", ["horas", "dormiu"]],
+];
+const semMedalha = ["mortes"];
 
 // A barra de 10 coracoes (ou coxas) do jogo: cheio, meio ou vazio.
 function barra(valor, cheio, vazio, titulo) {
@@ -497,53 +566,88 @@ function barra(valor, cheio, vazio, titulo) {
   }
   return `<div class="barra" title="${titulo}">${h}</div>`;
 }
-const nomesDim = { "minecraft:overworld": ["superficie", "na Superfície"], "minecraft:the_nether": ["nether", "no Nether"], "minecraft:the_end": ["end", "no End"] };
+// Dimensao -> [cor, como aparece depois de "saiu"]. Mesmos nomes do mapa (scripts/MapaBlueMap.java).
+const nomesDim = {
+  "minecraft:overworld": ["superficie", "na Superfície"], "minecraft:the_nether": ["nether", "no Nether"], "minecraft:the_end": ["end", "no End"],
+  "aether:the_aether": ["aether", "no Aether"], "twilightforest:twilight_forest": ["twilight", "na Twilight Forest"],
+  "undergarden:undergarden": ["undergarden", "no Undergarden"], "deeperdarker:otherside": ["otherside", "no Otherside"],
+  "ad_astra:moon": ["espaco", "na Lua"], "ad_astra:mars": ["espaco", "em Marte"], "ad_astra:venus": ["espaco", "em Vênus"],
+  "ad_astra:mercury": ["espaco", "em Mercúrio"], "ad_astra:glacio": ["espaco", "em Glacio"],
+  "ad_astra:earth_orbit": ["espaco", "na órbita da Terra"], "ad_astra:moon_orbit": ["espaco", "na órbita da Lua"],
+  "ad_astra:mars_orbit": ["espaco", "na órbita de Marte"], "ad_astra:venus_orbit": ["espaco", "na órbita de Vênus"],
+  "ad_astra:mercury_orbit": ["espaco", "na órbita de Mercúrio"], "ad_astra:glacio_orbit": ["espaco", "na órbita de Glacio"],
+};
 function barras(s) {
   if (!s) return "";
-  const [cls, onde] = nomesDim[s.dimensao] || ["superficie", s.dimensao.replace(/^[a-z_]+:/, "")];
+  const [cls, onde] = nomesDim[s.dimensao] || ["espaco", `em ${traduz(s.dimensao)}`];
   return `<div class="barras">${barra(s.vida, "coracao", "coracaoVazio", `${num(s.vida)} corações`)}${barra(s.fome / 2, "coxa", "coxaVazia", `fome ${s.fome}/20`)}
     <span class="nivel" title="nível de experiência">${s.nivel}</span><span class="dim ${cls}">saiu ${onde}</span></div>`;
 }
 
-function placar(p) {
-  const box = document.getElementById("conquistas"), jbox = document.getElementById("jogadores");
-  const js = p ? p.jogadores.filter(j => j.horas > 0) : [];
-  if (!js.length) { box.innerHTML = '<p class="vazio-msg">Ninguém jogou ainda.</p>'; return; }
-  const nome = j => j.nick || j.uuid.slice(0, 8);
-  for (const chave of conquistas) {
-    const [, icone, titulo, fmt, extra] = stats.find(s => s[0] === chave);
-    const top = js.filter(j => j[chave] > 0).sort((a, b) => b[chave] - a[chave]).slice(0, 3);
-    if (!top.length) continue;
-    const c = document.createElement("div");
-    c.className = "conquista";
-    const resto = top.slice(1).map((j, i) => `<span>${i + 2}. <b>${esc(nome(j))}</b> ${esc(fmt(j[chave]))}</span>`).join("");
-    c.innerHTML = `<div class="icone"><img src="${svg(icone)}" alt=""></div>
-      <div><div class="titulo">${esc(titulo)}</div>
-      <div class="lider"><img src="${cabeca(top[0].nick)}" alt=""><span>${esc(nome(top[0]))}</span></div>
-      <div class="valor">${esc(fmt(top[0][chave]))}</div></div>
-      ${resto ? `<div class="resto">${resto}</div>` : ""}`;
-    const e = extra && extra(top[0]);
-    if (e) { c.onmousemove = ev => mostra(ev, `<div class="t">${esc(titulo)}</div>${esc(nome(top[0]))}: ${esc(e)}`); c.onmouseleave = esconde; }
-    box.append(c);
+const nomeDe = j => j.nick || j.uuid.slice(0, 8);
+// Ordem de uma categoria com o lugar de cada um: empate divide o mesmo lugar.
+function ordem(js, chave) {
+  const l = js.filter(j => j[chave] > 0).sort((a, b) => b[chave] - a[chave]);
+  return l.map(j => [l.filter(o => o[chave] > j[chave]).length + 1, j]);
+}
+
+function ranking(js) {
+  const ganhou = new Map(js.map(j => [j, [0, 0, 0]]));
+  const box = document.getElementById("categorias");
+  for (const [tema, chaves] of temasDoRanking) {
+    const grade = document.createElement("div"); grade.className = "conquistas";
+    for (const chave of chaves) {
+      const [, icone, titulo, fmt, extra] = stats.find(s => s[0] === chave);
+      const l = ordem(js, chave);
+      if (!l.length) continue;
+      if (!semMedalha.includes(chave)) for (const [lugar, j] of l) if (lugar <= 3) ganhou.get(j)[lugar - 1]++;
+      const linha = ([lugar, j]) => `<span>${lugar}. <b>${esc(nomeDe(j))}</b> ${esc(fmt(j[chave]))}</span>`;
+      const c = document.createElement("div"), lider = l[0][1];
+      c.className = "conquista";
+      c.innerHTML = `<div class="icone"><img src="${svg(icone)}" alt=""></div>
+        <div><div class="titulo">${esc(titulo)}</div>
+        <div class="lider"><img src="${cabeca(lider.nick)}" alt="" loading="lazy"><span>${esc(nomeDe(lider))}</span></div>
+        <div class="valor">${esc(fmt(lider[chave]))}</div></div>
+        ${l.length > 1 ? `<div class="resto">${l.slice(1, 3).map(linha).join("")}</div>` : ""}
+        ${l.length > 3 ? `<details><summary>Ver todos (${l.length})</summary><ol style="list-style:none;padding:0">${l.map(x => `<li>${linha(x)}</li>`).join("")}</ol></details>` : ""}`;
+      const e = extra && extra(lider), alvo = c.querySelector(".icone");
+      if (e) { alvo.onmousemove = ev => mostra(ev, `<div class="t">${esc(titulo)}</div>${esc(nomeDe(lider))}: ${esc(e)}`); alvo.onmouseleave = esconde; }
+      grade.append(c);
+    }
+    if (!grade.children.length) continue;
+    const h = document.createElement("h3"); h.className = "grupo"; h.textContent = tema;
+    box.append(h, grade);
   }
+  const pontos = m => m[0] * 4 + m[1] * 2 + m[2];
+  const quadro = [...ganhou].filter(([, m]) => pontos(m)).sort((a, b) => pontos(b[1]) - pontos(a[1]) || b[1][0] - a[1][0]);
+  document.getElementById("medalhas").innerHTML = `<table class="medalhas"><tr><th></th><th>Jogador</th>${[1, 2, 3].map(n => `<th><i class="medalha m${n}" title="${n}º lugar"></i></th>`).join("")}<th>Pontos</th></tr>${
+    quadro.map(([j, m], i) => `<tr><td>${i + 1}</td><td><img src="${cabeca(j.nick)}" alt="" loading="lazy">${esc(nomeDe(j))}</td>${m.map(n => `<td>${n || ""}</td>`).join("")}<td class="pontos">${pontos(m)}</td></tr>`).join("")}</table>`;
+}
+
+function placar(p) {
+  const jbox = document.getElementById("lista-jogadores");
+  const js = p ? p.jogadores.filter(j => j.horas > 0) : [];
+  if (!js.length) { jbox.innerHTML = document.getElementById("medalhas").innerHTML = '<p class="vazio-msg">Ninguém jogou ainda.</p>'; return; }
+  ranking(js);
   for (const j of js) {
-    const d = document.createElement("div");
+    const d = document.createElement("details");
     d.className = "jogador";
-    d.innerHTML = `<div class="cab"><div class="slot"><img src="${cabeca(j.nick)}" alt=""></div>
-      <div><div class="nick">${esc(nome(j))}</div><div class="sub">${num(j.horas)} h jogadas · ${num(j.km_total)} km percorridos</div></div></div>${barras(j.saiu)}<div class="slots"></div>`;
+    d.innerHTML = `<summary class="cab"><div class="slot"><img src="${cabeca(j.nick)}" alt="" loading="lazy"></div>
+      <div><div class="nick">${esc(nomeDe(j))}</div><div class="sub">${num(j.horas)} h jogadas · ${num(j.km_total)} km percorridos</div></div></summary>${barras(j.saiu)}<div class="slots"></div>`;
     const grade = d.querySelector(".slots");
     for (const [chave, icone, titulo, fmt, extra] of stats) {
       const v = j[chave];
       const s = document.createElement("div");
       s.className = "slot" + (v ? "" : " vazio");
-      s.innerHTML = `<img src="${svg(icone)}" alt=""><span class="n">${v ? esc(curto(Math.round(v))) : ""}</span>`;
+      s.innerHTML = `<img src="${svg(icone)}" alt="${esc(titulo)}"><span class="n">${v ? esc(curto(Math.round(v))) : ""}</span>`;
       const e = extra && extra(j);
-      s.onmousemove = ev => mostra(ev, `<div class="t">${esc(titulo)}</div>${esc(fmt(v))}${e ? `<div class="c">${esc(e)}</div>` : ""}`);
+      s.onmousemove = ev => mostra(ev, `<div class="t">${esc(titulo)}</div>${esc(fmt(v || 0))}${e ? `<div class="c">${esc(e)}</div>` : ""}`);
       s.onmouseleave = esconde;
       grade.append(s);
     }
     jbox.append(d);
   }
+  jbox.firstElementChild.open = true;
 }
 
 // O que cada conquista conta, numa frase minha depois do nick ("Fulano entrou no Nether"). As do jogo e as dos mods
@@ -712,29 +816,31 @@ const especies = {
   "minecraft:wolf": "lobo", "minecraft:cat": "gato", "minecraft:parrot": "papagaio", "minecraft:horse": "cavalo",
   "minecraft:donkey": "burro", "minecraft:mule": "mula", "minecraft:llama": "lhama", "minecraft:trader_llama": "lhama",
   "minecraft:skeleton_horse": "cavalo esqueleto", "minecraft:zombie_horse": "cavalo zumbi", "minecraft:camel": "camelo",
-  "adorablehamsterpets:hamster": "hamster",
+  "adorablehamsterpets:hamster": "hamster", "dmr:dragon": "dragão", "crittersandcompanions:jumping_spider": "aranha saltadora",
+  "crittersandcompanions:ladybug": "joaninha",
 };
 const especie = t => especies[t] || t.split(":").pop().replace(/_/g, " ");
 // O CustomName vem em JSON: "\"Rex\"" ou {"text": "Rex"}.
 const nomeDoBicho = n => { try { const v = JSON.parse(n); return typeof v === "string" ? v : (v.text || ""); } catch { return ""; } };
 
+// Um quadro por dono, do que tem mais bichos para o que tem menos; dentro dele, as especies com a conta e os nomes dados.
 function bichos(d) {
   const lista = (d || {}).bichos || [];
   if (!lista.length) return;
-  document.getElementById("bichos").append(...lista.map(b => {
-    const card = document.createElement("div"); card.className = "conquista";
-    const ic = document.createElement("div"); ic.className = "icone";
-    const im = document.createElement("img"); im.alt = ""; im.src = svg("pata"); ic.append(im);
-    const txt = document.createElement("div"), titulo = document.createElement("div"), lider = document.createElement("div");
-    const n = nomeDoBicho(b.nome), e = especie(b.tipo);
-    titulo.className = "titulo"; titulo.textContent = n || e[0].toUpperCase() + e.slice(1);
-    lider.className = "lider";
-    const cab = document.createElement("img"); cab.alt = ""; cab.src = cabeca(b.dono);
-    const quem = document.createElement("span"); quem.textContent = n ? `${e} de ${b.dono}` : `de ${b.dono}`;
-    lider.append(cab, quem); txt.append(titulo, lider); card.append(ic, txt);
-    return card;
-  }));
-  document.getElementById("bichos-painel").hidden = false;
+  const donos = new Map();
+  for (const b of lista) {
+    if (!donos.has(b.dono)) donos.set(b.dono, new Map());
+    const es = donos.get(b.dono), e = especie(b.tipo);
+    if (!es.has(e)) es.set(e, []);
+    es.get(e).push(nomeDoBicho(b.nome));
+  }
+  const total = es => [...es.values()].reduce((s, l) => s + l.length, 0);
+  document.getElementById("lista-bichos").innerHTML = [...donos].sort((a, b) => total(b[1]) - total(a[1])).map(([dono, es]) =>
+    `<div class="dono"><div class="cab"><img src="${cabeca(dono)}" alt="" loading="lazy">${esc(dono)} <span>${total(es)} ${total(es) > 1 ? "bichos" : "bicho"}</span></div><div class="especies">${
+      [...es].sort((a, b) => b[1].length - a[1].length).map(([e, nomes]) => {
+        const dados = [...new Set(nomes.filter(Boolean))];
+        return `<span><b>${nomes.length}</b> ${esc(e)}${dados.length ? ` <i>(${esc(dados.join(", "))})</i>` : ""}</span>`;
+      }).join("")}</div></div>`).join("");
 }
 
 // Ha quanto tempo, a partir de uma hora em ms: "ha 5 min", "ha 3 h", "ha 2 dias".
@@ -783,6 +889,7 @@ function mapa3d() {
     document.getElementById("mundos").hidden = document.getElementById("camadas").hidden = em3d;
   };
   real.onclick = () => mostra(true); marcas.onclick = () => mostra(false);
+  mostra(false);
   // Nao depende do estado do servidor (atrasa ate 10 min): so troca se o mapa do servidor responder agora.
   const sonda = new Image();
   sonda.onload = () => { document.getElementById("mapa-3d").hidden = false; mostra(true); };
@@ -798,7 +905,10 @@ function botoesDoMapa() {
     if (!a || !a.maps || !a.maps.length) return;
     const atual = a.mapViewer.map && a.mapViewer.map.data.id;
     mundos.innerHTML = "";
-    for (const m of a.maps) {
+    // Os planetas do Ad Astra ficam no fim, depois de um rotulo: sao muitos e quase ninguem vai la.
+    const espaco = m => m.data.id.startsWith("dim-ad_astra-");
+    for (const m of [...a.maps].sort((x, y) => espaco(x) - espaco(y))) {
+      if (espaco(m) && !mundos.querySelector(".separador")) mundos.insertAdjacentHTML("beforeend", '<span class="separador">Espaço:</span>');
       const b = document.createElement("button");
       b.className = "botao"; b.textContent = m.data.name; b.setAttribute("aria-pressed", String(m.data.id === atual));
       b.onclick = () => a.switchMap(m.data.id).then(desenha);
@@ -826,7 +936,24 @@ function botoesDoMapa() {
   }, 1000);
 }
 
-mapa3d();
+// Abas pelo endereco (#ranking): o link abre direto na aba e o botao voltar funciona. O mapa so carrega quando aparece.
+let mapaAberto = false;
+function abas() {
+  const nomes = [...new Set([...document.querySelectorAll("[data-aba]")].map(s => s.dataset.aba))];
+  const abre = () => {
+    const aba = nomes.includes(location.hash.slice(1)) ? location.hash.slice(1) : "inicio";
+    document.querySelectorAll("[data-aba]").forEach(s => s.classList.toggle("fechada", s.dataset.aba !== aba));
+    document.querySelectorAll("#abas a").forEach(a => a.getAttribute("href") === `#${aba}` ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+    if (aba === "mapa" && !mapaAberto) { mapaAberto = true; mapa3d(); botoesDoMapa(); }
+    // Grafico desenhado com a aba fechada fica com largura zero: o resize desenha de novo.
+    dispatchEvent(new Event("resize"));
+  };
+  // Aba nova comeca do topo dela, sem perder a barra de abas de vista.
+  const barra = document.getElementById("abas");
+  addEventListener("hashchange", () => { const y = barra.parentElement.offsetTop + barra.offsetTop; abre(); if (scrollY > y) scrollTo(0, y); }); abre();
+}
+
+abas();
 const dadosPlacar = pega("placar.json");
 const dadosBichos = pega("bichos.json");
 Promise.all([dadosPlacar, pega("estado.json")]).then(([p, e]) => {
@@ -837,7 +964,7 @@ Promise.all([dadosPlacar, pega("estado.json")]).then(([p, e]) => {
 pega(doStatus("historico.json")).then(h => { servidor(h); historico(h); setInterval(() => servidor(h), 60000); });
 pega("conquistas.json").then(diario);
 dadosBichos.then(bichos);
-novidades(); entrar(); botoesDoMapa();
+novidades(); entrar();
 </script>
 </body>
 </html>
