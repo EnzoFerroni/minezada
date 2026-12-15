@@ -122,7 +122,7 @@ img[src^="icones/"] { image-rendering: pixelated; }
 .diario .quando { color: #bdbdbd; font-size: 14px; white-space: nowrap; }
 @media (max-width: 560px) { .diario li { grid-template-columns: 28px 1fr; } .diario img { width: 28px; height: 28px; } .diario .quando { grid-column: 2; } }
 .conquistas { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; }
-.conquista { display: grid; grid-template-columns: 52px 1fr; gap: 10px; align-items: center; padding: 10px; background: #1e1e1e; border: 2px solid #000; color: var(--branco); text-shadow: 2px 2px 0 #000; }
+.conquista { display: grid; grid-template-columns: 52px 1fr; gap: 10px; align-items: center; align-content: start; padding: 10px; background: #1e1e1e; border: 2px solid #000; color: var(--branco); text-shadow: 2px 2px 0 #000; }
 .conquista .icone { width: 52px; height: 52px; display: grid; place-items: center; background: #c6a24a; box-shadow: inset 2px 2px 0 #f5d77a, inset -2px -2px 0 #7a5d1a; }
 .conquista .icone img { width: 36px; height: 36px; }
 .conquista .titulo { color: var(--amarelo); font-size: 17px; }
@@ -130,8 +130,11 @@ img[src^="icones/"] { image-rendering: pixelated; }
 .conquista .lider span:nth-child(2) { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .conquista .lider img { width: 20px; height: 20px; }
 .conquista .valor { color: var(--verde); font-size: 20px; }
-.conquista .resto { grid-column: 1 / -1; font-size: 15px; color: var(--cinza); display: flex; gap: 12px; flex-wrap: wrap; }
-.conquista .resto b { font-weight: 400; color: #c0c0c0; }
+.conquista .resto { grid-column: 1 / -1; margin: 0; padding: 6px 0 0; list-style: none; border-top: 1px solid #3a3a3a; font-size: 15px; color: var(--cinza); display: grid; gap: 3px; }
+.conquista .resto li { display: flex; justify-content: space-between; gap: 8px; }
+.conquista .resto li span:first-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.conquista .resto li span:last-child { flex: none; }
+.conquista .resto b { font-weight: 400; color: #d8d8d8; }
 
 /* inventario de cada jogador */
 .jogadores { display: grid; gap: 16px; margin-top: 16px; }
@@ -141,14 +144,15 @@ img[src^="icones/"] { image-rendering: pixelated; }
 .jogador .cab img { width: 44px; height: 44px; }
 .jogador .cab .nick { font-size: 22px; font-weight: 600; }
 .jogador .cab .sub { font-size: 15px; color: #4a4a4a; }
-.slots { display: grid; grid-template-columns: repeat(auto-fill, 56px); gap: 4px; }
-.slots .slot { width: 56px; height: 56px; display: grid; place-items: center; cursor: default; }
+.slots { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(210px, 100%), 1fr)); gap: 6px; }
+.slots .slot { display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: 10px; align-items: center; padding: 8px 10px; color: var(--branco); text-shadow: 2px 2px 0 var(--sombra); }
 .slots .slot img { width: 32px; height: 32px; }
-.slots .slot .n {
-  position: absolute; right: 3px; bottom: 0; font-size: 15px; color: var(--branco); text-shadow: 2px 2px 0 var(--sombra);
-}
-.slots .slot.vazio img { opacity: .35; }
-.slots .slot:hover { background: #a3a3a3; }
+.slots .slot .nome { font-size: 14px; color: #ececec; }
+.slots .slot .n { font-size: 17px; color: var(--branco); }
+.slots .slot .det { font-size: 13px; color: var(--amarelo); }
+.slots .slot.vazio { opacity: .65; }
+.slots .slot.vazio img { opacity: .45; }
+.slots .slot:hover { background: #969696; }
 .barras { display: flex; flex-wrap: wrap; gap: 4px 18px; align-items: center; margin: 0 0 10px; }
 .barra { display: flex; gap: 1px; }
 .barra span { position: relative; width: 18px; height: 18px; background-size: 18px 18px; }
@@ -161,10 +165,10 @@ img[src^="icones/"] { image-rendering: pixelated; }
 .vazio-msg { color: #555; }
 
 /* abas: cada uma tem link proprio (#ranking), e o painel da aba fechada fica escondido */
-.abas { position: sticky; top: 0; z-index: 5; display: flex; gap: 6px; overflow-x: auto; margin: 0 -16px 18px; padding: 10px 16px; background: rgba(0, 0, 0, .72); scrollbar-width: none; }
+.abas { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 -16px 18px; padding: 10px 16px; background: rgba(0, 0, 0, .72); }
 .abas a { flex: none; text-decoration: none; }
 .abas a[aria-current="page"] { background: #5d8a3a; box-shadow: inset 2px 2px 0 #8fc068, inset -2px -3px 0 #3c5d22; }
-.abas .salvo { flex: none; margin-left: auto; align-self: center; padding-left: 12px; font-size: 15px; color: #d8d8d8; }
+.abas .salvo { margin-left: auto; align-self: center; font-size: 15px; color: #d8d8d8; }
 [data-aba].fechada { display: none; }
 h3.grupo { margin: 20px 0 10px; font-size: 18px; font-weight: 600; }
 
@@ -178,9 +182,36 @@ h3.grupo { margin: 20px 0 10px; font-size: 18px; font-weight: 600; }
 .medalhas .pontos { color: var(--amarelo); }
 .medalha { display: inline-block; width: 14px; height: 14px; border: 2px solid #000; vertical-align: -2px; }
 .medalha.m1 { background: #f5c542; } .medalha.m2 { background: #cfd4da; } .medalha.m3 { background: #c47a3a; }
-.conquista details { grid-column: 1 / -1; font-size: 15px; color: var(--cinza); }
-.conquista summary { cursor: pointer; }
-.conquista ol { margin: 6px 0 0; padding-left: 34px; max-height: 220px; overflow-y: auto; }
+/* comparacao entre dois jogadores */
+.comp { margin: 12px 0 18px; padding: 12px; background: #b5b5b5; border: 2px solid #000; box-shadow: inset 2px 2px 0 #e0e0e0, inset -2px -2px 0 #6a6a6a; }
+.comp-topo { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.comp-card { padding: 10px; background: #1e1e1e; border: 2px solid #000; color: var(--branco); text-shadow: 2px 2px 0 #000; }
+.comp-card .cab { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+.comp-card .cab .slot { width: 48px; height: 48px; display: grid; place-items: center; flex: none; }
+.comp-card .cab img { width: 38px; height: 38px; }
+.comp-card .nick { font-size: 20px; font-weight: 600; color: var(--amarelo); overflow-wrap: anywhere; }
+.comp-card .barras { margin: 6px 0 0; gap: 6px 12px; }
+.comp-cols { display: grid; gap: 8px; margin-top: 10px; padding-top: 8px; border-top: 1px solid #3a3a3a; font-size: 15px; }
+.comp-cols a { color: #9ec0ff; }
+.comp-bloco { background: #1e1e1e; border: 2px solid #000; color: var(--branco); text-shadow: 2px 2px 0 #000; }
+.comp-cab, .comp-linha { display: grid; grid-template-columns: minmax(180px, 1.3fr) 1fr 1fr; gap: 6px 10px; align-items: center; padding: 7px 10px; }
+.comp-cab { font-size: 15px; color: var(--cinza); border-bottom: 1px solid #3a3a3a; }
+.comp-cab span:not(:first-child) { text-align: right; }
+.comp-linha + .comp-linha { border-top: 1px solid #3a3a3a; }
+.comp-stat { display: flex; align-items: center; gap: 8px; font-size: 16px; }
+.comp-stat img { width: 20px; height: 20px; flex: none; }
+.comp-val { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: flex-end; gap: 4px 8px; text-align: right; font-size: 16px; }
+.comp-val.frente { color: var(--verde); }
+.comp-val.atras, .comp-val.empate { color: var(--cinza); }
+.comp-tag { font-size: 13px; }
+@media (max-width: 560px) {
+  .comp-topo { grid-template-columns: 1fr; }
+  .comp-cab, .comp-linha { grid-template-columns: 1fr 1fr; }
+  .comp-cab span:first-child { display: none; }
+  .comp-cab span:not(:first-child) { text-align: left; }
+  .comp-stat { grid-column: 1 / -1; }
+  .comp-val { justify-content: flex-start; text-align: left; }
+}
 
 /* jogador fechado mostra so o cabecalho */
 .jogador > summary { list-style: none; cursor: pointer; margin: 0; }
@@ -224,6 +255,40 @@ h3.grupo { margin: 20px 0 10px; font-size: 18px; font-weight: 600; }
 .novidades h3 { margin: 8px 0 2px; font-size: 17px; color: var(--amarelo); font-weight: 600; }
 .novidades ul { margin: 2px 0 6px; padding-left: 20px; }
 .novidades p { margin: 2px 0; }
+
+/* celular: nada passa da largura, e o menu de tres linhas nao fica preso no topo */
+.jogadores { grid-template-columns: minmax(0, 1fr); }
+.jogador .resumo { flex-wrap: wrap; }
+.jogador .resumo a, .jogador .cab { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 560px) {
+  .abas { position: static; }
+  .medalhas th, .medalhas td { padding: 6px 4px; }
+  .medalhas td:nth-child(2) { overflow-wrap: anywhere; }
+  .dono .cab { flex-wrap: wrap; }
+}
+
+/* foco no teclado, hidden garantido mesmo com display:grid/flex e aba de mods */
+[hidden] { display: none !important; }
+.botao:focus-visible, .escolha select:focus-visible, .escolha input:focus-visible { outline: 2px solid var(--amarelo); outline-offset: 2px; }
+.mods-busca input { flex: 1 1 240px; min-width: 0; }
+#mods-painel .botao[aria-pressed="false"] { opacity: 1; }
+.mods-cat summary { cursor: pointer; font-size: 18px; font-weight: 600; padding: 8px 0; }
+.mods-cat summary:focus-visible { outline: 2px solid var(--amarelo); outline-offset: 2px; }
+.mods-obs { margin: -6px 0 10px; }
+.mods-grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr)); gap: 12px; }
+.mod {
+  display: flex; flex-direction: column; text-decoration: none; overflow: hidden;
+  background: #1b1022; color: var(--branco); text-shadow: 2px 2px 0 var(--borda);
+  border: 2px solid var(--borda); box-shadow: inset 0 0 0 2px #3b1478;
+}
+.mod:hover, .mod:focus-visible { box-shadow: inset 0 0 0 2px #8a4cff; outline: 2px solid var(--amarelo); outline-offset: 2px; transform: translateY(-2px); }
+.mod:hover:not(:focus-visible) { outline: none; }
+.mod .foto { aspect-ratio: 16 / 9; width: 100%; object-fit: cover; display: block; background: var(--borda); border-bottom: 2px solid var(--borda); image-rendering: auto; }
+.mod .corpo { padding: 10px 12px 12px; display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 4px 10px; }
+.mod .icone { width: 40px; height: 40px; background: var(--borda); }
+.mod b { color: var(--amarelo); font-weight: 600; font-size: 18px; align-self: center; overflow-wrap: anywhere; }
+.mod p { grid-column: 1 / -1; margin: 6px 0 0; font-size: 16px; color: #e4e4e4; overflow-wrap: anywhere; }
+@media (prefers-reduced-motion: reduce) { .mod:hover, .mod:focus-visible { transform: none; } }
 </style>
 </head>
 <body>
@@ -249,7 +314,7 @@ h3.grupo { margin: 20px 0 10px; font-size: 18px; font-weight: 600; }
     <a class="botao" href="#colecoes">Coleções</a>
     <a class="botao" href="#bichos">Bichos</a>
     <a class="botao" href="#mapa">Mapa</a>
-    <a class="botao" href="mods.html">Mods</a>
+    <a class="botao" href="#mods">Mods</a>
     <span class="salvo" id="salvo"></span>
   </nav>
 
@@ -258,9 +323,10 @@ h3.grupo { margin: 20px 0 10px; font-size: 18px; font-weight: 600; }
     <p class="nota">Primeira vez? Rode o comando de instalação do <a href="https://github.com/EnzoFerroni/minezada#readme">README</a> uma vez. Depois é só abrir o atalho Minezada.</p>
   </section>
 
-  <section class="painel" id="diario-painel" data-aba="inicio" hidden>
+  <section class="painel" id="diario-painel" data-aba="inicio">
     <h2>Diário</h2>
-    <ol class="diario" id="diario"></ol>
+    <p class="vazio-msg" id="diario-vazio">Nenhuma conquista registrada ainda.</p>
+    <ol class="diario" id="diario" hidden></ol>
     <button class="botao" id="diario-mais" hidden>Ver tudo</button>
   </section>
 
@@ -280,10 +346,18 @@ h3.grupo { margin: 20px 0 10px; font-size: 18px; font-weight: 600; }
   <section class="painel" data-aba="inicio">
     <h2>Mods do pack</h2>
     <p class="nota" style="margin:0 0 12px">O que tem no jogo, com foto e explicação de cada mod.</p>
-    <a class="botao" href="mods.html" style="text-decoration:none">Ver a lista de mods</a>
+    <a class="botao" href="#mods" style="text-decoration:none">Ver a lista de mods</a>
   </section>
   <section class="painel" data-aba="jogadores">
     <h2>Jogadores</h2>
+    <div class="escolha" id="comp-escolha" hidden>
+      <label for="comp-a">Comparar:</label>
+      <select id="comp-a" aria-label="Primeiro jogador"></select>
+      <span>com</span>
+      <select id="comp-b" aria-label="Segundo jogador"></select>
+      <button type="button" class="botao" id="comp-limpar" hidden>Fechar</button>
+    </div>
+    <div id="comparacao" hidden></div>
     <p class="nota" style="margin:0">Clique em um jogador para ver os números dele.</p>
     <div class="jogadores" id="lista-jogadores"></div>
   </section>
@@ -326,6 +400,19 @@ h3.grupo { margin: 20px 0 10px; font-size: 18px; font-weight: 600; }
     <p id="mapa-3d" hidden style="text-align:center"><button class="botao" id="ver-3d" aria-pressed="true">3D em tempo real</button> <button class="botao" id="ver-marcas" aria-pressed="false">Mapa com marcadores</button> <a class="nota" href="https://mapa.minezada.dpdns.org/" target="_blank" rel="noopener">abrir em tela cheia</a></p>
     <div class="controles" id="camadas"></div>
     <p class="nota">Arraste para mover; roda do mouse ou dois dedos para aproximar. Os botões ligam e desligam o que aparece. <a href="mapa/">Abrir em tela cheia</a>.</p>
+  </section>
+
+  <section class="painel" id="mods-painel" data-aba="mods" aria-labelledby="mods-titulo">
+    <h2 id="mods-titulo">Mods do pack</h2>
+    <p class="nota" id="mods-resumo" aria-live="polite" style="margin:0 0 12px">Carregando a lista...</p>
+    <div class="escolha mods-busca">
+      <input id="mods-busca" type="search" placeholder="Procurar mod (nome ou o que ele faz)" aria-label="Procurar mod">
+      <button type="button" class="botao" id="mods-todos" aria-pressed="true">Todos</button>
+    </div>
+    <div class="controles" id="mods-cats" role="group" aria-label="Categorias de mods"></div>
+    <p class="nota" id="mods-status" aria-live="polite" aria-atomic="true" hidden></p>
+    <div id="mods-lista"></div>
+    <p class="nota">Clique em um mod para ver fotos e detalhes no site dele. Lista gerada a cada versão do pack.</p>
   </section>
 
   <p class="nota" style="text-align:center">Ícones: texturas do Minecraft (Mojang). Mapa: <a href="https://bluemap.bluecolored.de/">BlueMap</a>.</p>
@@ -408,10 +495,16 @@ function ceu(e, grama, tema) {
   const gotas = (() => { const r = sorteio(13); return Array.from({ length: 160 }, () => [r(), r(), 0.6 + r() * 0.6]); })();
   const cinzas = (() => { const r = sorteio(17); return Array.from({ length: 120 }, () => [r(), r(), 0.3 + r() * 0.7, r() < .25]); })();
   const quieto = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  let inicio = performance.now();
+  const anima = !quieto && tema !== "end";
+  let inicio = performance.now(), raf = 0, naTela = true, desenhou = false;
+  const podeAnimar = () => anima && !document.hidden && naTela;
   const quadro = agora => {
+    raf = 0;
     const dpr = devicePixelRatio || 1, W = box.clientWidth, H = box.clientHeight;
-    if (cv.width !== Math.round(W * dpr)) { cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); }
+    if (!W || !H) return;
+    desenhou = true;
+    const cw = Math.round(W * dpr), ch = Math.round(H * dpr);
+    if (cv.width !== cw || cv.height !== ch) { cv.width = cw; cv.height = ch; }
     x.setTransform(dpr, 0, 0, dpr, 0, 0); x.imageSmoothingEnabled = false;
     const seg = quieto ? 0 : (agora - inicio) / 1000;
     let [cima, baixo] = corDoCeu(t);
@@ -429,7 +522,7 @@ function ceu(e, grama, tema) {
         x.fillRect(Math.round(cx * W / pix) * pix, Math.round(yy / pix) * pix, pix, pix);
       }
       if (imgGrama.complete && imgGrama.width) for (let gx = 0; gx < W; gx += imgGrama.width) x.drawImage(imgGrama, gx, chao, imgGrama.width, 72);
-      if (!quieto) requestAnimationFrame(quadro);
+      if (podeAnimar()) raf = requestAnimationFrame(quadro);
       return;
     }
     // estrelas, mais fortes no meio da noite
@@ -469,9 +562,18 @@ function ceu(e, grama, tema) {
     }
     // grama e terra embaixo
     if (imgGrama.complete && imgGrama.width) for (let gx = 0; gx < W; gx += imgGrama.width) x.drawImage(imgGrama, gx, chao, imgGrama.width, 72);
-    if (!quieto) requestAnimationFrame(quadro);
+    if (podeAnimar()) raf = requestAnimationFrame(quadro);
   };
-  requestAnimationFrame(quadro);
+  const agenda = () => { if (!raf) raf = requestAnimationFrame(quadro); };
+  const atualiza = () => {
+    if (podeAnimar() || (!desenhou && !document.hidden && naTela)) agenda();
+    else if (raf) { cancelAnimationFrame(raf); raf = 0; }
+  };
+  imgGrama.onload = () => { if (!raf) { desenhou = false; atualiza(); } };
+  document.addEventListener("visibilitychange", atualiza);
+  if ("IntersectionObserver" in window) new IntersectionObserver(es => { naTela = es[0].isIntersecting; atualiza(); }).observe(box);
+  addEventListener("resize", () => { if (!raf) { desenhou = false; atualiza(); } });
+  atualiza();
 }
 
 const mobs = {
@@ -487,7 +589,6 @@ const mobs = {
 let nomesMods = {};
 const traduz = id => mobs[id] || nomesMods[id] || nomesMods[`minecraft:${id}`] || id.replace(/^[a-z_]+:/, "").replaceAll("_", " ");
 const num = v => Number(v).toLocaleString("pt-BR");
-const curto = v => v >= 1e6 ? `${(v / 1e6).toFixed(1).replace(".", ",")}M` : v >= 1e4 ? `${Math.round(v / 1e3)}k` : v >= 1e3 ? `${(v / 1e3).toFixed(1).replace(".", ",")}k` : `${v}`;
 const dia = s => { const [, m, d] = s.split("-"); return `${d}/${m}`; };
 const quando = iso => new Date(iso).toLocaleString("pt-BR", { dateStyle: "short", timeStyle: "short", timeZone: "America/Sao_Paulo" });
 const pega = async f => { try { const r = await fetch(f, { cache: "no-store" }); return r.ok ? await r.json() : null; } catch { return null; } };
@@ -514,27 +615,33 @@ const esconde = () => { tip.style.display = "none"; };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
 async function servidor(h) {
-  document.getElementById("servidor-icone").src = svg("grama");
+  const icone = document.getElementById("servidor-icone"), src = svg("grama");
+  if (icone.getAttribute("src") !== src) icone.src = src;
   const s = await pega(doStatus("status.json"));
   const jog = document.getElementById("servidor-jog"), motd = document.getElementById("servidor-motd"), extra = document.getElementById("servidor-extra");
+  const sinal = document.getElementById("sinal");
   if (s && s.online) {
     jog.textContent = `${s.jogadores}/${s.max}`;
-    document.getElementById("sinal").classList.add("on");
+    sinal.classList.add("on");
     motd.textContent = s.motd || "Ligado";
     extra.textContent = `Ligado agora · ${s.versao || ""}`;
   } else {
     jog.innerHTML = '<span style="color:var(--vermelho)">desligado</span>';
+    sinal.classList.remove("on");
     motd.textContent = "Ninguém está hospedando agora.";
     extra.textContent = h && h.ultimo_ligado ? `Visto ligado pela última vez em ${quando(h.ultimo_ligado)}` : "";
   }
 }
 
+let redesenhaHistorico = null;
 function historico(h) {
   const cv = document.getElementById("barras");
   if (!h || !h.dias.length) { document.getElementById("hist-nota").textContent = "Ainda sem histórico."; return; }
   const dias = h.dias;
   const desenha = () => {
-    const dpr = devicePixelRatio || 1, W = cv.clientWidth, H = cv.clientHeight;
+    const W = cv.clientWidth, H = cv.clientHeight;
+    if (!W || !H) return;
+    const dpr = devicePixelRatio || 1;
     cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
     const x = cv.getContext("2d");
     x.setTransform(dpr, 0, 0, dpr, 0, 0); x.imageSmoothingEnabled = false;
@@ -557,13 +664,16 @@ function historico(h) {
       }
       if (!n) { x.fillStyle = "#5c3f28"; x.fillRect(x0, H - 2, lado, 2); }
     });
-    cv.onmousemove = e => {
-      const r = cv.getBoundingClientRect(), i = Math.min(dias.length - 1, Math.floor((e.clientX - r.left) / (r.width / dias.length)));
-      const d = dias[i];
-      mostra(e, `<div class="t">${dia(d.dia)}</div>${d.horas ? `${num(d.horas)} h ligado` : "desligado o dia todo"}${d.pico ? `<div class="c">até ${d.pico} jogando</div>` : ""}`);
-    };
-    cv.onmouseleave = esconde;
   };
+  cv.onmousemove = e => {
+    const r = cv.getBoundingClientRect();
+    if (!r.width) return;
+    const i = Math.max(0, Math.min(dias.length - 1, Math.floor((e.clientX - r.left) / (r.width / dias.length))));
+    const d = dias[i];
+    mostra(e, `<div class="t">${dia(d.dia)}</div>${d.horas ? `${num(d.horas)} h ligado` : "desligado o dia todo"}${d.pico ? `<div class="c">até ${d.pico} jogando</div>` : ""}`);
+  };
+  cv.onmouseleave = esconde;
+  redesenhaHistorico = desenha;
   desenha(); addEventListener("resize", desenha);
   document.getElementById("eixo-ini").textContent = dia(dias[0].dia);
   document.getElementById("eixo-fim").textContent = dia(dias.at(-1).dia);
@@ -607,7 +717,7 @@ function barra(valor, cheio, vazio, titulo) {
     const parte = v >= .75 ? 100 : v >= .25 ? 50 : 0;
     h += `<span style="background-image:url('${svg(vazio)}')"><i style="background-image:url('${svg(cheio)}');clip-path:inset(0 ${100 - parte}% 0 0)"></i></span>`;
   }
-  return `<div class="barra" title="${titulo}">${h}</div>`;
+  return `<div class="barra" role="img" title="${esc(titulo)}" aria-label="${esc(titulo)}">${h}</div>`;
 }
 // Dimensao -> [cor, como aparece depois de "saiu"]. Mesmos nomes do mapa (scripts/MapaBlueMap.java).
 const nomesDim = {
@@ -620,11 +730,12 @@ const nomesDim = {
   "ad_astra:mars_orbit": ["espaco", "na órbita de Marte"], "ad_astra:venus_orbit": ["espaco", "na órbita de Vênus"],
   "ad_astra:mercury_orbit": ["espaco", "na órbita de Mercúrio"], "ad_astra:glacio_orbit": ["espaco", "na órbita de Glacio"],
 };
+const dimDe = s => nomesDim[s.dimensao] || ["espaco", `em ${traduz(s.dimensao)}`];
 function barras(s) {
   if (!s) return "";
-  const [cls, onde] = nomesDim[s.dimensao] || ["espaco", `em ${traduz(s.dimensao)}`];
+  const [cls, onde] = dimDe(s);
   return `<div class="barras">${barra(s.vida, "coracao", "coracaoVazio", `${num(s.vida)} corações`)}${barra(s.fome / 2, "coxa", "coxaVazia", `fome ${s.fome}/20`)}
-    <span class="nivel" title="nível de experiência">${s.nivel}</span><span class="dim ${cls}">saiu ${onde}</span></div>`;
+    <span class="nivel" title="nível de experiência">${esc(s.nivel)}</span><span class="dim ${cls}">saiu ${esc(onde)}</span></div>`;
 }
 
 const nomeDe = j => j.nick || j.uuid.slice(0, 8);
@@ -644,15 +755,14 @@ function ranking(js) {
       const l = ordem(js, chave);
       if (!l.length) continue;
       if (!semMedalha.includes(chave)) for (const [lugar, j] of l) if (lugar <= 3) ganhou.get(j)[lugar - 1]++;
-      const linha = ([lugar, j]) => `<span>${lugar}. <b>${esc(nomeDe(j))}</b> ${esc(fmt(j[chave]))}</span>`;
+      const linha = ([lugar, j]) => `<li><span>${lugar}. <b>${esc(nomeDe(j))}</b></span><span>${esc(fmt(j[chave]))}</span></li>`;
       const c = document.createElement("div"), lider = l[0][1];
       c.className = "conquista";
       c.innerHTML = `<div class="icone"><img src="${svg(icone)}" alt=""></div>
         <div><div class="titulo">${esc(titulo)}</div>
         <div class="lider"><img src="${cabeca(lider.nick)}" alt="" loading="lazy"><span>${esc(nomeDe(lider))}</span></div>
         <div class="valor">${esc(fmt(lider[chave]))}</div></div>
-        ${l.length > 1 ? `<div class="resto">${l.slice(1, 3).map(linha).join("")}</div>` : ""}
-        ${l.length > 3 ? `<details><summary>Ver todos (${l.length})</summary><ol style="list-style:none;padding:0">${l.map(x => `<li>${linha(x)}</li>`).join("")}</ol></details>` : ""}`;
+        ${l.length > 1 ? `<ol class="resto">${l.slice(1).map(linha).join("")}</ol>` : ""}`;
       const e = extra && extra(lider), alvo = c.querySelector(".icone");
       if (e) { alvo.onmousemove = ev => mostra(ev, `<div class="t">${esc(titulo)}</div>${esc(nomeDe(lider))}: ${esc(e)}`); alvo.onmouseleave = esconde; }
       grade.append(c);
@@ -695,7 +805,9 @@ function escolha(id, aba, nomes, desenha) {
 function livro(c, js) {
   const total = c.livro.reduce((s, x) => s + x.total, 0), grupos = [...new Set(c.livro.map(x => x.grupo))];
   escolha("livro-quem", "livro", js.map(j => j.nick), nick => {
-    const meu = js.find(j => j.nick === nick).livro;
+    const j = js.find(x => x.nick === nick);
+    if (!j) return;
+    const meu = j.livro;
     document.getElementById("livro-total").innerHTML = barraDe(soma(meu), total, "Livro inteiro");
     document.getElementById("livro-caps").innerHTML = grupos.map(g => `<h3 class="grupo">${esc(g)}</h3><div class="capitulos">${c.livro.filter(x => x.grupo === g).map(x => {
       const n = meu[x.id] || 0, fim = js.filter(j => (j.livro[x.id] || 0) >= x.total);
@@ -710,7 +822,9 @@ function colecoes(c, js) {
   const nomeDoMod = id => id.split(":")[0].replaceAll("_", " ");
   let nick = "";
   const desenha = () => {
-    const j = js.find(x => x.nick === nick), tem = new Set(tipo.value === "comidas" ? j.comidas : Object.keys(j.mobs));
+    const j = js.find(x => x.nick === nick);
+    if (!j) return;
+    const tem = new Set(tipo.value === "comidas" ? j.comidas : Object.keys(j.mobs));
     const texto = busca.value.trim().toLowerCase(), porMod = new Map();
     for (const id of c[tipo.value]) {
       const nome = c.nomes[id] || id.split(":")[1].replaceAll("_", " ");
@@ -730,7 +844,7 @@ function colecoes(c, js) {
   escolha("col-quem", "colecoes", js.map(j => j.nick), n => { nick = n; desenha(); });
 }
 
-function placar(p) {
+function placar(p, c) {
   const jbox = document.getElementById("lista-jogadores");
   const js = p ? p.jogadores.filter(j => j.horas > 0) : [];
   if (!js.length) { jbox.innerHTML = document.getElementById("medalhas").innerHTML = '<p class="vazio-msg">Ninguém jogou ainda.</p>'; return; }
@@ -746,18 +860,74 @@ function placar(p) {
       const v = j[chave];
       const s = document.createElement("div");
       s.className = "slot" + (v ? "" : " vazio");
-      s.innerHTML = `<img src="${svg(icone)}" alt="${esc(titulo)}"><span class="n">${v ? esc(curto(Math.round(v))) : ""}</span>`;
       const e = extra && extra(j);
-      s.onmousemove = ev => mostra(ev, `<div class="t">${esc(titulo)}</div>${esc(fmt(v || 0))}${e ? `<div class="c">${esc(e)}</div>` : ""}`);
-      s.onmouseleave = esconde;
+      s.innerHTML = `<img src="${svg(icone)}" alt=""><div><div class="nome">${esc(titulo)}</div><div class="n">${esc(fmt(v || 0))}</div>${e ? `<div class="det">${esc(e)}</div>` : ""}</div>`;
       grade.append(s);
     }
     jbox.append(d);
   }
-  // #jogadores/Nick abre direto no jogador.
+  const escolhaBox = document.getElementById("comp-escolha"), selA = document.getElementById("comp-a"), selB = document.getElementById("comp-b");
+  const limpar = document.getElementById("comp-limpar"), compBox = document.getElementById("comparacao");
+  const totMissoes = c ? c.livro.reduce((s, x) => s + x.total, 0) : 0;
+  const totComidas = c ? c.comidas.length : 0, totMobs = c ? c.mobs.length : 0;
+  const dec = s => { try { return decodeURIComponent(s); } catch { return s; } };
+  if (js.length >= 2) {
+    escolhaBox.hidden = false;
+    const opts = '<option value="">Escolher jogador</option>' + js.map(j => `<option value="${esc(nomeDe(j))}">${esc(nomeDe(j))}</option>`).join("");
+    selA.innerHTML = selB.innerHTML = opts;
+  }
+  const cardComp = (j, temCol) => {
+    const s = j.saiu;
+    const [cls, onde] = s ? dimDe(s) : ["", ""];
+    const resumoCol = temCol ? `<div class="comp-cols">
+      <div>${barraDe(j.missoes || 0, totMissoes, "Missões")}<a href="#livro/${encodeURIComponent(nomeDe(j))}">Ver livro</a></div>
+      <div>${barraDe(j.comidas || 0, totComidas, "Comidas")}</div>
+      <div>${barraDe(j.especies || 0, totMobs, "Bichos e monstros")}<a href="#colecoes/${encodeURIComponent(nomeDe(j))}">Ver coleções</a></div>
+    </div>` : "";
+    return `<div class="comp-card"><div class="cab"><div class="slot"><img src="${cabeca(j.nick)}" alt="" loading="lazy"></div><div class="nick">${esc(nomeDe(j))}</div></div>
+      ${s ? `<div class="barras">${barra(s.vida, "coracao", "coracaoVazio", `${num(s.vida)} corações`)}<span class="nivel" title="nível de experiência">Nível ${esc(s.nivel)}</span><span class="dim ${cls}">saiu ${esc(onde)}</span></div>` : ""}
+      ${resumoCol}</div>`;
+  };
+  const desenhaComp = (a, b) => {
+    const temCol = (totMissoes || totComidas || totMobs) && (a.missoes != null || b.missoes != null);
+    const nomeA = nomeDe(a), nomeB = nomeDe(b);
+    const blocos = temasDoRanking.map(([tema, chaves]) => {
+      const linhas = chaves.map(chave => {
+        const [, icone, titulo, fmt] = stats.find(s => s[0] === chave);
+        const va = a[chave] || 0, vb = b[chave] || 0;
+        const menor = semMedalha.includes(chave);
+        const ganho = va === vb ? 0 : (menor ? (va < vb ? -1 : 1) : (va > vb ? -1 : 1));
+        const tag = menor ? "menos mortes" : "na frente";
+        const cel = (v, lado) => {
+          const cls = ganho === 0 ? "empate" : ganho === lado ? "frente" : "atras";
+          const txt = ganho === 0 ? "empate" : ganho === lado ? tag : "";
+          return `<div class="comp-val ${cls}"><span>${esc(fmt(v))}</span>${txt ? `<span class="comp-tag">${txt}</span>` : ""}</div>`;
+        };
+        return `<div class="comp-linha"><div class="comp-stat"><img src="${svg(icone)}" alt=""><span>${esc(titulo)}</span></div>${cel(va, -1)}${cel(vb, 1)}</div>`;
+      }).join("");
+      return `<h3 class="grupo">${esc(tema)}</h3><div class="comp-bloco"><div class="comp-cab"><span></span><span>${esc(nomeA)}</span><span>${esc(nomeB)}</span></div>${linhas}</div>`;
+    }).join("");
+    compBox.innerHTML = `<div class="comp"><div class="comp-topo">${cardComp(a, temCol)}${cardComp(b, temCol)}</div>${blocos}</div>`;
+    compBox.hidden = false; limpar.hidden = false;
+  };
+  const fechaComp = () => { compBox.hidden = true; compBox.innerHTML = ""; limpar.hidden = true; };
+  const escolheu = () => {
+    if (!selA.value && !selB.value) { if (location.hash.startsWith("#jogadores/")) location.hash = "jogadores"; else fechaComp(); return; }
+    if (!selA.value || !selB.value) return;
+    if (selA.value === selB.value) { compBox.innerHTML = '<p class="vazio-msg">Escolha dois jogadores diferentes.</p>'; compBox.hidden = false; limpar.hidden = false; return; }
+    location.hash = `jogadores/${encodeURIComponent(selA.value)}/${encodeURIComponent(selB.value)}`;
+  };
+  selA.onchange = selB.onchange = escolheu;
+  limpar.onclick = () => { selA.value = selB.value = ""; fechaComp(); if (location.hash.startsWith("#jogadores/")) location.hash = "jogadores"; };
+  // #jogadores/Nick abre direto em um jogador; #jogadores/NickA/NickB compara os dois.
   const abre = () => {
-    const [aba, quem] = location.hash.slice(1).split("/").map(decodeURIComponent);
-    const d = aba === "jogadores" && quem && [...jbox.children].find(x => x.dataset.nick === quem);
+    const [aba, quem, outro] = location.hash.slice(1).split("/").map(dec);
+    if (aba === "jogadores" && quem && outro) {
+      const a = js.find(j => nomeDe(j) === quem), b = js.find(j => nomeDe(j) === outro);
+      if (a && b && a !== b) { selA.value = nomeDe(a); selB.value = nomeDe(b); desenhaComp(a, b); return; }
+    }
+    if (aba === "jogadores") { selA.value = selB.value = ""; fechaComp(); }
+    const d = aba === "jogadores" && quem && !outro && [...jbox.children].find(x => x.dataset.nick === quem);
     if (d) { d.open = true; d.scrollIntoView({ block: "center" }); }
   };
   jbox.firstElementChild.open = true;
@@ -916,12 +1086,13 @@ function diario(d) {
     li.append(img, txt, q);
     return li;
   };
+  document.getElementById("diario-vazio").hidden = true;
+  ol.hidden = false;
   ol.append(...lista.slice(0, 10).map(linha));
   if (lista.length > 10) {
     mais.hidden = false; mais.textContent = `Ver tudo (${lista.length})`;
     mais.onclick = () => { ol.append(...lista.slice(10).map(linha)); mais.hidden = true; };
   }
-  document.getElementById("diario-painel").hidden = false;
 }
 
 
@@ -968,7 +1139,12 @@ const tempo = m => m < 60 ? `${m} min` : `${Math.floor(m / 60)} h${m % 60 ? ` ${
 // Botao de copiar o endereco e notas da ultima Release (API publica, buscada no navegador).
 function entrar() {
   const b = document.getElementById("copiar");
-  b.onclick = () => navigator.clipboard.writeText(document.getElementById("entrar-end").textContent).then(() => { b.textContent = "Copiado"; });
+  let t = 0;
+  b.onclick = () => navigator.clipboard.writeText(document.getElementById("entrar-end").textContent).then(() => {
+    b.textContent = "Copiado";
+    clearTimeout(t);
+    t = setTimeout(() => { b.textContent = "Copiar"; }, 2000);
+  });
 }
 function novidades() {
   const box = document.getElementById("novidades");
@@ -1050,20 +1226,112 @@ function botoesDoMapa() {
   }, 1000);
 }
 
-// Abas pelo endereco (#ranking): o link abre direto na aba e o botao voltar funciona. O mapa so carrega quando aparece.
+// Lista de mods do pack (site/mods.json), baixada so quando a aba #mods abre.
+const semAcento = s => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+const urlSegura = u => typeof u === "string" && /^https?:\/\//i.test(u.trim()) ? u.trim() : "";
+let modsCarregando = false, modsPronto = false;
+async function mods() {
+  if (modsCarregando || modsPronto) return;
+  modsCarregando = true;
+  const resumo = document.getElementById("mods-resumo"), busca = document.getElementById("mods-busca");
+  const todos = document.getElementById("mods-todos"), catsBox = document.getElementById("mods-cats");
+  const status = document.getElementById("mods-status"), lista = document.getElementById("mods-lista");
+  resumo.textContent = "Carregando a lista...";
+  const d = await pega("mods.json");
+  modsCarregando = false;
+  if (!d || !Array.isArray(d.mods)) { resumo.textContent = "Não foi possível carregar a lista."; return; }
+  modsPronto = true;
+  resumo.textContent = `${num(d.mods.length)} mods · Minecraft ${d.mc || ""} · pack ${d.versao || ""}`;
+  const itens = d.mods.map(m => ({ m, cat: m.cat || "Outros", texto: semAcento(`${m.nome || ""} ${m.desc || ""} ${m.cat || ""}`) }));
+  let cat = "";
+  const cartao = m => {
+    const link = urlSegura(m.link), el = document.createElement(link ? "a" : "div");
+    el.className = "mod";
+    if (link) { el.href = link; el.target = "_blank"; el.rel = "noopener"; }
+    const foto = urlSegura(m.foto);
+    if (foto) { const img = document.createElement("img"); img.className = "foto"; img.src = foto; img.alt = ""; img.loading = "lazy"; el.append(img); }
+    const corpo = document.createElement("div"); corpo.className = "corpo";
+    const icone = urlSegura(m.icone);
+    if (icone) { const img = document.createElement("img"); img.className = "icone"; img.src = icone; img.alt = ""; img.loading = "lazy"; corpo.append(img); }
+    else { const vazio = document.createElement("span"); vazio.className = "icone"; corpo.append(vazio); }
+    const nome = document.createElement("b"); nome.textContent = m.nome || "";
+    const desc = document.createElement("p"); desc.textContent = m.desc || "";
+    corpo.append(nome, desc); el.append(corpo);
+    return el;
+  };
+  const desenha = () => {
+    const q = semAcento(busca.value.trim()), porCat = new Map();
+    let visiveis = 0;
+    for (const item of itens) {
+      if (cat && item.cat !== cat) continue;
+      if (q && !item.texto.includes(q)) continue;
+      if (!porCat.has(item.cat)) porCat.set(item.cat, []);
+      porCat.get(item.cat).push(item.m);
+      visiveis++;
+    }
+    lista.textContent = "";
+    if (q || cat) {
+      status.hidden = false;
+      status.textContent = visiveis ? `Mostrando ${num(visiveis)} de ${num(itens.length)} mods.` : "Nenhum mod com esse filtro.";
+    } else {
+      status.hidden = true; status.textContent = "";
+    }
+    if (!porCat.size) {
+      if (!q && !cat) { const p = document.createElement("p"); p.className = "vazio-msg"; p.textContent = "Nenhum mod na lista."; lista.append(p); }
+      return;
+    }
+    const frag = document.createDocumentFragment();
+    for (const [c, grupo] of porCat) {
+      const i = c.indexOf(" ("), titulo = i > -1 ? c.slice(0, i) : c, obs = i > -1 ? c.slice(i + 2).replace(/\)$/, "") : "";
+      const bloco = document.createElement("details"); bloco.className = "mods-cat"; bloco.open = !!(q || cat);
+      const h = document.createElement("summary"); h.className = "grupo";
+      const cont = document.createElement("span"); cont.className = "nota"; cont.textContent = `(${grupo.length})`;
+      h.append(`${titulo} `, cont); bloco.append(h); frag.append(bloco);
+      if (obs) { const p = document.createElement("p"); p.className = "nota mods-obs"; p.textContent = obs; bloco.append(p); }
+      const grade = document.createElement("div"); grade.className = "mods-grade";
+      for (const m of grupo) grade.append(cartao(m));
+      bloco.append(grade);
+    }
+    lista.append(frag);
+  };
+  const escolher = (c, botao) => {
+    cat = c;
+    todos.setAttribute("aria-pressed", String(botao === todos));
+    catsBox.querySelectorAll(".botao").forEach(b => b.setAttribute("aria-pressed", String(b === botao)));
+    desenha();
+  };
+  catsBox.textContent = "";
+  for (const c of [...new Set(itens.map(x => x.cat))]) {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "botao"; b.setAttribute("aria-pressed", "false");
+    b.textContent = c.split(" (")[0];
+    b.onclick = () => escolher(c, b);
+    catsBox.append(b);
+  }
+  todos.onclick = () => escolher("", todos);
+  busca.oninput = desenha;
+  desenha();
+}
+
+// Abas pelo endereco (#ranking): o link abre direto na aba e o botao voltar funciona. Mapa e mods so carregam quando aparecem.
 let mapaAberto = false;
 function abas() {
+  const barra = document.getElementById("abas");
   const nomes = [...new Set([...document.querySelectorAll("[data-aba]")].map(s => s.dataset.aba))];
   const abre = () => {
     const pedida = location.hash.slice(1).split("/")[0], aba = nomes.includes(pedida) ? pedida : "inicio";
+    const ativoAntes = document.activeElement;
     document.querySelectorAll("[data-aba]").forEach(s => s.classList.toggle("fechada", s.dataset.aba !== aba));
     document.querySelectorAll("#abas a").forEach(a => a.getAttribute("href") === `#${aba}` ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+    if (ativoAntes && ativoAntes.closest("[data-aba].fechada")) {
+      const h = document.querySelector(`[data-aba="${aba}"]:not(.fechada) h2`);
+      if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); }
+    }
     if (aba === "mapa" && !mapaAberto) { mapaAberto = true; mapa3d(); botoesDoMapa(); }
-    // Grafico desenhado com a aba fechada fica com largura zero: o resize desenha de novo.
-    dispatchEvent(new Event("resize"));
+    if (aba === "mods") mods();
+    if (aba === "inicio" && redesenhaHistorico) redesenhaHistorico();
   };
   // Aba nova comeca do topo dela, sem perder a barra de abas de vista.
-  const barra = document.getElementById("abas");
   addEventListener("hashchange", () => { const y = barra.parentElement.offsetTop + barra.offsetTop; abre(); if (scrollY > y) scrollTo(0, y); }); abre();
 }
 
@@ -1075,7 +1343,7 @@ Promise.all([dadosPlacar, pega("estado.json"), dadosColecoes]).then(([p, e, c]) 
   const tema = temaDe(p);
   ceu(e, fundos(tema), tema);
   juntar(p, c);
-  placar(p);
+  placar(p, c);
   // Quem jogou mais aparece primeiro, como na aba Jogadores.
   const horas = j => ((p ? p.jogadores : []).find(x => x.uuid === j.uuid) || {}).horas || 0;
   const js = c ? c.jogadores.filter(j => j.nick).sort((a, b) => horas(b) - horas(a)) : [];

@@ -360,7 +360,7 @@ foreach ($l in $linhasOrd) {
     if ($l -match '^## (.+)') { $catAtual = $matches[1] }
 }
 & $fechar
-# Mesma lista para a pagina de mods do site (site/mods.html), um mod por linha.
+# Mesma lista para a aba Mods do site (site/index.html), um mod por linha.
 $json = "{`"versao`":`"$Versao`",`"mc`":`"$mc`",`"neoforge`":`"$neo`",`"total`":$($info.Count),`"mods`":[`n" + (($site | ForEach-Object { ConvertTo-Json $_ -Compress }) -join ",`n") + "`n]}`n"
 [IO.File]::WriteAllText((Join-Path $root 'site/mods.json'), $json, (New-Object Text.UTF8Encoding $false))
 $extras = $info.Keys | Where-Object { $_ -notin $pedidos -and $_ -notin $cfPedidos } | Sort-Object
