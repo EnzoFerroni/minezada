@@ -170,13 +170,21 @@ faltar. No Windows vale para o disco e para o Drive. No Mac só o disco é confe
 [one.google.com/storage](https://one.google.com/storage) antes de hospedar.
 
 O mundo também vai para um repositório privado no GitHub (a cada 30 minutos e no `stop`; ficam as seis últimas
-cópias e a última de cada um dos 7 dias mais novos), que não ocupa o Drive de ninguém. Ao iniciar, se essa cópia for mais nova que a do Drive, o `iniciar` baixa
+cópias e a última de cada um dos 7 dias mais novos), que não ocupa o Drive de ninguém. Uma vez por dia sobe a cópia
+completa (`mundo-DATA.zip`); nas outras vezes, um pacote só com o que mudou desde ela (`mundo-DATA-desde-BASE.zip`).
+O que não cabe em um arquivo (limite de 2 GB do GitHub) vai em `.parte2.zip`, `.parte3.zip` e assim por diante.
+O `server/logs/iniciar.log` mostra quanto durou cada etapa do `stop` (linhas `Tempo de`). Ao iniciar, se essa cópia for mais nova que a do Drive, o `iniciar` baixa
 ela sozinho: é o que salva a sessão quando o Drive de quem hospedou está cheio. Se o Drive não tiver mundo nenhum
 e a máquina tiver um mundo antigo, ele para e avisa.
 
-Para voltar de propósito a um mundo antigo, baixe uma cópia do GitHub (release `mundo` do repositório do mundo) ou
-pegue um `backups/mundo-*.tar.gz` antigo, salve como `mundo.tar.gz` na pasta do Drive, apague a `mundo.lista` (e a
-pasta `minezada-mundo`, se houver) e rode `iniciar.bat -SemGithub` / `iniciar.command --sem-github`. O próximo `stop` monta o espelho de novo.
+Para voltar de propósito a um mundo antigo, apague a `mundo.lista` da pasta do Drive (e a pasta `minezada-mundo`, se
+houver) e ponha no lugar uma destas cópias:
+
+- **Do GitHub** (release `mundo` do repositório do mundo): baixe o `mundo-DATA-desde-BASE.zip` e a completa dele, o
+  `mundo-BASE.zip`, com todas as partes (`.parteN.zip`) dos dois. Na pasta do Drive, extraia primeiro a completa e depois o pacote, trocando a `mundo.lista`.
+- **Do Drive:** um `backups/mundo-*.tar.gz` antigo, salvo como `mundo.tar.gz`.
+
+Depois rode `iniciar.bat -SemGithub` / `iniciar.command --sem-github`. O próximo `stop` monta o espelho de novo.
 
 ## Reiniciar ou desligar de longe
 

@@ -1,8 +1,8 @@
 name = "MVS - Moog's Voyager Structures"
-filename = "MoogsVoyagerStructures-universal-1.21-5.2.0.jar"
+filename = "MoogsVoyagerStructures-universal-1.21-5.2.1.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/OQAgZMH1/versions/CzbK2Bgj/MoogsVoyagerStructures-universal-1.21-5.2.0.jar"
+url = "https://cdn.modrinth.com/data/OQAgZMH1/versions/HR51fyq3/MoogsVoyagerStructures-universal-1.21-5.2.1.jar"
 hash-format = "sha1"
-hash = "7bf523f69cea6374d0d5f44dfc2cfc95cdd1df0a"
+hash = "95c33c5f4f0463031beba5aa810fd330126a7bd9"

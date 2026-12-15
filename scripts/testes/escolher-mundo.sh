@@ -20,6 +20,14 @@ touch -t 202601050000 "$SYNC_DIR/mundo.lista"
 espera mundo.lista "espelho mais novo que o mundo.tar.gz"
 touch -t 202601060000 "$SYNC_DIR/mundo.tar.gz"
 espera mundo.tar.gz "mundo.tar.gz mais novo que o espelho"
+# GitHub falso: copia nova vem como pasta com mundo.lista; copia de antes do zip, como arquivo.
+printf '#!/bin/sh\nmkdir -p "$4"; touch "$4/mundo.lista"\n' > "$t/java"; chmod +x "$t/java"
+JAVA="$t/java"; sem_github=0
+espera mundo.lista "copia do GitHub mais nova"
+[ "$origem" = "$server/.mundo-github/mundo.lista" ] || { echo "FALHA copia do GitHub: veio $origem"; falhou=1; }
+printf '#!/bin/sh\ntouch "$4"\n' > "$t/java"
+espera .mundo-github "copia antiga do GitHub"
+unset JAVA; sem_github=1
 rm "$SYNC_DIR/mundo.lista"
 (minimo_kb=1; conferir_espaco "$server" "$SYNC_DIR") || { echo "FALHA espaco: recusou com disco livre"; falhou=1; }
 if (minimo_kb=999999999999; conferir_espaco "$server") 2>/dev/null; then echo "FALHA espaco: aceitou sem espaco"; falhou=1; fi
