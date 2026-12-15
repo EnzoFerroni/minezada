@@ -108,13 +108,16 @@ if (Test-Path options.txt) {
     # shortcut: o packwiz.json e da abertura anterior; quando o nome muda, o pacote volta so na abertura seguinte.
     $crops = try { (Get-Content packwiz.json -Raw -ErrorAction Stop | ConvertFrom-Json).cachedFiles.'resourcepacks/3d-crops.pw.toml'.cachedLocation } catch { $null }
     $forcados = @(if ($crops) { 'file/' + ($crops -replace '^resourcepacks/', '') }) + 'builtin/client/deep_aether_tooltips'
+    # Pacotes embutidos em mods, ligados uma vez so por jogador (marcador): folhas cheias do Vinery e camas que se juntam.
+    $embutidos = @(if (-not (Test-Path .minezada-pacotes-1)) { 'vinery:bushy_leaves', 'betterbeds:fancyconnectedbeds'; New-Item .minezada-pacotes-1 -ItemType File | Out-Null })
     foreach ($k in 'resourcePacks', 'incompatibleResourcePacks') {
         $n = $o.FindIndex({ param($l) $l -like "${k}:*" })
         # @(if ...): sem o @() de fora, uma lista de um item so vira texto solto e o + junta as strings.
         $lista = @(if ($n -ge 0) { ($o[$n] -replace "^${k}:", '') | ConvertFrom-Json | ForEach-Object { $_ } })
         # minezada-pt-br sai das duas listas e volta so no fim de resourcePacks (o ultimo da lista vence os outros pacotes de traducao).
         $lista = @($lista | Where-Object { $_ -cne 'file/minezada-pt-br' })
-        $falta = @($forcados | Where-Object { $lista -cnotcontains $_ }) + @(if ($k -eq 'resourcePacks') { 'file/minezada-pt-br' })
+        $querem = $forcados + @(if ($k -eq 'resourcePacks') { $embutidos })
+        $falta = @($querem | Where-Object { $lista -cnotcontains $_ }) + @(if ($k -eq 'resourcePacks') { 'file/minezada-pt-br' })
         $linha = "${k}:" + (ConvertTo-Json -InputObject @($lista + $falta) -Compress)
         if ($n -ge 0) { $o[$n] = $linha } else { $o.Add($linha) }
     }
@@ -134,6 +137,8 @@ $ajustes = @(
     @('config/minihud.json', 'hudAlignment', '"top_right"'),
     @('config/bestinpack/bestinpack.json', 'keyConflictWarning', 'false'),
     @('config/bestinpack/bestinpack.json', 'welcomeMessage', 'false'),
+    # Dentro de telas o mod ignora o Alt: digitar "i" em uma busca abria o BestInPack. Alt+I fora delas continua.
+    @('config/bestinpack/bestinpack.json', 'openKeyInMenus', 'false'),
     @('config/adorablehamsterpets/ui.toml', 'enableNotificationIcons', 'false'),
     @('config/adorablehamsterpets/ui.toml', 'serverDisableAnnouncements', 'true'),
     @('config/adorablehamsterpets/ui.toml', 'enableAutoGuidebookDelivery', 'false'),

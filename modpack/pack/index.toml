@@ -2215,11 +2215,11 @@ preserve = true
 
 [[files]]
 file = "minezada.ps1"
-hash = "b1a03cc2467f1becb44b21d54d9a9b28ae073f370603a01fc4a139a5364f68f5"
+hash = "f5327360efff37f48f87cda6c5c1a0f35bca97ea438d307d83a2e199d58e9b0b"
 
 [[files]]
 file = "minezada.sh"
-hash = "6d889b0f781834dec93afafed0d9cfddc6f262b34b6e7e23ca3e28de1259b001"
+hash = "24501a25eaece3d0efd16eb0c0040c6b8e58af23cbcc3151cef2aa1f8445f96f"
 
 [[files]]
 file = "modflared/forced_tunnels.json"
@@ -3022,7 +3022,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "178947a3e8b3b8ce53bafde9c13666e26746e70b4260f2476a3e8fa544b99ae0"
+hash = "b5aab56ea0bedcdcc2690cb89e6ae0d71fe7769f001355f384634be0a2776d59"
 
 [[files]]
 file = "servers.dat"
