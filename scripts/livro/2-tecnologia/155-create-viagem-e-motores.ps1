@@ -33,33 +33,37 @@
         'Objetivo: fazer 1 motor a diesel.'
     ); item = 'createdieselgenerators:diesel_engine' }
     @{ t = 'Tampa de bacia'; depois = 'Motor a diesel'; d = @(
-        'A &etampa de bacia&r fecha a bacia do Create e transforma líquidos e itens em outros líquidos, como os combustíveis feitos de plantas.'
+        'A &etampa de bacia&r fecha a bacia do Create para fermentar plantas com farinha de osso e gerar &betanol&r.'
+        ''
+        'Misture o etanol com óleo vegetal (prensado de sementes) no misturador para fazer &bbiodiesel&r. Aperte &eR&r nos combustíveis no JEI e &eW&r na tampa para ver no Ponder.'
         ''
         'Objetivo: fazer 1 tampa de bacia.'
     ); item = 'createdieselgenerators:basin_lid' }
     @{ t = 'Motor grande'; depois = 'Motor a diesel'; opcional = $true; d = @(
-        'O &emotor grande&r gera mais força que o comum.'
+        'O &emotor grande&r (modular) gera mais força que o comum e você pode empilhar vários em sequência para somar o estresse gerado.'
         ''
-        'Aperte &eR&r no item, no JEI, para ver a receita.'
+        'Aperte &eW&r no item para ver como montar no Ponder e &eR&r para ver a receita.'
         ''
         'Objetivo: fazer 1 motor a diesel grande.'
     ); item = 'createdieselgenerators:large_diesel_engine' }
     @{ t = 'Exoesqueleto'; depois = 'Mais Create'; marco = $true; sub = 'Create Stuff ''N Additions'; d = @(
-        'O &eexoesqueleto de andesito&r é um peitoral com peças do Create. Ele é o primeiro dos equipamentos deste addon.'
+        'O &eexoesqueleto de andesito&r é um peitoral que acelera a mineração gastando combustível.'
         ''
-        'Segure &eCtrl&r no item para ler o que ele faz.'
+        'Segure &eShift&r no item para ler o resumo e &eCtrl&r para ver os controles. Recarregue levando um tanque de combustível ou segurando o exoesqueleto na mão secundária ao dropar carvão.'
         ''
         'Objetivo: fazer 1 exoesqueleto de andesito.'
     ); item = 'create_sa:andesite_exoskeleton_chestplate' }
     @{ t = 'Tanque de combustível'; depois = 'Exoesqueleto'; d = @(
-        'Vários equipamentos deste addon gastam combustível ou água. Os &etanques&r pequenos, médios e grandes guardam esse estoque.'
+        'O &etanque de combustível pequeno&r guarda apenas combustível (clique com o botão direito na &clava&r para encher) e recarrega sozinho os equipamentos no seu inventário.'
+        ''
+        'Equipamentos que usam água precisam de outro item, o &etanque de enchimento&r, enchido clicando na &bágua&r.'
         ''
         'Objetivo: fazer 1 tanque de combustível pequeno.'
     ); item = 'create_sa:small_fueling_tank' }
     @{ t = 'Broca portátil'; depois = 'Tanque de combustível'; d = @(
-        'A &ebroca portátil&r é uma ferramenta de mineração movida pelas peças do Create.'
+        'A &ebroca portátil&r é uma ferramenta de mineração que funciona com &ecombustível e água&r ao mesmo tempo.'
         ''
-        'Aperte &eR&r no item, no JEI, para ver a receita.'
+        'Recarregue levando um tanque de combustível e um tanque de enchimento no inventário, ou segure a broca na mão secundária e drope carvão e água. Aperte &eR&r no item, no JEI, para ver a receita.'
         ''
         'Objetivo: fazer 1 broca portátil.'
     ); item = 'create_sa:portable_drill' }
@@ -69,7 +73,9 @@
         'Objetivo: fazer 1 gancho.'
     ); item = 'create_sa:grapplin_whisk' }
     @{ t = 'Ímã de cobre'; depois = 'Exoesqueleto'; d = @(
-        'O &eímã de cobre&r faz parte dos equipamentos do addon. Segure &eCtrl&r no item para ler o que ele faz.'
+        'O &eímã de cobre&r atrai itens em um raio de 4 blocos.'
+        ''
+        'Segure &eShift&r no item para ler o resumo, &eCtrl&r para ver os controles e aperte &eR&r para ver a receita, que pede barra de netherita.'
         ''
         'Objetivo: fazer 1 ímã de cobre.'
     ); item = 'create_sa:copper_magnet' }
@@ -87,8 +93,10 @@
         ''
         'Objetivo: ter 1 manteiga de cacau.'
     ); item = 'create_confectionery:cocoa_butter' }
-    @{ t = 'Barra de chocolate'; depois = 'Manteiga de cacau'; d = @(
-        'Derreta, misture e molde: no fim da linha sai uma &ebarra de chocolate&r.'
+    @{ t = 'Barra de chocolate'; depois = 'Cacau em pó'; d = @(
+        'A &ebarra de chocolate inteira&r é montada na mesa de trabalho a partir de barras comuns de chocolate do Create, sem usar manteiga de cacau.'
+        ''
+        'A manteiga de cacau entra nos chocolates branco e amargo do addon. Aperte &eR&r no item, no JEI, para ver a receita.'
         ''
         'Objetivo: fazer 1 barra de chocolate inteira.'
     ); item = 'create_confectionery:full_chocolate_bar' }

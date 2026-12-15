@@ -1,10 +1,10 @@
 ﻿@{ t = 'Cozinha e fazenda 2: receitas e armários'; g = 'Começo'; icone = 'culturaldelights:vat'; sub = 'Comidas do mundo, armários e vasos'; m = @(
     @{ t = 'Frutas do mundo'; marco = $true; sub = 'Croptopia'; d = @(
-        'O &eCroptopia&r espalha frutas, verduras e árvores frutíferas pelos biomas. Coloque a fruta na mesa de trabalho para fazer a muda.'
+        'O &eCroptopia&r espalha frutas, verduras e árvores frutíferas pelos biomas. Para fazer uma muda frutífera, junte a fruta com uma muda comum (aperte &eR&r na muda para ver).'
         ''
-        'O &eSalt&r (sal) aparece em muitas receitas. Para fazer: derreta uma &eWater Bottle&r do Croptopia no forno ou no defumador.'
+        'O &eSalt&r aparece em muitas receitas. Para fazer, derreta uma &eWater Bottle&r do Croptopia no forno ou no defumador.'
         ''
-        'Não achou a garrafa? Aperte &eR&r no Salt e siga a receita no JEI.'
+        'Não achou a garrafa? Aperte &eR&r no &eSalt&r e siga a receita no JEI.'
         ''
         'Objetivo: 4 Salt.'
     ); item = 'croptopia:salt'; q = 4; p = 'croptopia:cooking_pot' }
@@ -64,9 +64,9 @@
         'Objetivo: ter 1 Squid Rings.'
     ); item = 'oceansdelight:squid_rings' }
     @{ t = 'Armários de cozinha'; depois = 'Cozinha e fazenda 1: o básico > Cozinha'; opcional = $true; sub = 'Storage Delight'; d = @(
-        'Gavetas, armários com porta de vidro e estantes do &eStorage Delight&r, em todas as madeiras.'
+        'Gavetas, armários com porta de vidro e estantes do &eStorage Delight&r existem em todas as madeiras.'
         ''
-        'Para o armário com portas de vidro: lajes de madeira em volta, 1 alçapão no meio e vidraças dos lados.'
+        'Esta missão pede a &eGaveta de Carvalho&r. Aperte &eR&r no item para ver a receita.'
         ''
         'Objetivo: fazer 1 Gaveta de Carvalho.'
     ); item = 'storagedelight:oak_drawer'; p = 'storagedelight:oak_cabinet_with_glass_doors'; n = 2 }
@@ -76,7 +76,7 @@
         'Receita: 3 pedras em cima, 1 baú de madeira e terracotta em volta (aperte &eR&r).'
         ''
         'Objetivo: fazer 1 Bancada de Cozinha.'
-    ); item = 'cookingforblockheads:counter'; p = 'cookingforblockheads:toaster' }
+    ); item = 'cookingforblockheads:counter' }
     @{ t = 'Torradeira'; depois = 'Balcão e torradeira'; opcional = $true; d = @(
         'A &eTorradeira&r transforma pão em torrada.'
         ''
@@ -111,7 +111,7 @@
         'Dê a ele uma &efaca&r clicando com o botão direito. Segure &eW&r em cima do bloco para ver o tutorial (Ponder).'
         ''
         'Objetivo: fazer 1 Fatiador.'
-    ); item = 'sliceanddice:slicer'; p = 'sliceanddice:sprinkler'; n = 2 }
+    ); item = 'sliceanddice:slicer' }
     @{ t = 'Aspersor'; depois = 'Cortadora do Create'; opcional = $true; sub = 'Slice and Dice'; d = @(
         'O &eAspersor&r fica embaixo de um cano com líquido e espalha esse líquido em volta. Com água, molha a plantação.'
         ''

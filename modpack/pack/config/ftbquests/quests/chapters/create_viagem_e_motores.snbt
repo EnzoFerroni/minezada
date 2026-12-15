@@ -124,7 +124,7 @@
 			size: 1.5d
 			tasks: [{ id: "07ECA5A0F710E105", item: { count: 1, id: "create_confectionery:cocoa_powder" }, type: "item" }]
 			x: 2d
-			y: 13.5d
+			y: 12.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -133,23 +133,26 @@
 			rewards: [{ id: "7FBF5DA9DFC6ACFD", type: "xp", xp: 60 }]
 			tasks: [{ id: "7E60600319737C48", item: { count: 1, id: "create_confectionery:cocoa_butter" }, type: "item" }]
 			x: 4d
-			y: 15d
+			y: 12.0d
+			hide_dependency_lines: true
 		}
 		{
-			dependencies: ["1E30D33C23725DEB"]
+			dependencies: ["7E028F2BACAF2AF6"]
 			id: "5ABE1E8BC4C84B82"
 			rewards: [{ id: "594871B21440F9CF", type: "xp", xp: 60 }]
 			tasks: [{ id: "1E2691BB4E804B65", item: { count: 1, id: "create_confectionery:full_chocolate_bar" }, type: "item" }]
-			x: 6d
-			y: 15d
+			x: 5.5d
+			y: 12d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["7E028F2BACAF2AF6"]
 			id: "642678A29669230F"
 			rewards: [{ id: "53551436394A87A6", type: "xp", xp: 60 }]
 			tasks: [{ id: "5CC410DCCFBFD00A", item: { count: 1, id: "create_confectionery:marshmallow" }, type: "item" }]
-			x: 4d
+			x: 7d
 			y: 12d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["7E028F2BACAF2AF6"]
@@ -157,8 +160,9 @@
 			rewards: [{ id: "20F1EA156A4299DA", type: "xp", xp: 60 }]
 			optional: true
 			tasks: [{ id: "2C618CEC79F97FAA", item: { count: 1, id: "create_confectionery:gingerbread" }, type: "item" }]
-			x: 4d
-			y: 13.5d
+			x: 8.5d
+			y: 12d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["77E5AD8E96DBF695"]

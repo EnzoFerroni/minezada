@@ -163,23 +163,31 @@
         ''
         'Objetivo: 1 gadget de destruição.'
     ); item = 'buildinggadgets2:gadget_destruction' }
-    @{ t = 'Alçapão de celeiro'; depois = 'Porta nova'; marco = $true; sub = 'Macaw''s Trapdoors'; d = @(
-        'Alçapões novos em todas as madeiras. Servem de tampa, janela ou enfeite.'
+    @{ t = 'Alçapão de vidro'; depois = 'Porta nova'; d = @(
+        'O &eAlçapão de Vidro de Carvalho&r deixa a luz passar mesmo fechado.'
         ''
-        'Objetivo: fazer 1 alçapão de celeiro de carvalho.'
-    ); item = 'mcwtrpdoors:oak_barn_trapdoor' }
-    @{ t = 'Alçapão de vidro'; depois = 'Alçapão de celeiro'; d = @(
-        'Este deixa a luz passar mesmo fechado.'
+        'Aperte &eR&r no item no JEI para ver como fazer na &emesa de trabalho&r.'
         ''
         'Objetivo: fazer 1 alçapão de vidro de carvalho.'
     ); item = 'mcwtrpdoors:oak_glass_trapdoor' }
+    @{ t = 'Alçapão de celeiro'; depois = 'Alçapão de vidro'; marco = $true; sub = 'Macaw''s Trapdoors'; d = @(
+        'Alçapões novos em todas as madeiras. Servem de tampa, janela ou enfeite.'
+        ''
+        'O &eAlçapão de Celeiro de Carvalho&r usa um &ealçapão de vidro&r na receita. Aperte &eR&r no item no JEI para ver como fazer.'
+        ''
+        'Objetivo: fazer 1 alçapão de celeiro de carvalho.'
+    ); item = 'mcwtrpdoors:oak_barn_trapdoor' }
     @{ t = 'Escada compacta'; depois = 'Porta nova'; marco = $true; sub = 'Macaw''s Stairs'; d = @(
         'Escadas de construção que ocupam menos espaço, com &ecorrimão&r e &esacada&r combinando.'
+        ''
+        'Aperte &eR&r no item no JEI para ver como fazer na &emesa de trabalho&r.'
         ''
         'Objetivo: fazer 1 escada compacta de carvalho.'
     ); item = 'mcwstairs:oak_compact_stairs' }
     @{ t = 'Corrimão'; depois = 'Escada compacta'; d = @(
-        'O &ecorrimão&r vai nas laterais da escada.'
+        'O &ecorrimão&r vai nas laterais da escada, e você pode usar uma &etesoura&r para mudar o estilo.'
+        ''
+        'Ele é feito a partir da &eSacada de Carvalho&r. Aperte &eR&r nos itens no JEI para ver as receitas na &emesa de trabalho&r.'
         ''
         'Objetivo: fazer 1 corrimão de carvalho.'
     ); item = 'mcwstairs:oak_railing' }

@@ -1,8 +1,8 @@
 ﻿@{ t = 'Create: Dreams and Desires'; g = 'Tecnologia'; icone = 'dndesires:freezing_sail'; sub = 'Velas, máquinas e milk-shakes'; m = @(
     @{ t = 'Velas especiais'; marco = $true; sub = 'Dreams and Desires'; d = @(
-        'As &evelas catalisadoras&r dão processos novos ao vento do ventilador: congelar, lixar, ferver e mais.'
+        'As &evelas catalisadoras&r dão processos novos ao vento do &eventilador revestido&r: congelar, lixar, ferver e mais.'
         ''
-        'Veja no Ponder (&eW&r no item) como usar.'
+        'Coloque a vela na frente do ventilador para que o ar passe por ela e atinja os itens. Aperte &eR&r na vela para ver a receita.'
         ''
         'Objetivo: fazer a vela de congelar.'
     ); item = 'dndesires:freezing_sail' }

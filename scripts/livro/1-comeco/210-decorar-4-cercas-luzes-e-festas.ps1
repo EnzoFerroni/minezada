@@ -21,9 +21,9 @@
         'Objetivo: 1 cerca de cavalo.'
     ); item = 'mcwfences:oak_horse_fence' }
     @{ t = 'Cerca de arame'; depois = 'Cerca de estacas'; d = @(
-        'A &eCerca de Arame de Carvalho&r leva grade de ferro.'
+        'A &eCerca de Arame de Carvalho&r leva &egrade de ferro&r.'
         ''
-        'Na &emesa de trabalho&r: &e4 gravetos&r, &e1 barra de ferro&r e &e1 tronco de carvalho&r. Rende 3.'
+        'Aperte &eR&r no item no JEI para ver como fazer na &emesa de trabalho&r.'
         ''
         'Objetivo: 1 cerca de arame.'
     ); item = 'mcwfences:oak_wired_fence' }

@@ -36,24 +36,33 @@
         ''
         'Objetivo: fazer um reempacotador.'
     ); item = 'create:repackager' }
-    @{ t = 'Sapo-porto'; depois = 'Empacotador'; d = @(
-        'O &esapo-porto&r pega e entrega pacotes pelas &ecorrentes transportadoras&r, mesmo longe.'
+    @{ t = 'Corrente transportadora'; depois = 'Empacotador'; d = @(
+        'Coloque dois blocos de &ecorrente transportadora&r e clique nos dois segurando uma &ecorrente&r de ferro para ligar um ao outro.'
         ''
-        'Objetivo: fazer um sapo-porto.'
-    ); item = 'create:package_frogport' }
-    @{ t = 'Corrente transportadora'; depois = 'Sapo-porto'; d = @(
-        'Ligue duas engrenagens com a corrente: pacotes viajam pendurados nela. Dá para ligar vários pontos em rede.'
+        'Pacotes do &esapo-porto&r viajam pendurados nela entre vários pontos da rede.'
         ''
         'Objetivo: 2 correntes transportadoras.'
     ); item = 'create:chain_conveyor'; q = 2 }
+    @{ t = 'Sapo-porto'; depois = 'Corrente transportadora'; d = @(
+        'O &esapo-porto&r pega e entrega pacotes pelas &ecorrentes transportadoras&r, mesmo longe.'
+        ''
+        'Antes de colocar o sapo-porto em um baú ou empacotador, clique com ele em uma &ecorrente transportadora&r e dê um endereço.'
+        ''
+        'Objetivo: fazer um sapo-porto.'
+    ); item = 'create:package_frogport' }
     @{ t = 'Link de estoque'; depois = 'Empacotador'; d = @(
-        'O &elink de estoque&r junta os baús e máquinas ao redor em uma rede de estoque. Ponha um em cada baú que você quer enxergar.'
+        'O &elink de estoque&r só enxerga um inventário quando fica preso em um &eempacotador&r ligado ao baú.'
+        ''
+        'Antes de pôr o segundo link no mundo, clique com ele no primeiro para unir os dois na mesma rede.'
         ''
         'Objetivo: 2 links de estoque.'
     ); item = 'create:stock_link'; q = 2 }
     @{ t = 'Painel de estoque'; depois = 'Link de estoque'; marco = $true; sub = 'Todo o armazém na tela'; d = @(
         '{image:create:textures/block/stock_ticker.png width:32 height:32 align:center}'
-        'O &epainel de estoque&r (botão direito) mostra tudo da rede e &apede itens&r: eles chegam empacotados até você.'
+        ''
+        'Clique com o &epainel de estoque&r em um &elink de estoque&r antes de pôr no chão. Depois coloque um mob sentado ou um &equeimador de blaze&r na frente dele como atendente.'
+        ''
+        'Clique com o botão direito no atendente para &apedir itens&r, que chegam empacotados pelas esteiras ou correntes.'
         ''
         'Objetivo: fazer um painel de estoque.'
     ); item = 'create:stock_ticker' }
