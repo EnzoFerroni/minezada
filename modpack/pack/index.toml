@@ -386,6 +386,11 @@ hash = "5c468fde9301c74eca1d5bda7fd367ccc5152ccf0b5798e28280b3851d1aec2a"
 metafile = true
 
 [[files]]
+file = "mods/create-aeronautics-ultimatefactory-recipe-fix.pw.toml"
+hash = "7f67a321abad1323010853ab171669db5890573856aa8ba6760e9a85c7b3f448"
+metafile = true
+
+[[files]]
 file = "mods/create-blueprint-tweaks.pw.toml"
 hash = "459d48b8bad24bdf9af5b860fdecb61352d7c8c7ef13684d49c652724d7d76dc"
 metafile = true
@@ -453,6 +458,11 @@ metafile = true
 [[files]]
 file = "mods/create-railways-navigator.pw.toml"
 hash = "4f5a6593eb3e80f6f5f52c22c5d9b762ddb70382e91953075e3f59e383648a8a"
+metafile = true
+
+[[files]]
+file = "mods/create-ultimate-factory.pw.toml"
+hash = "1e210fc8291cf9b7b79888d764bcad4d40169101c3fc61f4291b35e2e937e302"
 metafile = true
 
 [[files]]
@@ -2000,7 +2010,7 @@ hash = "feb07fd4bf063fb23af59562da696ee6410aa57263a1fd07bea58e77209d9f8c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_addons.snbt"
-hash = "8ccd9dcb9ed5f586e36634811f5d672aab77aa6e8155262494c96109d70defb0"
+hash = "dd2a3d764adb099ade8c673aa2e83725a983b68be47777feab8bc1b8934771ce"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_aeronautics.snbt"
@@ -2168,11 +2178,11 @@ hash = "40cb38f1c2de90f472336b09a86505c35737cc95a2c14540a32e82bcdb9ce136"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "7f5256f99c1a6b6818e0a865ad7f01ce52cc13e823730fa1744109038171d00b"
+hash = "b5cfb4238718f67cbe35f9e97b295c96ccdbc7c3739b13caab501f47352d665a"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "7f5256f99c1a6b6818e0a865ad7f01ce52cc13e823730fa1744109038171d00b"
+hash = "b5cfb4238718f67cbe35f9e97b295c96ccdbc7c3739b13caab501f47352d665a"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/0B3AAC85D13E062B.snbt"
@@ -3022,7 +3032,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "b5aab56ea0bedcdcc2690cb89e6ae0d71fe7769f001355f384634be0a2776d59"
+hash = "bdbc660bb1d0d0b2832b08997f84b79ec2940ab27a4d07bcece1c4c34d2cd84a"
 
 [[files]]
 file = "servers.dat"
