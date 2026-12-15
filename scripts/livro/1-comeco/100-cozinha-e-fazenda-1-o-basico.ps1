@@ -9,7 +9,7 @@
         'Duas receitas com os mesmos ingredientes? Um botão aparece perto do resultado para escolher qual fazer (&ePolymorph&r).'
         ''
         'Clique em &aConcluir&r.'
-    ) }
+    ); p = 'minecraft:flint'; n = 2 }
     @{ t = 'Diário de comidas'; depois = 'Variedade dá vida'; sub = 'Spice of Life'; d = @(
         'O &eFood Book&r mostra quantas comidas você já provou e quantas faltam para o próximo coração extra.'
         ''
@@ -23,7 +23,7 @@
         'Comer a mesma coisa de novo não conta. Abra o Food Book para ver quantas faltam.'
         ''
         'Ganhou o primeiro coração extra? Clique em &aConcluir&r.'
-    ) }
+    ); p = 'minecraft:golden_carrot'; n = 4 }
     @{ t = 'Estações do ano'; marco = $true; depois = 'Variedade dá vida'; sub = 'Serene Seasons'; d = @(
         'O mundo tem &eprimavera, verão, outono e inverno&r. As plantas só crescem bem em certas estações: passe o mouse na semente para ver quais.'
         ''

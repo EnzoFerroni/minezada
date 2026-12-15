@@ -5,7 +5,7 @@
         'Escolha um ramo e siga por ele. Eles não dependem um do outro.'
         ''
         'Quando terminar de ler, clique em &aConcluir&r.'
-    ) }
+    ); p = 'create:andesite_alloy'; n = 8 }
     @{ t = 'Hypertube'; depois = 'Mais Create'; marco = $true; sub = 'Create: Hypertubes'; d = @(
         'O &ehypertube&r é um tubo que leva jogadores em alta velocidade.'
         ''
@@ -14,7 +14,7 @@
         'Aperte &eR&r no item, no JEI, para ver a receita.'
         ''
         'Objetivo: fazer 1 hypertube.'
-    ); item = 'create_hypertube:hypertube' }
+    ); item = 'create_hypertube:hypertube'; p = 'create:brass_ingot'; n = 2 }
     @{ t = 'Entrada do tubo'; depois = 'Hypertube'; d = @(
         'A &eentrada&r é por onde você entra no tubo. Ela precisa girar a pelo menos &e16 RPM&r. Quanto mais rápido gira, mais rápida é a viagem.'
         ''
@@ -31,7 +31,7 @@
         'Aperte &eW&r no item para ver como ligar.'
         ''
         'Objetivo: fazer 1 motor a diesel.'
-    ); item = 'createdieselgenerators:diesel_engine' }
+    ); item = 'createdieselgenerators:diesel_engine'; p = 'create:andesite_alloy'; n = 4 }
     @{ t = 'Tampa de bacia'; depois = 'Motor a diesel'; d = @(
         'A &etampa de bacia&r fecha a bacia do Create para fermentar plantas com farinha de osso e gerar &betanol&r.'
         ''
@@ -52,7 +52,7 @@
         'Segure &eShift&r no item para ler o resumo e &eCtrl&r para ver os controles. Recarregue levando um tanque de combustível ou segurando o exoesqueleto na mão secundária ao dropar carvão.'
         ''
         'Objetivo: fazer 1 exoesqueleto de andesito.'
-    ); item = 'create_sa:andesite_exoskeleton_chestplate' }
+    ); item = 'create_sa:andesite_exoskeleton_chestplate'; p = 'minecraft:copper_ingot'; n = 8 }
     @{ t = 'Tanque de combustível'; depois = 'Exoesqueleto'; d = @(
         'O &etanque de combustível pequeno&r guarda apenas combustível (clique com o botão direito na &clava&r para encher) e recarrega sozinho os equipamentos no seu inventário.'
         ''
@@ -85,7 +85,7 @@
         'Aperte &eR&r no item, no JEI, para ver a receita.'
         ''
         'Objetivo: ter 1 cacau em pó.'
-    ); item = 'create_confectionery:cocoa_powder' }
+    ); item = 'create_confectionery:cocoa_powder'; p = 'minecraft:cocoa_beans'; n = 8 }
     @{ t = 'Manteiga de cacau'; depois = 'Cacau em pó'; d = @(
         'A &emanteiga de cacau&r entra nos chocolates do addon.'
         ''

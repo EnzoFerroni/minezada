@@ -5,12 +5,12 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "farmersdelight:cooking_pot" }
 	id: "37FE8692E27E8347"
-	order_index: 10
+	order_index: 11
 	quest_links: [ ]
 	quests: [
 		{
 			id: "0A565C2269B9F7C8"
-			rewards: [{ id: "477F0F95A57789AB", type: "xp", xp: 75 }, { id: "4FB8C5C2AB970EC4", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "477F0F95A57789AB", type: "xp", xp: 75 }, { id: "4FB8C5C2AB970EC4", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "1AAF118A5C17DBAA", item: { count: 2, id: "minecraft:flint" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
@@ -30,7 +30,7 @@
 		{
 			dependencies: ["6EE6037AE605555F"]
 			id: "1AF7DF1023538F3D"
-			rewards: [{ id: "7C35CB6E0DE26452", type: "xp", xp: 75 }, { id: "795AC6EB77588B01", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "7C35CB6E0DE26452", type: "xp", xp: 75 }, { id: "795AC6EB77588B01", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "46749A8906B34F76", item: { count: 4, id: "minecraft:golden_carrot" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "2C132E9C287A86A4", type: "checkmark" }]

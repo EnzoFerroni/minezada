@@ -5,14 +5,14 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "mekanismgenerators:wind_generator" }
 	id: "07E05A69A5908454"
-	order_index: 46
+	order_index: 47
 	quest_links: [
 		{ id: "6DC0C45739087AC7", linked_quest: "745D7C2ACA5436BA", x: 24d, y: 4.5d }
 	]
 	quests: [
 		{
 			id: "1BA68B4CE25D6220"
-			rewards: [{ id: "02E7AD2EA1BE43BB", type: "xp", xp: 500 }, { id: "4ABA1AD7B289E4D5", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "02E7AD2EA1BE43BB", type: "xp", xp: 500 }, { id: "4ABA1AD7B289E4D5", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "6C3783A3A809925F", item: { count: 4, id: "minecraft:copper_ingot" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "08D505DC5D3728A0", type: "checkmark" }]
@@ -66,7 +66,7 @@
 		{
 			dependencies: ["3AADFE4559F5E323"]
 			id: "618F2BABEE0CBF21"
-			rewards: [{ id: "079179F27070D3E3", type: "xp", xp: 500 }, { id: "11FCE7F7083F20C5", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "079179F27070D3E3", type: "xp", xp: 500 }, { id: "11FCE7F7083F20C5", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "0961F5132214B469", item: { count: 4, id: "mekanism:ingot_steel" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "08030B11178765DF", item: { count: 1, id: "mekanismgenerators:gas_burning_generator" }, type: "item" }]
@@ -84,7 +84,7 @@
 		{
 			dependencies: ["4E5F46469EAFCFFA"]
 			id: "3B4F04A8D0539D6C"
-			rewards: [{ id: "2C2BBF69CA6226CC", type: "xp", xp: 500 }, { id: "7C8090B87527F194", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "2C2BBF69CA6226CC", type: "xp", xp: 500 }, { id: "7C8090B87527F194", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "7F0EEA7CC40B27F3", item: { count: 4, id: "mekanism:ingot_steel" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "3B62253FB9599EDB", item: { count: 1, id: "mekanismgenerators:turbine_casing" }, type: "item" }]

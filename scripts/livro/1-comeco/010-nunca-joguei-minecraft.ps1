@@ -5,7 +5,7 @@
         'Já sabe jogar? Pule para o capítulo &aPrimeiros passos&r.'
         ''
         'Quando terminar de ler, clique em &aConcluir&r.'
-    ) }
+    ); p = 'minecraft:apple'; n = 4 }
     @{ t = 'Andar e olhar'; depois = 'Primeira vez?'; d = @(
         '&eW A S D&r andam (frente, esquerda, trás, direita). O &emouse&r vira a câmera.'
         ''

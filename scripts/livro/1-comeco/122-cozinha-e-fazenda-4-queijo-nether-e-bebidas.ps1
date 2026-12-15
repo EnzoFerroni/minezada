@@ -5,14 +5,14 @@
         'As receitas do &eCroptopia&r e do &eFarmer''s Delight&r agora funcionam nas panelas um do outro.'
         ''
         'Quando terminar de ler, clique em &aConcluir&r.'
-    ) }
+    ); p = 'minecraft:milk_bucket'; n = 1 }
     @{ t = 'Barril de fermentação'; depois = 'Cozinha avançada'; marco = $true; sub = 'Brewin'' And Chewin'''; d = @(
         'O &ebarril&r fermenta ingredientes e faz bebidas, queijos e conservas. Algumas receitas pedem frio ou calor.'
         ''
         'Aperte &eR&r no item, no JEI, para ver a receita.'
         ''
         'Objetivo: fazer 1 barril.'
-    ); item = 'brewinandchewin:keg' }
+    ); item = 'brewinandchewin:keg'; p = 'minecraft:milk_bucket'; n = 1 }
     @{ t = 'Caneca'; depois = 'Barril de fermentação'; d = @(
         'A &ecaneca&r recebe a bebida pronta do barril.'
         ''
@@ -37,7 +37,7 @@
         'O hoglin dá um &elombo&r próprio para cozinhar.'
         ''
         'Objetivo: ter 1 lombo de hoglin.'
-    ); item = 'mynethersdelight:hoglin_loin' }
+    ); item = 'mynethersdelight:hoglin_loin'; p = 'minecraft:crimson_fungus'; n = 4 }
     @{ t = 'Pimenta-bala'; depois = 'Lombo de hoglin'; d = @(
         'A &epimenta-bala&r vem de uma planta do Nether. Aperte &eU&r nela, no JEI, para ver os pratos.'
         ''
@@ -49,7 +49,7 @@
         'Aperte &eR&r no item, no JEI, para ver a receita.'
         ''
         'Objetivo: fazer 1 forma de queijo.'
-    ); item = 'meadow:cheese_form' }
+    ); item = 'meadow:cheese_form'; p = 'minecraft:milk_bucket'; n = 1 }
     @{ t = 'Fondue'; depois = 'Forma de queijo'; d = @(
         'A &epanela de fondue&r serve o queijo derretido.'
         ''

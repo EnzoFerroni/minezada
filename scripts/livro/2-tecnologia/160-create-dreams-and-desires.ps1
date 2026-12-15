@@ -5,7 +5,7 @@
         'Coloque a vela na frente do ventilador para que o ar passe por ela e atinja os itens. Aperte &eR&r na vela para ver a receita.'
         ''
         'Objetivo: fazer a vela de congelar.'
-    ); item = 'dndesires:freezing_sail' }
+    ); item = 'dndesires:freezing_sail'; p = 'create:white_sail'; n = 2 }
     @{ t = 'Vela de lixar'; depois = 'Velas especiais'; d = @(
         'A &evela de lixar&r faz o vento do ventilador lixar os itens que passam por ele.'
         ''
@@ -20,7 +20,7 @@
         'A &eprensa hidráulica&r e o &eventilador industrial&r são versões mais fortes das máquinas do Create.'
         ''
         'Objetivo: fazer a prensa hidráulica.'
-    ); item = 'dndesires:hydraulic_press' }
+    ); item = 'dndesires:hydraulic_press'; p = 'create:copper_casing'; n = 1 }
     @{ t = 'Ventilador industrial'; depois = 'Prensa hidráulica'; opcional = $true; d = @(
         'O &eventilador industrial&r sopra mais forte que o ventilador comum.'
         ''
@@ -30,7 +30,7 @@
         'O &emotor Stirling&r gira com calor. É uma fonte de força pequena e simples.'
         ''
         'Objetivo: fazer o motor Stirling.'
-    ); item = 'dndesires:stirling_engine' }
+    ); item = 'dndesires:stirling_engine'; p = 'create:iron_sheet'; n = 4 }
     @{ t = 'Furadeira de mão'; depois = 'Motor Stirling'; d = @(
         'A &efuradeira de mão&r quebra blocos rápido usando a força do Create.'
         ''
@@ -45,5 +45,5 @@
         'O Dreams and Desires tem &emilk-shakes&r. Misture no misturador e encha com o bico.'
         ''
         'Objetivo: fazer um milk-shake de baunilha.'
-    ); item = 'dndesires:vanilla_milkshake' }
+    ); item = 'dndesires:vanilla_milkshake'; p = 'minecraft:milk_bucket'; n = 1 }
 ) }

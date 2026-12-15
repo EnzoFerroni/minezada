@@ -5,12 +5,12 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "create:copper_backtank" }
 	id: "45E8C890F27328E1"
-	order_index: 28
+	order_index: 29
 	quest_links: [ ]
 	quests: [
 		{
 			id: "078FCB844339FE00"
-			rewards: [{ id: "3BB036880BE3145E", type: "xp", xp: 300 }, { id: "6286349A62FCC98F", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "3BB036880BE3145E", type: "xp", xp: 300 }, { id: "6286349A62FCC98F", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "6E7CDE591B969ED5", item: { count: 8, id: "create:andesite_alloy" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "4640DD9296695400", type: "checkmark" }]
@@ -20,7 +20,7 @@
 		{
 			dependencies: ["078FCB844339FE00"]
 			id: "1CD64CA9B6660FE5"
-			rewards: [{ id: "2DBB1D0352F064B1", type: "xp", xp: 300 }, { id: "434DABE7FF8D28EC", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "2DBB1D0352F064B1", type: "xp", xp: 300 }, { id: "434DABE7FF8D28EC", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "7F6618B0CD06916C", item: { count: 8, id: "minecraft:copper_ingot" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
@@ -85,7 +85,7 @@
 		{
 			dependencies: ["078FCB844339FE00"]
 			id: "7D151FDC19987794"
-			rewards: [{ id: "26E52DD4737E0BBE", type: "xp", xp: 300 }, { id: "5B851529D4ACDCDC", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "26E52DD4737E0BBE", type: "xp", xp: 300 }, { id: "5B851529D4ACDCDC", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "38F8DF706E28EDFB", item: { count: 4, id: "minecraft:paper" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
@@ -106,7 +106,7 @@
 		{
 			dependencies: ["7D151FDC19987794"]
 			id: "5F9C011E549AB5C9"
-			rewards: [{ id: "2A4BAAD3623D1022", type: "xp", xp: 300 }, { id: "0C526ACBD1C36C20", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "2A4BAAD3623D1022", type: "xp", xp: 300 }, { id: "0C526ACBD1C36C20", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "3F5C38CA97DFD04D", item: { count: 8, id: "minecraft:gunpowder" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "5730EE1674392C4E", item: { count: 1, id: "create:schematicannon" }, type: "item" }]

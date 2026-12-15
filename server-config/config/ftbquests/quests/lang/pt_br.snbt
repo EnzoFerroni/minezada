@@ -420,23 +420,6 @@
 	quest.49614AE1A15F40D4.title: "Correio"
 	quest.49614AE1A15F40D4.quest_subtitle: "Furniture Refurbished"
 	quest.49614AE1A15F40D4.quest_desc: ["A caixa de correio leva 8 tábuas e sai da bancada do mod. Coloque, abra e dê um nome a ela.", "Para mandar itens, use a &ecaixa postal&r (Post Box) do mod: escolha a caixa de correio de destino pela lista (ou o nome de um jogador com @), coloque os itens e clique em enviar.", "", "Objetivo: 1 caixa de correio."]
-	quest.0ABD29E83E16B4DF.title: "Pote"
-	quest.0ABD29E83E16B4DF.quest_subtitle: "Supplementaries"
-	quest.0ABD29E83E16B4DF.quest_desc: ["O &epote&r guarda tigelas, garrafas, baldes, biscoitos e &abichos pequenos&r. Clique no bicho com o pote vazio.", "Receita: 7 vidros e 1 laje de madeira, na mesa de trabalho. A laje fica no meio da fileira de cima e os vidros em volta.", "", "Objetivo: 1 pote."]
-	quest.10375FA9F990031D.title: "Placa de direção"
-	quest.10375FA9F990031D.quest_subtitle: "Supplementaries"
-	quest.10375FA9F990031D.quest_desc: ["A &eplaca de direção&r (Way Sign) sai de 1 placa comum na mesa de trabalho: uma placa de carvalho vira 2 placas de direção.", "Coloque em um poste ou em um bloco. Aperte &eU&r no item no JEI para ver o que dá para fazer com ela.", "", "Clique em &aConcluir&r."]
-	quest.52E4903BCC1BA3D5.title: "Corda"
-	quest.52E4903BCC1BA3D5.quest_desc: ["A &ecorda&r do Supplementaries sai de 3 linhas de linho (flax), uma em cima da outra, e rende 3 cordas.", "Ela serve para subir e descer em buracos fundos: dá para subir e descer pela corda.", "", "Objetivo: 16 cordas."]
-	quest.34FD72549F95D0C2.title: "Estilingue"
-	quest.34FD72549F95D0C2.quest_subtitle: "Supplementaries"
-	quest.34FD72549F95D0C2.quest_desc: ["O &eestilingue&r atira itens: 2 fios, 1 pele de coelho, 1 bola de gosma e 3 gravetos (aperte &eR&r para ver o desenho).", "Passe o mouse sobre o estilingue para ler as dicas dele.", "", "Objetivo: 1 estilingue."]
-	quest.3D9DD83025FC71A6.title: "Aljava"
-	quest.3D9DD83025FC71A6.quest_subtitle: "Supplementaries"
-	quest.3D9DD83025FC71A6.quest_desc: ["A &ealjava&r guarda vários tipos de flecha. Ela não tem receita: ache em baús de masmorra e de mansão, ou com pilhagens (pillagers).", "A tecla da aljava é &eAlt + V&r.", "", "Objetivo: 1 aljava."]
-	quest.019F5CBDF8ABFD78.title: "Globo e enfeites"
-	quest.019F5CBDF8ABFD78.quest_subtitle: "Supplementaries"
-	quest.019F5CBDF8ABFD78.quest_desc: ["O &eglobo&r é vendido pelo viajante errante. O Supplementaries tem dezenas de blocos: veja com &e@supplementaries&r no JEI.", "", "Objetivo: 1 globo."]
 	quest.7029E4B1CD69178F.title: "Decoração"
 	quest.7029E4B1CD69178F.quest_subtitle: "Beautify"
 	quest.7029E4B1CD69178F.quest_desc: ["O &eBeautify&r tem molduras de quadro, vasos pendurados e muitas plantas decorativas.", "A moldura de carvalho usa 2 lajes de carvalho, 1 lã branca e 1 graveto (aperte &eR&r para ver).", "", "Objetivo: 1 moldura de quadro de carvalho."]
@@ -446,25 +429,54 @@
 	quest.16853D93B6377171.title: "Móveis do Create"
 	quest.16853D93B6377171.quest_subtitle: "Create: Interiors"
 	quest.16853D93B6377171.quest_desc: ["Cadeiras e bancos no estilo do Create. Clique com o botão direito para sentar e aperte &eShift esquerdo&r para levantar.", "A cadeira de alga usa alga seca, 1 laje de madeira e 1 tábua (aperte &eR&r para ver).", "", "Objetivo: 1 cadeira de alga."]
-	quest.3DA6D83330290EBF.title: "Tapete embaixo de tudo"
-	quest.3DA6D83330290EBF.quest_subtitle: "Underlay"
-	quest.3DA6D83330290EBF.quest_desc: ["O &eUnderlay&r deixa você pôr tapete, e outros blocos, embaixo de coisas como baús e camas.", "Experimente com o tapete na mão: aperte &eR&r e &eU&r no JEI para ver o que aceita.", "", "Clique em &aConcluir&r."]
-	quest.5F3D4845387E1C5B.title: "Cinzel"
-	quest.5F3D4845387E1C5B.quest_subtitle: "Rechiseled"
-	quest.5F3D4845387E1C5B.quest_desc: ["O &eRechiseled&r transforma blocos comuns em muitas variações de desenho. A ferramenta é o &ecinzel&r: 1 barra de ferro e 1 graveto, na mesa de trabalho.", "Segure o cinzel, clique com o botão direito e escolha o desenho na tela dele. Há uma opção de texturas conectadas que liga ou desliga.", "", "Clique em &aConcluir&r."]
-	quest.782A068C445F6E06.title: "Ladrilho de pedra"
-	quest.782A068C445F6E06.quest_desc: ["Com o cinzel, escolha o desenho de ladrilhos grandes de pedra e faça a laje.", "Aperte &eR&r na laje para ver como se obtém.", "", "Objetivo: 4 lajes de ladrilhos grandes de pedra."]
-	quest.75FBB2A448E5B748.title: "Graveto"
-	quest.75FBB2A448E5B748.quest_subtitle: "Twigs"
-	quest.75FBB2A448E5B748.quest_desc: ["O &eTwigs&r espalha gravetos e pedrinhas pelo chão e traz pedras e blocos novos.", "Pegue um graveto do chão. Os gravetos e pedrinhas aparecem espalhados pelo mundo.", "", "Objetivo: 1 graveto."]
-	quest.04EFD931026FAF2D.title: "Pedrinha"
-	quest.04EFD931026FAF2D.quest_desc: ["A &epedrinha&r também fica pelo chão. Pegue com o botão direito.", "", "Objetivo: 1 pedrinha."]
-	quest.4156FCA62242E95D.title: "Palha de bambu"
-	quest.4156FCA62242E95D.quest_desc: ["A &epalha de bambu&r sai de 4 folhas de bambu em quadrado e rende 2 palhas. Serve para telhado de cabana.", "", "Objetivo: 8 palhas de bambu."]
-	quest.4942FB4BC222CF0A.title: "Lâmpada do Twigs"
-	quest.4942FB4BC222CF0A.quest_desc: ["Receita: 1 tocha no meio, 1 carvão embaixo dela e 7 barras de ferro em volta. Aperte &eR&r para ver.", "", "Objetivo: 1 lâmpada do Twigs."]
-	quest.26593D2705E3622A.title: "Xisto"
-	quest.26593D2705E3622A.quest_desc: ["O &existo&r é uma pedra nova que aparece no subsolo, em veios como um minério (até a altura 128, em certos biomas). Cave e procure.", "", "Objetivo: 8 xistos."]
+	chapter.2A3239492C1F788F.title: "Construir 2: enfeites e blocos"
+	chapter.2A3239492C1F788F.chapter_subtitle: ["Potes, cinzel, gravetos, alçapões e escadas"]
+	quest.18D15E8A7AE11075.title: "Pote"
+	quest.18D15E8A7AE11075.quest_subtitle: "Supplementaries"
+	quest.18D15E8A7AE11075.quest_desc: ["O &epote&r guarda tigelas, garrafas, baldes, biscoitos e &abichos pequenos&r. Clique no bicho com o pote vazio.", "Receita: 7 vidros e 1 laje de madeira, na mesa de trabalho. A laje fica no meio da fileira de cima e os vidros em volta.", "", "Objetivo: 1 pote."]
+	quest.4CC750DE01C63074.title: "Placa de direção"
+	quest.4CC750DE01C63074.quest_subtitle: "Supplementaries"
+	quest.4CC750DE01C63074.quest_desc: ["A &eplaca de direção&r (Way Sign) sai de 1 placa comum na mesa de trabalho: uma placa de carvalho vira 2 placas de direção.", "Coloque em um poste ou em um bloco. Aperte &eU&r no item no JEI para ver o que dá para fazer com ela.", "", "Clique em &aConcluir&r."]
+	quest.72DA831030CFE01E.title: "Corda"
+	quest.72DA831030CFE01E.quest_desc: ["A &ecorda&r do Supplementaries sai de 3 linhas de linho (flax), uma em cima da outra, e rende 3 cordas.", "Ela serve para subir e descer em buracos fundos: dá para subir e descer pela corda.", "", "Objetivo: 16 cordas."]
+	quest.4100284185ED2778.title: "Estilingue"
+	quest.4100284185ED2778.quest_subtitle: "Supplementaries"
+	quest.4100284185ED2778.quest_desc: ["O &eestilingue&r atira itens: 2 fios, 1 pele de coelho, 1 bola de gosma e 3 gravetos (aperte &eR&r para ver o desenho).", "Passe o mouse sobre o estilingue para ler as dicas dele.", "", "Objetivo: 1 estilingue."]
+	quest.61C928F424FBFD72.title: "Aljava"
+	quest.61C928F424FBFD72.quest_subtitle: "Supplementaries"
+	quest.61C928F424FBFD72.quest_desc: ["A &ealjava&r guarda vários tipos de flecha. Ela não tem receita: ache em baús de masmorra e de mansão, ou com pilhagens (pillagers).", "A tecla da aljava é &eAlt + V&r.", "", "Objetivo: 1 aljava."]
+	quest.0837497CDD680739.title: "Globo e enfeites"
+	quest.0837497CDD680739.quest_subtitle: "Supplementaries"
+	quest.0837497CDD680739.quest_desc: ["O &eglobo&r é vendido pelo viajante errante. O Supplementaries tem dezenas de blocos: veja com &e@supplementaries&r no JEI.", "", "Objetivo: 1 globo."]
+	quest.3C0EB44BA90B5E16.title: "Tapete embaixo de tudo"
+	quest.3C0EB44BA90B5E16.quest_subtitle: "Underlay"
+	quest.3C0EB44BA90B5E16.quest_desc: ["O &eUnderlay&r deixa você pôr tapete, e outros blocos, embaixo de coisas como baús e camas.", "Experimente com o tapete na mão: aperte &eR&r e &eU&r no JEI para ver o que aceita.", "", "Clique em &aConcluir&r."]
+	quest.30DD6BEB6B640D3B.title: "Cinzel"
+	quest.30DD6BEB6B640D3B.quest_subtitle: "Rechiseled"
+	quest.30DD6BEB6B640D3B.quest_desc: ["O &eRechiseled&r transforma blocos comuns em muitas variações de desenho. A ferramenta é o &ecinzel&r: 1 barra de ferro e 1 graveto, na mesa de trabalho.", "Segure o cinzel, clique com o botão direito e escolha o desenho na tela dele. Há uma opção de texturas conectadas que liga ou desliga.", "", "Clique em &aConcluir&r."]
+	quest.36D2305047342CB2.title: "Ladrilho de pedra"
+	quest.36D2305047342CB2.quest_desc: ["Com o cinzel, escolha o desenho de ladrilhos grandes de pedra e faça a laje.", "Aperte &eR&r na laje para ver como se obtém.", "", "Objetivo: 4 lajes de ladrilhos grandes de pedra."]
+	quest.636D6DC4605BBD1C.title: "Graveto"
+	quest.636D6DC4605BBD1C.quest_subtitle: "Twigs"
+	quest.636D6DC4605BBD1C.quest_desc: ["O &eTwigs&r espalha gravetos e pedrinhas pelo chão e traz pedras e blocos novos.", "Pegue um graveto do chão. Os gravetos e pedrinhas aparecem espalhados pelo mundo.", "", "Objetivo: 1 graveto."]
+	quest.25BA98A655F8A2F5.title: "Pedrinha"
+	quest.25BA98A655F8A2F5.quest_desc: ["A &epedrinha&r também fica pelo chão. Pegue com o botão direito.", "", "Objetivo: 1 pedrinha."]
+	quest.31B61D819779B4AF.title: "Palha de bambu"
+	quest.31B61D819779B4AF.quest_desc: ["A &epalha de bambu&r sai de 4 folhas de bambu em quadrado e rende 2 palhas. Serve para telhado de cabana.", "", "Objetivo: 8 palhas de bambu."]
+	quest.50927D062A54A7D4.title: "Lâmpada do Twigs"
+	quest.50927D062A54A7D4.quest_desc: ["Receita: 1 tocha no meio, 1 carvão embaixo dela e 7 barras de ferro em volta. Aperte &eR&r para ver.", "", "Objetivo: 1 lâmpada do Twigs."]
+	quest.7557D144F6D30EBE.title: "Xisto"
+	quest.7557D144F6D30EBE.quest_desc: ["O &existo&r é uma pedra nova que aparece no subsolo, em veios como um minério (até a altura 128, em certos biomas). Cave e procure.", "", "Objetivo: 8 xistos."]
+	quest.6DFDCDB02ECD50E9.title: "Alçapão de vidro"
+	quest.6DFDCDB02ECD50E9.quest_desc: ["O &eAlçapão de Vidro de Carvalho&r deixa a luz passar mesmo fechado.", "", "Aperte &eR&r no item no JEI para ver como fazer na &emesa de trabalho&r.", "", "Objetivo: fazer 1 alçapão de vidro de carvalho."]
+	quest.5DAB8FB788C0ED7C.title: "Alçapão de celeiro"
+	quest.5DAB8FB788C0ED7C.quest_subtitle: "Macaw's Trapdoors"
+	quest.5DAB8FB788C0ED7C.quest_desc: ["Alçapões novos em todas as madeiras. Servem de tampa, janela ou enfeite.", "", "O &eAlçapão de Celeiro de Carvalho&r usa um &ealçapão de vidro&r na receita. Aperte &eR&r no item no JEI para ver como fazer.", "", "Objetivo: fazer 1 alçapão de celeiro de carvalho."]
+	quest.0AC44D80B8412189.title: "Escada compacta"
+	quest.0AC44D80B8412189.quest_subtitle: "Macaw's Stairs"
+	quest.0AC44D80B8412189.quest_desc: ["Escadas de construção que ocupam menos espaço, com &ecorrimão&r e &esacada&r combinando.", "", "Aperte &eR&r no item no JEI para ver como fazer na &emesa de trabalho&r.", "", "Objetivo: fazer 1 escada compacta de carvalho."]
+	quest.7EEB9406D3E7ECC2.title: "Corrimão"
+	quest.7EEB9406D3E7ECC2.quest_desc: ["O &ecorrimão&r vai nas laterais da escada, e você pode usar uma &etesoura&r para mudar o estilo.", "", "Ele é feito a partir da &eSacada de Carvalho&r. Aperte &eR&r nos itens no JEI para ver as receitas na &emesa de trabalho&r.", "", "Objetivo: fazer 1 corrimão de carvalho."]
 	chapter.37FE8692E27E8347.title: "Cozinha e fazenda 1: o básico"
 	chapter.37FE8692E27E8347.chapter_subtitle: ["Comer bem deixa você mais forte"]
 	quest.0A565C2269B9F7C8.title: "Variedade dá vida"
@@ -1126,16 +1138,6 @@
 	quest.64A39B816D12A19B.quest_desc: ["O &eDispositivo de Copiar e Colar&r copia uma construção e cola em outro lugar.", "", "Na &emesa de trabalho&r: &e4 lingotes de ferro&r, &e2 esmeraldas&r, &e2 pós de redstone&r e &e1 lápis-lazúli&r.", "", "Para usar, no modo &eCopiar&r: botão direito em um canto da construção e &eShift + botão direito&r no canto oposto. Troque para o modo &eColar&r, veja a prévia e clique com o botão direito. Os itens saem do seu inventário.", "", "Objetivo: 1 gadget de copiar e colar."]
 	quest.28D0C7E1182F1CC8.title: "Gadget de destruição"
 	quest.28D0C7E1182F1CC8.quest_desc: ["O &eDispositivo de Destruição&r apaga uma área de blocos de uma vez, sem devolver itens.", "", "Na &emesa de trabalho&r: &e4 lingotes de ferro&r, &e2 pérolas de Ender&r, &e2 pós de redstone&r e &e1 lápis-lazúli&r.", "", "Abra as configurações (&eShift + Y&r) para ajustar a área, depois botão direito em um bloco. Dá para desfazer.", "", "Objetivo: 1 gadget de destruição."]
-	quest.628D37D9AE2E3548.title: "Alçapão de vidro"
-	quest.628D37D9AE2E3548.quest_desc: ["O &eAlçapão de Vidro de Carvalho&r deixa a luz passar mesmo fechado.", "", "Aperte &eR&r no item no JEI para ver como fazer na &emesa de trabalho&r.", "", "Objetivo: fazer 1 alçapão de vidro de carvalho."]
-	quest.550760B2EC86C734.title: "Alçapão de celeiro"
-	quest.550760B2EC86C734.quest_subtitle: "Macaw's Trapdoors"
-	quest.550760B2EC86C734.quest_desc: ["Alçapões novos em todas as madeiras. Servem de tampa, janela ou enfeite.", "", "O &eAlçapão de Celeiro de Carvalho&r usa um &ealçapão de vidro&r na receita. Aperte &eR&r no item no JEI para ver como fazer.", "", "Objetivo: fazer 1 alçapão de celeiro de carvalho."]
-	quest.188ECC4E9E9EDF8A.title: "Escada compacta"
-	quest.188ECC4E9E9EDF8A.quest_subtitle: "Macaw's Stairs"
-	quest.188ECC4E9E9EDF8A.quest_desc: ["Escadas de construção que ocupam menos espaço, com &ecorrimão&r e &esacada&r combinando.", "", "Aperte &eR&r no item no JEI para ver como fazer na &emesa de trabalho&r.", "", "Objetivo: fazer 1 escada compacta de carvalho."]
-	quest.51E7188D5F617446.title: "Corrimão"
-	quest.51E7188D5F617446.quest_desc: ["O &ecorrimão&r vai nas laterais da escada, e você pode usar uma &etesoura&r para mudar o estilo.", "", "Ele é feito a partir da &eSacada de Carvalho&r. Aperte &eR&r nos itens no JEI para ver as receitas na &emesa de trabalho&r.", "", "Objetivo: fazer 1 corrimão de carvalho."]
 	chapter.0C4457EE43307267.title: "Decorar 4: cercas, luzes e festas"
 	chapter.0C4457EE43307267.chapter_subtitle: ["Cercas, luzes, caminhos e enfeites de festa"]
 	quest.189B55507FA50B8A.title: "Cerca de estacas"
@@ -2792,6 +2794,8 @@
 	quest.6D6AC1598052417F.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (6)."]
 	quest.1B2C21C455F99D7C.title: "Guard Villagers"
 	quest.1B2C21C455F99D7C.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (1)."]
+	quest.15A371E70396E507.title: "Illager Invasion"
+	quest.15A371E70396E507.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (11)."]
 	quest.33095BA660A6D5F9.title: "Pigeon"
 	quest.33095BA660A6D5F9.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (1)."]
 	quest.5CC244EC4953751C.title: "[Let's Do] Meadow"
@@ -2816,8 +2820,6 @@
 	quest.027C7D0AE9F98721.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (11)."]
 	quest.06D54FB9F37F6C57.title: "Supplementaries"
 	quest.06D54FB9F37F6C57.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (2)."]
-	quest.051555077EFA7120.title: "Neo Tinkers'"
-	quest.051555077EFA7120.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (4)."]
 	quest.1E0090A89BCD870D.title: "The Twilight Forest 1"
 	quest.1E0090A89BCD870D.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
 	quest.657225E57E7CB126.title: "The Twilight Forest 2"
@@ -2956,10 +2958,10 @@
 	quest.1B916D88A6AFD4AA.quest_desc: ["Todas as estruturas. Todas as missões deste capítulo são opcionais e cada uma dá uma sacola.  Passe o mouse nas tarefas para ver o nome de cada coisa.  Clique em &aConcluir&r."]
 	quest.44FF2E507FEFCBF6.title: "ad_astra"
 	quest.44FF2E507FEFCBF6.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
-	quest.352F28750B694275.title: "Aether Villages"
-	quest.352F28750B694275.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (1)."]
 	quest.6383E6086CC0E5D0.title: "The Aether"
 	quest.6383E6086CC0E5D0.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (4)."]
+	quest.352F28750B694275.title: "Aether Villages"
+	quest.352F28750B694275.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (1)."]
 	quest.1E2333CD5A605942.title: "Aquamirae"
 	quest.1E2333CD5A605942.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (6)."]
 	quest.5365F0CA96BFD100.title: "Beautify"
@@ -3000,6 +3002,8 @@
 	quest.16D16D9F5A7CC911.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (4)."]
 	quest.3C52C8D63BE4A0CA.title: "Galosphere"
 	quest.3C52C8D63BE4A0CA.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (2)."]
+	quest.1AE5B0DC6BE8B1F7.title: "Illager Invasion"
+	quest.1AE5B0DC6BE8B1F7.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (5)."]
 	quest.6D5D37B22EADEFC2.title: "Incendium"
 	quest.6D5D37B22EADEFC2.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
 	quest.3DBDEFFFE6A0F36D.title: "[Let's Do] Meadow"
@@ -3026,14 +3030,12 @@
 	quest.14CE66E118CA7232.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
 	quest.13ACB67D31AC9D15.title: "Ribbits"
 	quest.13ACB67D31AC9D15.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (1)."]
-	quest.6AC3AF4935F333E1.title: "Structory: Towers"
-	quest.6AC3AF4935F333E1.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
 	quest.41E8EC501B9AF713.title: "Structory"
 	quest.41E8EC501B9AF713.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
+	quest.6AC3AF4935F333E1.title: "Structory: Towers"
+	quest.6AC3AF4935F333E1.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
 	quest.3AF1549F613BDDF4.title: "Supplementaries"
 	quest.3AF1549F613BDDF4.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (2)."]
-	quest.72513E9A88F8BE92.title: "Neo Tinkers'"
-	quest.72513E9A88F8BE92.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (6)."]
 	quest.3CB1E31AF935756C.title: "terralith"
 	quest.3CB1E31AF935756C.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
 	quest.1AF106C96F4CF5F8.title: "towns_and_towers"
@@ -3165,6 +3167,7 @@
 	reward_table.56244356FF465222.title: "Sacola comum: Começo"
 	reward_table.168FCB4A56D36AC9.title: "Sacola comum: Começo"
 	reward_table.14064278B057B8DA.title: "Sacola comum: Começo"
+	reward_table.58C8FD505D7E7AE3.title: "Sacola épica: Começo"
 	reward_table.67851F6835497480.title: "Sacola comum: Construção"
 	reward_table.5C9D4DC2009E567C.title: "Sacola comum: Cozinha e fazenda"
 	reward_table.0B86DAAF5616141D.title: "Sacola comum: Cozinha e fazenda"
@@ -3173,10 +3176,14 @@
 	reward_table.20D9FF8FD800CAA7.title: "Sacola comum: Create"
 	reward_table.4E3443D48C9C1512.title: "Sacola comum: Create"
 	reward_table.65BE8AD2DE1362B9.title: "Sacola comum: Create"
+	reward_table.69241E6963095EDF.title: "Sacola épica: Create"
+	reward_table.76B52348A2725A6F.title: "Sacola épica: Create"
+	reward_table.75187A71C5CDCD39.title: "Sacola épica: Create"
 	reward_table.02136ECDD8AA56BD.title: "Sacola comum: Espaço"
 	reward_table.1E30A499BC6B775C.title: "Sacola comum: Espaço"
 	reward_table.60B11806DED6A0D2.title: "Sacola comum: Mekanism"
 	reward_table.7672256DB378CA30.title: "Sacola comum: Mekanism"
+	reward_table.7B62A061B5F9804F.title: "Sacola épica: Mekanism"
 	reward_table.5A73FCBB507C03A5.title: "Sacola comum: Profundezas"
 	reward_table.2F97F74D7347C373.title: "Sacola rara: Profundezas"
 	reward_table.6AEB1111CACF7C31.title: "Sacola comum: Twilight Forest"

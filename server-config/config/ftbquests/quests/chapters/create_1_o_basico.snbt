@@ -5,12 +5,12 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "create:cogwheel" }
 	id: "3BA9B6DE266CCBFE"
-	order_index: 26
+	order_index: 27
 	quest_links: [ ]
 	quests: [
 		{
 			id: "743F2D5CC50C160E"
-			rewards: [{ id: "04650F2724A30601", type: "xp", xp: 150 }, { id: "1DF6FF78581F7457", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "04650F2724A30601", type: "xp", xp: 150 }, { id: "1DF6FF78581F7457", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "5765FFA0A4D747CA", item: { count: 4, id: "create:andesite_alloy" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "0F5541D489B10BE6", type: "checkmark" }]
@@ -106,7 +106,7 @@
 		{
 			dependencies: ["713CA83B402B1EBB"]
 			id: "15DA37216A7BAE21"
-			rewards: [{ id: "41F89D07FF3ED39A", type: "xp", xp: 150 }, { id: "2F572DB71342B09F", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "41F89D07FF3ED39A", type: "xp", xp: 150 }, { id: "2F572DB71342B09F", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "6A979C4E8D1D4E1A", item: { count: 2, id: "create:cogwheel" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "4861C3E2AB931E40", item: { count: 1, id: "create:water_wheel" }, type: "item" }]
@@ -124,7 +124,7 @@
 		{
 			dependencies: ["15DA37216A7BAE21"]
 			id: "40E31D6C06C810D7"
-			rewards: [{ id: "5654D34BF0ADD3FA", type: "xp", xp: 150 }, { id: "1AD14FB7E2572878", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "5654D34BF0ADD3FA", type: "xp", xp: 150 }, { id: "1AD14FB7E2572878", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "3061BB2D3D66E097", item: { count: 4, id: "create:shaft" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "21973C319A04113C", item: { count: 1, id: "create:stressometer" }, type: "item" }]

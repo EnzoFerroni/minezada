@@ -5,12 +5,12 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "mcwfurnitures:oak_wardrobe" }
 	id: "3048495F49580FBD"
-	order_index: 21
+	order_index: 22
 	quest_links: [ ]
 	quests: [
 		{
 			id: "46E70C32234E4245"
-			rewards: [{ id: "4F6CB2550C65501F", type: "xp", xp: 75 }, { id: "1F099ACC312FF64D", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "4F6CB2550C65501F", type: "xp", xp: 75 }, { id: "1F099ACC312FF64D", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "507D011FBF742876", item: { count: 16, id: "minecraft:oak_planks" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
@@ -21,7 +21,7 @@
 		{
 			dependencies: ["46E70C32234E4245"]
 			id: "240592376ED76A1E"
-			rewards: [{ id: "03C34633A31C9E19", type: "xp", xp: 75 }, { id: "1A973DA039B3D594", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "03C34633A31C9E19", type: "xp", xp: 75 }, { id: "1A973DA039B3D594", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "151B6D73FDCBA066", item: { count: 16, id: "minecraft:oak_planks" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
@@ -107,7 +107,7 @@
 		{
 			dependencies: ["46E70C32234E4245"]
 			id: "17F5EB0F8B13EBC5"
-			rewards: [{ id: "47E635B7FAA21221", type: "xp", xp: 75 }, { id: "0D70E5872FDD567D", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "47E635B7FAA21221", type: "xp", xp: 75 }, { id: "0D70E5872FDD567D", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "7CBCE84AC228BCC2", item: { count: 4, id: "minecraft:white_wool" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220

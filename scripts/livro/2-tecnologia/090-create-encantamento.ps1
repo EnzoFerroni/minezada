@@ -5,7 +5,7 @@
         'Aperte &eW&r no item para ajustar o nível e ligar o &bXP líquido&r (que vem do &eesmeril mecânico&r ou do &eralo&r).'
         ''
         'Objetivo: fazer o encantador de blaze.'
-    ); item = 'create_enchantment_industry:blaze_enchanter' }
+    ); item = 'create_enchantment_industry:blaze_enchanter'; p = 'minecraft:experience_bottle'; n = 8 }
     @{ t = '> Create 4'; link = 'Create 4: fluidos e vapor > Canos'; depois = 'Encantar com máquinas' }
     @{ t = 'Esmeril mecânico'; depois = 'Encantar com máquinas'; d = @(
         'O &eesmeril mecânico&r sozinho desencanta e lixa itens à mão. Para devolver o &bXP líquido&r, clique com ele em um &eralo&r e ponha outro &eesmeril mecânico&r em cima.'

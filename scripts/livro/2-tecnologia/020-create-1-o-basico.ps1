@@ -5,7 +5,7 @@
         'Ele entra na &eera do ferro&r. Este capítulo ensina a gerar e levar o giro. Os próximos usam esse giro para fazer máquinas.'
         ''
         'Quando terminar de ler, clique em &aConcluir&r.'
-    ) }
+    ); p = 'create:andesite_alloy'; n = 4 }
     @{ t = 'Ponder'; depois = 'O que é o Create'; d = @(
         'Quase todo bloco e máquina do Create tem uma animação que mostra como ele funciona: o &aPonder&r. Ponha o mouse em cima de um bloco do Create na lista do JEI e aperte &eW&r.'
         ''
@@ -78,7 +78,7 @@
         'Mais rodas no mesmo eixo, mais força. A &eroda d''água grande&r dá ainda mais.'
         ''
         'Objetivo: fazer uma roda d''água.'
-    ); item = 'create:water_wheel' }
+    ); item = 'create:water_wheel'; p = 'create:cogwheel'; n = 2 }
     @{ t = 'Óculos de engenheiro'; depois = 'Roda d''água'; d = @(
         'Com os &eóculos&r na cabeça, olhe para uma máquina: aparecem a &evelocidade&r e o &eesforço&r dela.'
         ''
@@ -93,7 +93,7 @@
         'Ponha mais fontes de giro ou baixe a velocidade. O &emedidor de stress&r mostra quanto da rede está em uso.'
         ''
         'Objetivo: fazer um medidor de stress.'
-    ); item = 'create:stressometer' }
+    ); item = 'create:stressometer'; p = 'create:shaft'; n = 4 }
     @{ t = 'Velocímetro'; depois = 'Stress'; d = @(
         'O &evelocímetro&r mostra a velocidade do giro em RPM. Coloque em um eixo da rede e olhe com os óculos.'
         ''

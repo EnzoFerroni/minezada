@@ -5,12 +5,12 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "mcwroofs:oak_roof" }
 	id: "44B532610F7DDDD9"
-	order_index: 22
+	order_index: 23
 	quest_links: [ ]
 	quests: [
 		{
 			id: "04EB0D0B409672D4"
-			rewards: [{ id: "5722DE4D13D1B40B", type: "xp", xp: 75 }, { id: "4BCEC5C123D866C8", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "5722DE4D13D1B40B", type: "xp", xp: 75 }, { id: "4BCEC5C123D866C8", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "3E870F779C3816F4", item: { count: 16, id: "minecraft:oak_planks" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
@@ -105,7 +105,7 @@
 		}
 		{
 			id: "6B0036453CCC487C"
-			rewards: [{ id: "2D6BB39DA9BB324B", type: "xp", xp: 75 }, { id: "62A1685C2BEA6082", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "2D6BB39DA9BB324B", type: "xp", xp: 75 }, { id: "62A1685C2BEA6082", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "75A7EAEABC409BAA", item: { count: 8, id: "minecraft:glass_pane" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
