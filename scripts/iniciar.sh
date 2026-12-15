@@ -444,7 +444,7 @@ escolher_mundo() {
   [ "${sem_github:-0}" -eq 0 ] || return 0
   [ -z "$origem" ] || depois="$(modificado "$origem")"
   # Copia de antes do ultimo reset nao volta.
-  id="$(sed -n 's/^mundo-\([0-9]\{8\}-[0-9]\{4\}\).*/\1/p' "$root/modpack/arquivos/mundo-id.txt" 2>/dev/null | head -n 1)"
+  id="$(sed -n 's/^mundo-\([0-9]\{8\}-[0-9]\{4\}\).*/\1/p' "$root/modpack/arquivos/mundo-id.txt" 2>/dev/null | head -n 1)" || true
   if [ -n "$id" ]; then
     reset="$(date -j -f '%Y%m%d-%H%M%S' "${id}00" +%s 2>/dev/null || date -d "${id%-*} ${id#*-}" +%s)"
     [ "$reset" -le "$depois" ] || depois="$reset"
