@@ -47,6 +47,8 @@ $datapacks = @('bubblellaneous')
 $soServidor = @('chunky')
 # Fica so no jogo, mesmo que o site diga outra coisa (o CurseForge nao diz o lado).
 $soCliente = @('best-in-pack')
+# O Modrinth marca so servidor, mas o 7.5 so abre as duas folhas juntas se o jogador tambem tiver (#249).
+$tambemCliente = @('double-doors')
 # Opcionais (slug = descricao): o packwiz mostra uma janela na primeira abertura para cada um marcar (vem desmarcado).
 $opcionais = @{}
 # Pacotes de recursos que ja vem ligados, nesta ordem (o ultimo tem prioridade:
@@ -118,7 +120,7 @@ while ($fila.Count) {
     $deps = @($v.dependencies | Where-Object { $_.dependency_type -eq 'required' -and $_.project_id } | ForEach-Object project_id) + @($depsExtras[$p.slug] | Where-Object { $_ })
     $deps | ForEach-Object { $fila.Enqueue($_) }
     $projs[$p.id] = [pscustomobject]@{ p = $p; v = $v; f = $f; pasta = $pasta; deps = $deps
-        cliente = $p.client_side -ne 'unsupported' -and $p.slug -notin $soServidor -and -not $dp; servidor = $p.server_side -ne 'unsupported' -and $p.slug -notin $soCliente }
+        cliente = ($p.client_side -ne 'unsupported' -or $p.slug -in $tambemCliente) -and $p.slug -notin $soServidor -and -not $dp; servidor = $p.server_side -ne 'unsupported' -and $p.slug -notin $soCliente }
     $rf = if ($dp) { $v.files | Where-Object file_type -eq 'required-resource-pack' | Select-Object -First 1 }
     if ($rf) {
         $projs["$($p.id)-recursos"] = [pscustomobject]@{ p = [pscustomobject]@{ slug = "$($p.slug)-recursos"; title = "$($p.title) (recursos)"; icon_url = $p.icon_url }
