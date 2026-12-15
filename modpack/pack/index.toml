@@ -3140,6 +3140,10 @@ file = "resourcepacks/minezada-pt-br/assets/mmv/lang/pt_br.json"
 hash = "3f83a3fd3d8570e54d9fb9b5972fd61eb120a0f69b82d0c2d22fdade7de91d83"
 
 [[files]]
+file = "resourcepacks/minezada-pt-br/assets/mns/lang/pt_br.json"
+hash = "ba9d080b4c06bd2ac7dd0e99f0f30fe2199ed53d4ee31918d22f37d7f3ceab49"
+
+[[files]]
 file = "resourcepacks/minezada-pt-br/assets/mobcapturingtool/lang/pt_br.json"
 hash = "d8a6a36404716813ab3a511517ff11e95132f8068ab92be44c2b0077c7910eb3"
 
@@ -3192,6 +3196,10 @@ file = "resourcepacks/minezada-pt-br/assets/reachbehind/lang/pt_br.json"
 hash = "ac5969f5190f6eafb1d6285277fa08d04b93ea8ec0c56fd591905fb8f2f71b28"
 
 [[files]]
+file = "resourcepacks/minezada-pt-br/assets/rechiseled/lang/pt_br.json"
+hash = "842b444b416c16288e8392ec89019d98588a243b616fbc6f58de7c207bac9adf"
+
+[[files]]
 file = "resourcepacks/minezada-pt-br/assets/shouldersurfing/lang/pt_br.json"
 hash = "ab0f1330ce94dd5eccb48b7addcc121ac7a01e020f2f49b16cef195ba3ee3dcc"
 
@@ -3204,6 +3212,10 @@ file = "resourcepacks/minezada-pt-br/assets/smokingpipe/lang/pt_br.json"
 hash = "2003d168af18d50d4e8a7b4008a1d0796b72d15bf98d216d41aeeffb736a12da"
 
 [[files]]
+file = "resourcepacks/minezada-pt-br/assets/sodium_dynamic_lights/lang/pt_br.json"
+hash = "b27d38d90f1e69aa10698e8fabfdf28233457b85aec662a6482ce6f352c41f8e"
+
+[[files]]
 file = "resourcepacks/minezada-pt-br/assets/sophisticated_jei_index/lang/pt_br.json"
 hash = "16e05e3a444120a920ac5390740d6473826b29ee9214f683d29b6d86faf7c742"
 
@@ -3213,7 +3225,11 @@ hash = "10a96716cef8e9a8734646fe249b0d873c7ad0dfad3c52ae98e73bd439025cd7"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/supplementaries/lang/pt_br.json"
-hash = "e8e1cf9c352f815b17591190f923bad17ce93791df81acfcf4f828a537b51684"
+hash = "7088a83b2a05bf3c7fd4613ad0d901903a8033d26bb0a43ea7287c8f32dd2a0c"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/tconstruct/lang/pt_br.json"
+hash = "eb73d50e733673d15c49778a54c3dfed9b388b2becd5dc85849e348b44a457f4"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/tectonic/lang/pt_br.json"
@@ -3242,6 +3258,10 @@ hash = "63e07aece5ff380dd01b0f9f3fb27ab183774f56e7c0476abecd13f0127b27e9"
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/usefulspyglass/lang/pt_br.json"
 hash = "2e89a9732ae7f16074adf54c8b39952663409b334117d011b85142c814d80c11"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/variantsandventures/lang/pt_br.json"
+hash = "964690a03491b84ceec8e6fcee98a1d4968e6055176d07f16cffdc26a1a15e1c"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/waystones/lang/pt_br.json"
@@ -3410,7 +3430,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "4f16099a359d6dac7fa1abc067722b82f1c88a781fb1149c2d07f4ea18729cc8"
+hash = "60a036fd44cadc2280872d35fbf0845e31b20c753f71d09a1245d44ddc578ef1"
 
 [[files]]
 file = "servers.dat"

@@ -71,5 +71,11 @@
   "supplementaries.configuration.slimed_effect.environmental_mud_ball_compat": "Compatibilidade com bolas de lama do Environmental",
   "supplementaries.configuration.slimed_effect.environmental_mud_ball_compat.description": "Bolas de lama do Environmental aplicam uma versão de lama do efeito Gosmento (só com o Environmental)",
   "supplementaries.configuration.slimed_effect.mud_ball_duration": "Duração da bola de lama",
-  "supplementaries.configuration.slimed_effect.mud_ball_duration.description": "Duração do efeito de lama, em ticks. Maior que o Gosmento porque a bola de lama voa mais curto"
+  "supplementaries.configuration.slimed_effect.mud_ball_duration.description": "Duração do efeito de lama, em ticks. Maior que o Gosmento porque a bola de lama voa mais curto",
+  "fluid.supplementaries.rubber": "Borracha",
+  "item.supplementaries.orichalcum": "Oricalco",
+  "supplementaries.configuration.orichalcum": "Oricalco",
+  "supplementaries.configuration.rope.broken_by_arrows": "Quebrada por flechas",
+  "supplementaries.configuration.configs_button_position": "Posição do botão de configurações",
+  "supplementaries.configuration.general.configs_button_position": "Posição do botão de configurações"
 }

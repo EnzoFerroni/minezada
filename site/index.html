@@ -972,7 +972,7 @@ function entrar() {
 }
 function novidades() {
   const box = document.getElementById("novidades");
-  pega("https://api.github.com/repos/EnzoFerroni/minezada/releases/latest").then(r => {
+  pega(doStatus("novidades.json")).then(r => r || pega("https://api.github.com/repos/EnzoFerroni/minezada/releases/latest")).then(r => {
     if (!r || !r.body) { box.textContent = "Não foi possível carregar as novidades agora."; return; }
     document.getElementById("novidades-versao").textContent = `${r.name || r.tag_name}`;
     let h = "", lista = false;
