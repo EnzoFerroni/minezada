@@ -59,6 +59,8 @@ jobs:
         run: /bin/bash scripts/testes/escolher-mundo.sh
       - name: resetar.sh (repo, servidor e Drive falsos)
         run: /bin/bash scripts/testes/resetar.sh
+      - name: Java 25 do jogar.sh (baixa, liga e volta ao do Prism se falhar)
+        run: /bin/bash scripts/testes/java25.sh
       - name: jogar.sh no Linux (HOME falso, launcher falso)
         if: runner.os == 'Linux'
         run: bash scripts/testes/jogar.sh
@@ -118,6 +120,9 @@ jobs:
       - name: Antes de abrir o jogo (minezada.ps1 em pasta falsa)
         shell: powershell
         run: scripts/testes/minezada.ps1
+      - name: Java 25 do jogar.ps1 (baixa, liga e volta atras se falhar)
+        shell: powershell
+        run: scripts/testes/java25.ps1
       - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
         with:
           distribution: temurin

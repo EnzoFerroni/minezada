@@ -1,8 +1,0 @@
-name = "ExtraQuests [FTB Quests]"
-filename = "ExtraQuests-2.0.3-1.21.1-NeoForge.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/rMvP0ujv/versions/Yle6b9ln/ExtraQuests-2.0.3-1.21.1-NeoForge.jar"
-hash-format = "sha1"
-hash = "5bf452cb5620ddc09b9d9c12465046a187172408"

@@ -70,13 +70,6 @@
         ''
         'Clique em &aConcluir&r.'
     ); p = 'minecraft:bread'; n = 2 }
-    @{ t = 'Ver mais longe'; mod = @('distanthorizons'); depois = 'Perfis de gráfico'; sub = 'Distant Horizons'; opcional = $true; d = @(
-        'O &aDistant Horizons&r desenha montanhas lá no horizonte. É opcional: o instalador pergunta na primeira vez.'
-        ''
-        'No PC fica bonito com shader. &cNo Mac fica desligado&r, porque ele fechou o jogo nos testes.'
-        ''
-        'Clique em &aConcluir&r.'
-    ) }
     @{ t = 'Opções de cada mod'; depois = 'Do seu jeito'; sub = 'Opções > Mods'; d = @(
         'Quase todo mod tem opções. No menu, &eMods&r lista todos; escolha um e clique em &eConfig&r.'
         ''

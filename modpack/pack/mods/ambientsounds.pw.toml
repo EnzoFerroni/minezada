@@ -1,8 +1,0 @@
-name = "AmbientSounds"
-filename = "AmbientSounds_NEOFORGE_v6.3.12_mc1.21.1.jar"
-side = "client"
-
-[download]
-url = "https://cdn.modrinth.com/data/fM515JnW/versions/pqik1GuX/AmbientSounds_NEOFORGE_v6.3.12_mc1.21.1.jar"
-hash-format = "sha1"
-hash = "a42d4acc12584c8c3ffffcf02c9c4cc32bc60c6e"
