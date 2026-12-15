@@ -164,6 +164,7 @@ config/adorablehamsterpets/ui.toml|enableAutoGuidebookDelivery|false
 config/adorablehamsterpets/ui.toml|enableAutoGuidebookDeliveryFallback|false
 config/adorablehamsterpets/ui.toml|guidebookWarningTimer|6000
 config/amc.json|giveBookOnStartup|false
+config/tconstruct-common.toml|shouldSpawnWithTinkersBook|false
 config/aether-common.toml|Show Patreon message|false
 config/codxlib.json|updateNotifications|false
 config/supplementaries-common.toml|sanity_checks_messages|false

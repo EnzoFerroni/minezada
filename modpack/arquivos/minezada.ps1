@@ -150,6 +150,7 @@ $ajustes = @(
     @('config/adorablehamsterpets/ui.toml', 'guidebookWarningTimer', '6000'),
     @('config/DistantHorizons.toml', 'showPoolInsufficientMemoryWarning', 'false'),
     @('config/amc.json', 'giveBookOnStartup', 'false'),
+    @('config/tconstruct-common.toml', 'shouldSpawnWithTinkersBook', 'false'),
     @('config/aether-common.toml', 'Show Patreon message', 'false'),
     @('config/codxlib.json', 'updateNotifications', 'false'),
     @('config/supplementaries-common.toml', 'sanity_checks_messages', 'false'),
