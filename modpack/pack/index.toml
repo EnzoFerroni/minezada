@@ -2562,16 +2562,16 @@ preserve = true
 
 [[files]]
 file = "config/xaero/minimap/default_radar_categories_client.json"
-hash = "4699ed5a5c73c8008252718a53b43f4424d922fbf0e1de2627ef2df5e591ad4d"
+hash = "9ee52c117db10c1f2b02fb3f69cf02ecd34bcf81c592ce9dbf366e9a182ce34e"
 preserve = true
 
 [[files]]
 file = "minezada.ps1"
-hash = "f5327360efff37f48f87cda6c5c1a0f35bca97ea438d307d83a2e199d58e9b0b"
+hash = "2a26603d41c46b55e8414a565fdd35b7a37f2d38f707d28615e2a003c8ac29c8"
 
 [[files]]
 file = "minezada.sh"
-hash = "24501a25eaece3d0efd16eb0c0040c6b8e58af23cbcc3151cef2aa1f8445f96f"
+hash = "f4e12450add10241a23922a0da0eb42e574dc044cac810f0762940180e8899e7"
 
 [[files]]
 file = "modflared/forced_tunnels.json"
@@ -3410,7 +3410,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "aef315a5d8eacf3e2b78178d33cdfb28c901083e65e4757cf9959f4f97c96128"
+hash = "4f16099a359d6dac7fa1abc067722b82f1c88a781fb1149c2d07f4ea18729cc8"
 
 [[files]]
 file = "servers.dat"

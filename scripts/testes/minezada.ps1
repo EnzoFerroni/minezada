@@ -16,7 +16,7 @@ Gravar 'config\iris.properties' "enableShaders=true`nshaderPack=ComplementaryUnb
 Gravar 'options-profiles\6 - Shader\iris.properties' "shaderPack=ComplementaryReimagined_r5.10.zip`n"
 New-Item -ItemType Directory -Force "$d\xaero\world-map\Multiplayer_minezada.dpdns.org", "$d\xaero\minimap\Multiplayer_minezada.dpdns.org", "$d\xaero\world-map\Novo mundo", "$d\Distant_Horizons_server_data\x" | Out-Null
 Gravar 'mundo-id.txt' "mundo-1`n"
-Gravar 'config\xaero\minimap\default_radar_categories_client.json' 'so-jogadores'
+Gravar 'config\xaero\minimap\default_radar_categories_client.json' '{"name": "gui.xaero_entity_category_hostile", "displayed": false}'
 Gravar 'config\xaero\minimap\profiles\entity_radar_categories\default.cfg.json' 'tudo'
 
 $erros = 0
@@ -43,7 +43,7 @@ try {
     Conferir 'pt-br so no fim de resourcePacks' (($o -match '(?m)^resourcePacks:\[.*file/x\.zip.*"file/minezada-pt-br"\]\s*$') -and ($o -notmatch '(?m)^incompatibleResourcePacks:.*minezada-pt-br'))
     Conferir 'primeira vez: mapas mantidos' (Test-Path 'xaero\world-map\Multiplayer_minezada.dpdns.org')
     Conferir 'primeira vez: id gravado' ((Get-Content .minezada-mundo-id -Raw).Trim() -eq 'mundo-1')
-    Conferir 'radar do perfil vira so jogadores' ((Get-Content config\xaero\minimap\profiles\entity_radar_categories\default.cfg.json -Raw).Trim() -eq 'so-jogadores')
+    Conferir 'radar do perfil vira o do pack, com monstros' ((Get-Content config\xaero\minimap\profiles\entity_radar_categories\default.cfg.json -Raw).Trim() -eq '{"name": "gui.xaero_entity_category_hostile", "displayed": true}')
     Gravar 'config\xaero\minimap\profiles\entity_radar_categories\default.cfg.json' 'meu'
     # Mundo novo (resetar troca o mundo-id.txt): mapas de servidor saem, mundo sozinho fica.
     Gravar 'mundo-id.txt' "mundo-2`n"

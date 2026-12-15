@@ -159,7 +159,7 @@
                                                         "protection":  true,
                                                         "settingOverrides":  {
                                                                                  "renderOrder":  3,
-                                                                                 "displayed":  false
+                                                                                 "displayed":  true
                                                                              },
                                                         "subCategories":  [
                                                                               {
@@ -196,7 +196,7 @@
                                                         "name":  "gui.xaero_entity_category_friendly",
                                                         "protection":  true,
                                                         "settingOverrides":  {
-                                                                                 "displayed":  false
+                                                                                 "displayed":  true
                                                                              },
                                                         "subCategories":  [
                                                                               {

@@ -253,6 +253,13 @@ if [ -f "$radar" ] && [ ! -f .minezada-radar-1 ]; then
   cp "$radar" config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json
   : > .minezada-radar-1
 fi
+# Uma vez por jogador: bichos e monstros voltam ao radar (pontos; jogadores continuam com a cabeca).
+if [ ! -f .minezada-radar-2 ]; then
+  for f in "$radar" config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json; do
+    [ ! -f "$f" ] || perl -0pi -e 's/("name":\s*"gui\.xaero_entity_category_(?:hostile|friendly)".*?"displayed":\s*)false/${1}true/sg' "$f"
+  done
+  : > .minezada-radar-2
+fi
 # Perfis que sairam do pack (o packwiz nao apaga arquivo com preserve). Em 26/11 a escala virou 1 a 7 para PC e Mac.
 for p in "Shader - Sildurs Vibrant" "Shader - Super Duper Vanilla" "Shader - Miniature" "PC - Solas" "PC - Rethinking Voxels" \
   "3 - Equilibrado" "5 - Bonito Shader" "6 - Muito Alto Shader" "7 - Ultra Shader" "8 - FPS Maximo" "9 - Bateria" \

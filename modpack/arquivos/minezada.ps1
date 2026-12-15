@@ -252,13 +252,22 @@ if (Test-Path mundo-id.txt) {
     }
     [IO.File]::WriteAllText((Join-Path (Get-Location) '.minezada-mundo-id'), "$id`n")
 }
-# Radar do minimapa so com jogadores: o Xaero copia o default para o perfil uma vez so, entao quem instalou antes
+# Radar do minimapa com a config do pack: o Xaero copia o default para o perfil uma vez so, entao quem instalou antes
 # ficava com todos os bichos. Copia uma vez; depois o jogador muda o que quiser no perfil.
 $radar = 'config/xaero/minimap/default_radar_categories_client.json'
 if ((Test-Path $radar) -and -not (Test-Path .minezada-radar-1)) {
     New-Item -ItemType Directory -Force config/xaero/minimap/profiles/entity_radar_categories | Out-Null
     Copy-Item $radar config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json -Force
     New-Item -ItemType File .minezada-radar-1 | Out-Null
+}
+# Uma vez por jogador: bichos e monstros voltam ao radar (pontos; jogadores continuam com a cabeca).
+if (-not (Test-Path .minezada-radar-2)) {
+    foreach ($f in $radar, 'config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json') {
+        if (-not (Test-Path $f)) { continue }
+        $j = [IO.File]::ReadAllText("$PWD\$f")
+        [IO.File]::WriteAllText("$PWD\$f", ($j -replace '(?s)("name":\s*"gui\.xaero_entity_category_(?:hostile|friendly)".*?"displayed":\s*)false', '${1}true'))
+    }
+    New-Item -ItemType File .minezada-radar-2 | Out-Null
 }
 # Shader atualizado muda o nome do zip: o iris.properties atual e o dos perfis (preserve) passam para o zip novo.
 foreach ($f in @(Get-ChildItem config/iris.properties, options-profiles/*/iris.properties -ErrorAction SilentlyContinue)) {

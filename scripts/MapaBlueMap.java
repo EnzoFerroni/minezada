@@ -310,7 +310,8 @@ static final Pattern ESTRUTURA = Pattern.compile("\\{\"id\":\"([^\"]+)\",\"x\":(
             remove-caves-below-y: %s
             cave-detection-ocean-floor: -5
             cave-detection-uses-block-light: false
-            min-inhabited-time: 0
+            # So terreno onde alguem ja passou: com o pre-gerado o mapa tinha 1,05 GB e ficava fora da pagina.
+            min-inhabited-time: 1
             %s
             render-edges: true
             edge-light-strength: 8
