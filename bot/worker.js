@@ -52,6 +52,12 @@ async function tomada(env) {
   }
 }
 
+// Lista de quem pode usar: fica no KV (muda por /adicionar e /remover). Na primeira vez vem do segredo AMIGOS.
+async function listaAmigos(env) {
+  const l = await env.BOT.get('amigos', 'json')
+  return l ?? (env.AMIGOS ?? '').split(',').map((s) => s.trim()).filter(Boolean)
+}
+
 async function hosts(env) {
   const r = {}
   for (const n of ['pc', 'mac']) {
@@ -105,7 +111,8 @@ async function ligar(env, i, quem) {
 async function comando(env, i, ctx) {
   const quem = i.member?.user?.id ?? i.user?.id
   const dono = quem === env.DONO
-  const pode = dono || env.AMIGOS.split(',').map((s) => s.trim()).includes(quem)
+  const amigos = await listaAmigos(env)
+  const pode = dono || amigos.includes(quem)
   if (!pode) return msg('Voce nao esta na lista do bot.', true)
   const nome = i.data.name
 
@@ -114,12 +121,21 @@ async function comando(env, i, ctx) {
     if (nome === 'bloquear') await env.BOT.put('bloqueado', '1'); else await env.BOT.delete('bloqueado')
     return msg(nome === 'bloquear' ? 'Bloqueado: ninguem abre o servidor pelo bot.' : 'Liberado.')
   }
+  if (nome === 'adicionar' || nome === 'remover') {
+    if (!dono) return msg('So o dono usa este comando.', true)
+    const alvo = i.data.options?.find((o) => o.name === 'pessoa')?.value
+    if (!alvo || !/^\d{15,21}$/.test(alvo)) return msg('Escolha uma pessoa.', true)
+    if (alvo === env.DONO) return msg('O dono ja pode tudo.', true)
+    const nova = nome === 'adicionar' ? [...new Set([...amigos, alvo])] : amigos.filter((id) => id !== alvo)
+    await env.BOT.put('amigos', JSON.stringify(nova))
+    return msg(nome === 'adicionar' ? `<@${alvo}> agora pode usar o bot.` : `<@${alvo}> saiu da lista do bot.`)
+  }
   if (nome === 'permissoes') {
-    const amigos = env.AMIGOS.split(',').map((s) => s.trim()).filter(Boolean).map((id) => `<@${id}>`).join(', ')
+    const nomes = amigos.map((id) => `<@${id}>`).join(', ')
     return msg([
       `Dono: <@${env.DONO}> (todos os comandos, /bloquear, /liberar, fecha com gente depois de confirmar).`,
-      `Lista: ${amigos || 'ninguem'} (/ligar, /desligar so com o servidor vazio, /estado; 2 min entre comandos).`,
-      'A lista muda pelo dono no arquivo segredos/discord.txt do Drive.',
+      `Lista: ${nomes || 'ninguem'} (/ligar, /desligar so com o servidor vazio, /estado; 2 min entre comandos).`,
+      'O dono muda a lista com /adicionar e /remover.',
     ].join('\n'), true)
   }
   if (nome === 'estado') {
