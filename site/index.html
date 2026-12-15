@@ -198,6 +198,23 @@ h3.grupo { margin: 20px 0 10px; font-size: 18px; font-weight: 600; }
 .especies span { padding: 4px 8px; background: #1e1e1e; border: 2px solid #000; color: var(--branco); font-size: 16px; text-shadow: 2px 2px 0 #000; }
 .especies b { color: var(--amarelo); font-weight: 400; }
 .especies i { color: var(--cinza); font-style: normal; }
+/* livro e colecoes: escolha do jogador em cima, cartoes e fichas embaixo */
+.escolha { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; }
+.escolha select, .escolha input { font: inherit; font-size: 16px; padding: 6px 8px; background: #1e1e1e; color: var(--branco); border: 2px solid #000; max-width: 100%; }
+.progresso { height: 14px; background: #373737; border: 2px solid #000; }
+.progresso i { display: block; height: 100%; background: #5d8a3a; box-shadow: inset 0 2px 0 #8fc068; }
+.capitulos { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
+.capitulo { padding: 8px 10px; background: #1e1e1e; border: 2px solid #000; color: var(--branco); text-shadow: 2px 2px 0 #000; font-size: 16px; }
+.capitulo.feito { border-color: #c6a24a; } .capitulo.feito .titulo { color: var(--amarelo); }
+.capitulo .linha { display: flex; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
+.capitulo .linha span:last-child { color: var(--cinza); white-space: nowrap; }
+.capitulo .quem { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; min-height: 18px; }
+.capitulo .quem img { width: 18px; height: 18px; }
+.fichas { display: flex; flex-wrap: wrap; gap: 4px; }
+.fichas span { padding: 2px 7px; background: #1e1e1e; border: 2px solid #000; color: var(--verde); font-size: 15px; text-shadow: 1px 1px 0 #000; }
+.fichas span.falta { background: #9a9a9a; color: #5a5a5a; border-color: #7a7a7a; text-shadow: none; }
+.resumo { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0 0 10px; font-size: 16px; }
+.resumo a { color: #1f3f8a; }
 #mundos .separador { align-self: center; padding: 0 4px; font-size: 15px; color: #555; }
 
 /* como entrar e novidades */
@@ -228,6 +245,8 @@ h3.grupo { margin: 20px 0 10px; font-size: 18px; font-weight: 600; }
     <a class="botao" href="#inicio">Início</a>
     <a class="botao" href="#jogadores">Jogadores</a>
     <a class="botao" href="#ranking">Ranking</a>
+    <a class="botao" href="#livro">Livro</a>
+    <a class="botao" href="#colecoes">Coleções</a>
     <a class="botao" href="#bichos">Bichos</a>
     <a class="botao" href="#mapa">Mapa</a>
     <a class="botao" href="mods.html">Mods</a>
@@ -274,6 +293,25 @@ h3.grupo { margin: 20px 0 10px; font-size: 18px; font-weight: 600; }
     <div id="medalhas"></div>
     <p class="nota">1º lugar vale 4 pontos, 2º vale 2 e 3º vale 1, em cada categoria abaixo. Mortes não contam.</p>
     <div id="categorias"></div>
+  </section>
+
+  <section class="painel" data-aba="livro">
+    <h2>Livro de missões</h2>
+    <div class="escolha"><label for="livro-quem">Jogador:</label> <select id="livro-quem"></select></div>
+    <div id="livro-total"></div>
+    <div id="livro-caps"><p class="vazio-msg">Sem dados do livro por enquanto.</p></div>
+    <p class="nota">As cabeças mostram quem já terminou o capítulo.</p>
+  </section>
+
+  <section class="painel" data-aba="colecoes">
+    <h2>Coleções</h2>
+    <div class="escolha"><label for="col-quem">Jogador:</label> <select id="col-quem"></select>
+      <select id="col-tipo" aria-label="Coleção"><option value="comidas">Comidas</option><option value="mobs">Bichos e monstros derrotados</option></select>
+      <select id="col-filtro" aria-label="Mostrar"><option value="">Tudo</option><option value="tem">Só os que tem</option><option value="falta">Só os que faltam</option></select>
+      <input id="col-busca" type="search" placeholder="Buscar" aria-label="Buscar"></div>
+    <div id="col-total"></div>
+    <div id="col-lista"><p class="vazio-msg">Sem dados de coleções por enquanto.</p></div>
+    <p class="nota">Comida nova dá coração extra (Spice of Life). Em monstros, a lista tem os que alguém do grupo já derrotou.</p>
   </section>
 
   <section class="painel" data-aba="bichos">
@@ -445,7 +483,9 @@ const mobs = {
   wither: "wither", cow: "vaca", pig: "porco", sheep: "ovelha", chicken: "galinha", wolf: "lobo", bee: "abelha", player: "outro jogador",
   stone: "pedra", deepslate: "ardósia", dirt: "terra", grass_block: "grama", sand: "areia", gravel: "cascalho", netherrack: "netherrack"
 };
-const traduz = id => mobs[id] || id.replace(/^[a-z_]+:/, "").replaceAll("_", " ");
+// Nomes em portugues dos mods (colecoes.json, scripts/Colecoes.java); chegam antes do placar.
+let nomesMods = {};
+const traduz = id => mobs[id] || nomesMods[id] || nomesMods[`minecraft:${id}`] || id.replace(/^[a-z_]+:/, "").replaceAll("_", " ");
 const num = v => Number(v).toLocaleString("pt-BR");
 const curto = v => v >= 1e6 ? `${(v / 1e6).toFixed(1).replace(".", ",")}M` : v >= 1e4 ? `${Math.round(v / 1e3)}k` : v >= 1e3 ? `${(v / 1e3).toFixed(1).replace(".", ",")}k` : `${v}`;
 const dia = s => { const [, m, d] = s.split("-"); return `${d}/${m}`; };
@@ -546,11 +586,14 @@ const stats = [
   ["baus_abertos", "bau", "Baús abertos", num],
 ];
 // Categorias do ranking por tema. Mortes aparece, mas nao da medalha.
-stats.push(["coracoes_causados", "espada", "Dano causado", v => `${num(Math.round(v))} corações`], ["km_total", "barco", "Distância total", v => `${num(v)} km`]);
+stats.push(["coracoes_causados", "espada", "Dano causado", v => `${num(Math.round(v))} corações`], ["km_total", "barco", "Distância total", v => `${num(v)} km`],
+  ["missoes", "bandeira", "Missões do livro", num], ["comidas", "coxa", "Comidas diferentes", num], ["especies", "caveira", "Espécies derrotadas", num],
+  ["waystones", "waystone", "Waystones ativadas", num], ["resgatou", "coracao", "Amigos salvos", num]);
 const temasDoRanking = [
-  ["Combate", ["mobs", "coracoes_causados", "mortes"]],
+  ["Livro e coleções", ["missoes", "comidas", "especies"]],
+  ["Combate", ["mobs", "coracoes_causados", "resgatou", "mortes"]],
   ["Mineração e construção", ["minerados", "diamantes", "fabricados"]],
-  ["Exploração", ["km_total", "km_a_pe", "baus_abertos", "pulos"]],
+  ["Exploração", ["km_total", "km_a_pe", "waystones", "baus_abertos", "pulos"]],
   ["Fazenda e vila", ["animais_cruzados", "peixes", "trocas"]],
   ["Vida no mundo", ["horas", "dormiu"]],
 ];
@@ -621,7 +664,70 @@ function ranking(js) {
   const pontos = m => m[0] * 4 + m[1] * 2 + m[2];
   const quadro = [...ganhou].filter(([, m]) => pontos(m)).sort((a, b) => pontos(b[1]) - pontos(a[1]) || b[1][0] - a[1][0]);
   document.getElementById("medalhas").innerHTML = `<table class="medalhas"><tr><th></th><th>Jogador</th>${[1, 2, 3].map(n => `<th><i class="medalha m${n}" title="${n}º lugar"></i></th>`).join("")}<th>Pontos</th></tr>${
-    quadro.map(([j, m], i) => `<tr><td>${i + 1}</td><td><img src="${cabeca(j.nick)}" alt="" loading="lazy">${esc(nomeDe(j))}</td>${m.map(n => `<td>${n || ""}</td>`).join("")}<td class="pontos">${pontos(m)}</td></tr>`).join("")}</table>`;
+    quadro.map(([j, m], i) => `<tr><td>${i + 1}</td><td><img src="${cabeca(j.nick)}" alt="" loading="lazy"><a href="#jogadores/${encodeURIComponent(nomeDe(j))}" style="color:inherit">${esc(nomeDe(j))}</a></td>${m.map(n => `<td>${n || ""}</td>`).join("")}<td class="pontos">${pontos(m)}</td></tr>`).join("")}</table>`;
+}
+
+// Barra de progresso com o numero ao lado do titulo.
+const barraDe = (n, total, texto) => `<div class="linha" style="display:flex;justify-content:space-between;gap:8px;margin-bottom:4px"><span>${esc(texto)}</span><span>${num(n)} de ${num(total)} (${total ? Math.floor(n / total * 100) : 0}%)</span></div><div class="progresso"><i style="width:${total ? n / total * 100 : 0}%"></i></div>`;
+const soma = o => Object.values(o).reduce((a, b) => a + b, 0);
+
+// Junta ao placar o que vem do colecoes.json, para entrar no ranking e no perfil.
+function juntar(p, c) {
+  for (const j of p ? p.jogadores : []) {
+    const x = c && c.jogadores.find(o => o.uuid === j.uuid);
+    if (x) Object.assign(j, { missoes: soma(x.livro), comidas: x.comidas.length, especies: Object.keys(x.mobs).length, waystones: x.waystones, resgatou: x.resgatou });
+  }
+}
+
+// Escolhe o jogador da aba: o endereco (#livro/Nick) e a lista andam juntos.
+function escolha(id, aba, nomes, desenha) {
+  const s = document.getElementById(id);
+  s.innerHTML = nomes.map(n => `<option>${esc(n)}</option>`).join("");
+  const doEndereco = () => {
+    const [a, quem] = location.hash.slice(1).split("/").map(decodeURIComponent);
+    if (a === aba && nomes.includes(quem)) s.value = quem;
+    desenha(s.value);
+  };
+  s.onchange = () => { location.hash = `${aba}/${encodeURIComponent(s.value)}`; };
+  addEventListener("hashchange", doEndereco); doEndereco();
+}
+
+function livro(c, js) {
+  const total = c.livro.reduce((s, x) => s + x.total, 0), grupos = [...new Set(c.livro.map(x => x.grupo))];
+  escolha("livro-quem", "livro", js.map(j => j.nick), nick => {
+    const meu = js.find(j => j.nick === nick).livro;
+    document.getElementById("livro-total").innerHTML = barraDe(soma(meu), total, "Livro inteiro");
+    document.getElementById("livro-caps").innerHTML = grupos.map(g => `<h3 class="grupo">${esc(g)}</h3><div class="capitulos">${c.livro.filter(x => x.grupo === g).map(x => {
+      const n = meu[x.id] || 0, fim = js.filter(j => (j.livro[x.id] || 0) >= x.total);
+      return `<div class="capitulo${n >= x.total ? " feito" : ""}"><div class="linha"><span class="titulo">${esc(x.titulo)}</span><span>${n}/${x.total}</span></div>
+        <div class="progresso"><i style="width:${n / x.total * 100}%"></i></div><div class="quem">${fim.map(j => `<img src="${cabeca(j.nick)}" alt="${esc(j.nick)}" title="${esc(j.nick)}" loading="lazy">`).join("")}</div></div>`;
+    }).join("")}</div>`).join("");
+  });
+}
+
+function colecoes(c, js) {
+  const tipo = document.getElementById("col-tipo"), filtro = document.getElementById("col-filtro"), busca = document.getElementById("col-busca");
+  const nomeDoMod = id => id.split(":")[0].replaceAll("_", " ");
+  let nick = "";
+  const desenha = () => {
+    const j = js.find(x => x.nick === nick), tem = new Set(tipo.value === "comidas" ? j.comidas : Object.keys(j.mobs));
+    const texto = busca.value.trim().toLowerCase(), porMod = new Map();
+    for (const id of c[tipo.value]) {
+      const nome = c.nomes[id] || id.split(":")[1].replaceAll("_", " ");
+      if (filtro.value && tem.has(id) !== (filtro.value === "tem")) continue;
+      if (texto && !nome.toLowerCase().includes(texto) && !nomeDoMod(id).includes(texto)) continue;
+      const m = nomeDoMod(id);
+      if (!porMod.has(m)) porMod.set(m, []);
+      porMod.get(m).push([nome, id]);
+    }
+    document.getElementById("col-total").innerHTML = barraDe(tem.size, c[tipo.value].length, tipo.options[tipo.selectedIndex].text);
+    document.getElementById("col-lista").innerHTML = [...porMod].sort((a, b) => b[1].length - a[1].length).map(([m, l]) =>
+      `<h3 class="grupo">${esc(m[0].toUpperCase() + m.slice(1))} <span class="nota">${l.filter(x => tem.has(x[1])).length}/${l.length}</span></h3><div class="fichas">${
+        l.sort((a, b) => a[0].localeCompare(b[0], "pt-BR")).map(([n, id]) => `<span class="${tem.has(id) ? "" : "falta"}">${esc(n)}${tipo.value === "mobs" && tem.has(id) ? ` ${num(j.mobs[id])}` : ""}</span>`).join("")}</div>`).join("")
+      || '<p class="vazio-msg">Nada com esse filtro.</p>';
+  };
+  tipo.onchange = filtro.onchange = busca.oninput = desenha;
+  escolha("col-quem", "colecoes", js.map(j => j.nick), n => { nick = n; desenha(); });
 }
 
 function placar(p) {
@@ -633,7 +739,8 @@ function placar(p) {
     const d = document.createElement("details");
     d.className = "jogador";
     d.innerHTML = `<summary class="cab"><div class="slot"><img src="${cabeca(j.nick)}" alt="" loading="lazy"></div>
-      <div><div class="nick">${esc(nomeDe(j))}</div><div class="sub">${num(j.horas)} h jogadas · ${num(j.km_total)} km percorridos</div></div></summary>${barras(j.saiu)}<div class="slots"></div>`;
+      <div><div class="nick">${esc(nomeDe(j))}</div><div class="sub">${num(j.horas)} h jogadas · ${num(j.km_total)} km percorridos</div></div></summary>${barras(j.saiu)}${j.missoes == null ? "" : `<div class="resumo"><a href="#livro/${encodeURIComponent(nomeDe(j))}">Livro: ${num(j.missoes)} missões</a><a href="#colecoes/${encodeURIComponent(nomeDe(j))}">Coleções: ${num(j.comidas)} comidas e ${num(j.especies)} espécies</a></div>`}<div class="slots"></div>`;
+    d.dataset.nick = nomeDe(j);
     const grade = d.querySelector(".slots");
     for (const [chave, icone, titulo, fmt, extra] of stats) {
       const v = j[chave];
@@ -647,7 +754,14 @@ function placar(p) {
     }
     jbox.append(d);
   }
+  // #jogadores/Nick abre direto no jogador.
+  const abre = () => {
+    const [aba, quem] = location.hash.slice(1).split("/").map(decodeURIComponent);
+    const d = aba === "jogadores" && quem && [...jbox.children].find(x => x.dataset.nick === quem);
+    if (d) { d.open = true; d.scrollIntoView({ block: "center" }); }
+  };
   jbox.firstElementChild.open = true;
+  addEventListener("hashchange", abre); abre();
 }
 
 // O que cada conquista conta, numa frase minha depois do nick ("Fulano entrou no Nether"). As do jogo e as dos mods
@@ -819,7 +933,7 @@ const especies = {
   "adorablehamsterpets:hamster": "hamster", "dmr:dragon": "dragão", "crittersandcompanions:jumping_spider": "aranha saltadora",
   "crittersandcompanions:ladybug": "joaninha",
 };
-const especie = t => especies[t] || t.split(":").pop().replace(/_/g, " ");
+const especie = t => especies[t] || (nomesMods[t] || "").toLowerCase() || t.split(":").pop().replace(/_/g, " ");
 // O CustomName vem em JSON: "\"Rex\"" ou {"text": "Rex"}.
 const nomeDoBicho = n => { try { const v = JSON.parse(n); return typeof v === "string" ? v : (v.text || ""); } catch { return ""; } };
 
@@ -941,7 +1055,7 @@ let mapaAberto = false;
 function abas() {
   const nomes = [...new Set([...document.querySelectorAll("[data-aba]")].map(s => s.dataset.aba))];
   const abre = () => {
-    const aba = nomes.includes(location.hash.slice(1)) ? location.hash.slice(1) : "inicio";
+    const pedida = location.hash.slice(1).split("/")[0], aba = nomes.includes(pedida) ? pedida : "inicio";
     document.querySelectorAll("[data-aba]").forEach(s => s.classList.toggle("fechada", s.dataset.aba !== aba));
     document.querySelectorAll("#abas a").forEach(a => a.getAttribute("href") === `#${aba}` ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
     if (aba === "mapa" && !mapaAberto) { mapaAberto = true; mapa3d(); botoesDoMapa(); }
@@ -956,14 +1070,20 @@ function abas() {
 abas();
 const dadosPlacar = pega("placar.json");
 const dadosBichos = pega("bichos.json");
-Promise.all([dadosPlacar, pega("estado.json")]).then(([p, e]) => {
+const dadosColecoes = pega("colecoes.json").then(c => { if (c) nomesMods = c.nomes; return c; });
+Promise.all([dadosPlacar, pega("estado.json"), dadosColecoes]).then(([p, e, c]) => {
   const tema = temaDe(p);
   ceu(e, fundos(tema), tema);
+  juntar(p, c);
   placar(p);
+  // Quem jogou mais aparece primeiro, como na aba Jogadores.
+  const horas = j => ((p ? p.jogadores : []).find(x => x.uuid === j.uuid) || {}).horas || 0;
+  const js = c ? c.jogadores.filter(j => j.nick).sort((a, b) => horas(b) - horas(a)) : [];
+  if (js.length) { livro(c, js); colecoes(c, js); }
 });
 pega(doStatus("historico.json")).then(h => { servidor(h); historico(h); setInterval(() => servidor(h), 60000); });
 pega("conquistas.json").then(diario);
-dadosBichos.then(bichos);
+Promise.all([dadosBichos, dadosColecoes]).then(([b]) => bichos(b));
 novidades(); entrar();
 </script>
 </body>

@@ -11,7 +11,7 @@ on:
     - cron: '7,37 * * * *'
   push:
     branches: [main]
-    paths: ['site/**', 'sword/**', 'scripts/MapaBlueMap.java', '.github/workflows/pagina.yml']
+    paths: ['site/**', 'sword/**', 'scripts/MapaBlueMap.java', 'scripts/Colecoes.java', '.github/workflows/pagina.yml']
   workflow_dispatch:
 
 permissions:
@@ -197,6 +197,11 @@ jobs:
           else echo "client-decompression: true" >> config/webapp.conf; fi
           cd ..
           if [ "$POSICOES" = sim ]; then pos=--posicoes; else pos=; fi
+          # Livro, comidas e especies de cada jogador. Se falhar, a pagina sai sem essas abas, mas sai. O pt_br do jogo e da 1.21.1.
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/pt_br.json" https://resources.download.minecraft.net/da/daf4fbade268dd2fb867566597fd159b326a22c9
+          echo "daf4fbade268dd2fb867566597fd159b326a22c9  $RUNNER_TEMP/pt_br.json" | sha1sum -c -
+          java scripts/Colecoes.java "$RUNNER_TEMP/mundo" _site/colecoes.json bluemap/servidor/mods "$RUNNER_TEMP/pt_br.json" \
+            || echo "::warning::Colecoes falhou: a pagina sai sem livro e colecoes."
           java scripts/MapaBlueMap.java "$RUNNER_TEMP/mundo" bluemap/config "$RUNNER_TEMP/marcas/mapa-pontos.json" \
             "$RUNNER_TEMP/marcas/nether-pontos.json" $pos
           cd bluemap
