@@ -1,0 +1,41 @@
+# Limites do projeto
+
+Tudo aqui usa plano grátis, e cada serviço tem um teto. Esta lista diz quanto já usamos, o que acontece ao passar e o que dá para melhorar. Números medidos e páginas oficiais lidas em 15/12/2026. Ao mexer em algo daqui, meça de novo e atualize.
+
+## No limite ou perto
+
+| O quê | Limite | Uso | Ao passar | Como melhorar |
+|---|---|---|---|---|
+| Página com o mapa (GitHub Pages) | [1 GB por site](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) | 1,05 GB | O mapa fica fora da página | Desenhar só o terreno visitado (feito, falta medir). Depois: mapa em outro serviço |
+| Cache das Actions | [10 GB por repositório](https://docs.github.com/en/actions/reference/workflows-and-actions/dependency-caching) | 11,2 GB, quase tudo mapa antigo | O GitHub apaga o mais velho, e a Action seguinte fica lenta | Guardar só os 2 últimos mapas (feito, falta medir) |
+| Arquivo em Release (cópia do mundo) | [2 GB por arquivo](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases) | 1,89 GB | O envio ao GitHub falha; o Drive continua | Cópia em partes de 1,5 GB (feito, falta ver com o mundo real) |
+| Memória do PC para hospedar | 16 GB | 6 GB do servidor; o jogo usa uns 9 GB | Hospedar e jogar juntos trava | Hospedar no Mac (24 GB) |
+
+## Com folga, mas de olho
+
+| O quê | Limite | Uso | Ao passar |
+|---|---|---|---|
+| Gravações do bot (Cloudflare KV) | [1.000 por dia](https://developers.cloudflare.com/kv/platform/limits/) | até uns 580 por dia com os dois hosts ligados direto (conta pelo código) | O bot deixa de saber quem está ligado até o dia virar |
+| Pedidos ao bot (Cloudflare Workers) | [100.000 por dia, 10 ms de CPU cada](https://developers.cloudflare.com/workers/platform/limits/) | até uns 5.800 por dia | O bot para até a meia-noite UTC |
+| API da tomada (Tuya, teste grátis) | [uns 26 mil pedidos por mês](https://developer.tuya.com/en/docs/iot/membership-service?id=K9m8k45jwvg9j), só uso pessoal | só quando alguém liga o PC pelo bot | A tomada para de responder ao bot até o mês virar; o app continua |
+| API do GitHub sem login | [60 pedidos por hora por internet (IP)](https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api) | 1 ou 2 por abertura do jogo ou visita à página | As novidades da página não carregam. No jogo, o pack pode vir do cache antigo |
+| API do GitHub nas Actions | 1.000 pedidos por hora por repositório | não medido | Actions falham com erro 403 |
+| Tráfego da página | 100 GB por mês (aviso, não corte) | não medido | O GitHub pode pedir para reduzir |
+| Actions ao mesmo tempo | [20 no total, 5 de macOS](https://docs.github.com/en/actions/reference/limits) | 2.266 execuções em 7 dias | Fila: os testes demoram mais |
+| API do Modrinth (montar o pack) | [300 pedidos por minuto](https://docs.modrinth.com/api/) | 395 mods por montagem | A montagem espera e tenta de novo |
+| Google Drive | o do plano de quem hospeda | 2,4 GB do mundo | O envio do mundo falha. A lixeira também conta: precisa esvaziar |
+
+## Limites do jogo
+
+| O quê | Limite | Por quê |
+|---|---|---|
+| Jogadores ao mesmo tempo | 20 (`server.properties`) | Escolha nossa. O maior teste até agora foi com 5 |
+| RAM do computador de quem joga | 8 GB no mínimo | Medidas em [requisitos](requisitos.md) |
+| Versão do Minecraft | 1.21.1 | O Create e os addons dele não existem para versões mais novas (visto em 25/11/2026) |
+| Voz no jogo | não tem | Precisa de UDP, que o túnel da Cloudflare não leva. O playit grátis tem UDP (#223) |
+
+## Prazos
+
+- **Domínio `minezada.dpdns.org`:** grátis, um por conta. A regra de renovação não está na documentação: conferir a data no painel.
+- **Teste grátis da Tuya:** a página não diz quanto dura. Conferir a validade no painel.
+- **Cópias do mundo:** ficam as 6 mais novas e a última de cada um dos 7 dias no GitHub, e 3 no Drive.

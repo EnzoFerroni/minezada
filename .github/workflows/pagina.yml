@@ -11,7 +11,7 @@ on:
     - cron: '7,37 * * * *'
   push:
     branches: [main]
-    paths: ['site/**', 'sword/**', 'scripts/MapaBlueMap.java', '.github/workflows/pagina.yml']
+    paths: ['site/**', 'sword/**', 'scripts/MapaBlueMap.java', 'scripts/Colecoes.java', '.github/workflows/pagina.yml']
   workflow_dispatch:
 
 permissions:
@@ -171,8 +171,8 @@ jobs:
         if: steps.mundo.outputs.pular != 'true' && steps.mundo.outputs.id != ''
         with:
           path: bluemap/web
-          key: bluemap-web-${{ github.run_id }}
-          restore-keys: bluemap-web-
+          key: bluemap-visitado-${{ github.run_id }}
+          restore-keys: bluemap-visitado-
       - name: Mapa do mundo (BlueMap)
         if: steps.mundo.outputs.pular != 'true' && steps.mundo.outputs.id != ''
         env:
@@ -197,6 +197,11 @@ jobs:
           else echo "client-decompression: true" >> config/webapp.conf; fi
           cd ..
           if [ "$POSICOES" = sim ]; then pos=--posicoes; else pos=; fi
+          # Livro, comidas e especies de cada jogador. Se falhar, a pagina sai sem essas abas, mas sai. O pt_br do jogo e da 1.21.1.
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/pt_br.json" https://resources.download.minecraft.net/da/daf4fbade268dd2fb867566597fd159b326a22c9
+          echo "daf4fbade268dd2fb867566597fd159b326a22c9  $RUNNER_TEMP/pt_br.json" | sha1sum -c -
+          java scripts/Colecoes.java "$RUNNER_TEMP/mundo" _site/colecoes.json bluemap/servidor/mods "$RUNNER_TEMP/pt_br.json" \
+            || echo "::warning::Colecoes falhou: a pagina sai sem livro e colecoes."
           java scripts/MapaBlueMap.java "$RUNNER_TEMP/mundo" bluemap/config "$RUNNER_TEMP/marcas/mapa-pontos.json" \
             "$RUNNER_TEMP/marcas/nether-pontos.json" $pos
           cd bluemap
@@ -217,7 +222,7 @@ jobs:
         if: steps.mundo.outputs.pular != 'true' && steps.mundo.outputs.id != ''
         with:
           path: bluemap/web
-          key: bluemap-web-${{ github.run_id }}
+          key: bluemap-visitado-${{ github.run_id }}
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         if: steps.mundo.outputs.pular != 'true'
         with:
@@ -237,3 +242,19 @@ jobs:
     steps:
       - uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
         id: deploy
+  # Cada rodada guarda um mapa inteiro no cache, e o repositorio so tem 10 GB (docs/limites.md): ficam os 2 ultimos.
+  limpar:
+    needs: publicar
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - name: Mapas velhos do cache
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --paginate "repos/$GITHUB_REPOSITORY/actions/caches?key=bluemap-visitado-&sort=created_at&direction=desc&per_page=100" \
+            -q '.actions_caches[].id' > ids.txt
+          gh api --paginate "repos/$GITHUB_REPOSITORY/actions/caches?key=bluemap-web-&per_page=100" -q '.actions_caches[].id' > antigos.txt
+          { tail -n +3 ids.txt; cat antigos.txt; } | while read -r id; do gh api -X DELETE "repos/$GITHUB_REPOSITORY/actions/caches/$id"; done

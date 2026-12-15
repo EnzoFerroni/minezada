@@ -97,6 +97,10 @@ key_key.buildprint.slice_up key.keyboard.period key.keyboard.unknown
 key_key.buildprint.slice_down key.keyboard.comma key.keyboard.unknown
 key_key.twilightforest.zoom key.keyboard.z key.keyboard.unknown
 key_key.shouldersurfing.free_look key.keyboard.left.alt key.keyboard.unknown
+key_key.tconstruct.helmet_interact key.keyboard.z key.keyboard.z:ALT
+key_key.tconstruct.leggings_interact key.keyboard.i key.keyboard.z:SHIFT
+key_key.create_sa.increase_reach key.keyboard.up key.keyboard.up:SHIFT
+key_key.create_sa.decrease_reach key.keyboard.down key.keyboard.down:SHIFT
 FIM
   # Padroes recomendados, uma vez so por jogador (marcador): brilho no maximo, sem pulo automatico, dica avancada nos itens.
   # Depois disso o jogador muda e fica como ele deixou.
@@ -248,6 +252,13 @@ if [ -f "$radar" ] && [ ! -f .minezada-radar-1 ]; then
   mkdir -p config/xaero/minimap/profiles/entity_radar_categories
   cp "$radar" config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json
   : > .minezada-radar-1
+fi
+# Uma vez por jogador: bichos e monstros voltam ao radar (pontos; jogadores continuam com a cabeca).
+if [ ! -f .minezada-radar-2 ]; then
+  for f in "$radar" config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json; do
+    [ ! -f "$f" ] || perl -0pi -e 's/("name":\s*"gui\.xaero_entity_category_(?:hostile|friendly)".*?"displayed":\s*)false/${1}true/sg' "$f"
+  done
+  : > .minezada-radar-2
 fi
 # Perfis que sairam do pack (o packwiz nao apaga arquivo com preserve). Em 26/11 a escala virou 1 a 7 para PC e Mac.
 for p in "Shader - Sildurs Vibrant" "Shader - Super Duper Vanilla" "Shader - Miniature" "PC - Solas" "PC - Rethinking Voxels" \
