@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-71 capitulos, 1317 missoes. Mods: 211 ok, 0 abaixo da meta, 0 faltando, 134 sem necessidade de missao. Traducao: 1 mods abaixo de 100% em pt-BR.
+71 capitulos, 1321 missoes. Mods: 211 ok, 0 abaixo da meta, 0 faltando, 134 sem necessidade de missao. Traducao: 1 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -97,7 +97,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Comida e fazenda | Botany Pots - Mystical Agriculture Compat (`botany-pots-mystical-agriculture-compat`) | 0 | 5/1 | ok | - | Agricultura mística 2: addons, Cozinha e fazenda 2: receitas e armários |
 | Comida e fazenda | Brewin' And Chewin' (`brewin-and-chewin`) | 47 | 15/5 | ok | 100% | Cozinha e fazenda 1: o básico, Cozinha e fazenda 4: queijo, Nether e bebidas, Primeiros passos |
 | Comida e fazenda | Cooking for Blockheads (`cf:231484`) | 146 | 6/5 | ok | 100% | Cozinha e fazenda 1: o básico, Cozinha e fazenda 2: receitas e armários |
-| Comida e fazenda | Create: Mystical Agriculture Processing (`cf:1809837`) | 0 | 19/1 | ok | - | Agricultura mística, Agricultura mística 2: addons, Cozinha e fazenda 2: receitas e armários |
+| Comida e fazenda | Create: Mystical Agriculture Processing (`cf:1809837`) | 0 | 20/1 | ok | - | Agricultura mística, Agricultura mística 2: addons, Cozinha e fazenda 2: receitas e armários |
 | Comida e fazenda | Croptopia (`cf:415438`) | 537 | 8/8 | ok | 100% | Cozinha e fazenda 1: o básico, Cozinha e fazenda 2: receitas e armários, Volta ao mundo |
 | Comida e fazenda | Cultural Delights (`cultural-delights`) | 179 | 21/10 | ok | 100% | Construir 2: enfeites e blocos, Cozinha e fazenda 1: o básico, Cozinha e fazenda 2: receitas e armários, Cozinha e fazenda 4: queijo, Nether e bebidas, Primeiros passos |
 | Comida e fazenda | Display Delight (`display-delight`) | 399 | 10/10 | ok | 100% | Cozinha e fazenda 1: o básico, Primeiros passos |
@@ -107,10 +107,10 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Comida e fazenda | Farmer's Delight (`farmers-delight`) | 227 | 25/10 | ok | 100% | Cozinha e fazenda 1: o básico, Create: energia, Primeiros passos, Volta ao mundo |
 | Comida e fazenda | Farming for Blockheads (`farming-for-blockheads`) | 11 | 73/3 | ok | 100% | Construir 2: enfeites e blocos, Cozinha e fazenda 1: o básico, Cozinha e fazenda 2: receitas e armários, Cozinha e fazenda 4: queijo, Nether e bebidas, Dimensões, Estrela da Minezada, Primeiros passos, Twilight Forest, Twilight Forest 2: torres e gelo, Volta ao mundo |
 | Comida e fazenda | My Nether's Delight (`my-nethers-delight`) | 116 | 17/5 | ok | 100% | Cozinha e fazenda 1: o básico, Cozinha e fazenda 4: queijo, Nether e bebidas, Primeiros passos |
-| Comida e fazenda | Mystical Agradditions (`mystical-agradditions`) | 59 | 23/5 | ok | 100% | Agricultura mística, Agricultura mística 2: addons, Cozinha e fazenda 2: receitas e armários |
-| Comida e fazenda | Mystical Agriculture (`mystical-agriculture`) | 248 | 19/10 | ok | 100% | Agricultura mística, Agricultura mística 2: addons, Cozinha e fazenda 2: receitas e armários |
-| Comida e fazenda | Mystical Agriculture Tiered Crystals (`mystical-agriculture-tiered-crystals`) | 5 | 26/3 | ok | 100% | Agricultura mística, Agricultura mística 2: addons, Cozinha e fazenda 2: receitas e armários |
-| Comida e fazenda | Mystical Delight (`cf:1342057`) | 26 | 31/3 | ok | 100% | Agricultura mística, Agricultura mística 2: addons, Cozinha e fazenda 1: o básico, Cozinha e fazenda 2: receitas e armários, Primeiros passos |
+| Comida e fazenda | Mystical Agradditions (`mystical-agradditions`) | 59 | 24/5 | ok | 100% | Agricultura mística, Agricultura mística 2: addons, Cozinha e fazenda 2: receitas e armários |
+| Comida e fazenda | Mystical Agriculture (`mystical-agriculture`) | 248 | 20/10 | ok | 100% | Agricultura mística, Agricultura mística 2: addons, Cozinha e fazenda 2: receitas e armários |
+| Comida e fazenda | Mystical Agriculture Tiered Crystals (`mystical-agriculture-tiered-crystals`) | 5 | 30/3 | ok | 100% | Agricultura mística, Agricultura mística 2: addons, Cozinha e fazenda 2: receitas e armários |
+| Comida e fazenda | Mystical Delight (`cf:1342057`) | 26 | 32/3 | ok | 100% | Agricultura mística, Agricultura mística 2: addons, Cozinha e fazenda 1: o básico, Cozinha e fazenda 2: receitas e armários, Primeiros passos |
 | Comida e fazenda | Ocean's Delight (`oceans-delight`) | 25 | 11/3 | ok | 100% | Cozinha e fazenda 1: o básico, Cozinha e fazenda 2: receitas e armários, Primeiros passos |
 | Comida e fazenda | Smarter Farmers (farmers replant) (`smarter-farmers-farmers-replant`) | 0 | 1/1 | ok | - | Cozinha e fazenda 2: receitas e armários |
 | Comida e fazenda | Spice of Life: Carrot Edition (`cf:277616`) | 1 | 3/3 | ok | 100% | Cozinha e fazenda 1: o básico |

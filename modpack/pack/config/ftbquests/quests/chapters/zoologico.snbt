@@ -261,23 +261,12 @@
 		}
 		{
 			dependencies: ["126CF2440561A7F1"]
-			id: "15A371E70396E507"
-			rewards: [{ id: "534EF9C4EF43CDA8", type: "xp", xp: 60 }, { id: "157DEC60C42BBA38", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
-			shape: "octagon"
-			optional: true
-			tasks: [{ id: "0316BFC138DE89AA", observe_type: 5, timer: 20L, to_observe: "illagerinvasion:alchemist", type: "observation" }, { id: "22AFCDA892338A09", observe_type: 5, timer: 20L, to_observe: "illagerinvasion:archivist", type: "observation" }, { id: "46B3BAC8CA8AD816", observe_type: 5, timer: 20L, to_observe: "illagerinvasion:basher", type: "observation" }, { id: "3673E9A04D1B2AE3", observe_type: 5, timer: 20L, to_observe: "illagerinvasion:firecaller", type: "observation" }, { id: "2E0392CEA815E53F", observe_type: 5, timer: 20L, to_observe: "illagerinvasion:inquisitor", type: "observation" }, { id: "6F8A862A982D1731", observe_type: 5, timer: 20L, to_observe: "illagerinvasion:invoker", type: "observation" }, { id: "6FC23B067118EC85", observe_type: 5, timer: 20L, to_observe: "illagerinvasion:marauder", type: "observation" }, { id: "2B8BEA6DFC0789E8", observe_type: 5, timer: 20L, to_observe: "illagerinvasion:necromancer", type: "observation" }, { id: "739EBA7BC38E7C21", observe_type: 5, timer: 20L, to_observe: "illagerinvasion:provoker", type: "observation" }, { id: "78B952099797315E", observe_type: 5, timer: 20L, to_observe: "illagerinvasion:sorcerer", type: "observation" }, { id: "3D7259820E6B9702", observe_type: 5, timer: 20L, to_observe: "illagerinvasion:surrendered", type: "observation" }]
-			x: 5d
-			y: 7.5d
-			hide_dependency_lines: true
-		}
-		{
-			dependencies: ["126CF2440561A7F1"]
 			id: "33095BA660A6D5F9"
 			rewards: [{ id: "275DBFCD35D46A29", type: "xp", xp: 60 }, { id: "0841DC6EC59B5AC3", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "199B16934DBEB57F", observe_type: 5, timer: 20L, to_observe: "lanvexpigeon:pigeon", type: "observation" }]
-			x: 6.5d
+			x: 5d
 			y: 7.5d
 			hide_dependency_lines: true
 		}
@@ -288,8 +277,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "4D82E47214024BD8", observe_type: 5, timer: 20L, to_observe: "meadow:water_buffalo", type: "observation" }, { id: "2ACF8924B8B1FDFE", observe_type: 5, timer: 20L, to_observe: "meadow:wooly_cow", type: "observation" }]
-			x: 2d
-			y: 9.0d
+			x: 6.5d
+			y: 7.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -299,8 +288,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "4632AAD8BD5F61A1", observe_type: 5, timer: 20L, to_observe: "minecraft:allay", type: "observation" }, { id: "738129F888A7F557", observe_type: 5, timer: 20L, to_observe: "minecraft:armadillo", type: "observation" }, { id: "4279B0FB86D777BE", observe_type: 5, timer: 20L, to_observe: "minecraft:axolotl", type: "observation" }, { id: "3CBD12EE844FA0C9", observe_type: 5, timer: 20L, to_observe: "minecraft:bat", type: "observation" }, { id: "5A917422A3AF630F", observe_type: 5, timer: 20L, to_observe: "minecraft:bee", type: "observation" }, { id: "1D598461024D472E", observe_type: 5, timer: 20L, to_observe: "minecraft:camel", type: "observation" }, { id: "1B85D96D01DCC7E5", observe_type: 5, timer: 20L, to_observe: "minecraft:camel_husk", type: "observation" }, { id: "59794FB62400C612", observe_type: 5, timer: 20L, to_observe: "minecraft:cat", type: "observation" }, { id: "1168B2833CA047DE", observe_type: 5, timer: 20L, to_observe: "minecraft:chicken", type: "observation" }, { id: "54D96867FE1F2AF2", observe_type: 5, timer: 20L, to_observe: "minecraft:cod", type: "observation" }, { id: "5C703B1C17CECEFA", observe_type: 5, timer: 20L, to_observe: "minecraft:copper_golem", type: "observation" }, { id: "0D6303327E996DF4", observe_type: 5, timer: 20L, to_observe: "minecraft:cow", type: "observation" }]
-			x: 3.5d
-			y: 9d
+			x: 2d
+			y: 9.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -310,7 +299,7 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "1E573F77324268DA", observe_type: 5, timer: 20L, to_observe: "minecraft:creaking", type: "observation" }, { id: "3C1D18AC1088E42F", observe_type: 5, timer: 20L, to_observe: "minecraft:dolphin", type: "observation" }, { id: "57376828DEEA07E4", observe_type: 5, timer: 20L, to_observe: "minecraft:donkey", type: "observation" }, { id: "69C6AEFE5115CDBC", observe_type: 5, timer: 20L, to_observe: "minecraft:fox", type: "observation" }, { id: "4225A44E328A670D", observe_type: 5, timer: 20L, to_observe: "minecraft:frog", type: "observation" }, { id: "2BE5144DE558F1BD", observe_type: 5, timer: 20L, to_observe: "minecraft:glow_squid", type: "observation" }, { id: "3D244C543452B8F6", observe_type: 5, timer: 20L, to_observe: "minecraft:goat", type: "observation" }, { id: "2CD74250B8E5F7AF", observe_type: 5, timer: 20L, to_observe: "minecraft:happy_ghast", type: "observation" }, { id: "2252D2D979850CA0", observe_type: 5, timer: 20L, to_observe: "minecraft:horse", type: "observation" }, { id: "19B00313BDECE8C9", observe_type: 5, timer: 20L, to_observe: "minecraft:iron_golem", type: "observation" }, { id: "0117D27B7890EA25", observe_type: 5, timer: 20L, to_observe: "minecraft:llama", type: "observation" }, { id: "758986A4000E31C1", observe_type: 5, timer: 20L, to_observe: "minecraft:mooshroom", type: "observation" }]
-			x: 5d
+			x: 3.5d
 			y: 9d
 			hide_dependency_lines: true
 		}
@@ -321,7 +310,7 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "5ADA92EA6390CA52", observe_type: 5, timer: 20L, to_observe: "minecraft:mule", type: "observation" }, { id: "2BA660EC99BA9B13", observe_type: 5, timer: 20L, to_observe: "minecraft:nautilus", type: "observation" }, { id: "30F7B50646A8CF11", observe_type: 5, timer: 20L, to_observe: "minecraft:ocelot", type: "observation" }, { id: "5FA56C3D309BE5CF", observe_type: 5, timer: 20L, to_observe: "minecraft:panda", type: "observation" }, { id: "45EA0D571B57251D", observe_type: 5, timer: 20L, to_observe: "minecraft:parched", type: "observation" }, { id: "1B31B88E661A733A", observe_type: 5, timer: 20L, to_observe: "minecraft:parrot", type: "observation" }, { id: "3BA846AB047A7D85", observe_type: 5, timer: 20L, to_observe: "minecraft:pig", type: "observation" }, { id: "2D9CE93BA6F6BB9B", observe_type: 5, timer: 20L, to_observe: "minecraft:polar_bear", type: "observation" }, { id: "4A44CB78BB2CCEBC", observe_type: 5, timer: 20L, to_observe: "minecraft:pufferfish", type: "observation" }, { id: "26B9F0163F12D281", observe_type: 5, timer: 20L, to_observe: "minecraft:rabbit", type: "observation" }, { id: "617F147D808AD859", observe_type: 5, timer: 20L, to_observe: "minecraft:salmon", type: "observation" }, { id: "66CA2D3AFB7EC642", observe_type: 5, timer: 20L, to_observe: "minecraft:sheep", type: "observation" }]
-			x: 6.5d
+			x: 5d
 			y: 9d
 			hide_dependency_lines: true
 		}
@@ -332,8 +321,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "776D3C198229AFB3", observe_type: 5, timer: 20L, to_observe: "minecraft:sniffer", type: "observation" }, { id: "0B01B5FB7714B33A", observe_type: 5, timer: 20L, to_observe: "minecraft:snow_golem", type: "observation" }, { id: "0EFD21BCF45B3191", observe_type: 5, timer: 20L, to_observe: "minecraft:squid", type: "observation" }, { id: "3666E1F9F94C1CF6", observe_type: 5, timer: 20L, to_observe: "minecraft:strider", type: "observation" }, { id: "3A44520AD8A63395", observe_type: 5, timer: 20L, to_observe: "minecraft:sulfur_cube", type: "observation" }, { id: "4FE77FB30998C75B", observe_type: 5, timer: 20L, to_observe: "minecraft:tadpole", type: "observation" }, { id: "106FC05570961108", observe_type: 5, timer: 20L, to_observe: "minecraft:tropical_fish", type: "observation" }, { id: "5C15FC730A8C48D7", observe_type: 5, timer: 20L, to_observe: "minecraft:turtle", type: "observation" }, { id: "763DE4239344672A", observe_type: 5, timer: 20L, to_observe: "minecraft:villager", type: "observation" }, { id: "13EC9060B91172A5", observe_type: 5, timer: 20L, to_observe: "minecraft:wandering_trader", type: "observation" }, { id: "1FC5A2A14C3D6434", observe_type: 5, timer: 20L, to_observe: "minecraft:wolf", type: "observation" }, { id: "3FB4946D7BD86983", observe_type: 5, timer: 20L, to_observe: "minecraft:zombie_nautilus", type: "observation" }]
-			x: 2d
-			y: 10.5d
+			x: 6.5d
+			y: 9d
 			hide_dependency_lines: true
 		}
 		{
@@ -343,7 +332,7 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "6209BB8227AA8989", observe_type: 5, timer: 20L, to_observe: "mowziesmobs:bluff", type: "observation" }, { id: "75313C46027D87C9", observe_type: 5, timer: 20L, to_observe: "mowziesmobs:elokosa_howler", type: "observation" }, { id: "783B64D7209E88C8", observe_type: 5, timer: 20L, to_observe: "mowziesmobs:foliaath", type: "observation" }, { id: "79B1C698A7816E2B", observe_type: 5, timer: 20L, to_observe: "mowziesmobs:frostmaw", type: "observation" }, { id: "7D6EC49BB6A459F5", observe_type: 5, timer: 20L, to_observe: "mowziesmobs:grottol", type: "observation" }, { id: "42E75893B22AED4F", observe_type: 5, timer: 20L, to_observe: "mowziesmobs:lantern", type: "observation" }, { id: "5B51B94F841CAAF3", observe_type: 5, timer: 20L, to_observe: "mowziesmobs:naga", type: "observation" }, { id: "1FE390310285D0E3", observe_type: 5, timer: 20L, to_observe: "mowziesmobs:sculptor", type: "observation" }, { id: "68F670809999D8A0", observe_type: 5, timer: 20L, to_observe: "mowziesmobs:umvuthana", type: "observation" }, { id: "78ABB9B2C0DFFD50", observe_type: 5, timer: 20L, to_observe: "mowziesmobs:umvuthana_crane", type: "observation" }, { id: "781F57B13AE19893", observe_type: 5, timer: 20L, to_observe: "mowziesmobs:umvuthana_raptor", type: "observation" }, { id: "495D8885FE497DDE", observe_type: 5, timer: 20L, to_observe: "mowziesmobs:umvuthi", type: "observation" }]
-			x: 3.5d
+			x: 2d
 			y: 10.5d
 			hide_dependency_lines: true
 		}
@@ -354,7 +343,7 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "006BC10FE4D3AB44", observe_type: 5, timer: 20L, to_observe: "naturalist:alligator", type: "observation" }, { id: "12D7971C0D1E170C", observe_type: 5, timer: 20L, to_observe: "naturalist:anglerfish", type: "observation" }, { id: "5C29B9E49D806F34", observe_type: 5, timer: 20L, to_observe: "naturalist:ant", type: "observation" }, { id: "1EDC64795899BEE2", observe_type: 5, timer: 20L, to_observe: "naturalist:bass", type: "observation" }, { id: "4775095C23547DA9", observe_type: 5, timer: 20L, to_observe: "naturalist:bear", type: "observation" }, { id: "1C5319CC0A03CECA", observe_type: 5, timer: 20L, to_observe: "naturalist:bird", type: "observation" }, { id: "25987D88472DEFAC", observe_type: 5, timer: 20L, to_observe: "naturalist:black_bear", type: "observation" }, { id: "18CBDD5B744240B6", observe_type: 5, timer: 20L, to_observe: "naturalist:blobfish", type: "observation" }, { id: "775C873FE0769C87", observe_type: 5, timer: 20L, to_observe: "naturalist:boar", type: "observation" }, { id: "0E3484816D4428E8", observe_type: 5, timer: 20L, to_observe: "naturalist:butterfly", type: "observation" }, { id: "0C9C18EB5588EF55", observe_type: 5, timer: 20L, to_observe: "naturalist:capybara", type: "observation" }, { id: "32A87D12125D2CF4", observe_type: 5, timer: 20L, to_observe: "naturalist:caterpillar", type: "observation" }]
-			x: 5d
+			x: 3.5d
 			y: 10.5d
 			hide_dependency_lines: true
 		}
@@ -365,7 +354,7 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "275CEA7DC1D0D2B6", observe_type: 5, timer: 20L, to_observe: "naturalist:catfish", type: "observation" }, { id: "475A54420E57C55D", observe_type: 5, timer: 20L, to_observe: "naturalist:clam", type: "observation" }, { id: "25FB5A9A437F0F5E", observe_type: 5, timer: 20L, to_observe: "naturalist:crab", type: "observation" }, { id: "4DBE34D58F44CABF", observe_type: 5, timer: 20L, to_observe: "naturalist:deer", type: "observation" }, { id: "1321B8FB1AC9C27A", observe_type: 5, timer: 20L, to_observe: "naturalist:desert_scorpion", type: "observation" }, { id: "26410BA435FA8AE2", observe_type: 5, timer: 20L, to_observe: "naturalist:dragonfly", type: "observation" }, { id: "5D5323A1463AF8AA", observe_type: 5, timer: 20L, to_observe: "naturalist:duck", type: "observation" }, { id: "37D5457042F300AA", observe_type: 5, timer: 20L, to_observe: "naturalist:elephant", type: "observation" }, { id: "7A3C16D4180810C9", observe_type: 5, timer: 20L, to_observe: "naturalist:firefly", type: "observation" }, { id: "49D959C6BFF180E5", observe_type: 5, timer: 20L, to_observe: "naturalist:giant_isopod", type: "observation" }, { id: "3E1FC7792F0925FD", observe_type: 5, timer: 20L, to_observe: "naturalist:giraffe", type: "observation" }, { id: "4DB99675CC507BAF", observe_type: 5, timer: 20L, to_observe: "naturalist:great_white_shark", type: "observation" }]
-			x: 6.5d
+			x: 5d
 			y: 10.5d
 			hide_dependency_lines: true
 		}
@@ -376,8 +365,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "4093FB6845FDAC9B", observe_type: 5, timer: 20L, to_observe: "naturalist:hedgehog", type: "observation" }, { id: "7F565B74F8AB1161", observe_type: 5, timer: 20L, to_observe: "naturalist:hippo", type: "observation" }, { id: "7D2D8E1FFE420FD8", observe_type: 5, timer: 20L, to_observe: "naturalist:jellyfish", type: "observation" }, { id: "52CE495C800D3ECB", observe_type: 5, timer: 20L, to_observe: "naturalist:jungle_scorpion", type: "observation" }, { id: "73DC392B8FAEA98A", observe_type: 5, timer: 20L, to_observe: "naturalist:komodo_dragon", type: "observation" }, { id: "09BBC630FFC6489D", observe_type: 5, timer: 20L, to_observe: "naturalist:lion", type: "observation" }, { id: "34571C43850DFE4B", observe_type: 5, timer: 20L, to_observe: "naturalist:lizard", type: "observation" }, { id: "720362AA7B992E37", observe_type: 5, timer: 20L, to_observe: "naturalist:mammoth", type: "observation" }, { id: "79B0A7CC0EF384ED", observe_type: 5, timer: 20L, to_observe: "naturalist:mole", type: "observation" }, { id: "6ABEAAD6FF41FB3B", observe_type: 5, timer: 20L, to_observe: "naturalist:ostrich", type: "observation" }, { id: "3C68FCE8BB150DD8", observe_type: 5, timer: 20L, to_observe: "naturalist:piranha", type: "observation" }, { id: "2610C32FCEC96D38", observe_type: 5, timer: 20L, to_observe: "naturalist:rat", type: "observation" }]
-			x: 2d
-			y: 12.0d
+			x: 6.5d
+			y: 10.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -387,8 +376,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "6FC98C3E1BB3F27C", observe_type: 5, timer: 20L, to_observe: "naturalist:ray", type: "observation" }, { id: "6A9546027CED7D55", observe_type: 5, timer: 20L, to_observe: "naturalist:rhino", type: "observation" }, { id: "2F5B9B6BDF8A0944", observe_type: 5, timer: 20L, to_observe: "naturalist:snail", type: "observation" }, { id: "04113492369C22CB", observe_type: 5, timer: 20L, to_observe: "naturalist:snake", type: "observation" }, { id: "5B57BA209014C4F8", observe_type: 5, timer: 20L, to_observe: "naturalist:starfish", type: "observation" }, { id: "1CCDE8004FD0338B", observe_type: 5, timer: 20L, to_observe: "naturalist:tiger", type: "observation" }, { id: "6A83827E03F332A0", observe_type: 5, timer: 20L, to_observe: "naturalist:tortoise", type: "observation" }, { id: "0D7C8FEAABA3DC6B", observe_type: 5, timer: 20L, to_observe: "naturalist:turkey", type: "observation" }, { id: "30AE332C6879B8BF", observe_type: 5, timer: 20L, to_observe: "naturalist:vulture", type: "observation" }, { id: "198E8387BF454F25", observe_type: 5, timer: 20L, to_observe: "naturalist:whale", type: "observation" }, { id: "210ACC3C7B1F9C13", observe_type: 5, timer: 20L, to_observe: "naturalist:zebra", type: "observation" }]
-			x: 3.5d
-			y: 12d
+			x: 2d
+			y: 12.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -398,6 +387,17 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "0593FDB666A88528", observe_type: 5, timer: 20L, to_observe: "supplementaries:plunderer", type: "observation" }, { id: "266C1D9C16A0704F", observe_type: 5, timer: 20L, to_observe: "supplementaries:red_merchant", type: "observation" }]
+			x: 3.5d
+			y: 12d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["126CF2440561A7F1"]
+			id: "051555077EFA7120"
+			rewards: [{ id: "320D6453335D7CBE", type: "xp", xp: 60 }, { id: "25A9F4AC9DB370BE", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "736DF4A44AD584E0", observe_type: 5, timer: 20L, to_observe: "tconstruct:earth_slime", type: "observation" }, { id: "1D08ABB8C0DDC2CB", observe_type: 5, timer: 20L, to_observe: "tconstruct:ender_slime", type: "observation" }, { id: "63B888ECA4A6383D", observe_type: 5, timer: 20L, to_observe: "tconstruct:sky_slime", type: "observation" }, { id: "2A035716F0529D2B", observe_type: 5, timer: 20L, to_observe: "tconstruct:terracube", type: "observation" }]
 			x: 5d
 			y: 12d
 			hide_dependency_lines: true

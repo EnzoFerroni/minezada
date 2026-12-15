@@ -1,0 +1,12 @@
+{
+	id: "66CEB27A10533863"
+	loot_crate: { color: 12281599, drops: { boss: 0, monster: 0, passive: 0 }, glow: true, item_name: "Sacola épica: Cozinha e fazenda", string_id: "minezada_cozinha_epica_4" }
+	loot_size: 1
+	order_index: 22
+	rewards: [
+		{ count: 1, id: "2165A5348B1A8DAF", item: { count: 1, id: "farmersdelight:stove" }, weight: 10.0f }
+		{ count: 8, id: "49ADDFD12F51351C", item: { count: 1, id: "farmersdelight:organic_compost" }, weight: 10.0f }
+		{ count: 2, id: "727100FE5D6B318F", item: { count: 1, id: "minecraft:cake" }, weight: 10.0f }
+		{ count: 2, id: "66CE92D57445B533", item: { count: 1, id: "minecraft:golden_apple" }, weight: 10.0f }
+	]
+}
