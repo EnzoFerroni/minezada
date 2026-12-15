@@ -1786,7 +1786,7 @@
 	chapter.5706583A28DC2AD5.chapter_subtitle: ["De 1 para até 5 lingotes por minério"]
 	quest.398096F2C4654F15.title: "Por que processar minério"
 	quest.398096F2C4654F15.quest_subtitle: "Leia antes"
-	quest.398096F2C4654F15.quest_desc: ["Na fornalha, &eum minério vira um lingote&r. Com as máquinas do Mekanism, o mesmo minério rende &e2, 3, 4 e até 5 lingotes&r.", "", "Cada nível usa uma máquina nova mais a do nível anterior. Você não joga nada fora: só acrescenta peças na linha.", "", "Dica: guarde os blocos de minério em vez de derreter. Eles valem mais depois.", "", "Quando terminar de ler, clique em &aConcluir&r."]
+	quest.398096F2C4654F15.quest_desc: ["Na fornalha, &eum minério vira um lingote&r. Com as máquinas do Mekanism, o mesmo minério rende &e2, 3, 4 e até 5 lingotes&r.", "", "Cada nível usa uma máquina nova mais a do nível anterior. Você não joga nada fora: só acrescenta peças na linha.", "", "Dica: com &eFortuna III&r, quebre o minério e processe o bruto, que rende mais. Sem Fortuna, guarde o bloco com &eToque Suave&r.", "", "Quando terminar de ler, clique em &aConcluir&r."]
 	quest.78DE4BEFFC4A7372.title: "Energia ligada"
 	quest.78DE4BEFFC4A7372.quest_desc: ["Sem &benergia&r, nenhuma máquina do Mekanism trabalha. Ligue um gerador (capítulo &aMekanism 4: geradores&r) ou o alternador do Create na máquina com &ecabos universais&r.", "", "Objetivo: ter 8 cabos universais."]
 	quest.40D58A3138AF2C53.title: "Nível 1: dobrar"
@@ -2847,7 +2847,7 @@
 	quest.43296D66B937E906.quest_subtitle: "Leia antes"
 	quest.43296D66B937E906.quest_desc: ["Aqui você monta &euma linha só&r e vai aumentando: cada etapa põe máquinas novas &eantes&r das antigas e nada é jogado fora.", "", "Lingotes por bloco de minério: fornalha &e1&r, Create &e1,75&r, Mekanism &e2, 3, 4 e 5&r.", "", "Separe um espaço de uns 20 por 10 blocos perto de &bágua&r. O que cada máquina faz está em &aMekanism 2: processar minério&r.", "", "Clique em &aConcluir&r."]
 	quest.1D0917489727DA2B.title: "Bloco ou minério bruto"
-	quest.1D0917489727DA2B.quest_desc: ["O bloco inteiro (&eToque de Seda&r) rende mais que &eum&r minério bruto. Mas com &eFortuna III&r cada bloco solta em média 2,2 brutos.", "", "A conta por bloco, com Fortuna III: &e2,9&r lingotes no 2x, &e4,4&r no 3x, &e5,9&r no 4x e &e7,3&r no 5x.", "", "Tem Fortuna III? Use ela. Não tem? Pegue o bloco com Toque de Seda. Clique em &aConcluir&r."]
+	quest.1D0917489727DA2B.quest_desc: ["O bloco inteiro (&eToque Suave&r) rende mais que &eum&r minério bruto. Mas com &eFortuna III&r cada bloco solta em média 2,2 brutos.", "", "A conta por bloco, com Fortuna III: &e2,9&r lingotes no 2x, &e4,4&r no 3x, &e5,9&r no 4x e &e7,3&r no 5x.", "", "Com Fortuna III, quebre e processe o bruto. Sem Fortuna, guarde o bloco com Toque Suave. Clique em &aConcluir&r."]
 	quest.05505EC566BCC3ED.title: "Rodas moedoras"
 	quest.05505EC566BCC3ED.quest_subtitle: "Etapa Create"
 	quest.05505EC566BCC3ED.quest_desc: ["Ponha duas &erodas moedoras&r lado a lado, com um bloco de espaço no meio, girando &euma contra a outra&r. O minério cai por cima e sai esmagado por baixo.", "", "Cada minério de ferro vira 1 ferro esmagado e tem 75% de chance de mais um. O de ardósia abissal rende 2, e 25% de chance de mais um.", "", "Aperte &eW&r no item para ver a montagem. Objetivo: 2 rodas moedoras."]
