@@ -13,7 +13,7 @@
         'Não precisa seguir na ordem. Quer só construir e explorar? Tudo bem. As missões são um guia, não uma obrigação.'
         ''
         'Clique em &aConcluir&r.'
-    ) }
+    ); p = 'minecraft:oak_log'; n = 4 }
     @{ t = 'Receitas: R e U'; marco = $true; mod = @('jei'); depois = 'Bem-vindo ao Minezada'; sub = 'A tecla mais importante'; d = @(
         'O pack tem centenas de itens novos. Ninguém decora receita: use o &eJEI&r, a lista de itens na direita do inventário.'
         ''
@@ -23,7 +23,7 @@
         'Use a barra de busca da lista para achar um item pelo nome. Comece o texto com &e@&r para ver só os itens de um mod (exemplo: &e@create&r).'
         ''
         'Clique em &aConcluir&r.'
-    ) }
+    ); p = 'minecraft:torch'; n = 8 }
     @{ t = 'O que é isso?'; mod = @('jade', 'jade-addons-forge'); depois = 'Bem-vindo ao Minezada'; sub = 'Jade'; d = @(
         'Mire em qualquer bloco ou bicho: o nome e o mod de onde ele vem aparecem no &etopo da tela&r.'
         ''
@@ -37,7 +37,7 @@
         'Dica: segure a tecla &eao lado do 1&r (acento grave) enquanto quebra um tronco para derrubar a árvore inteira de uma vez. Funciona com minério também (&eFTB Ultimine&r).'
         ''
         'Objetivo: fazer a mesa de trabalho.'
-    ); item = 'minecraft:crafting_table'; p = 'minecraft:bread'; n = 4 }
+    ); item = 'minecraft:crafting_table' }
     @{ t = 'Mapa'; marco = $true; mod = @('xaeros-minimap', 'xaeros-world-map'); depois = 'Bem-vindo ao Minezada'; sub = 'Nunca mais se perca'; d = @(
         'O &eminimapa&r fica no canto da tela. A tecla &eM&r abre o mapa do mundo, com tudo que você já explorou.'
         ''
@@ -46,7 +46,7 @@
         'Outros jogadores aparecem no minimapa como cabecinhas. Se uma tecla não funcionar, veja Opções > Controles.'
         ''
         'Clique em &aConcluir&r.'
-    ) }
+    ); p = 'minecraft:bread'; n = 4 }
     @{ t = 'Mochila'; depois = 'Mesa de trabalho'; d = @(
         'Faça uma &eMochila&r: ela guarda muito mais que o inventário. Aperte &eR&r nela no JEI para ver a receita (precisa de couro, barbante e um baú de madeira).'
         ''
@@ -55,7 +55,7 @@
         'Ela aceita &amódulos&r, como o &eMódulo de Coleta&r (pega itens do chão) e o &eMódulo de Alimentação&r (come por você), e vira &eMochila de Ferro&r, de &eOuro&r e de &eDiamante&r para ficar maior. Aperte &eU&r na mochila no JEI para ver.'
         ''
         'Objetivo: fazer a mochila.'
-    ); item = 'sophisticatedbackpacks:backpack'; p = 'minecraft:leather'; n = 4 }
+    ); item = 'sophisticatedbackpacks:backpack' }
     @{ t = 'Waystone'; depois = 'Mesa de trabalho'; sub = 'Teleporte'; d = @(
         'Waystones (no jogo, pode aparecer como &eObelisco&r) são pedras de teleporte. Elas aparecem nas vilas e pelo mundo.'
         ''
@@ -64,7 +64,7 @@
         'Para fazer a sua, aperte &eR&r no item no JEI: ela usa uma &ePedra de Teletransporte&r (esmeralda, pérolas do Ender e fragmentos de ametista), blocos de tijolo de pedra e obsidiana. Coloque perto de casa para sempre voltar rápido.'
         ''
         'Objetivo: fazer uma waystone.'
-    ); item = 'waystones:waystone'; p = 'minecraft:ender_pearl'; n = 2 }
+    ); item = 'waystones:waystone' }
     @{ t = 'Se você morrer'; mod = @('corpse'); depois = 'Bem-vindo ao Minezada'; d = @(
         'Morreu? Seus itens ficam guardados em um &ecorpo&r no lugar da morte.'
         ''
@@ -82,7 +82,7 @@
         'O capítulo &eCozinha e fazenda 1: o básico&r explica tudo. Aperte &eR&r na panela para ver a receita.'
         ''
         'Objetivo: fazer a panela de cozinha.'
-    ); item = 'farmersdelight:cooking_pot'; p = 'minecraft:golden_carrot'; n = 4 }
+    ); item = 'farmersdelight:cooking_pot' }
     @{ t = 'Carregar baús e bichos'; mod = @('carry-on'); depois = 'Bem-vindo ao Minezada'; sub = 'Carry On'; opcional = $true; d = @(
         'Com as &emãos vazias&r, segure &eShift&r (a tecla &eCarry&r, em Controles) e clique com o botão direito em um baú: você carrega ele inteiro, com os itens dentro. Para soltar, clique com o botão direito em um bloco.'
         ''
@@ -117,7 +117,7 @@
         'Para a receita, aperte &eR&r no mesmo item (JEI).'
         ''
         'Clique em &aConcluir&r.'
-    ) }
+    ); p = 'minecraft:book'; n = 1 }
     @{ t = 'Um livro para todos'; depois = 'Para que serve?'; sub = 'Tomo Akáshico'; opcional = $true; d = @(
         'Muitos mods têm um &elivro de guia&r. Em vez de carregar todos, faça o &eAkashic Tome&r (receita: um livro e uma estante de livros, sem forma fixa) e junte os livros de guia nele na mesa de trabalho.'
         ''

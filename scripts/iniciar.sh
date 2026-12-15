@@ -136,6 +136,12 @@ main() {
       [ -n "$origem" ] || [ ! -d "$server/world" ] || [ $forcar -eq 1 ] \
         || die "Nenhum mundo na pasta do Drive, e o desta maquina pode ser antigo. Espere o Drive sincronizar. Para usar o daqui mesmo assim: --forcar."
     fi
+    # Queda de energia pode estragar arquivos no meio da gravacao: troca so eles pela copia da sessao.
+    if [ "$dono" = "$eu" ] && [ -d "$server/world" ]; then
+      echo "A ultima sessao nao terminou direito. Conferindo o mundo..."
+      "${JAVA:-java}" "$(dirname "${BASH_SOURCE[0]}")/MundoDrive.java" conferir "$server" "$server/.espelho" \
+        || echo "AVISO: nao consegui conferir o mundo." >&2
+    fi
     if [ -n "$origem" ]; then
       echo "Baixando o mundo: $(basename "$origem"), de $(date -r "$origem" '+%d/%m %H:%M' 2>/dev/null)."
       # Extrai a parte e confere antes de mexer no mundo local ou pegar a trava: um arquivo corrompido
@@ -206,13 +212,16 @@ die() { echo "ERRO: $*" >&2; exit 1; }
 # segundo plano nasce ignorando SIGINT (a JVM respeita), por isso o Ctrl+C tambem vira SIGTERM pelo trap.
 # O console do java e um FIFO: o teclado (cat) e a conferencia do jogadores.txt escrevem nele (issue #16). O fd 4
 # fica aberto ate o fim, entao o java nunca ve o console fechar.
+# Avisos repetidos de mods que nao pedem acao; so somem da janela.
+ruido='Detected setBlock in a far chunk|\[jeiworldgen/\]: Missing data|Ignoring unknown attribute|Empty or non-existent pool|Invalid entity rotation|moved too quickly|moved wrongly|Dropping item: [0-9]+ minecraft:air|Load My F\*\*\*ing Tags|Failed to apply tag physics|Couldn.t parse element|Discarding @Unique|Parsing error loading recipe|Loaded [0-9]+ advancements|ExecutionContext/\]: Command execution|Saving sub-levels|araxers_bestiary|Named entity|Tried to load a (DUMMY|block)|There are [0-9]+ of a max'
 rodar_servidor() {
   [ -z "${SYNC_DIR:-}" ] || rm -f "$SYNC_DIR/pedido.txt"  # sobra de antes nao vale
   reiniciar=0
   mkdir -p "$server/logs"
   local fifo="$server/logs/console.fifo" n=0 teclado_pid
   rm -f "$fifo"; mkfifo "$fifo"
-  (cd "$server" && exec "$@") < "$fifo" &
+  # Console sem o ruido repetido de mods (o latest.log continua completo). >(...) mantem o $! no java.
+  (cd "$server" && exec "$@") < "$fifo" > >(grep --line-buffered -vE "$ruido") &
   java_pid=$!
   exec 4> "$fifo"
   cat <&0 >&4 &
@@ -279,6 +288,10 @@ durante_sessao() {
   # Uma foto por vez: com a anterior ainda rodando, pula esta.
   [ $((t % ${intervalo_foto:-1800})) -ne 0 ] || [ $t -eq 0 ] || kill -0 "${foto_pid:-x}" 2>/dev/null \
     || { foto_do_mundo & foto_pid=$!; }
+  # Copia da sessao logo ao abrir e a cada 10 minutos, longe da foto da pagina (a cada 30).
+  if [ $t -eq 30 ] || [ $((t % ${intervalo_espelho:-600})) -eq $((${intervalo_espelho:-600} / 2)) ]; then
+    kill -0 "${foto_pid:-x}" 2>/dev/null || { copia_da_sessao & foto_pid=$!; }
+  fi
 }
 
 # Servidor vazio por VAZIO_MINUTOS (config.env; 0 desliga isso): manda stop, que salva e envia o mundo como sempre.
@@ -309,21 +322,38 @@ avisar_selo() {
   "${JAVA:-java}" "$(dirname "${BASH_SOURCE[0]}")/Selo.java" "$SYNC_DIR" "$1" || true
 }
 
-# Copia do mundo com o servidor ligado, para a pagina (o do Drive so muda no stop). save-off para o jogo nao
-# gravar no meio da copia, save-all flush para o que esta na memoria ir para o disco; sem a confirmacao
-# "Saved the game" em um minuto, desiste. Sem segredos/github.txt no Drive, nada.
-foto_do_mundo() {
-  [ -n "${SYNC_DIR:-}" ] && [ -f "$SYNC_DIR/segredos/github.txt" ] || return 0
-  local log="$server/logs/latest.log" foto="$server/logs/mundo-agora.tar" antes f itens=() ok=1
+# save-off para o jogo nao gravar no meio da copia, save-all flush para o que esta na memoria ir para o disco; sem a
+# confirmacao "Saved the game" em um minuto, falha (1). Quem chama manda o save-on.
+pausar_gravacao() {
+  local log="$server/logs/latest.log" antes
   antes="$(grep -c 'Saved the game' "$log" 2>/dev/null)" || true
-  { echo "save-off"; echo "save-all flush"; } >&4 2>/dev/null || return 0
+  { echo "save-off"; echo "save-all flush"; } >&4 2>/dev/null || return 1
   for _ in $(seq 1 60); do
-    [ "$(grep -c 'Saved the game' "$log" 2>/dev/null)" -gt "${antes:-0}" ] && { ok=0; break; }
+    [ "$(grep -c 'Saved the game' "$log" 2>/dev/null)" -gt "${antes:-0}" ] && return 0
     # stop no meio da foto: o servidor fechou e nao vai salvar de novo; o envio do mundo nao espera 60 s.
-    kill -0 "${java_pid:-x}" 2>/dev/null || return 0
+    kill -0 "${java_pid:-x}" 2>/dev/null || return 1
     sleep 1
   done
-  if [ $ok -eq 0 ]; then
+  return 1
+}
+
+# Copia da sessao em server/.espelho: so o que mudou. Com rclone, sobe para o Drive a no maximo 2 MB/s, para nao tomar
+# a internet de quem esta jogando. Se a maquina cair, o iniciar recupera daqui o que estragou.
+copia_da_sessao() {
+  local ok=1
+  pausar_gravacao && "${JAVA:-java}" "$(dirname "${BASH_SOURCE[0]}")/MundoDrive.java" enviar "$server" "$server/.espelho" > /dev/null && ok=0
+  echo "save-on" >&4 2>/dev/null || true
+  [ $ok -eq 0 ] && [ ${#rc[@]} -gt 0 ] || return 0
+  enviar_rclone --bwlimit 2M > /dev/null 2>&1 || true
+}
+
+# Copia do mundo com o servidor ligado, para a pagina (o do Drive so muda no stop). Sem segredos/github.txt no
+# Drive, nada.
+foto_do_mundo() {
+  [ -n "${SYNC_DIR:-}" ] && [ -f "$SYNC_DIR/segredos/github.txt" ] || return 0
+  local foto="$server/logs/mundo-agora.tar" f itens=() ok=1
+  if pausar_gravacao; then
+    ok=0
     for f in world ops.json whitelist.json banned-players.json banned-ips.json; do [ -e "$server/$f" ] && itens+=("$f"); done
     # Sem compressao durante o save-off: so copia (1-2 s no SSD); comprime depois, com o servidor salvando de novo.
     rm -f "$foto".*
@@ -476,11 +506,14 @@ baixar_rclone() {
   fi
 }
 
-# Sobe o espelho local para minezada-mundo: obj/ novos (e apaga os velhos, sem lixeira), a lista por ultimo.
+# Sobe o espelho local para minezada-mundo: obj/ novos, depois a lista e so entao apaga os velhos (sem lixeira). Nessa
+# ordem, uma queda no meio do envio deixa no Drive o mundo de antes ou o novo, nunca uma lista com arquivo faltando.
+# Argumentos: opcoes a mais do rclone.
 enviar_rclone() {
   local esp="$server/.espelho" remoto="${MUNDO_REMOTO:-minezada:minezada-mundo}"
-  "${rc[@]}" sync "$esp/mundo" "$remoto" --exclude /mundo.lista \
-    && "${rc[@]}" copyto "$esp/mundo.lista" "$remoto/mundo.lista"
+  "${rc[@]}" "$@" copy "$esp/mundo" "$remoto" --exclude /mundo.lista \
+    && "${rc[@]}" "$@" copyto "$esp/mundo.lista" "$remoto/mundo.lista" \
+    && "${rc[@]}" "$@" sync "$esp/mundo" "$remoto" --exclude /mundo.lista
 }
 
 # Envia o mundo para o espelho (so o que mudou; MundoDrive.java) e libera a trava. Com rclone, o espelho fica em
@@ -509,7 +542,7 @@ enviar_mundo() {
     rm -f "$SYNC_DIR/backups/sessao-atual.tar.gz"
     rm -f "$SYNC_DIR/host.lock"
     echo "Pronto. Outro host ja pode iniciar."
-    # Depois da trava: a copia inteira vai ao GitHub (6 ficam). Sem segredos/github.txt, o MundoGithub nao faz nada.
+    # Depois da trava: a copia inteira vai ao GitHub (ficam 6 e uma por dia, de 7 dias). Sem segredos/github.txt, o MundoGithub nao faz nada.
     for f in world ops.json whitelist.json banned-players.json banned-ips.json; do [ -e "$server/$f" ] && itens+=("$f"); done
     # COPYFILE_DISABLE: o tar do macOS nao embute arquivos ._* (metadados) que iriam parar no Windows.
     if COPYFILE_DISABLE=1 tar -cf "$copia" --exclude session.lock -C "$server" "${itens[@]}" \

@@ -7,7 +7,7 @@
         'Para outra madeira, troque o tronco pelo da madeira que quiser.'
         ''
         'Objetivo: 8 telhados de carvalho.'
-    ); item = 'mcwroofs:oak_roof'; q = 8 }
+    ); item = 'mcwroofs:oak_roof'; q = 8; p = 'minecraft:oak_planks'; n = 16 }
     @{ t = 'Sótão'; depois = 'Telhado de verdade'; d = @(
         'O &eTelhado de Sótão de Carvalho&r tem janela, para o quarto debaixo do telhado.'
         ''
@@ -79,7 +79,7 @@
         'Depois ponha &e4 bases&r em cruz com &e1 tronco de carvalho&r no meio. Rende 4 &eJanelas Redimensionáveis de Carvalho&r.'
         ''
         'Objetivo: 4 janelas de carvalho.'
-    ); item = 'mcwwindows:oak_window'; q = 4 }
+    ); item = 'mcwwindows:oak_window'; q = 4; p = 'minecraft:glass_pane'; n = 8 }
     @{ t = 'Janela de quatro'; depois = 'Janela'; d = @(
         'A &eJanela de Quatro Painéis de Carvalho&r tem quatro vidros.'
         ''
@@ -138,22 +138,20 @@
         ''
         'Objetivo: 1 janela de tronco.'
     ); item = 'mcwwindows:stripped_oak_log_window' }
-    @{ t = 'Vidro limpo'; depois = 'Decorar 1: móveis e interior > Casa com cara de casa'; sub = 'Connected Glass'; d = @(
-        'O &eConnected Glass&r tem vidros que se conectam ao vidro vizinho, sem moldura entre eles.'
-        ''
-        'Primeiro faça o &eVidro Conectado&r: &e4 vidros&r em quadrado na &emesa de trabalho&r. Rende 4.'
-        ''
-        'Depois &e4 Vidros Conectados&r em quadrado fazem &e4 Vidros Límpidos&r.'
-        ''
-        'Objetivo: 8 vidros limpos.'
-    ); item = 'connectedglass:clear_glass'; q = 8 }
-    @{ t = 'Vidro sem borda'; depois = 'Vidro limpo'; d = @(
+    @{ t = 'Vidro sem borda'; depois = 'Telhado de verdade'; d = @(
         'O &eVidro Conectado&r junta com os vizinhos e forma uma janela só.'
         ''
         'Na &emesa de trabalho&r: &e4 vidros&r em quadrado. Rende 4.'
         ''
         'Objetivo: 8 vidros sem borda.'
     ); item = 'connectedglass:borderless_glass'; q = 8 }
+    @{ t = 'Vidro limpo'; depois = 'Vidro sem borda'; sub = 'Connected Glass'; d = @(
+        'O &eVidro Límpido&r fica ainda mais limpo que o vidro sem borda da missão anterior.'
+        ''
+        'Use os &eVidros Conectados&r que você fez para fabricar o &eVidro Límpido&r (aperte &eR&r no item para ver a receita).'
+        ''
+        'Objetivo: 8 vidros limpos.'
+    ); item = 'connectedglass:clear_glass'; q = 8 }
     @{ t = 'Vidro arranhado'; depois = 'Vidro limpo'; d = @(
         'O &eVidro Arranhado&r tem riscos na textura.'
         ''

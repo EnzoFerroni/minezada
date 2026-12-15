@@ -1,0 +1,8 @@
+name = "Gnetum"
+filename = "gnetum-3.3.7.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/7MoE34WK/versions/3WifnKNy/gnetum-3.3.7.jar"
+hash-format = "sha1"
+hash = "c71f592fc679664d497518ca6cb6762460a2426f"

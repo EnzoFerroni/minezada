@@ -9,7 +9,7 @@
         'Quando terminar de ler, clique em &aConcluir&r.'
     ) }
     @{ t = 'Bússola de biomas'; depois = 'Pé na estrada'; d = @(
-        'A &eBússola da natureza&r aponta para o bioma que você escolher. Aperte &eR&r no item para ver a receita: ela leva uma bússola comum, mudas e troncos.'
+        'A &eBússola da natureza&r aponta para o bioma que você escolher. Aperte &eR&r no item para ver a receita.'
         ''
         'Clique com o botão direito no ar para abrir a lista. Escolha o bioma, clique no botão de buscar e siga a agulha.'
         ''
@@ -28,7 +28,7 @@
         'Quando chegar, clique em &aConcluir&r.'
     ) }
     @{ t = 'Bússola de estruturas'; depois = 'Bússola de biomas'; d = @(
-        'A &eBússola do Explorador&r faz o mesmo com &eestruturas&r: vilas, templos, masmorras e castelos. Aperte &eR&r no item para ver a receita: ela leva uma bússola comum, teia de aranha e tijolos de pedra rachados.'
+        'A &eBússola do Explorador&r faz o mesmo com &eestruturas&r: vilas, templos, masmorras e castelos. Aperte &eR&r no item para ver a receita.'
         ''
         'Clique com o botão direito no ar para abrir a lista de estruturas.'
         ''
@@ -47,35 +47,35 @@
         'Quando chegar, clique em &aConcluir&r.'
     ) }
     @{ t = 'Atlas'; depois = 'Bússola de estruturas'; opcional = $true; d = @(
-        'O &eAtlas&r junta mapas em um livro e mostra um minimapa na tela. Aperte &eR&r no item para ver a receita: ela leva um livro e uma bola de slime ou um frasco de mel.'
+        'O &eAtlas&r junta vários mapas em um item só. Aperte &eR&r no item para ver a receita.'
         ''
-        'Deixe o atlas na &ebarra de itens&r (a faixa de baixo da tela). É lá que ele funciona.'
+        'Passe o mouse sobre o atlas para ver quantos mapas ele guarda, a escala e se está cheio.'
         ''
         'Objetivo: 1 Atlas.'
     ); item = 'map_atlases:atlas' }
     @{ t = 'Atlas na mão secundária'; depois = 'Atlas'; mod = @('map-atlases-forge'); opcional = $true; d = @(
-        'Com o atlas na barra de itens, o minimapa aparece na tela enquanto você anda.'
+        'Com o atlas na mão ou na barra de itens, ele mostra o mapa da sua região enquanto você anda.'
         ''
-        'Para guardar mapas nele, junte o atlas e mapas na mesa de trabalho. Em &eControles&r tem teclas do atlas, como abrir o mapa e marcar um ponto.'
+        'Para guardar mapas nele, junte o atlas e mapas na mesa de trabalho. Em &eControles&r veja as teclas do atlas.'
         ''
         'Clique em &aConcluir&r.'
     ) }
     @{ t = 'Atlas em outra dimensão'; depois = 'Atlas na mão secundária'; mod = @('map-atlases-forge'); opcional = $true; d = @(
-        'Leve o atlas para o &eNether&r ou o &eEnd&r, mantenha ele na barra de itens e faça mapas lá também.'
+        'Leve o atlas para o &eNether&r ou o &eEnd&r e faça mapas lá também. Existem também o &eNether Atlas&r e o &eEnd Atlas&r, para essas dimensões.'
         ''
         'Passe o mouse sobre o atlas para ver quantos mapas ele tem.'
         ''
         'Clique em &aConcluir&r.'
     ) }
     @{ t = 'Waystone'; depois = 'Pé na estrada'; marco = $true; sub = 'Waystones'; d = @(
-        'Os &eobeliscos&r (waystones) são pedras de teletransporte. Ache um em uma vila ou faça o seu: aperte &eR&r no item para ver a receita, que leva uma Pedra de Teletransporte.'
+        'Os &eobeliscos&r (waystones) são pedras de teletransporte. Ache um pelo mundo ou faça o seu: aperte &eR&r no item para ver a receita.'
         ''
         'Clique com o botão direito no obelisco para ativar. Depois, em qualquer obelisco ativado, escolha o destino na lista.'
         ''
         'Objetivo: 1 obelisco.'
     ); item = 'waystones:waystone' }
     @{ t = 'Pergaminho de volta'; depois = 'Waystone'; d = @(
-        'O &ePergaminho de Retorno&r é feito com papel, tinta e pepitas de ouro: aperte &eR&r no item para ver a receita.'
+        'O &ePergaminho de Retorno&r leva você de volta ao último obelisco que você usou. Aperte &eR&r no item para ver a receita.'
         ''
         'Segure o botão direito até a barra encher para usar. Passe o mouse sobre o item para ver o destino.'
         ''
@@ -84,19 +84,19 @@
     @{ t = 'Pedra de teleporte'; depois = 'Waystone'; d = @(
         'A &ePedra de Teletransporte&r leva você a um obelisco que você já ativou. Aperte &eR&r no item para ver a receita.'
         ''
-        'Segure o botão direito para usar e escolha o destino na lista. Ela gasta durabilidade e tem tempo de recarga.'
+        'Segure o botão direito para usar e escolha o destino na lista. Passe o mouse sobre o item para ver os detalhes.'
         ''
         'Objetivo: 1 Pedra de Teletransporte.'
     ); item = 'waystones:warp_stone' }
     @{ t = 'Placa de teleporte'; depois = 'Pedra de teleporte'; opcional = $true; d = @(
         'A &ePlaca de Teletransporte&r liga dois pontos: pise em uma e saia na outra. Aperte &eR&r no item para ver a receita.'
         ''
-        'Para ligar duas placas, coloque um &eDormant Shard&r em uma delas, leve o fragmento já sintonizado até a outra e coloque lá. Passe o mouse sobre o fragmento para ver a dica.'
+        'Para ligar duas placas, use um &eFragmento Adormecido&r: ele vira um &eFragmento Sintonizado&r, que liga a placa ao destino. Passe o mouse sobre os fragmentos para ver a dica.'
         ''
         'Objetivo: 1 Placa de Teletransporte.'
     ); item = 'waystones:warp_plate' }
     @{ t = 'Saco de dormir'; depois = 'Pé na estrada'; marco = $true; sub = 'Comforts'; d = @(
-        'O &eSaco de Dormir&r deixa você dormir em qualquer lugar. Aperte &eR&r no item para ver a receita: é só lã.'
+        'O &eSaco de Dormir&r deixa você dormir em qualquer lugar. Aperte &eR&r no item para ver a receita.'
         ''
         'Segure &eShift&r e clique com o botão direito no chão para colocar. Ele tenta dormir sozinho.'
         ''
@@ -105,14 +105,14 @@
         'Objetivo: 1 Saco de Dormir.'
     ); item = 'comforts:sleeping_bag_white' }
     @{ t = 'Rede'; depois = 'Saco de dormir'; d = @(
-        'O &ePano de Rede&r é a cama de dia. Aperte &eR&r no item para ver a receita.'
+        'A &eRede&r (Pano de Rede) é uma cama para descansar. Aperte &eR&r no item para ver a receita.'
         ''
-        'Para colocar, você precisa de &eCorda e Prego&r no inventário. Se aparecer aviso de horário, leia o que ele pede.'
+        'Para colocar, você precisa de &eCorda e Prego&r. Se aparecer um aviso, leia o que ele pede.'
         ''
         'Objetivo: 1 Pano de Rede.'
     ); item = 'comforts:hammock_white' }
     @{ t = 'Corda e prego'; depois = 'Rede'; d = @(
-        'A &eCorda e Prego&r é usada para colocar a rede. Aperte &eR&r no item para ver a receita: leva barbante e ferro.'
+        'A &eCorda e Prego&r é usada para pendurar a rede. Aperte &eR&r no item para ver a receita.'
         ''
         'Objetivo: 1 Corda e Prego.'
     ); item = 'comforts:rope_and_nail' }
@@ -122,113 +122,113 @@
         'Quando acordar, clique em &aConcluir&r.'
     ) }
     @{ t = 'Escova de ferro'; depois = 'Pé na estrada'; marco = $true; sub = 'Better Archeology'; d = @(
-        'O &eBetter Archeology&r deixa a arqueologia maior. Escove &eterra fossilífera&r e areia ou cascalho suspeitos para achar tesouros. Aperte &eR&r na Iron Brush para ver a receita: pena, ferro e graveto.'
+        'O &eBetter Archeology&r deixa a arqueologia maior. Escove blocos suspeitos para achar tesouros. Aperte &eR&r no &ePincel de Ferro&r para ver a receita.'
         ''
         'Segure o botão direito sobre o bloco para escovar.'
         ''
-        'Objetivo: 1 Iron Brush.'
+        'Objetivo: 1 Pincel de Ferro.'
     ); item = 'betterarcheology:iron_brush' }
     @{ t = 'Cacos de artefato'; depois = 'Escova de ferro'; d = @(
-        'Escove blocos suspeitos (areia do deserto, cascalho da planície, areia vermelha, areia debaixo dágua) e a &eterra fossilífera&r. Às vezes saem &eArtifact Shards&r.'
+        'Escove blocos suspeitos de arqueologia, como areia e cascalho suspeitos. Às vezes saem &eFragmentos de Artefato&r.'
         ''
-        'Objetivo: 1 Artifact Shards.'
+        'Objetivo: 1 Fragmentos de Artefato.'
     ); item = 'betterarcheology:artifact_shards' }
     @{ t = 'Mesa de arqueologia'; depois = 'Cacos de artefato'; d = @(
-        'A &eArcheology Table&r identifica os artefatos. Aperte &eR&r no item para ver a receita: leva uma escova, cacos e tábuas.'
+        'A &eBancada Arqueológica&r identifica os artefatos. Aperte &eR&r no item para ver a receita.'
         ''
-        'Objetivo: 1 Archeology Table.'
+        'Objetivo: 1 Bancada Arqueológica.'
     ); item = 'betterarcheology:archeology_table' }
     @{ t = 'Artefato identificado'; depois = 'Mesa de arqueologia'; mod = @('better-archeology'); d = @(
-        'Junte 9 cacos na mesa de trabalho para fazer um &eUnidentified Artifact&r.'
+        'Os fragmentos viram um &eArtefato Não Identificado&r (aperte &eR&r nele para ver como).'
         ''
-        'Ponha ele na &eArcheology Table&r (botão direito) e pegue o resultado. Alguns dão livros com encantamentos novos.'
+        'Ponha o artefato na &eBancada Arqueológica&r (botão direito) para identificar e ver o que sai.'
         ''
         'Quando identificar um, clique em &aConcluir&r.'
     ) }
     @{ t = 'Totem do crescimento'; depois = 'Artefato identificado'; opcional = $true; d = @(
-        'O &eTotem of Growth&r não tem receita: ele aparece no mundo, entre ruínas. Perto dele, plantas crescem mais rápido.'
+        'O &eTotem do Crescimento&r acelera o crescimento das plantas próximas quando colocado. Aperte &eR&r no item para ver como obter.'
         ''
         'Aperte &eU&r no item para ver mais.'
         ''
-        'Objetivo: 1 Totem of Growth.'
+        'Objetivo: 1 Totem do Crescimento.'
     ); item = 'betterarcheology:growth_totem' }
     @{ t = 'Chapéus'; depois = 'Pé na estrada'; mod = @('hats-renewed'); opcional = $true; sub = 'Hats Renewed'; d = @(
-        'O &eHats Renewed&r tem centenas de chapéus que enfeitam o seu personagem. Derrote bichos para desbloquear o chapéu deles.'
+        'O &eHats Renewed&r tem muitos chapéus que enfeitam o seu personagem.'
         ''
-        'Abra o menu com a tecla &eOpen Hats Menu&r (veja em Controles, categoria Hats) e clique em &eEquip&r.'
+        'Abra o menu com a tecla &eAbrir menu de chapéus&r (veja em Controles, categoria Chapéus) e clique em &eEquipar&r.'
         ''
         'Clique em &aConcluir&r.'
     ) }
     @{ t = 'Coleção de chapéus'; depois = 'Chapéus'; mod = @('hats-renewed'); opcional = $true; d = @(
-        'No menu dos chapéus, veja a raridade de cada um (comum, incomum, raro, épico e lendário). Junte chapéus de cinco bichos diferentes.'
+        'No menu dos chapéus, veja a raridade de cada um: &eComum&r, &eIncomum&r, &eRaro&r, &eÉpico&r e &eLendário&r. Experimente cinco chapéus diferentes, um de cada vez.'
         ''
-        'Quando tiver os cinco, clique em &aConcluir&r.'
+        'Quando terminar, clique em &aConcluir&r.'
     ) }
     @{ t = 'Chapéu de mob raro'; depois = 'Coleção de chapéus'; mod = @('hats-renewed'); opcional = $true; d = @(
-        'Derrote um bicho difícil, como um chefe ou um monstro do Nether, para tentar desbloquear o chapéu dele. Depois use ele no menu.'
+        'Procure no menu um chapéu &eRaro&r, &eÉpico&r ou &eLendário&r e equipe.'
         ''
         'Clique em &aConcluir&r.'
     ) }
     @{ t = 'Minecraft mais novo'; depois = 'Pé na estrada'; mod = @('vanillabackport'); marco = $true; sub = 'Vanilla Backport'; d = @(
-        'O pack traz para a 1.21.1 coisas de versões mais novas do Minecraft: ferramentas de cobre, o jardim pálido, o ghast feliz e mais.'
+        'O pack traz para a 1.21.1 coisas de versões mais novas do Minecraft: ferramentas de cobre, o jardim pálido, o ghast seco e mais.'
         ''
         'Cada ramo abaixo mostra uma novidade.'
         ''
         'Clique em &aConcluir&r.'
     ) }
     @{ t = 'Picareta de cobre'; depois = 'Minecraft mais novo'; mod = @('vanillabackport'); d = @(
-        'O cobre agora faz ferramentas e armadura. Aperte &eR&r na &eCopper Pickaxe&r para ver a receita.'
+        'O cobre agora faz ferramentas e armadura. Aperte &eR&r na picareta de cobre para ver a receita.'
         ''
-        'Objetivo: 1 Copper Pickaxe.'
+        'Objetivo: 1 picareta de cobre.'
     ); item = 'minecraft:copper_pickaxe' }
     @{ t = 'Espada de cobre'; depois = 'Picareta de cobre'; mod = @('vanillabackport'); d = @(
-        'A &eCopper Sword&r também usa cobre. Aperte &eR&r no item para ver a receita.'
+        'A espada de cobre também usa cobre. Aperte &eR&r no item para ver a receita.'
         ''
-        'Objetivo: 1 Copper Sword.'
+        'Objetivo: 1 espada de cobre.'
     ); item = 'minecraft:copper_sword' }
     @{ t = 'Capacete de cobre'; depois = 'Espada de cobre'; mod = @('vanillabackport'); d = @(
-        'A armadura de cobre começa pelo &eCopper Helmet&r. Aperte &eR&r no item para ver a receita.'
+        'A armadura de cobre começa pelo capacete. Aperte &eR&r no item para ver a receita.'
         ''
-        'Objetivo: 1 Copper Helmet.'
+        'Objetivo: 1 capacete de cobre.'
     ); item = 'minecraft:copper_helmet' }
     @{ t = 'Tocha de cobre'; depois = 'Capacete de cobre'; mod = @('vanillabackport'); d = @(
-        'A &eCopper Torch&r é feita com pepita de cobre, carvão e graveto. Ela rende 4 por receita. Aperte &eR&r no item para ver como.'
+        'A &etocha de cobre&r é uma tocha nova. Aperte &eR&r no item para ver a receita.'
         ''
-        'Objetivo: 8 Copper Torch.'
+        'Objetivo: 8 tochas de cobre.'
     ); item = 'minecraft:copper_torch'; q = 8 }
     @{ t = 'Baú de cobre'; depois = 'Tocha de cobre'; mod = @('vanillabackport'); d = @(
-        'O &eCopper Chest&r é um baú feito de lingotes de cobre ao redor de um baú comum. Aperte &eR&r no item para ver a receita.'
+        'O &ebaú de cobre&r é um baú novo. Aperte &eR&r no item para ver a receita.'
         ''
-        'Objetivo: 1 Copper Chest.'
+        'Objetivo: 1 baú de cobre.'
     ); item = 'minecraft:copper_chest' }
     @{ t = 'Jardim pálido'; depois = 'Minecraft mais novo'; mod = @('vanillabackport'); d = @(
-        'O &ejardim pálido&r é uma floresta cinza e silenciosa. Ache uma e corte o &eTronco de Carvalho Pálido&r.'
+        'O &ejardim pálido&r é uma floresta cinza e silenciosa. Ache uma e corte o &etronco de carvalho pálido&r.'
         ''
-        'Objetivo: 8 Tronco de Carvalho Pálido.'
+        'Objetivo: 8 troncos de carvalho pálido.'
     ); item = 'minecraft:pale_oak_log'; q = 8 }
     @{ t = 'Coração do rangedor'; depois = 'Jardim pálido'; mod = @('vanillabackport'); d = @(
-        'O &eCoração de Rangente&r fica em árvores do jardim pálido e os &eRangentes&r (monstros de madeira) vêm dele. Também dá para fazer um: aperte &eR&r no item para ver a receita.'
+        'O &ecoração do rangedor&r fica em árvores do jardim pálido e o &erangedor&r (monstro de madeira) vem dele. Aperte &eR&r no item para ver a receita.'
         ''
-        '&cO Rangente só anda quando você não olha para ele.&r'
+        '&cO rangedor só anda quando você não olha para ele.&r'
         ''
-        'Objetivo: 1 Coração de Rangente.'
+        'Objetivo: 1 coração do rangedor.'
     ); item = 'minecraft:creaking_heart' }
     @{ t = 'Prateleira nova'; depois = 'Minecraft mais novo'; mod = @('vanillabackport'); d = @(
-        'A &eprateleira&r (Oak Shelf) mostra itens na parede. Aperte &eR&r no item para ver a receita: leva troncos descascados.'
+        'A &eprateleira&r mostra itens na parede. Aperte &eR&r no item para ver a receita.'
         ''
-        'Objetivo: 1 Oak Shelf.'
+        'Objetivo: 1 prateleira de carvalho.'
     ); item = 'minecraft:oak_shelf' }
     @{ t = 'Folhas caídas'; depois = 'Prateleira nova'; opcional = $true; mod = @('vanillabackport'); d = @(
-        'A &eSerrapilheira&r enfeita o chão. Para fazer, derreta folhas na fornalha. Aperte &eR&r no item para ver a receita.'
+        'A &eserrapilheira&r enfeita o chão. Aperte &eR&r no item para ver a receita.'
         ''
-        'Objetivo: 8 Serrapilheira.'
+        'Objetivo: 8 serrapilheiras.'
     ); item = 'minecraft:leaf_litter'; q = 8 }
     @{ t = 'Ghast seco'; depois = 'Minecraft mais novo'; mod = @('vanillabackport'); d = @(
-        'O &eGhast Seco&r é um bloco que você faz com lágrimas de ghast e areia de almas. Aperte &eR&r no item para ver a receita.'
+        'O &eghast seco&r é um bloco. Aperte &eR&r no item para ver a receita.'
         ''
         'Ponha ele na água: ele se hidrata e vira um &eGhast Feliz&r, que dá para montar com um arreio.'
         ''
-        'Objetivo: 1 Ghast Seco.'
+        'Objetivo: 1 ghast seco.'
     ); item = 'minecraft:dried_ghast' }
     @{ t = 'Vilas e caminhos'; mod = @('mmv-moogs-missing-villages', 'mp-moogs-paths'); depois = 'Bússola de estruturas'; sub = 'Moog'; d = @(
         'Agora tem &evilas na selva, no pântano e na floresta escura&r. Também aparecem &ecaminhos de terra&r pelo mundo.'
@@ -238,38 +238,38 @@
         'Quando achar uma dessas vilas, clique em &aConcluir&r.'
     ) }
     @{ t = 'Acampar'; mod = @('lets-do-camping'); depois = 'Pé na estrada'; marco = $true; sub = "Let's Do Camping"; d = @(
-        'O &eLets Do Camping&r traz barraca, mochila, churrasqueira e marshmallow para viagens longas. Aperte &eR&r em cada item para ver a receita.'
+        'O &eLet''s Do Camping&r traz barraca, mochila, grelha e marshmallow para viagens longas. Aperte &eR&r em cada item para ver a receita.'
         ''
         'Clique em &aConcluir&r.'
     ) }
     @{ t = 'Barraca'; depois = 'Acampar'; d = @(
-        'A &eTenda&r (Tent) é uma cama que você monta longe de casa. É feita com lã e gravetos. Aperte &eR&r no item para ver a receita.'
+        'A &eBarraca&r é uma cama que você monta longe de casa. Aperte &eR&r no item para ver a receita.'
         ''
-        'Objetivo: 1 tenda (White Tent ou outra cor).'
+        'Objetivo: 1 Barraca Branca (ou de outra cor).'
     ); item = 'camping:tent_white' }
     @{ t = 'Mochila pequena'; depois = 'Barraca'; d = @(
-        'A &eSmall Backpack&r guarda itens extras. Clique com o botão direito no chão para colocar, ou equipe nas costas pelo Curios (espaço &eback&r).'
+        'A &eMochila Pequena&r guarda itens extras. Em &eControles&r tem a tecla &eAbrir mochila&r.'
         ''
-        'Objetivo: 1 Small Backpack.'
+        'Objetivo: 1 Mochila Pequena.'
     ); item = 'camping:small_backpack' }
     @{ t = 'Mochila de trilha'; depois = 'Mochila pequena'; d = @(
-        'A &eHiking Backpack&r guarda mais. Ela vem da mochila pequena melhorada com saco de dormir, ferro e couro. Aperte &eR&r no item para ver.'
+        'A &eMochila de Trilha&r guarda mais que a pequena. Aperte &eR&r no item para ver a receita.'
         ''
-        'Objetivo: 1 Hiking Backpack.'
+        'Objetivo: 1 Mochila de Trilha.'
     ); item = 'camping:large_backpack' }
     @{ t = 'Churrasqueira'; depois = 'Acampar'; d = @(
-        'A &eGrill&r assa carne. Aperte &eR&r no item para ver a receita: leva uma fogueira e ferro. Ponha carne crua nela.'
+        'A &eGrelha&r assa comida: clique com o botão direito com a comida na mão. Ela precisa de calor por baixo. Aperte &eR&r no item para ver a receita.'
         ''
-        'Objetivo: 1 Grill.'
+        'Objetivo: 1 Grelha.'
     ); item = 'camping:grill' }
     @{ t = 'Marshmallow assado'; depois = 'Churrasqueira'; forma = 'heart'; d = @(
-        'Faça &eMarshmallow&r com açúcar e ovo (aperte &eR&r para ver) e asse na fogueira, esperando uns segundos.'
+        'Faça &eMarshmallow&r (aperte &eR&r para ver a receita) e toste na fogueira, esperando uns segundos.'
         ''
-        'Objetivo: 1 Roasted Marshmallow.'
+        'Objetivo: 1 Marshmallow Tostado.'
     ); item = 'camping:roasted_marshmallow' }
     @{ t = 'Repelente'; depois = 'Acampar'; opcional = $true; d = @(
-        'O &eMosquito Repellent&r é feito com frasco de vidro, frutinha doce e samambaia. Aperte &eR&r no item para ver a receita.'
+        'Mosquitos picam e deixam você com coceira e mais fome. O &eRepelente de Mosquitos&r afasta os enxames. Aperte &eR&r no item para ver a receita.'
         ''
-        'Objetivo: 1 Mosquito Repellent.'
+        'Objetivo: 1 Repelente de Mosquitos.'
     ); item = 'camping:mosquito_repellent' }
 ) }

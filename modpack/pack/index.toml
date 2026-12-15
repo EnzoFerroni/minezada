@@ -16,6 +16,16 @@ hash = "626b3195cfdf95ca84345e19f97ad87f73b480862ce0967c98d135abdc31a282"
 metafile = true
 
 [[files]]
+file = "mods/ad-astra-giselle-addon.pw.toml"
+hash = "fb0d28a572eca7fe976e4eea6fe39bd3a0795dc345f2ab0c112d2d30caf7d4c2"
+metafile = true
+
+[[files]]
+file = "mods/addonslib.pw.toml"
+hash = "ce78f73e57c4ce3cc002faae66f68163a89c39449841cc009cbc45b4b515e43e"
+metafile = true
+
+[[files]]
 file = "mods/adorable-hamster-pets.pw.toml"
 hash = "30fcd1c02a4b0e9b8e8c09e1cf33e5ce2e67b5a9b81362b1e55e8c21238060fd"
 metafile = true
@@ -46,6 +56,11 @@ hash = "ee0793ec5d025f9101737934684bd5a16ca64843f460df7053b05c9a5f8830cb"
 metafile = true
 
 [[files]]
+file = "mods/aether-protect-your-moa.pw.toml"
+hash = "aaa505416fbd0d137534e97aab38f5e71054548929a49a4fb0f22e47c71952d1"
+metafile = true
+
+[[files]]
 file = "mods/aether-villages.pw.toml"
 hash = "365ce23003341244c8fe12ac591c18c31b36f02531a97ce3d5a664c6929118f4"
 metafile = true
@@ -62,7 +77,12 @@ metafile = true
 
 [[files]]
 file = "mods/alexs-mobs-continued.pw.toml"
-hash = "f07398538ea0a63e10cc94d4265e5fcd7612d8125ab54d27bc7945c62c730a5b"
+hash = "8456d6984cee81cad0fa442a67417c57d29f545f5e82450c93c3b61da3bc3f58"
+metafile = true
+
+[[files]]
+file = "mods/alexs-mobs-continued-delight.pw.toml"
+hash = "e4a5ef3cd397de0cf4f6d6375adab692c7215bb1b30fbae78bc4950c5db17e66"
 metafile = true
 
 [[files]]
@@ -166,6 +186,11 @@ hash = "af509fb90d3bc5230dc5f03cd48fbf63b69e463581270df50bede99d3f51034f"
 metafile = true
 
 [[files]]
+file = "mods/bellsandwhistles.pw.toml"
+hash = "5bbce879c361f1756ac776a30008c985b002c2a6bf7ae45e3f8af508b05fc684"
+metafile = true
+
+[[files]]
 file = "mods/best-in-pack.pw.toml"
 hash = "d914aa1de3120e15ecfbe37050147b56f90eb50b4f9c3c2efd71882c81eead0f"
 metafile = true
@@ -246,6 +271,16 @@ hash = "27c37a089870134e3a59d4df672613af656e6f7be6d20547b229012eb7319025"
 metafile = true
 
 [[files]]
+file = "mods/botany-pots-mystical-agriculture-compat.pw.toml"
+hash = "bf2d30de479707ee23dfc817a99544593ec4b7e3c1cf89b15324c8a39657c67b"
+metafile = true
+
+[[files]]
+file = "mods/brewin-and-chewin.pw.toml"
+hash = "f6acaf28be677f53700772c6bcc5ad65cfdf81ca9e19bad2ee4bd19d64cba36f"
+metafile = true
+
+[[files]]
 file = "mods/building-gadgets.pw.toml"
 hash = "ca46a93db74816eeeb181f88ffaf42a295f28835a20398f01cccff7d41c839c1"
 metafile = true
@@ -276,6 +311,11 @@ hash = "8297abae730de50f4e125a82dd45e32143a882506fd4f19987909a3861a58bc0"
 metafile = true
 
 [[files]]
+file = "mods/cerulean-advancements.pw.toml"
+hash = "0b81c3ba875b9b495b93a54024f36072b40d5bfb2a00a8813653a444cf4d35a0"
+metafile = true
+
+[[files]]
 file = "mods/chat-heads.pw.toml"
 hash = "e2ef12a257b286a7d757d4c26aa26cd387f6121bc50db41718c4d0fc2da73a8d"
 metafile = true
@@ -297,7 +337,7 @@ metafile = true
 
 [[files]]
 file = "mods/codxlib.pw.toml"
-hash = "31b0354f309bc0043371fc754f71edb11fcc9fda0ca976652353fecef916cf21"
+hash = "6ed20247c7b30e4f827343c61f23ba54c9639fde71c9b972b7e68b5e2aa5a41c"
 metafile = true
 
 [[files]]
@@ -381,6 +421,11 @@ hash = "5c468fde9301c74eca1d5bda7fd367ccc5152ccf0b5798e28280b3851d1aec2a"
 metafile = true
 
 [[files]]
+file = "mods/create-aeronautics-ultimatefactory-recipe-fix.pw.toml"
+hash = "7f67a321abad1323010853ab171669db5890573856aa8ba6760e9a85c7b3f448"
+metafile = true
+
+[[files]]
 file = "mods/create-blueprint-tweaks.pw.toml"
 hash = "459d48b8bad24bdf9af5b860fdecb61352d7c8c7ef13684d49c652724d7d76dc"
 metafile = true
@@ -396,6 +441,11 @@ hash = "fc48a65d1cb1c11a410bad02de3d4758b511597962acbf8a41a70937ecffc83f"
 metafile = true
 
 [[files]]
+file = "mods/create-confectionery.pw.toml"
+hash = "921bb2164b257801495bdb1d357ce8d4c2fad78a24c706f133287f4f1d6a81cf"
+metafile = true
+
+[[files]]
 file = "mods/create-connected.pw.toml"
 hash = "817fa2cb9218846da1032e1c33aa41086b9f0a666e6168bd7d8afb0156a85d11"
 metafile = true
@@ -408,6 +458,11 @@ metafile = true
 [[files]]
 file = "mods/create-deco.pw.toml"
 hash = "86a6be59b38831b5f3d0b1925c15cdfcaa2ddb436f7656d862810cd923143a18"
+metafile = true
+
+[[files]]
+file = "mods/create-diesel-generators.pw.toml"
+hash = "53543b2efaa0e057bd474321f190d35c3ddf4c72d96f5ae9d1238546aeee529a"
 metafile = true
 
 [[files]]
@@ -441,6 +496,11 @@ hash = "dec822b9d9f03600a4823bce191597989c1e803edd2f1d607c995450b6e6623e"
 metafile = true
 
 [[files]]
+file = "mods/create-mystical-agriculture-processing.pw.toml"
+hash = "f74dafcce11990b4ba9b860cec6689fc41095c0e30953c1ab352e58a6641c6b4"
+metafile = true
+
+[[files]]
 file = "mods/create-ore-excavation.pw.toml"
 hash = "46144721aff9c953185bc646506f73d9038619847a0be352076149fd4fa6c837"
 metafile = true
@@ -448,6 +508,16 @@ metafile = true
 [[files]]
 file = "mods/create-railways-navigator.pw.toml"
 hash = "4f5a6593eb3e80f6f5f52c22c5d9b762ddb70382e91953075e3f59e383648a8a"
+metafile = true
+
+[[files]]
+file = "mods/create-stuff-additions.pw.toml"
+hash = "3c1efa40d03b343762f37c63a36e52cd38b11f7cb4b3fb12a686bf5ab768d8ac"
+metafile = true
+
+[[files]]
+file = "mods/create-ultimate-factory.pw.toml"
+hash = "1e210fc8291cf9b7b79888d764bcad4d40169101c3fc61f4291b35e2e937e302"
 metafile = true
 
 [[files]]
@@ -581,11 +651,6 @@ hash = "54bd36ecf965dee3a068ffc1a55e5c8b82c2daa62be88f51e4f2c9f5945df3f0"
 metafile = true
 
 [[files]]
-file = "mods/dynamic-torches.pw.toml"
-hash = "8948152948e23bfadde65643b0bb7924872f561065f5122ee2df0e98797de739"
-metafile = true
-
-[[files]]
 file = "mods/easy-anvils.pw.toml"
 hash = "9b825405ec04b3b440f657cb1f7ec28875643528f376a6071673792a33c77194"
 metafile = true
@@ -651,6 +716,11 @@ hash = "331154b3ee77b55f92b8b46c7a5a0dee02f207bda7c3728e11cbcc3e1020ee3e"
 metafile = true
 
 [[files]]
+file = "mods/every-compat.pw.toml"
+hash = "2744278a1357cfc1f5ece7405454ec6eda22b0facd14c53bbfca77ec739da5e8"
+metafile = true
+
+[[files]]
 file = "mods/explorers-compass.pw.toml"
 hash = "464977b7a56fd85443b15cf0f36e3fd42c0752c1e84eced6be691d14d36c762e"
 metafile = true
@@ -668,6 +738,11 @@ metafile = true
 [[files]]
 file = "mods/extraquests.pw.toml"
 hash = "29790b8fb270aeffa6b2667b919af3831a2cd3beb8bf13b482b023e2ef6b8385"
+metafile = true
+
+[[files]]
+file = "mods/farmers-croptopia.pw.toml"
+hash = "82baa4f033211479ea406b07a606975b5cbdcdf131d880594b24aa5c13d87a5f"
 metafile = true
 
 [[files]]
@@ -801,6 +876,11 @@ hash = "1dc2a4ba680137a58147d6300a12a07766213e27f35c12cf4b3e46edd48e7dc2"
 metafile = true
 
 [[files]]
+file = "mods/gnetum.pw.toml"
+hash = "c66aa791f9f82e6cdf2b46ccfcf871045a641fbf487d95ad5da315b1915ee4f1"
+metafile = true
+
+[[files]]
 file = "mods/grind-enchantments.pw.toml"
 hash = "e9f757c21e2953e7637cda1c2d606e589e2747ddf5eb1917592f3c19087bae3c"
 metafile = true
@@ -833,6 +913,11 @@ metafile = true
 [[files]]
 file = "mods/hats-renewed.pw.toml"
 hash = "c98a6d22edc05607e28053274bfbcfa60b74dc6f85ac9a4cbe262068759087a3"
+metafile = true
+
+[[files]]
+file = "mods/hypertube.pw.toml"
+hash = "810c4c2b2c10a75bf7f37bffda14477a4a71f42a03862f9b543f0ae0881a6def"
 metafile = true
 
 [[files]]
@@ -893,6 +978,11 @@ metafile = true
 [[files]]
 file = "mods/item-descriptions.pw.toml"
 hash = "d1bc1837a07dfc8c631c3db4f2fab3d33c5ae8ba2f98de16aef57afd931584e3"
+metafile = true
+
+[[files]]
+file = "mods/ixeris.pw.toml"
+hash = "ccacdcdc1ad6e491eb137b9302f764af8bd2c437d59a76dfdd82a58db1082107"
 metafile = true
 
 [[files]]
@@ -1031,6 +1121,11 @@ hash = "5e14b25cc5e44b98c1d2e262cfffd628c24ebc824cebcc2671178a12bc6104e8"
 metafile = true
 
 [[files]]
+file = "mods/lets-do-meadow.pw.toml"
+hash = "4c19833278cf8a4b20bfdb7d24d778191338440d6dd4eac4e29691ba87156cc8"
+metafile = true
+
+[[files]]
 file = "mods/lets-do-vinery.pw.toml"
 hash = "af30fff59bf34179956e37fb1a9fd81257cad0599198b12cd2b9d258a83cdda5"
 metafile = true
@@ -1076,6 +1171,11 @@ hash = "f48216bb663c3c3c2c80c6e7cb961dbbd4bb93a85d18b67ae55ef151cd984673"
 metafile = true
 
 [[files]]
+file = "mods/macaws-biomes-o-plenty.pw.toml"
+hash = "d896f63ed1efb39f390971530e97fd0236c5588ed63362e3cbb4b3473f710d7a"
+metafile = true
+
+[[files]]
 file = "mods/macaws-bridges.pw.toml"
 hash = "0b2b043c11aa419122670a875193fdea853349ee6566ebcea28c836d353835fb"
 metafile = true
@@ -1116,6 +1216,16 @@ hash = "d5e57058cb26a38ceadf56c910a183ddeb90cac819098621013d888b08ff7c97"
 metafile = true
 
 [[files]]
+file = "mods/macaws-stairs.pw.toml"
+hash = "3707ee13118906225034d945bd7e202abecbd2d563bc1ad9e90cdfbbdbc918e6"
+metafile = true
+
+[[files]]
+file = "mods/macaws-trapdoors.pw.toml"
+hash = "b61a4d29dface733820352b3e0f5645bb297e618e0e3c82173a6e06f1e79d1c2"
+metafile = true
+
+[[files]]
 file = "mods/macaws-windows.pw.toml"
 hash = "1bc35d254927fa1c7bc60aba3555059fb4b98efc89e42bf36cc9df79337cca21"
 metafile = true
@@ -1143,6 +1253,11 @@ metafile = true
 [[files]]
 file = "mods/mekanism-ponders.pw.toml"
 hash = "fa5913a17c084f6132d752ca826e6c258fb758b93b26959a5d50f03a13d78778"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-tools.pw.toml"
+hash = "fa6e7f5b741cece9a27141a9a17d2a193154c138f9c4d37deafd835ca8e4fe05"
 metafile = true
 
 [[files]]
@@ -1236,8 +1351,28 @@ hash = "d0a960237d1fcf5e20e4fb390cbaf317c20a3a9abb38726906f28e4783795bc4"
 metafile = true
 
 [[files]]
+file = "mods/my-nethers-delight.pw.toml"
+hash = "7b35a0d6b3c0be6a26bb7bb809ce01118cbf3f90be9939465de9f9b87b7bb0fb"
+metafile = true
+
+[[files]]
+file = "mods/mystical-agradditions.pw.toml"
+hash = "b12c0269c24166050759a55121b02e3ef22395f79e081ef675d6fcfc86b2e7e3"
+metafile = true
+
+[[files]]
 file = "mods/mystical-agriculture.pw.toml"
 hash = "c0074f9829028009b8dd0f4e07fe9bae89a904592ef2ec229d295b3e9ba3404a"
+metafile = true
+
+[[files]]
+file = "mods/mystical-agriculture-tiered-crystals.pw.toml"
+hash = "eb991799fdf9fcd77912bc045ded5b96ef640a7f72731dcc1ce7cc2d6da818eb"
+metafile = true
+
+[[files]]
+file = "mods/mystical-delight.pw.toml"
+hash = "2167ea76dbdff0235659d561e409e9439b3777b092c0c04e89e7f7221433e31f"
 metafile = true
 
 [[files]]
@@ -1253,6 +1388,16 @@ metafile = true
 [[files]]
 file = "mods/necronomicon.pw.toml"
 hash = "09bf2f21f74b3e9e88646bc31b034c9efc6c4249209d9241a4c8537512511e28"
+metafile = true
+
+[[files]]
+file = "mods/neomantle.pw.toml"
+hash = "4a41afcb18e607f12d0df97c196e7900239f15320e28b8850c58f1c17e258647"
+metafile = true
+
+[[files]]
+file = "mods/neotinkers.pw.toml"
+hash = "3613cedf8636f9bc417a0654d0a0a8ae8e5442ecb43034b7690718bfff06dc3e"
 metafile = true
 
 [[files]]
@@ -1396,8 +1541,8 @@ hash = "9e13fd9868a7a357ee05649a7fb7e8e11cbd26c5d83fbecc627da5f1eab7d93c"
 metafile = true
 
 [[files]]
-file = "mods/reeses-sodium-options.pw.toml"
-hash = "ee0766399aec0327cb41c717558fb37e0206a32cdf0d8d6e4c9d5e142fba52b3"
+file = "mods/rechiseled-create.pw.toml"
+hash = "35205962890b39da5d73950682c890b37026e35e2931a680b568adb899efb55c"
 metafile = true
 
 [[files]]
@@ -1481,13 +1626,28 @@ hash = "afb648b9cf0ba5f67a13da37cf53df7d910c36ec49fdd26087333a3f2682e898"
 metafile = true
 
 [[files]]
+file = "mods/sodium-dynamic-lights.pw.toml"
+hash = "7106ef0e8830be171d6bf79be9afe74a3c116d538446c02cd3d7e8806223ef73"
+metafile = true
+
+[[files]]
 file = "mods/sodium-extra.pw.toml"
 hash = "78863f94a00b6d5317941266b33fcb6985e457f29430fc0e846e348f32e1ec30"
 metafile = true
 
 [[files]]
+file = "mods/sodium-options-api.pw.toml"
+hash = "2dbafcf81abb807d1eb2eeae692788d5370c4fcd2e5626aac3b92a559cf66e69"
+metafile = true
+
+[[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
 hash = "940d4e3d69b3c7ab77f6cfb3e016373614f2e37576e4d062c8e3a806a5d910c3"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-backpacks-create-integration.pw.toml"
+hash = "104b47fbcaabcda2fe380416579ceb3b9a4184b013c5c56d1b723142ddf5f79e"
 metafile = true
 
 [[files]]
@@ -1503,6 +1663,11 @@ metafile = true
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
 hash = "0dd8fd7b0c61f568333b605992abed50d28e4e33f24c714dc3ba47c18625c5bf"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-storage-create-integration.pw.toml"
+hash = "4bf96030a92d3d7b346c7d2590ca0f02d9e0c0800b7fedac48b6ff735d3f4a8b"
 metafile = true
 
 [[files]]
@@ -1646,8 +1811,18 @@ hash = "79af1f1da0ce1d74c7cec23e72d28d3eed45baf6ffc27b732800b6988522b534"
 metafile = true
 
 [[files]]
+file = "mods/txnilib.pw.toml"
+hash = "1ff88dd8081ff1abdcde2fb9d522f49948df6f4937a8a01a32b71d3dce070dc7"
+metafile = true
+
+[[files]]
 file = "mods/uei.pw.toml"
 hash = "1e061d90bc77ade947e97e6fa2fc4aa8dddaa827580ef06a9aff3c991d34d620"
+metafile = true
+
+[[files]]
+file = "mods/umbral-skies.pw.toml"
+hash = "badbe2282e175e9aeec9158ba21d812fa64a33aa6eb0da4c5321c80f1d8398d0"
 metafile = true
 
 [[files]]
@@ -1693,6 +1868,11 @@ metafile = true
 [[files]]
 file = "mods/waystones.pw.toml"
 hash = "2de6a5300309bdc084caabea9013c972aa2c6b1d37d2726fbc4969859e696863"
+metafile = true
+
+[[files]]
+file = "mods/waystones-sable.pw.toml"
+hash = "5acafe07ee38cabffc25e9760e194d69d1965fd027df6033cffd60ce5aa6dca6"
 metafile = true
 
 [[files]]
@@ -1900,247 +2080,299 @@ hash = "edd498bad57381381bd495b8d46164701903e6ea4a1bb1f122fdd97d7c9c0a26"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "43b24c8b874ff928091dcd4035519a9e898e60b7889cfedf0e1e3ca05fcf06bc"
+hash = "d99039ca92f19c1bc93d0dc243e078ce2c8b31c515a3a70becae3f71b37a450b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/aether.snbt"
-hash = "5e667f246141b705ef7803c1d7c716fadb6ae287ab37239cdb4fb8491734925b"
+hash = "22c1ccd420f275704434df5fe7b6c42476aa18d6f181128c0d101698403663ff"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/agricultura_mistica.snbt"
-hash = "85e3095e228990be74eba64e3d06cb7caaac6857dfc87f61ae5c9e2dcc892650"
+hash = "281e37dabd61689f5cb3547a5ffe8150766b20955c5240d7024c401157cf7988"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/agricultura_mistica_2_addons.snbt"
+hash = "068c780e3e9b9cce64c2139ea52544b6d52abe68435722de1a9d5d7b86a1b058"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/animais.snbt"
-hash = "224ee1f92629af4f4ce89043463b87e311bdfed883932f490a21907fd9611afa"
+hash = "918107ad986415fbdb9da00a3e6988f6fb243db9fb4d6715b8c051953ae51aa0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bichos_do_mundo_1_domar_e_cacar.snbt"
-hash = "698491efe465ee42aa44d696027c061fe78f67afd1c7212780545682eedbb18d"
+hash = "348159078bfb9f3dc799f4451bc11bf8b7174b984842c85b94d0c9a839fadef9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bichos_do_mundo_2_monstros_e_perigos.snbt"
-hash = "3f0b249fd889976625d2c2340a88f104d2ad82309e6fc78c8c3ece5dc7c2bf61"
+hash = "a601dabee654e9a7c622f24fb0db1f13d6187c446e03e25b8611cd92a3a850f6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bichos_em_um_bloco.snbt"
-hash = "197c9333aca154259a6c552d48d9514b4fbc2e77b326dca1dad39c9b0743fa95"
+hash = "111ea74773377edd9156f95bb8dcb6760887d954f35bbc8e04081afc12eb1903"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/cacador_de_chefes.snbt"
-hash = "6e4f9324771a59f1fa849dce17752c126b0ee90be8e61ff567b1a321119dce8c"
+hash = "e4448338f9020cefe29f25cc55aaba90413eab1418ae4bb1c6f49aad867453eb"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/cartografo.snbt"
+hash = "e026acc7f2a69ad0cfd826150f1ad7f8d30904cbe53687e87b5b573f264e36d8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/colecionador.snbt"
-hash = "c6d390a26ea5dd059ed35d5d2e88cb39afcc54387866053bc5dd961181c3bb2d"
+hash = "47adf2797a34cc5f1f314eacf7e4ff119675a516f739572e9e0e79f0f6dd0e78"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/comece_aqui.snbt"
+hash = "22bdc609a3f28ed2da108627656a73014f8ddee7c76247560c0e757bd526d6cf"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/configurar_o_jogo.snbt"
-hash = "dbc67197c9fd0dfa873b93dc4d7b4dc8525e33b21c8b437a3328f1f150c5ef25"
+hash = "a66055689f886f68c9e2e00cd6a320da91fc1ff575043a32f62dfc41d416fee8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/construir.snbt"
-hash = "a20f986c66cf7142b85afa7ac0e0dccad237e7cf9a3e84064726d7d49ce16b1c"
+hash = "91db48de6ff6508e22d6c6478b4aef9442ae4d49d6c74217c85e3e204658dd00"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/construir_2_enfeites_e_blocos.snbt"
+hash = "a0eab365bdfa2e8d12b934e0bab092eedc298abc32db0cc861729ec14980e1d8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/cozinha_e_fazenda_1_o_basico.snbt"
-hash = "b901a91133008a8118b41aa1e29b4a1999584feb11308fbdfef07d7783eb8e98"
+hash = "8c8d05d6117cc09f76b5fe0df311008a9ca253cfa94e262fe92ecccc2954d000"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/cozinha_e_fazenda_2_receitas_e_armarios.snbt"
-hash = "f673b2993081d29fc19e75aa02edcbe4681519a569480fc3e9b805acbf417f2b"
+hash = "d1244a46bda55a8b143245196e8ce1dea3a77369abf237f55d747d47b5a7b78b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/cozinha_e_fazenda_3_vinho_sushi_e_pesca.snbt"
-hash = "da7996f06d6a904141e15a419c652167e5f8be4c2036f84152e2106d94caa511"
+hash = "2200659008fb1858a064f0e830e24c052ed359252041f4b47d31a2e99220f142"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/cozinha_e_fazenda_4_queijo_nether_e_bebidas.snbt"
+hash = "a66f6ffde0020c13f0d5fea96ef2a5c454b0a225117dcc8cdcc1c0b4a83b67de"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_1_o_basico.snbt"
-hash = "f9d45cf2d13444c89522781f978fd53327d5ba533dffbff4ad2226f25eaaa674"
+hash = "18b909f3603a03751bed6c981badd21930f19eb8db50dacd827d022cd9870633"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_2_primeiras_maquinas.snbt"
-hash = "c3bd304ec04525e1597592c65ba5a0755ebf5e266d658e81c96f51b0016247b5"
+hash = "1fe0546405fd27c42ce084595acb8c23fb00d232ca083c977471acc2dadec810"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_3_era_do_latao.snbt"
-hash = "1560da94e99781294c8ae82147af05fb6b2eeeb545074be1493afaf7e8c41803"
+hash = "6a8a3d78628c278c5da8f861aff663e9d0d09d1aa7dc730555646f6e83735d4e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_4_fluidos_e_vapor.snbt"
-hash = "3defe94b828b5c18279b23f447857f5aeb01f3534db3c5892745e3387872a885"
+hash = "53702bc10b13bb05544e0aa2365784d29a8945117d49e965ff936662a9b18989"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_5_trens.snbt"
-hash = "e262a5e4e491fc9f988c22bb095d90887f71b645137f7cc95cb2d28bb3c73e1d"
+hash = "45181ee066531d53c39822256d7f611bde16919df1a9fd82f098f32b7db5dd91"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_6_logistica.snbt"
-hash = "feb07fd4bf063fb23af59562da696ee6410aa57263a1fd07bea58e77209d9f8c"
+hash = "c5b82bb7b8784faf0224ddfa3603960561f7e0b9bbf2da709803aa970faef40a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_addons.snbt"
-hash = "8ccd9dcb9ed5f586e36634811f5d672aab77aa6e8155262494c96109d70defb0"
+hash = "404fb2a799c68cb88d635a39b8936033c27738d76043f350796287610d0904dd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_aeronautics.snbt"
-hash = "3aa79b2af945992fab1bffe9e63b4eb246fc60a0a7cc34301fee14b51b5435f8"
+hash = "86fd636693eb55430b23ec9fac6c60d3d411fc9a63943510dceb7bf9bc940826"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_connected.snbt"
-hash = "fb4b44629a6810de064f68b92a35e961905524b8b35e8501b43f4dbe6494bd0d"
+hash = "5e9cd602270cbe3751f871786f9f768d980a495ddb3d4c05fa22889c7cbf1d29"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_decoracao.snbt"
-hash = "333c886a00a3a7e7bcb4d36c409a373f014b6ffe099173f7412d10206b321b6f"
+hash = "9a20e3dde5eb8b3d1f49b5aed9f078c85e71d0898815a28f4f55606de790be68"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_dreams_and_desires.snbt"
-hash = "7d57996105de6afcf42a3a1173d10457a65bfcf3b5c12812709ffe7585c6528d"
+hash = "0398d3eb44d986848bd4b1075716be09e1314b8162f1d23e790dd9e190927d91"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_encantamento.snbt"
-hash = "5dc855d5425b229f46d1e91f25dcf28276314445915378ddb2f8c7ed2631c637"
+hash = "df3421d01cd17f72cec72660e0f51a10f97230b28581f9313c8e33729b1a8d11"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_energia.snbt"
-hash = "5ff49186c0e0f92582b64775df1add950f3e3981816c95601b54cf2fad34ad44"
+hash = "de9c018db14b6ee673394dda5e5ad415d8606e61d9c190061325331d3e94699f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_ferramentas.snbt"
-hash = "abafecdef26fa49b54c0aec2514aaa9fa342fcc3fb816040bfcda6825ff61a3e"
+hash = "d7ec21ab7fc11665bfee2f6e08724cfb522785f943d102f76115160716d8f1d7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_minerio.snbt"
-hash = "337cee90a3a91594d1b852db1260843059cb4ba4e96188cdf514cb37a281707d"
+hash = "31c0124e8336dc7fc4f823a49415ab7524ab4ebf9cc7f416050d08d8fef8b043"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_trens_extras.snbt"
-hash = "fabc74b2c33856d28cfccf86276367d882798b5bbcb0fca244ed32386fd6b6ef"
+hash = "46fc5f1837dfc8021dd7de2e8cd05e61f006ca8f6466aa358a95ad47b1963dbc"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/create_viagem_e_motores.snbt"
+hash = "b7b2351383fd93a881a7a1bfa7b7cbb2b576b81c79115599e5ac7bb6192fa0db"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/decorar_1_moveis_e_interior.snbt"
-hash = "a36ca8ed53e09830f099c5d80f63f090944def5d0815c87265a8b45ca6305c5c"
+hash = "27b435077216d386828691b82974488f24a0cd06409ddbefeac6ee7aa376c065"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/decorar_2_telhados_janelas_e_vidros.snbt"
-hash = "d5776a3f1950fd04c1392e4f92173c0ce476740bbfa80a2059e7c17c29a3158b"
+hash = "aa40a8569feead781aec8142f5028dc2a3341119314cffd19527b5fcccbe397e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/decorar_3_portas_pontes_e_gadgets.snbt"
-hash = "4815226485e38b381f635358e147f973177a268eb15053eff2cb6265bd2ce4ed"
+hash = "c5ba3f63fb508044a624738279f68bcda56b371c25a6b86549e73f3c092164c8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/decorar_4_cercas_luzes_e_festas.snbt"
-hash = "f96b73fc9d84a95aec9168a9919d0f235dc9b5fba7a02b1eddcb2dc7ef352990"
+hash = "66ae147216e364ecc3b2f6516105d417b08d7d38016fbc3871913e0a4a1865da"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/deep_aether.snbt"
-hash = "634342583d9536d6000095b535524e96838c92f3504e1a30a0a0d9f2d76d447f"
+hash = "408c05bc75a8314389cec60a32c22f0d96d73f49450fc2dd255f013c84189038"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/desafios.snbt"
+hash = "50e4e4e1c953c82f805bb5fdb964e799aeeb81d56bc8b250ab7034be979e7550"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dimensoes.snbt"
-hash = "234db168e1423caff3b26c4ecf3455cd202e4ad26f70ff67372357426498a775"
+hash = "5884db3c25db25c6d30e3649292fd3f5cf7e5b3283e61c978391905b3ed1e364"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/discoteca.snbt"
+hash = "d7d24eb8ddbe5fa0d5aa8b1c5951a12d0964c1d495893cd00781893dd44e5e67"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/espaco.snbt"
-hash = "f75b93ba6ebe62b19b4c0d95c145cf585987b0a9c315a5ada5de4338aabe9dd2"
+hash = "38f94e450e2c9627f96ee484a746043e380bbc36858bbd9432f1bd46df4de0c8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/espaco_outros_planetas.snbt"
-hash = "451377e8f9cb6657f9f57dde17986db64929e35cebb31359ffc7afd919a0cc25"
+hash = "a218149ee6e575f08032693e49c35de263eda229f57921361972e0626f025f4a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/estrela_da_minezada.snbt"
-hash = "e77f02b4d4eec72302c33202469986c61b67e8d917285105f5da6d523f07c158"
+hash = "3b30efe53343147f8bfb10dafde0bbf5a7bf98471750b742d0f082cbc4229148"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/explorar.snbt"
-hash = "dd91138b6919747e8a610b3c250c28997b8ed9399a714d18a8548a044d8ee2d5"
+hash = "46c53f0617040c7c7feb58cb2d952fc9c9c462f0b3c70c27cc5540ed67b8a7dc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/fornalhas.snbt"
-hash = "5bcdcb5c474cd3e15d3789e1617afd219a24eec2741156d14df02c55797754e8"
+hash = "a9c3755f2690b64fc262b7f22fae3610a8b36b5204e07b05e3be4fc141927e06"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/gourmet.snbt"
+hash = "e3ca0d67118bc13dc3bfe160566783556c7e08dabcd21cb0d7d4f447f6929c42"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/grandes_estruturas.snbt"
-hash = "7aba02284142907d25708421e24d36a08c41bd6cab4807a1986ba8cadf69ea62"
+hash = "daea903dc4e91aaf837144ebda9eea0847ee1ad769a9463d1c73861192068539"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/jogar_junto.snbt"
-hash = "6be33629968e7747e2af69abf84098b1e01f0dd140cff1f400ba370d88882467"
+hash = "6823b61ce917d466a1d2e09d3c875478de159c31e5ac9c0194b27565fa05724c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/masmorras_e_tesouros.snbt"
-hash = "b370393e3eaecfab1fc2d6aab443427e035003a7b6a4f79c41637c6fdf764932"
+hash = "fc5f871b79be44277812040ae47f08fb2ee5de1c444ebd48430292af338ea13e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism_1_comeco.snbt"
-hash = "32f2b55807a644fc73ea2a2a49fadaf2aa725ede75d87789f68e7e8e272bd1e5"
+hash = "9dfa7919db2d80ac57d01c7f57a3ad4406c75cf45c539aac4ee8c89d1d435d76"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism_2_processar_minerio.snbt"
-hash = "029ed1034421433c7bee936c641412959163ca287e89be8d06aa7661ed4e5989"
+hash = "64d50ae248e4782ab4273bba5073623504be78a1e8b067826f47c17dc6b6834c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism_3_avancado.snbt"
-hash = "800b6ac1d3dc562ec7e8addf3ad5dee75c9bdb0fc15d741fe910189386293237"
+hash = "5cb5994b854a3719053d94d6488f26cefe1a5077f813a850e8b4d02d77313ce8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism_4_geradores.snbt"
-hash = "db05751ead128e4f9f57cdf4ea2d60f7b0c0ef1c10858d4abc515775d628bf67"
+hash = "5edde1d8286e654e896e4cee68f8759eeeefdde60148a4d6edb5eeb682b918d3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism_5_reatores.snbt"
-hash = "2ca964b48cb5f644ea7e01f2e4219bd2563ae8f1664d5e9f76787afd9e015ea9"
+hash = "9000045d4c25f5fc69e1bfb1c3b8aeca0515a2c8c77ac90d45d8806c2bab0ed5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mochila_e_baus.snbt"
-hash = "ecce77504d48bd1c9ca3726f033891bdfdc9451d3481a2875b0f6dce18149578"
+hash = "803d9242c304af190bf70c751b81f62d4998254407e95b7a66357950e65dc620"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nether_e_end.snbt"
-hash = "ed11452cb5fbf3d02b3ff6beef8ec76ce59a106d5ba8114759717df707e07ad2"
+hash = "3512b5deaa7e1157d39288f28d468871e24acf7d00735cb834103808e958f2c4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nunca_joguei_minecraft.snbt"
-hash = "0b3413324eabb1e1533b46bb015081f286daefadedb7baa3397d1799a2fa0676"
+hash = "f6f34344b0e63aee580ed73964e8809048456aad5e3d58f710870c23ad2e1429"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pelo_mundo.snbt"
-hash = "3f02af22bcaa8aa12dba64a82d6227852850ad114a747f95671728618f2d9b83"
+hash = "f6f79c6c50df127bb566bc6d70b4d42aaeff9780cd2a64824e415c412c79183b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pesca_2_anzois_e_tesouros.snbt"
-hash = "dea80ac8b6c8adcf25851ecb202e0f76fc592d61f9b7f80df657d1abbe727f1e"
+hash = "7607e2f73255785f063dcb80feea9fd659380d872a6c70f62bfa06ed0458a145"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/primeiros_passos.snbt"
-hash = "b2fc4f4a5a28088a9b682bbfd59176117a0f46bce95f5c12de5cc7a3721d53b3"
+hash = "96385ca13372d761b20389ef78df5be6d4473df4cc355895b22442ba06f6ece3"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/tinkers_1_ferramentas.snbt"
+hash = "eec69f0d4122abb738be1ba469b4d847e78c277c21b6c4df3e617fa812794eb1"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/tinkers_2_nether_e_slime.snbt"
+hash = "04561325a5dfb4293c92f193caac3c3cb07936cb463c7ac7cf2b3785289ff92f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/twilight_forest.snbt"
-hash = "1e22b0bdd214be661a2731d54b9ac67cde8e6b7a1e0cb6ba3fd3fb96c7ebd1c5"
+hash = "1b75b8b58b0449593e24f09194058f8e4128651129a762f2ab877bc68cd274fc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/twilight_forest_2_torres_e_gelo.snbt"
-hash = "f6a485c51d5fdcecf2c51b48e2d38b3c295b808c64d798573c92d59d2a53b9e1"
+hash = "33377e5e82a745682ccfa6c3bf1fa4a786843ec38f92ff986e8050656870ca72"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/undergarden.snbt"
-hash = "1bcf6045d514acab61a03cfa978803f8e90be0bb2a00ce373429adb020f6b04d"
+hash = "77b1316e678ca3254c2fa90a14570a5bd0e8ef7796f8f8a1f0ec890c9cc714cd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/utilidades_1_mineracao_e_ajudas.snbt"
-hash = "a4b41f0494f40fb20c1bf595ccf9c7483286a13d264cb2b6d6acd510713cf73a"
+hash = "70da0742b2312ef8b8ea40403fc48fec5a89b9aefd932923d90c651ec12bb0b4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/utilidades_2_trocas_vilas_e_musica.snbt"
-hash = "1cc05273dd99cf311470305c98bc35be4b5acee8a19572dc43236760dc727c7c"
+hash = "5ebec9703e97505549ad1bed7be72fb8c6a16d9251e4aa13f5bed432a4925444"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/viajante.snbt"
+hash = "21a3730ce9ef1395c4b64e590182956b056bce4b29c521be9fabaae04460a62c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/volta_ao_mundo.snbt"
-hash = "c49dffe4434e97822fe18899c97312fac3eafc91684cad37ed0913c4f8d41f0b"
+hash = "7936985315fafb994c5274b01197124c549a7356039c2ec09f84d6cee41a9315"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/zoologico.snbt"
+hash = "d24843f8cb1e3f6106f715c92bc5e29310667b17f08c8a77d0801741690e1722"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -2148,31 +2380,171 @@ hash = "40cb38f1c2de90f472336b09a86505c35737cc95a2c14540a32e82bcdb9ce136"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "7f5256f99c1a6b6818e0a865ad7f01ce52cc13e823730fa1744109038171d00b"
+hash = "ff339d60bbd000a63019384c13e9f52224ce4f85ed2a555e6363f62bf1ad833b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "7f5256f99c1a6b6818e0a865ad7f01ce52cc13e823730fa1744109038171d00b"
+hash = "ff339d60bbd000a63019384c13e9f52224ce4f85ed2a555e6363f62bf1ad833b"
 
 [[files]]
-file = "config/ftbquests/quests/reward_tables/0B3AAC85D13E062B.snbt"
-hash = "d834e470e5699284fbfab990d0d3c279384372c6f8d327795e85797c64fff095"
+file = "config/ftbquests/quests/reward_tables/02136ECDD8AA56BD.snbt"
+hash = "e3545660fa5a635852875e50621f92d214bf2891aac18a7cd219465d1956e79a"
 
 [[files]]
-file = "config/ftbquests/quests/reward_tables/1C879D2757AADDC7.snbt"
-hash = "7586da6f199b8993b76fc3ac256b18ad5e0a535991b18f15b35a4bc98c695abc"
+file = "config/ftbquests/quests/reward_tables/07E825C4EA82802F.snbt"
+hash = "84158c9218ab7b3b4dcfc727350b0fb5a0a6148e0e8a287bc2c8908fd4caaab1"
 
 [[files]]
-file = "config/ftbquests/quests/reward_tables/3022037951C1BFA0.snbt"
-hash = "6254dd77ce10e9be7c7a7dc21b92910f9367ce603dcd33a9214b0e01a84e1ec2"
+file = "config/ftbquests/quests/reward_tables/0856F9FAF4A2B997.snbt"
+hash = "716f312d56bbbdfbeb45ac7fad134235d4f3fe84b3fa347bda796cd5bb713376"
 
 [[files]]
-file = "config/ftbquests/quests/reward_tables/406A938668CF5536.snbt"
-hash = "0275fa5bb911f6b6d85824816e6bef3e7eb05b35c15b5320d20991e82f156e6c"
+file = "config/ftbquests/quests/reward_tables/0A868C0534C49733.snbt"
+hash = "2b2a8e9ca0eca23828ffe4f9db0aa56196dbcc8ba513d213373fa6c240f29553"
 
 [[files]]
-file = "config/ftbquests/quests/reward_tables/4821361E4BFA9716.snbt"
-hash = "4baa15bd9f3848f8b9aa3f1a0abce1cf6c1888b7c7f8dafc89c5c90a06e1a678"
+file = "config/ftbquests/quests/reward_tables/0B86DAAF5616141D.snbt"
+hash = "0af23f9e86c7276e41ba5f25d45d3f16eec635ccbd0d15dbb55dea4e81912b7f"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/14064278B057B8DA.snbt"
+hash = "dd8b5f942b99f9123f7e8daf94fb7980a8f2cd45c8aefe47221c449e518de04b"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/168FCB4A56D36AC9.snbt"
+hash = "839fb95ee50515123fb0db77aec1d012986480874895f07402fc745aa64417ad"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/1E30A499BC6B775C.snbt"
+hash = "fe29d1f5ed3828f86fbff57f2514b2706946752345ad34d4b2ed055ac249d69e"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/20D9FF8FD800CAA7.snbt"
+hash = "d32d067994097f85b5ae3bc09f8c52cb6811fd8dcbe9890e954752be7eb726b7"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/24AC378BDFAA2D26.snbt"
+hash = "f2d34895e2f542806bcbc215f824f90dfb302ef0232e0cf9c71096e39bc2627c"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/26C330ED3711ED73.snbt"
+hash = "a0ec39b450b88dc2658ff97afe4de928a5ee0d9bd8504f1fa902f63536947e35"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/270E947277DC347D.snbt"
+hash = "bacde00c443c337996d5637b0f1fd487de21e792ab457cf13264efc451dcd658"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/2A2332EACF7A1982.snbt"
+hash = "b1ca1c1210557ce7cf4c559c740bf370167745b7e4e3f28fbf29faca15bcc2c2"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/2F97F74D7347C373.snbt"
+hash = "2db7acc04259b8eac374e8bea912c3f5a4d15ee56fe1ff8b93529413fd4001f5"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/35F1C2D32F32B3D1.snbt"
+hash = "9919365577ac4894de67519e20354149d3df9b189abb0b7319af2576ce84f801"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/3869C93C780237A1.snbt"
+hash = "99170e4b060abf0430a167391339725173ed8683343ea19024161e98703e9f0a"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/3F4963B9E2080428.snbt"
+hash = "5ef6ac26e5c22f5bd7ff380d0de923f70efa12e3f66d11cc4a05ce8e1ba73906"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/40920326935FA55A.snbt"
+hash = "c27308e9c25c23a0e972714b9144fc7012eda371f78f4ad098510d9d9bec23a4"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/40B6AAA17B425913.snbt"
+hash = "1ac6a11a90509f25506e80a004e297e5ef9bbb5fe6684bf268b7e1614556ffd6"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/42D61549B927A9E9.snbt"
+hash = "22ac6a6364bc000b665d714f097f49001d43b47129a9775cb03d979f6b7494bd"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/4C92B0975BB28332.snbt"
+hash = "89d362735fb855d23612f7c0a73f1729feeecd637305718f6e9f9c39af6c1216"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/4E3443D48C9C1512.snbt"
+hash = "dbec46b580b3cf780bb15676f30f16a06220eaf5b2f3dbe823afe8307428ce83"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/56244356FF465222.snbt"
+hash = "883c20c8bf4f761382e4ce9af1d0b2e175fae5eb6d90c7589cdb488a54bfb19e"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/588E30A52CE6198C.snbt"
+hash = "937e6ce36ef7377aba283aff2aecbd36f4e0d97c98abe40ffb3f1136e9eb936b"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/58C8FD505D7E7AE3.snbt"
+hash = "d90a20e8561c8bfc5be55c8aebb848579417f48f0b1a2949ec85ce3be05039c9"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/5A73FCBB507C03A5.snbt"
+hash = "57d724450604b8016ea6d6858729ee0d5b8ba98b518195467d3149c0f6f6066b"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/5C9D4DC2009E567C.snbt"
+hash = "bada35e1be0c1f4b8244335126534758adc7bb3da3b0849d2be17b2a68f3e3a1"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/60B11806DED6A0D2.snbt"
+hash = "42b7872142e608bb279ee045cda44d910f6956a09d16055e15bc0022a5345502"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/65BE8AD2DE1362B9.snbt"
+hash = "45d7cf3791007056257d8ffdd9c60de85119a305b62c6395ec8905eb36dd2af3"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/66CEB27A10533863.snbt"
+hash = "af9288ff6c127765358cdb8000c53e5765edb3b2dba178c7dcfb2c84e401ea0c"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/67851F6835497480.snbt"
+hash = "64df00d8615d68ce996f32048d7d2b51332b602d36116ed6cf58adf6eefa7373"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/69241E6963095EDF.snbt"
+hash = "b966e060f2475ed333f40a155b3728846f0c0a7dc4c0a1ceed65e4a24de3f92c"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/6AEB1111CACF7C31.snbt"
+hash = "23f091cbf574fce0de09228ef4cca5081050e845133d5a888b604e60bda12b5c"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/75187A71C5CDCD39.snbt"
+hash = "14d1c0f3d3edbc2c3568bc0c210726142bbe73be119344b89aaeebb8d453ee52"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/7672256DB378CA30.snbt"
+hash = "b3871508e93985191cf6d2f923eb46aeb823438bf65e1047fa245f452029a44a"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/76B52348A2725A6F.snbt"
+hash = "0ca1c478b215f4db49987688bbb95c6df2840bb3bcecd042ea8ccd362d24a10e"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/7A77951F82D8E3EF.snbt"
+hash = "d2a5fa078f77ccafbaed93a029f48fe7e03deb1deb557705f4ba5e1f6e4d5fe7"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/7B62A061B5F9804F.snbt"
+hash = "44c37758d5973b0216d03c7e2bd2306cd3f1657e910de42440d4ade0f8e68ec1"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/7BBE30F0968A98D4.snbt"
+hash = "f3c4672b256813401ceb661be4ad54fe3e2a6250478bfe920c8aedfd0c430f5b"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/7D6B786EF250896F.snbt"
+hash = "5120753adfe86d40c1edd1bf899ef1a358867e4d641e15f0e80787b3089f54b0"
 
 [[files]]
 file = "config/ftbultimine-client.snbt"
@@ -2195,11 +2567,11 @@ preserve = true
 
 [[files]]
 file = "minezada.ps1"
-hash = "b1a03cc2467f1becb44b21d54d9a9b28ae073f370603a01fc4a139a5364f68f5"
+hash = "f5327360efff37f48f87cda6c5c1a0f35bca97ea438d307d83a2e199d58e9b0b"
 
 [[files]]
 file = "minezada.sh"
-hash = "6d889b0f781834dec93afafed0d9cfddc6f262b34b6e7e23ca3e28de1259b001"
+hash = "24501a25eaece3d0efd16eb0c0040c6b8e58af23cbcc3151cef2aa1f8445f96f"
 
 [[files]]
 file = "modflared/forced_tunnels.json"
@@ -2220,7 +2592,7 @@ hash = "456d0986874537436b04e718873d92ba6178dc76f3da0da736354e049cab6fa1"
 
 [[files]]
 file = "moonlight-global-datapacks/minezada-chapeus/data/minezada/function/chapeus_mobs.mcfunction"
-hash = "0e264ae4cd8684c48a93432c7d5a6acd841034c515f4de0bd4db89b35c141ed5"
+hash = "2b60b715b5e0f95f15f593982aa9fbb5b12cada9e86e378ce54cbd026336d3a3"
 
 [[files]]
 file = "moonlight-global-datapacks/minezada-chapeus/pack.mcmeta"
@@ -2445,7 +2817,7 @@ hash = "9ca5313decfe1b73cab4e61bbd3d3b5a13b481175d91407b8c37a067a74bbd4b"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/aether/lang/pt_br.json"
-hash = "0f7827a49571e45228a5ee8f60596dd857d97a88bd68064382c8773738eb9508"
+hash = "bdae3ae0aaef7fbaaf6f67408d19f71d3026c9344859e816346ef8422e8ed7c3"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/alexsmobs/lang/pt_br.json"
@@ -2454,6 +2826,10 @@ hash = "c4be1f5cfbd3c615f5d8643d9bca0f4f66819d4986697a306b986b1a7d67bdae"
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/ali/lang/pt_br.json"
 hash = "cc1c166a4d62a25ef717dd0074ae32232a075e84ea9bb6f6c2e045ce28d8cc91"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/amcdelight/lang/pt_br.json"
+hash = "68ec7700d5de81df347cda02bbf7e9b76c49f4d154314a1d174daa5038b88150"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/amendments/lang/pt_br.json"
@@ -2532,6 +2908,10 @@ file = "resourcepacks/minezada-pt-br/assets/create_blueprint_tweaks/lang/pt_br.j
 hash = "3a1730455646048258d7472acf8436e73944f4dd8c71b7995b0589188377e491"
 
 [[files]]
+file = "resourcepacks/minezada-pt-br/assets/create_confectionery/lang/pt_br.json"
+hash = "df54e59cd07c1a4e9d244a89222469bd5e2994296192be927d580375befdc52d"
+
+[[files]]
 file = "resourcepacks/minezada-pt-br/assets/create_connected/lang/pt_br.json"
 hash = "87deb47428492e2882c406fa2bde28d65c6f5316264282767477d8bdc7c6f834"
 
@@ -2542,6 +2922,10 @@ hash = "402caa4a4df5ede4dde43a255357d5a1e7f58b0c1e931f17b4943944ddd141c8"
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/create_qbp/lang/pt_br.json"
 hash = "37aa8c3f3646122b87fa9ec6d285e8d543c5840c08dc99238df92851f996e2b4"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/create_sa/lang/pt_br.json"
+hash = "3b26e1f4645fe17530007f7a509167012ff8a4794eda78107816cba21297d009"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/createcontraptionterminals/lang/pt_br.json"
@@ -2578,6 +2962,10 @@ hash = "30b5a3e25fbf8a5951916c4594f89bc3455682e3564dea3093a7f7e2d1e410e5"
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/deathfinder/lang/pt_br.json"
 hash = "0c94a0ca56eb02b76b76f3c28377b2fb4ed0e389d9f7dd7accc80db8c8e0522d"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/deep_aether/lang/pt_br.json"
+hash = "e027c8e607bd869e9c9471584595be95e1f7ff9b365ea473cea1237dca6dcd6a"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/displaydelight/lang/pt_br.json"
@@ -2622,6 +3010,10 @@ hash = "7eb92b2ea7e534ea058ef0485591b4f88632e7b079dfb2bc5b208979c39dd787"
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/environmental/lang/pt_br.json"
 hash = "28e92747f9eda1ebb00c6f610a8632b9b5e57f56dc3c876b1679e26c076ba115"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/everycomp/lang/pt_br.json"
+hash = "86ffcd9d102dbad91d3898025f68cf6a0b46cc8b48dc415917b71477e047deb1"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/extraquests/lang/pt_br.json"
@@ -2724,6 +3116,14 @@ file = "resourcepacks/minezada-pt-br/assets/map_atlases/lang/pt_br.json"
 hash = "ab497d9212e930d0eb266e0cad22653e7b82eeecdcfccf7614ab9e9362fbbeba"
 
 [[files]]
+file = "resourcepacks/minezada-pt-br/assets/mcwbiomesoplenty/lang/pt_br.json"
+hash = "d83e43647f6903487671ae18a6976bfa83fd3b8421207fa8d10ef6cdd0d765b2"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/meadow/lang/pt_br.json"
+hash = "cce1a0b6bfe1c2a89330953c1de528241c8551623ac0f6dfbcdb01400fc2793e"
+
+[[files]]
 file = "resourcepacks/minezada-pt-br/assets/mes/lang/pt_br.json"
 hash = "70be53294f83944fef5a48c29ca7de36fbee3e068fd4b15c3a219dae7c7e67bf"
 
@@ -2758,6 +3158,10 @@ hash = "a44af15c7db02a2fe32e590d30fdf3bb225a77eb0dfafb413776e8deae7ee841"
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/mvs/lang/pt_br.json"
 hash = "e1ef90aa06653c3f7856c5fdeec63829e4f118cce3c6d63140351622120f79c7"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/mysticaldelight/lang/pt_br.json"
+hash = "b8947ce917da81692e646ea3a8083a3481b1df1cfe1ece8cf0d7b15797436898"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/naturalist/lang/pt_br.json"
@@ -2832,12 +3236,20 @@ file = "resourcepacks/minezada-pt-br/assets/uei/lang/pt_br.json"
 hash = "052eae48526ac9b2fe2b5e9d0bc3bbb74c5f159b735e53b1cdc2cf43a377f637"
 
 [[files]]
+file = "resourcepacks/minezada-pt-br/assets/umbral_skies/lang/pt_br.json"
+hash = "63e07aece5ff380dd01b0f9f3fb27ab183774f56e7c0476abecd13f0127b27e9"
+
+[[files]]
 file = "resourcepacks/minezada-pt-br/assets/usefulspyglass/lang/pt_br.json"
 hash = "2e89a9732ae7f16074adf54c8b39952663409b334117d011b85142c814d80c11"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/waystones/lang/pt_br.json"
 hash = "a43feae3d42ad691dba4fff163fdf1fe2ea1538286e48e3b4e916fec95d808e5"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/waystonessable/lang/pt_br.json"
+hash = "6c31622ae9743c96e3a6a1b8e6d6da39439495997c3afcc50d80676f210ed957"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/wildernature/lang/pt_br.json"
@@ -2998,7 +3410,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "ffb94a2e0c3b93e3b62a93888977e1d7a31a05d829cb9c71d4bebd50285afd3b"
+hash = "9ec802029e1df1540b9d93ca24b068f80c428163a99bb4c6734c05078c6b351f"
 
 [[files]]
 file = "servers.dat"

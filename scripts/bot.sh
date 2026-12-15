@@ -19,7 +19,10 @@ while true; do
   lsof -nP -iTCP:"$porta" -sTCP:LISTEN > /dev/null 2>&1 && rodando=1
   # Jogadores online pela ultima resposta do 'list' que o iniciar manda a cada 2 min (-1 = nao sei).
   jogadores=-1
+  # Pronto = o servidor terminou de abrir (a porta abre antes do mundo carregar).
+  pronto=0
   if [ "$rodando" -eq 1 ]; then
+    grep -q ']: Done (' "$root/server/logs/latest.log" 2>/dev/null && pronto=1
     linha="$(grep ']: There are [0-9]* of a max' "$root/server/logs/latest.log" 2>/dev/null | tail -1)"
     n="$(printf '%s' "$linha" | sed -n 's/.*]: There are \([0-9]*\) of a max.*/\1/p')"
     hora="$(printf '%s' "$linha" | sed -n 's/^[^ ]* \([0-9][0-9]:[0-9][0-9]:[0-9][0-9]\).*/\1/p')"
@@ -30,7 +33,7 @@ while true; do
     fi
   fi
   # Token pelo stdin do curl (-H @-): nunca aparece no ps.
-  if r="$(printf 'Authorization: Bearer %s\n' "$token" | curl -fsS -m 20 -H @- "$url/host?nome=mac&rodando=$rodando&jogadores=$jogadores" 2>&1)"; then
+  if r="$(printf 'Authorization: Bearer %s\n' "$token" | curl -fsS -m 20 -H @- "$url/host?nome=mac&rodando=$rodando&pronto=$pronto&jogadores=$jogadores" 2>&1)"; then
     acao="$(printf '%s' "$r" | sed -n 's/.*"acao"[[:space:]]*:[[:space:]]*"\([a-z]*\)".*/\1/p')"
     quem="$(printf '%s' "$r" | sed -n 's/.*"quem"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/p')"
     [ -z "$acao" ] || echo "$(date +%FT%T) $acao pedido por $quem" >> "$log"

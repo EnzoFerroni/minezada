@@ -1,0 +1,14 @@
+{
+	id: "0B86DAAF5616141D"
+	loot_crate: { color: 14211288, drops: { boss: 0, monster: 0, passive: 0 }, glow: false, item_name: "Sacola comum: Cozinha e fazenda", string_id: "minezada_cozinha_comum_2" }
+	loot_size: 2
+	order_index: 17
+	rewards: [
+		{ count: 16, id: "5F613D82092B57D0", item: { count: 1, id: "minecraft:wheat_seeds" }, weight: 10.0f }
+		{ count: 8, id: "5B30814EA9012BCB", item: { count: 1, id: "farmersdelight:tomato_seeds" }, weight: 10.0f }
+		{ count: 8, id: "47A9C0AE0DA26880", item: { count: 1, id: "farmersdelight:cabbage_seeds" }, weight: 10.0f }
+		{ count: 4, id: "378F1B36EA6BB76B", item: { count: 1, id: "farmersdelight:onion" }, weight: 10.0f }
+		{ count: 16, id: "5179B414C2294CB2", item: { count: 1, id: "minecraft:bone_meal" }, weight: 10.0f }
+		{ count: 8, id: "6043ADB7B39EA1B2", item: { count: 1, id: "minecraft:sugar_cane" }, weight: 10.0f }
+	]
+}

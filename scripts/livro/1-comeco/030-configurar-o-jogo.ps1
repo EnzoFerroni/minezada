@@ -3,7 +3,7 @@
         'O pack já vem configurado para funcionar bem. Este capítulo mostra &aonde mudar cada coisa&r, se você quiser.'
         ''
         'Clique em &aConcluir&r em cada missão depois de olhar a opção.'
-    ) }
+    ); p = 'minecraft:bread'; n = 2 }
     @{ t = 'Perfis de gráfico'; marco = $true; mod = @('options-profiles'); depois = 'Do seu jeito'; sub = 'Opções > Perfis'; d = @(
         'Em &eOpções > Perfis&r tem 7 perfis prontos, iguais no PC e no Mac:'
         ''
@@ -12,7 +12,7 @@
         'Escolha um e mude o que quiser por cima. Jogo travando? Volte para o 1.'
         ''
         'Clique em &aConcluir&r.'
-    ) }
+    ); p = 'minecraft:torch'; n = 4 }
     @{ t = 'Shaders'; mod = @('iris', 'complementary-reimagined', 'bsl-shaders', 'photon-shader', 'bliss-shader', 'makeup-ultra-fast-shaders'); depois = 'Perfis de gráfico'; sub = 'Luz e sombra de cinema'; d = @(
         'Shaders deixam o jogo muito mais bonito e pesam bastante. Vêm desligados.'
         ''
@@ -30,7 +30,7 @@
         'Folhas cheias pesam em computador fraco: desligar ajuda.'
         ''
         'Clique em &aConcluir&r.'
-    ) }
+    ); p = 'minecraft:painting'; n = 1 }
     @{ t = 'Modo patinho'; depois = 'Pacotes de recursos'; sub = 'Um pacote só nosso'; opcional = $true; d = @(
         'O &eModo patinho&r é um pacote feito para o Minezada: as &aáguas-vivas viram patinhos de borracha&r e as águas-vivas de pente viram &abolinhas rosa felizes&r.'
         ''
@@ -55,7 +55,7 @@
         'Quer ver bichos e monstros também? Em &eY > Radar de entidades&r ligue as categorias que quiser.'
         ''
         'Clique em &aConcluir&r.'
-    ) }
+    ); p = 'minecraft:paper'; n = 4 }
     @{ t = 'Mapa grande e marcadores'; mod = @('xaeros-world-map'); depois = 'Minimapa do seu jeito'; d = @(
         'Tecla &eM&r abre o mapa do mundo. Clique com o botão direito em um ponto: abre um menu para &acriar um marcador&r ali. Arraste para mexer no mapa e use a roda do mouse para o zoom.'
         ''
@@ -69,7 +69,7 @@
         'O pack já tirou os conflitos: a ação mais usada fica na tecla sozinha e as outras com &eAlt&r ou &eShift&r.'
         ''
         'Clique em &aConcluir&r.'
-    ) }
+    ); p = 'minecraft:bread'; n = 2 }
     @{ t = 'Ver mais longe'; mod = @('distanthorizons'); depois = 'Perfis de gráfico'; sub = 'Distant Horizons'; opcional = $true; d = @(
         'O &aDistant Horizons&r desenha montanhas lá no horizonte. É opcional: o instalador pergunta na primeira vez.'
         ''

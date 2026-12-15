@@ -62,9 +62,9 @@ $rpLigados = @('fast-better-grass', 'simple-grass-flowers', 'better-leaves',
 # servidor de abrir; a avulsa tem prioridade sobre a embutida.
 # CustomSkinLoader 14.21.1-ForgeV3: testado no NeoForge 1.21.1; a Universal 15.x derruba o jogo (MCCustomSkinLoader#387).
 # Structory e Towers: as versoes 26.x vem marcadas para 1.21.1 no Modrinth, mas o jogo recusa o jar.
-# Sodium 0.8.13: a 0.8.15 declara incompatible com o veil 4.3.2 do Sable. Create Better FPS, Reese's
-# Sodium Options e Sodium Extra presos nas versoes que aceitam a 0.8.13.
-$presas = @{ 'accessories' = 'Fb55Fgjz'; 'customskinloader' = '9B1Mb9IZ'; 'structory' = 'MXU49bpN'; 'structory-towers' = 'lefqbuOP'; 'sodium' = 'uMOpc5uV'; 'createbetterfps' = 'dxmPYimo'; 'reeses-sodium-options' = 'nRS0RBpc'; 'sodium-extra' = 'T819dLGI'; 'easy-mob-farm' = 'kD2icdGb' }
+# Sodium 0.8.13: a 0.8.15 declara incompatible com o veil 4.3.2 do Sable. Create Better FPS
+# e Sodium Extra presos nas versoes que aceitam a 0.8.13.
+$presas = @{ 'accessories' = 'Fb55Fgjz'; 'customskinloader' = '9B1Mb9IZ'; 'structory' = 'MXU49bpN'; 'structory-towers' = 'lefqbuOP'; 'sodium' = 'uMOpc5uV'; 'createbetterfps' = 'dxmPYimo'; 'sodium-extra' = 'T819dLGI'; 'easy-mob-farm' = 'kD2icdGb' }
 # Dependencias que o jar exige mas a versao no Modrinth nao declara (ids de projeto do Modrinth).
 # Hamster 3.7.0: architectury, geckolib, fzzy-config, patchouli e accessories (ver acima).
 $depsExtras = @{ 'create-railways-navigator' = @('sbIsGaOV'); 'adorable-hamster-pets' = @('lhGA9TYQ', '8BmcQJ2H', 'hYykXjDp', 'nU0bVIaL', 'jtmvUHXj') ; 'emotecraft' = @('gedNE4y2'); 'lets-do-vinery' = @('fUmGbGfK') }  # playerAnimator: o Modrinth marca como embutido, o jar exige
@@ -130,7 +130,7 @@ while ($fila.Count) {
     Write-Host ('{0,-30} {1}' -f $p.slug, $v.version_number)
 }
 # Dependencia do CurseForge que o pack ja traz pelo Modrinth (id do CurseForge = id do Modrinth).
-$cfNoModrinth = @{ '419699' = 'lhGA9TYQ'; '531761' = 'MBAkmtvl'; '570073' = 'G1hIVOrD' }  # Architectury API, Balm, Resourceful Lib
+$cfNoModrinth = @{ '419699' = 'lhGA9TYQ'; '531761' = 'MBAkmtvl'; '570073' = 'G1hIVOrD'; '328085' = 'LNytGWDc'; '246640' = 'C95ReXie'; '398521' = 'R2OftAxM'; '255308' = 'YhmgMVyu' }  # Architectury API, Balm, Resourceful Lib, Create, Mystical Agriculture, Farmer's Delight, Aether
 # Mods que o autor bloqueia para outros programas, mas liberou para este pack por mensagem (id do CurseForge).
 $cfPermitidos = @{ '1834655' = 'liberado pelo autor em 2026-12-09' }
 $cfPedidos += @($cfPermitidos.Keys | ForEach-Object { "cf:$_" } | Where-Object { $_ -notin $cfPedidos })
@@ -517,6 +517,8 @@ Write-Host 'Dependencias dos jars: ok'
 # Coberto = mesmo caminho em modo-patinho, ou na lista abaixo (textura que ninguem mais usa ou que nao parece agua-viva).
 $patinho = Join-Path $root 'modpack/arquivos/resourcepacks/modo-patinho'
 $aguaVivaOk = @(
+    'assets/amcdelight/models/item/rainbow_jelly_parfait.json'     # tigela colorida, sem desenho de agua-viva
+    'assets/amcdelight/textures/item/rainbow_jelly_parfait.png'
     'assets/aquamirae/textures/item/jellyfish_jelly.png'          # modelo do item trocado
     'assets/aquamirae/textures/item/jellyfish_jelly.png.mcmeta'
     'assets/naturalist/models/item/jellyfish_spawn_egg.json'      # ovo gerador comum

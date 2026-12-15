@@ -5,12 +5,12 @@
 	group: "0723197381022D89"
 	icon: { id: "minecraft:diamond" }
 	id: "4ED654CD8429AD9B"
-	order_index: 59
+	order_index: 66
 	quest_links: [ ]
 	quests: [
 		{
 			id: "030337DA57D9612C"
-			rewards: [{ id: "616627A61AA63246", type: "xp", xp: 500 }, { id: "698A3902F94D106F", item: { count: 1, id: "minecraft:diamond_block" }, type: "item" }]
+			rewards: [{ id: "616627A61AA63246", type: "xp", xp: 500 }, { id: "2CA70A9A8CD86687", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "698A3902F94D106F", item: { count: 1, id: "minecraft:diamond_block" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "4C5707AC1B0C5CEE", item: { count: 64, id: "minecraft:diamond" }, type: "item" }]
@@ -20,7 +20,7 @@
 		{
 			dependencies: ["030337DA57D9612C"]
 			id: "370E650A8D2869D1"
-			rewards: [{ id: "210295768A7E5A0D", type: "xp", xp: 500 }, { id: "465A41EBF50A4448", table_id: 4641684571452036406L, type: "choice" }]
+			rewards: [{ id: "210295768A7E5A0D", type: "xp", xp: 500 }, { id: "05078581110AD4FD", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "5C555C39F07BCD30", item: { count: 1, id: "minecraft:netherite_ingot" }, type: "item" }]
@@ -39,6 +39,7 @@
 			dependencies: ["7D39318A46A4A28E"]
 			id: "7A5E4996923A7CA6"
 			rewards: [{ id: "29698A48CBD38911", type: "xp", xp: 100 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "1E3C14AF5B54450A", item: { count: 1, id: "minecraft:trident" }, type: "item" }]
 			x: 4d
@@ -48,6 +49,7 @@
 			dependencies: ["7A5E4996923A7CA6"]
 			id: "2E2F0B64C34BD002"
 			rewards: [{ id: "1E4CB7ACF01A0CD4", type: "xp", xp: 100 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "7D91CA2794C1947E", item: { count: 1, id: "minecraft:dragon_head" }, type: "item" }]
 			x: 6d
@@ -64,7 +66,7 @@
 		{
 			dependencies: ["0009A0ADFF3F42CE"]
 			id: "33C97891F98C6AEA"
-			rewards: [{ id: "382FF8E3371854AD", type: "xp", xp: 500 }, { id: "4DB90831368B373C", table_id: 4641684571452036406L, type: "choice" }]
+			rewards: [{ id: "382FF8E3371854AD", type: "xp", xp: 500 }, { id: "5F5FF2AA8ED18E91", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "41D4A18EF074F55E", item: { count: 1, id: "minecraft:beacon" }, type: "item" }]

@@ -83,6 +83,10 @@ macaws-furniture | Móveis: guarda-roupas, gavetas, cadeiras, mesas, sofás, pia
 macaws-roofs | Telhados de verdade no lugar de escadas.
 macaws-windows | Janelas, vitrais, persianas, venezianas e cortinas.
 macaws-doors | Portas de todas as madeiras e portas diferentes (faroeste, garagem, shoji).
+macaws-trapdoors | Alçapões novos em todas as madeiras.
+macaws-stairs | Escadas, corrimãos e sacadas em todas as madeiras.
+macaws-biomes-o-plenty | Os móveis e construções do Macaw's nas madeiras do Biomes O' Plenty.
+every-compat | Faz móveis e blocos de madeira de um mod existirem nas madeiras dos outros.
 macaws-bridges | Pontes.
 macaws-fences-and-walls | Cercas, muros e portões no estilo vanilla.
 handcrafted | Móveis no estilo vanilla para deixar a casa com cara de lar.
@@ -103,6 +107,10 @@ twigs | Blocos de construção no estilo do jogo: pedrinhas, gravetos, colunas e
 lets-do-herbalbrews | Chás e café: plante, seque e prepare bebidas com efeitos.
 lets-do-camping | Barraca, mochila e churrasqueira para acampar.
 farmers-delight | Culinária: plantações, panela, tábua de corte e dezenas de comidas novas.
+brewin-and-chewin | Addon do Farmer's Delight: barris de fermentação, bebidas, queijos e pizza.
+my-nethers-delight | Addon do Farmer's Delight: cozinha e ingredientes do Nether.
+alexs-mobs-continued-delight | Comidas do Farmer's Delight feitas com os bichos do Alex's Mobs.
+cf:1132546 | Farmer's Croptopia: receitas do Croptopia e do Farmer's Delight funcionam juntas nas mesmas panelas.
 cultural-delights | Addon do Farmer's Delight: comidas de vários lugares do mundo.
 twilight-delight | Addon do Farmer's Delight: comidas e sobremesas da Twilight Forest.
 ends-delight | Addon do Farmer's Delight: comidas com coisas do End.
@@ -114,17 +122,24 @@ cf:231484 | Cooking for Blockheads: cozinha montada em blocos que mostra o que d
 cf:277616 | Spice of Life Carrot Edition: cada comida nova que você prova dá corações extras de vida.
 botany-pots | Vasos que plantam e colhem sozinhos: fazenda compacta em um bloco.
 mystical-agriculture | Plantações que dão minérios e materiais (mais de 150 tipos).
+mystical-agriculture-tiered-crystals | Addon do Mystical Agriculture: um cristal de infusão para cada nível de essência.
+mystical-agradditions | Addon do Mystical Agriculture: nível 6 (Insanium), sementes de itens raros como a Estrela do Nether e ferramenta 3 em 1.
+botany-pots-mystical-agriculture-compat | Planta as sementes do Mystical Agriculture nos vasos do Botany Pots.
+cf:1809837 | Create: Mystical Agriculture Processing: as máquinas do Create trituram os minérios do Mystical Agriculture e transformam sementes sobrando em essência.
+cf:1342057 | Mystical Delight: liga o Mystical Agriculture ao Farmer's Delight, com plantações de ingredientes, facas e tortas de essência.
 cf:896915 | Tobacconist: plantar, curar, misturar e fumar tabaco.
 display-delight | Coloque as comidas do Farmer's Delight em cima da mesa, em 3D.
 farming-for-blockheads | Mercado para comprar sementes, comedouro e regador para animais.
 sushigocrafting | Pesque, plante arroz e monte sushi.
 smarter-farmers-farmers-replant | Aldeão fazendeiro replanta a semente certa depois de colher.
 lets-do-vinery | Vinhedos, uvas, vinho e decoração rústica.
+lets-do-meadow | Vida nas montanhas: queijos, lã colorida e móveis de pinho.
 
 ## Tecnologia
 create | Engrenagens, esteiras, moinhos e máquinas que automatizam fazendas e fábricas. Segure W com o mouse em cima de qualquer item do Create para ver um tutorial animado de como ele funciona.
 cf:268560 | Mekanism: tecnologia com máquinas, energia e processamento de minérios. Mais complexo que o Create.
 cf:268566 | Mekanism Generators: geradores de energia para o Mekanism (calor, solar, vento, gás, turbina, fissão e fusão).
+cf:268567 | Mekanism Tools: Ferramentas, armaduras e escudos com os metais do Mekanism.
 iron-furnaces | Fornalhas de ferro, ouro, diamante e mais: cozinham e derretem mais rápido.
 
 ## Create: addons
@@ -142,7 +157,18 @@ create-central-kitchen | Addon do Create: automatiza com máquinas as comidas de
 create-railways-navigator | Addon do Create: painéis de estação melhores e busca de rotas de trem.
 copycats | Addon do Create: blocos que copiam a textura de qualquer outro (degraus, cercas, painéis) para construir.
 create-deco | Addon do Create: blocos industriais de decoração, como tijolos, grades, portas e luzes de metal.
+create-stuff-additions | Addon do Create: ferramentas, armaduras, exoesqueletos e equipamentos com a energia do Create.
+create-confectionery | Addon do Create: fábrica de chocolate, caramelo e doces.
+create-diesel-generators | Addon do Create: motores a combustível, extração de petróleo e biodiesel.
+rechiseled-create | Variações decorativas dos blocos do Create no cinzel do Rechiseled.
+bellsandwhistles | Addon do Create: degraus, corrimãos e enfeites para trens, estações e fábricas.
+hypertube | Create: Hypertubes: tubos que transportam jogadores em alta velocidade pela base.
+sophisticated-storage-create-integration | Baús do Sophisticated Storage funcionam em trens e máquinas móveis do Create.
+sophisticated-backpacks-create-integration | Mochilas do Sophisticated Backpacks funcionam em trens e máquinas móveis do Create.
+waystones-sable | Pedras de viagem funcionam em cima das naves do Create Aeronautics.
 create-dreams-and-desires | Addon do Create: itens e máquinas variadas no estilo do Create.
+create-ultimate-factory | Addon do Create: mais de 30 receitas novas para as máquinas (redstone, pólvora, diamante, ardósia profunda), para automatizar recursos que só vinham da mineração.
+create-aeronautics-ultimatefactory-recipe-fix | Evita conflito de receitas entre o Ultimate Factory e o Create Aeronautics no servidor.
 interiors | Móveis novos no estilo do Create.
 
 ## Baús e armazenamento
@@ -155,10 +181,12 @@ cf:228756 | Iron Chests: baús de ferro, ouro, diamante e outros, maiores que o 
 advanced-netherite | Ferramentas e armaduras ainda melhores que netherite, feitas com materiais do jogo. Progressão no estilo vanilla.
 cf:386134 | FTB Ultimine: segure a tecla ao lado do 1 e quebre um bloco: os blocos iguais grudados vêm junto (até 64), com os itens juntos em um lugar. Role o scroll com a tecla segurada para trocar o formato (veio, túnel, área). Com enxada, machado ou pá, o clique direito também age em área.
 aperture-innovations | Portal gun do jogo Portal: atire um portal azul e um laranja e atravesse.
+cf:1809650 | Neo Tinkers': ferramentas e armas montadas por partes na Fundição, com metal derretido e modificadores. Livro no capítulo Tinkers.
+cf:1809664 | Neo Mantle: biblioteca do Neo Tinkers'.
 
 ## Mobs e animais
 dmr | Dragões soltos pelo mundo (no mundo normal, no Nether e no End). Dome dando peixe, monte e voe. Faça um apito para chamar o seu dragão de qualquer lugar; ele também carrega baú. Ovo: coloque no chão e clique com o botão direito para chocar. Dragões de biomas diferentes cruzam e geram híbridos.
-cf:1635121 | Alex's Mobs Continued: mais de 85 bichos novos, incluindo gorila e macaco-prego.
+alexs-mobs-continued | Alex's Mobs Continued: mais de 85 bichos novos, incluindo gorila e macaco-prego.
 cf:602059 | Friends&Foes: bichos que perderam as votações da Mojang, como o golem de cobre e o moobloom.
 critters-and-companions | Bichinhos novos para o mundo.
 lets-do-wildernature | Animais selvagens, caça, recompensas e troféus.
@@ -182,9 +210,12 @@ nyfs-spiders | Aranhas sobem e andam pelas paredes de verdade.
 ## Dimensões
 cf:227639 | Twilight Forest: dimensão mágica de floresta eterna, com chefes e uma progressão de aventura.
 aether | Uma dimensão no céu, com ilhas flutuantes, mobs, chefes e itens novos. Portal: moldura de glowstone e um balde de água dentro.
+aether-protect-your-moa | Addon do Aether: armaduras e equipamentos para os Moas.
+cf:855821 | Umbral Skies: junta Twilight Forest e Aether, com itens e materiais dos dois.
 deep-aether | Mais biomas, mobs, chefe e itens dentro do Aether.
 the-undergarden | Dimensão subterrânea escura com minérios, mobs e chefe próprios. Portal: moldura de pedra-abismal (deepslate) acesa com o Catalisador.
 ad-astra | Foguetes e planetas (Lua, Marte, Vênus, Mercúrio) com minérios novos. Precisa montar energia e combustível antes de decolar.
+ad-astra-giselle-addon | Conveniências para o Ad Astra, como recarga automática dos trajes.
 incendium | Nether renovado: biomas, estruturas, mobs e chefes novos.
 nullscape | End renovado: ilhas e terreno novos depois do dragão.
 deeperdarker | Dimensão escondida abaixo da Ancient City, com blocos, mobs e um chefe.
@@ -279,7 +310,7 @@ ambientsounds | Sons de ambiente: vento, pássaros, grilos, água, cavernas.
 sound-physics-remastered | Som com eco e abafamento realistas em cavernas e salas fechadas.
 distanthorizons | Enxerga muito mais longe (montanhas no horizonte) desenhando o terreno distante em versão simplificada e leve. No servidor mostra os lugares por onde você já passou. **Opcional**: na primeira abertura aparece uma janela para marcar. No PC funciona junto com Complementary, BSL, Photon e Bliss; **no Mac ele fica desligado**: fechou o jogo em um M4 e impede os shaders de abrir (limite de texturas do Mac).
 not-enough-animations | Animações em terceira pessoa: segurar mapa, comer, subir escada e mais aparecem para os outros jogadores.
-dynamic-torches | Luz dinâmica: tocha, lanterna e outros itens iluminam ao redor quando você os segura, com ou sem shader.
+sodium-dynamic-lights | Luz dinâmica: tocha, lanterna e outros itens iluminam ao redor quando você ou outro jogador os segura, com ou sem shader. Roda só no seu computador.
 
 ## Pacotes de recursos (todos vêm ligados; desligue em Opções → Pacotes de recursos)
 fresh-animations-extensions | Extensões oficiais do Fresh Animations: mais animações em mobs e jogadores.
@@ -317,7 +348,6 @@ immersive-melodies | Instrumentos com músicas para tocar junto com os amigos.
 packet-fixer | Evita a desconexão por pacote grande demais, comum em pack com muitos mods.
 notimeout | Servidor espera mais antes de derrubar quem tem internet instável (60 s em vez de 15 s sem resposta).
 ksyxis | O mundo abre mais rápido (não carrega os chunks do spawn antes de entrar).
-reeses-sodium-options | Tela de vídeo do Sodium organizada em abas e com busca.
 badoptimizations | Otimiza cálculos fora da renderização (luz, céu, mapa).
 fastsuite | Acelera o sistema de receitas, que pesa em pack grande.
 particle-core | Esconde partículas fora da visão e otimiza o desenho delas.
@@ -333,6 +363,9 @@ cf:1091339 | AllTheLeaks: conserta vazamentos de memória do jogo e dos mods (se
 sodium | Deixa o jogo muito mais leve e com mais FPS.
 lithium | Otimiza a lógica do jogo e do servidor, menos lag.
 c2me-neoforge | Gera o terreno novo usando todos os núcleos do processador (cerca de 2x mais rápido): menos travadas quando alguém explora longe.
+cerulean-advancements | Confere conquistas de um jeito mais leve quando o inventário muda.
+ixeris | Mexer o mouse não derruba mais o FPS.
+gnetum | Desenha os elementos da tela (vida, mapa, barras) em partes: mais FPS.
 ferrite-core | Faz o jogo usar menos memória RAM.
 modernfix | O jogo abre mais rápido e usa menos memória.
 entityculling | Não desenha mobs e baús escondidos atrás de paredes.

@@ -5,12 +5,12 @@
 	group: "0B7482EA7957301C"
 	icon: { id: "ad_astra:tier_3_rocket" }
 	id: "507636F8744DE44D"
-	order_index: 51
+	order_index: 58
 	quest_links: [ ]
 	quests: [
 		{
 			id: "7EF89C3BA5902FC0"
-			rewards: [{ id: "4D5BF0219F18AB01", type: "xp", xp: 750 }, { id: "26C96CEBB6604453", table_id: 809148773807556139L, type: "choice" }]
+			rewards: [{ id: "4D5BF0219F18AB01", type: "xp", xp: 750 }, { id: "78935032F0BA9401", item: { components: { "ftbquests:loot_crate": "minezada_espaco_comum_5" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "2329CBD8E9490EFE", type: "checkmark" }]
@@ -29,6 +29,7 @@
 			dependencies: ["4ACDE5382C24FB3F"]
 			id: "395A01DAA291F9E0"
 			rewards: [{ id: "24AA3EBFA7B7F52E", type: "xp", xp: 150 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "05FC8E2AC676A6E8", item: { count: 1, id: "ad_astra:solar_panel" }, type: "item" }]
 			x: 4d
@@ -38,6 +39,7 @@
 			dependencies: ["395A01DAA291F9E0"]
 			id: "7C079C43AA96911F"
 			rewards: [{ id: "13F2C3DAAD8441E5", type: "xp", xp: 150 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "30DB2F29E580DFCD", item: { count: 1, id: "ad_astra:oxygen_distributor" }, type: "item" }]
 			x: 6d
@@ -54,7 +56,7 @@
 		{
 			dependencies: ["423CA70D95B007DF"]
 			id: "512A3F4F2C0B353A"
-			rewards: [{ id: "77DB0B53530B5FE0", type: "xp", xp: 750 }, { id: "0C4DE157C2082502", table_id: 809148773807556139L, type: "choice" }]
+			rewards: [{ id: "77DB0B53530B5FE0", type: "xp", xp: 750 }, { id: "3C2D15BB49F0B0B0", item: { components: { "ftbquests:loot_crate": "minezada_espaco_comum_5" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ dimension: "ad_astra:mars", id: "5C792B6691BE76C8", type: "dimension" }]
@@ -73,6 +75,7 @@
 			dependencies: ["512A3F4F2C0B353A"]
 			id: "240D541B0A02D626"
 			rewards: [{ id: "7D202F86A03E6008", type: "xp", xp: 150 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "04B582455C8D0CD2", structure: "ad_astra:mars_temple", type: "structure" }]
 			x: 8d
@@ -105,7 +108,7 @@
 		{
 			dependencies: ["5EA3B5731EABFE4B"]
 			id: "11DB856D1E085D7B"
-			rewards: [{ id: "6D95969C3F86A2A7", type: "xp", xp: 750 }, { id: "7796E8121517D9A4", table_id: 809148773807556139L, type: "choice" }]
+			rewards: [{ id: "6D95969C3F86A2A7", type: "xp", xp: 750 }, { id: "4C13707DDA6DF8DE", item: { components: { "ftbquests:loot_crate": "minezada_espaco_comum_5" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ dimension: "ad_astra:venus", id: "078FEB641F9FF711", type: "dimension" }]
@@ -132,6 +135,7 @@
 			dependencies: ["5711846B3000D98C"]
 			id: "1671A109D4871B1F"
 			rewards: [{ id: "0A5774F6C7F8C979", type: "xp", xp: 150 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "1DE74123DFADE1D8", item: { count: 1, id: "ad_astra:jet_suit" }, type: "item" }]
 			x: 18d
@@ -141,6 +145,7 @@
 			dependencies: ["5EA3B5731EABFE4B"]
 			id: "030F92032100FBA3"
 			rewards: [{ id: "3360713D39D77105", type: "xp", xp: 150 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ dimension: "ad_astra:mercury", id: "02904D62BFAEC152", type: "dimension" }]
 			x: 14d
@@ -149,7 +154,7 @@
 		{
 			dependencies: ["5711846B3000D98C"]
 			id: "3469716DBDACE098"
-			rewards: [{ id: "078429B1AAA96274", type: "xp", xp: 750 }, { id: "6A90F56882CFE425", table_id: 809148773807556139L, type: "choice" }]
+			rewards: [{ id: "078429B1AAA96274", type: "xp", xp: 750 }, { id: "007B0E0B20FED1E2", item: { components: { "ftbquests:loot_crate": "minezada_espaco_comum_5" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "302E27E7AD3A6BEC", item: { count: 1, id: "ad_astra:tier_4_rocket" }, type: "item" }]
@@ -159,7 +164,7 @@
 		{
 			dependencies: ["3469716DBDACE098"]
 			id: "4DEE1217228A2400"
-			rewards: [{ id: "0C18FA12D53F09A9", type: "xp", xp: 750 }, { id: "6D2E65F3ED1030C8", table_id: 809148773807556139L, type: "choice" }]
+			rewards: [{ id: "0C18FA12D53F09A9", type: "xp", xp: 750 }, { id: "021939E5D034C344", item: { components: { "ftbquests:loot_crate": "minezada_espaco_comum_5" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ dimension: "ad_astra:glacio", id: "17F324EED0FAD23C", type: "dimension" }]

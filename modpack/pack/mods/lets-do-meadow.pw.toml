@@ -1,0 +1,8 @@
+name = "[Let's Do] Meadow"
+filename = "letsdo-meadow-neoforge-1.4.12.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ra7o6Sl7/versions/UnOdtmGV/letsdo-meadow-neoforge-1.4.12.jar"
+hash-format = "sha1"
+hash = "53eb2e15f552cf5f672034edd0b428eda4eabc38"

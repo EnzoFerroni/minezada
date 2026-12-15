@@ -1,0 +1,12 @@
+name = "Create: Mystical Agriculture Processing"
+filename = "create_ma_processing-1.0.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9646/112/create_ma_processing-1.0.0-neoforge-1.21.1.jar"
+hash-format = "sha1"
+hash = "cfc316f6780407e9b7b491960010f1418445d25c"
+
+[update.curseforge]
+project-id = 1809837
+file-id = 9646112

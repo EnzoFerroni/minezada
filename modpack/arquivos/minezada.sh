@@ -116,9 +116,12 @@ FIM
   # minezada-pt-br sai das duas listas e o laco poe de volta so no fim de resourcePacks (o ultimo da lista vence os outros pacotes
   # de traducao). Pacote compativel nas duas listas: o jogo tira de incompatibleResourcePacks e NAO liga naquela sessao.
   sed -E '/^(resourcePacks|incompatibleResourcePacks):/{s/,"file\/minezada-pt-br"//;s/"file\/minezada-pt-br",?//;}' options.txt > options.txt.novo && mv options.txt.novo options.txt
+  # Pacotes embutidos em mods, ligados uma vez so por jogador (marcador): folhas cheias do Vinery e camas que se juntam.
+  embutidos=""; [ -e .minezada-pacotes-1 ] || { embutidos='vinery:bushy_leaves betterbeds:fancyconnectedbeds'; : > .minezada-pacotes-1; }
   for k in resourcePacks incompatibleResourcePacks; do
-    for p in ${crops:+"file/$crops"} 'builtin/client/deep_aether_tooltips' 'file/minezada-pt-br'; do
-      if [ "$k" != resourcePacks ] && [ "$p" = 'file/minezada-pt-br' ]; then continue; fi
+    # shellcheck disable=SC2086 # a lista de embutidos e separada por espaco de proposito
+    for p in ${crops:+"file/$crops"} 'builtin/client/deep_aether_tooltips' $embutidos 'file/minezada-pt-br'; do
+      if [ "$k" != resourcePacks ]; then case "$p" in file/minezada-pt-br|vinery:*|betterbeds:*) continue ;; esac; fi
       atual="$(grep -m 1 "^$k:" options.txt || true)"
       if [ -z "$atual" ]; then
         echo "$k:[\"$p\"]" >> options.txt
@@ -138,6 +141,7 @@ fi
 # distancia de renderizacao alta e pouca memoria. Terralith: mensagem de boas-vindas.
 # Hamster: sino de novidades e livro entregue na mao; o aviso de "sem livro" vem uma vez, no tempo maximo (5 min).
 # Alex's Mobs: livro na mao ao entrar. Aether: Patreon. CodxLib, Xaero: versao nova. Supplementaries: avisos ao abrir.
+# BestInPack: dentro de telas o mod ignora o Alt, e digitar "i" em uma busca abria ele. Alt+I fora delas continua.
 # Vale para TOML (opcao = valor) e JSON ("opcao": valor).
 while IFS='|' read -r arq opcao valor; do
   [ ! -f "$arq" ] || OPCAO="$opcao" VALOR="$valor" perl -pi -e 's/^(\s*"?\Q$ENV{OPCAO}\E"?\s*[=:]\s*)[^\r\n,]*/$1$ENV{VALOR}/' "$arq"
@@ -150,6 +154,7 @@ config/terralith.json|intro_message|false
 config/minihud.json|hudAlignment|"top_right"
 config/bestinpack/bestinpack.json|keyConflictWarning|false
 config/bestinpack/bestinpack.json|welcomeMessage|false
+config/bestinpack/bestinpack.json|openKeyInMenus|false
 config/adorablehamsterpets/ui.toml|enableNotificationIcons|false
 config/adorablehamsterpets/ui.toml|serverDisableAnnouncements|true
 config/adorablehamsterpets/ui.toml|enableAutoGuidebookDelivery|false

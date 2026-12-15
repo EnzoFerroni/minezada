@@ -5,17 +5,17 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "create_jetpack:jetpack" }
 	id: "352FDEAA5730E688"
-	order_index: 36
+	order_index: 40
 	quest_links: [ ]
 	quests: [
 		{
 			id: "6D66792971F12FC0"
-			rewards: [{ id: "07CA18E9F8EC5A92", type: "xp", xp: 300 }, { id: "647BB0F6611CF68E", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "07CA18E9F8EC5A92", type: "xp", xp: 300 }, { id: "524920D337387172", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "647BB0F6611CF68E", item: { count: 8, id: "minecraft:copper_ingot" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "686A25817B5A3563", type: "checkmark" }]
 			x: 0d
-			y: 3.75d
+			y: 4.5d
 		}
 		{
 			dependencies: ["6D66792971F12FC0"]
@@ -23,17 +23,17 @@
 			rewards: [{ id: "1BD2596C2C6F18D4", type: "xp", xp: 60 }]
 			tasks: [{ id: "0CD9728C83EDC68D", item: { count: 1, id: "create:copper_backtank" }, type: "item" }]
 			x: 2d
-			y: 2.25d
+			y: 3.75d
 		}
 		{
 			dependencies: ["147DB02B689DC09F"]
 			id: "07F95DF54233143C"
-			rewards: [{ id: "324B9208D1B9A969", type: "xp", xp: 300 }, { id: "18BB8603DEEA9DE9", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "324B9208D1B9A969", type: "xp", xp: 300 }, { id: "1F3E5571C122BBE2", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "18BB8603DEEA9DE9", item: { count: 4, id: "create:brass_ingot" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "53CA3A6BF5CE0020", item: { count: 1, id: "create_jetpack:jetpack" }, type: "item" }]
 			x: 4d
-			y: 0.75d
+			y: 2.25d
 		}
 		{
 			dependencies: ["07F95DF54233143C"]
@@ -41,26 +41,27 @@
 			rewards: [{ id: "38BBC60144BC73A3", type: "xp", xp: 60 }]
 			tasks: [{ id: "265BF9FF8095826E", type: "checkmark" }]
 			x: 6d
-			y: 0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["07F95DF54233143C"]
 			id: "06090F838D84D3BD"
 			rewards: [{ id: "49ADBE6303E16F2D", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "6C1C99929FD8A4CE", item: { count: 1, id: "create_jetpack:netherite_jetpack" }, type: "item" }]
 			x: 6d
-			y: 1.5d
+			y: 3d
 		}
 		{
 			dependencies: ["147DB02B689DC09F"]
 			id: "5FC9632E31CB5DFE"
-			rewards: [{ id: "520BE57115EC83EE", type: "xp", xp: 300 }, { id: "7436503F0AADAD5E", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "520BE57115EC83EE", type: "xp", xp: 300 }, { id: "3BD0016E1AF24AEB", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "7436503F0AADAD5E", item: { count: 2, id: "minecraft:diamond" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "535D5DD9D91E8105", item: { count: 1, id: "creategoggles:goggle_iron_helmet" }, type: "item" }]
 			x: 4d
-			y: 3.75d
+			y: 5.25d
 		}
 		{
 			dependencies: ["5FC9632E31CB5DFE"]
@@ -68,26 +69,27 @@
 			rewards: [{ id: "157945DBF6B6990C", type: "xp", xp: 60 }]
 			tasks: [{ id: "32C3F9C1287522E8", item: { count: 1, id: "creategoggles:diamond_backtank" }, type: "item" }]
 			x: 6d
-			y: 3d
+			y: 4.5d
 		}
 		{
 			dependencies: ["5FC9632E31CB5DFE"]
 			id: "09647B9BD774D086"
 			rewards: [{ id: "63ACF38C9E481DB4", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "08D83C3C86E126FA", item: { count: 1, id: "creategoggles:goggle_diving_helmet" }, type: "item" }]
 			x: 6d
-			y: 4.5d
+			y: 6d
 		}
 		{
 			dependencies: ["6D66792971F12FC0"]
 			id: "41ACC6F31407787B"
-			rewards: [{ id: "38AC9555DFE1BA64", type: "xp", xp: 300 }, { id: "0982744F6771A528", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "38AC9555DFE1BA64", type: "xp", xp: 300 }, { id: "56D3C13200A9EAAD", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "0982744F6771A528", item: { count: 2, id: "create:copper_sheet" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "7BB20A9C7AC1228F", item: { count: 1, id: "sliceanddice:slicer" }, type: "item" }]
 			x: 2d
-			y: 6.75d
+			y: 8.25d
 		}
 		{
 			dependencies: ["41ACC6F31407787B"]
@@ -95,17 +97,28 @@
 			rewards: [{ id: "13E0DAAA2E6E50CC", type: "xp", xp: 60 }]
 			tasks: [{ id: "53D238D48A6CC6DF", item: { count: 1, id: "sliceanddice:sprinkler" }, type: "item" }]
 			x: 4d
-			y: 6d
+			y: 7.5d
 		}
 		{
 			dependencies: ["41ACC6F31407787B"]
 			id: "577B50F4C3ED884A"
-			rewards: [{ id: "1EA6483FBAABB52C", type: "xp", xp: 300 }, { id: "1D7DAA08AF7F1184", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "1EA6483FBAABB52C", type: "xp", xp: 300 }, { id: "199E74A24FCB8282", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "1D7DAA08AF7F1184", item: { count: 8, id: "minecraft:golden_carrot" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "78ECE4BE4F469AAA", type: "checkmark" }]
 			x: 4d
-			y: 7.5d
+			y: 9d
+		}
+		{
+			dependencies: ["6D66792971F12FC0"]
+			id: "26B61BF733550689"
+			rewards: [{ id: "69902305A1C60A65", type: "xp", xp: 300 }, { id: "3EB17995B76915D1", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "2ECD62F87FA879FE", item: { count: 16, id: "minecraft:netherrack" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			min_width: 220
+			tasks: [{ id: "3113B803514FD986", type: "checkmark" }]
+			x: 2d
+			y: 0d
 		}
 	]
 }

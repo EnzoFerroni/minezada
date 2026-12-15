@@ -5,12 +5,12 @@
 	group: "0B7482EA7957301C"
 	icon: { id: "minecraft:ender_eye" }
 	id: "3AFA20A348928003"
-	order_index: 44
+	order_index: 51
 	quest_links: [ ]
 	quests: [
 		{
 			id: "36676C6CCD56E1A0"
-			rewards: [{ id: "1B939D13CA9D1AD4", type: "xp", xp: 300 }, { id: "2DC2213A4A0C66C5", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "1B939D13CA9D1AD4", type: "xp", xp: 300 }, { id: "7D933B2DDD89D3F7", item: { components: { "ftbquests:loot_crate": "minezada_profundezas_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "393D878BD4665930", type: "checkmark" }]
@@ -45,7 +45,7 @@
 		{
 			dependencies: ["7849B1E04DA7A9A4"]
 			id: "29026A4FF6CEB946"
-			rewards: [{ id: "3DC506297BBD73BF", type: "xp", xp: 300 }, { id: "7BD43F99C32DAC95", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "3DC506297BBD73BF", type: "xp", xp: 300 }, { id: "4EDAAF9416A7E2DC", item: { components: { "ftbquests:loot_crate": "minezada_profundezas_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ dimension: "minecraft:the_nether", id: "129763B329EE056D", type: "dimension" }]
@@ -79,7 +79,7 @@
 		{
 			dependencies: ["49CAA91E64C580AE"]
 			id: "78BEFEA816B93AB6"
-			rewards: [{ id: "10DCDE46FAE283B0", type: "xp", xp: 300 }, { id: "7C84862963CAC3A0", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "10DCDE46FAE283B0", type: "xp", xp: 300 }, { id: "1226F7D98099E69D", item: { components: { "ftbquests:loot_crate": "minezada_profundezas_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ dimension: "minecraft:the_end", id: "0A665287FE2C907B", type: "dimension" }]
@@ -89,7 +89,7 @@
 		{
 			dependencies: ["78BEFEA816B93AB6"]
 			id: "0B7ADCF11746E8D4"
-			rewards: [{ id: "4F3F0144E20CCBA4", type: "xp", xp: 60 }]
+			rewards: [{ id: "4F3F0144E20CCBA4", type: "xp", xp: 60 }, { id: "529B9E37D8640223", item: { components: { "ftbquests:loot_crate": "minezada_profundezas_rara_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "diamond"
 			tasks: [{ entity: "minecraft:ender_dragon", id: "6B42BF9C733F2863", type: "kill", value: 1L }]
 			x: 18d
@@ -98,7 +98,7 @@
 		{
 			dependencies: ["5D42576FF5DE4A05"]
 			id: "1B2A543697862791"
-			rewards: [{ id: "4D8C0310C8BC75FA", type: "xp", xp: 300 }, { id: "0B832EA50ACD85C8", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "4D8C0310C8BC75FA", type: "xp", xp: 300 }, { id: "064209DAAB90896D", item: { components: { "ftbquests:loot_crate": "minezada_profundezas_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "3B0ACDB035B8ABCE", type: "checkmark" }]

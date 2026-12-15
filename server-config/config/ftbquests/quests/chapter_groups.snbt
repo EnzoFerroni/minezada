@@ -4,5 +4,6 @@
 		{ icon: { id: "create:cogwheel" }, id: "75C4FBF5BDDE1148" }
 		{ icon: { id: "minecraft:ender_eye" }, id: "0B7482EA7957301C" }
 		{ icon: { id: "minecraft:iron_sword" }, id: "0723197381022D89" }
+		{ icon: { id: "minecraft:item_frame" }, id: "694A51B9FC42FD86" }
 	]
 }

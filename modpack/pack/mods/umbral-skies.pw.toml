@@ -1,0 +1,12 @@
+name = "Umbral Skies"
+filename = "umbral_skies-1.21.1-1.6.2.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8208/530/umbral_skies-1.21.1-1.6.2.jar"
+hash-format = "sha1"
+hash = "3fa47552e79588fbd5b50f8814e735b16f831f9e"
+
+[update.curseforge]
+project-id = 855821
+file-id = 8208530

@@ -5,7 +5,7 @@
         'Na &emesa de trabalho&r: &e4 troncos de carvalho&r, &e1 tábua de carvalho&r e &e1 graveto&r. Rende 3 &eCercas de Estacas de Carvalho&r. Veja o desenho com &eR&r no JEI.'
         ''
         'Objetivo: 8 cercas de estacas.'
-    ); item = 'mcwfences:oak_picket_fence'; q = 8 }
+    ); item = 'mcwfences:oak_picket_fence'; q = 8; p = 'minecraft:iron_bars'; n = 4 }
     @{ t = 'Paliçada'; depois = 'Cerca de estacas'; d = @(
         'A &eCerca de Paliçada de Carvalho&r é alta e fechada.'
         ''
@@ -21,9 +21,9 @@
         'Objetivo: 1 cerca de cavalo.'
     ); item = 'mcwfences:oak_horse_fence' }
     @{ t = 'Cerca de arame'; depois = 'Cerca de estacas'; d = @(
-        'A &eCerca de Arame de Carvalho&r leva grade de ferro.'
+        'A &eCerca de Arame de Carvalho&r leva &egrade de ferro&r.'
         ''
-        'Na &emesa de trabalho&r: &e4 gravetos&r, &e1 barra de ferro&r e &e1 tronco de carvalho&r. Rende 3.'
+        'Aperte &eR&r no item no JEI para ver como fazer na &emesa de trabalho&r.'
         ''
         'Objetivo: 1 cerca de arame.'
     ); item = 'mcwfences:oak_wired_fence' }
@@ -68,7 +68,7 @@
         'Na &emesa de trabalho&r, em coluna: &e1 lampião&r, &e1 cerca de madeira&r e &e1 muro de tijolos de pedra&r. Rende 3 &ePostes de Luz&r.'
         ''
         'Objetivo: 1 poste de rua clássico.'
-    ); item = 'mcwlights:classic_street_lamp' }
+    ); item = 'mcwlights:classic_street_lamp'; p = 'minecraft:glowstone_dust'; n = 4 }
     @{ t = 'Tocha tiki'; depois = 'Poste de rua'; d = @(
         'A &eTocha Tiki de Carvalho&r é uma tocha alta de jardim.'
         ''

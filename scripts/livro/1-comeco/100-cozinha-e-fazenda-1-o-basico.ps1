@@ -9,7 +9,7 @@
         'Duas receitas com os mesmos ingredientes? Um botão aparece perto do resultado para escolher qual fazer (&ePolymorph&r).'
         ''
         'Clique em &aConcluir&r.'
-    ) }
+    ); p = 'minecraft:flint'; n = 2 }
     @{ t = 'Diário de comidas'; depois = 'Variedade dá vida'; sub = 'Spice of Life'; d = @(
         'O &eFood Book&r mostra quantas comidas você já provou e quantas faltam para o próximo coração extra.'
         ''
@@ -23,7 +23,7 @@
         'Comer a mesma coisa de novo não conta. Abra o Food Book para ver quantas faltam.'
         ''
         'Ganhou o primeiro coração extra? Clique em &aConcluir&r.'
-    ) }
+    ); p = 'minecraft:golden_carrot'; n = 4 }
     @{ t = 'Estações do ano'; marco = $true; depois = 'Variedade dá vida'; sub = 'Serene Seasons'; d = @(
         'O mundo tem &eprimavera, verão, outono e inverno&r. As plantas só crescem bem em certas estações: passe o mouse na semente para ver quais.'
         ''
@@ -36,7 +36,7 @@
     @{ t = 'Sensor de estação'; depois = 'Estações do ano'; opcional = $true; d = @(
         'O &eSensor de estações&r manda sinal de redstone conforme a estação. Serve para ligar luzes ou máquinas na época certa.'
         ''
-        'Receita: precisa de 1 Calendário, 3 vidros, 2 quartzos e 3 lajes de pedra. Aperte &eR&r para ver.'
+        'Aperte &eR&r no &eSensor de estações&r para ver a receita.'
         ''
         'Objetivo: fazer 1 Sensor de estações.'
     ); item = 'sereneseasons:season_sensor'; p = 'minecraft:redstone'; n = 8 }
@@ -66,7 +66,7 @@
         'Aperte &eR&r no Fogão para ver a receita.'
         ''
         'Objetivo: fazer 1 Fogão.'
-    ); item = 'farmersdelight:stove'; p = 'minecraft:coal'; n = 8 }
+    ); item = 'farmersdelight:stove' }
     @{ t = 'Cozinha'; marco = $true; depois = 'Fogão'; sub = 'A panela'; d = @(
         'A &ePanela&r cozinha vários ingredientes juntos e precisa de calor embaixo dela. Serve o &eFogão&r, a magma ou um caldeirão de lava.'
         ''
@@ -79,9 +79,9 @@
         'Objetivo: fazer 1 Panela.'
     ); item = 'farmersdelight:cooking_pot'; p = 'minecraft:bowl'; n = 8 }
     @{ t = 'Frigideira'; depois = 'Fogão'; d = @(
-        'A &eFrigideira&r frita uma comida por vez. Receita: 4 barras de ferro e 1 tijolo na mesa de trabalho (aperte &eR&r para ver).'
+        'A &eFrigideira&r frita uma comida por vez. Aperte &eR&r no item para ver a receita.'
         ''
-        'Ela precisa de calor embaixo, como o &eFogão&r. Coloque-a em cima, abra e ponha a comida.'
+        'Ela precisa de calor embaixo, como o &eFogão&r. Coloque ela em cima e clique com o botão direito segurando a comida.'
         ''
         'Objetivo: fazer 1 Frigideira.'
     ); item = 'farmersdelight:skillet'; p = 'farmersdelight:bacon_and_eggs'; n = 2 }
@@ -111,6 +111,8 @@
         'Objetivo: ter 1 Colônia de cogumelos marrons.'
     ); item = 'farmersdelight:brown_mushroom_colony'; p = 'farmersdelight:red_mushroom_colony' }
     @{ t = 'Arroz e tomate'; depois = 'Faca'; sub = 'Plantas diferentes'; d = @(
+        'Ache &eArroz&r selvagem em poças de pântanos e selvas, ou em baús.'
+        ''
         'O &eArroz&r se planta na terra &edebaixo de água rasa&r: ponha a semente no fundo de um espaço com 1 bloco de água.'
         ''
         'Colha quando estiver crescido e ganhe também palha com a faca.'
@@ -118,9 +120,9 @@
         'Objetivo: 4 Arroz.'
     ); item = 'farmersdelight:rice'; q = 4; p = 'farmersdelight:rope'; n = 8 }
     @{ t = 'Tomate na corda'; depois = 'Arroz e tomate'; d = @(
-        'O &eTomate&r cresce em &eCorda&r: pendure a corda em cima do pé e o tomate sobe por ela.'
+        'Ache tomates selvagens em savanas e desertos, ou em baús, e transforme em sementes na mesa de trabalho.'
         ''
-        'Corda: 2 palhas na mesa de trabalho, uma em cima da outra, dão 4 cordas. Ponha em cima da muda.'
+        'O &eTomate&r cresce em &eCorda&r: aperte &eR&r na corda para ver a receita e pendure em cima do pé.'
         ''
         'Clique em &aConcluir&r.'
     ) }

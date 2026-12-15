@@ -5,12 +5,12 @@
 	group: "0B7482EA7957301C"
 	icon: { id: "twilightforest:knightmetal_ingot" }
 	id: "09BC14909F1011BA"
-	order_index: 48
+	order_index: 55
 	quest_links: [ ]
 	quests: [
 		{
 			id: "7E10844F4191E8D9"
-			rewards: [{ id: "1B8C5D4F39A8099E", type: "xp", xp: 500 }, { id: "54D22F8F792EDA35", table_id: 4641684571452036406L, type: "choice" }]
+			rewards: [{ id: "1B8C5D4F39A8099E", type: "xp", xp: 500 }, { id: "20C8FC2F5BE9A848", item: { components: { "ftbquests:loot_crate": "minezada_twilight_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "41C784668898E7A1", type: "checkmark" }]
@@ -36,7 +36,7 @@
 		{
 			dependencies: ["00B87525292CA9C4"]
 			id: "1C944F787BC213F0"
-			rewards: [{ id: "1EEDB6DA1C3C7F80", type: "xp", xp: 100 }]
+			rewards: [{ id: "1EEDB6DA1C3C7F80", type: "xp", xp: 100 }, { id: "013475695FCD7EF1", item: { components: { "ftbquests:loot_crate": "minezada_twilight_rara_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "diamond"
 			tasks: [{ advancement: "twilightforest:progress_knights", criterion: "", id: "121F6504135094BD", type: "advancement" }]
 			x: 6d
@@ -61,7 +61,7 @@
 		{
 			dependencies: ["512EB99E0CC8BBD3"]
 			id: "42AE3B81215AE1EA"
-			rewards: [{ id: "71A6B2947DE9DE7A", type: "xp", xp: 500 }, { id: "363FFD18E48EE1E5", table_id: 4641684571452036406L, type: "choice" }]
+			rewards: [{ id: "71A6B2947DE9DE7A", type: "xp", xp: 500 }, { id: "707FC9D2708B909A", item: { components: { "ftbquests:loot_crate": "minezada_twilight_rara_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "diamond"
 			size: 1.5d
 			tasks: [{ entity: "twilightforest:ur_ghast", id: "332F5A9975293F0C", type: "kill", value: 1L }]
@@ -87,7 +87,7 @@
 		{
 			dependencies: ["185EE658644746A5"]
 			id: "65AB7E321EDAE3FC"
-			rewards: [{ id: "6BA352B0FC8B15AF", type: "xp", xp: 100 }]
+			rewards: [{ id: "6BA352B0FC8B15AF", type: "xp", xp: 100 }, { id: "0F1BC4867D0E567E", item: { components: { "ftbquests:loot_crate": "minezada_twilight_rara_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "diamond"
 			tasks: [{ entity: "twilightforest:alpha_yeti", id: "1D775CE2B4EF529B", type: "kill", value: 1L }]
 			x: 6d
@@ -97,9 +97,20 @@
 			dependencies: ["65AB7E321EDAE3FC"]
 			id: "38B47F8627445AE6"
 			rewards: [{ id: "00514C396B601C4E", type: "xp", xp: 100 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "72BCBECF363BC05E", item: { count: 1, id: "twilightforest:arctic_chestplate" }, type: "item" }]
 			x: 8d
+			y: 4.5d
+		}
+		{
+			dependencies: ["38B47F8627445AE6"]
+			id: "3199C4367738400A"
+			rewards: [{ id: "1EF5F1207C0812D0", type: "xp", xp: 100 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "573E98D044EF18DE", item: { count: 1, id: "umbral_skies:arctic_gloves" }, type: "item" }]
+			x: 10d
 			y: 4.5d
 		}
 		{
@@ -113,7 +124,7 @@
 		{
 			dependencies: ["4C26E28F3B465788"]
 			id: "573A4CAC00A17F61"
-			rewards: [{ id: "6F617D6D4143C4AC", type: "xp", xp: 500 }, { id: "50BE279C2197B687", table_id: 4641684571452036406L, type: "choice" }]
+			rewards: [{ id: "6F617D6D4143C4AC", type: "xp", xp: 500 }, { id: "505F31BAEAF0AAC7", item: { components: { "ftbquests:loot_crate": "minezada_twilight_rara_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "diamond"
 			size: 1.5d
 			tasks: [{ entity: "twilightforest:snow_queen", id: "1BA6499038957E89", type: "kill", value: 1L }]
@@ -123,7 +134,7 @@
 		{
 			dependencies: ["42AE3B81215AE1EA", "573A4CAC00A17F61", "4F3BC87AC1DE3236"]
 			id: "0E73A5C1864DD703"
-			rewards: [{ id: "7EFF8AFCF3A8CBBB", type: "xp", xp: 500 }, { id: "5F78D1B18F327112", table_id: 4641684571452036406L, type: "choice" }]
+			rewards: [{ id: "7EFF8AFCF3A8CBBB", type: "xp", xp: 500 }, { id: "2DF5900B316D2D9F", item: { components: { "ftbquests:loot_crate": "minezada_twilight_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ advancement: "twilightforest:progress_merge", criterion: "", id: "2371497612FA5146", type: "advancement" }]
@@ -157,7 +168,7 @@
 		{
 			dependencies: ["0657CB30CAA9B637"]
 			id: "1AB4E62A606DB581"
-			rewards: [{ id: "06DB9A617F08ABB5", type: "xp", xp: 500 }, { id: "49AE5EEA5BBFB7F2", table_id: 4641684571452036406L, type: "choice" }]
+			rewards: [{ id: "06DB9A617F08ABB5", type: "xp", xp: 500 }, { id: "5475900729B277C5", item: { components: { "ftbquests:loot_crate": "minezada_twilight_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ advancement: "twilightforest:progress_troll", criterion: "", id: "40E7A8AA32CEBFC4", type: "advancement" }]
@@ -168,6 +179,7 @@
 			dependencies: ["7E10844F4191E8D9"]
 			id: "2881D19B7F81E664"
 			rewards: [{ id: "48162C28CD867DC8", type: "xp", xp: 100 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "67C6FD9A6BC0E7FF", structure: "twilightforest:hedge_maze", type: "structure" }]
 			x: 2d

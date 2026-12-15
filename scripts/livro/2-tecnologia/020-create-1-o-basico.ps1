@@ -5,9 +5,9 @@
         'Ele entra na &eera do ferro&r. Este capítulo ensina a gerar e levar o giro. Os próximos usam esse giro para fazer máquinas.'
         ''
         'Quando terminar de ler, clique em &aConcluir&r.'
-    ) }
+    ); p = 'create:andesite_alloy'; n = 4 }
     @{ t = 'Ponder'; depois = 'O que é o Create'; d = @(
-        'Todo item do Create tem uma animação que mostra como ele funciona: o &aPonder&r. Ponha o mouse em cima de um item do Create na lista do JEI e aperte &eW&r.'
+        'Quase todo bloco e máquina do Create tem uma animação que mostra como ele funciona: o &aPonder&r. Ponha o mouse em cima de um bloco do Create na lista do JEI e aperte &eW&r.'
         ''
         'Use o Ponder sempre que uma missão deixar uma dúvida. É a melhor aula do mod.'
         ''
@@ -27,15 +27,10 @@
         ''
         'Objetivo: 16 ligas de andesito.'
     ); item = 'create:andesite_alloy'; q = 16; p = 'create:andesite_alloy'; n = 16 }
-    @{ t = 'Chave inglesa'; depois = 'Liga de andesito'; d = @(
-        'A &echave inglesa&r é a ferramenta do Create. &eBotão direito&r gira o bloco para o outro lado.'
-        ''
-        '&eShift + botão direito&r em uma máquina pega ela de volta na hora, sem quebrar nem perder o que está dentro.'
-        ''
-        'Objetivo: fazer a chave inglesa.'
-    ); item = 'create:wrench' }
     @{ t = 'Revestimento de andesito'; depois = 'Liga de andesito'; d = @(
-        'O &erevestimento de andesito&r é a carcaça de várias máquinas. Ele sai de um tronco descascado com a liga: aperte &eR&r no item para ver o passo a passo.'
+        'O &erevestimento de andesito&r é a carcaça de várias máquinas. Ele é feito no mundo, não na bancada.'
+        ''
+        'Coloque um tronco no chão, descasque com um machado e clique com o botão direito segurando a &eliga de andesito&r. Aperte &eR&r no item para ver.'
         ''
         'Objetivo: 4 revestimentos de andesito.'
     ); item = 'create:andesite_casing'; q = 4 }
@@ -53,6 +48,15 @@
         ''
         'Objetivo: 4 engrenagens.'
     ); item = 'create:cogwheel'; q = 4 }
+    @{ t = 'Chave inglesa'; depois = 'Engrenagens'; d = @(
+        'A &echave inglesa&r é a ferramenta do Create. &eBotão direito&r gira o bloco para o outro lado.'
+        ''
+        '&eShift + botão direito&r em uma máquina pega ela de volta na hora, sem quebrar nem perder o que está dentro.'
+        ''
+        'Ela usa chapas de ouro feitas na &eprensa&r (capítulo &aCreate 2&r). Aperte &eR&r no item para ver a receita.'
+        ''
+        'Objetivo: fazer a chave inglesa.'
+    ); item = 'create:wrench' }
     @{ t = 'Engrenagem grande'; depois = 'Engrenagens'; d = @(
         'A &eengrenagem grande&r faz curvas e muda a velocidade junto com a pequena. Da grande para a pequena &aaumenta&r a velocidade, da pequena para a grande &adiminui&r.'
         ''
@@ -74,20 +78,22 @@
         'Mais rodas no mesmo eixo, mais força. A &eroda d''água grande&r dá ainda mais.'
         ''
         'Objetivo: fazer uma roda d''água.'
-    ); item = 'create:water_wheel' }
+    ); item = 'create:water_wheel'; p = 'create:cogwheel'; n = 2 }
     @{ t = 'Óculos de engenheiro'; depois = 'Roda d''água'; d = @(
         'Com os &eóculos&r na cabeça, olhe para uma máquina: aparecem a &evelocidade&r e o &eesforço&r dela.'
         ''
+        'Eles pedem chapa de ouro feita na &eprensa&r (capítulo &aCreate 2&r). Aperte &eR&r no item para ver a receita.'
+        ''
         'Objetivo: fazer os óculos de engenheiro.'
     ); item = 'create:goggles' }
-    @{ t = 'Stress'; depois = 'Óculos de engenheiro'; marco = $true; sub = 'Por que a máquina parou?'; d = @(
+    @{ t = 'Stress'; depois = 'Roda d''água'; marco = $true; sub = 'Por que a máquina parou?'; d = @(
         '{image:create:textures/item/goggles.png width:32 height:32 align:center}'
         'Cada máquina gasta &eesforço&r (SU) e cada fonte de giro aguenta um tanto de SU. Passou do limite, &ctudo para&r.'
         ''
         'Ponha mais fontes de giro ou baixe a velocidade. O &emedidor de stress&r mostra quanto da rede está em uso.'
         ''
         'Objetivo: fazer um medidor de stress.'
-    ); item = 'create:stressometer' }
+    ); item = 'create:stressometer'; p = 'create:shaft'; n = 4 }
     @{ t = 'Velocímetro'; depois = 'Stress'; d = @(
         'O &evelocímetro&r mostra a velocidade do giro em RPM. Coloque em um eixo da rede e olhe com os óculos.'
         ''
@@ -104,7 +110,9 @@
         'Objetivo: fazer um câmbio.'
     ); item = 'create:gearshift' }
     @{ t = 'Correia'; depois = 'Stress'; opcional = $true; d = @(
-        'A &ecaixa de correia&r leva o giro para os lados sem engrenagem. A versão ajustável muda a velocidade com redstone.'
+        'A &ecaixa de correia&r leva o giro para os lados sem engrenagem. Coloque duas ou mais encostadas em linha para passar a rotação.'
+        ''
+        'Use a &echave inglesa&r para girar uma delas em 90 graus. A versão ajustável muda a velocidade com redstone.'
         ''
         'Objetivo: 2 caixas de correia.'
     ); item = 'create:encased_chain_drive'; q = 2 }

@@ -7,7 +7,7 @@
         'Em &eControles&r, na categoria &eInventory Essentials&r, há teclas para ordenar o inventário, repor e despejar itens no baú. Escolha as suas.'
         ''
         'Clique em &aConcluir&r.'
-    ) }
+    ); p = 'minecraft:leather'; n = 4 }
     @{ t = 'Mochila'; depois = 'Arrumar o inventário'; marco = $true; sub = 'Sophisticated Backpacks'; d = @(
         'A &emochila&r é um baú que vai com você. Receita: 1 baú, 4 couros e 4 fios na mesa de trabalho.'
         'Ela fica no espaço &eCostas&r (Curios). Abra com a tecla &eAbrir Mochila&r (veja em Controles) ou clique com o botão direito segurando ela.'
@@ -27,8 +27,10 @@
         ''
         'Objetivo: 1 melhoria de coleta.'
     ); item = 'sophisticatedbackpacks:pickup_upgrade' }
-    @{ t = 'Ímã'; depois = 'Base de melhoria'; d = @(
-        'O &eMódulo de Ímã&r puxa itens de longe para a mochila. Ótimo para minerar e caçar.'
+    @{ t = 'Ímã'; depois = 'Coletar sozinho'; d = @(
+        'O &eMódulo de Ímã&r puxa itens de longe direto para a mochila, sendo uma evolução do &eMódulo de Coleta&r.'
+        ''
+        'Ele é ótimo para minerar e caçar. Aperte &eR&r no item para ver a receita.'
         ''
         'Objetivo: 1 melhoria de ímã.'
     ); item = 'sophisticatedbackpacks:magnet_upgrade' }
@@ -60,12 +62,12 @@
         ''
         'Objetivo: 1 mochila de ferro.'
     ); item = 'sophisticatedbackpacks:iron_backpack'; p = 'minecraft:gold_ingot'; n = 4 }
-    @{ t = 'Mochila de diamante'; depois = 'Mochila maior'; marco = $true; sub = 'Nível máximo'; d = @(
+    @{ t = 'Mochila de diamante'; sacola = 'epica'; depois = 'Mochila maior'; marco = $true; sub = 'Nível máximo'; d = @(
         'A mochila de diamante tem muito espaço. Ela sai da de ouro com 8 diamantes em volta. A de netherite vem da de diamante na mesa de ferraria.'
         'Dica: o &eMódulo de Empilhamento&r faz cada casa guardar mais itens por pilha (base do módulo e 8 blocos de ferro).'
         ''
         'Objetivo: 1 mochila de diamante.'
-    ); item = 'sophisticatedbackpacks:diamond_backpack' }
+    ); item = 'sophisticatedbackpacks:diamond_backpack'; p = 'minecraft:diamond'; n = 1 }
     @{ t = 'Baú que cresce'; marco = $true; depois = 'Arrumar o inventário'; sub = 'Sophisticated Storage'; d = @(
         'Os &ebaús e barris&r do Sophisticated Storage aceitam módulos como a mochila (coleta, filtro, compactação).'
         'Para subir de nível, faça a &eAtualização de Nível Básico para Ferro&r (8 barras de ferro e 1 alavanca) e clique com ela no baú colocado. Os itens continuam dentro.'
@@ -89,7 +91,7 @@
         'Aperte &eR&r no baú para ver as receitas dos outros níveis.'
         ''
         'Objetivo: 1 baú de ferro.'
-    ); item = 'ironchest:iron_chest' }
+    ); item = 'ironchest:iron_chest'; p = 'minecraft:gold_ingot'; n = 4 }
     @{ t = 'Terminal de itens'; depois = 'Arrumar o inventário'; marco = $true; sub = 'Tom''s Simple Storage'; d = @(
         'Muitos baús? O &eTerminal de Armazenamento&r mostra &atodos os itens dos baús ligados&r em uma tela só, com busca.'
         'Como montar: um &eConector de Inventário&r encostado nos baús, ligado por &eCabos de Inventário&r até o terminal. Aperte &eR&r em cada um para ver as receitas.'
@@ -108,13 +110,16 @@
         'Objetivo: 1 terminal de criação.'
     ); item = 'toms_storage:crafting_terminal' }
     @{ t = 'Terminal sem fio'; depois = 'Terminal de itens'; opcional = $true; d = @(
-        'O &eTerminal Sem Fio&r aumenta o alcance para abrir o terminal da rede. Passe o mouse sobre ele para ver o alcance.'
-        'A tecla &eAlt + B&r abre o terminal. A versão avançada se liga a um terminal com Shift e botão direito nele.'
+        'O &eTerminal Sem Fio&r aumenta a distância de onde você consegue abrir o terminal da rede. Passe o mouse sobre ele para ver o alcance.'
+        ''
+        'A versão avançada (&eAdvanced Wireless Terminal&r) se liga a um terminal com &eShift + botão direito&r e abre por uma tecla configurada em &eControles&r. Aperte &eR&r no item para ver a receita.'
         ''
         'Objetivo: 1 terminal sem fio.'
     ); item = 'toms_storage:wireless_terminal' }
     @{ t = 'Barril de ferro'; depois = 'Baú que cresce'; d = @(
-        'Barris e baús do Sophisticated Storage sobem de nível: cobre, ferro, ouro, diamante e netherita. O barril de ferro leva 8 barras de ferro em volta de um barril comum.'
+        'Barris e baús do Sophisticated Storage sobem de nível: cobre, ferro, ouro, diamante e netherita.'
+        ''
+        'O barril de ferro precisa de um barril do próprio &eSophisticated Storage&r como base (um barril comum precisa ser combinado com uma alavanca antes). Aperte &eR&r no item para ver a receita.'
         ''
         'Objetivo: 1 barril de ferro.'
     ); item = 'sophisticatedstorage:iron_barrel' }
@@ -124,10 +129,12 @@
         'Objetivo: 1 fita de empacotar.'
     ); item = 'sophisticatedstorage:packing_tape' }
     @{ t = 'Controlador'; depois = 'Barril de ferro'; marco = $true; sub = 'Organiza tudo sozinho'; d = @(
-        'O &eControlador de Armazenamento&r junta os baús e barris dentro do alcance dele: coloque itens nele e eles vão para onde cabem. Aperte &eR&r no item para ver a receita.'
+        'O &eControlador de Armazenamento&r gerencia os baús e barris conectados a ele em sequência (encostados uns nos outros ou ligados com &eStorage Connector&r).'
+        ''
+        'Coloque itens no controlador para guardá-los automaticamente onde houver espaço. Aperte &eR&r no item para ver a receita.'
         ''
         'Objetivo: 1 controlador.'
-    ); item = 'sophisticatedstorage:controller' }
+    ); item = 'sophisticatedstorage:controller'; p = 'minecraft:redstone'; n = 8 }
     @{ t = 'Baú de diamante'; depois = 'Baú de ferro'; d = @(
         'Os baús do Iron Chests vão do ferro ao &ediamante&r, depois &ecristal&r e &eobsidiana&r. O de diamante sai do de ouro (aperte &eR&r para ver).'
         ''

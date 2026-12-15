@@ -7,7 +7,7 @@
         'Depois: &e1 tábua de carvalho&r em cima, &e1 estampa&r no meio e &e1 tábua&r embaixo. Pronto, uma &ePorta de Chalé de Carvalho&r.'
         ''
         'Objetivo: 1 porta de casa de campo.'
-    ); item = 'mcwdoors:oak_cottage_door' }
+    ); item = 'mcwdoors:oak_cottage_door'; p = 'minecraft:oak_planks'; n = 16 }
     @{ t = 'Porta de celeiro'; depois = 'Porta nova'; d = @(
         'A &ePorta de Celeiro de Carvalho&r é larga e rústica.'
         ''
@@ -137,7 +137,7 @@
         'Para usar: carregue com uma máquina de energia, &eShift + botão direito&r em um bloco para escolher o que construir, e botão direito para colocar. O jogo avisa &eGadget sem energia!&r se faltar. Segure &eShift + Y&r para abrir as configurações.'
         ''
         'Objetivo: 1 gadget de construção.'
-    ); item = 'buildinggadgets2:gadget_building' }
+    ); item = 'buildinggadgets2:gadget_building'; p = 'minecraft:redstone'; n = 8 }
     @{ t = 'Livro dos gadgets'; depois = 'Gadget de construção'; opcional = $true; sub = 'Tutorial do Building Gadgets'; d = @(
         'O livro tem os capítulos &eGadgets&r, &eModos&r, &eMecânicas&r e &eModelos&r.'
         ''

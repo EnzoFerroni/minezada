@@ -1,0 +1,12 @@
+name = "Mystical Delight"
+filename = "mysticaldelight-2.0.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8992/630/mysticaldelight-2.0.0.jar"
+hash-format = "sha1"
+hash = "8ef71fde83235f58aeb27b82d0ad4daa0471d082"
+
+[update.curseforge]
+project-id = 1342057
+file-id = 8992630

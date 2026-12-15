@@ -5,7 +5,7 @@
         'Neste capítulo você vê os geradores e a turbina. Os reatores têm capítulo próprio, o &aMekanism 5: reatores&r.'
         ''
         'Quando terminar de ler, clique em &aConcluir&r.'
-    ) }
+    ); p = 'minecraft:copper_ingot'; n = 4 }
     @{ t = 'Gerador de calor'; depois = 'Geradores do Mekanism'; sub = 'Primeira energia'; d = @(
         'O &egerador de calor&r queima combustível sólido, como carvão, e também funciona com &elava&r. É a primeira fonte de &benergia&r do Mekanism.'
         ''
@@ -36,12 +36,14 @@
     @{ t = 'Gerador a gás'; depois = 'Gerador de calor'; marco = $true; sub = 'Hidrogênio ou etileno'; d = @(
         'O &egerador a gás&r queima &bhidrogênio&r (do separador eletrolítico) ou &betileno&r, que rende muito mais.'
         ''
-        'Cuidado: separar a água gasta mais &benergia&r do que o hidrogênio devolve. O etileno vale a pena.'
+        'Cuidado: separar a água gasta mais &benergia&r do que o hidrogênio devolve. Para fazer &betileno&r, use a &ecâmara de reação pressurizada&r (aperte &eR&r no etileno).'
         ''
         'Objetivo: fazer o gerador a gás.'
-    ); item = 'mekanismgenerators:gas_burning_generator' }
+    ); item = 'mekanismgenerators:gas_burning_generator'; p = 'mekanism:ingot_steel'; n = 4 }
     @{ t = 'Caldeira'; depois = 'Gerador a gás'; d = @(
-        'A &ecaldeira&r esquenta &bágua&r e faz &bvapor&r, que gira a turbina. Ela é feita de blocos: carcaça, válvula e elementos de superaquecimento.'
+        'A &ecaldeira&r esquenta &bágua&r e faz &bvapor&r para a turbina. Ela usa carcaça, válvula, elementos de superaquecimento e uma camada fechada de &edispersor de pressão&r (aperte &eR&r nos blocos).'
+        ''
+        'Para aquecer a água, ligue um &eaquecedor resistivo&r com &econdutor termodinâmico&r em uma válvula da caldeira junto com a &bágua&r.'
         ''
         'Objetivo: fazer a carcaça da caldeira.'
     ); item = 'mekanism:boiler_casing' }
@@ -52,7 +54,7 @@
         'Ela se monta peça por peça: as próximas missões mostram cada uma. Aperte &eR&r no bloco para abrir a receita.'
         ''
         'Objetivo: fazer a carcaça da turbina.'
-    ); item = 'mekanismgenerators:turbine_casing' }
+    ); item = 'mekanismgenerators:turbine_casing'; p = 'mekanism:ingot_steel'; n = 4 }
     @{ t = 'Pás da turbina'; depois = 'Turbina industrial'; d = @(
         'As &epás&r ficam penduradas no rotor e é nelas que o vapor empurra. Mais pás, mais &benergia&r.'
         ''

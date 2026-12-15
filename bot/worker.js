@@ -8,6 +8,7 @@ const WATTS_PC_LIGADO = 20       // abaixo disso o PC esta desligado (a tomada f
 const ESPERA_USO = 120           // segundos entre dois /ligar ou /desligar da mesma pessoa
 const PEDIDO_VALE = 900          // pedido some depois de 15 min sem host buscar
 const HOST_VALE = 600            // sem noticia do host em 10 min: considera fechado
+const SERVIDOR = 'https://mc.minezada.dpdns.org' // rota do tunel: responde 101 so com o servidor aberto
 const enc = new TextEncoder()
 
 const hex = (b) => [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, '0')).join('')
@@ -66,6 +67,12 @@ async function hosts(env) {
   }
   return r
 }
+// Conferencia sem depender do bot do host: o tunel so aceita o WebSocket com o servidor aberto.
+async function abertoPeloTunel() {
+  const r = await fetch(SERVIDOR, { headers: { upgrade: 'websocket' }, signal: AbortSignal.timeout(8000) }).catch(() => null)
+  if (r?.webSocket) { r.webSocket.accept(); r.webSocket.close() }
+  return r?.status === 101
+}
 const pedir = (env, host, acao, quem) => env.BOT.put(`pedido:${host}`, JSON.stringify({ acao, quem, t: Date.now() }), { expirationTtl: PEDIDO_VALE })
 
 async function discord(env, caminho, metodo, corpo) {
@@ -75,6 +82,17 @@ async function discord(env, caminho, metodo, corpo) {
     headers: { authorization: `Bot ${env.BOT_TOKEN}`, 'content-type': 'application/json', 'user-agent': 'DiscordBot (https://github.com/EnzoFerroni/minezada, 1.0)' },
   })
   if (!r.ok) throw new Error(`Discord ${r.status}: ${await r.text()}`)
+  return r.json()
+}
+const noCanal = (env, content) =>
+  discord(env, `/channels/${env.CANAL}/messages`, 'POST', { content, allowed_mentions: { parse: [] } })
+// Mensagem privada ao dono quando outra pessoa usa o bot. Falha (privado fechado) nao atrapalha o comando.
+async function avisarDono(env, quem, content) {
+  if (quem === env.DONO) return
+  try {
+    const { id } = await discord(env, '/users/@me/channels', 'POST', { recipient_id: env.DONO })
+    await discord(env, `/channels/${id}/messages`, 'POST', { content, allowed_mentions: { parse: [] } })
+  } catch (e) { console.log(`privado: ${e.message}`) }
 }
 const responderDepois = (env, i, content) =>
   discord(env, `/webhooks/${env.APPLICATION_ID}/${i.token}/messages/@original`, 'PATCH', { content, allowed_mentions: { parse: [] } })
@@ -84,6 +102,7 @@ async function ligar(env, i, quem) {
   try {
     const abertos = Object.entries(await hosts(env)).filter(([, h]) => h.rodando)
     if (abertos.length) return await responderDepois(env, i, `O servidor ja esta aberto (${abertos[0][0]}).`)
+    if (await abertoPeloTunel()) return await responderDepois(env, i, 'O servidor ja esta aberto.')
     const t = await tomada(env)
     const pcVivo = (await hosts(env)).pc
     if (pcVivo || (t.ligada && t.watts >= WATTS_PC_LIGADO)) {
@@ -97,12 +116,14 @@ async function ligar(env, i, quem) {
           { type: 2, style: 4, label: 'Recusar', custom_id: `recusar:${quem}` },
         ] }],
       })
+      await avisarDono(env, quem, `<@${quem}> quer abrir o servidor e o PC esta ligado. Responda em <#${env.CANAL}>.`)
       return await responderDepois(env, i, 'O PC do dono esta em uso. Perguntei a ele no canal.')
     }
     await pedir(env, 'pc', 'ligar', quem)
     if (t.ligada) { await t.mudar(false); await dormir(5000) }
     await t.mudar(true)
     await responderDepois(env, i, `<@${quem}> ligou o PC. O servidor abre em uns 5 minutos.`)
+    await avisarDono(env, quem, `<@${quem}> ligou o PC para abrir o servidor.`)
   } catch (e) {
     await responderDepois(env, i, `Deu erro: ${e.message}`).catch(() => {})
   }
@@ -142,11 +163,12 @@ async function comando(env, i, ctx) {
   if (nome === 'estado') {
     const h = await hosts(env)
     const abertos = Object.keys(h).filter((n) => h[n].rodando)
+    const fora = !abertos.length && await abertoPeloTunel()
     const t = await tomada(env).catch(() => null)
     const pc = !t ? 'nao consegui ler a tomada' : t.ligada && t.watts >= WATTS_PC_LIGADO ? 'ligado' : 'desligado'
     const bloq = (await env.BOT.get('bloqueado')) ? 'sim' : 'nao'
     const gente = abertos.length && h[abertos[0]].jogadores >= 0 ? `, ${h[abertos[0]].jogadores} jogando` : ''
-    return msg(`Servidor: ${abertos.length ? 'aberto (' + abertos.join(', ') + gente + ')' : 'fechado'}. PC: ${pc}. Bloqueado: ${bloq}.`, true)
+    return msg(`Servidor: ${abertos.length ? 'aberto (' + abertos.join(', ') + gente + ')' : fora ? 'aberto (sem noticia do bot do host)' : 'fechado'}. PC: ${pc}. Bloqueado: ${bloq}.`, true)
   }
 
   if (!dono) {
@@ -169,6 +191,7 @@ async function comando(env, i, ctx) {
     if (n !== 0) return json({ type: 4, data: { flags: 64, content: n > 0 ? `Tem ${n} jogando. Fechar mesmo assim?` : 'Nao sei quantos estao jogando. Fechar mesmo assim?',
       components: [{ type: 1, components: [{ type: 2, style: 4, label: 'Fechar mesmo assim', custom_id: `forcar:${alvo}` }] }] } })
     await pedir(env, alvo, 'desligar', quem)
+    ctx.waitUntil(avisarDono(env, quem, `<@${quem}> pediu para fechar o servidor (${alvo}).`))
     return msg(`<@${quem}> pediu para fechar o servidor${n > 0 ? ` com ${n} jogando` : ''}. Ele salva e fecha em ate 1 minuto.`)
   }
   return msg('Comando desconhecido.', true)
@@ -190,9 +213,19 @@ async function botao(env, i) {
   return json({ type: 7, data: { content: `Abrindo no ${host.toUpperCase()} (pedido de <@${pediu}>). Uns 5 minutos.`, components: [], allowed_mentions: { parse: [] } } })
 }
 
-// Host pergunta: ?nome=pc|mac&rodando=0|1&jogadores=N (-1 = nao sabe). Resposta: {"acao": "ligar" | "desligar" | "forcar" | null}.
+// Avisa no canal quando o servidor termina de abrir e quando fecha. KV "aberto" = host do ultimo aviso.
+// Uma chave so: o PC que volta de uma queda nao anuncia "fechado" com o servidor aberto no Mac.
+async function anunciar(env, nome, rodando, pronto) {
+  const atual = (await env.BOT.get('aberto')) ?? ''
+  const novo = rodando && pronto ? nome : !rodando && atual === nome ? '' : atual
+  if (novo === atual) return
+  await env.BOT.put('aberto', novo)
+  await noCanal(env, novo ? `Servidor aberto (${nome}), podem entrar.` : 'Servidor fechado.')
+}
+
+// Host pergunta: ?nome=pc|mac&rodando=0|1&pronto=0|1&jogadores=N (-1 = nao sabe). Resposta: {"acao": "ligar" | "desligar" | "forcar" | null}.
 // "desligar" o host so cumpre com 0 jogadores; "forcar" (so o dono) fecha mesmo com gente.
-async function host(req, env) {
+async function host(req, env, ctx) {
   const auth = req.headers.get('authorization') ?? ''
   if (!(await iguais(auth, `Bearer ${env.HOST_TOKEN}`))) return json({ erro: 'sem permissao' }, 401)
   const u = new URL(req.url)
@@ -206,6 +239,7 @@ async function host(req, env) {
   if (!antes || antes.rodando !== rodando || antes.jogadores !== jogadores || Date.now() - antes.t > 300000) {
     await env.BOT.put(`host:${nome}`, JSON.stringify({ t: Date.now(), rodando, jogadores }), { expirationTtl: HOST_VALE })
   }
+  ctx.waitUntil(anunciar(env, nome, rodando, u.searchParams.get('pronto') === '1').catch((e) => console.log(`aviso: ${e.message}`)))
   const p = await env.BOT.get(`pedido:${nome}`, 'json')
   if (p) await env.BOT.delete(`pedido:${nome}`)
   return json({ acao: p?.acao ?? null, quem: p?.quem ?? null })
@@ -214,7 +248,7 @@ async function host(req, env) {
 export default {
   async fetch(req, env, ctx) {
     const u = new URL(req.url)
-    if (u.pathname === '/host' && req.method === 'GET') return host(req, env)
+    if (u.pathname === '/host' && req.method === 'GET') return host(req, env, ctx)
     if (u.pathname !== '/' || req.method !== 'POST') return new Response('', { status: 404 })
     const corpo = await req.text()
     if (!(await assinaturaOk(req, corpo, env))) return new Response('assinatura invalida', { status: 401 })

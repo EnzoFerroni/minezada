@@ -7,7 +7,7 @@
         'Dica: guarde os blocos de minério em vez de derreter. Eles valem mais depois.'
         ''
         'Quando terminar de ler, clique em &aConcluir&r.'
-    ) }
+    ); p = 'minecraft:redstone'; n = 8 }
     @{ t = 'Energia ligada'; depois = 'Por que processar minério'; d = @(
         'Sem &benergia&r, nenhuma máquina do Mekanism trabalha. Ligue um gerador (capítulo &aMekanism 4: geradores&r) ou o alternador do Create na máquina com &ecabos universais&r.'
         ''
@@ -22,7 +22,7 @@
         'Objetivo: fazer a câmara de enriquecimento.'
     ); item = 'mekanism:enrichment_chamber'; p = 'mekanism:basic_universal_cable'; n = 8 }
     @{ t = 'Pó de ferro'; depois = 'Nível 1: dobrar'; d = @(
-        'Teste a câmara: ponha minério de ferro bruto e espere o &epó de ferro&r sair.'
+        'Teste a câmara: cada &ebloco de minério&r vira &e2 pós&r, mas se usar &eferro bruto&r coloque de &e3 em 3&r para virar 4 pós.'
         ''
         'Objetivo: 16 pós de ferro.'
     ); item = 'mekanism:dust_iron'; q = 16 }
@@ -34,12 +34,16 @@
     @{ t = 'Água e bomba'; depois = 'Pó de ferro'; d = @(
         'Os próximos níveis usam &bgás&r. O primeiro gás vem da &bágua&r.'
         ''
-        'A &ebomba elétrica&r, em cima de uma fonte de água, puxa água sem acabar. Uma piscina de 3x3 de fontes basta.'
+        'A &ebomba elétrica&r precisa de &benergia&r e, em cima de uma piscina 3x3 de fontes, puxa água sem acabar.'
+        ''
+        'Leve a água ao separador usando &ecanos mecânicos&r (aperte &eR&r no item).'
         ''
         'Objetivo: fazer a bomba elétrica.'
     ); item = 'mekanism:electric_pump' }
     @{ t = 'Oxigênio'; depois = 'Água e bomba'; d = @(
         'O &eseparador eletrolítico&r quebra &bágua&r em &bhidrogênio&r (sai de um lado) e &boxigênio&r (sai do outro).'
+        ''
+        'Se o &bhidrogênio&r encher sem uso, a máquina trava: abra a tela dela e mude o hidrogênio para &eDespejar Excesso&r.'
         ''
         'Gás anda em &etubos pressurizados&r, não em cabos. Use o configurador para ver a cor de cada saída.'
         ''
@@ -52,7 +56,7 @@
         'Os pedaços vão para o triturador (viram pó sujo) e depois para a câmara de enriquecimento (viram pó). O pó na fornalha vira lingote.'
         ''
         'Objetivo: fazer a câmara de purificação.'
-    ); item = 'mekanism:purification_chamber' }
+    ); item = 'mekanism:purification_chamber'; p = 'minecraft:raw_iron'; n = 8 }
     @{ t = 'Pedaços de ferro'; depois = 'Nível 2: triplicar'; d = @(
         'Ligue o tubo de oxigênio na câmara de purificação e ponha minério de ferro.'
         ''
@@ -77,12 +81,13 @@
     ); item = 'mekanism:chemical_infuser' }
     @{ t = 'Nível 3: quadruplicar'; depois = 'Infusor químico'; marco = $true; sub = '4 lingotes por minério'; d = @(
         '{image:mekanism:textures/block/chemical_injection_chamber/front.png width:48 height:48 align:center}'
+        ''
         'A &ecâmara de injeção química&r usa &bcloreto de hidrogênio&r e faz &equatro fragmentos&r por minério. Os fragmentos seguem para a purificação e o resto da linha.'
         ''
-        'O caminho do cloro (salmoura) está no JEI: aperte &eR&r no cloro.'
+        'Para fazer &bcloro&r, monte a estrutura &ePlanta de Evaporação Térmica&r (aperte &eR&r nos blocos) para gerar &bsalmoura&r e passe no &eseparador eletrolítico&r.'
         ''
         'Objetivo: fazer a câmara de injeção química.'
-    ); item = 'mekanism:chemical_injection_chamber' }
+    ); item = 'mekanism:chemical_injection_chamber'; p = 'minecraft:raw_iron'; n = 8 }
     @{ t = 'Fragmentos de ferro'; depois = 'Nível 3: quadruplicar'; d = @(
         'Ponha minério de ferro na câmara de injeção e ligue o gás. Saem &efragmentos&r em vez de pedaços.'
         ''
@@ -95,12 +100,14 @@
         'Precisa de &bácido sulfúrico&r e muita &benergia&r. É projeto de base grande: veja a cadeia no JEI.'
         ''
         'Objetivo: fazer o cristalizador químico.'
-    ); item = 'mekanism:chemical_crystallizer' }
+    ); item = 'mekanism:chemical_crystallizer'; p = 'minecraft:raw_iron'; n = 8 }
     @{ t = 'Cristais de ferro'; depois = 'Nível 4: quintuplicar'; opcional = $true; d = @(
-        'Cada cristal vai à fornalha ou ao triturador e vira lingote. É o melhor rendimento do Mekanism.'
+        'O cristal não vai direto para a fornalha: ele ainda passa por toda a linha (&ecâmara de injeção química&r, &ecâmara de purificação&r, &etriturador&r e &ecâmara de enriquecimento&r) antes da &efornalha&r para virar lingote.'
+        ''
+        'É o melhor rendimento do Mekanism.'
         ''
         'Objetivo: 20 cristais de ferro.'
-    ); item = 'mekanism:crystal_iron'; q = 20 }
+    ); item = 'mekanism:crystal_iron'; q = 20; motivoQ = 'a linha faz cristais sozinha' }
     @{ t = 'Fábrica de enriquecimento'; depois = 'Linha automática'; opcional = $true; d = @(
         'O &einstalador de nível&r transforma a câmara em &efábrica&r: vários minérios ao mesmo tempo.'
         ''

@@ -5,7 +5,7 @@
         'Todas precisam de giro. Se uma máquina não funcionar, confira a rede com os óculos (capítulo &aCreate 1&r).'
         ''
         'Quando terminar de ler, clique em &aConcluir&r.'
-    ) }
+    ); p = 'create:andesite_alloy'; n = 8 }
     @{ t = 'Depósito'; depois = 'Primeiras máquinas'; d = @(
         'O &edepósito&r segura itens embaixo das máquinas, como uma mesa. Clique com um item para pôr e com a mão vazia para tirar.'
         ''
@@ -17,12 +17,12 @@
         'Aperte &eW&r na prensa para ver o Ponder.'
         ''
         'Objetivo: fazer uma prensa.'
-    ); item = 'create:mechanical_press' }
+    ); item = 'create:mechanical_press'; p = 'minecraft:iron_ingot'; n = 8 }
     @{ t = 'Chapa de ferro'; depois = 'Prensa'; d = @(
         'Jogue um lingote de ferro no depósito sob a prensa. Faça bastante: as chapas são a base do Create.'
         ''
         'Objetivo: 16 chapas de ferro.'
-    ); item = 'create:iron_sheet'; q = 16; p = 'minecraft:iron_ingot'; n = 16 }
+    ); item = 'create:iron_sheet'; q = 16 }
     @{ t = 'Chapa de ouro'; depois = 'Chapa de ferro'; opcional = $true; d = @(
         'A chapa de ouro serve no &emecanismo de precisão&r, lá na era do latão.'
         ''
@@ -34,14 +34,16 @@
         'Ela é feita de &ealga seca&r. Veja a receita no JEI com &eR&r.'
         ''
         'Objetivo: 4 esteiras.'
-    ); item = 'create:belt_connector'; q = 4 }
+    ); item = 'create:belt_connector'; q = 4; p = 'minecraft:dried_kelp'; n = 4 }
     @{ t = 'Funil'; depois = 'Esteira'; d = @(
         'O &efunil&r põe itens em esteiras e baús e tira de volta. Ponha ele ao lado de um baú, olhando para a esteira.'
         ''
         'Objetivo: 2 funis.'
     ); item = 'create:andesite_funnel'; q = 2 }
     @{ t = 'Calha'; depois = 'Funil'; d = @(
-        'A &ecalha&r é um cano de itens: leva para baixo e, com giro, também para cima.'
+        'A &ecalha&r é um cano de itens: leva para baixo sozinha.'
+        ''
+        'Para subir itens por ela, coloque um &eventilador&r em cima ou embaixo, soprando para cima.'
         ''
         'Objetivo: 4 calhas.'
     ); item = 'create:chute'; q = 4 }
@@ -62,7 +64,7 @@
         'Veja cada receita no JEI, aba &eVentilador&r.'
         ''
         'Objetivo: fazer um ventilador.'
-    ); item = 'create:encased_fan' }
+    ); item = 'create:encased_fan'; p = 'minecraft:wheat'; n = 8 }
     @{ t = 'Massa e pão'; depois = 'Ventilador'; opcional = $true; d = @(
         'Farinha do moedor com água dá &emassa&r. O ventilador com fogo assa a massa e vira pão: uma fazenda de pão sem tocar em nada.'
         ''
@@ -86,7 +88,9 @@
         'Objetivo: fazer uma super cola.'
     ); item = 'create:super_glue' }
     @{ t = 'Pistão mecânico'; depois = 'Cola'; d = @(
-        'O &epistão mecânico&r empurra uma estrutura inteira para a frente e para trás. Use &eextensões de pistão&r para ir mais longe.'
+        'O &epistão mecânico&r empurra uma estrutura inteira para a frente e para trás.'
+        ''
+        'Coloque &eextensões de pistão&r atrás dele para funcionar: sem elas o pistão não se move, e o tamanho da fila define o alcance.'
         ''
         'Objetivo: fazer um pistão mecânico.'
     ); item = 'create:mechanical_piston' }

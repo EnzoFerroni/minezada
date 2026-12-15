@@ -5,14 +5,14 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "create:white_sail" }
 	id: "04343213DE8E6C66"
-	order_index: 38
+	order_index: 43
 	quest_links: [
 		{ id: "3C7FCEBD2ADABBB1", linked_quest: "743F2D5CC50C160E", x: 2d, y: 0d }
 	]
 	quests: [
 		{
 			id: "547F60397016055A"
-			rewards: [{ id: "7B1B2ED0A7A1DB0E", type: "xp", xp: 500 }, { id: "0FF556D429B423CB", table_id: 4641684571452036406L, type: "choice" }]
+			rewards: [{ id: "7B1B2ED0A7A1DB0E", type: "xp", xp: 500 }, { id: "385493975653EB46", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "0FF556D429B423CB", item: { count: 4, id: "create:white_sail" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "67B6737ACC269D8B", type: "checkmark" }]

@@ -1,0 +1,13 @@
+{
+	id: "24AC378BDFAA2D26"
+	loot_crate: { color: 5614335, drops: { boss: 0, monster: 0, passive: 0 }, glow: false, item_name: "Sacola rara: Aventura", string_id: "minezada_aventura_rara_4" }
+	loot_size: 2
+	order_index: 9
+	rewards: [
+		{ count: 6, id: "1F4D6BCC772AC7A8", item: { count: 1, id: "minecraft:ender_pearl" }, weight: 10.0f }
+		{ count: 2, id: "6418C0BF378D2CFB", item: { count: 1, id: "minecraft:golden_apple" }, weight: 10.0f }
+		{ count: 2, id: "2FD2396D754CE0E4", item: { count: 1, id: "minecraft:diamond" }, weight: 10.0f }
+		{ count: 16, id: "42C6254F66CC0D07", item: { count: 1, id: "minecraft:experience_bottle" }, weight: 10.0f }
+		{ count: 1, id: "173ABF60A0B12A9B", item: { count: 1, id: "naturescompass:naturescompass" }, weight: 10.0f }
+	]
+}
