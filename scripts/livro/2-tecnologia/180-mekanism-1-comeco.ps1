@@ -100,4 +100,9 @@
         ''
         'Objetivo: fazer a fábrica de fundição básica.'
     ); item = 'mekanism:basic_smelting_factory' }
+    @{ t = 'Paxel de ósmio'; depois = 'O que é o Mekanism'; opcional = $true; sub = 'Mekanism Tools'; d = @(
+        'O &epaxel&r junta picareta, machado e pá. Há armaduras e ferramentas para cada metal do Mekanism.'
+        ''
+        'Objetivo: fazer 1 paxel de ósmio.'
+    ); item = 'mekanismtools:osmium_paxel' }
 ) }

@@ -609,6 +609,35 @@
 	quest.0BC54B4648036CF1.quest_desc: ["Para tirar &eFilé de Peixe Cru&r, faça uma &efaca de filé&r (existe de madeira, pedra, ferro e outras) e combine com um peixe na mesa de trabalho.", "", "Aperte &eR&r no Filé de Peixe Cru para ver como.", "", "Objetivo: 4 Filés de Peixe Cru."]
 	quest.40BBE54EED5A5184.title: "Netúnio"
 	quest.40BBE54EED5A5184.quest_desc: ["Pescando, às vezes aparece uma &eRecompensa de Netuno&r. Abra ela para achar barras de netúnio, um metal para ferramentas e armadura.", "", "Barras também vêm de 9 pepitas na mesa de trabalho.", "", "Objetivo: 1 Barra de Netúnio."]
+	chapter.4DD8502356236A51.title: "Cozinha e fazenda 4: queijo, Nether e bebidas"
+	chapter.4DD8502356236A51.chapter_subtitle: ["Fermentar, curar queijo e cozinhar no Nether"]
+	quest.1EA8FD8C6F52FDC6.title: "Cozinha avançada"
+	quest.1EA8FD8C6F52FDC6.quest_subtitle: "Comece por aqui"
+	quest.1EA8FD8C6F52FDC6.quest_desc: ["Faça antes &aCozinha e fazenda 1&r. Aqui entram bebidas, queijos e pratos do Nether.", "", "As receitas do &eCroptopia&r e do &eFarmer's Delight&r agora funcionam nas panelas um do outro.", "", "Quando terminar de ler, clique em &aConcluir&r."]
+	quest.637CAEE7FEA9F7E4.title: "Barril de fermentação"
+	quest.637CAEE7FEA9F7E4.quest_subtitle: "Brewin' And Chewin'"
+	quest.637CAEE7FEA9F7E4.quest_desc: ["O &ebarril&r fermenta ingredientes e faz bebidas, queijos e conservas. Algumas receitas pedem frio ou calor.", "", "Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 barril."]
+	quest.5D9D691EFCCEBFE0.title: "Caneca"
+	quest.5D9D691EFCCEBFE0.quest_desc: ["A &ecaneca&r recebe a bebida pronta do barril.", "", "Objetivo: fazer 1 caneca."]
+	quest.753469FDC1F5B34D.title: "Queijo"
+	quest.753469FDC1F5B34D.quest_desc: ["O barril faz uma roda de queijo &everde&r. Coloque no chão e espere &ecurar&r.", "", "Objetivo: ter 1 roda de queijo Flaxen curada."]
+	quest.1AC659790EE586C9.title: "Pizza"
+	quest.1AC659790EE586C9.quest_desc: ["Com queijo dá para fazer &epizza&r. Ela vai no chão e cada amigo pega uma fatia.", "", "Objetivo: fazer 1 pizza."]
+	quest.73896ACB65B2214B.title: "Carne seca"
+	quest.73896ACB65B2214B.quest_desc: ["A &ecarne seca&r é um lanche de viagem feito no barril.", "", "Objetivo: fazer 1 carne seca."]
+	quest.79C548104ABEF098.title: "Lombo de hoglin"
+	quest.79C548104ABEF098.quest_subtitle: "My Nether's Delight"
+	quest.79C548104ABEF098.quest_desc: ["O hoglin dá um &elombo&r próprio para cozinhar.", "", "Objetivo: ter 1 lombo de hoglin."]
+	quest.3E1F31FBA5E0663B.title: "Pimenta-bala"
+	quest.3E1F31FBA5E0663B.quest_desc: ["A &epimenta-bala&r vem de uma planta do Nether. Aperte &eU&r nela, no JEI, para ver os pratos.", "", "Objetivo: ter 1 pimenta-bala."]
+	quest.7FC502687D4E887D.title: "Forma de queijo"
+	quest.7FC502687D4E887D.quest_subtitle: "Let's Do Meadow"
+	quest.7FC502687D4E887D.quest_desc: ["A &eforma de queijo&r do Meadow transforma leite em rodas de queijo de vários tipos.", "", "Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 forma de queijo."]
+	quest.14682B94DF01C72B.title: "Fondue"
+	quest.14682B94DF01C72B.quest_desc: ["A &epanela de fondue&r serve o queijo derretido.", "", "Objetivo: fazer 1 panela de fondue."]
+	quest.57B5AF2175725D79.title: "Pratos de bichos"
+	quest.57B5AF2175725D79.quest_subtitle: "Alex's Mobs"
+	quest.57B5AF2175725D79.quest_desc: ["Os bichos do &eAlex's Mobs&r agora entram em pratos do Farmer's Delight. Procure por &e@amcdelight&r no JEI.", "", "Objetivo: cozinhar um deles e clicar em &aConcluir&r."]
 	chapter.75F494A44E62AE97.title: "Pesca 2: anzóis e tesouros"
 	chapter.75F494A44E62AE97.chapter_subtitle: ["Varas melhores, anzóis, peixes por bioma, tesouros e netúnio"]
 	quest.63B9AD0235D9035E.title: "Pesca para quem já pesca"
@@ -698,6 +727,42 @@
 	quest.65C46D5EE9D2F700.title: "Supremium desperto"
 	quest.65C46D5EE9D2F700.quest_subtitle: "O fim do mod"
 	quest.65C46D5EE9D2F700.quest_desc: ["O &eSupremium Desperto&r é o material mais forte do mod. Ele sai do &eAltar do Despertar&r: um altar, 4 pedestais do despertar e 4 receptáculos de essência em volta.", "", "Receita: um Bloco de Supremium e 4 &ePó Cognitivo&r. O pó cai ao matar o Wither ou o Dragão do End com uma arma de essência encantada com Iluminação Mística.", "", "Aperte &eR&r no Bloco de Supremium Desperto para ver tudo o que a receita pede. Desfazer o bloco dá 9 essências.", "", "Objetivo: fazer 1 Essência de Supremium Desperto."]
+	chapter.349FF9CC05BA27C3.title: "Agricultura mística 2: addons"
+	chapter.349FF9CC05BA27C3.chapter_subtitle: ["Vasos, Create, cozinha e o nível 6"]
+	quest.1596320769463733.title: "Agricultura conectada"
+	quest.1596320769463733.quest_subtitle: "Comece por aqui"
+	quest.1596320769463733.quest_desc: ["Faça antes o capítulo &aAgricultura mística&r até ter a primeira semente.", "", "Aqui as sementes se ligam aos outros mods: &evasos&r, máquinas do &eCreate&r e a cozinha do &eFarmer's Delight&r. No fim vem o &enível 6&r.", "", "Quando terminar de ler, clique em &aConcluir&r."]
+	quest.297C7628AC184CD5.title: "Semente no vaso"
+	quest.297C7628AC184CD5.quest_subtitle: "Botany Pots"
+	quest.297C7628AC184CD5.quest_desc: ["As sementes do Mystical Agriculture crescem no &evaso&r do Botany Pots.", "", "O solo do vaso precisa ser do &emesmo nível&r da semente ou maior. Exemplo: semente de nível 2 pede Terra de Prudentium.", "", "Objetivo: colher uma semente mística em um vaso e clicar em &aConcluir&r."]
+	quest.3BFCEC578D56343D.title: "Triturar no Create"
+	quest.3BFCEC578D56343D.quest_subtitle: "Create"
+	quest.3BFCEC578D56343D.quest_desc: ["As &erodas de trituração&r do Create dão mais essência por minério de Inferium e mais fragmentos por minério de Prosperidade.", "", "Semente sobrando? A &emó&r transforma cada uma em &e2 essências&r dela.", "", "Objetivo: moer uma semente e clicar em &aConcluir&r."]
+	quest.77473CD1C5AD6B79.title: "Cristal por nível"
+	quest.77473CD1C5AD6B79.quest_subtitle: "Tiered Crystals"
+	quest.77473CD1C5AD6B79.quest_desc: ["Agora cada nível de essência tem o seu &ecristal de infusão&r. Cada cristal pede o anterior na receita.", "", "Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 cristal de Inferium."]
+	quest.0B7F5A0DFC24936B.title: "Cristal de Prudentium"
+	quest.0B7F5A0DFC24936B.quest_desc: ["O próximo da fila. Aperte &eU&r no cristal, no JEI, para ver quais essências ele faz.", "", "Objetivo: fazer 1 cristal de Prudentium."]
+	quest.7CA54DE098F561E7.title: "Cristal de Supremium"
+	quest.7CA54DE098F561E7.quest_desc: ["O último cristal da fila. Antes dele vêm o de Tertium e o de Imperium.", "", "Objetivo: fazer 1 cristal de Supremium."]
+	quest.67572E5C5FBB82ED.title: "Faca de essência"
+	quest.67572E5C5FBB82ED.quest_subtitle: "Mystical Delight"
+	quest.67572E5C5FBB82ED.quest_desc: ["A &efaca de Inferium&r corta na tábua do Farmer's Delight. Há uma faca para cada nível de essência.", "", "Objetivo: fazer 1 faca de Inferium."]
+	quest.4ABFC009EED88088.title: "Torta de essência"
+	quest.4ABFC009EED88088.quest_desc: ["Cada nível de essência tem uma &etorta&r. As de nível maior dão efeitos mais fortes.", "", "Objetivo: fazer 1 torta de Inferium."]
+	quest.3692A708A74BA96E.title: "Ingredientes plantados"
+	quest.3692A708A74BA96E.quest_desc: ["O &eaglomerado de colheita&r é o material da semente que dá ingredientes de cozinha.", "", "Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 aglomerado de colheita."]
+	quest.711259CAD7887B2E.title: "Insanium"
+	quest.711259CAD7887B2E.quest_subtitle: "Mystical Agradditions"
+	quest.711259CAD7887B2E.quest_desc: ["&eInsanium&r é o nível 6, acima do Supremium.", "", "Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 Essência de Insanium."]
+	quest.48A57D974E62E656.title: "Terra de Insanium"
+	quest.48A57D974E62E656.quest_desc: ["A &eterra de Insanium&r é o melhor solo para as sementes místicas.", "", "Objetivo: ter 1 terra de Insanium."]
+	quest.10B73BC1465CD6B1.title: "Plantar Estrela do Nether"
+	quest.10B73BC1465CD6B1.quest_desc: ["Sementes de nível 6 crescem em cima de um &enúcleo&r próprio. O &enúcleo da Estrela do Nether&r é o bloco da semente de Estrela do Nether.", "", "Objetivo: fazer 1 núcleo da Estrela do Nether."]
+	quest.47915F3DB52AA9A0.title: "Paxel"
+	quest.47915F3DB52AA9A0.quest_desc: ["O &epaxel&r é picareta, machado e pá em uma ferramenta só.", "", "Objetivo: fazer 1 paxel de Inferium."]
+	quest.2D84AE3BF7C56D11.title: "Carvão de essência"
+	quest.2D84AE3BF7C56D11.quest_desc: ["O &ecarvão de Inferium&r cozinha mais itens que o carvão comum.", "", "Objetivo: fazer 1 carvão de Inferium."]
 	chapter.0681A168F2C7C697.title: "Animais"
 	chapter.0681A168F2C7C697.chapter_subtitle: ["Bichos novos, pets e dragões"]
 	quest.709A1A630889A48A.title: "Dicionário animal"
@@ -1051,6 +1116,16 @@
 	quest.64A39B816D12A19B.quest_desc: ["O &eDispositivo de Copiar e Colar&r copia uma construção e cola em outro lugar.", "", "Na &emesa de trabalho&r: &e4 lingotes de ferro&r, &e2 esmeraldas&r, &e2 pós de redstone&r e &e1 lápis-lazúli&r.", "", "Para usar, no modo &eCopiar&r: botão direito em um canto da construção e &eShift + botão direito&r no canto oposto. Troque para o modo &eColar&r, veja a prévia e clique com o botão direito. Os itens saem do seu inventário.", "", "Objetivo: 1 gadget de copiar e colar."]
 	quest.28D0C7E1182F1CC8.title: "Gadget de destruição"
 	quest.28D0C7E1182F1CC8.quest_desc: ["O &eDispositivo de Destruição&r apaga uma área de blocos de uma vez, sem devolver itens.", "", "Na &emesa de trabalho&r: &e4 lingotes de ferro&r, &e2 pérolas de Ender&r, &e2 pós de redstone&r e &e1 lápis-lazúli&r.", "", "Abra as configurações (&eShift + Y&r) para ajustar a área, depois botão direito em um bloco. Dá para desfazer.", "", "Objetivo: 1 gadget de destruição."]
+	quest.550760B2EC86C734.title: "Alçapão de celeiro"
+	quest.550760B2EC86C734.quest_subtitle: "Macaw's Trapdoors"
+	quest.550760B2EC86C734.quest_desc: ["Alçapões novos em todas as madeiras. Servem de tampa, janela ou enfeite.", "", "Objetivo: fazer 1 alçapão de celeiro de carvalho."]
+	quest.628D37D9AE2E3548.title: "Alçapão de vidro"
+	quest.628D37D9AE2E3548.quest_desc: ["Este deixa a luz passar mesmo fechado.", "", "Objetivo: fazer 1 alçapão de vidro de carvalho."]
+	quest.188ECC4E9E9EDF8A.title: "Escada compacta"
+	quest.188ECC4E9E9EDF8A.quest_subtitle: "Macaw's Stairs"
+	quest.188ECC4E9E9EDF8A.quest_desc: ["Escadas de construção que ocupam menos espaço, com &ecorrimão&r e &esacada&r combinando.", "", "Objetivo: fazer 1 escada compacta de carvalho."]
+	quest.51E7188D5F617446.title: "Corrimão"
+	quest.51E7188D5F617446.quest_desc: ["O &ecorrimão&r vai nas laterais da escada.", "", "Objetivo: fazer 1 corrimão de carvalho."]
 	chapter.0C4457EE43307267.title: "Decorar 4: cercas, luzes e festas"
 	chapter.0C4457EE43307267.chapter_subtitle: ["Cercas, luzes, caminhos e enfeites de festa"]
 	quest.189B55507FA50B8A.title: "Cerca de estacas"
@@ -1440,6 +1515,17 @@
 	quest.32543F767C50E2EA.title: "Terminal no trem"
 	quest.32543F767C50E2EA.quest_subtitle: "Contraption Terminals"
 	quest.32543F767C50E2EA.quest_desc: ["O terminal do &eTom's Storage&r funciona dentro de trens e máquinas que andam.", "", "Objetivo: usar um terminal dentro de um trem e clicar em &aConcluir&r."]
+	quest.5DFC61C4A671F5CF.title: "Plataforma de metrô"
+	quest.5DFC61C4A671F5CF.quest_subtitle: "Bells e Whistles"
+	quest.5DFC61C4A671F5CF.quest_desc: ["Peças para deixar trens e estações mais bonitos. Comece pela &eplataforma de estação&r.", "", "Objetivo: fazer 1 plataforma de estação."]
+	quest.0DE13A69D5220190.title: "Farol"
+	quest.0DE13A69D5220190.quest_desc: ["O &efarol&r vai na frente do trem.", "", "Objetivo: fazer 1 farol."]
+	quest.511BBC73DC140D77.title: "Degrau de porta"
+	quest.511BBC73DC140D77.quest_desc: ["O &edegrau&r ajuda a subir no vagão.", "", "Objetivo: fazer 1 degrau de porta de andesito."]
+	quest.0F2E286EA739BBCD.title: "Barra de apoio"
+	quest.0F2E286EA739BBCD.quest_desc: ["As &ebarras de apoio&r vão nas paredes do vagão.", "", "Objetivo: fazer 1 barra de apoio de andesito."]
+	quest.5D12AF447C543583.title: "Limpa-trilhos"
+	quest.5D12AF447C543583.quest_desc: ["O &elimpa-trilhos&r é a peça da frente da locomotiva.", "", "Objetivo: fazer 1 limpa-trilhos de metal."]
 	chapter.2C1570C5830A1593.title: "Create 6: logística"
 	chapter.2C1570C5830A1593.chapter_subtitle: ["Pacotes, estoque e entregas"]
 	quest.1BBD0EA7BF194810.title: "Logística"
@@ -1540,6 +1626,50 @@
 	quest.26B61BF733550689.title: "Recursos sem minerar"
 	quest.26B61BF733550689.quest_subtitle: "Ultimate Factory"
 	quest.26B61BF733550689.quest_desc: ["O &eUltimate Factory&r não tem bloco novo: ele dá mais receitas às máquinas do Create, para fabricar o que antes só vinha da mineração ou de monstros.", "", "&eRedstone&r: no &emisturador&r, junte 1 netherrack, 1 sílex e um pouco de lava.", "", "&ePólvora&r: no &emisturador&r, 2 carvões e 1 pó de blaze viram 3 pólvoras.", "", "&eDiamante&r: na &eprensa&r sobre uma bacia aquecida, 9 blocos de carvão e um pouco de lava têm 30% de chance de virar 1 diamante.", "", "Para ver as outras, aperte &eU&r em uma máquina do Create, no JEI.", "", "Objetivo: fabricar um desses recursos na máquina e clicar em &aConcluir&r."]
+	chapter.61EF0E66FA2FC31A.title: "Create: viagem e motores"
+	chapter.61EF0E66FA2FC31A.chapter_subtitle: ["Tubos, motores, equipamentos e chocolate"]
+	quest.77E5AD8E96DBF695.title: "Mais Create"
+	quest.77E5AD8E96DBF695.quest_subtitle: "Comece por aqui"
+	quest.77E5AD8E96DBF695.quest_desc: ["Este capítulo junta addons que usam as mesmas engrenagens do Create: &etubos de viagem&r, &emotores a combustível&r, &eequipamentos&r e uma &efábrica de chocolate&r.", "", "Escolha um ramo e siga por ele. Eles não dependem um do outro.", "", "Quando terminar de ler, clique em &aConcluir&r."]
+	quest.456FC8E376555BC7.title: "Hypertube"
+	quest.456FC8E376555BC7.quest_subtitle: "Create: Hypertubes"
+	quest.456FC8E376555BC7.quest_desc: ["O &ehypertube&r é um tubo que leva jogadores em alta velocidade.", "", "Coloque um tubo, clique nele com o botão direito segurando outro tubo e coloque o segundo. Os dois se ligam.", "", "Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 hypertube."]
+	quest.4EAC4D7D23EDE238.title: "Entrada do tubo"
+	quest.4EAC4D7D23EDE238.quest_desc: ["A &eentrada&r é por onde você entra no tubo. Ela precisa girar a pelo menos &e16 RPM&r. Quanto mais rápido gira, mais rápida é a viagem.", "", "Objetivo: fazer 1 entrada de hypertube."]
+	quest.5BBE4177744B336F.title: "Acelerador"
+	quest.5BBE4177744B336F.quest_desc: ["O &eacelerador&r aumenta a velocidade de quem passa. Clique nele com o botão direito para trocar para o modo freio.", "", "Objetivo: fazer 1 acelerador de hypertube."]
+	quest.1B679C1F900CC7B1.title: "Motor a diesel"
+	quest.1B679C1F900CC7B1.quest_subtitle: "Create: Diesel Generators"
+	quest.1B679C1F900CC7B1.quest_desc: ["O &emotor a diesel&r queima combustível líquido e gera força de rotação para as suas máquinas.", "", "Aperte &eW&r no item para ver como ligar.", "", "Objetivo: fazer 1 motor a diesel."]
+	quest.320AB8B08B10C0CE.title: "Tampa de bacia"
+	quest.320AB8B08B10C0CE.quest_desc: ["A &etampa de bacia&r fecha a bacia do Create e transforma líquidos e itens em outros líquidos, como os combustíveis feitos de plantas.", "", "Objetivo: fazer 1 tampa de bacia."]
+	quest.2BEBE01300A229EB.title: "Motor grande"
+	quest.2BEBE01300A229EB.quest_desc: ["O &emotor grande&r gera mais força que o comum.", "", "Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 motor a diesel grande."]
+	quest.55423C9DF5B6B4AF.title: "Exoesqueleto"
+	quest.55423C9DF5B6B4AF.quest_subtitle: "Create Stuff 'N Additions"
+	quest.55423C9DF5B6B4AF.quest_desc: ["O &eexoesqueleto de andesito&r é um peitoral com peças do Create. Ele é o primeiro dos equipamentos deste addon.", "", "Segure &eCtrl&r no item para ler o que ele faz.", "", "Objetivo: fazer 1 exoesqueleto de andesito."]
+	quest.395C34344949C66B.title: "Tanque de combustível"
+	quest.395C34344949C66B.quest_desc: ["Vários equipamentos deste addon gastam combustível ou água. Os &etanques&r pequenos, médios e grandes guardam esse estoque.", "", "Objetivo: fazer 1 tanque de combustível pequeno."]
+	quest.3B1DAC2D4BBEDF21.title: "Broca portátil"
+	quest.3B1DAC2D4BBEDF21.quest_desc: ["A &ebroca portátil&r é uma ferramenta de mineração movida pelas peças do Create.", "", "Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 broca portátil."]
+	quest.614EA4B02BC3FE6F.title: "Gancho"
+	quest.614EA4B02BC3FE6F.quest_desc: ["O &egancho&r puxa você até um lugar. Segure &eCtrl&r no item para ler como usar.", "", "Objetivo: fazer 1 gancho."]
+	quest.699C29017E0399B6.title: "Ímã de cobre"
+	quest.699C29017E0399B6.quest_desc: ["O &eímã de cobre&r faz parte dos equipamentos do addon. Segure &eCtrl&r no item para ler o que ele faz.", "", "Objetivo: fazer 1 ímã de cobre."]
+	quest.7E028F2BACAF2AF6.title: "Cacau em pó"
+	quest.7E028F2BACAF2AF6.quest_subtitle: "Create Confectionery"
+	quest.7E028F2BACAF2AF6.quest_desc: ["Aqui começa a &efábrica de chocolate&r. As máquinas do Create transformam cacau em &epó&r e &emanteiga&r.", "", "Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: ter 1 cacau em pó."]
+	quest.1E30D33C23725DEB.title: "Manteiga de cacau"
+	quest.1E30D33C23725DEB.quest_desc: ["A &emanteiga de cacau&r entra nos chocolates do addon.", "", "Aperte &eU&r nela, no JEI, para ver tudo o que dá para fazer.", "", "Objetivo: ter 1 manteiga de cacau."]
+	quest.5ABE1E8BC4C84B82.title: "Barra de chocolate"
+	quest.5ABE1E8BC4C84B82.quest_desc: ["Derreta, misture e molde: no fim da linha sai uma &ebarra de chocolate&r.", "", "Objetivo: fazer 1 barra de chocolate inteira."]
+	quest.642678A29669230F.title: "Marshmallow"
+	quest.642678A29669230F.quest_desc: ["O &emarshmallow&r pode ganhar cobertura de chocolate.", "", "Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 marshmallow."]
+	quest.060E1C6F2D2D774F.title: "Biscoito de gengibre"
+	quest.060E1C6F2D2D774F.quest_desc: ["A massa de gengibre vira &ebiscoito&r e também blocos para construir uma casa de doce.", "", "Objetivo: fazer 1 biscoito de gengibre."]
+	quest.18A0A9885101788C.title: "Cinzel mecânico"
+	quest.18A0A9885101788C.quest_subtitle: "Rechiseled: Create"
+	quest.18A0A9885101788C.quest_desc: ["O &ecinzel mecânico&r troca o desenho dos blocos sozinho, em uma linha de produção.", "", "Objetivo: fazer 1 cinzel mecânico."]
 	chapter.04C95C2C32D64E3D.title: "Create: Dreams and Desires"
 	chapter.04C95C2C32D64E3D.chapter_subtitle: ["Velas, máquinas e milk-shakes"]
 	quest.6BF5B515A5AC73B0.title: "Velas especiais"
@@ -1614,6 +1744,9 @@
 	quest.1E86B4A3822DC922.title: "Fábrica"
 	quest.1E86B4A3822DC922.quest_subtitle: "Várias de uma vez"
 	quest.1E86B4A3822DC922.quest_desc: ["A &efábrica de fundição&r processa vários itens ao mesmo tempo. Fica ainda melhor com melhorias de velocidade.", "", "Objetivo: fazer a fábrica de fundição básica."]
+	quest.1E3FF30F24283221.title: "Paxel de ósmio"
+	quest.1E3FF30F24283221.quest_subtitle: "Mekanism Tools"
+	quest.1E3FF30F24283221.quest_desc: ["O &epaxel&r junta picareta, machado e pá. Há armaduras e ferramentas para cada metal do Mekanism.", "", "Objetivo: fazer 1 paxel de ósmio."]
 	chapter.5706583A28DC2AD5.title: "Mekanism 2: processar minério"
 	chapter.5706583A28DC2AD5.chapter_subtitle: ["De 1 para até 5 lingotes por minério"]
 	quest.398096F2C4654F15.title: "Por que processar minério"
@@ -1867,6 +2000,12 @@
 	quest.621DB70B35FFD020.title: "Vila do Aether"
 	quest.621DB70B35FFD020.quest_subtitle: "Aether Villages"
 	quest.621DB70B35FFD020.quest_desc: ["Pelas ilhas do Aether tem uma &ecidadela&r grande, com moradores e baús.", "", "Objetivo: achar a cidadela do Aether."]
+	quest.559ABC4DFFB484C5.title: "Armadura de Moa"
+	quest.559ABC4DFFB484C5.quest_subtitle: "Protect Your Moa"
+	quest.559ABC4DFFB484C5.quest_desc: ["O seu &eMoa&r pode usar armadura. Ela vai de couro até Gravitita.", "", "Objetivo: fazer 1 armadura de Moa de ferro."]
+	quest.65A01EDAAD56EC3F.title: "Luvas do crepúsculo"
+	quest.65A01EDAAD56EC3F.quest_subtitle: "Umbral Skies"
+	quest.65A01EDAAD56EC3F.quest_desc: ["O &eUmbral Skies&r faz luvas do Aether com materiais da &eTwilight Forest&r.", "", "Objetivo: fazer 1 par de luvas de Ironwood."]
 	chapter.0FE52597AAC5D12A.title: "Deep Aether"
 	chapter.0FE52597AAC5D12A.chapter_subtitle: ["Mais biomas, bichos e uma masmorra nova no Aether"]
 	quest.2831C726BF3D218F.title: "O que é o Deep Aether"
@@ -2105,6 +2244,9 @@
 	quest.27A76541B900CE62.quest_desc: ["O &erastejador estelar&r (Star Crawler) é um bicho que nasce na Lua, no bioma Lunar Wastelands.", "", "Chegue perto com cuidado e olhe para um. Ele vive sem oxigênio.", "", "Objetivo: olhar para um rastejador estelar."]
 	quest.624E7920FAAD6862.title: "Vila lunar"
 	quest.624E7920FAAD6862.quest_desc: ["Os &elunarianos&r têm vilas grandes e subterrâneas na Lua, no bioma Lunar Wastelands. Eles vivem sem oxigênio e trocam itens como aldeões.", "", "Se não achar, procure em outro lugar da Lua. Esta missão é opcional.", "", "Objetivo: achar uma vila lunar."]
+	quest.3DA3333CB7C5BDDD.title: "Carregador de combustível"
+	quest.3DA3333CB7C5BDDD.quest_subtitle: "Giselle Addon"
+	quest.3DA3333CB7C5BDDD.quest_desc: ["O &ecarregador de combustível&r abastece o foguete por você.", "", "Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 carregador de combustível."]
 	chapter.507636F8744DE44D.title: "Espaço: outros planetas"
 	chapter.507636F8744DE44D.chapter_subtitle: ["Marte, Vênus, Mercúrio e Glacio"]
 	quest.7EF89C3BA5902FC0.title: "Mais longe"

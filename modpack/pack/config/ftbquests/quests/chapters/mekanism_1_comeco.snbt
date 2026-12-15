@@ -5,9 +5,9 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "mekanism:metallurgic_infuser" }
 	id: "79135E8160B07546"
-	order_index: 39
+	order_index: 42
 	quest_links: [
-		{ id: "4B6F28FF52B23C39", linked_quest: "3AADFE4559F5E323", x: 8d, y: 0d }
+		{ id: "4B6F28FF52B23C39", linked_quest: "3AADFE4559F5E323", x: 8d, y: 1.5d }
 	]
 	quests: [
 		{
@@ -18,7 +18,7 @@
 			min_width: 220
 			tasks: [{ id: "3CBE4609D9CD03DA", type: "checkmark" }]
 			x: 0d
-			y: 3d
+			y: 3.75d
 		}
 		{
 			dependencies: ["0AC3BC569A4CB669"]
@@ -26,7 +26,7 @@
 			rewards: [{ id: "4438EB5C2E26100B", type: "xp", xp: 60 }]
 			tasks: [{ id: "73560C9DDAA162FD", item: { count: 8, id: "mekanism:ingot_osmium" }, type: "item" }]
 			x: 2d
-			y: 3d
+			y: 4.5d
 		}
 		{
 			dependencies: ["17E79A6A49696078"]
@@ -36,7 +36,7 @@
 			size: 1.5d
 			tasks: [{ id: "15383350DB5BAE00", item: { count: 8, id: "mekanism:basic_universal_cable" }, type: "item" }]
 			x: 4d
-			y: 3d
+			y: 4.5d
 		}
 		{
 			dependencies: ["4DD1F750B3F87EDB"]
@@ -44,7 +44,7 @@
 			rewards: [{ id: "0A9695C5BCF04AA6", type: "xp", xp: 60 }]
 			tasks: [{ id: "19CEF1A5D90DC82A", item: { count: 1, id: "mekanism:basic_energy_cube" }, type: "item" }]
 			x: 6d
-			y: 3d
+			y: 4.5d
 		}
 		{
 			dependencies: ["15938FB5B9E6E4DD"]
@@ -54,7 +54,7 @@
 			size: 1.5d
 			tasks: [{ id: "4A36A8A0859AF88B", item: { count: 1, id: "mekanism:metallurgic_infuser" }, type: "item" }]
 			x: 8d
-			y: 3.75d
+			y: 5.25d
 		}
 		{
 			dependencies: ["1B8D10C9945D8D0E"]
@@ -62,7 +62,7 @@
 			rewards: [{ id: "124E34C95F7F50CF", type: "xp", xp: 60 }]
 			tasks: [{ id: "6A08BCF6BC721B83", item: { count: 8, id: "mekanism:enriched_iron" }, type: "item" }]
 			x: 10d
-			y: 3.75d
+			y: 5.25d
 		}
 		{
 			dependencies: ["5F7F9AB60373AEC3"]
@@ -70,7 +70,7 @@
 			rewards: [{ id: "11B2C745F3CE2855", type: "xp", xp: 60 }]
 			tasks: [{ id: "15B1A34E205206BC", item: { count: 8, id: "mekanism:dust_steel" }, type: "item" }]
 			x: 12d
-			y: 3.75d
+			y: 5.25d
 		}
 		{
 			dependencies: ["6C4823CA9031FDA5"]
@@ -78,7 +78,7 @@
 			rewards: [{ id: "75E119947D139AFB", type: "xp", xp: 60 }]
 			tasks: [{ id: "679FE82B51ED517B", item: { count: 8, id: "mekanism:ingot_steel" }, type: "item" }]
 			x: 14d
-			y: 3.75d
+			y: 5.25d
 		}
 		{
 			dependencies: ["14D23ABF9A132A7B"]
@@ -88,7 +88,7 @@
 			size: 1.5d
 			tasks: [{ id: "5E7479B35DB04526", item: { count: 1, id: "mekanism:steel_casing" }, type: "item" }]
 			x: 16d
-			y: 3.75d
+			y: 5.25d
 		}
 		{
 			dependencies: ["491D9C81557632D8"]
@@ -96,7 +96,7 @@
 			rewards: [{ id: "29405748EC0D6B2C", type: "xp", xp: 60 }]
 			tasks: [{ id: "3F66443F3A12669D", item: { count: 1, id: "mekanism:energized_smelter" }, type: "item" }]
 			x: 18d
-			y: 4.5d
+			y: 6d
 		}
 		{
 			dependencies: ["576CD497AE1C6AC6"]
@@ -105,7 +105,7 @@
 			optional: true
 			tasks: [{ id: "66023AE8344301A9", item: { count: 1, id: "mekanism:crusher" }, type: "item" }]
 			x: 20d
-			y: 4.5d
+			y: 6d
 		}
 		{
 			dependencies: ["491D9C81557632D8"]
@@ -113,7 +113,7 @@
 			rewards: [{ id: "5FB19D17F112BAE0", type: "xp", xp: 60 }]
 			tasks: [{ id: "123FAFE69C2B9EB6", item: { count: 4, id: "mekanism:basic_control_circuit" }, type: "item" }]
 			x: 18d
-			y: 1.5d
+			y: 3d
 		}
 		{
 			dependencies: ["491D9C81557632D8"]
@@ -122,7 +122,7 @@
 			optional: true
 			tasks: [{ id: "1ECD59C0043AF9EA", item: { count: 1, id: "mekanism:personal_chest" }, type: "item" }]
 			x: 18d
-			y: 3d
+			y: 4.5d
 		}
 		{
 			dependencies: ["491D9C81557632D8"]
@@ -130,7 +130,7 @@
 			rewards: [{ id: "6A6C7CDA1A96CB10", type: "xp", xp: 60 }]
 			tasks: [{ id: "673127F4F391E237", item: { count: 1, id: "mekanism:configurator" }, type: "item" }]
 			x: 18d
-			y: 6d
+			y: 7.5d
 		}
 		{
 			dependencies: ["791898F41F580311"]
@@ -138,7 +138,7 @@
 			rewards: [{ id: "508C3010173B1C70", type: "xp", xp: 60 }]
 			tasks: [{ id: "426AC58BDEAA854B", item: { count: 1, id: "mekanism:upgrade_speed" }, type: "item" }]
 			x: 20d
-			y: 6d
+			y: 7.5d
 		}
 		{
 			dependencies: ["7253E8380E5D4F88"]
@@ -147,7 +147,7 @@
 			optional: true
 			tasks: [{ id: "155C44F08C4DCEA5", item: { count: 1, id: "mekanism:basic_tier_installer" }, type: "item" }]
 			x: 22d
-			y: 6d
+			y: 7.5d
 		}
 		{
 			dependencies: ["7D0A13DA3CD47B59"]
@@ -158,7 +158,16 @@
 			optional: true
 			tasks: [{ id: "1E3437289BD1CDDD", item: { count: 1, id: "mekanism:basic_smelting_factory" }, type: "item" }]
 			x: 24d
-			y: 6d
+			y: 7.5d
+		}
+		{
+			dependencies: ["0AC3BC569A4CB669"]
+			id: "1E3FF30F24283221"
+			rewards: [{ id: "4415C63C42AC1E22", type: "xp", xp: 60 }]
+			optional: true
+			tasks: [{ id: "6097ED427A8F1034", item: { count: 1, id: "mekanismtools:osmium_paxel" }, type: "item" }]
+			x: 2d
+			y: 0d
 		}
 	]
 }

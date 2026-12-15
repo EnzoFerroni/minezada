@@ -171,4 +171,14 @@
         ''
         'Objetivo: achar a cidadela do Aether.'
     ); estrutura = 'aether_villages:olympic_citadel' }
+    @{ t = 'Armadura de Moa'; depois = 'O que é o Aether'; opcional = $true; sub = 'Protect Your Moa'; d = @(
+        'O seu &eMoa&r pode usar armadura. Ela vai de couro até Gravitita.'
+        ''
+        'Objetivo: fazer 1 armadura de Moa de ferro.'
+    ); item = 'aether_protect_your_moa:iron_moa_armor' }
+    @{ t = 'Luvas do crepúsculo'; depois = 'Armadura de Moa'; opcional = $true; sub = 'Umbral Skies'; d = @(
+        'O &eUmbral Skies&r faz luvas do Aether com materiais da &eTwilight Forest&r.'
+        ''
+        'Objetivo: fazer 1 par de luvas de Ironwood.'
+    ); item = 'umbral_skies:ironwood_gloves' }
 ) }

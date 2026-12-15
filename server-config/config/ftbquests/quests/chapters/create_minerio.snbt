@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "createoreexcavation:drilling_machine" }
 	id: "0644469010B9DABD"
-	order_index: 26
+	order_index: 28
 	quest_links: [ ]
 	quests: [
 		{

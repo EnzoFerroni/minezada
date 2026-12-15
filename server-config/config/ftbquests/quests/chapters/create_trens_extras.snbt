@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "createrailwaysnavigator:navigator" }
 	id: "5B0C4AE660B9CDA6"
-	order_index: 32
+	order_index: 34
 	quest_links: [
 		{ id: "44317D696FA2A76D", linked_quest: "1105C4A2A5247B4C", x: 2d, y: 0d }
 	]
@@ -17,7 +17,7 @@
 			size: 1.5d
 			tasks: [{ id: "44048FE80A9D3EDE", item: { count: 1, id: "createrailwaysnavigator:navigator" }, type: "item" }]
 			x: 0d
-			y: 1.5d
+			y: 2.25d
 		}
 		{
 			dependencies: ["232471193654CCCC"]
@@ -44,6 +44,52 @@
 			tasks: [{ id: "5E00DCF779B8C856", type: "checkmark" }]
 			x: 2d
 			y: 1.5d
+		}
+		{
+			dependencies: ["232471193654CCCC"]
+			id: "5DFC61C4A671F5CF"
+			rewards: [{ id: "5591FD9480F2F3A0", type: "xp", xp: 300 }, { id: "49F627E3A40E58A7", table_id: 3468338482626281376L, type: "choice" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "0FD1C989BD098693", item: { count: 1, id: "bellsandwhistles:station_platform" }, type: "item" }]
+			x: 2d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5DFC61C4A671F5CF"]
+			id: "0DE13A69D5220190"
+			rewards: [{ id: "49AE1CB1244F5057", type: "xp", xp: 60 }]
+			tasks: [{ id: "0633A73ACDB29844", item: { count: 1, id: "bellsandwhistles:headlight" }, type: "item" }]
+			x: 4d
+			y: 4.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["5DFC61C4A671F5CF"]
+			id: "511BBC73DC140D77"
+			rewards: [{ id: "26769FECFE51BC72", type: "xp", xp: 60 }]
+			tasks: [{ id: "42E6DD56FA4C2FE1", item: { count: 1, id: "bellsandwhistles:andesite_door_step" }, type: "item" }]
+			x: 5.5d
+			y: 4.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["5DFC61C4A671F5CF"]
+			id: "0F2E286EA739BBCD"
+			rewards: [{ id: "056823CEC23DE427", type: "xp", xp: 60 }]
+			tasks: [{ id: "66B2C1903BC67079", item: { count: 1, id: "bellsandwhistles:andesite_grab_rails" }, type: "item" }]
+			x: 7d
+			y: 4.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["5DFC61C4A671F5CF"]
+			id: "5D12AF447C543583"
+			rewards: [{ id: "3FAABEE44156D0A6", type: "xp", xp: 60 }]
+			tasks: [{ id: "28DC42DCAF0BF3DB", item: { count: 1, id: "bellsandwhistles:metal_pilot" }, type: "item" }]
+			x: 8.5d
+			y: 4.5d
+			hide_dependency_lines: true
 		}
 	]
 }

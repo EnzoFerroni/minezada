@@ -22,4 +22,29 @@
         ''
         'Objetivo: usar um terminal dentro de um trem e clicar em &aConcluir&r.'
     ) }
+    @{ t = 'Plataforma de metrô'; depois = 'Navegador'; marco = $true; sub = 'Bells e Whistles'; d = @(
+        'Peças para deixar trens e estações mais bonitos. Comece pela &eplataforma de estação&r.'
+        ''
+        'Objetivo: fazer 1 plataforma de estação.'
+    ); item = 'bellsandwhistles:station_platform' }
+    @{ t = 'Farol'; depois = 'Plataforma de metrô'; d = @(
+        'O &efarol&r vai na frente do trem.'
+        ''
+        'Objetivo: fazer 1 farol.'
+    ); item = 'bellsandwhistles:headlight' }
+    @{ t = 'Degrau de porta'; depois = 'Plataforma de metrô'; d = @(
+        'O &edegrau&r ajuda a subir no vagão.'
+        ''
+        'Objetivo: fazer 1 degrau de porta de andesito.'
+    ); item = 'bellsandwhistles:andesite_door_step' }
+    @{ t = 'Barra de apoio'; depois = 'Plataforma de metrô'; d = @(
+        'As &ebarras de apoio&r vão nas paredes do vagão.'
+        ''
+        'Objetivo: fazer 1 barra de apoio de andesito.'
+    ); item = 'bellsandwhistles:andesite_grab_rails' }
+    @{ t = 'Limpa-trilhos'; depois = 'Plataforma de metrô'; d = @(
+        'O &elimpa-trilhos&r é a peça da frente da locomotiva.'
+        ''
+        'Objetivo: fazer 1 limpa-trilhos de metal.'
+    ); item = 'bellsandwhistles:metal_pilot' }
 ) }

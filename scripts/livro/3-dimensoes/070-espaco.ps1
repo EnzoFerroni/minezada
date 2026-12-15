@@ -134,4 +134,11 @@
         ''
         'Objetivo: achar uma vila lunar.'
     ); estrutura = 'ad_astra:lunarian_village' }
+    @{ t = 'Carregador de combustível'; depois = 'Rumo ao espaço'; opcional = $true; sub = 'Giselle Addon'; d = @(
+        'O &ecarregador de combustível&r abastece o foguete por você.'
+        ''
+        'Aperte &eR&r no item, no JEI, para ver a receita.'
+        ''
+        'Objetivo: fazer 1 carregador de combustível.'
+    ); item = 'ad_astra_giselle_addon:fuel_loader' }
 ) }
