@@ -206,13 +206,16 @@ die() { echo "ERRO: $*" >&2; exit 1; }
 # segundo plano nasce ignorando SIGINT (a JVM respeita), por isso o Ctrl+C tambem vira SIGTERM pelo trap.
 # O console do java e um FIFO: o teclado (cat) e a conferencia do jogadores.txt escrevem nele (issue #16). O fd 4
 # fica aberto ate o fim, entao o java nunca ve o console fechar.
+# Avisos repetidos de mods que nao pedem acao; so somem da janela.
+ruido='Detected setBlock in a far chunk|\[jeiworldgen/\]: Missing data|Ignoring unknown attribute|Empty or non-existent pool|Invalid entity rotation|moved too quickly|moved wrongly|Dropping item: [0-9]+ minecraft:air|Load My F\*\*\*ing Tags|Failed to apply tag physics|Couldn.t parse element|Discarding @Unique|Parsing error loading recipe|Loaded [0-9]+ advancements|ExecutionContext/\]: Command execution|Saving sub-levels|araxers_bestiary|Named entity|Tried to load a (DUMMY|block)|There are [0-9]+ of a max'
 rodar_servidor() {
   [ -z "${SYNC_DIR:-}" ] || rm -f "$SYNC_DIR/pedido.txt"  # sobra de antes nao vale
   reiniciar=0
   mkdir -p "$server/logs"
   local fifo="$server/logs/console.fifo" n=0 teclado_pid
   rm -f "$fifo"; mkfifo "$fifo"
-  (cd "$server" && exec "$@") < "$fifo" &
+  # Console sem o ruido repetido de mods (o latest.log continua completo). >(...) mantem o $! no java.
+  (cd "$server" && exec "$@") < "$fifo" > >(grep --line-buffered -vE "$ruido") &
   java_pid=$!
   exec 4> "$fifo"
   cat <&0 >&4 &
