@@ -18,7 +18,7 @@ Tudo aqui usa plano grátis, e cada serviço tem um teto. Esta lista diz quanto 
 | Gravações do bot (Cloudflare KV) | [1.000 por dia](https://developers.cloudflare.com/kv/platform/limits/) | até uns 580 por dia com os dois hosts ligados direto (conta pelo código) | O bot deixa de saber quem está ligado até o dia virar |
 | Pedidos ao bot (Cloudflare Workers) | [100.000 por dia, 10 ms de CPU cada](https://developers.cloudflare.com/workers/platform/limits/) | até uns 5.800 por dia | O bot para até a meia-noite UTC |
 | API da tomada (Tuya, teste grátis) | [uns 26 mil pedidos por mês](https://developer.tuya.com/en/docs/iot/membership-service?id=K9m8k45jwvg9j), só uso pessoal | só quando alguém liga o PC pelo bot | A tomada para de responder ao bot até o mês virar; o app continua |
-| API do GitHub sem login | [60 pedidos por hora por internet (IP)](https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api) | 1 ou 2 por abertura do jogo ou visita à página | As novidades da página não carregam. No jogo, o pack pode vir do cache antigo |
+| API do GitHub sem login | [60 pedidos por hora por internet (IP)](https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api) | 1 ou 2 por abertura do jogo; a página não usa mais | No jogo, o pack pode vir do cache antigo |
 | API do GitHub nas Actions | 1.000 pedidos por hora por repositório | não medido | Actions falham com erro 403 |
 | Tráfego da página | 100 GB por mês (aviso, não corte) | não medido | O GitHub pode pedir para reduzir |
 | Actions ao mesmo tempo | [20 no total, 5 de macOS](https://docs.github.com/en/actions/reference/limits) | 2.266 execuções em 7 dias | Fila: os testes demoram mais |
@@ -45,7 +45,7 @@ Descartados por enquanto: Cloudflare Pages (até [20 mil arquivos](https://devel
 2. Rodar o teste do jogo só quando o pack muda. Já é assim: a fila cresce com vários envios seguidos, então vale juntar mudanças em uma PR.
 
 **API do GitHub sem login** (60 por hora)
-1. A Action gravar as novidades em um arquivo da própria página, no lugar de cada visita perguntar à API.
+1. As novidades da página vêm do branch `status`, gravadas pela Action a cada 10 minutos. Feito. A API fica só de reserva.
 
 **Bot do Discord**
 1. Se as gravações apertarem: gravar o estado do host a cada 8 minutos, no lugar de 5 (a validade é de 10).

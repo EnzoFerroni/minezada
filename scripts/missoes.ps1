@@ -162,7 +162,9 @@ if ($museu) {
         $intro = "Como funciona"
         $ms = @(@{ t = $intro; marco = $true; sub = 'Coleção'; p = $col.p; d = @($col.sub + '. Todas as missões deste capítulo são opcionais e cada uma dá uma sacola.', '', 'Passe o mouse nas tarefas para ver o nome de cada coisa.', '', 'Clique em &aConcluir&r.') })
         $porMod = [ordered]@{}; $vistas = New-Object Collections.Generic.HashSet[string]
-        foreach ($id in ($museu[$col.lista].Keys | Sort-Object { $_ } -Culture ([cultureinfo]::InvariantCulture))) {
+        # Ordem por codigo da letra: a da cultura muda entre Windows e Linux, e o CI via um livro diferente.
+        $chaves = [string[]]@($museu[$col.lista].Keys); [Array]::Sort($chaves, [StringComparer]::Ordinal)
+        foreach ($id in $chaves) {
             if (-not (Valido $id $col.tipo)) { continue }
             $ns = $id.Split(':')[0]; if (-not $porMod.Contains($ns)) { $porMod[$ns] = @() }
             if ($col.tipo -eq 'estrutura') {

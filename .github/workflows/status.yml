@@ -147,6 +147,13 @@ jobs:
           # 60 dias de consultas a cada 10 minutos.
           tail -n 8640 historico.txt > saida/historico.txt
           sword/bin/historico saida/historico.txt saida/historico.json 30
+      # Ultima Release para a pagina: cada visita perguntando a API gastaria os 60 pedidos por hora do IP (docs/limites.md).
+      # Sem resposta, o arquivo nao sai e a pagina pergunta ela mesma.
+      - name: Novidades
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/releases/latest" -q '{name, tag_name, body}' > saida/novidades.json || rm -f saida/novidades.json
       # Um commit so, trocado a cada vez (force push): o branch nao cresce. Nao dispara nenhuma outra Action.
       - name: Publicar no branch status
         working-directory: saida
@@ -154,7 +161,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           git init -q -b status
-          git add status.json status.svg historico.txt historico.json
+          git add .
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
             commit -q -m "status $(jq -r .atualizado status.json)"
           git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" status

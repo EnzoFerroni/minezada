@@ -1,0 +1,23 @@
+{
+  "filled_map.mns.giant_skull_map": "Mapa de Crânio Gigante",
+  "filled_map.mns.train_map": "Mapa do Trem",
+  "filled_map.mns.copper_tower_map": "Mapa da Torre de Cobre",
+  "filled_map.mns.small_arena_map": "Mapa de Arena Pequena",
+  "filled_map.mns.nether_tower_map": "Mapa da Torre do Nether",
+  "filled_map.mns.large_arena_map": "Mapa de Arena Grande",
+  "filled_map.mns.dragon_arena_map": "Mapa da Arena do Dragão",
+  "advancements.mns.root.title": "Estruturas do Nether do Moog",
+  "advancements.mns.root.description": "Descubra uma das Estruturas do Nether do Moog",
+  "advancements.mns.arena.title": "Tudo pode acontecer na arena",
+  "advancements.mns.arena.description": "Entre em uma Arena Pequena, Grande ou do Dragão",
+  "advancements.mns.dragon_hoard.title": "Tesouro para agradar",
+  "advancements.mns.dragon_hoard.description": "Saqueie o baú épico na Arena do Dragão",
+  "advancements.mns.hanging_spire.title": "Segure firme",
+  "advancements.mns.hanging_spire.description": "Encontre um Pináculo Suspenso pendurado no teto de uma caverna",
+  "advancements.mns.giant_bones.title": "Osso para ser selvagem",
+  "advancements.mns.giant_bones.description": "Encontre um Crânio Gigante, uma Caixa Torácica Gigante ou um Crânio Arenoso",
+  "advancements.mns.fungus_landmarks.title": "Levemente mofado.. Fungo ou lar?",
+  "advancements.mns.fungus_landmarks.description": "Visite a Mansão Carmesim, Biblioteca Carmesim, Cidadela Distorcida ou Torre Distorcida",
+  "advancements.mns.nether_tour.title": "Passeio infernal",
+  "advancements.mns.nether_tour.description": "Encontre uma arena, um Pináculo Suspenso, um esqueleto gigante, um marco fúngico, a Torre do Nether, a Torre de Cobre e o Trem"
+}
