@@ -2831,7 +2831,7 @@
 	quest.44C0AB2FE16FEEE7.title: "Sinalizador completo"
 	quest.44C0AB2FE16FEEE7.quest_desc: ["Monte um &esinalizador&r em cima de uma pirâmide completa de 4 andares. São 164 blocos de minério.", "", "Objetivo: ganhar a conquista E houve luz!."]
 	quest.317C47EA20B2DB66.title: "Aliança incômoda"
-	quest.317C47EA20B2DB66.quest_desc: ["Traga um &eGhast&r vivo do Nether para o mundo normal e mate ele lá. Prenda com laço ou barco e passe pelo portal.", "", "Objetivo: ganhar a conquista Falsa aliança."]
+	quest.317C47EA20B2DB66.quest_desc: ["Traga um &eGhast&r do Nether até o mundo normal e só mate ele lá. Prenda com laço ou barco e passe pelo portal.", "", "Objetivo: ganhar a conquista Falsa aliança."]
 	quest.7A42585F4AF7197D.title: "Duelo de atiradores"
 	quest.7A42585F4AF7197D.quest_desc: ["Mate um esqueleto com uma flecha de pelo menos 50 blocos de distância.", "", "Objetivo: ganhar a conquista Duelo de atiradores."]
 	quest.01B2A91EE382D531.title: "Catálogo completo"
@@ -2877,12 +2877,6 @@
 	quest.34382CE0DE1F0329.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (11)."]
 	quest.5BAB89D1559E1EF3.title: "Archies Dinosaurs"
 	quest.5BAB89D1559E1EF3.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (7)."]
-	quest.69E9F866794F34CE.title: "Eternal Starlight 1"
-	quest.69E9F866794F34CE.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
-	quest.67C24DB58FBE8017.title: "Eternal Starlight 2"
-	quest.67C24DB58FBE8017.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
-	quest.2864793FAE4DF497.title: "Eternal Starlight 3"
-	quest.2864793FAE4DF497.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (8)."]
 	quest.217B6290802461D2.title: "Friends and Foes"
 	quest.217B6290802461D2.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
 	quest.6D6AC1598052417F.title: "Galosphere"
@@ -3000,12 +2994,6 @@
 	quest.1471711384CB98D9.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (1)."]
 	quest.35BDF373382053F7.title: "End's Delight"
 	quest.35BDF373382053F7.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (9)."]
-	quest.743766912307DF23.title: "Eternal Starlight 1"
-	quest.743766912307DF23.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
-	quest.30ED9A33DEEB9678.title: "Eternal Starlight 2"
-	quest.30ED9A33DEEB9678.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
-	quest.7D2AED9FFF2B92D5.title: "Eternal Starlight 3"
-	quest.7D2AED9FFF2B92D5.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (7)."]
 	quest.2FE4E8ECB5F3B52D.title: "Farmer's Delight 1"
 	quest.2FE4E8ECB5F3B52D.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
 	quest.343627FAB1A4AC37.title: "Farmer's Delight 2"
@@ -3053,10 +3041,10 @@
 	quest.1B916D88A6AFD4AA.quest_desc: ["Todas as estruturas. Todas as missões deste capítulo são opcionais e cada uma dá uma sacola.  Passe o mouse nas tarefas para ver o nome de cada coisa.  Clique em &aConcluir&r."]
 	quest.44FF2E507FEFCBF6.title: "ad_astra"
 	quest.44FF2E507FEFCBF6.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
-	quest.352F28750B694275.title: "Aether Villages"
-	quest.352F28750B694275.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (1)."]
 	quest.6383E6086CC0E5D0.title: "The Aether"
 	quest.6383E6086CC0E5D0.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (4)."]
+	quest.352F28750B694275.title: "Aether Villages"
+	quest.352F28750B694275.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (1)."]
 	quest.1E2333CD5A605942.title: "Aquamirae"
 	quest.1E2333CD5A605942.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (6)."]
 	quest.5365F0CA96BFD100.title: "Beautify"
@@ -3087,8 +3075,6 @@
 	quest.0929B6FB00416FD1.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
 	quest.2F6A2B33305BA92B.title: "Archies Dinosaurs"
 	quest.2F6A2B33305BA92B.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (6)."]
-	quest.625B9CF5F8FC01E4.title: "Eternal Starlight"
-	quest.625B9CF5F8FC01E4.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (5)."]
 	quest.656A1B6A6E1DE07F.title: "Explorify"
 	quest.656A1B6A6E1DE07F.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
 	quest.575320B0B011B4E7.title: "Formations Nether"
@@ -3117,16 +3103,14 @@
 	quest.4FD8DA10A8936E89.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
 	quest.224EA0661E6F7226.title: "Nullscape"
 	quest.224EA0661E6F7226.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (2)."]
-	quest.443CDD40D3ACD4D3.title: "Philip's Ruins"
-	quest.443CDD40D3ACD4D3.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
 	quest.14CE66E118CA7232.title: "Repurposed Structures"
 	quest.14CE66E118CA7232.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
 	quest.13ACB67D31AC9D15.title: "Ribbits"
 	quest.13ACB67D31AC9D15.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (1)."]
-	quest.6AC3AF4935F333E1.title: "Structory: Towers"
-	quest.6AC3AF4935F333E1.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
 	quest.41E8EC501B9AF713.title: "Structory"
 	quest.41E8EC501B9AF713.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
+	quest.6AC3AF4935F333E1.title: "Structory: Towers"
+	quest.6AC3AF4935F333E1.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
 	quest.3AF1549F613BDDF4.title: "Supplementaries"
 	quest.3AF1549F613BDDF4.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (2)."]
 	quest.72513E9A88F8BE92.title: "Neo Tinkers'"
@@ -3166,12 +3150,6 @@
 	quest.28338751BB583E6E.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (11)."]
 	quest.43EB6D487D3D7AA2.title: "Deeper and Darker"
 	quest.43EB6D487D3D7AA2.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (4)."]
-	quest.303B42DBD48B6531.title: "Dimensional Dungeons"
-	quest.303B42DBD48B6531.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (1)."]
-	quest.58E8B69C1A412A08.title: "Eternal Starlight 1"
-	quest.58E8B69C1A412A08.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (12)."]
-	quest.34B2E29BD7078B7B.title: "Eternal Starlight 2"
-	quest.34B2E29BD7078B7B.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (11)."]
 	quest.4D1E6494618D313C.title: "Galosphere"
 	quest.4D1E6494618D313C.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (3)."]
 	quest.32DA86DDCAC79D94.title: "Incendium"
@@ -3229,10 +3207,6 @@
 	quest.49DB0ADE43D06735.quest_desc: ["Cada missão tem os discos de um mod. Alguns caem quando um esqueleto mata um creeper; outros vêm de baús de estruturas.", "", "Objetivo: ter cada disco da lista (2)."]
 	quest.3B5A746990CDF072.title: "Deep Aether"
 	quest.3B5A746990CDF072.quest_desc: ["Cada missão tem os discos de um mod. Alguns caem quando um esqueleto mata um creeper; outros vêm de baús de estruturas.", "", "Objetivo: ter cada disco da lista (7)."]
-	quest.0A0FFAB15ECAA3F6.title: "Eternal Starlight 1"
-	quest.0A0FFAB15ECAA3F6.quest_desc: ["Cada missão tem os discos de um mod. Alguns caem quando um esqueleto mata um creeper; outros vêm de baús de estruturas.", "", "Objetivo: ter cada disco da lista (12)."]
-	quest.66F5EAAD855AFF0E.title: "Eternal Starlight 2"
-	quest.66F5EAAD855AFF0E.quest_desc: ["Cada missão tem os discos de um mod. Alguns caem quando um esqueleto mata um creeper; outros vêm de baús de estruturas.", "", "Objetivo: ter cada disco da lista (12)."]
 	quest.02C25DDCE92F2AA9.title: "Friends and Foes"
 	quest.02C25DDCE92F2AA9.quest_desc: ["Cada missão tem os discos de um mod. Alguns caem quando um esqueleto mata um creeper; outros vêm de baús de estruturas.", "", "Objetivo: ter cada disco da lista (1)."]
 	quest.0C585A0CF053D85F.title: "Minecraft 1"

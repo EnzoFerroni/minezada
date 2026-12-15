@@ -2084,7 +2084,7 @@ hash = "d99039ca92f19c1bc93d0dc243e078ce2c8b31c515a3a70becae3f71b37a450b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/aether.snbt"
-hash = "11f855d073d6bf294f7480909ce859e7c5eb2b214a018618f5b6d04b874f9ecf"
+hash = "22c1ccd420f275704434df5fe7b6c42476aa18d6f181128c0d101698403663ff"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/agricultura_mistica.snbt"
@@ -2112,15 +2112,15 @@ hash = "111ea74773377edd9156f95bb8dcb6760887d954f35bbc8e04081afc12eb1903"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/cacador_de_chefes.snbt"
-hash = "983c5660806e9e341997da437d34f7ee85a7dcf9ab9b99dd0d907705105f35f4"
+hash = "e4448338f9020cefe29f25cc55aaba90413eab1418ae4bb1c6f49aad867453eb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/cartografo.snbt"
-hash = "d48748cfe946bb151425dd03799fe239a31df85d234076fe7b3a1f1944b80880"
+hash = "e026acc7f2a69ad0cfd826150f1ad7f8d30904cbe53687e87b5b573f264e36d8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/colecionador.snbt"
-hash = "3cfd5b8c47358f23c7507c714a0c95f19ec96a5e859795e056fb81ba18925a9a"
+hash = "47adf2797a34cc5f1f314eacf7e4ff119675a516f739572e9e0e79f0f6dd0e78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/comece_aqui.snbt"
@@ -2240,27 +2240,27 @@ hash = "66ae147216e364ecc3b2f6516105d417b08d7d38016fbc3871913e0a4a1865da"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/deep_aether.snbt"
-hash = "e222a1e2d10158a7101fa0650593683d6ea223b58f4dabed12639ad7b17419bb"
+hash = "408c05bc75a8314389cec60a32c22f0d96d73f49450fc2dd255f013c84189038"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/desafios.snbt"
-hash = "0f287dca566dccf5f32afa40936b110b19e02f4dde1d312447bb4b3307d6c1d5"
+hash = "50e4e4e1c953c82f805bb5fdb964e799aeeb81d56bc8b250ab7034be979e7550"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dimensoes.snbt"
-hash = "01f377ac8a6eb4e0550b929ec51306ac3c3d4c42168e0d69bb98a137be6f2450"
+hash = "5884db3c25db25c6d30e3649292fd3f5cf7e5b3283e61c978391905b3ed1e364"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/discoteca.snbt"
-hash = "723568eb0387cee7f1972c7eed5f789ab5b2f5b46cad4a9c9b8995223bc3f214"
+hash = "d7d24eb8ddbe5fa0d5aa8b1c5951a12d0964c1d495893cd00781893dd44e5e67"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/espaco.snbt"
-hash = "29e27d12c2ad83842d5c3ab484782ded2f12a1c31ecc42d21dbff4c4fdfb0879"
+hash = "38f94e450e2c9627f96ee484a746043e380bbc36858bbd9432f1bd46df4de0c8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/espaco_outros_planetas.snbt"
-hash = "ff6ee333336c4ae609dd07e378a5451e19351dba689e6f72160242de950a4f33"
+hash = "a218149ee6e575f08032693e49c35de263eda229f57921361972e0626f025f4a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/estrela_da_minezada.snbt"
@@ -2268,7 +2268,7 @@ hash = "3b30efe53343147f8bfb10dafde0bbf5a7bf98471750b742d0f082cbc4229148"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/explorar.snbt"
-hash = "917372e4c9c769b13c1bae88451b94e8da93b4716022f90939b32e6d0bd562b9"
+hash = "46c53f0617040c7c7feb58cb2d952fc9c9c462f0b3c70c27cc5540ed67b8a7dc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/fornalhas.snbt"
@@ -2276,11 +2276,11 @@ hash = "a9c3755f2690b64fc262b7f22fae3610a8b36b5204e07b05e3be4fc141927e06"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/gourmet.snbt"
-hash = "5820b1f2d4b5640ae6b7cdda36544cb64a9fa51e7f38159ebc979bfb27473c69"
+hash = "e3ca0d67118bc13dc3bfe160566783556c7e08dabcd21cb0d7d4f447f6929c42"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/grandes_estruturas.snbt"
-hash = "01baa70f9263dbb50edde088a405ea424c48e89542dd494cd7ea57c21e860c7e"
+hash = "daea903dc4e91aaf837144ebda9eea0847ee1ad769a9463d1c73861192068539"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/jogar_junto.snbt"
@@ -2288,7 +2288,7 @@ hash = "6823b61ce917d466a1d2e09d3c875478de159c31e5ac9c0194b27565fa05724c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/masmorras_e_tesouros.snbt"
-hash = "771c5a622d9b396a02b63708546f8f3700939b14b202dafa0dcbcc39f3b9e6ca"
+hash = "fc5f871b79be44277812040ae47f08fb2ee5de1c444ebd48430292af338ea13e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism_1_comeco.snbt"
@@ -2316,7 +2316,7 @@ hash = "803d9242c304af190bf70c751b81f62d4998254407e95b7a66357950e65dc620"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nether_e_end.snbt"
-hash = "ad6fb779f163882fbb60146db45556bfc841f7e418c741ab2c28e2779f78f9bf"
+hash = "3512b5deaa7e1157d39288f28d468871e24acf7d00735cb834103808e958f2c4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nunca_joguei_minecraft.snbt"
@@ -2324,7 +2324,7 @@ hash = "f6f34344b0e63aee580ed73964e8809048456aad5e3d58f710870c23ad2e1429"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pelo_mundo.snbt"
-hash = "bf291a9e743a799d62794911261fce47a692ed7bf1c63fbef22890aa9a46aede"
+hash = "f6f79c6c50df127bb566bc6d70b4d42aaeff9780cd2a64824e415c412c79183b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pesca_2_anzois_e_tesouros.snbt"
@@ -2336,23 +2336,23 @@ hash = "96385ca13372d761b20389ef78df5be6d4473df4cc355895b22442ba06f6ece3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tinkers_1_ferramentas.snbt"
-hash = "fe6cb6cf3df6aa22c45c784f3db1161a6c64acc7963ba49fe484be8b6d401dfb"
+hash = "eec69f0d4122abb738be1ba469b4d847e78c277c21b6c4df3e617fa812794eb1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tinkers_2_nether_e_slime.snbt"
-hash = "035f9befb4c26126c113b48dec57392a21f051354b7448d62754d60224c61e59"
+hash = "04561325a5dfb4293c92f193caac3c3cb07936cb463c7ac7cf2b3785289ff92f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/twilight_forest.snbt"
-hash = "e64384a7a11d2480eab66a7788bd46c268e62bcef6e620fbb7fd27d4e0bf1b33"
+hash = "1b75b8b58b0449593e24f09194058f8e4128651129a762f2ab877bc68cd274fc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/twilight_forest_2_torres_e_gelo.snbt"
-hash = "89581bb9ff49b9e82012c392f4bb3aed3cd34c4bdb40e4f94d250980f23727cf"
+hash = "33377e5e82a745682ccfa6c3bf1fa4a786843ec38f92ff986e8050656870ca72"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/undergarden.snbt"
-hash = "4d14b49ffebbc84cad09b7e68735e34cc87c9ec64da060e9ea99ce5c8a356580"
+hash = "77b1316e678ca3254c2fa90a14570a5bd0e8ef7796f8f8a1f0ec890c9cc714cd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/utilidades_1_mineracao_e_ajudas.snbt"
@@ -2364,15 +2364,15 @@ hash = "5ebec9703e97505549ad1bed7be72fb8c6a16d9251e4aa13f5bed432a4925444"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/viajante.snbt"
-hash = "eaabd872239801fff52b96ccb2526f79b102d1332376c74298f7638f3b3f7bab"
+hash = "21a3730ce9ef1395c4b64e590182956b056bce4b29c521be9fabaae04460a62c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/volta_ao_mundo.snbt"
-hash = "d1a165c28b46bd576d7885bb40fcbf86515a32ba346ee13ffc270fdc371cf1d7"
+hash = "7936985315fafb994c5274b01197124c549a7356039c2ec09f84d6cee41a9315"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/zoologico.snbt"
-hash = "26b497ee577d62dd1c6879d9ec7022b00bddc83a9a92050b9aacf65234feb2cc"
+hash = "d24843f8cb1e3f6106f715c92bc5e29310667b17f08c8a77d0801741690e1722"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -2380,11 +2380,11 @@ hash = "40cb38f1c2de90f472336b09a86505c35737cc95a2c14540a32e82bcdb9ce136"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "720b17335f9b7785d83fc4aec9057f42f8a939117588f8f9688b6f4fc9e3fbc8"
+hash = "ff339d60bbd000a63019384c13e9f52224ce4f85ed2a555e6363f62bf1ad833b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "720b17335f9b7785d83fc4aec9057f42f8a939117588f8f9688b6f4fc9e3fbc8"
+hash = "ff339d60bbd000a63019384c13e9f52224ce4f85ed2a555e6363f62bf1ad833b"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/02136ECDD8AA56BD.snbt"
@@ -3410,7 +3410,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "f1713ac92150d675f6877bfbefac770496b90d282e37067b42116b4b7b43f24d"
+hash = "9ec802029e1df1540b9d93ca24b068f80c428163a99bb4c6734c05078c6b351f"
 
 [[files]]
 file = "servers.dat"

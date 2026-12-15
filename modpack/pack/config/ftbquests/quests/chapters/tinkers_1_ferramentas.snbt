@@ -5,12 +5,12 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "tconstruct:pickaxe" }
 	id: "3B4791ECC714DD92"
-	order_index: 47
+	order_index: 49
 	quest_links: [ ]
 	quests: [
 		{
 			id: "7331C590B886BEF5"
-			rewards: [{ id: "612BA27098367147", type: "xp", xp: 150 }, { id: "34AA6FD3885DB944", item: { count: 8, id: "tconstruct:pattern" }, type: "item" }]
+			rewards: [{ id: "612BA27098367147", type: "xp", xp: 150 }, { id: "7890BAD43296172F", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "34AA6FD3885DB944", item: { count: 8, id: "tconstruct:pattern" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ advancement: "tconstruct:tools/materials_and_you", criterion: "", id: "5713AC08A0069241", type: "advancement" }]
@@ -44,7 +44,7 @@
 		{
 			dependencies: ["6C2C2A4CDDE190EE"]
 			id: "6C89C60A08D3136E"
-			rewards: [{ id: "2DB6B8445F15B550", type: "xp", xp: 150 }, { id: "1EA161E04383B973", item: { count: 1, id: "tconstruct:repair_kit" }, type: "item" }]
+			rewards: [{ id: "2DB6B8445F15B550", type: "xp", xp: 150 }, { id: "000B501D220F0DCB", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "1EA161E04383B973", item: { count: 1, id: "tconstruct:repair_kit" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ advancement: "tconstruct:tools/tinker_tool", criterion: "", id: "2EE2F9A83B7EA3EB", type: "advancement" }]
@@ -64,6 +64,7 @@
 			dependencies: ["6C89C60A08D3136E"]
 			id: "67996BAF4724EC3E"
 			rewards: [{ id: "0908847131C1CCE7", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "tconstruct:tools/tool_smith", criterion: "", id: "37A132EA92E47E33", type: "advancement" }]
 			x: 11.5d
@@ -73,7 +74,7 @@
 		{
 			dependencies: ["6C89C60A08D3136E"]
 			id: "6059758D5D2C2CA1"
-			rewards: [{ id: "07B6C0AE1FA79E5F", type: "xp", xp: 150 }, { id: "7A4535FDA4AFEAF8", item: { count: 16, id: "tconstruct:grout" }, type: "item" }]
+			rewards: [{ id: "07B6C0AE1FA79E5F", type: "xp", xp: 150 }, { id: "5BEE33AF45CE3078", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "7A4535FDA4AFEAF8", item: { count: 16, id: "tconstruct:grout" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ advancement: "tconstruct:smeltery/puny_smelting", criterion: "", id: "4250E70C43BBC387", type: "advancement" }]
@@ -108,6 +109,7 @@
 			dependencies: ["42709CB8DF5177AD"]
 			id: "3A781523A873E6BA"
 			rewards: [{ id: "32ADD4E70E2949A5", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "tconstruct:smeltery/cast_collector", criterion: "", id: "66AC5D43DA84987B", type: "advancement" }]
 			x: 18d
@@ -116,7 +118,7 @@
 		{
 			dependencies: ["45073CA9723F401B"]
 			id: "7438D5CB8CED1065"
-			rewards: [{ id: "11290465F4FDF709", type: "xp", xp: 150 }, { id: "51EE17DF7587F890", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "11290465F4FDF709", type: "xp", xp: 150 }, { id: "40907DECDD7DB415", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ advancement: "tconstruct:smeltery/mighty_smelting", criterion: "", id: "5842EF1B58AC4138", type: "advancement" }]
@@ -143,6 +145,7 @@
 			dependencies: ["7695E219FBE79729"]
 			id: "112153C572755DB2"
 			rewards: [{ id: "362221F4C853653D", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "tconstruct:smeltery/tool_forge", criterion: "", id: "32C5D86F9D005B5D", type: "advancement" }]
 			x: 20d
@@ -151,7 +154,7 @@
 		{
 			dependencies: ["14BB48FACB3E222F"]
 			id: "1D9852998E57726F"
-			rewards: [{ id: "3A3AD36A8A7DEBD4", type: "xp", xp: 150 }, { id: "595BEA9337EBE4EE", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "3A3AD36A8A7DEBD4", type: "xp", xp: 150 }, { id: "49E94979CD3BC3DB", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ advancement: "tconstruct:tools/netherite_tier", criterion: "", id: "5FC55FE254280967", type: "advancement" }]
@@ -162,6 +165,7 @@
 			dependencies: ["6C89C60A08D3136E"]
 			id: "0A2595DB5C02898D"
 			rewards: [{ id: "141722EC5333429F", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "tconstruct:tools/travelers_gear", criterion: "", id: "58E087EF199C0ECD", type: "advancement" }]
 			x: 13d

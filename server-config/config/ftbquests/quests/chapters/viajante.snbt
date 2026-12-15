@@ -15,7 +15,7 @@
 			size: 1.5d
 			tasks: [{ id: "30949A042A88A836", type: "checkmark" }]
 			x: 0d
-			y: 6d
+			y: 5.25d
 		}
 		{
 			dependencies: ["07E63E7BFCB7D956"]
@@ -129,46 +129,13 @@
 		}
 		{
 			dependencies: ["07E63E7BFCB7D956"]
-			id: "303B42DBD48B6531"
-			rewards: [{ id: "4AF440EDB9FCECE1", type: "xp", xp: 60 }, { id: "2B6CCADDCB111B3C", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
-			shape: "octagon"
-			optional: true
-			tasks: [{ biome: "dimdungeons:biome_dungeon", id: "0FDBC6AF9F5348D7", type: "biome" }]
-			x: 5d
-			y: 3d
-			hide_dependency_lines: true
-		}
-		{
-			dependencies: ["07E63E7BFCB7D956"]
-			id: "58E8B69C1A412A08"
-			rewards: [{ id: "7D6CD606D1926DFF", type: "xp", xp: 60 }, { id: "605631648C16A42D", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
-			shape: "octagon"
-			optional: true
-			tasks: [{ biome: "eternal_starlight:crystallized_desert", id: "09405CCD65EC8AEF", type: "biome" }, { biome: "eternal_starlight:dark_swamp", id: "3B8F91006E0270A7", type: "biome" }, { biome: "eternal_starlight:ether_river", id: "2577E6D245ED2266", type: "biome" }, { biome: "eternal_starlight:glimmer_scrubland", id: "0BFFAD57E89F68E9", type: "biome" }, { biome: "eternal_starlight:grim_shore", id: "36FDA47F1562B2A6", type: "biome" }, { biome: "eternal_starlight:icy_sea", id: "2A354B0D9151969F", type: "biome" }, { biome: "eternal_starlight:lucent_mycelium_isle", id: "09AB1450B14A8B62", type: "biome" }, { biome: "eternal_starlight:lush_shallow_sea", id: "313C4BE3DB2E3173", type: "biome" }, { biome: "eternal_starlight:permafrost_peaks", id: "3CFE83641F9ADC71", type: "biome" }, { biome: "eternal_starlight:scarlet_forest", id: "531FC3CA24574973", type: "biome" }, { biome: "eternal_starlight:shimmer_river", id: "39F4358BDC4B7FA5", type: "biome" }, { biome: "eternal_starlight:solaris_isles", id: "3859F59C4BBDE66D", type: "biome" }]
-			x: 6.5d
-			y: 3d
-			hide_dependency_lines: true
-		}
-		{
-			dependencies: ["07E63E7BFCB7D956"]
-			id: "34B2E29BD7078B7B"
-			rewards: [{ id: "6F8A7D58780DD115", type: "xp", xp: 60 }, { id: "4C1F032F174971F7", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
-			shape: "octagon"
-			optional: true
-			tasks: [{ biome: "eternal_starlight:spiral_kelp_forest", id: "6F061D8F37A96B6F", type: "biome" }, { biome: "eternal_starlight:starlight_dense_forest", id: "4C358CB9E02F6459", type: "biome" }, { biome: "eternal_starlight:starlight_forest", id: "71907CFD6D2D5105", type: "biome" }, { biome: "eternal_starlight:starlight_permafrost_forest", id: "3DF4A8A0688DEF15", type: "biome" }, { biome: "eternal_starlight:starlight_taiga", id: "12065436BF1857ED", type: "biome" }, { biome: "eternal_starlight:starlit_sea", id: "3F55E555917FCC42", type: "biome" }, { biome: "eternal_starlight:starlit_sky", id: "6D951B7591F49AA1", type: "biome" }, { biome: "eternal_starlight:the_abyss", id: "74AF4596095BCA5D", type: "biome" }, { biome: "eternal_starlight:torreya_forest", id: "68D43D8A8884023C", type: "biome" }, { biome: "eternal_starlight:umbral_plains", id: "63FFEF6BC2C46BC8", type: "biome" }, { biome: "eternal_starlight:warm_shore", id: "0E4EB81CB23E86F1", type: "biome" }]
-			x: 2d
-			y: 4.5d
-			hide_dependency_lines: true
-		}
-		{
-			dependencies: ["07E63E7BFCB7D956"]
 			id: "4D1E6494618D313C"
 			rewards: [{ id: "3E1A241EAD702B68", type: "xp", xp: 60 }, { id: "53032F4A60D9B039", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "octagon"
 			optional: true
 			tasks: [{ biome: "galosphere:crystal_canyons", id: "6361A22ADF454943", type: "biome" }, { biome: "galosphere:lichen_caves", id: "7E6C43E650C2F56F", type: "biome" }, { biome: "galosphere:pink_salt_caves", id: "31BC1B527EC49401", type: "biome" }]
-			x: 3.5d
-			y: 4.5d
+			x: 5d
+			y: 3d
 			hide_dependency_lines: true
 		}
 		{
@@ -178,8 +145,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ biome: "incendium:ash_barrens", id: "7D349ACC436B20D0", type: "biome" }, { biome: "incendium:infernal_dunes", id: "00D53C8A05D4B1DA", type: "biome" }, { biome: "incendium:inverted_forest", id: "332910454D8C7937", type: "biome" }, { biome: "incendium:quartz_flats", id: "046C58F74DE421E2", type: "biome" }, { biome: "incendium:toxic_heap", id: "1DB6FCA31FCBD0D4", type: "biome" }, { biome: "incendium:volcanic_deltas", id: "69249FD905A75DA7", type: "biome" }, { biome: "incendium:weeping_valley", id: "577EEC92722C1FBB", type: "biome" }, { biome: "incendium:withered_forest", id: "4A42E18D42AC783B", type: "biome" }]
-			x: 5d
-			y: 4.5d
+			x: 6.5d
+			y: 3d
 			hide_dependency_lines: true
 		}
 		{
@@ -189,7 +156,7 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ biome: "minecraft:badlands", id: "0365E3DA95210B64", type: "biome" }, { biome: "minecraft:basalt_deltas", id: "191CF3989F38C64C", type: "biome" }, { biome: "minecraft:birch_forest", id: "66D87291A071F504", type: "biome" }, { biome: "minecraft:cherry_grove", id: "6D5FD9C20DF63035", type: "biome" }, { biome: "minecraft:crimson_forest", id: "765FD896B9F01ED2", type: "biome" }, { biome: "minecraft:dappled_forest", id: "67E0B8A46D3B3065", type: "biome" }, { biome: "minecraft:dark_forest", id: "031C200089CF75F4", type: "biome" }, { biome: "minecraft:deep_frozen_ocean", id: "09C2F31507593E9A", type: "biome" }, { biome: "minecraft:desert", id: "330E5CFFDD1A468B", type: "biome" }, { biome: "minecraft:dripstone_caves", id: "7A2DBF7AB841FB06", type: "biome" }, { biome: "minecraft:end_barrens", id: "5ACB915C33E2EE80", type: "biome" }, { biome: "minecraft:end_highlands", id: "1041C911D21DB0BA", type: "biome" }]
-			x: 6.5d
+			x: 2d
 			y: 4.5d
 			hide_dependency_lines: true
 		}
@@ -200,8 +167,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ biome: "minecraft:end_midlands", id: "6489B41392DF1721", type: "biome" }, { biome: "minecraft:eroded_badlands", id: "375EAA484DF3E2BE", type: "biome" }, { biome: "minecraft:flower_forest", id: "1688B3D325201667", type: "biome" }, { biome: "minecraft:forest", id: "54005BE3D59FB072", type: "biome" }, { biome: "minecraft:frozen_ocean", id: "15DE3DE96EB11DE4", type: "biome" }, { biome: "minecraft:frozen_peaks", id: "66D50C76E68A8529", type: "biome" }, { biome: "minecraft:frozen_river", id: "7DFE39095EE67A12", type: "biome" }, { biome: "minecraft:grove", id: "4B9648559CB1CF36", type: "biome" }, { biome: "minecraft:ice_spikes", id: "4032F1DB2E688C36", type: "biome" }, { biome: "minecraft:jagged_peaks", id: "1C53E6A4221B456E", type: "biome" }, { biome: "minecraft:jungle", id: "38B5708735678150", type: "biome" }, { biome: "minecraft:lush_caves", id: "5F3DFC01CC3617DE", type: "biome" }]
-			x: 2d
-			y: 6.0d
+			x: 3.5d
+			y: 4.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -211,8 +178,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ biome: "minecraft:meadow", id: "48102FAC8C9103B4", type: "biome" }, { biome: "minecraft:mushroom_fields", id: "3C2EE93FE9196650", type: "biome" }, { biome: "minecraft:nether_wastes", id: "7FB42BC24FD82CB5", type: "biome" }, { biome: "minecraft:old_growth_birch_forest", id: "17FECA6AE3D2481A", type: "biome" }, { biome: "minecraft:old_growth_pine_taiga", id: "758AF598E04C85A2", type: "biome" }, { biome: "minecraft:old_growth_spruce_taiga", id: "435AC52432259061", type: "biome" }, { biome: "minecraft:pale_garden", id: "7699D1D7ADF223EC", type: "biome" }, { biome: "minecraft:plains", id: "65039F434E7EEF30", type: "biome" }, { biome: "minecraft:savanna", id: "7F30DC8F9E142704", type: "biome" }, { biome: "minecraft:savanna_plateau", id: "0BA8B6343035B08F", type: "biome" }, { biome: "minecraft:small_end_islands", id: "6154FDF6065D78F0", type: "biome" }, { biome: "minecraft:snowy_plains", id: "1890736FC51F03F6", type: "biome" }]
-			x: 3.5d
-			y: 6d
+			x: 5d
+			y: 4.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -222,8 +189,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ biome: "minecraft:snowy_slopes", id: "28217D0308D70EAA", type: "biome" }, { biome: "minecraft:snowy_taiga", id: "509349B161E3A6E2", type: "biome" }, { biome: "minecraft:soul_sand_valley", id: "440FD77C7B54B1B7", type: "biome" }, { biome: "minecraft:stony_peaks", id: "0EE98865E0D4EB27", type: "biome" }, { biome: "minecraft:stony_shore", id: "671380DEC872F85A", type: "biome" }, { biome: "minecraft:sulfur_caves", id: "17B4425A752F936C", type: "biome" }, { biome: "minecraft:sunflower_plains", id: "7402BF2D890EF35D", type: "biome" }, { biome: "minecraft:swamp", id: "54DA213000BB40C7", type: "biome" }, { biome: "minecraft:taiga", id: "3BB2906F09406ABD", type: "biome" }, { biome: "minecraft:the_end", id: "75085984E7884C6B", type: "biome" }, { biome: "minecraft:warped_forest", id: "0217775D52339FC7", type: "biome" }, { biome: "minecraft:wooded_badlands", id: "65745AF776FE66CB", type: "biome" }]
-			x: 5d
-			y: 6d
+			x: 6.5d
+			y: 4.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -233,8 +200,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ biome: "nullscape:crystal_peaks", id: "3E7D2A5346908A6D", type: "biome" }, { biome: "nullscape:shadowlands", id: "63A712B17C0BDA27", type: "biome" }, { biome: "nullscape:void_barrens", id: "4E7EF51FDF3DBF97", type: "biome" }]
-			x: 6.5d
-			y: 6d
+			x: 2d
+			y: 6.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -244,8 +211,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ biome: "terrablender:deferred_placeholder", id: "1DC08F7ACBB87A5C", type: "biome" }]
-			x: 2d
-			y: 7.5d
+			x: 3.5d
+			y: 6d
 			hide_dependency_lines: true
 		}
 		{
@@ -255,8 +222,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ biome: "terralith:alpha_islands", id: "613315DBE015A11B", type: "biome" }, { biome: "terralith:alpha_islands_winter", id: "057052FB24BD5134", type: "biome" }, { biome: "terralith:alpine_grove", id: "5D6AE163A71CE777", type: "biome" }, { biome: "terralith:alpine_highlands", id: "3F779F2A40F68A44", type: "biome" }, { biome: "terralith:amethyst_canyon", id: "35FFEE63676A3FD2", type: "biome" }, { biome: "terralith:amethyst_rainforest", id: "6BA3E6051D45202F", type: "biome" }, { biome: "terralith:ancient_sands", id: "100B6E580998D31C", type: "biome" }, { biome: "terralith:arid_highlands", id: "2FDE599ABC0D8AB8", type: "biome" }, { biome: "terralith:ashen_savanna", id: "740B99A3610C1273", type: "biome" }, { biome: "terralith:basalt_cliffs", id: "6B4D040E998465B4", type: "biome" }, { biome: "terralith:birch_taiga", id: "4254E6F45F69EC75", type: "biome" }, { biome: "terralith:blooming_plateau", id: "305410B8FB0EE86D", type: "biome" }]
-			x: 3.5d
-			y: 7.5d
+			x: 5d
+			y: 6d
 			hide_dependency_lines: true
 		}
 		{
@@ -266,8 +233,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ biome: "terralith:blooming_valley", id: "0C5AD63291E0BD17", type: "biome" }, { biome: "terralith:brushland", id: "7429D6ED519A2C40", type: "biome" }, { biome: "terralith:bryce_canyon", id: "42AE181424D12372", type: "biome" }, { biome: "terralith:caldera", id: "52381FAB59FFD191", type: "biome" }, { biome: "terralith:cave/andesite_caves", id: "1D5A1D95F41F0A93", type: "biome" }, { biome: "terralith:cave/deep_caves", id: "2B6149EE168A9A55", type: "biome" }, { biome: "terralith:cave/diorite_caves", id: "77E328FDDF57B992", type: "biome" }, { biome: "terralith:cave/frostfire_caves", id: "4F915925F04D35D8", type: "biome" }, { biome: "terralith:cave/fungal_caves", id: "65CF205DDE339158", type: "biome" }, { biome: "terralith:cave/granite_caves", id: "2B9130E412E55247", type: "biome" }, { biome: "terralith:cave/infested_caves", id: "79D7FB3B4E5BFAE2", type: "biome" }, { biome: "terralith:cave/mantle_caves", id: "6CB92A7F76B072CF", type: "biome" }]
-			x: 5d
-			y: 7.5d
+			x: 6.5d
+			y: 6d
 			hide_dependency_lines: true
 		}
 		{
@@ -277,7 +244,7 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ biome: "terralith:cave/thermal_caves", id: "6706FC9C157CA626", type: "biome" }, { biome: "terralith:cave/tuff_caves", id: "036A0B5A4E1AE47B", type: "biome" }, { biome: "terralith:cave/underground_jungle", id: "6DF2BD37EE992796", type: "biome" }, { biome: "terralith:cloud_forest", id: "215CEE0467F80A73", type: "biome" }, { biome: "terralith:cold_shrubland", id: "11613300710B58EF", type: "biome" }, { biome: "terralith:deep_warm_ocean", id: "7B6F666058E976FE", type: "biome" }, { biome: "terralith:desert_canyon", id: "1288986309D6B940", type: "biome" }, { biome: "terralith:desert_oasis", id: "220C6A8E788A2594", type: "biome" }, { biome: "terralith:desert_spires", id: "2C570BB22345611A", type: "biome" }, { biome: "terralith:emerald_peaks", id: "3FA8416DEB678D4D", type: "biome" }, { biome: "terralith:forested_highlands", id: "701CFE1EA67091DB", type: "biome" }, { biome: "terralith:fractured_savanna", id: "39D3BCAC4C132F2D", type: "biome" }]
-			x: 6.5d
+			x: 2d
 			y: 7.5d
 			hide_dependency_lines: true
 		}
@@ -288,8 +255,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ biome: "terralith:frozen_cliffs", id: "02CD617DE414B858", type: "biome" }, { biome: "terralith:glacial_chasm", id: "5540C38030B94125", type: "biome" }, { biome: "terralith:granite_cliffs", id: "7E312DE81CC49999", type: "biome" }, { biome: "terralith:gravel_beach", id: "3E436F42BA9D1EAC", type: "biome" }, { biome: "terralith:gravel_desert", id: "1F595E4ECAF9AE05", type: "biome" }, { biome: "terralith:haze_mountain", id: "782DF9E0E043614C", type: "biome" }, { biome: "terralith:highlands", id: "396B82389EAC7B8A", type: "biome" }, { biome: "terralith:hot_shrubland", id: "12935BEB88AF6FBA", type: "biome" }, { biome: "terralith:ice_marsh", id: "7E85D7A09324BAA1", type: "biome" }, { biome: "terralith:jungle_mountains", id: "026392B9A025D4BB", type: "biome" }, { biome: "terralith:lavender_forest", id: "262C5C65F54305EA", type: "biome" }, { biome: "terralith:lavender_valley", id: "2258296C4092CFEB", type: "biome" }]
-			x: 2d
-			y: 9.0d
+			x: 3.5d
+			y: 7.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -299,8 +266,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ biome: "terralith:lush_desert", id: "715F5C3921F6EA14", type: "biome" }, { biome: "terralith:lush_valley", id: "604435882460C917", type: "biome" }, { biome: "terralith:mirage_isles", id: "596C5DE74264F4D7", type: "biome" }, { biome: "terralith:moonlight_grove", id: "60ED69EEE057AD7E", type: "biome" }, { biome: "terralith:moonlight_valley", id: "36AB7EF040785A80", type: "biome" }, { biome: "terralith:orchid_swamp", id: "38888775BADCAE18", type: "biome" }, { biome: "terralith:painted_mountains", id: "62B8C1EBB1484AA3", type: "biome" }, { biome: "terralith:red_oasis", id: "2667E77FA16DC867", type: "biome" }, { biome: "terralith:rocky_jungle", id: "2FFBAB2CCC400D83", type: "biome" }, { biome: "terralith:rocky_mountains", id: "313FED41AADDA72D", type: "biome" }, { biome: "terralith:rocky_shrubland", id: "03B6CE65A15149F4", type: "biome" }, { biome: "terralith:sakura_grove", id: "34DB0F7CE45CD55B", type: "biome" }]
-			x: 3.5d
-			y: 9d
+			x: 5d
+			y: 7.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -310,8 +277,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ biome: "terralith:sakura_valley", id: "772C1B256C5D8323", type: "biome" }, { biome: "terralith:sandstone_valley", id: "688F61240484B629", type: "biome" }, { biome: "terralith:savanna_badlands", id: "01E7A79CBE226F00", type: "biome" }, { biome: "terralith:savanna_slopes", id: "1CC3BA7AC321D222", type: "biome" }, { biome: "terralith:scarlet_mountains", id: "1308EC3A1E4FE828", type: "biome" }, { biome: "terralith:shield", id: "48024732171379C0", type: "biome" }, { biome: "terralith:shield_clearing", id: "3219B9F5C58C11FE", type: "biome" }, { biome: "terralith:shrubland", id: "2F5E34172219B38C", type: "biome" }, { biome: "terralith:siberian_grove", id: "411136CC22884D1F", type: "biome" }, { biome: "terralith:siberian_taiga", id: "62693C3E3922A30D", type: "biome" }, { biome: "terralith:skylands_autumn", id: "799D41CA2A16A5C7", type: "biome" }, { biome: "terralith:skylands_spring", id: "680D97839B4AA095", type: "biome" }]
-			x: 5d
-			y: 9d
+			x: 6.5d
+			y: 7.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -321,8 +288,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ biome: "terralith:skylands_summer", id: "150AD6A7B095C8D1", type: "biome" }, { biome: "terralith:skylands_winter", id: "4D846A398DA2F84A", type: "biome" }, { biome: "terralith:snowy_badlands", id: "4078DD6E60BF477C", type: "biome" }, { biome: "terralith:snowy_cherry_grove", id: "3B57FAD2A59CFB21", type: "biome" }, { biome: "terralith:snowy_maple_forest", id: "20A2B8BCC3CB3FB5", type: "biome" }, { biome: "terralith:snowy_shield", id: "005C1D9E4C7D04EA", type: "biome" }, { biome: "terralith:steppe", id: "56DDF15F8AC264BE", type: "biome" }, { biome: "terralith:stony_spires", id: "1516DDBD53A0CC46", type: "biome" }, { biome: "terralith:temperate_highlands", id: "62A55D5F3E16B403", type: "biome" }, { biome: "terralith:tropical_jungle", id: "70381B668FF0BB60", type: "biome" }, { biome: "terralith:valley_clearing", id: "1B3CD3AB34261C7C", type: "biome" }, { biome: "terralith:volcanic_crater", id: "5C89FC6DE015E21B", type: "biome" }]
-			x: 6.5d
-			y: 9d
+			x: 2d
+			y: 9.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -332,8 +299,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ biome: "terralith:volcanic_peaks", id: "24F785E88286BD76", type: "biome" }, { biome: "terralith:warm_river", id: "7930241A646095DA", type: "biome" }, { biome: "terralith:warped_mesa", id: "351F0E5933BD47A1", type: "biome" }, { biome: "terralith:white_cliffs", id: "1D8D78BBDFCD401C", type: "biome" }, { biome: "terralith:white_mesa", id: "5060D334A96EA0C8", type: "biome" }, { biome: "terralith:windswept_spires", id: "37CF49A56F6EE4F2", type: "biome" }, { biome: "terralith:wintry_forest", id: "056E06F1C264F859", type: "biome" }, { biome: "terralith:wintry_lowlands", id: "20B5C08AF4469AB6", type: "biome" }, { biome: "terralith:yellowstone", id: "2E41EB1775AE700D", type: "biome" }, { biome: "terralith:yosemite_cliffs", id: "14F978ED84FBC050", type: "biome" }, { biome: "terralith:yosemite_lowlands", id: "1483345FF539A75C", type: "biome" }]
-			x: 2d
-			y: 10.5d
+			x: 3.5d
+			y: 9d
 			hide_dependency_lines: true
 		}
 		{
@@ -343,8 +310,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ biome: "twilightforest:clearing", id: "4B22189B823CFB59", type: "biome" }, { biome: "twilightforest:dark_forest", id: "44AAF076F256D38A", type: "biome" }, { biome: "twilightforest:dark_forest_center", id: "5B92116528298E7F", type: "biome" }, { biome: "twilightforest:dense_forest", id: "45D3585C68C0D2C0", type: "biome" }, { biome: "twilightforest:dense_mushroom_forest", id: "73E71CE9D73334FB", type: "biome" }, { biome: "twilightforest:enchanted_forest", id: "235F46F9AB43C31A", type: "biome" }, { biome: "twilightforest:final_plateau", id: "0721E528A045AEF1", type: "biome" }, { biome: "twilightforest:fire_swamp", id: "020C204441987DDE", type: "biome" }, { biome: "twilightforest:firefly_forest", id: "5EFFCC530D8DF4C8", type: "biome" }, { biome: "twilightforest:forest", id: "3110A0878AB01E7F", type: "biome" }, { biome: "twilightforest:glacier", id: "17681323C982F756", type: "biome" }, { biome: "twilightforest:highlands", id: "752A987280B88068", type: "biome" }]
-			x: 3.5d
-			y: 10.5d
+			x: 5d
+			y: 9d
 			hide_dependency_lines: true
 		}
 		{
@@ -354,8 +321,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ biome: "twilightforest:highlands_underground", id: "7BA1A7B7925C6235", type: "biome" }, { biome: "twilightforest:lake", id: "70E787A56AC933AB", type: "biome" }, { biome: "twilightforest:mushroom_forest", id: "2DE50592E3F6604D", type: "biome" }, { biome: "twilightforest:oak_savannah", id: "3C47C7738C5C1786", type: "biome" }, { biome: "twilightforest:snowy_forest", id: "2C7D184EE755BA26", type: "biome" }, { biome: "twilightforest:spooky_forest", id: "4C9018BB4B7C9101", type: "biome" }, { biome: "twilightforest:stream", id: "1E71056E28ADD54C", type: "biome" }, { biome: "twilightforest:swamp", id: "27084625D0EC4C31", type: "biome" }, { biome: "twilightforest:thornlands", id: "12ADD8F45B3BF523", type: "biome" }, { biome: "twilightforest:underground", id: "7C1003952A038037", type: "biome" }]
-			x: 5d
-			y: 10.5d
+			x: 6.5d
+			y: 9d
 			hide_dependency_lines: true
 		}
 		{
@@ -365,7 +332,7 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ biome: "undergarden:ancient_sea", id: "2EEF1D58E4A22248", type: "biome" }, { biome: "undergarden:barren_abyss", id: "59424E88D80BB6F5", type: "biome" }, { biome: "undergarden:blood_mushroom_bog", id: "39D47BAB215E7F85", type: "biome" }, { biome: "undergarden:dead_sea", id: "296D88DB7FAF1C56", type: "biome" }, { biome: "undergarden:dense_forest", id: "02F405218889B789", type: "biome" }, { biome: "undergarden:depths", id: "497757B037815002", type: "biome" }, { biome: "undergarden:forgotten_field", id: "517E08228AD3AB82", type: "biome" }, { biome: "undergarden:frostfields", id: "500142E2ABBF3E95", type: "biome" }, { biome: "undergarden:frosty_smogstem_forest", id: "59353EA021C5EA87", type: "biome" }, { biome: "undergarden:gronglegrowth", id: "57F98E38F59799B5", type: "biome" }, { biome: "undergarden:icy_sea", id: "534A103BAE76C80D", type: "biome" }, { biome: "undergarden:indigo_mushroom_bog", id: "08F970EA7216F9C5", type: "biome" }]
-			x: 6.5d
+			x: 2d
 			y: 10.5d
 			hide_dependency_lines: true
 		}
@@ -376,8 +343,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ biome: "undergarden:infected_depths", id: "6E53D1CCC38583A2", type: "biome" }, { biome: "undergarden:ink_mushroom_bog", id: "5C0B385BACA7D7F9", type: "biome" }, { biome: "undergarden:puff_mushroom_forest", id: "1A615097727EF2B7", type: "biome" }, { biome: "undergarden:rogdorium_grove", id: "31E44C130E7AF4B9", type: "biome" }, { biome: "undergarden:smog_spires", id: "6099FE7BED829C67", type: "biome" }, { biome: "undergarden:smogstem_forest", id: "2C27B8B47672714D", type: "biome" }, { biome: "undergarden:veil_mushroom_bog", id: "1DBC1AA39733B189", type: "biome" }, { biome: "undergarden:wigglewood_forest", id: "60812884494213FC", type: "biome" }]
-			x: 2d
-			y: 12.0d
+			x: 3.5d
+			y: 10.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -387,8 +354,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ biome: "yungscavebiomes:frosted_caves", id: "5D1FDF91291456D7", type: "biome" }, { biome: "yungscavebiomes:lost_caves", id: "7C078FA4F148D182", type: "biome" }]
-			x: 3.5d
-			y: 12d
+			x: 5d
+			y: 10.5d
 			hide_dependency_lines: true
 		}
 	]

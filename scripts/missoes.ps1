@@ -63,7 +63,10 @@ if (Test-Path $jarsDir) {
     $museu = @{ ovo = @{}; comida = @{}; estrutura = @{}; bioma = @{}; disco = @{} }; $modNome = @{}
     # Itens reais que nenhum arquivo de dados cita (balde com bicho), conferidos no jogo.
     $semDados = @('crittersandcompanions:koi_fish_bucket', 'crittersandcompanions:sea_bunny_bucket', 'easy_villagers:villager')
-    foreach ($j in Get-ChildItem $jarsDir -Filter *.jar) {
+    # So os jars do pack de agora: o cache guarda mods que sairam e versoes antigas.
+    $doPack = New-Object Collections.Generic.HashSet[string]
+    foreach ($f in Get-ChildItem (Join-Path $root "modpack/pack/mods") -Filter *.pw.toml) { [void]$doPack.Add([regex]::Match([IO.File]::ReadAllText($f.FullName), '(?m)^hash = "([0-9a-f]+)"').Groups[1].Value) }
+    foreach ($j in Get-ChildItem $jarsDir -Filter *.jar | Where-Object { $doPack.Contains($_.BaseName) }) {
         try { $z = [IO.Compression.ZipFile]::OpenRead($j.FullName) } catch { continue }
         foreach ($e in $z.Entries) {
             if ($e.FullName -match '^assets/([a-z0-9_.-]+)/models/item/([a-z0-9_/.-]+)\.json$') {

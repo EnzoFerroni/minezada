@@ -32,7 +32,7 @@
         'Objetivo: ganhar a conquista E houve luz!.'
     ); conquista = 'minecraft:nether/create_full_beacon' }
     @{ t = 'Aliança incômoda'; depois = 'Hora do desafio'; opcional = $true; sacola = 'lendaria'; d = @(
-        'Traga um &eGhast&r vivo do Nether para o mundo normal e mate ele lá. Prenda com laço ou barco e passe pelo portal.'
+        'Traga um &eGhast&r do Nether até o mundo normal e só mate ele lá. Prenda com laço ou barco e passe pelo portal.'
         ''
         'Objetivo: ganhar a conquista Falsa aliança.'
     ); conquista = 'minecraft:nether/uneasy_alliance' }

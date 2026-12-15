@@ -5,7 +5,7 @@
 	group: "694A51B9FC42FD86"
 	icon: { id: "minecraft:cake" }
 	id: "111A41E1ACDC4A89"
-	order_index: 67
+	order_index: 69
 	quest_links: [ ]
 	quests: [
 		{
@@ -15,7 +15,7 @@
 			size: 1.5d
 			tasks: [{ id: "48E7D371583C52E1", type: "checkmark" }]
 			x: 0d
-			y: 9d
+			y: 8.25d
 		}
 		{
 			dependencies: ["0C5FF53C7B98A218"]
@@ -327,45 +327,12 @@
 		}
 		{
 			dependencies: ["0C5FF53C7B98A218"]
-			id: "743766912307DF23"
-			rewards: [{ id: "479C836F8F1BE7CB", type: "xp", xp: 60 }, { id: "290A90D3FD61FF3E", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
-			shape: "octagon"
-			optional: true
-			tasks: [{ id: "38C0A5075AE67F2F", item: { count: 1, id: "eternal_starlight:abyssal_fruit" }, type: "item" }, { id: "7C1A35620DBCC7D9", item: { count: 1, id: "eternal_starlight:aurora_deer_steak" }, type: "item" }, { id: "6908F1DB9CD6C4D0", item: { count: 1, id: "eternal_starlight:blossom_of_stars" }, type: "item" }, { id: "0FD8285265D2D686", item: { count: 1, id: "eternal_starlight:bouldershroom_stew" }, type: "item" }, { id: "38E1D5DF7F60A622", item: { count: 1, id: "eternal_starlight:cooked_aurora_deer_steak" }, type: "item" }, { id: "7A98F875AE8B8D9A", item: { count: 1, id: "eternal_starlight:cooked_luminaris" }, type: "item" }, { id: "4F2F06D4C95DD3B9", item: { count: 1, id: "eternal_starlight:cooked_luminofish" }, type: "item" }, { id: "62F8D375C52DB6A6", item: { count: 1, id: "eternal_starlight:cooked_ratlin_meat" }, type: "item" }, { id: "5FDEA8E44CBB593F", item: { count: 1, id: "eternal_starlight:cooked_rookfish" }, type: "item" }, { id: "7054704D27C9C228", item: { count: 1, id: "eternal_starlight:cooked_shadow_snail_meat" }, type: "item" }, { id: "1500694B85A3B7C6", item: { count: 1, id: "eternal_starlight:crinoa_ball" }, type: "item" }, { id: "79E03C87C5B57F24", item: { count: 1, id: "eternal_starlight:crinoa_porridge" }, type: "item" }]
-			x: 2d
-			y: 10.5d
-			hide_dependency_lines: true
-		}
-		{
-			dependencies: ["0C5FF53C7B98A218"]
-			id: "30ED9A33DEEB9678"
-			rewards: [{ id: "1B6F85FDE17358C8", type: "xp", xp: 60 }, { id: "129FD0FC6C644D2A", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
-			shape: "octagon"
-			optional: true
-			tasks: [{ id: "7FEEDBBDDF0F1F65", item: { count: 1, id: "eternal_starlight:doomeden_carrion" }, type: "item" }, { id: "3340B227CA396760", item: { count: 1, id: "eternal_starlight:jinglestem_crisp" }, type: "item" }, { id: "4BBE0B699A908500", item: { count: 1, id: "eternal_starlight:jinglestem_sandwich" }, type: "item" }, { id: "4FC1432C3C5314AE", item: { count: 1, id: "eternal_starlight:luminaris" }, type: "item" }, { id: "77158DBDC3760ED7", item: { count: 1, id: "eternal_starlight:luminofish" }, type: "item" }, { id: "7C47A64AA9A2FD09", item: { count: 1, id: "eternal_starlight:lunar_berries" }, type: "item" }, { id: "5ADEF2023081576D", item: { count: 1, id: "eternal_starlight:lunaris_cactus_fruit" }, type: "item" }, { id: "562995E86BE03F45", item: { count: 1, id: "eternal_starlight:lunaris_cactus_gel" }, type: "item" }, { id: "066C89BD09F021A0", item: { count: 1, id: "eternal_starlight:pungency_fruit" }, type: "item" }, { id: "334A4A553446E0C4", item: { count: 1, id: "eternal_starlight:pungency_stew" }, type: "item" }, { id: "139830F5D9C86F90", item: { count: 1, id: "eternal_starlight:ratlin_meat" }, type: "item" }, { id: "480BA8C365CC5DE2", item: { count: 1, id: "eternal_starlight:rookfish" }, type: "item" }]
-			x: 3.5d
-			y: 10.5d
-			hide_dependency_lines: true
-		}
-		{
-			dependencies: ["0C5FF53C7B98A218"]
-			id: "7D2AED9FFF2B92D5"
-			rewards: [{ id: "489E1C031AAC25D5", type: "xp", xp: 60 }, { id: "68F1E0915A4AE0C3", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
-			shape: "octagon"
-			optional: true
-			tasks: [{ id: "4AF9C8DDE3FFF515", item: { count: 1, id: "eternal_starlight:rotten_flesh_jerky" }, type: "item" }, { id: "1985C76C8C5703BF", item: { count: 1, id: "eternal_starlight:rotten_ham" }, type: "item" }, { id: "089445A4F43B289F", item: { count: 1, id: "eternal_starlight:shadow_escargot" }, type: "item" }, { id: "6DDC08C08E9DBF9A", item: { count: 1, id: "eternal_starlight:shadow_snail_meat" }, type: "item" }, { id: "1A57DD510011D893", item: { count: 1, id: "eternal_starlight:shadow_snail_pie" }, type: "item" }, { id: "5578C9B117BE7F33", item: { count: 1, id: "eternal_starlight:silver_pungency_fruit" }, type: "item" }, { id: "732DD172FB2230DE", item: { count: 1, id: "eternal_starlight:velvetumoss_ball" }, type: "item" }]
-			x: 5d
-			y: 10.5d
-			hide_dependency_lines: true
-		}
-		{
-			dependencies: ["0C5FF53C7B98A218"]
 			id: "2FE4E8ECB5F3B52D"
 			rewards: [{ id: "6B98B69CE78B1C70", type: "xp", xp: 60 }, { id: "74C62761AE61F70B", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "3909FDF87C5BA293", item: { count: 1, id: "farmersdelight:apple_pie" }, type: "item" }, { id: "668CE71C4EC7DFE0", item: { count: 1, id: "farmersdelight:apple_pie_slice" }, type: "item" }, { id: "3F88A193B1153DC0", item: { count: 1, id: "farmersdelight:bacon" }, type: "item" }, { id: "7B6011CAAB31F299", item: { count: 1, id: "farmersdelight:baked_cod_stew" }, type: "item" }, { id: "0EE3A2ABB0CDF28B", item: { count: 1, id: "farmersdelight:beef_patty" }, type: "item" }, { id: "103CDCE5522B5377", item: { count: 1, id: "farmersdelight:beef_stew" }, type: "item" }, { id: "02599291DBF93163", item: { count: 1, id: "farmersdelight:bone_broth" }, type: "item" }, { id: "690F6CFC39D03B0B", item: { count: 1, id: "farmersdelight:cabbage" }, type: "item" }, { id: "7429500B9C72CEB3", item: { count: 1, id: "farmersdelight:cabbage_leaf" }, type: "item" }, { id: "264F1E7F7DE19450", item: { count: 1, id: "farmersdelight:chicken_cuts" }, type: "item" }, { id: "7FFC8D9398AFFD81", item: { count: 1, id: "farmersdelight:chicken_soup" }, type: "item" }, { id: "1A5BD6E50F67EA0F", item: { count: 1, id: "farmersdelight:chocolate_pie" }, type: "item" }]
-			x: 6.5d
+			x: 2d
 			y: 10.5d
 			hide_dependency_lines: true
 		}
@@ -376,8 +343,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "596B32FDF5966A04", item: { count: 1, id: "farmersdelight:chocolate_pie_slice" }, type: "item" }, { id: "6889C83AB186CD52", item: { count: 1, id: "farmersdelight:cod_slice" }, type: "item" }, { id: "0DC53E3DFD2FC5A7", item: { count: 1, id: "farmersdelight:cooked_bacon" }, type: "item" }, { id: "4F841EFE7A9A542F", item: { count: 1, id: "farmersdelight:cooked_chicken_cuts" }, type: "item" }, { id: "08E9DBA82D51681C", item: { count: 1, id: "farmersdelight:cooked_cod_slice" }, type: "item" }, { id: "71AE8466F22777A2", item: { count: 1, id: "farmersdelight:cooked_mutton_chops" }, type: "item" }, { id: "059AA888483FA691", item: { count: 1, id: "farmersdelight:cooked_salmon_slice" }, type: "item" }, { id: "1C225EE3EC7065C0", item: { count: 1, id: "farmersdelight:dog_food" }, type: "item" }, { id: "15144B3DB257AC6C", item: { count: 1, id: "farmersdelight:fish_stew" }, type: "item" }, { id: "6854C8A54AFAEA8B", item: { count: 1, id: "farmersdelight:fried_egg" }, type: "item" }, { id: "6FBAB08CBF7192C9", item: { count: 1, id: "farmersdelight:ham" }, type: "item" }, { id: "3620CC0F0C643AB2", item: { count: 1, id: "farmersdelight:honey_cookie" }, type: "item" }]
-			x: 2d
-			y: 12.0d
+			x: 3.5d
+			y: 10.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -387,8 +354,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "46D52B4A3C843BE4", item: { count: 1, id: "farmersdelight:minced_beef" }, type: "item" }, { id: "4CF83791E4D01326", item: { count: 1, id: "farmersdelight:mutton_chops" }, type: "item" }, { id: "7B3375FE9D8EF988", item: { count: 1, id: "farmersdelight:nether_salad" }, type: "item" }, { id: "02C84349D57890FA", item: { count: 1, id: "farmersdelight:noodle_soup" }, type: "item" }, { id: "22E75BAC2A46950B", item: { count: 1, id: "farmersdelight:onion" }, type: "item" }, { id: "5F091A7ABDE796C2", item: { count: 1, id: "farmersdelight:pie_crust" }, type: "item" }, { id: "531E5341BF52E0C7", item: { count: 1, id: "farmersdelight:pumpkin_pie_slice" }, type: "item" }, { id: "7CAF641C3AEA13B9", item: { count: 1, id: "farmersdelight:pumpkin_slice" }, type: "item" }, { id: "6FF3EFB9052C9B49", item: { count: 1, id: "farmersdelight:pumpkin_soup" }, type: "item" }, { id: "68EB5B2327DDF4EB", item: { count: 1, id: "farmersdelight:raw_pasta" }, type: "item" }, { id: "03F11220F7F11903", item: { count: 1, id: "farmersdelight:salmon_slice" }, type: "item" }, { id: "42108407297C600F", item: { count: 1, id: "farmersdelight:smoked_ham" }, type: "item" }]
-			x: 3.5d
-			y: 12d
+			x: 5d
+			y: 10.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -398,8 +365,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "21916E18B4DDD69D", item: { count: 1, id: "farmersdelight:sweet_berry_cheesecake" }, type: "item" }, { id: "7112ACD31DDF5AD9", item: { count: 1, id: "farmersdelight:sweet_berry_cheesecake_slice" }, type: "item" }, { id: "47DE2C439AB21FC5", item: { count: 1, id: "farmersdelight:sweet_berry_cookie" }, type: "item" }, { id: "3E1876B375F8132B", item: { count: 1, id: "farmersdelight:tomato" }, type: "item" }, { id: "1C768F85C2092179", item: { count: 1, id: "farmersdelight:tomato_sauce" }, type: "item" }, { id: "728247834FD86363", item: { count: 1, id: "farmersdelight:vegetable_soup" }, type: "item" }, { id: "4C76AE1253E1D588", item: { count: 1, id: "farmersdelight:wheat_dough" }, type: "item" }]
-			x: 5d
-			y: 12d
+			x: 6.5d
+			y: 10.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -409,8 +376,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "4A885420CD166830", item: { count: 1, id: "galosphere:golden_lichen_cordyceps" }, type: "item" }, { id: "7DD50830BBF76CD4", item: { count: 1, id: "galosphere:lichen_cordyceps" }, type: "item" }, { id: "64879A884F3F70D8", item: { count: 1, id: "galosphere:preserved_flesh" }, type: "item" }, { id: "42113B0D504D552F", item: { count: 1, id: "galosphere:salted_jerky" }, type: "item" }]
-			x: 6.5d
-			y: 12d
+			x: 2d
+			y: 12.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -420,8 +387,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "52F41672856D27C9", item: { count: 1, id: "minecraft:apple" }, type: "item" }, { id: "5B28BB7F95356159", item: { count: 1, id: "minecraft:baked_potato" }, type: "item" }, { id: "0871DC8A336ECE02", item: { count: 1, id: "minecraft:beef" }, type: "item" }, { id: "689A973D99374CAA", item: { count: 1, id: "minecraft:beetroot" }, type: "item" }, { id: "3AA4E4E7CD44AD76", item: { count: 1, id: "minecraft:beetroot_soup" }, type: "item" }, { id: "305D1EAFF2B70DC6", item: { count: 1, id: "minecraft:bread" }, type: "item" }, { id: "4DB5EAD3950FBAA0", item: { count: 1, id: "minecraft:carrot" }, type: "item" }, { id: "3007281DA0F93C52", item: { count: 1, id: "minecraft:chicken" }, type: "item" }, { id: "602D690CC837DF51", item: { count: 1, id: "minecraft:chorus_fruit" }, type: "item" }, { id: "3FA88CEB1BE2364B", item: { count: 1, id: "minecraft:cod" }, type: "item" }, { id: "5803961308050BDC", item: { count: 1, id: "minecraft:cooked_beef" }, type: "item" }, { id: "3CA9AA32022624D8", item: { count: 1, id: "minecraft:cooked_chicken" }, type: "item" }]
-			x: 2d
-			y: 13.5d
+			x: 3.5d
+			y: 12d
 			hide_dependency_lines: true
 		}
 		{
@@ -431,8 +398,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "0C44761E77769595", item: { count: 1, id: "minecraft:cooked_cod" }, type: "item" }, { id: "0137C64DCA3E8E2F", item: { count: 1, id: "minecraft:cooked_mutton" }, type: "item" }, { id: "4E6D23E65F3F632D", item: { count: 1, id: "minecraft:cooked_porkchop" }, type: "item" }, { id: "7F9B0A784DD417AF", item: { count: 1, id: "minecraft:cooked_rabbit" }, type: "item" }, { id: "530129946F07919A", item: { count: 1, id: "minecraft:cooked_salmon" }, type: "item" }, { id: "15DD2FAF180758E6", item: { count: 1, id: "minecraft:cookie" }, type: "item" }, { id: "5D54551B0E9F3465", item: { count: 1, id: "minecraft:dried_kelp" }, type: "item" }, { id: "3CF73BCAF705AEE2", item: { count: 1, id: "minecraft:glow_berries" }, type: "item" }, { id: "196F7C4202B86FA0", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }, { id: "28F8B125034670B7", item: { count: 1, id: "minecraft:golden_carrot" }, type: "item" }, { id: "4C63CAE963963C5B", item: { count: 1, id: "minecraft:honey_bottle" }, type: "item" }, { id: "34E4997089D23CE0", item: { count: 1, id: "minecraft:melon_slice" }, type: "item" }]
-			x: 3.5d
-			y: 13.5d
+			x: 5d
+			y: 12d
 			hide_dependency_lines: true
 		}
 		{
@@ -442,8 +409,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "104E5DDF7C37FD08", item: { count: 1, id: "minecraft:mushroom_stew" }, type: "item" }, { id: "3D42BC1E26D1D3DB", item: { count: 1, id: "minecraft:mutton" }, type: "item" }, { id: "79EF28B9DE4B905F", item: { count: 1, id: "minecraft:porkchop" }, type: "item" }, { id: "3EA98FBD1BBAD3D6", item: { count: 1, id: "minecraft:potato" }, type: "item" }, { id: "5DB1D6A81203D3D2", item: { count: 1, id: "minecraft:pufferfish" }, type: "item" }, { id: "6B8E85C7447327BB", item: { count: 1, id: "minecraft:pumpkin_pie" }, type: "item" }, { id: "4FB23451EA431A66", item: { count: 1, id: "minecraft:rabbit" }, type: "item" }, { id: "7F517237452C376E", item: { count: 1, id: "minecraft:rabbit_stew" }, type: "item" }, { id: "0846B641287A4ADA", item: { count: 1, id: "minecraft:salmon" }, type: "item" }, { id: "02DAB094B8145AAF", item: { count: 1, id: "minecraft:sweet_berries" }, type: "item" }, { id: "6C2274D30BEE3D45", item: { count: 1, id: "minecraft:tropical_fish" }, type: "item" }]
-			x: 5d
-			y: 13.5d
+			x: 6.5d
+			y: 12d
 			hide_dependency_lines: true
 		}
 		{
@@ -453,7 +420,7 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "116FF12C629E79FA", item: { count: 1, id: "mynethersdelight:boiled_egg" }, type: "item" }, { id: "533A42A6DABC9EA9", item: { count: 1, id: "mynethersdelight:burnt_roll" }, type: "item" }, { id: "45D76CC0187E6BA0", item: { count: 1, id: "mynethersdelight:cooked_loin" }, type: "item" }, { id: "54B32B0A8AA23C48", item: { count: 1, id: "mynethersdelight:egg_soup" }, type: "item" }, { id: "24891102532A6BED", item: { count: 1, id: "mynethersdelight:enchanted_golden_egg" }, type: "item" }, { id: "459993D98F5BBB66", item: { count: 1, id: "mynethersdelight:ghasmati" }, type: "item" }, { id: "5BAEC1095E048223", item: { count: 1, id: "mynethersdelight:ghast_dough" }, type: "item" }, { id: "6271E8F6FAF067F3", item: { count: 1, id: "mynethersdelight:ghasta" }, type: "item" }, { id: "2F4583CDB6AA8A27", item: { count: 1, id: "mynethersdelight:golden_egg" }, type: "item" }, { id: "0A181ED1B98F0715", item: { count: 1, id: "mynethersdelight:hoglin_loin" }, type: "item" }, { id: "1AC8823027068951", item: { count: 1, id: "mynethersdelight:hoglin_sausage" }, type: "item" }, { id: "4AE0D412D880CC38", item: { count: 1, id: "mynethersdelight:magma_cake_block" }, type: "item" }]
-			x: 6.5d
+			x: 2d
 			y: 13.5d
 			hide_dependency_lines: true
 		}
@@ -464,8 +431,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "3EB634C2A727857C", item: { count: 1, id: "mynethersdelight:magma_cake_slice" }, type: "item" }, { id: "27101A9D973E2356", item: { count: 1, id: "mynethersdelight:minced_strider" }, type: "item" }, { id: "484A1E0EAD7B4D4E", item: { count: 1, id: "mynethersdelight:roasted_sausage" }, type: "item" }, { id: "45334714EAB44BA3", item: { count: 1, id: "mynethersdelight:rock_soup" }, type: "item" }, { id: "27A9064835D61319", item: { count: 1, id: "mynethersdelight:slices_of_bread" }, type: "item" }, { id: "57862F0359451307", item: { count: 1, id: "mynethersdelight:spicy_noodle_soup" }, type: "item" }, { id: "539B9CEF6BB75DD3", item: { count: 1, id: "mynethersdelight:strider_slice" }, type: "item" }, { id: "62E61CBC7B738A7F", item: { count: 1, id: "mynethersdelight:toasts" }, type: "item" }]
-			x: 2d
-			y: 15.0d
+			x: 3.5d
+			y: 13.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -475,8 +442,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "5DB7D4DFDE84BB1B", item: { count: 1, id: "naturalist:anglerfish" }, type: "item" }, { id: "442AD5592F05CB1B", item: { count: 1, id: "naturalist:bass" }, type: "item" }, { id: "471969AA770ADAAF", item: { count: 1, id: "naturalist:blobfish" }, type: "item" }, { id: "5109791F1C401331", item: { count: 1, id: "naturalist:bushmeat" }, type: "item" }, { id: "4AD6E05DD2F2393E", item: { count: 1, id: "naturalist:catfish" }, type: "item" }, { id: "68408CCDF3429979", item: { count: 1, id: "naturalist:clam_meat" }, type: "item" }, { id: "24237FBC2A55ED59", item: { count: 1, id: "naturalist:cooked_anglerfish" }, type: "item" }, { id: "7E724AFA3B2840B7", item: { count: 1, id: "naturalist:cooked_bass" }, type: "item" }, { id: "082B5853A2474F5C", item: { count: 1, id: "naturalist:cooked_blobfish" }, type: "item" }, { id: "24BDD551DCC24781", item: { count: 1, id: "naturalist:cooked_bushmeat" }, type: "item" }, { id: "56FD367F28D3D710", item: { count: 1, id: "naturalist:cooked_catfish" }, type: "item" }, { id: "4452C8F3D3ED2FFC", item: { count: 1, id: "naturalist:cooked_clam_meat" }, type: "item" }]
-			x: 3.5d
-			y: 15d
+			x: 5d
+			y: 13.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -486,8 +453,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "729FD46BF9CD37A6", item: { count: 1, id: "naturalist:cooked_crab_meat" }, type: "item" }, { id: "66D37D3C18AE2A1E", item: { count: 1, id: "naturalist:cooked_drumstick" }, type: "item" }, { id: "3B1561BCF9263A48", item: { count: 1, id: "naturalist:cooked_duck" }, type: "item" }, { id: "1604131C35AE4576", item: { count: 1, id: "naturalist:cooked_egg" }, type: "item" }, { id: "6792B78B81B0FD65", item: { count: 1, id: "naturalist:cooked_lizard_tail" }, type: "item" }, { id: "3DE65C514AB6DA31", item: { count: 1, id: "naturalist:cooked_mammoth_meat" }, type: "item" }, { id: "3F94A4B2F5E9734F", item: { count: 1, id: "naturalist:cooked_piranha" }, type: "item" }, { id: "348EE843A512239C", item: { count: 1, id: "naturalist:cooked_venison" }, type: "item" }, { id: "5B049D2FD02BAA72", item: { count: 1, id: "naturalist:crab_meat" }, type: "item" }, { id: "3B96C09BBCFFC070", item: { count: 1, id: "naturalist:drumstick" }, type: "item" }, { id: "2DF37342B0A3458B", item: { count: 1, id: "naturalist:duck" }, type: "item" }, { id: "3BDA613A898BC491", item: { count: 1, id: "naturalist:lizard_tail" }, type: "item" }]
-			x: 5d
-			y: 15d
+			x: 6.5d
+			y: 13.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -497,8 +464,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "0D2086E25B7D5E3B", item: { count: 1, id: "naturalist:mammoth_meat" }, type: "item" }, { id: "45F2F28ABEDF0830", item: { count: 1, id: "naturalist:morsel" }, type: "item" }, { id: "061E7F812DBB771C", item: { count: 1, id: "naturalist:piranha" }, type: "item" }, { id: "336C9143D6C91FC2", item: { count: 1, id: "naturalist:venison" }, type: "item" }]
-			x: 6.5d
-			y: 15d
+			x: 2d
+			y: 15.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -508,8 +475,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "4E7608BF6C0DFAE3", item: { count: 1, id: "refurbished_furniture:bread_slice" }, type: "item" }, { id: "60D2A400FFD1D0B2", item: { count: 1, id: "refurbished_furniture:toast" }, type: "item" }]
-			x: 2d
-			y: 16.5d
+			x: 3.5d
+			y: 15d
 			hide_dependency_lines: true
 		}
 		{
@@ -519,8 +486,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "70BF687BA48795FE", item: { count: 1, id: "supplementaries:candy" }, type: "item" }, { id: "22469880B2682D83", item: { count: 1, id: "supplementaries:pancake" }, type: "item" }]
-			x: 3.5d
-			y: 16.5d
+			x: 5d
+			y: 15d
 			hide_dependency_lines: true
 		}
 		{
@@ -530,8 +497,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "04326A95D4014BA6", item: { count: 1, id: "twilightforest:beef_jerky" }, type: "item" }, { id: "49764B1FE4076A62", item: { count: 1, id: "twilightforest:berry_medley" }, type: "item" }, { id: "415FA6764A0D216E", item: { count: 1, id: "twilightforest:blackberry" }, type: "item" }, { id: "49E78C8D0890D7A0", item: { count: 1, id: "twilightforest:blightberry" }, type: "item" }, { id: "275CD1AF7645E95F", item: { count: 1, id: "twilightforest:blueberry" }, type: "item" }, { id: "0956D2292461A6DA", item: { count: 1, id: "twilightforest:chicken_jerky" }, type: "item" }, { id: "2C76D3FE3BF9E1F3", item: { count: 1, id: "twilightforest:cicada" }, type: "item" }, { id: "781A16ECA68700A5", item: { count: 1, id: "twilightforest:cod_jerky" }, type: "item" }, { id: "7B7EF28F162A53C6", item: { count: 1, id: "twilightforest:cooked_meef" }, type: "item" }, { id: "2D87B82399F6578C", item: { count: 1, id: "twilightforest:cooked_venison" }, type: "item" }, { id: "4C2BD0E372E8BD25", item: { count: 1, id: "twilightforest:duskberry" }, type: "item" }, { id: "083081AE2F062B36", item: { count: 1, id: "twilightforest:experiment_115" }, type: "item" }]
-			x: 5d
-			y: 16.5d
+			x: 6.5d
+			y: 15d
 			hide_dependency_lines: true
 		}
 		{
@@ -541,7 +508,7 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "6918B98C0133540D", item: { count: 1, id: "twilightforest:firefly" }, type: "item" }, { id: "51E6D5C60F3F505A", item: { count: 1, id: "twilightforest:fugu_jerky" }, type: "item" }, { id: "286E4C8095055570", item: { count: 1, id: "twilightforest:gelatinous_maze_slime_drop" }, type: "item" }, { id: "075E74A8A531C61F", item: { count: 1, id: "twilightforest:gelatinous_slime_drop" }, type: "item" }, { id: "7B0FFB5BC061C608", item: { count: 1, id: "twilightforest:hydra_chop" }, type: "item" }, { id: "45B2E48498F345D9", item: { count: 1, id: "twilightforest:maloberry" }, type: "item" }, { id: "10D7768ED5FFCD45", item: { count: 1, id: "twilightforest:maze_wafer" }, type: "item" }, { id: "4A14A4BFB00DA1C9", item: { count: 1, id: "twilightforest:meef_jerky" }, type: "item" }, { id: "5EAF056C55D8A8D2", item: { count: 1, id: "twilightforest:meef_stroganoff" }, type: "item" }, { id: "768B555A0C573BD8", item: { count: 1, id: "twilightforest:monster_jerky" }, type: "item" }, { id: "5B89B216AE937F9C", item: { count: 1, id: "twilightforest:moonworm" }, type: "item" }, { id: "0A12D8593A6CE51F", item: { count: 1, id: "twilightforest:moss_soup" }, type: "item" }]
-			x: 6.5d
+			x: 2d
 			y: 16.5d
 			hide_dependency_lines: true
 		}
@@ -552,8 +519,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "722199DF75E2C8E8", item: { count: 1, id: "twilightforest:mutton_jerky" }, type: "item" }, { id: "59289D401E56B833", item: { count: 1, id: "twilightforest:pork_jerky" }, type: "item" }, { id: "162D170F27C627B3", item: { count: 1, id: "twilightforest:rabbit_jerky" }, type: "item" }, { id: "3E3438D706A85036", item: { count: 1, id: "twilightforest:raspberry" }, type: "item" }, { id: "4BF7AECE7F8259BA", item: { count: 1, id: "twilightforest:raw_meef" }, type: "item" }, { id: "49FAD81DCACDA7F7", item: { count: 1, id: "twilightforest:raw_venison" }, type: "item" }, { id: "40C97CB83AC09CE6", item: { count: 1, id: "twilightforest:salmon_jerky" }, type: "item" }, { id: "1DE60C2867C39EDA", item: { count: 1, id: "twilightforest:skyberry" }, type: "item" }, { id: "47CE2D8048AFDB67", item: { count: 1, id: "twilightforest:stingberry" }, type: "item" }, { id: "52C74FA287B00E40", item: { count: 1, id: "twilightforest:torchberries" }, type: "item" }, { id: "5903A967B3A153CA", item: { count: 1, id: "twilightforest:tropical_fish_jerky" }, type: "item" }, { id: "0A9948A533A7C6D9", item: { count: 1, id: "twilightforest:venison_jerky" }, type: "item" }]
-			x: 2d
-			y: 18.0d
+			x: 3.5d
+			y: 16.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -563,8 +530,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "7BC6CD162F3CAA01", item: { count: 1, id: "undergarden:blisterberry" }, type: "item" }, { id: "5CB5053CB867A42E", item: { count: 1, id: "undergarden:blood_globule" }, type: "item" }, { id: "701BE6E770323B79", item: { count: 1, id: "undergarden:bloody_stew" }, type: "item" }, { id: "358397AC529B74DC", item: { count: 1, id: "undergarden:cooked_gwibling" }, type: "item" }, { id: "4B3274AA5B1BC056", item: { count: 1, id: "undergarden:droopvine_item" }, type: "item" }, { id: "6F7B79EF7721A049", item: { count: 1, id: "undergarden:dweller_steak" }, type: "item" }, { id: "2B8B8E6CB88A0F3A", item: { count: 1, id: "undergarden:gloomgourd_pie" }, type: "item" }, { id: "40BCD1530FAF4CAA", item: { count: 1, id: "undergarden:gloomper_leg" }, type: "item" }, { id: "282DA24F8A4C2B4E", item: { count: 1, id: "undergarden:goo_ball" }, type: "item" }, { id: "178FA2F3ABE9E2B7", item: { count: 1, id: "undergarden:indigo_stew" }, type: "item" }, { id: "32B2C85F71724055", item: { count: 1, id: "undergarden:inky_stew" }, type: "item" }, { id: "3CACEE9388A3B413", item: { count: 1, id: "undergarden:raw_dweller_meat" }, type: "item" }]
-			x: 3.5d
-			y: 18d
+			x: 5d
+			y: 16.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -574,8 +541,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "4AAE6292F0B3B81C", item: { count: 1, id: "undergarden:raw_gloomper_leg" }, type: "item" }, { id: "2A500F3C1F235177", item: { count: 1, id: "undergarden:raw_gwibling" }, type: "item" }, { id: "66EA5A6AA582B485", item: { count: 1, id: "undergarden:roasted_underbeans" }, type: "item" }, { id: "2AE1D1FABB05F017", item: { count: 1, id: "undergarden:rotten_blisterberry" }, type: "item" }, { id: "63E1A27DD8350529", item: { count: 1, id: "undergarden:slop_bowl" }, type: "item" }, { id: "3679C179DD579F24", item: { count: 1, id: "undergarden:underbeans" }, type: "item" }, { id: "7317ABA4F6C28093", item: { count: 1, id: "undergarden:veiled_stew" }, type: "item" }]
-			x: 5d
-			y: 18d
+			x: 6.5d
+			y: 16.5d
 			hide_dependency_lines: true
 		}
 	]
