@@ -5,12 +5,12 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "create:track_station" }
 	id: "147038098C16BC07"
-	order_index: 34
+	order_index: 35
 	quest_links: [ ]
 	quests: [
 		{
 			id: "73BA4C8267ED7E21"
-			rewards: [{ id: "4D557517CA486BB2", type: "xp", xp: 300 }, { id: "5B04E227CEBB5EF7", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "4D557517CA486BB2", type: "xp", xp: 300 }, { id: "5B04E227CEBB5EF7", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "2626F124EA9AE23C", item: { count: 4, id: "create:iron_sheet" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "1559293A43C2662C", type: "checkmark" }]
@@ -36,7 +36,7 @@
 		{
 			dependencies: ["10B7A297094D9CEF"]
 			id: "4CB7357FE91F7DAB"
-			rewards: [{ id: "3CDBF882A8A604D1", type: "xp", xp: 300 }, { id: "3616C744CA24C5D0", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "3CDBF882A8A604D1", type: "xp", xp: 300 }, { id: "3616C744CA24C5D0", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "3661E90D4BEFCC87", item: { count: 2, id: "create:railway_casing" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "25C8708ED534D405", item: { count: 1, id: "create:track_station" }, type: "item" }]
@@ -62,7 +62,7 @@
 		{
 			dependencies: ["37FFAEDF18523630"]
 			id: "5D0F1F80F49C538F"
-			rewards: [{ id: "78A2144F9C5F21DD", type: "xp", xp: 300 }, { id: "151DE23FE0F8AD6C", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "78A2144F9C5F21DD", type: "xp", xp: 300 }, { id: "151DE23FE0F8AD6C", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "485266B02889AAB2", item: { count: 2, id: "create:sturdy_sheet" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "18EE597FF22DDE9F", type: "checkmark" }]
@@ -72,7 +72,7 @@
 		{
 			dependencies: ["5D0F1F80F49C538F"]
 			id: "44E30799EB06CA68"
-			rewards: [{ id: "1AC1FF170CCC9C5D", type: "xp", xp: 300 }, { id: "2E9581CF8E1B9909", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "1AC1FF170CCC9C5D", type: "xp", xp: 300 }, { id: "2E9581CF8E1B9909", item: { components: { "ftbquests:loot_crate": "minezada_create_epica_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "6A9368CDED227868", item: { count: 16, id: "create:track" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "2C826D922137810A", item: { count: 1, id: "create:schedule" }, type: "item" }]

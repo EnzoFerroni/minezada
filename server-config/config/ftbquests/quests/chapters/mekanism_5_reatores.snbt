@@ -5,12 +5,12 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "mekanismgenerators:fission_reactor_casing" }
 	id: "5991059045FAF716"
-	order_index: 47
+	order_index: 48
 	quest_links: [ ]
 	quests: [
 		{
 			id: "745D7C2ACA5436BA"
-			rewards: [{ id: "1B2D93C1A9ECFA9C", type: "xp", xp: 500 }, { id: "2B8C31F512CD0B4D", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "1B2D93C1A9ECFA9C", type: "xp", xp: 500 }, { id: "2B8C31F512CD0B4D", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "7FB575C545801FD4", item: { count: 4, id: "mekanism:ingot_steel" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "1BDA34E54238E2FD", type: "checkmark" }]
@@ -20,7 +20,7 @@
 		{
 			dependencies: ["745D7C2ACA5436BA"]
 			id: "1D9546AA7FCDD72E"
-			rewards: [{ id: "3D007EB682B8559E", type: "xp", xp: 500 }, { id: "0AD80A9F38F2BDB5", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "3D007EB682B8559E", type: "xp", xp: 500 }, { id: "0AD80A9F38F2BDB5", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "34D8B0B29E8CE079", item: { count: 1, id: "mekanism:alloy_reinforced" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "7044C271823BA5DE", item: { count: 1, id: "mekanismgenerators:fission_reactor_casing" }, type: "item" }]
@@ -71,7 +71,7 @@
 		{
 			dependencies: ["680602A6D2C339B5"]
 			id: "334004D829A6214E"
-			rewards: [{ id: "4F78F9A48633A89E", type: "xp", xp: 500 }, { id: "473272B74BDD95DD", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "4F78F9A48633A89E", type: "xp", xp: 500 }, { id: "473272B74BDD95DD", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_epica_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "256D91CEC176195B", item: { count: 2, id: "minecraft:redstone_block" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			optional: true

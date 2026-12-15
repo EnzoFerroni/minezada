@@ -5,12 +5,12 @@
         'É a melhor forma de ligar duas bases distantes. Mande o trem sozinho entre as estações.'
         ''
         'Quando terminar de ler, clique em &aConcluir&r.'
-    ) }
+    ); p = 'create:iron_sheet'; n = 4 }
     @{ t = 'Trilhos'; depois = 'Linhas de trem'; d = @(
         'Os &etrilhos do Create&r fazem curvas grandes e subidas. Clique em um ponto e depois no outro para a curva aparecer.'
         ''
         'Objetivo: 32 trilhos.'
-    ); item = 'create:track'; q = 32; p = 'create:track'; n = 32 }
+    ); item = 'create:track'; q = 32; motivoQ = 'a receita rende muitos trilhos de uma vez'; p = 'create:track'; n = 32 }
     @{ t = 'Revestimento de trem'; depois = 'Trilhos'; d = @(
         'O &erevestimento de trem&r é feito aplicando &echapa resistente&r em um &erevestimento de latão&r.'
         ''
@@ -24,7 +24,7 @@
         'Clique nela para dar um nome. Nomes diferentes deixam cada parada fácil de achar.'
         ''
         'Objetivo: fazer uma estação.'
-    ); item = 'create:track_station' }
+    ); item = 'create:track_station'; p = 'create:railway_casing'; n = 2 }
     @{ t = 'Truque'; depois = 'Estação'; d = @(
         'O &etruque&r (bogie) são as rodas do trem. Todo vagão precisa de pelo menos um, apoiado no trilho.'
         ''
@@ -45,12 +45,12 @@
         'Cole tudo com &esuper cola&r, ponha os controles e clique em &eMontar&r de novo.'
         ''
         'Objetivo: ver o trem andar e clicar em &aConcluir&r.'
-    ) }
-    @{ t = 'Horário'; depois = 'Montar um trem'; marco = $true; sub = 'Trem que anda sozinho'; d = @(
+    ); p = 'create:sturdy_sheet'; n = 2 }
+    @{ t = 'Horário'; sacola = 'epica'; depois = 'Montar um trem'; marco = $true; sub = 'Trem que anda sozinho'; d = @(
         'Com um &ehorário&r na mão, clique em quem está nos controles (pode ser um bicho sentado). O trem anda sozinho entre as estações da lista.'
         ''
         'Objetivo: fazer um horário.'
-    ); item = 'create:schedule' }
+    ); item = 'create:schedule'; p = 'create:track'; n = 16 }
     @{ t = 'Sinais'; depois = 'Montar um trem'; d = @(
         'Os &esinais&r dividem a linha em partes. Dois trens nunca ficam na mesma parte: &asem batida&r.'
         ''

@@ -1,0 +1,12 @@
+{
+	id: "76B52348A2725A6F"
+	loot_crate: { color: 12281599, drops: { boss: 0, monster: 0, passive: 0 }, glow: true, item_name: "Sacola épica: Create", string_id: "minezada_create_epica_3" }
+	loot_size: 1
+	order_index: 25
+	rewards: [
+		{ count: 1, id: "19441FBF5C019E22", item: { count: 1, id: "create:mechanical_press" }, weight: 10.0f }
+		{ count: 1, id: "677E6EEB34FAC0BF", item: { count: 1, id: "create:mechanical_mixer" }, weight: 10.0f }
+		{ count: 16, id: "1A79BD2837B3A275", item: { count: 1, id: "create:brass_casing" }, weight: 10.0f }
+		{ count: 4, id: "7FB27ABA54424229", item: { count: 1, id: "create:precision_mechanism" }, weight: 10.0f }
+	]
+}

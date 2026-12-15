@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "29FDFF49B2FBA205"
-			rewards: [{ id: "4BDC8D2B63F46E8F", type: "xp", xp: 75 }, { id: "50F29E81B166F337", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "4BDC8D2B63F46E8F", type: "xp", xp: 75 }, { id: "50F29E81B166F337", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "0C5F64ED3F0BDDB1", item: { count: 4, id: "minecraft:apple" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "5535A9FDEA198C7E", type: "checkmark" }]

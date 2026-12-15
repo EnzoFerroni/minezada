@@ -5,7 +5,7 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "mysticalagradditions:insanium_essence" }
 	id: "349FF9CC05BA27C3"
-	order_index: 16
+	order_index: 17
 	quest_links: [ ]
 	quests: [
 		{

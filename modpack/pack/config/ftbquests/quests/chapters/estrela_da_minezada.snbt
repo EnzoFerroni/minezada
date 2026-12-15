@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "1022CE03F88EBDD1"
-			rewards: [{ id: "067D76EB56624F42", type: "xp", xp: 750 }, { id: "72374710EFAB5053", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_5" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "067D76EB56624F42", type: "xp", xp: 750 }, { id: "72374710EFAB5053", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_5" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "2F307E84C864B281", item: { count: 8, id: "minecraft:golden_carrot" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220

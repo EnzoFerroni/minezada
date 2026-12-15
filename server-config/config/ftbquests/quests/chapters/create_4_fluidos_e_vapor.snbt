@@ -5,12 +5,12 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "create:steam_engine" }
 	id: "2FAD8A3B450887BF"
-	order_index: 32
+	order_index: 33
 	quest_links: [ ]
 	quests: [
 		{
 			id: "16DD7A9FEEB83380"
-			rewards: [{ id: "71A6E1420BDF3AC8", type: "xp", xp: 300 }, { id: "76E1FE966F24219F", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "71A6E1420BDF3AC8", type: "xp", xp: 300 }, { id: "76E1FE966F24219F", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "4AA7DE11F825CB01", item: { count: 4, id: "create:copper_sheet" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "23914B378A18A86B", type: "checkmark" }]
@@ -28,7 +28,7 @@
 		{
 			dependencies: ["29A5D1D83610A227"]
 			id: "7DF410A08F8BAAB0"
-			rewards: [{ id: "26EDA2365CEDACA2", type: "xp", xp: 300 }, { id: "6B9BDDE99274F0DD", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "26EDA2365CEDACA2", type: "xp", xp: 300 }, { id: "6B9BDDE99274F0DD", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "636867C9029B815D", item: { count: 4, id: "create:copper_sheet" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "106B46DA7A0D5DBF", item: { count: 1, id: "create:mechanical_pump" }, type: "item" }]
@@ -62,7 +62,7 @@
 		{
 			dependencies: ["7DF410A08F8BAAB0"]
 			id: "2646B4220FD325B6"
-			rewards: [{ id: "4D6D909E4291E4F9", type: "xp", xp: 300 }, { id: "1BD8060D73D2E991", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "4D6D909E4291E4F9", type: "xp", xp: 300 }, { id: "1BD8060D73D2E991", item: { components: { "ftbquests:loot_crate": "minezada_create_epica_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "20A9F9875435D049", item: { count: 4, id: "create:fluid_pipe" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "71C81402B207A026", item: { count: 1, id: "create:hose_pulley" }, type: "item" }]

@@ -5,14 +5,14 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "create_enchantment_industry:blaze_enchanter" }
 	id: "4B85C53618C28471"
-	order_index: 33
+	order_index: 34
 	quest_links: [
 		{ id: "1D70507828B258D8", linked_quest: "29A5D1D83610A227", x: 2d, y: 0.0d }
 	]
 	quests: [
 		{
 			id: "4580884D2DDA4206"
-			rewards: [{ id: "79251C7FE0BE4CA0", type: "xp", xp: 300 }, { id: "06B9F924D633C906", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "79251C7FE0BE4CA0", type: "xp", xp: 300 }, { id: "06B9F924D633C906", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "216AEB92448DE53A", item: { count: 8, id: "minecraft:experience_bottle" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "33EC648FF6A10E5F", item: { count: 1, id: "create_enchantment_industry:blaze_enchanter" }, type: "item" }]

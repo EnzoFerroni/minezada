@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "7D21D0370D9584DF"
-			rewards: [{ id: "03263C07C17CD1CA", type: "xp", xp: 75 }, { id: "22A723C9C76982AA", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "03263C07C17CD1CA", type: "xp", xp: 75 }, { id: "22A723C9C76982AA", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "3CE9442F704AC4BE", item: { count: 4, id: "minecraft:bread" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "5F62CB5646AAEFFE", type: "checkmark" }]
@@ -20,7 +20,7 @@
 		{
 			dependencies: ["7D21D0370D9584DF"]
 			id: "71065BAEE6AA8765"
-			rewards: [{ id: "6B3E42FC80AC7F9C", type: "xp", xp: 75 }, { id: "1B677FA2081B542E", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "6B3E42FC80AC7F9C", type: "xp", xp: 75 }, { id: "1B677FA2081B542E", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "71AF7BEECB530297", item: { count: 8, id: "minecraft:torch" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
@@ -31,7 +31,7 @@
 		{
 			dependencies: ["71065BAEE6AA8765"]
 			id: "4C66431652609E42"
-			rewards: [{ id: "08E358109C29D199", type: "xp", xp: 75 }, { id: "4551FF358A72CB44", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "08E358109C29D199", type: "xp", xp: 75 }, { id: "4551FF358A72CB44", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "43744674BC22307D", item: { count: 1, id: "minecraft:cake" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
@@ -42,7 +42,7 @@
 		{
 			dependencies: ["7D21D0370D9584DF"]
 			id: "4B170B6D1700B73F"
-			rewards: [{ id: "1F7493D83E1A9050", type: "xp", xp: 75 }, { id: "1FAE3B1599EE6675", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "1F7493D83E1A9050", type: "xp", xp: 75 }, { id: "1FAE3B1599EE6675", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "49098D710FEDA513", item: { count: 8, id: "minecraft:cookie" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "65D81552CAEE1316", type: "checkmark" }]
