@@ -1,0 +1,164 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "discoteca"
+	group: "694A51B9FC42FD86"
+	icon: { id: "minecraft:jukebox" }
+	id: "14BA9C3827CD73B1"
+	order_index: 72
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3E24988407687890"
+			rewards: [{ id: "13A5F117A297D3C2", type: "xp", xp: 300 }, { id: "5ABA0D8A1409CC5A", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "0E6E71E289D789FD", item: { count: 1, id: "minecraft:jukebox" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "04E562A0C07A94C9", type: "checkmark" }]
+			x: 0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["3E24988407687890"]
+			id: "3AF81F4AA85434C6"
+			rewards: [{ id: "6E0EA0BA4BDC28FF", type: "xp", xp: 60 }, { id: "0BA84A6FC852C911", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "41806EECD746B843", item: { count: 1, id: "aether:music_disc_aether_tune" }, type: "item" }, { id: "108A8D9248060D63", item: { count: 1, id: "aether:music_disc_ascending_dawn" }, type: "item" }, { id: "660113255EF8A05F", item: { count: 1, id: "aether:music_disc_chinchilla" }, type: "item" }, { id: "0EC92C86374B6E0A", item: { count: 1, id: "aether:music_disc_high" }, type: "item" }, { id: "673A579DA5186C5D", item: { count: 1, id: "aether:music_disc_klepto" }, type: "item" }, { id: "53225E276E93B821", item: { count: 1, id: "aether:music_disc_sliders_wrath" }, type: "item" }]
+			x: 2d
+			y: 0.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["3E24988407687890"]
+			id: "78E422D8442BEE71"
+			rewards: [{ id: "4F043D72465A0C09", type: "xp", xp: 60 }, { id: "0081A61507B19F7C", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "774185049F2DEDC1", item: { count: 1, id: "betterarcheology:music_disc_swings" }, type: "item" }]
+			x: 3.5d
+			y: 0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["3E24988407687890"]
+			id: "1C1912552BDCEBF4"
+			rewards: [{ id: "64F3A3184D44F874", type: "xp", xp: 60 }, { id: "6F2EBB7169998BE8", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "230A9D4A41FEC675", item: { count: 1, id: "biomesoplenty:music_disc_wanderer" }, type: "item" }]
+			x: 5d
+			y: 0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["3E24988407687890"]
+			id: "49DB0ADE43D06735"
+			rewards: [{ id: "36E2945B44EF81C3", type: "xp", xp: 60 }, { id: "33A7416D4ABB4DBF", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "3BED3AC1D540CB0D", item: { count: 1, id: "create_connected:music_disc_elevator" }, type: "item" }, { id: "3A121E6F94192890", item: { count: 1, id: "create_connected:music_disc_interlude" }, type: "item" }]
+			x: 6.5d
+			y: 0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["3E24988407687890"]
+			id: "3B5A746990CDF072"
+			rewards: [{ id: "68E1A560EAB7D31E", type: "xp", xp: 60 }, { id: "63545313AFDBC1CD", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "202CA00E47517AF2", item: { count: 1, id: "deep_aether:music_disc_a_morning_wish" }, type: "item" }, { id: "4387F8B4060F6441", item: { count: 1, id: "deep_aether:music_disc_above_the_rain" }, type: "item" }, { id: "40A8281172A0B271", item: { count: 1, id: "deep_aether:music_disc_atta" }, type: "item" }, { id: "295226EFE4416B50", item: { count: 1, id: "deep_aether:music_disc_cyclone" }, type: "item" }, { id: "067837376553947D", item: { count: 1, id: "deep_aether:music_disc_faent" }, type: "item" }, { id: "72874A5A19C5C2B9", item: { count: 1, id: "deep_aether:music_disc_himininn" }, type: "item" }, { id: "168D23BAF701A0B2", item: { count: 1, id: "deep_aether:music_disc_nabooru" }, type: "item" }]
+			x: 2d
+			y: 1.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["3E24988407687890"]
+			id: "02C25DDCE92F2AA9"
+			rewards: [{ id: "142A926D670D5D09", type: "xp", xp: 60 }, { id: "5E3D83F6DEF67604", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "77822FD584E5BA67", item: { count: 1, id: "friendsandfoes:music_disc_around_the_corner" }, type: "item" }]
+			x: 3.5d
+			y: 1.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["3E24988407687890"]
+			id: "0C585A0CF053D85F"
+			rewards: [{ id: "7A41A967FDB64B89", type: "xp", xp: 60 }, { id: "2D918E158C301125", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "41FD95F1078B95D7", item: { count: 1, id: "minecraft:music_disc_11" }, type: "item" }, { id: "785BFEA7C20E604C", item: { count: 1, id: "minecraft:music_disc_13" }, type: "item" }, { id: "77513BC57C6A1850", item: { count: 1, id: "minecraft:music_disc_5" }, type: "item" }, { id: "2E16CEC90776940F", item: { count: 1, id: "minecraft:music_disc_blocks" }, type: "item" }, { id: "77D1E5CDD1649812", item: { count: 1, id: "minecraft:music_disc_bounce" }, type: "item" }, { id: "62A42EB090503C04", item: { count: 1, id: "minecraft:music_disc_cat" }, type: "item" }, { id: "0078065D6A662FDF", item: { count: 1, id: "minecraft:music_disc_chirp" }, type: "item" }, { id: "404CA25C021E6329", item: { count: 1, id: "minecraft:music_disc_creator" }, type: "item" }, { id: "50B88CDB6417D633", item: { count: 1, id: "minecraft:music_disc_creator_music_box" }, type: "item" }, { id: "6CCBCAEC586B045D", item: { count: 1, id: "minecraft:music_disc_far" }, type: "item" }, { id: "443EC7C90228BCA8", item: { count: 1, id: "minecraft:music_disc_lava_chicken" }, type: "item" }, { id: "6665FB7030697338", item: { count: 1, id: "minecraft:music_disc_mall" }, type: "item" }]
+			x: 5d
+			y: 1.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["3E24988407687890"]
+			id: "01C32FB18AC4DE85"
+			rewards: [{ id: "568C3C717CF07C0C", type: "xp", xp: 60 }, { id: "034ADBDC94A7FBF7", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "310BCEBE03660003", item: { count: 1, id: "minecraft:music_disc_mellohi" }, type: "item" }, { id: "2DF77FD9D7A7937E", item: { count: 1, id: "minecraft:music_disc_otherside" }, type: "item" }, { id: "7C32B0BBF1A7FD83", item: { count: 1, id: "minecraft:music_disc_pigstep" }, type: "item" }, { id: "156B34C77DD1844F", item: { count: 1, id: "minecraft:music_disc_precipice" }, type: "item" }, { id: "3CF57C1D0C6B5BFA", item: { count: 1, id: "minecraft:music_disc_relic" }, type: "item" }, { id: "3845AC526AA7AB0F", item: { count: 1, id: "minecraft:music_disc_stal" }, type: "item" }, { id: "1777DEAE57DA934F", item: { count: 1, id: "minecraft:music_disc_strad" }, type: "item" }, { id: "0911879327A50135", item: { count: 1, id: "minecraft:music_disc_tears" }, type: "item" }, { id: "1D0F58BA6A63AF22", item: { count: 1, id: "minecraft:music_disc_wait" }, type: "item" }, { id: "766807729605B25D", item: { count: 1, id: "minecraft:music_disc_ward" }, type: "item" }]
+			x: 6.5d
+			y: 1.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["3E24988407687890"]
+			id: "38F511AB9C603857"
+			rewards: [{ id: "617978F254833A18", type: "xp", xp: 60 }, { id: "7BCB3AB728B777BC", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "0A1E85F9A683EF35", item: { count: 1, id: "mowziesmobs:music_disc_petiole" }, type: "item" }]
+			x: 2d
+			y: 3.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["3E24988407687890"]
+			id: "4F001236926AD6AB"
+			rewards: [{ id: "04599FEA91F6CD1E", type: "xp", xp: 60 }, { id: "02BD82C54C9D9761", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "347F89FE6505DDBF", item: { count: 1, id: "naturalist:music_disc_death_by_hogs" }, type: "item" }, { id: "152D91F89D1E9F55", item: { count: 1, id: "naturalist:music_disc_wild_ones" }, type: "item" }]
+			x: 3.5d
+			y: 3d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["3E24988407687890"]
+			id: "53B8128FB74B27DE"
+			rewards: [{ id: "4231CBA5C30D38B1", type: "xp", xp: 60 }, { id: "6AEC1740ED5A0C87", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "5A456B001DFDEA69", item: { count: 1, id: "supplementaries:music_disc_heave_ho" }, type: "item" }]
+			x: 5d
+			y: 3d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["3E24988407687890"]
+			id: "05C2078B0ACCE9C4"
+			rewards: [{ id: "3B73B398AD794FCD", type: "xp", xp: 60 }, { id: "33111C894F7EDF93", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "0E2F007CAFF752D9", item: { count: 1, id: "twilightforest:music_disc_findings" }, type: "item" }, { id: "49205608CC3F4F16", item: { count: 1, id: "twilightforest:music_disc_home" }, type: "item" }, { id: "720B4F9E8C663F0A", item: { count: 1, id: "twilightforest:music_disc_maker" }, type: "item" }, { id: "1DA39FE40C684AD3", item: { count: 1, id: "twilightforest:music_disc_motion" }, type: "item" }, { id: "0DA5202D62684FB7", item: { count: 1, id: "twilightforest:music_disc_radiance" }, type: "item" }, { id: "6677EF257B34DAC8", item: { count: 1, id: "twilightforest:music_disc_steps" }, type: "item" }, { id: "3626C52709E68DE1", item: { count: 1, id: "twilightforest:music_disc_superstitious" }, type: "item" }, { id: "0139AC1B31D94716", item: { count: 1, id: "twilightforest:music_disc_thread" }, type: "item" }, { id: "113658D83014C7E8", item: { count: 1, id: "twilightforest:music_disc_wayfarer" }, type: "item" }]
+			x: 6.5d
+			y: 3d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["3E24988407687890"]
+			id: "132932A8AB678E69"
+			rewards: [{ id: "2510D3A2F98C203E", type: "xp", xp: 60 }, { id: "5DA1EE888653BCD0", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "00A615BC2737A1FA", item: { count: 1, id: "undergarden:music_disc_gloomper_anthem" }, type: "item" }, { id: "24F886082A785FDC", item: { count: 1, id: "undergarden:music_disc_gloomper_secret" }, type: "item" }, { id: "2958ECAB96C70EB3", item: { count: 1, id: "undergarden:music_disc_limax_maximus" }, type: "item" }, { id: "2BBEAD13BDFCCDF5", item: { count: 1, id: "undergarden:music_disc_mammoth" }, type: "item" }, { id: "42BD55962E9E82E0", item: { count: 1, id: "undergarden:music_disc_relict" }, type: "item" }]
+			x: 2d
+			y: 4.5d
+			hide_dependency_lines: true
+		}
+	]
+}

@@ -5,12 +5,12 @@
         'Você precisa de uma boa rede de baús, esteiras e braços (capítulo &aCreate 3&r).'
         ''
         'Quando terminar de ler, clique em &aConcluir&r.'
-    ) }
+    ); p = 'create:transmitter'; n = 2 }
     @{ t = 'Ligação de redstone'; depois = 'Logística'; marco = $true; sub = 'Sinal sem fio'; d = @(
         'A &eligação de redstone&r manda sinal sem fio. Ponha dois itens nas casas dela: só ligações com os mesmos itens conversam.'
         ''
         'Objetivo: 2 ligações de redstone.'
-    ); item = 'create:redstone_link'; q = 2 }
+    ); item = 'create:redstone_link'; q = 2; p = 'create:cardboard'; n = 8 }
     @{ t = 'Painel e link'; depois = 'Ligação de redstone'; d = @(
         'O &elink de display&r lê uma máquina, baú ou trem e escreve no &epainel&r, em placas ou em tubos nixie.'
         ''
@@ -30,7 +30,7 @@
         'Aperte &eW&r no item para ver o Ponder.'
         ''
         'Objetivo: fazer um empacotador.'
-    ); item = 'create:packager' }
+    ); item = 'create:packager'; p = 'create:cardboard'; n = 8 }
     @{ t = 'Reempacotador'; depois = 'Empacotador'; opcional = $true; d = @(
         'O &ereempacotador&r junta pacotes que chegam aos pedaços em um só, antes de entregar.'
         ''
@@ -57,7 +57,7 @@
         ''
         'Objetivo: 2 links de estoque.'
     ); item = 'create:stock_link'; q = 2 }
-    @{ t = 'Painel de estoque'; depois = 'Link de estoque'; marco = $true; sub = 'Todo o armazém na tela'; d = @(
+    @{ t = 'Painel de estoque'; sacola = 'epica'; depois = 'Link de estoque'; marco = $true; sub = 'Todo o armazém na tela'; d = @(
         '{image:create:textures/block/stock_ticker.png width:32 height:32 align:center}'
         ''
         'Clique com o &epainel de estoque&r em um &elink de estoque&r antes de pôr no chão. Depois coloque um mob sentado ou um &equeimador de blaze&r na frente dele como atendente.'
@@ -65,7 +65,7 @@
         'Clique com o botão direito no atendente para &apedir itens&r, que chegam empacotados pelas esteiras ou correntes.'
         ''
         'Objetivo: fazer um painel de estoque.'
-    ); item = 'create:stock_ticker' }
+    ); item = 'create:stock_ticker'; p = 'create:precision_mechanism'; n = 1 }
     @{ t = 'Medidor de fábrica'; depois = 'Painel de estoque'; opcional = $true; d = @(
         'O &emedidor de fábrica&r pede ingredientes sozinho quando falta algo e manda produzir. Uma fábrica que se gerencia.'
         ''

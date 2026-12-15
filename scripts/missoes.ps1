@@ -25,30 +25,24 @@ $grupos = @(
     @{ t = 'Tecnologia'; icone = 'create:cogwheel' }
     @{ t = 'Dimensões'; icone = 'minecraft:ender_eye' }
     @{ t = 'Aventura'; icone = 'minecraft:iron_sword' }
+    @{ t = 'Museu'; icone = 'minecraft:item_frame' }
 )
 
 # Premio por era do capitulo (1 madeira, 2 ferro, 3 diamante, 4 Nether, 5 End). Missao comum ganha o XP da era;
-# marco ganha 5x o XP e, se nao tiver p proprio, escolhe um dos itens da era ($eraEscolha). Todo capitulo precisa estar na lista.
+# marco ganha 5x o XP e uma sacola do tema do capitulo (scripts/livro-premios.ps1). Todo capitulo precisa estar na lista.
 $eraXp = @{ 1 = 15; 2 = 30; 3 = 60; 4 = 100; 5 = 150 }
-# Marco sem p proprio: o jogador escolhe 1 de 3 itens da era (premio "choice" do FTB Quests, tabela em reward_tables/).
-$eraEscolha = @{
-    1 = @(@('minecraft:bread', 16), @('minecraft:torch', 32), @('minecraft:leather', 8))
-    2 = @(@('minecraft:iron_ingot', 8), @('minecraft:golden_carrot', 8), @('minecraft:experience_bottle', 8))
-    3 = @(@('minecraft:diamond', 2), @('minecraft:ender_pearl', 4), @('minecraft:golden_apple', 2))
-    4 = @(@('minecraft:netherite_scrap', 1), @('minecraft:blaze_rod', 6), @('minecraft:diamond', 4))
-    5 = @(@('minecraft:diamond', 6), @('minecraft:totem_of_undying', 1), @('minecraft:enchanted_golden_apple', 1))
-}
+. (Join-Path $PSScriptRoot 'livro-premios.ps1')
 $eraNome = @{ 1 = 'Era da madeira'; 2 = 'Era do ferro'; 3 = 'Era do diamante'; 4 = 'Era do Nether'; 5 = 'Era do End' }
 $eraDe = @{
     'Nunca joguei Minecraft' = 1; 'Primeiros passos' = 1; 'Configurar o jogo' = 1; 'Jogar junto' = 1; 'Mochila e baús' = 1
-    'Cozinha e fazenda 1: o básico' = 1; 'Cozinha e fazenda 2: receitas e armários' = 1; 'Cozinha e fazenda 3: vinho, sushi e pesca' = 1; 'Pesca 2: anzóis e tesouros' = 2; 'Construir' = 1; 'Decorar 1: móveis e interior' = 1; 'Decorar 2: telhados, janelas e vidros' = 1; 'Decorar 3: portas, pontes e gadgets' = 1; 'Decorar 4: cercas, luzes e festas' = 1; 'Animais' = 1; 'Bichos do mundo 1: domar e caçar' = 1; 'Bichos do mundo 2: monstros e perigos' = 1; 'Utilidades 1: mineração e ajudas' = 2; 'Utilidades 2: trocas, vilas e música' = 2; 'Explorar' = 1
+    'Cozinha e fazenda 1: o básico' = 1; 'Cozinha e fazenda 2: receitas e armários' = 1; 'Cozinha e fazenda 3: vinho, sushi e pesca' = 1; 'Pesca 2: anzóis e tesouros' = 2; 'Construir' = 1; 'Construir 2: enfeites e blocos' = 1; 'Decorar 1: móveis e interior' = 1; 'Decorar 2: telhados, janelas e vidros' = 1; 'Decorar 3: portas, pontes e gadgets' = 1; 'Decorar 4: cercas, luzes e festas' = 1; 'Animais' = 1; 'Bichos do mundo 1: domar e caçar' = 1; 'Bichos do mundo 2: monstros e perigos' = 1; 'Utilidades 1: mineração e ajudas' = 2; 'Utilidades 2: trocas, vilas e música' = 2; 'Explorar' = 1
     'Create 1: o básico' = 2; 'Create 2: primeiras máquinas' = 2; 'Create 3: era do latão' = 3; 'Create 4: fluidos e vapor' = 3
     'Create 5: trens' = 3; 'Create 6: logística' = 4; 'Create: ferramentas' = 3; 'Create: energia' = 3; 'Create: addons' = 3; 'Create: viagem e motores' = 3
-    'Mekanism 1: começo' = 3; 'Mekanism 2: processar minério' = 3; 'Mekanism 3: avançado' = 4; 'Mekanism 4: geradores' = 4; 'Mekanism 5: reatores' = 4; 'Create: encantamento' = 3; 'Create: minério' = 3; 'Create: Connected' = 3; 'Create: Dreams and Desires' = 3; 'Create: decoração' = 2; 'Create: trens extras' = 3; 'Create: Aeronautics' = 4
+    'Mekanism 1: começo' = 3; 'Mekanism 2: processar minério' = 3; 'Mekanism 3: avançado' = 4; 'Mekanism 4: geradores' = 4; 'Mekanism 5: reatores' = 4; 'Tinkers 1: ferramentas' = 2; 'Tinkers 2: Nether e slime' = 4; 'Create: encantamento' = 3; 'Create: minério' = 3; 'Create: Connected' = 3; 'Create: Dreams and Desires' = 3; 'Create: decoração' = 2; 'Create: trens extras' = 3; 'Create: Aeronautics' = 4
     'Agricultura mística' = 3; 'Agricultura mística 2: addons' = 4; 'Cozinha e fazenda 4: queijo, Nether e bebidas' = 2; 'Bichos em um bloco' = 2; 'Fornalhas' = 2
     'Dimensões' = 3; 'Aether' = 3; 'Twilight Forest' = 3; 'Undergarden' = 3; 'Espaço' = 4; 'Espaço: outros planetas' = 5; 'Deep Aether' = 4; 'Twilight Forest 2: torres e gelo' = 4
     'Masmorras e tesouros' = 2; 'Pelo mundo' = 2; 'Grandes estruturas' = 3; 'Nether e End' = 4; 'Caçador de chefes' = 4
-    'Volta ao mundo' = 3; 'Colecionador' = 4; 'Estrela da Minezada' = 5
+    'Volta ao mundo' = 3; 'Comece aqui' = 1; 'Desafios' = 4; 'Colecionador' = 4; 'Estrela da Minezada' = 5
 }
 
 # Um arquivo por capitulo em scripts/livro/<grupo>/; a ordem do nome e a ordem no livro.
@@ -65,13 +59,34 @@ if (Test-Path $jarsDir) {
     $nomes = New-Object 'Collections.Generic.HashSet[string]'; $comNome = New-Object 'Collections.Generic.HashSet[string]'
     $usados = New-Object 'Collections.Generic.HashSet[string]'
     $compDe = @{}; $semComp = New-Object 'Collections.Generic.HashSet[string]'
+    # Listas do Museu: ovos de bicho, comidas (tag c:foods), estruturas, biomas, discos e o nome de cada mod.
+    $museu = @{ ovo = @{}; comida = @{}; estrutura = @{}; bioma = @{}; disco = @{} }; $modNome = @{}
     # Itens reais que nenhum arquivo de dados cita (balde com bicho), conferidos no jogo.
     $semDados = @('crittersandcompanions:koi_fish_bucket', 'crittersandcompanions:sea_bunny_bucket', 'easy_villagers:villager')
-    foreach ($j in Get-ChildItem $jarsDir -Filter *.jar) {
+    # So os jars do pack de agora: o cache guarda mods que sairam e versoes antigas.
+    $doPack = New-Object Collections.Generic.HashSet[string]
+    foreach ($f in Get-ChildItem (Join-Path $root "modpack/pack/mods") -Filter *.pw.toml) { [void]$doPack.Add([regex]::Match([IO.File]::ReadAllText($f.FullName), '(?m)^hash = "([0-9a-f]+)"').Groups[1].Value) }
+    foreach ($j in Get-ChildItem $jarsDir -Filter *.jar | Where-Object { $doPack.Contains($_.BaseName) }) {
         try { $z = [IO.Compression.ZipFile]::OpenRead($j.FullName) } catch { continue }
         foreach ($e in $z.Entries) {
-            if ($e.FullName -match '^assets/([a-z0-9_.-]+)/models/item/([a-z0-9_/.-]+)\.json$') { [void]$existe.Add("$($matches[1]):$($matches[2])") }
-            elseif ($e.FullName -match '^data/([a-z0-9_.-]+)/(dimension|worldgen/structure|worldgen/biome|advancement)/([a-z0-9_/.-]+)\.json$') { [void]$existe.Add("$($matches[1]):$($matches[3])") }
+            if ($e.FullName -match '^assets/([a-z0-9_.-]+)/models/item/([a-z0-9_/.-]+)\.json$') {
+                [void]$existe.Add("$($matches[1]):$($matches[2])")
+                $ns = $matches[1]; if ($matches[2] -match '^([a-z0-9_]+)_spawn_egg$') { $museu.ovo["$($ns):$($matches[1])"] = 1 }
+            }
+            elseif ($e.FullName -match '^data/([a-z0-9_.-]+)/(dimension|worldgen/structure|worldgen/biome|advancement)/([a-z0-9_/.-]+)\.json$') {
+                [void]$existe.Add("$($matches[1]):$($matches[3])")
+                if ($matches[2] -eq 'worldgen/structure') { $museu.estrutura["$($matches[1]):$($matches[3])"] = 1 }
+                elseif ($matches[2] -eq 'worldgen/biome') { $museu.bioma["$($matches[1]):$($matches[3])"] = 1 }
+            }
+            if ($e.FullName -match '^data/c/tags/items?/(foods(/[a-z0-9_/]+)?|music_discs)\.json$') {
+                $alvo = if ($matches[1] -eq 'music_discs') { $museu.disco } else { $museu.comida }
+                $r = New-Object IO.StreamReader $e.Open(); $tt = $r.ReadToEnd(); $r.Dispose()
+                foreach ($k in [regex]::Matches($tt, '"([a-z0-9_.-]+:[a-z0-9_/.-]+)"')) { $alvo[$k.Groups[1].Value] = 1 }
+            }
+            if ($e.FullName -eq 'META-INF/neoforge.mods.toml') {
+                $r = New-Object IO.StreamReader $e.Open(); $tt = $r.ReadToEnd(); $r.Dispose()
+                foreach ($k in [regex]::Matches($tt, '(?ms)modId\s*=\s*"([^"]+)".*?displayName\s*=\s*"([^"]+)"')) { if (-not $modNome[$k.Groups[1].Value]) { $modNome[$k.Groups[1].Value] = $k.Groups[2].Value } }
+            }
             # Item desligado no mod (yungscavebiomes:marble, hats:hat_launcher) tem nome e modelo, mas nenhum arquivo de
             # dados (receita, loot, tag) cita ele. Guarda todo id citado em data/ para conferir isso.
             if ($e.FullName -match '^data/.+\.json$') {
@@ -110,9 +125,66 @@ if (Test-Path $jarsDir) {
     $faltam += @(foreach ($c in $capitulos) {
         foreach ($id in @($c.icone) + @($c.m | ForEach-Object { $_['item']; $_['p'] })) {
             if ($id -and $id -notlike 'minecraft:*' -and -not $usados.Contains($id) -and $semDados -notcontains $id) { "$($c.t): $id (nenhuma receita, loot ou tag cita: item desligado no mod?)" } } })
+    foreach ($tema in $sacolas.Keys) { foreach ($rar in $sacolas[$tema].Keys) { foreach ($it in $sacolas[$tema][$rar]) { $id = $it[0]
+        if ($id -notlike 'minecraft:*' -and -not ($existe.Contains($id) -and $usados.Contains($id))) { $faltam += "Sacola $tema/$($rar): $id" } } } }
     if ($faltam) { throw "Ids que nao existem no pack:`n$($faltam -join "`n")" }
 }
 else { Write-Warning 'Sem tools/jars (rode o montar-pack): ids nao conferidos.' }
+
+# Museu: capitulos de colecao gerados dos jars (todas as missoes opcionais). Uma missao por mod, ate 12 tarefas
+# cada; o titulo e o nome do mod, entao o id fica o mesmo quando o mod ganha coisa nova.
+if ($museu) {
+    $vanilla = @{
+        ovo = 'allay armadillo axolotl bat bee camel cat chicken cod cow dolphin donkey fox frog glow_squid goat horse iron_golem llama mooshroom mule ocelot panda parrot pig polar_bear pufferfish rabbit salmon sheep sniffer snow_golem squid strider tadpole tropical_fish turtle villager wandering_trader wolf'
+        comida = 'apple baked_potato beef beetroot beetroot_soup bread carrot chicken chorus_fruit cod cooked_beef cooked_chicken cooked_cod cooked_mutton cooked_porkchop cooked_rabbit cooked_salmon cookie dried_kelp golden_apple golden_carrot glow_berries honey_bottle melon_slice mushroom_stew mutton porkchop potato pumpkin_pie rabbit rabbit_stew salmon sweet_berries tropical_fish'
+        disco = 'music_disc_13 music_disc_cat music_disc_blocks music_disc_chirp music_disc_far music_disc_mall music_disc_mellohi music_disc_stal music_disc_strad music_disc_ward music_disc_11 music_disc_wait music_disc_otherside music_disc_5 music_disc_pigstep music_disc_relic music_disc_creator music_disc_creator_music_box music_disc_precipice'
+    }
+    foreach ($k in $vanilla.Keys) { foreach ($v in $vanilla[$k] -split ' ') { $museu[$k]["minecraft:$v"] = 1 } }
+    $variante = 'oak|birch|spruce|jungle|acacia|dark|mangrove|cherry|bamboo|pale|desert|snowy|snow|savanna|taiga|badlands|mesa|swamp|warped|crimson|mushroom|ocean|plains|nether|end|small|big|large|tall|deepslate|stone|sandstone|red|mossy|ice|icy|frozen|cold|warm|lush|dripstone|beach|forest|mountain|meadow|variant|var|v'
+    function Valido($id, $tipo) {
+        if ($id -like 'minecraft:*') { return $true }
+        if ($tipo -in 'olhaBicho', 'estrutura', 'bioma') { return $existe.Contains($id) }
+        $(if ($comNome.Contains($id.Split(':')[0])) { $nomes.Contains($id) } else { $true }) -and $existe.Contains($id)
+    }
+    $colecoes = @(
+        @{ t = 'Zoológico'; lista = 'ovo'; tipo = 'olhaBicho'; icone = 'minecraft:lead'; p = 'minecraft:spyglass'; sub = 'Todos os bichos do pack, até os perigosos'
+            d = 'Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.'; o = 'olhar para cada bicho da lista' }
+        @{ t = 'Gourmet'; lista = 'comida'; tipo = 'item'; icone = 'minecraft:cake'; p = 'minecraft:bowl'; sub = 'Uma de cada comida'
+            d = 'Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).'; o = 'ter uma de cada comida da lista' }
+        @{ t = 'Cartógrafo'; lista = 'estrutura'; tipo = 'estrutura'; icone = 'minecraft:filled_map'; p = 'explorerscompass:explorerscompass'; sub = 'Todas as estruturas'
+            d = 'Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.'; o = 'entrar em cada estrutura da lista' }
+        @{ t = 'Viajante'; lista = 'bioma'; tipo = 'bioma'; icone = 'minecraft:grass_block'; p = 'naturescompass:naturescompass'; sub = 'Todos os biomas'
+            d = 'Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.'; o = 'visitar cada bioma da lista' }
+        @{ t = 'Discoteca'; lista = 'disco'; tipo = 'item'; icone = 'minecraft:jukebox'; p = 'minecraft:jukebox'; sub = 'Todos os discos'
+            d = 'Cada missão tem os discos de um mod. Alguns caem quando um esqueleto mata um creeper; outros vêm de baús de estruturas.'; o = 'ter cada disco da lista' }
+    )
+    foreach ($col in $colecoes) {
+        $intro = "Como funciona"
+        $ms = @(@{ t = $intro; marco = $true; sub = 'Coleção'; p = $col.p; d = @($col.sub + '. Todas as missões deste capítulo são opcionais e cada uma dá uma sacola.', '', 'Passe o mouse nas tarefas para ver o nome de cada coisa.', '', 'Clique em &aConcluir&r.') })
+        $porMod = [ordered]@{}; $vistas = New-Object Collections.Generic.HashSet[string]
+        foreach ($id in ($museu[$col.lista].Keys | Sort-Object { $_ } -Culture ([cultureinfo]::InvariantCulture))) {
+            if (-not (Valido $id $col.tipo)) { continue }
+            $ns = $id.Split(':')[0]; if (-not $porMod.Contains($ns)) { $porMod[$ns] = @() }
+            if ($col.tipo -eq 'estrutura') {
+                # Variantes (tavern_mangrove, spruce_well) contam como uma; no maximo 8 por mod: tarefa de estrutura pesa no servidor.
+                $base = (($id.Split(':')[1] -split '[/_]') | Where-Object { $_ -notmatch "^($variante)$|^\d+$" }) -join '_'
+                if ($vistas.Contains("$($ns):$base") -or $porMod[$ns].Count -ge 8) { continue }
+                [void]$vistas.Add("$($ns):$base")
+            }
+            $porMod[$ns] += $id
+        }
+        foreach ($ns in $porMod.Keys) {
+            $ids = @($porMod[$ns]); $nome = if ($ns -eq 'minecraft') { 'Minecraft' } elseif ($modNome[$ns]) { $modNome[$ns] -replace '\s*&\s*', ' and ' } else { $ns }
+            for ($i = 0; $i -lt $ids.Count; $i += 12) {
+                $parte = @($ids[$i..([math]::Min($i + 11, $ids.Count - 1))])
+                $tit = if ($ids.Count -gt 12) { "$nome $([math]::Floor($i / 12) + 1)" } else { $nome }
+                $ms += @{ t = $tit; depois = $intro; opcional = $true; sacola = 'comum'; d = @($col.d, '', "Objetivo: $($col.o) ($($parte.Count)).")
+                    tarefas = @($parte | ForEach-Object { @{ $col.tipo = $_ } }) }
+            }
+        }
+        if ($ms.Count -gt 1) { $capitulos += @{ t = $col.t; g = 'Museu'; icone = $col.icone; sub = $col.sub; m = $ms }; $eraDe[$col.t] = 3 }
+    }
+}
 
 # Id fixo pelo nome (16 hex), para o progresso dos jogadores nao se perder quando o livro for gerado de novo.
 # O nome entra sem acento: acentuar um titulo antigo nao muda o id.
@@ -150,11 +222,27 @@ foreach ($c in $capitulos) {
 $todas = @{}; foreach ($c in $capitulos) { foreach ($m in $c.m) { if (-not $m['link']) { $todas["$($c.t) > $($m.t)"] = Id "missao/$($c.t)/$($m.t)" } } }
 foreach ($c in $capitulos) { if (-not $eraDe.ContainsKey($c.t)) { throw "Capitulo $($c.t) sem era em `$eraDe" } }
 foreach ($k in $eraDe.Keys) { if (-not ($capitulos | Where-Object { $_.t -eq $k })) { throw "`$eraDe tem '$k', que nao e capitulo" } }
-$ordem = 0
+function Tarefa($t, $tid) {
+    $q = if ($t['q']) { $t['q'] } else { 1 }
+    $comp = if ($t['item'] -and $compDe -and $compDe.ContainsKey($t['item']) -and -not $semComp.Contains($t['item'])) { ", components: $($compDe[$t['item']].Substring(1))" } else { '' }
+    if ($t['item'] -and $comp) { "{ id: `"$tid`", item: { count: $q$comp, id: `"$($t['item'])`" }, match_components: `"none`", type: `"item`" }" }
+        elseif ($t['item']) { "{ id: `"$tid`", item: { count: $q, id: `"$($t['item'])`" }, type: `"item`" }" }
+        elseif ($t['mata']) { "{ entity: `"$($t['mata'])`", id: `"$tid`", type: `"kill`", value: $($q)L }" }
+        elseif ($t['estrutura']) { "{ id: `"$tid`", structure: `"$($t['estrutura'])`", type: `"structure`" }" }
+        elseif ($t['bioma']) { "{ biome: `"$($t['bioma'])`", id: `"$tid`", type: `"biome`" }" }
+        elseif ($t['conquista']) { "{ advancement: `"$($t['conquista'])`", criterion: `"`", id: `"$tid`", type: `"advancement`" }" }
+        elseif ($t['observa']) { "{ id: `"$tid`", observe_type: 0, timer: 20L, to_observe: `"$($t['observa'])`", type: `"observation`" }" }
+        elseif ($t['olhaBicho']) { "{ id: `"$tid`", observe_type: 5, timer: 20L, to_observe: `"$($t['olhaBicho'])`", type: `"observation`" }" }
+        elseif ($t['dim']) { "{ dimension: `"$($t['dim'])`", id: `"$tid`", type: `"dimension`" }" }
+        else { "{ id: `"$tid`", type: `"checkmark`" }" }
+}
+$ordem = 0; $sacolasUsadas = New-Object 'Collections.Generic.SortedSet[string]' ([StringComparer]::Ordinal)
 foreach ($c in $capitulos) {
     $cid = Id "capitulo/$($c.t)"; $nome = ((Sem $c.t).ToLower() -replace '[^a-z0-9]+', '_').Trim('_')
     if ($c['g'] -and -not $gids[$c['g']]) { throw "Capitulo $($c.t): grupo '$($c['g'])' nao esta em `$grupos" }
     $grupo = if ($c['g']) { $gids[$c['g']] } else { '' }
+    $temaCap = $temaPorGrupo[$c['g']]; foreach ($r in $temaPorTitulo) { if ($c.t -match $r[0]) { $temaCap = $r[1]; break } }
+    if (-not $sacolas[$temaCap]) { throw "Capitulo $($c.t): sem tema de sacola" }
     $lang += "`tchapter.$cid.title: $(Txt $c.t)"
     if ($c['sub']) { $lang += "`tchapter.$cid.chapter_subtitle: [$(Txt $c['sub'])]" }
     # Desenho em arvore: x pela profundidade (missao depois da outra vai para a direita). Cada ramo ganha uma faixa
@@ -163,26 +251,24 @@ foreach ($c in $capitulos) {
     $qs = @(); $antT = $null; $tit = @{}; $paisDe = @{}; $prof = @{}; $posY = @{}; $filhos = @{}; $raizes = @(); $links = New-Object Collections.Generic.HashSet[string]
     foreach ($m in $c.m) {
         $qid = Id "missao/$($c.t)/$($m.t)"
-        $q = if ($m['q']) { $m['q'] } else { 1 }
-        $comp = if ($m['item'] -and $compDe -and $compDe.ContainsKey($m['item']) -and -not $semComp.Contains($m['item'])) { ", components: $($compDe[$m['item']].Substring(1))" } else { '' }
-        $tarefa = if ($m['item'] -and $comp) { "{ id: `"$(Id "tarefa/$qid")`", item: { count: $q$comp, id: `"$($m['item'])`" }, match_components: `"none`", type: `"item`" }" }
-            elseif ($m['item']) { "{ id: `"$(Id "tarefa/$qid")`", item: { count: $q, id: `"$($m['item'])`" }, type: `"item`" }" }
-            elseif ($m['mata']) { "{ entity: `"$($m['mata'])`", id: `"$(Id "tarefa/$qid")`", type: `"kill`", value: $($q)L }" }
-            elseif ($m['estrutura']) { "{ id: `"$(Id "tarefa/$qid")`", structure: `"$($m['estrutura'])`", type: `"structure`" }" }
-            elseif ($m['bioma']) { "{ biome: `"$($m['bioma'])`", id: `"$(Id "tarefa/$qid")`", type: `"biome`" }" }
-            elseif ($m['conquista']) { "{ advancement: `"$($m['conquista'])`", criterion: `"`", id: `"$(Id "tarefa/$qid")`", type: `"advancement`" }" }
-            elseif ($m['observa']) { "{ id: `"$(Id "tarefa/$qid")`", observe_type: 0, timer: 20L, to_observe: `"$($m['observa'])`", type: `"observation`" }" }
-            elseif ($m['olhaBicho']) { "{ id: `"$(Id "tarefa/$qid")`", observe_type: 5, timer: 20L, to_observe: `"$($m['olhaBicho'])`", type: `"observation`" }" }
-            elseif ($m['dim']) { "{ dimension: `"$($m['dim'])`", id: `"$(Id "tarefa/$qid")`", type: `"dimension`" }" }
-            else { "{ id: `"$(Id "tarefa/$qid")`", type: `"checkmark`" }" }
+        $tarefa = if ($m['tarefas']) { $i = 0; (@($m['tarefas']) | ForEach-Object { Tarefa $_ (Id "tarefa/$qid/$(($i++))") }) -join ', ' } else { Tarefa $m (Id "tarefa/$qid") }
         $era = if ($eraDe.ContainsKey($c.t)) { $eraDe[$c.t] } else { 2 }
         $xp = if ($m['xp']) { $m['xp'] } elseif ($m['marco']) { 5 * $eraXp[$era] } else { $eraXp[$era] }
         $premios = @("{ id: `"$(Id "xp/$qid")`", type: `"xp`", xp: $xp }")
-        if ($m['marco'] -and -not $m['p'] -and -not $m['link']) { $premios += "{ id: `"$(Id "premio/$qid")`", table_id: $([Convert]::ToInt64((Id "tabela/era/$era"), 16))L, type: `"choice`" }" }
+        # Sacola: marco comum, chefe (forma diamond) rara; sacola = 'rara' escolhe. Folha sem sacola.
+        $rar = if ($m['sacola']) { $m['sacola'] } elseif ($m['forma'] -eq 'diamond') { 'rara' } elseif ($m['marco']) { 'comum' } else { $null }
+        if ($rar -and -not $m['link']) {
+            if (-not $sacolaTipo.Contains($rar)) { throw "Capitulo $($c.t), missao $($m.t): sacola '$rar' nao existe" }
+            $sid = "minezada_$($temaCap)_$($rar)_$era"; [void]$sacolasUsadas.Add($sid)
+            $premios += "{ id: `"$(Id "sacola/$qid")`", item: { components: { `"ftbquests:loot_crate`": `"$sid`" }, count: 1, id: `"ftbquests:lootcrate`" }, type: `"item`" }"
+        }
         if ($m['p']) { $premios += "{ id: `"$(Id "premio/$qid")`", item: { count: $(if ($m['n']) { $m['n'] } else { 1 })$(if ($m['livro']) { ', components: { "patchouli:book": "' + $m['livro'] + '" }' }), id: `"$($m['p'])`" }, type: `"item`" }" }
         $extra = "`n`t`t`trewards: [$($premios -join ', ')]"
         if ($m['marco']) { $extra += "`n`t`t`tshape: `"$(if ($m['forma']) { $m['forma'] } else { 'gear' })`"`n`t`t`tsize: 1.5d" }
         elseif ($m['forma']) { $extra += "`n`t`t`tshape: `"$($m['forma'])`"" }
+        elseif ($c['g'] -eq 'Museu') { $extra += "`n`t`t`tshape: `"octagon`"" }
+        elseif ($rar -in 'epica', 'lendaria') { $extra += "`n`t`t`tshape: `"hexagon`"" }
+        elseif ($m['opcional']) { $extra += "`n`t`t`tshape: `"circle`"" }
         if (@($m.d).Count -gt 6) { $extra += "`n`t`t`tmin_width: 220" }
         if ($m['opcional']) { $extra += "`n`t`t`toptional: true" }
         $pais = if ($m.ContainsKey('depois')) { @(@($m['depois']) | Where-Object { $_ }) } elseif ($m['solta'] -or -not $antT) { @() } else { @($antT) }
@@ -293,13 +379,29 @@ foreach ($c in $capitulos) {
     [IO.File]::WriteAllText((Join-Path $destino "chapters/$nome.snbt"), $cap, $utf8)
     $ordem++
 }
+# Metas do docs/livro-estilo.md: avisam, sem falhar, para o capitulo ser ajustado aos poucos.
+$avisos = foreach ($c in $capitulos) {
+    $ms = @($c.m | Where-Object { -not $_['link'] }); $n = $ms.Count
+    if ($c['g'] -ne 'Museu' -and $n -gt 25) { "$($c.t): $n missoes (meta ate 25: dividir)" }
+    $sem = @($ms | Where-Object { $_['marco'] -and -not $_['p'] }).Count
+    if ($sem) { "$($c.t): $sem marco(s) sem item de progressao (p)" }
+    foreach ($m in $ms) { if ($m['q'] -gt 16 -and -not $m['motivoQ']) { "$($c.t) > $($m.t): q = $($m['q']) sem motivoQ" } }
+}
+if ($avisos) { Write-Host "Metas do livro ($(@($avisos).Count) avisos, ver docs/livro-estilo.md):"; $avisos | ForEach-Object { Write-Host "  $_" } }
 if ($erros) { throw "Livro com problemas:`n$($erros -join "`n")" }
 # pt_br para o jogo em portugues; en_us igual, para quem trocou o idioma nao ver chaves no lugar do texto.
 New-Item -ItemType Directory -Force (Join-Path $destino 'reward_tables') | Out-Null
-foreach ($e in 1..5) {
-    $tid = Id "tabela/era/$e"; $lang += "`treward_table.$tid.title: $(Txt $eraNome[$e])"
-    $rs = foreach ($it in $eraEscolha[$e]) { "`t`t{ count: $($it[1]), id: `"$(Id "tabela/era/$e/$($it[0])")`", item: { count: 1, id: `"$($it[0])`" } }" }
-    [IO.File]::WriteAllText((Join-Path $destino "reward_tables/$tid.snbt"), "{`n`tid: `"$tid`"`n`tloot_size: 1`n`torder_index: $e`n`trewards: [`n$($rs -join "`n")`n`t]`n}`n", $utf8)
+Get-ChildItem (Join-Path $destino 'reward_tables') -Filter *.snbt | Remove-Item
+$o = 0
+foreach ($sid in $sacolasUsadas) {
+    $null, $tema, $rar, $e = $sid.Split('_'); $e = [int]$e; $tp = $sacolaTipo[$rar]
+    $its = @($sacolas[$tema][$rar] | Where-Object { $_[2] -le $e })
+    if (-not $its) { throw "Sacola $tema/$rar sem item ate a era $e" }
+    $tid = Id "tabela/$sid"; $nomeS = "$($tp.nome): $($temaNome[$tema])"; $lang += "`treward_table.$tid.title: $(Txt $nomeS)"
+    $rs = foreach ($it in $its) { "`t`t{ count: $($it[1]), id: `"$(Id "tabela/$sid/$($it[0])")`", item: { count: 1, id: `"$($it[0])`" }, weight: 10.0f }" }
+    $crate = "{ color: $($tp.cor), drops: { boss: 0, monster: 0, passive: 0 }, glow: $(if ($tp.brilho) { 'true' } else { 'false' }), item_name: $(Txt $nomeS), string_id: `"$sid`" }"
+    [IO.File]::WriteAllText((Join-Path $destino "reward_tables/$tid.snbt"), "{`n`tid: `"$tid`"`n`tloot_crate: $crate`n`tloot_size: $($tp.sorteia)`n`torder_index: $o`n`trewards: [`n$($rs -join "`n")`n`t]`n}`n", $utf8)
+    $o++
 }
 foreach ($l in 'pt_br', 'en_us') { [IO.File]::WriteAllText((Join-Path $destino "lang/$l.snbt"), "{`n$($lang -join "`n")`n}`n", $utf8) }
 Write-Host "$($capitulos.Count) capitulos, $(@($capitulos | ForEach-Object { $_.m }).Count) missoes -> $destino"
@@ -311,7 +413,7 @@ $semMissao = @{
     'desempenho' = 'sodium', 'lithium', 'ferrite-core', 'modernfix', 'immediatelyfast', 'entityculling', 'moreculling', 'createbetterfps', 'cf:1091339', 'clumps', 'yeetus-experimentus', 'c2me-neoforge', 'noisium'
     'visual ou som' = 'iris', 'distanthorizons', 'fresh-animations', 'entity-model-features', 'entity-texture-features', '3dskinlayers', 'ambientsounds', 'sound-physics-remastered', 'not-enough-animations', 'cubes-without-borders', 'chat-heads', 'pick-up-notifier'
     'servidor, login ou skin' = 'modflared', 'mixauth', 'skinrestorer', 'customskinloader', 'crash-assistant', 'bluemap'
-    'biblioteca' = 'guideme', 'modonomicon', 'cf:404465', 'cf:404468', 'cf:885449', 'cf:943925', 'cf:889915'
+    'biblioteca' = 'guideme', 'modonomicon', 'cf:404465', 'cf:404468', 'cf:885449', 'cf:943925', 'cf:889915', 'cf:1809664'
     'o proprio livro' = 'cf:289412'
     'funciona sozinho ou so muda a tela' = 'guide-shelf', 'certain-questing-additions', 'ftb-quests-optimizer', 'extraquests', 'bettersearch', 'appleskin', 'better-advancements', 'yungs-menu-tweaks', 'polymorph', 'travelers-titles', 'sodium-dynamic-lights', 'tectonic', 'yungs-bridges', 'yungs-extras', 'easy-anvils', 'mac-input-fixes-neoforged', 'double-doors', 'cf:1834655', 'araxers-bestiary', 'biology-dictionary', 'useful-spyglass', 'buildprint', 'createschematicchecker', 'create-blueprint-tweaks', 'visual-blueprint-materials', 'create-bright-ponders'
     'ajuda no JEI' = 'just-enough-effect-descriptions-jeed', 'justenoughbreeding', 'advanced-loot-info', 'just-enough-professions-jep', 'just-enough-archaeology', 'just-enough-beacons-reforged', 'just-enough-mekanism-multiblocks', 'jea', 'jei-crafting-tree', 'cf:1733311', 'durability-tooltip', 'tips', 'more-overlays-updated', 'betterf3', 'searchables', 'trashslot', 'netherportalfix', 'fast-ip-ping', 'packet-fixer', 'ksyxis', 'reeses-sodium-options', 'advanced-worldgen-info', 'create-jei-compat', 'create-aeronautics-ultimatefactory-recipe-fix', 'jefa', 'jei-integration-reborn', 'jei-trim-hider', 'jeioptimizer', 'jerm', 'just-enough-structures', 'sophisticated-jei-index', 'uei'

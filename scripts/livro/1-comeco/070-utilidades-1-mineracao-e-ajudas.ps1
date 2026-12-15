@@ -1,5 +1,5 @@
 ﻿@{ t = 'Utilidades 1: mineração e ajudas'; g = 'Começo'; icone = 'ironfurnaces:iron_furnace'; sub = 'Ferramentas e truques que facilitam a vida'; m = @(
-    @{ t = 'Minerar em bloco'; mod = @('cf:386134'); marco = $true; sub = 'FTB Ultimine'; d = @(
+    @{ t = 'Minerar em bloco'; mod = @('cf:386134'); marco = $true; p = 'minecraft:iron_ingot'; n = 8; sub = 'FTB Ultimine'; d = @(
         'Equipe uma ferramenta, segure a &etecla Ultimine&r (a tecla ao lado do 1, a crase) e quebre um bloco: os blocos iguais grudados vêm junto, até 64. Funciona com minério, tronco e outros.'
         ''
         'Um contorno mostra o que vai quebrar. Com a tecla segurada, &erole o mouse&r (ou use as setas &eCima/Baixo&r) para trocar o formato, como &eTúnel Pequeno&r e &eQuadrado Pequeno (3x3)&r. Segurar &eShift&r abre o menu de formatos.'
@@ -16,12 +16,12 @@
         'Clique em &aConcluir&r.'
     ) }
     @{ t = 'Fornalha rápida'; depois = 'Minerar em bloco'; sub = 'Iron Furnaces'; d = @(
-        'A &eIron Furnace&r é uma fornalha de ferro. Receita: 8 lingotes de ferro em volta de uma fornalha comum. Aperte &eR&r no item para ver.'
+        'A &eFornalha de Ferro&r é uma fornalha mais rápida que a comum. Ela leva lingotes de ferro e uma fornalha comum: aperte &eR&r no item para ver a receita.'
         ''
-        'Dá para subir de nível: existem fornalhas de ouro, diamante, esmeralda, obsidiana, cristal e netherite. Cada subida usa um item &eUpgrade&r (por exemplo &eStone to Iron Furnace Upgrade&r): segure o item e clique com o botão direito &eagachado&r na fornalha.'
+        'Dá para subir de nível: existem fornalhas de ouro, diamante, esmeralda, obsidiana, cristal e netherita. Cada subida usa um &eAprimoramento&r (por exemplo &eAprimoramento de Fornalha de Pedra para Ferro&r): segure o item e clique com o botão direito &eagachado&r na fornalha.'
         ''
-        'Objetivo: fazer a Iron Furnace.'
-    ); item = 'ironfurnaces:iron_furnace'; p = 'minecraft:coal'; n = 16 }
+        'Objetivo: fazer a Fornalha de Ferro.'
+    ); item = 'ironfurnaces:iron_furnace' }
     @{ t = 'Altura dos minérios'; depois = 'Minerar em bloco'; mod = @('just-enough-resources-jer'); sub = 'Just Enough Resources'; d = @(
         'No JEI, aperte &eU&r em cima de um minério: aparecem as abas do &eJust Enough Resources&r. A aba de geração do mundo mostra &aem que altura o minério aparece&r.'
         ''
@@ -29,28 +29,38 @@
         ''
         'Clique em &aConcluir&r.'
     ) }
-    @{ t = 'Encantamentos explicados'; depois = 'Minerar em bloco'; mod = @('enchantment-descriptions'); marco = $true; sub = 'Enchantment Descriptions'; d = @(
+    @{ t = 'Encantamentos explicados'; depois = 'Minerar em bloco'; mod = @('enchantment-descriptions'); marco = $true; p = 'minecraft:lapis_lazuli'; n = 8; sub = 'Enchantment Descriptions'; d = @(
         'Passe o mouse em um livro encantado: aparece uma frase explicando o que &ecada encantamento faz&r.'
         ''
-        'O &eEasy Anvils&r deixa a bigorna melhor: os itens ficam nela quando você fecha a tela, e a etiqueta de nome (name tag) pode ser renomeada sem bigorna.'
+        'Clique em &aConcluir&r.'
+    ) }
+    @{ t = 'Bigorna melhor'; depois = 'Encantamentos explicados'; mod = @('easy-anvils'); sub = 'Easy Anvils'; d = @(
+        'O &eEasy Anvils&r muda a bigorna: os itens ficam nela quando você fecha a tela.'
+        ''
+        'Ele também deixa renomear a &eEtiqueta&r sem bigorna. O jogo mostra a tecla no texto do item.'
         ''
         'Clique em &aConcluir&r.'
     ) }
     @{ t = 'Encantar sem surpresa'; depois = 'Encantamentos explicados'; mod = @('easy-magic', 'enchanted-book-redesign'); sub = 'Easy Magic'; d = @(
         'Na &emesa de encantamento&r, os itens ficam guardados quando você fecha a tela (&eEasy Magic&r). O &elápis-lazúli&r é o item que paga o encantamento.'
         ''
-        'Não gostou das opções? O botão &eReroll enchantments&r troca as ofertas e gasta &eestilhaços de ametista&r.'
+        'Não gostou das opções? O botão &eReroll enchantments&r (trocar encantamentos) troca as ofertas e gasta &eFragmentos de Ametista&r.'
         ''
         'O livro encantado muda de cor conforme o que ele encanta (&eEnchanted Book Redesign&r).'
         ''
         'Clique em &aConcluir&r.'
     ) }
-    @{ t = 'Tirar e passar encantamentos'; depois = 'Encantar sem surpresa'; mod = @('grind-enchantments', 'enchantment-transfer'); sub = 'Grind Enchantments'; d = @(
+    @{ t = 'Tirar e passar encantamentos'; depois = 'Encantar sem surpresa'; mod = @('enchantment-transfer'); sub = 'Enchantment Transfer'; d = @(
         '&eNa bigorna&r: ponha um item encantado e um livro comum. A saída é um livro com os encantamentos, e o jogo cobra XP. Passe o mouse no livro de saída para ver o que volta e se o item original some.'
         ''
-        '&eNo rebolo (grindstone)&r: o &eGrind Enchantments&r também mexe nele. Teste com um item encantado e um livro comum.'
+        'Depois junte o livro com outro item na bigorna para passar os encantamentos. Clique em &aConcluir&r.'
+    ) }
+    @{ t = 'Rebolo com encantamento'; depois = 'Tirar e passar encantamentos'; mod = @('grind-enchantments'); opcional = $true; sub = 'Grind Enchantments'; d = @(
+        'O &eRebolo&r (grindstone) ganhou funções novas com o &eGrind Enchantments&r.'
         ''
-        'Depois junte o livro com outro item na bigorna. Clique em &aConcluir&r.'
+        'Teste com um item encantado e um livro comum e passe o mouse no resultado.'
+        ''
+        'Clique em &aConcluir&r.'
     ) }
     @{ t = 'Saco de dormir'; depois = 'Minerar em bloco'; sub = 'Comforts'; d = @(
         'O &esaco de dormir&r serve para dormir fora de casa. Receita: 3 lãs brancas em coluna na mesa de trabalho. Dá para tingir com corante.'
@@ -66,8 +76,8 @@
         ''
         'Clique em &aConcluir&r.'
     ) }
-    @{ t = 'Tocha na mão'; depois = 'Minerar em bloco'; sub = 'Dynamic Torches'; d = @(
-        'O &eDynamic Torches&r faz itens que brilham ficarem acesos na sua mão: segure uma &etocha&r e ela ilumina em volta de você. Bom para explorar caverna sem pôr tocha em todo lugar.'
+    @{ t = 'Tocha na mão'; depois = 'Minerar em bloco'; sub = 'Sodium Dynamic Lights'; d = @(
+        'O &eSodium Dynamic Lights&r faz itens que brilham iluminarem o ambiente enquanto estão na sua mão: segure uma &etocha&r e o lugar fica claro. Bom para explorar caverna sem pôr tocha em todo lugar.'
         ''
         'Objetivo: 16 tochas.'
     ); item = 'minecraft:torch'; q = 16 }
@@ -85,35 +95,40 @@
         ''
         'Clique em &aConcluir&r.'
     ) }
-    @{ t = 'Netherite melhor'; marco = $true; depois = 'Minerar em bloco'; sub = 'Advanced Netherite'; d = @(
-        'O &eAdvanced Netherite&r tem lingotes de netherite melhorados, cada um com ferramentas e armaduras próprias. A receita é sem forma: um lingote da etapa anterior e &e4 itens do material&r.'
+    @{ t = 'Netherite melhor'; marco = $true; p = 'minecraft:netherite_ingot'; depois = 'Minerar em bloco'; sub = 'Advanced Netherite'; d = @(
+        'O &eAdvanced Netherite&r tem lingotes de netherita melhorados, cada um com ferramentas e armaduras próprias.'
         ''
-        'Na ordem do pack: netherite, ferro, ouro, esmeralda e diamante. Aperte &eR&r no lingote para ver a receita e &eU&r para ver o uso.'
+        'Os degraus seguem uma ordem: netherita, ferro, ouro, esmeralda e diamante. Aperte &eR&r no lingote para ver a receita e &eU&r para ver o uso.'
         ''
-        'Objetivo: fazer o lingote de netherite com diamante.'
-    ); item = 'advancednetherite:netherite_diamond_ingot' }
+        'Clique em &aConcluir&r.'
+    ) }
     @{ t = 'Lingote de netherita com ferro'; depois = 'Netherite melhor'; d = @(
-        'Este é o primeiro degrau. A receita usa um lingote de netherite e 4 lingotes de ferro, sem forma na mesa de trabalho.'
+        'Este é o primeiro degrau. A receita é sem forma na bancada de trabalho: um lingote de netherita e 4 lingotes de ferro.'
         ''
         'Aperte &eR&r no lingote para ver a receita.'
         ''
-        'Objetivo: fazer o lingote de netherita com ferro.'
-    ); item = 'advancednetherite:netherite_iron_ingot' }
-    @{ t = 'Picareta de netherita com diamante'; depois = 'Lingote de netherita com ferro'; opcional = $true; d = @(
-        'Uma das picaretas mais fortes do jogo. Faça na &emesa de ferraria&r: modelo de netherite, a picareta do degrau anterior (esmeralda) e o lingote de netherite com diamante.'
+        'Objetivo: fazer o Lingote de Netherita-Ferro.'
+    ); item = 'advancednetherite:netherite_iron_ingot'; p = 'minecraft:diamond'; n = 4 }
+    @{ t = 'Lingote de netherita com diamante'; depois = 'Lingote de netherita com ferro'; opcional = $true; d = @(
+        'O último degrau usa o lingote do degrau anterior (esmeralda) e 4 diamantes, sem forma na bancada de trabalho. Os degraus do meio (ouro e esmeralda) seguem a mesma ideia, com 4 itens do material.'
+        ''
+        'Objetivo: fazer o Lingote de Netherita-Diamante.'
+    ); item = 'advancednetherite:netherite_diamond_ingot' }
+    @{ t = 'Picareta de netherita com diamante'; depois = 'Lingote de netherita com diamante'; opcional = $true; sacola = 'epica'; d = @(
+        'Uma das picaretas mais fortes do jogo. Faça na &eBancada de Ferraria&r: o molde de netherita, a picareta do degrau anterior (esmeralda) e o Lingote de Netherita-Diamante.'
         ''
         'Projeto para o fim. Aperte &eR&r na picareta para ver.'
         ''
-        'Objetivo: fazer a picareta de netherita com diamante.'
+        'Objetivo: fazer a Picareta de Netherita-Diamante.'
     ); item = 'advancednetherite:netherite_diamond_pickaxe' }
     @{ t = 'Construção gigante'; depois = 'Minerar em bloco'; opcional = $true; sub = 'Building Gadgets'; d = @(
-        'O &eBuilding Gadget&r coloca vários blocos de uma vez, e o gadget de cópia copia e cola construções (botões &eCopiar&r e &eColar&r).'
+        'O &eDispositivo de Construção&r coloca vários blocos de uma vez, e o gadget de cópia copia e cola construções (botões &eCopiar&r e &eColar&r).'
         ''
-        'Eles gastam energia (FE): sem energia, o jogo avisa &eEnergia insuficiente&r. A tecla &eAlternar Modos&r muda o modo.'
+        'Eles gastam energia (FE): sem energia, o jogo avisa &eDispositivo sem energia!&r. A tecla &eAlternar Modos&r muda o modo.'
         ''
         'Receita: ferro, lápis-lazúli, redstone e diamante. Aperte &eR&r para ver.'
         ''
-        'Objetivo: fazer o gadget de construção.'
+        'Objetivo: fazer o Dispositivo de Construção.'
     ); item = 'buildinggadgets2:gadget_building' }
     @{ t = 'Bancada que mostra'; depois = 'Minerar em bloco'; mod = @('visual-workbench'); sub = 'Visual Workbench'; d = @(
         'No &eVisual Workbench&r, os itens que você coloca na &emesa de trabalho&r ficam guardados dentro dela e aparecem em cima.'

@@ -3,7 +3,7 @@
         'O Create também move &bfluidos&r: água, lava, leite, mel e outros. Você vai ligar tanques com canos, encher itens e, no fim, fazer vapor, a fonte de giro mais forte do mod.'
         ''
         'Quando terminar de ler, clique em &aConcluir&r.'
-    ) }
+    ); p = 'create:copper_sheet'; n = 4 }
     @{ t = 'Canos'; depois = 'Líquidos e vapor'; d = @(
         'Os &ecanos&r levam líquidos de um lugar a outro. Sozinhos não empurram nada: precisam de bomba.'
         ''
@@ -13,7 +13,7 @@
         'A &ebomba&r gira e empurra o líquido pelo cano, no sentido das setas. Gire a bomba com a chave inglesa para inverter.'
         ''
         'Objetivo: fazer uma bomba.'
-    ); item = 'create:mechanical_pump' }
+    ); item = 'create:mechanical_pump'; p = 'create:copper_sheet'; n = 4 }
     @{ t = 'Tanque'; depois = 'Canos'; d = @(
         'O &etanque&r guarda líquido. Vários tanques juntos viram um tanque grande, com mais espaço.'
         ''
@@ -31,11 +31,11 @@
         ''
         'Objetivo: fazer um ralo.'
     ); item = 'create:item_drain' }
-    @{ t = 'Mangueira'; depois = 'Bomba'; marco = $true; sub = 'Água que nunca acaba'; d = @(
+    @{ t = 'Mangueira'; sacola = 'epica'; depois = 'Bomba'; marco = $true; sub = 'Água que nunca acaba'; d = @(
         'A &epolia de mangueira&r tira ou põe líquido em uma área. Em um lago bem grande, a água &anunca acaba&r.'
         ''
         'Objetivo: fazer uma polia de mangueira.'
-    ); item = 'create:hose_pulley' }
+    ); item = 'create:hose_pulley'; p = 'create:fluid_pipe'; n = 4 }
     @{ t = 'Válvula'; depois = 'Canos'; opcional = $true; d = @(
         'A &eválvula&r abre e fecha o cano com giro. O &ecano inteligente&r tem filtro de líquido.'
         ''

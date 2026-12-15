@@ -6,7 +6,7 @@
         'O avançado é o primeiro deste capítulo.'
         ''
         'Objetivo: 2 circuitos avançados.'
-    ); item = 'mekanism:advanced_control_circuit'; q = 2 }
+    ); item = 'mekanism:advanced_control_circuit'; q = 2; p = 'mekanism:alloy_infused'; n = 2 }
     @{ t = 'Liga reforçada'; depois = 'Circuito avançado'; d = @(
         'Diamante comum não entra direto no infusor metalúrgico: triture o &ediamante&r em pó (ou faça &ediamante enriquecido&r na câmara de enriquecimento para render 8x mais).'
         ''
@@ -39,14 +39,14 @@
         'Abra &eConfigurar&r, crie um &eNovo Filtro&r de &eMarcação&r (como &ec:ores&r), ative &eEjetar&r com um baú atrás dela e clique em &eIniciar&r.'
         ''
         'Objetivo: fazer a mineradora digital.'
-    ); item = 'mekanism:digital_miner' }
+    ); item = 'mekanism:digital_miner'; p = 'mekanism:basic_universal_cable'; n = 8 }
     @{ t = 'Teletransporte'; depois = 'Liga atômica'; marco = $true; sub = 'Entre bases'; d = @(
         'O &eteletransportador&r leva você de uma base para outra. Ligue o bloco com &benergia&r e monte em volta uma moldura com 9 blocos de &eEstrutura do Teletransportador&r (aperte &eR&r nela para ver a receita).'
         ''
         'Dê a mesma &efrequência&r aos dois lados.'
         ''
         'Objetivo: fazer o teletransportador.'
-    ); item = 'mekanism:teleporter' }
+    ); item = 'mekanism:teleporter'; p = 'minecraft:ender_pearl'; n = 2 }
     @{ t = 'Teletransportador portátil'; depois = 'Teletransporte'; d = @(
         'O &eteletransportador portátil&r cabe no bolso e leva você para um teletransportador da mesma frequência.'
         ''
@@ -62,20 +62,20 @@
         'O &eQIO&r guarda itens em discos e mostra tudo em um painel, até de longe. Tudo começa pela &ematriz de discos&r.'
         ''
         'Objetivo: fazer a matriz de discos QIO.'
-    ); item = 'mekanism:qio_drive_array' }
+    ); item = 'mekanism:qio_drive_array'; p = 'minecraft:glass_pane'; n = 4 }
     @{ t = 'Painel QIO'; depois = 'Armazenamento QIO'; d = @(
         'O &epainel QIO&r mostra tudo que está nos discos, como um baú gigante com busca. Dê a ele a mesma frequência da matriz.'
         ''
         'Objetivo: fazer o painel QIO.'
     ); item = 'mekanism:qio_dashboard' }
-    @{ t = 'MekaSuit'; depois = 'Circuito supremo'; marco = $true; opcional = $true; sub = 'O fim do Mekanism'; d = @(
+    @{ t = 'MekaSuit'; sacola = 'epica'; depois = 'Circuito supremo'; marco = $true; opcional = $true; sub = 'O fim do Mekanism'; d = @(
         '{image:mekanism:textures/item/mekasuit_helmet.png width:32 height:32 align:center}'
         'A &eMekaSuit&r é a armadura mais forte do Mekanism, com módulos como voar e visão noturna. Gasta muita &benergia&r.'
         ''
         'É projeto para o fim do jogo. Aperte &eR&r no capacete para ver o que ele pede.'
         ''
         'Objetivo: fazer o capacete da MekaSuit.'
-    ); item = 'mekanism:mekasuit_helmet' }
+    ); item = 'mekanism:mekasuit_helmet'; p = 'mekanism:alloy_atomic'; n = 1 }
     @{ t = 'Desintegrador atômico'; depois = 'Liga atômica'; d = @(
         'O &edesintegrador atômico&r é picareta, pá, machado e espada em uma ferramenta só, movida a &benergia&r. Carregue no cubo de energia.'
         ''
@@ -97,7 +97,7 @@
         'Monte com o JEI aberto: aperte &eR&r na carcaça.'
         ''
         'Objetivo: fazer a carcaça da matriz de indução.'
-    ); item = 'mekanism:induction_casing' }
+    ); item = 'mekanism:induction_casing'; p = 'mekanism:ingot_steel'; n = 4 }
     @{ t = 'Célula de indução'; depois = 'Matriz de indução'; d = @(
         'A &ecélula de indução&r guarda a &benergia&r da matriz. Quanto mais células, mais ela guarda.'
         ''

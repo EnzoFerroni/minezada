@@ -5,12 +5,12 @@
 	group: "0723197381022D89"
 	icon: { id: "minecraft:netherite_sword" }
 	id: "5FCBD0E696C50B49"
-	order_index: 60
+	order_index: 64
 	quest_links: [ ]
 	quests: [
 		{
 			id: "33993A261AD763B4"
-			rewards: [{ id: "214FFF32D4422DCB", type: "xp", xp: 300 }, { id: "092AB0EC6EC82863", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "214FFF32D4422DCB", type: "xp", xp: 300 }, { id: "3DE15A2FF32034F8", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "4484555566BC8AC3", type: "checkmark" }]
@@ -20,7 +20,7 @@
 		{
 			dependencies: ["33993A261AD763B4"]
 			id: "37F8A1DF4CDF42BB"
-			rewards: [{ id: "1EE6A097C51CE505", type: "xp", xp: 300 }, { id: "6408F2B9CD392101", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "1EE6A097C51CE505", type: "xp", xp: 300 }, { id: "566B8085DC26AB12", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "4856171ABF84F9B6", structure: "dungeons_arise:illager_windmill", type: "structure" }]
@@ -40,6 +40,7 @@
 			dependencies: ["6B02D1746070AA28"]
 			id: "40FF9A8D7069477E"
 			rewards: [{ id: "7523C9D43296F24A", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "0D4B3A39DE6E0D7B", structure: "dungeons_arise:illager_galley", type: "structure" }]
 			x: 6d
@@ -65,7 +66,7 @@
 		{
 			dependencies: ["33993A261AD763B4"]
 			id: "21EA63751DD5340C"
-			rewards: [{ id: "51B8CF3461E147D2", type: "xp", xp: 300 }, { id: "0790DF7B6E5CFEBE", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "51B8CF3461E147D2", type: "xp", xp: 300 }, { id: "247B98AD070AD4C5", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "03784D64B325DED0", structure: "dungeons_arise:coliseum", type: "structure" }]
@@ -92,7 +93,7 @@
 		{
 			dependencies: ["59C9138E6BEA5CC0"]
 			id: "3944647F91250922"
-			rewards: [{ id: "09C543A3128B5A1B", type: "xp", xp: 300 }, { id: "6F2F748DF5AC89C1", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "09C543A3128B5A1B", type: "xp", xp: 300 }, { id: "507BC4B050C10ECD", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "07C9C15BC4775D61", structure: "dungeons_arise:plague_asylum", type: "structure" }]
@@ -112,6 +113,7 @@
 			dependencies: ["027D36F5ADBBD43B"]
 			id: "715FC5C1E8E2578B"
 			rewards: [{ id: "42718A6FB9B6B6CD", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "098262FAED533A4F", structure: "dungeons_arise:lighthouse", type: "structure" }]
 			x: 4d
@@ -120,7 +122,7 @@
 		{
 			dependencies: ["33993A261AD763B4"]
 			id: "1EE66CDA685B5F25"
-			rewards: [{ id: "49729C51E258A49E", type: "xp", xp: 300 }, { id: "04A3DF240123D9B0", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "49729C51E258A49E", type: "xp", xp: 300 }, { id: "0373260E531B400F", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "26241EAF7F81C6B5", structure: "dungeons_arise:small_blimp", type: "structure" }]
@@ -149,6 +151,7 @@
 			dependencies: ["281948E0C5CF0B8C"]
 			id: "064A88FE51F8C6C1"
 			rewards: [{ id: "1421B3F57189BC79", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "10A6DD6F2F8CFA24", structure: "dungeons_arise:mushroom_village", type: "structure" }]
 			x: 4d
@@ -158,6 +161,7 @@
 			dependencies: ["064A88FE51F8C6C1"]
 			id: "22979B76051D46E0"
 			rewards: [{ id: "1FA37CD8CA1051EB", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "0BCD6E43BFD64C36", structure: "dungeons_arise:monastery", type: "structure" }]
 			x: 6d

@@ -7,7 +7,7 @@
         'Em qualquer item, &eR&r mostra a receita e &eU&r mostra para que ele serve.'
         ''
         'Quando terminar de ler, clique em &aConcluir&r.'
-    ) }
+    ); p = 'minecraft:emerald'; n = 4 }
     @{ t = 'Aldeão no bolso'; depois = 'Fazenda sem bagunça'; marco = $true; sub = 'Easy Villagers'; d = @(
         'Agache (&eShift&r) e clique com o botão direito em um &ealdeão&r para pegar ele como item.'
         ''
@@ -16,7 +16,7 @@
         'Para soltar, clique com o botão direito no chão.'
         ''
         'Objetivo: pegar um aldeão.'
-    ); item = 'easy_villagers:villager' }
+    ); item = 'easy_villagers:villager'; p = 'minecraft:glass_pane'; n = 8 }
     @{ t = 'Troca segura'; depois = 'Aldeão no bolso'; d = @(
         'O bloco &eComerciante&r guarda o aldeão para você trocar com ele a qualquer hora, sem o aldeão andar por aí.'
         ''
@@ -60,7 +60,7 @@
         'Receita: 6 couros, 2 vidros e 1 diamante. Aperte &eR&r no item para ver.'
         ''
         'Objetivo: fazer a Mob Capturing Tool.'
-    ); item = 'mobcapturingtool:mob_capturing_tool' }
+    ); item = 'mobcapturingtool:mob_capturing_tool'; p = 'minecraft:ender_pearl'; n = 1 }
     @{ t = 'Rede de captura'; depois = 'Fazenda sem bagunça'; sub = 'Easy Mob Farm'; d = @(
         'A &eRede de Captura Duradoura&r guarda um bicho em um &eCartão de Captura de Mob&r para usar na fazenda.'
         ''
@@ -83,7 +83,7 @@
         'Coloque o bloco no chão, abra com o botão direito e ponha o cartão no espaço do bicho. Cada fazenda tem seu tipo (deserto, selva, oceano, Nether...). Veja todas no JEI.'
         ''
         'Objetivo: fazer a Fazenda de Animais de Planície.'
-    ); item = 'easy_mob_farm:animal_plains_farm' }
+    ); item = 'easy_mob_farm:animal_plains_farm'; p = 'minecraft:experience_bottle'; n = 8 }
     @{ t = 'Fazenda de monstros'; depois = 'Fazenda de bicho'; d = @(
         'A &eFazenda de Caverna de Monstros da Planície&r é feita com o mesmo modelo de nível 0, mais líquen brilhante, teia, ouro, argila e pedra.'
         ''

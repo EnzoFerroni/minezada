@@ -1,0 +1,176 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tinkers_1_ferramentas"
+	group: "75C4FBF5BDDE1148"
+	icon: { id: "tconstruct:pickaxe" }
+	id: "3B4791ECC714DD92"
+	order_index: 49
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7331C590B886BEF5"
+			rewards: [{ id: "612BA27098367147", type: "xp", xp: 150 }, { id: "7890BAD43296172F", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "34AA6FD3885DB944", item: { count: 8, id: "tconstruct:pattern" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ advancement: "tconstruct:tools/materials_and_you", criterion: "", id: "5713AC08A0069241", type: "advancement" }]
+			x: 0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["7331C590B886BEF5"]
+			id: "2FF5D4B329CBCD77"
+			rewards: [{ id: "0E0BEE8D22A5D54F", type: "xp", xp: 30 }]
+			tasks: [{ advancement: "tconstruct:tools/part_builder", criterion: "", id: "1A1196E3C28ED53E", type: "advancement" }]
+			x: 2d
+			y: 2.25d
+		}
+		{
+			dependencies: ["2FF5D4B329CBCD77"]
+			id: "76C629FB372E37B6"
+			rewards: [{ id: "7EAD962712D33135", type: "xp", xp: 30 }]
+			tasks: [{ advancement: "tconstruct:tools/make_part", criterion: "", id: "0B60F87C10EEB933", type: "advancement" }]
+			x: 4d
+			y: 2.25d
+		}
+		{
+			dependencies: ["76C629FB372E37B6"]
+			id: "6C2C2A4CDDE190EE"
+			rewards: [{ id: "7328D140F0B4E91F", type: "xp", xp: 30 }]
+			tasks: [{ advancement: "tconstruct:tools/tinker_station", criterion: "", id: "4E6CADF88557945F", type: "advancement" }]
+			x: 6d
+			y: 2.25d
+		}
+		{
+			dependencies: ["6C2C2A4CDDE190EE"]
+			id: "6C89C60A08D3136E"
+			rewards: [{ id: "2DB6B8445F15B550", type: "xp", xp: 150 }, { id: "000B501D220F0DCB", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "1EA161E04383B973", item: { count: 1, id: "tconstruct:repair_kit" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ advancement: "tconstruct:tools/tinker_tool", criterion: "", id: "2EE2F9A83B7EA3EB", type: "advancement" }]
+			x: 8d
+			y: 2.25d
+		}
+		{
+			dependencies: ["6C89C60A08D3136E"]
+			id: "7735839E56D07F3A"
+			rewards: [{ id: "51C37FC2FF13509A", type: "xp", xp: 30 }]
+			tasks: [{ advancement: "tconstruct:tools/modified", criterion: "", id: "038E02FDED8C42EB", type: "advancement" }]
+			x: 10d
+			y: 0.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["6C89C60A08D3136E"]
+			id: "67996BAF4724EC3E"
+			rewards: [{ id: "0908847131C1CCE7", type: "xp", xp: 30 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ advancement: "tconstruct:tools/tool_smith", criterion: "", id: "37A132EA92E47E33", type: "advancement" }]
+			x: 11.5d
+			y: 0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["6C89C60A08D3136E"]
+			id: "6059758D5D2C2CA1"
+			rewards: [{ id: "07B6C0AE1FA79E5F", type: "xp", xp: 150 }, { id: "5BEE33AF45CE3078", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "7A4535FDA4AFEAF8", item: { count: 16, id: "tconstruct:grout" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ advancement: "tconstruct:smeltery/puny_smelting", criterion: "", id: "4250E70C43BBC387", type: "advancement" }]
+			x: 10d
+			y: 3d
+		}
+		{
+			dependencies: ["6059758D5D2C2CA1"]
+			id: "45073CA9723F401B"
+			rewards: [{ id: "59709BCECA758178", type: "xp", xp: 30 }]
+			tasks: [{ advancement: "tconstruct:smeltery/melter", criterion: "", id: "1C21E39B1F561988", type: "advancement" }]
+			x: 12d
+			y: 3d
+		}
+		{
+			dependencies: ["45073CA9723F401B"]
+			id: "7D8DDB816CE1437F"
+			rewards: [{ id: "74736A7081C88A48", type: "xp", xp: 30 }]
+			tasks: [{ advancement: "tconstruct:smeltery/sand_casting", criterion: "", id: "3572944FD322DACB", type: "advancement" }]
+			x: 14d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7D8DDB816CE1437F"]
+			id: "42709CB8DF5177AD"
+			rewards: [{ id: "60B7D314075A4F4D", type: "xp", xp: 30 }]
+			tasks: [{ advancement: "tconstruct:smeltery/gold_casting", criterion: "", id: "2217B7CA228B7913", type: "advancement" }]
+			x: 16d
+			y: 1.5d
+		}
+		{
+			dependencies: ["42709CB8DF5177AD"]
+			id: "3A781523A873E6BA"
+			rewards: [{ id: "32ADD4E70E2949A5", type: "xp", xp: 30 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ advancement: "tconstruct:smeltery/cast_collector", criterion: "", id: "66AC5D43DA84987B", type: "advancement" }]
+			x: 18d
+			y: 1.5d
+		}
+		{
+			dependencies: ["45073CA9723F401B"]
+			id: "7438D5CB8CED1065"
+			rewards: [{ id: "11290465F4FDF709", type: "xp", xp: 150 }, { id: "40907DECDD7DB415", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ advancement: "tconstruct:smeltery/mighty_smelting", criterion: "", id: "5842EF1B58AC4138", type: "advancement" }]
+			x: 14d
+			y: 3.75d
+		}
+		{
+			dependencies: ["7438D5CB8CED1065"]
+			id: "14BB48FACB3E222F"
+			rewards: [{ id: "5D5EDB6B35B32D06", type: "xp", xp: 30 }]
+			tasks: [{ advancement: "tconstruct:smeltery/structure", criterion: "", id: "5DAB6A3718456BED", type: "advancement" }]
+			x: 16d
+			y: 3.75d
+		}
+		{
+			dependencies: ["14BB48FACB3E222F"]
+			id: "7695E219FBE79729"
+			rewards: [{ id: "68CC0B78C1687056", type: "xp", xp: 30 }]
+			tasks: [{ advancement: "tconstruct:smeltery/tinkers_anvil", criterion: "", id: "7B1F53E36B789D99", type: "advancement" }]
+			x: 18d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7695E219FBE79729"]
+			id: "112153C572755DB2"
+			rewards: [{ id: "362221F4C853653D", type: "xp", xp: 30 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ advancement: "tconstruct:smeltery/tool_forge", criterion: "", id: "32C5D86F9D005B5D", type: "advancement" }]
+			x: 20d
+			y: 4.5d
+		}
+		{
+			dependencies: ["14BB48FACB3E222F"]
+			id: "1D9852998E57726F"
+			rewards: [{ id: "3A3AD36A8A7DEBD4", type: "xp", xp: 150 }, { id: "49E94979CD3BC3DB", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ advancement: "tconstruct:tools/netherite_tier", criterion: "", id: "5FC55FE254280967", type: "advancement" }]
+			x: 18d
+			y: 3d
+		}
+		{
+			dependencies: ["6C89C60A08D3136E"]
+			id: "0A2595DB5C02898D"
+			rewards: [{ id: "141722EC5333429F", type: "xp", xp: 30 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ advancement: "tconstruct:tools/travelers_gear", criterion: "", id: "58E087EF199C0ECD", type: "advancement" }]
+			x: 13d
+			y: 0d
+			hide_dependency_lines: true
+		}
+	]
+}

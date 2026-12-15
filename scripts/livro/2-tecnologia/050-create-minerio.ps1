@@ -5,7 +5,7 @@
         'Depois de achar um veio, uma máquina tira minério dele &asem acabar&r.'
         ''
         'Objetivo: fazer o localizador de veios.'
-    ); item = 'createoreexcavation:vein_finder' }
+    ); item = 'createoreexcavation:vein_finder'; p = 'minecraft:diamond'; n = 1 }
     @{ t = 'Broca'; depois = 'Minério infinito'; d = @(
         'A &ebroca&r vai dentro da perfuratriz para furar o veio. Brocas específicas liberam veios mais raros, como netherita.'
         ''
@@ -17,7 +17,7 @@
         'Coloque uma broca nela, ligue o giro e extraia os minérios pela saída. Veja no Ponder (&eW&r no item) como montar.'
         ''
         'Objetivo: fazer a perfuratriz.'
-    ); item = 'createoreexcavation:drilling_machine' }
+    ); item = 'createoreexcavation:drilling_machine'; p = 'create:shaft'; n = 4 }
     @{ t = 'Ligar o giro'; depois = 'Perfuratriz'; mod = @('create-ore-excavation'); d = @(
         'A perfuratriz precisa de força de giro, como as outras máquinas do Create. Ligue um eixo na entrada dela.'
         ''

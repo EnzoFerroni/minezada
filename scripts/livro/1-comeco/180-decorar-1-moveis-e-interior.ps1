@@ -11,7 +11,7 @@
         'Escolha um ramo deste capítulo e comece. Não precisa fazer tudo.'
         ''
         'Clique em &aConcluir&r.'
-    ) }
+    ); p = 'minecraft:oak_planks'; n = 16 }
     @{ t = 'Móveis'; marco = $true; depois = 'Casa com cara de casa'; sub = 'Macaw''s Furniture'; d = @(
         'O &eMacaw''s Furniture&r tem guarda-roupas, gaveteiros, mesas, cadeiras e balcões. Guarda-roupas e gaveteiros guardam itens.'
         ''
@@ -20,7 +20,7 @@
         'Depois ponha a porta no meio e &e8 troncos de carvalho&r em volta. Rende 4 &eGuarda-Roupas de Carvalho&r.'
         ''
         'Objetivo: 1 guarda-roupa de carvalho.'
-    ); item = 'mcwfurnitures:oak_wardrobe' }
+    ); item = 'mcwfurnitures:oak_wardrobe'; p = 'minecraft:oak_planks'; n = 16 }
     @{ t = 'Gaveta'; depois = 'Móveis'; d = @(
         'O &eGaveteiro de Carvalho&r guarda itens e serve de criado-mudo.'
         ''
@@ -89,7 +89,7 @@
         'Depois, o &eSofá de Carvalho&r: &elã, almofada, lã&r em cima e &e3 tábuas de carvalho&r embaixo. Rende 2.'
         ''
         'Objetivo: 1 sofá de carvalho.'
-    ); item = 'handcrafted:oak_couch' }
+    ); item = 'handcrafted:oak_couch'; p = 'minecraft:white_wool'; n = 4 }
     @{ t = 'Cama chique'; depois = 'Feito à mão'; d = @(
         'A &eCama Detalhada de Carvalho&r usa almofada e lençol. Clique nela com um lençol para trocar a roupa de cama.'
         ''

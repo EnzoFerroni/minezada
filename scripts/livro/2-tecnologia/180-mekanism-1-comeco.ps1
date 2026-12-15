@@ -7,7 +7,7 @@
         'Dica: com o mouse em cima de qualquer item, aperte &eR&r para ver a receita e &eU&r para ver onde ele é usado (JEI).'
         ''
         'Quando terminar de ler, clique em &aConcluir&r.'
-    ) }
+    ); p = 'minecraft:iron_ingot'; n = 4 }
     @{ t = 'Ósmio'; depois = 'O que é o Mekanism'; d = @(
         'O &eósmio&r é o metal do Mekanism. O &eminério de ósmio&r aparece dentro de cavernas, com pintas azuladas na pedra.'
         ''
@@ -21,7 +21,7 @@
         'Como os cabos vêm depois do aço, coloque &eredstone&r no espaço de &benergia&r da máquina ou ligue direto em uma fonte do capítulo &aMekanism 4: geradores&r.'
         ''
         'Objetivo: fazer o infusor metalúrgico.'
-    ); item = 'mekanism:metallurgic_infuser' }
+    ); item = 'mekanism:metallurgic_infuser'; p = 'minecraft:coal'; n = 8 }
     @{ t = 'Ferro enriquecido'; depois = 'Infusor metalúrgico'; d = @(
         'Ponha um lingote de ferro no infusor e carvão no espaço de material. O resultado é o &eferro enriquecido&r, o primeiro passo do aço.'
         ''
@@ -43,7 +43,7 @@
         'Sem energia, a barra vermelha ao lado da máquina fica vazia e nada acontece.'
         ''
         'Objetivo: 8 cabos universais.'
-    ); item = 'mekanism:basic_universal_cable'; q = 8 }
+    ); item = 'mekanism:basic_universal_cable'; q = 8; p = 'minecraft:redstone'; n = 8 }
     @{ t = 'Revestimento de aço'; depois = 'Aço'; marco = $true; sub = 'Base das máquinas'; d = @(
         '{image:mekanism:textures/block/steel_casing.png width:32 height:32 align:center}'
         'O &erevestimento de aço&r é a base de quase todas as máquinas do Mekanism. Aperte &eR&r nele para ver o que leva.'
@@ -105,7 +105,7 @@
         'A &efábrica de fundição&r processa vários itens ao mesmo tempo. Fica ainda melhor com melhorias de velocidade.'
         ''
         'Objetivo: fazer a fábrica de fundição básica.'
-    ); item = 'mekanism:basic_smelting_factory' }
+    ); item = 'mekanism:basic_smelting_factory'; p = 'mekanism:basic_control_circuit'; n = 2 }
     @{ t = 'Paxel de ósmio'; depois = 'O que é o Mekanism'; opcional = $true; sub = 'Mekanism Tools'; d = @(
         'O &epaxel&r junta picareta, machado e pá. Há armaduras e ferramentas para cada metal do Mekanism.'
         ''

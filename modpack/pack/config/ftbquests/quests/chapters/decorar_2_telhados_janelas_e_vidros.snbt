@@ -5,12 +5,12 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "mcwroofs:oak_roof" }
 	id: "44B532610F7DDDD9"
-	order_index: 21
+	order_index: 23
 	quest_links: [ ]
 	quests: [
 		{
 			id: "04EB0D0B409672D4"
-			rewards: [{ id: "5722DE4D13D1B40B", type: "xp", xp: 75 }, { id: "3E870F779C3816F4", table_id: 5197494948713895702L, type: "choice" }]
+			rewards: [{ id: "5722DE4D13D1B40B", type: "xp", xp: 75 }, { id: "4BCEC5C123D866C8", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "3E870F779C3816F4", item: { count: 16, id: "minecraft:oak_planks" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
@@ -48,6 +48,7 @@
 			dependencies: ["070257F350B7B447"]
 			id: "373C3B5DEE30485D"
 			rewards: [{ id: "3195EA70A143D9E4", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "7830300F373BC851", item: { count: 1, id: "mcwroofs:oak_lower_roof" }, type: "item" }]
 			x: 4d
@@ -57,6 +58,7 @@
 			dependencies: ["070257F350B7B447"]
 			id: "407BAA17518D622E"
 			rewards: [{ id: "0CBF852C2BD0FAEF", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "0DC6752C8DF2C80A", item: { count: 1, id: "mcwroofs:oak_upper_steep_roof" }, type: "item" }]
 			x: 4d
@@ -66,6 +68,7 @@
 			dependencies: ["04EB0D0B409672D4"]
 			id: "06C03F3304D7958B"
 			rewards: [{ id: "1250F1A87B275D6A", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "59C83D913C21C9E2", item: { count: 1, id: "mcwroofs:oak_planks_roof" }, type: "item" }]
 			x: 2d
@@ -84,6 +87,7 @@
 			dependencies: ["3B0ABB13CA0361AC"]
 			id: "468C0790DDCB5EC2"
 			rewards: [{ id: "4E5F45700326FF50", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "0B384E1FDC84E66F", item: { count: 1, id: "mcwroofs:dark_oak_attic_roof" }, type: "item" }]
 			x: 4d
@@ -93,6 +97,7 @@
 			dependencies: ["70AAB943F95F4589"]
 			id: "461AF38E4F1E4771"
 			rewards: [{ id: "4967161E877A9201", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "7E76A4FC5525C58E", item: { count: 1, id: "mcwroofs:stone_attic_roof" }, type: "item" }]
 			x: 4d
@@ -100,7 +105,7 @@
 		}
 		{
 			id: "6B0036453CCC487C"
-			rewards: [{ id: "2D6BB39DA9BB324B", type: "xp", xp: 75 }, { id: "75A7EAEABC409BAA", table_id: 5197494948713895702L, type: "choice" }]
+			rewards: [{ id: "2D6BB39DA9BB324B", type: "xp", xp: 75 }, { id: "62A1685C2BEA6082", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "75A7EAEABC409BAA", item: { count: 8, id: "minecraft:glass_pane" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
@@ -146,6 +151,7 @@
 			dependencies: ["7346A1DDFB0E3F53"]
 			id: "35F6663202CFA946"
 			rewards: [{ id: "59B4A795847E44C1", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "576996429A33DAEB", item: { count: 1, id: "mcwwindows:stone_brick_arrow_slit" }, type: "item" }]
 			x: 4d
@@ -155,6 +161,7 @@
 			dependencies: ["7346A1DDFB0E3F53"]
 			id: "368D4BA0D79EB8E0"
 			rewards: [{ id: "3FCC120E953BC910", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "6F2F503F03D257AE", item: { count: 1, id: "mcwwindows:stone_brick_gothic" }, type: "item" }]
 			x: 4d
@@ -164,6 +171,7 @@
 			dependencies: ["6B0036453CCC487C"]
 			id: "0D87E5C2A3BF92FE"
 			rewards: [{ id: "6BBC481CCDDBEFDB", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "7D688A9C644F57D4", item: { count: 1, id: "mcwwindows:oak_plank_parapet" }, type: "item" }]
 			x: 3.5d
@@ -174,6 +182,7 @@
 			dependencies: ["6B0036453CCC487C"]
 			id: "00972D8B14CA7B22"
 			rewards: [{ id: "1DA84CD4CA04BC73", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "0EC16A6260F64DB3", item: { count: 1, id: "mcwwindows:stripped_oak_log_window" }, type: "item" }]
 			x: 5d
@@ -217,6 +226,7 @@
 			dependencies: ["1D43CAC887FA70FE"]
 			id: "10A9FB621C7496EB"
 			rewards: [{ id: "01D8FEA8C63814F2", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "46D6957AA6206045", item: { count: 8, id: "connectedglass:borderless_glass_blue" }, type: "item" }]
 			x: 4d

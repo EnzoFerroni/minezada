@@ -33,7 +33,7 @@
         'Objetivo: fazer o foguete nível 2.'
     ); item = 'ad_astra:tier_2_rocket' }
     @{ t = 'Marte'; depois = 'Foguete nível 2'; marco = $true; sub = 'O planeta vermelho'; d = @(
-        'Chegue em &eMarte&r. Também não tem ar: leve o traje com oxigênio.'
+        'Chegue em &eMarte&r. Lá também não tem ar: leve o traje com oxigênio.'
         ''
         'Lá fica o &eostrum&r, o metal do nível 3. Leve combustível, plataforma e oxigênio para a volta.'
         ''

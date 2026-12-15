@@ -5,12 +5,12 @@
 	group: "0723197381022D89"
 	icon: { id: "minecraft:filled_map" }
 	id: "39F8AA372D9DED95"
-	order_index: 56
+	order_index: 60
 	quest_links: [ ]
 	quests: [
 		{
 			id: "6D5E864441F67FE3"
-			rewards: [{ id: "74D44EA24B7B50E2", type: "xp", xp: 150 }, { id: "5B107A1096552610", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "74D44EA24B7B50E2", type: "xp", xp: 150 }, { id: "098ED6DAF93BE9F2", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
@@ -21,7 +21,7 @@
 		{
 			dependencies: ["6D5E864441F67FE3"]
 			id: "1BE8ABF8FDAFF487"
-			rewards: [{ id: "74D3BFA0ECB43D3F", type: "xp", xp: 150 }, { id: "2EA1F2D8D17B5A87", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "74D3BFA0ECB43D3F", type: "xp", xp: 150 }, { id: "1EE872EDB09BD6FD", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "0CAEA226AC55CB8B", structure: "towns_and_towers:exclusives/village_swedish", type: "structure" }]
@@ -32,6 +32,7 @@
 			dependencies: ["1BE8ABF8FDAFF487"]
 			id: "10D04A508457776F"
 			rewards: [{ id: "3F6AD333BB352B6C", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "6714ADB8230B2DD0", structure: "towns_and_towers:exclusives/village_mediterranean", type: "structure" }]
 			x: 4d
@@ -42,6 +43,7 @@
 			dependencies: ["1BE8ABF8FDAFF487"]
 			id: "6168181D56121897"
 			rewards: [{ id: "1218D466F895F7E9", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "2B288B7C37DB8D44", structure: "ribbits:ribbit_village", type: "structure" }]
 			x: 5.5d
@@ -52,6 +54,7 @@
 			dependencies: ["1BE8ABF8FDAFF487"]
 			id: "5014951852DE8B41"
 			rewards: [{ id: "30FA95EC42FA8D5B", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "nova_structures:adventure/find_swamp_village", criterion: "", id: "39E800CD523329DD", type: "advancement" }]
 			x: 7d
@@ -61,7 +64,7 @@
 		{
 			dependencies: ["6D5E864441F67FE3"]
 			id: "2BEDE7C4AEFC5ABF"
-			rewards: [{ id: "611EACA1A963E5F0", type: "xp", xp: 150 }, { id: "1FD032078AB8B06D", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "611EACA1A963E5F0", type: "xp", xp: 150 }, { id: "585553AC862C78B6", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "26B54BE8B7121308", structure: "structory_towers:wizard_tower", type: "structure" }]
@@ -80,6 +83,7 @@
 			dependencies: ["26E7AC659E8C7E0E"]
 			id: "13CE0BB221A84F19"
 			rewards: [{ id: "0A018D06C5E655BD", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "0A65753F279E1FFC", structure: "structory:graveyard", type: "structure" }]
 			x: 6d
@@ -97,6 +101,7 @@
 			dependencies: ["394247738FB30054"]
 			id: "684AC7F9E5B4D61F"
 			rewards: [{ id: "1464032414C88704", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "14FF951C1F66AFB6", structure: "explorify:mausoleum", type: "structure" }]
 			x: 6d
@@ -114,6 +119,7 @@
 			dependencies: ["394247738FB30054"]
 			id: "2CFD320264430E6D"
 			rewards: [{ id: "4006512EC5B65910", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "galosphere:adventure/find_forgotten_ruins", criterion: "", id: "27487081839E8A0C", type: "advancement" }]
 			x: 6d
@@ -122,7 +128,7 @@
 		{
 			dependencies: ["6D5E864441F67FE3"]
 			id: "2E082671975A7DED"
-			rewards: [{ id: "1E0BC25DBABBC314", type: "xp", xp: 150 }, { id: "64EDDB5CD3860D62", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "1E0BC25DBABBC314", type: "xp", xp: 150 }, { id: "7C86803F3E9469B5", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "23F289756C1855B1", structure: "minecraft:ancient_city", type: "structure" }]
@@ -140,7 +146,7 @@
 		{
 			dependencies: ["6D5E864441F67FE3"]
 			id: "31CFA7991AFA9DC3"
-			rewards: [{ id: "0587E0087C6D703E", type: "xp", xp: 150 }, { id: "613482BAEBFB4B2F", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "0587E0087C6D703E", type: "xp", xp: 150 }, { id: "4CC3891536A1F4F3", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "3C119A25C41A764D", structure: "betteroceanmonuments:ocean_monument", type: "structure" }]
@@ -151,6 +157,7 @@
 			dependencies: ["6D5E864441F67FE3"]
 			id: "5B7FA431FCA96E9D"
 			rewards: [{ id: "1AA40019C650D040", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "7D01556CFBB6F963", type: "checkmark" }]
 			x: 2d

@@ -1,0 +1,14 @@
+{
+	id: "168FCB4A56D36AC9"
+	loot_crate: { color: 14211288, drops: { boss: 0, monster: 0, passive: 0 }, glow: false, item_name: "Sacola comum: Começo", string_id: "minezada_comeco_comum_2" }
+	loot_size: 2
+	order_index: 11
+	rewards: [
+		{ count: 16, id: "4DCA7272DBA38342", item: { count: 1, id: "minecraft:torch" }, weight: 10.0f }
+		{ count: 8, id: "2285A3AD1FA912BA", item: { count: 1, id: "minecraft:bread" }, weight: 10.0f }
+		{ count: 8, id: "6C8D1009A84EBDC3", item: { count: 1, id: "minecraft:coal" }, weight: 10.0f }
+		{ count: 16, id: "4E22D6D473D5E4BF", item: { count: 1, id: "minecraft:arrow" }, weight: 10.0f }
+		{ count: 4, id: "255EC6DD540F3511", item: { count: 1, id: "minecraft:iron_ingot" }, weight: 10.0f }
+		{ count: 8, id: "6A15CFF676D0DE20", item: { count: 1, id: "minecraft:cooked_beef" }, weight: 10.0f }
+	]
+}

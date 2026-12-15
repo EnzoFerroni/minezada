@@ -3,7 +3,7 @@
         'Além das máquinas, o Create tem &eequipamentos&r para você usar (ar comprimido, mergulho, alcance) e uma forma de &econstruir casas inteiras&r de arquivos prontos.'
         ''
         'Quando terminar de ler, clique em &aConcluir&r.'
-    ) }
+    ); p = 'create:andesite_alloy'; n = 8 }
     @{ t = 'Tanque de ar'; depois = 'Ferramentas do Create'; marco = $true; sub = 'Equipamento'; d = @(
         '{image:create:textures/block/copper_backtank.png width:32 height:32 align:center}'
         ''
@@ -12,7 +12,7 @@
         'Para encher, coloque ele no chão ligado a um giro.'
         ''
         'Objetivo: fazer um tanque de ar.'
-    ); item = 'create:copper_backtank' }
+    ); item = 'create:copper_backtank'; p = 'minecraft:copper_ingot'; n = 8 }
     @{ t = 'Capacete de mergulho'; depois = 'Tanque de ar'; d = @(
         'Com o tanque nas costas, o &ecapacete de mergulho&r deixa respirar embaixo da água.'
         ''
@@ -59,7 +59,7 @@
         'Com o esquema gravado na mão, clique com o botão direito no chão para posicionar o holograma no mundo.'
         ''
         'Objetivo: fazer uma mesa de esquemas.'
-    ); item = 'create:schematic_table' }
+    ); item = 'create:schematic_table'; p = 'minecraft:paper'; n = 4 }
     @{ t = 'Esquema e pena'; depois = 'Mesa de esquemas'; opcional = $true; d = @(
         'Com o &eesquema e pena&r você grava uma construção sua: marque dois cantos e salve. Depois dá para usar em outro mundo.'
         ''
@@ -71,5 +71,5 @@
         'Coloque o esquema já posicionado dentro do canhão, abasteça com &epólvora&r e inicie a construção.'
         ''
         'Objetivo: fazer um canhão de esquemas.'
-    ); item = 'create:schematicannon' }
+    ); item = 'create:schematicannon'; p = 'minecraft:gunpowder'; n = 8 }
 ) }
