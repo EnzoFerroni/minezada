@@ -162,8 +162,8 @@ config/adorablehamsterpets/ui.toml|enableNotificationIcons|false
 config/adorablehamsterpets/ui.toml|serverDisableAnnouncements|true
 config/adorablehamsterpets/ui.toml|enableAutoGuidebookDelivery|false
 config/adorablehamsterpets/ui.toml|enableAutoGuidebookDeliveryFallback|false
-config/adorablehamsterpets/ui.toml|guidebookWarningTimer|6000
 config/amc.json|giveBookOnStartup|false
+config/tconstruct-common.toml|shouldSpawnWithTinkersBook|false
 config/aether-common.toml|Show Patreon message|false
 config/codxlib.json|updateNotifications|false
 config/supplementaries-common.toml|sanity_checks_messages|false
@@ -174,6 +174,8 @@ config/xaero/world-map/client.cfg|differentiate_by_server_address|false
 config/xaero/minimap/profiles/default.cfg|discovered_waystone_waypoints|true
 config/xaero/minimap/profiles/default.cfg|other_waystone_waypoints|true
 FIM
+# Hamster: com este nome na lista, o mod nunca avisa que falta o livro. Fora da tabela: a lista pode ter virgula.
+[ ! -f config/adorablehamsterpets/ui.toml ] || perl -pi -e 's/^(playersWhoHaveSeenGuidebookWarning\s*=\s*)\[[^\]\r\n]*\]/$1\[ "john_wayne" ]/' config/adorablehamsterpets/ui.toml
 # Xaero sem separar por endereco: mapa e pontos iguais pelo Cloudflare, playit ou IP local (pasta "Multiplayer_Any Address";
 # cada mundo continua separado la dentro). Uma vez por jogador, junta la o que ele tinha por qualquer endereco antigo,
 # sem sobrescrever o que ja existe (quem entrou pelo playit ou IP local perdia o mapa).
