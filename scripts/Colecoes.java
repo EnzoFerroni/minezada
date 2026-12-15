@@ -24,7 +24,7 @@ public class Colecoes {
     static final Path TRADUCAO = Path.of("modpack/arquivos/resourcepacks/minezada-pt-br/assets");
     static final Pattern PAR = Pattern.compile("\"((?:[^\"\\\\]|\\\\.)*)\"\\s*:\\s*\"((?:[^\"\\\\]|\\\\.)*)\"");
 
-    record Capitulo(String id, String titulo, String grupo, int ordem, List<String> missoes) {}
+    record Capitulo(String id, String titulo, String grupo, int ordem, Map<String, String> missoes) {}
 
     public static void main(String[] a) throws Exception {
         if (a.length < 2) {
@@ -50,12 +50,12 @@ public class Colecoes {
                 if (comeu.isEmpty() && matou.isEmpty()) continue;
                 comidas.addAll(comeu);
                 mobs.addAll(matou.keySet());
-                Path prog = world.resolve("ftbquests").resolve(times.getOrDefault(uuid, uuid) + ".snbt");
+                Set<String> feitas = feitas(world.resolve("ftbquests").resolve(times.getOrDefault(uuid, uuid) + ".snbt"), livro);
                 jogadores.add("{\"uuid\":" + txt(uuid) + ",\"nick\":" + txt(nicks.getOrDefault(uuid, ""))
                     + ",\"comidas\":" + lista(comeu) + ",\"mobs\":" + mapa(matou)
                     + ",\"waystones\":" + outros.getOrDefault("waystones:waystone_activated", 0L)
                     + ",\"resgatou\":" + outros.getOrDefault("hardcorerevival:players_revived", 0L)
-                    + ",\"livro\":" + feitas(prog, livro) + "}");
+                    + ",\"livro\":" + porCapitulo(feitas, livro) + ",\"feitas\":" + lista(feitas) + "}");
             } catch (IOException | RuntimeException e) {
                 // Um arquivo estragado nao derruba a pagina dos outros.
                 System.err.println("AVISO: pulei " + uuid + ": " + e);
@@ -66,7 +66,8 @@ public class Colecoes {
         usados.addAll(mobs);
         List<String> caps = new ArrayList<>();
         for (Capitulo c : livro)
-            caps.add("{\"id\":" + txt(c.id) + ",\"titulo\":" + txt(c.titulo) + ",\"grupo\":" + txt(c.grupo) + ",\"total\":" + c.missoes.size() + "}");
+            caps.add("{\"id\":" + txt(c.id) + ",\"titulo\":" + txt(c.titulo) + ",\"grupo\":" + txt(c.grupo) + ",\"total\":" + c.missoes.size()
+                + ",\"missoes\":{" + String.join(",", c.missoes.entrySet().stream().map(e -> txt(e.getKey()) + ":" + txt(e.getValue())).toList()) + "}}");
         Map<String, String> nomes = nomes(usados, a.length > 2 ? Path.of(a[2]) : null, a.length > 3 ? Path.of(a[3]) : null);
         List<String> ns = new ArrayList<>();
         nomes.forEach((k, v) -> ns.add(txt(k) + ":" + txt(v)));
@@ -85,11 +86,14 @@ public class Colecoes {
     static List<Capitulo> livro() throws IOException {
         String lang = Files.readString(LIVRO.resolve("lang/pt_br.snbt"));
         List<Capitulo> l = new ArrayList<>();
+        Map<String, String> titulos = new LinkedHashMap<>();
+        Matcher q = Pattern.compile("(?m)^\tquest\\.([0-9A-F]{16})\\.title: \"(.*)\"").matcher(lang);
+        while (q.find()) titulos.put(q.group(1), desfaz(q.group(2).replaceAll("&[0-9a-fk-or]", "")));
         for (Path p : arquivos(LIVRO.resolve("chapters"), ".snbt")) {
             String t = Files.readString(p);
-            List<String> missoes = new ArrayList<>();
+            Map<String, String> missoes = new LinkedHashMap<>();
             Matcher m = Pattern.compile("(?m)^\t\t\tid: \"([0-9A-F]{16})\"").matcher(t);
-            while (m.find()) missoes.add(m.group(1));
+            while (m.find()) missoes.put(m.group(1), titulos.getOrDefault(m.group(1), ""));
             String id = um(t, "(?m)^\tid: \"([0-9A-F]{16})\""), grupo = um(t, "(?m)^\tgroup: \"([0-9A-F]{16})\"");
             l.add(new Capitulo(id, um(lang, "(?m)^\tchapter\\." + id + "\\.title: \"(.*)\""),
                 um(lang, "(?m)^\tchapter_group\\." + grupo + "\\.title: \"(.*)\""), Integer.parseInt(um(t, "(?m)^\torder_index: (\\d+)")), missoes));
@@ -139,8 +143,8 @@ public class Colecoes {
         return r;
     }
 
-    // Missoes feitas por capitulo: so as que ainda existem no livro de agora.
-    static String feitas(Path prog, List<Capitulo> livro) throws IOException {
+    // Missoes feitas: so as que ainda existem no livro de agora.
+    static Set<String> feitas(Path prog, List<Capitulo> livro) throws IOException {
         Set<String> ok = new TreeSet<>();
         if (Files.exists(prog)) {
             Matcher b = Pattern.compile("(?s)\\n\tcompleted: \\{(.*?)\\n\t\\}").matcher(Files.readString(prog).replace("\r", ""));
@@ -149,9 +153,16 @@ public class Colecoes {
                 while (m.find()) ok.add(m.group(1));
             }
         }
+        Set<String> doLivro = new TreeSet<>();
+        for (Capitulo c : livro) doLivro.addAll(c.missoes.keySet());
+        ok.retainAll(doLivro);
+        return ok;
+    }
+
+    static String porCapitulo(Set<String> ok, List<Capitulo> livro) {
         Map<String, Long> r = new LinkedHashMap<>();
         for (Capitulo c : livro) {
-            long n = c.missoes.stream().filter(ok::contains).count();
+            long n = c.missoes.keySet().stream().filter(ok::contains).count();
             if (n > 0) r.put(c.id, n);
         }
         return mapa(r);
