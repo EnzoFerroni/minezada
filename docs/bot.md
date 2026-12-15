@@ -17,7 +17,7 @@ Cada pessoa espera 2 minutos entre um comando e outro. O bot nunca corta a tomad
 
 ## Como funciona
 
-- O Worker confere a assinatura do Discord em cada comando e so aceita IDs da lista (`AMIGOS`) e do dono (`DONO`).
+- O Worker confere a assinatura do Discord em cada comando, so aceita IDs da lista e do dono e so responde no canal `CANAL`.
 - O host roda `scripts/bot.ps1` (tarefa "Minezada bot" ao entrar no Windows). A cada 30 s ele pergunta ao Worker se ha pedido: `ligar` abre `iniciar.ps1 -Auto`; `desligar` grava `pedido.txt` no Drive.
 - O PC so liga sozinho pela tomada inteligente com "Restore on AC Power Loss" em Power On na BIOS e login automatico do Windows.
 - Desligar o PC depois fica com a tarefa de desligar por ociosidade do host.

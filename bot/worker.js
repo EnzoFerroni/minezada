@@ -114,6 +114,7 @@ async function comando(env, i, ctx) {
   const amigos = await listaAmigos(env)
   const pode = dono || amigos.includes(quem)
   if (!pode) return msg('Voce nao esta na lista do bot.', true)
+  if (i.channel_id !== env.CANAL) return msg(`Use o bot so no canal <#${env.CANAL}>.`, true)
   const nome = i.data.name
 
   if (nome === 'bloquear' || nome === 'liberar') {
