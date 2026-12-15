@@ -1,8 +1,0 @@
-name = "Biology Dictionary"
-filename = "biology-dictionary-1.5.1-mc1.21.1-neoforge.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/S3ELyJhj/versions/JS6VDyKB/biology-dictionary-1.5.1-mc1.21.1-neoforge.jar"
-hash-format = "sha1"
-hash = "185232cbd50749ae43c42bdc5fc90627ef361a80"

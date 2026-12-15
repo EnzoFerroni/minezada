@@ -92,7 +92,6 @@ key_key.buildprint.assist key.keyboard.n key.keyboard.unknown
 key_key.shouldersurfing.swap_shoulder key.keyboard.u key.keyboard.unknown
 key_key.buildinggadgets2.undo key.keyboard.u key.keyboard.u:SHIFT
 key_ec_ad.armor key.keyboard.i key.keyboard.i:SHIFT
-key_key.biologydictionary.open_handbook key.keyboard.grave.accent key.keyboard.unknown
 key_key.buildprint.slice_up key.keyboard.period key.keyboard.unknown
 key_key.buildprint.slice_down key.keyboard.comma key.keyboard.unknown
 key_key.twilightforest.zoom key.keyboard.z key.keyboard.unknown
