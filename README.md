@@ -8,7 +8,14 @@
   <a href="https://enzoferroni.github.io/minezada/mods.html"><img src="https://img.shields.io/badge/mods-ver%20a%20lista-79553a?style=for-the-badge" alt="Mods"></a>
 </p>
 
-<p align="center">Selo verde: o servidor está ligado agora.</p>
+<p align="center">
+  Minecraft com cerca de 400 mods, em português, pronto para jogar com os amigos.<br>
+  Um comando instala tudo. Selo verde: o servidor está ligado agora.
+</p>
+
+<p align="center">
+  <a href="#como-jogar">Como jogar</a> · <a href="#o-que-tem-no-jogo">O que tem no jogo</a> · <a href="#primeiros-minutos">Primeiros minutos</a> · <a href="#deu-problema">Deu problema?</a>
+</p>
 
 ## Como jogar
 
@@ -47,7 +54,42 @@ curl -fsSL https://raw.githubusercontent.com/EnzoFerroni/minezada/main/jogar.sh 
 
 Abra pelo atalho **Minezada** na Área de Trabalho (no Mac, na Mesa). Não precisa rodar o comando de novo.
 
-Perdido no jogo? Abra o **livro de missões** pelo botão no inventário.
+## O que tem no jogo
+
+| | |
+|---|---|
+| **Livro de missões** | Ensina o jogo e cada mod, do zero ao avançado, com prêmios |
+| **Máquinas** | Engrenagens, esteiras e trens do Create; energia e minério multiplicado do Mekanism |
+| **Novos mundos** | Aether, Twilight Forest, Undergarden e planetas com foguete |
+| **Bichos** | Dragões para montar, hamsters, gorilas e centenas de outros |
+| **Cozinha e fazenda** | Mais de 500 comidas. Cada comida nova conta para ganhar corações extras |
+| **Casa bonita** | Móveis, telhados, janelas e luzes para construir |
+
+Veja a [lista completa, com foto de cada mod](https://enzoferroni.github.io/minezada/mods.html).
+
+## Primeiros minutos
+
+1. Aperte **E** para abrir o inventário e clique no botão do **livro de missões**. Comece pelo primeiro capítulo.
+2. Não sabe fabricar um item? Passe o mouse nele e aperte **R**.
+3. Guarde estas teclas:
+
+| Tecla | O que faz |
+|---|---|
+| **M** | Mapa grande, com a posição dos amigos |
+| **B** | Abre a mochila |
+| **C** | Aproxima a visão |
+| **Botão do meio do mouse** | Marca um lugar para os amigos verem |
+| **Tecla ao lado do 1** (segurar) | Quebra o veio de minério inteiro |
+
+Todas as teclas ficam em **Opções** > **Controles**.
+
+## Página do servidor
+
+Mapa do mundo, ranking com medalhas, progresso no livro e coleções de cada jogador: **[enzoferroni.github.io/minezada](https://enzoferroni.github.io/minezada/)**
+
+<p align="center">
+  <a href="https://enzoferroni.github.io/minezada/"><img src="docs/imagens/pagina.png" alt="Página com o quadro de medalhas e o ranking (nomes de exemplo)" width="640"></a>
+</p>
 
 ## Deu problema?
 
