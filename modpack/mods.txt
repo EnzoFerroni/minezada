@@ -279,7 +279,7 @@ ambientsounds | Sons de ambiente: vento, pássaros, grilos, água, cavernas.
 sound-physics-remastered | Som com eco e abafamento realistas em cavernas e salas fechadas.
 distanthorizons | Enxerga muito mais longe (montanhas no horizonte) desenhando o terreno distante em versão simplificada e leve. No servidor mostra os lugares por onde você já passou. **Opcional**: na primeira abertura aparece uma janela para marcar. No PC funciona junto com Complementary, BSL, Photon e Bliss; **no Mac ele fica desligado**: fechou o jogo em um M4 e impede os shaders de abrir (limite de texturas do Mac).
 not-enough-animations | Animações em terceira pessoa: segurar mapa, comer, subir escada e mais aparecem para os outros jogadores.
-dynamic-torches | Luz dinâmica: tocha, lanterna e outros itens iluminam ao redor quando você os segura, com ou sem shader.
+sodium-dynamic-lights | Luz dinâmica: tocha, lanterna e outros itens iluminam ao redor quando você ou outro jogador os segura, com ou sem shader. Roda só no seu computador.
 
 ## Pacotes de recursos (todos vêm ligados; desligue em Opções → Pacotes de recursos)
 fresh-animations-extensions | Extensões oficiais do Fresh Animations: mais animações em mobs e jogadores.
@@ -317,7 +317,6 @@ immersive-melodies | Instrumentos com músicas para tocar junto com os amigos.
 packet-fixer | Evita a desconexão por pacote grande demais, comum em pack com muitos mods.
 notimeout | Servidor espera mais antes de derrubar quem tem internet instável (60 s em vez de 15 s sem resposta).
 ksyxis | O mundo abre mais rápido (não carrega os chunks do spawn antes de entrar).
-reeses-sodium-options | Tela de vídeo do Sodium organizada em abas e com busca.
 badoptimizations | Otimiza cálculos fora da renderização (luz, céu, mapa).
 fastsuite | Acelera o sistema de receitas, que pesa em pack grande.
 particle-core | Esconde partículas fora da visão e otimiza o desenho delas.
