@@ -5,7 +5,7 @@
         'Precisa de zinco (capítulo &aCreate 1&r) e de uma viagem ao Nether por um blaze.'
         ''
         'Quando terminar de ler, clique em &aConcluir&r.'
-    ) }
+    ); p = 'create:andesite_alloy'; n = 4 }
     @{ t = 'Bacia'; depois = 'Latão e precisão'; d = @(
         'A &ebacia&r guarda ingredientes para o misturador e a prensa trabalharem. Ela recebe e solta itens pelos lados e por cima.'
         ''
@@ -32,7 +32,7 @@
         'Clique com o queimador vazio em um &eblaze&r para prendê-lo dentro. Debaixo da bacia, o queimador &aaquece&r as receitas. Alimente com carvão ou madeira.'
         ''
         'Objetivo: ter um queimador de blaze.'
-    ); item = 'create:blaze_burner' }
+    ); item = 'create:blaze_burner'; p = 'minecraft:coal'; n = 8 }
     @{ t = 'Superaquecido'; depois = 'Queimador de blaze'; opcional = $true; d = @(
         'Com &ebolo de blaze&r o queimador fica &csuperaquecido&r, para receitas difíceis. Ele não usa creme de magma: a base é compactada na bacia e enchida com lava no bico (&aCreate 4&r).'
         ''
@@ -68,7 +68,7 @@
         'Ele precisa de &elatão&r e é a base da montagem automática.'
         ''
         'Objetivo: fazer um deployer.'
-    ); item = 'create:deployer' }
+    ); item = 'create:deployer'; p = 'create:golden_sheet'; n = 2 }
     @{ t = 'Mecanismo de precisão'; depois = 'Deployer'; marco = $true; sub = 'Montagem em sequência'; d = @(
         'Esta peça sai de uma &emontagem em sequência&r: a esteira passa a chapa de ouro por três deployers, repetindo 5 vezes, sem prensa. Aperte &eR&r no item para ver as etapas no JEI.'
         ''
@@ -86,13 +86,13 @@
         ''
         'Objetivo: 2 túneis de latão.'
     ); item = 'create:brass_tunnel'; q = 2 }
-    @{ t = 'Braço mecânico'; depois = @('Mecanismo de precisão', 'Funil de latão'); marco = $true; sub = 'Pega de um lugar, põe em outro'; d = @(
+    @{ t = 'Braço mecânico'; sacola = 'epica'; depois = @('Mecanismo de precisão', 'Funil de latão'); marco = $true; sub = 'Pega de um lugar, põe em outro'; d = @(
         'O &ebraço mecânico&r move itens entre baús, bacias, esteiras e máquinas.'
         ''
         'Segure o braço e clique nos lugares de entrada (azul) e de saída (laranja) antes de colocar.'
         ''
         'Objetivo: fazer um braço mecânico.'
-    ); item = 'create:mechanical_arm' }
+    ); item = 'create:mechanical_arm'; p = 'create:brass_ingot'; n = 4 }
     @{ t = 'Crafter mecânico'; depois = 'Latão'; d = @(
         'Vários &ecrafters&r juntos fazem receitas grandes sozinhos. Use a chave inglesa para virar as setas.'
         ''
@@ -104,7 +104,7 @@
         'Lave o minério moído com o ventilador e água para ganhar pepitas a mais.'
         ''
         'Objetivo: 2 rodas trituradoras.'
-    ); item = 'create:crushing_wheel'; q = 2 }
+    ); item = 'create:crushing_wheel'; q = 2; p = 'minecraft:raw_iron'; n = 8 }
     @{ t = 'Cofre'; depois = 'Revestimento de latão'; d = @(
         'O &ecofre&r guarda muito item. Vários juntos viram um cofre grande, e funis e braços tiram e põem itens nele.'
         ''

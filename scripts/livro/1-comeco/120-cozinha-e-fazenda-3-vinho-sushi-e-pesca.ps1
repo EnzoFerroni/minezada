@@ -5,7 +5,7 @@
         'Colha uma &eUva Vermelha&r de uma videira e coloque na mesa de trabalho para fazer a muda. Aperte &eR&r na muda para ver a receita.'
         ''
         'Objetivo: 1 Sementes de Uva Vermelha.'
-    ); item = 'vinery:red_grape_seeds' }
+    ); item = 'vinery:red_grape_seeds'; p = 'minecraft:bone_meal'; n = 8 }
     @{ t = 'Cacho de uva'; depois = 'Uva de vinhedo'; d = @(
         'Plante as mudas e colha as uvas quando crescerem.'
         ''
@@ -45,7 +45,7 @@
         'Espere a fermentação e retire o &eVinho Tinto&r. Aperte &eR&r no vinho para ver os detalhes.'
         ''
         'Objetivo: fazer 1 Vinho Tinto.'
-    ); item = 'vinery:red_wine' }
+    ); item = 'vinery:red_wine'; p = 'minecraft:glass_bottle'; n = 4 }
     @{ t = 'Caixa de vinho'; depois = 'Vinho tinto'; opcional = $true; d = @(
         'A &eCaixa de Vinho&r guarda e enfeita as garrafas.'
         ''

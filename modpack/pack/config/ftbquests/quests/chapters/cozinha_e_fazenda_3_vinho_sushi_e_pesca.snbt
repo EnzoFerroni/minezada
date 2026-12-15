@@ -5,12 +5,12 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "vinery:red_grape_seeds" }
 	id: "2042597CC1A96E42"
-	order_index: 11
+	order_index: 13
 	quest_links: [ ]
 	quests: [
 		{
 			id: "576080C5CFED18AC"
-			rewards: [{ id: "7D4049E4E5D53C0D", type: "xp", xp: 75 }, { id: "5350EBB5491BC3FF", table_id: 5197494948713895702L, type: "choice" }]
+			rewards: [{ id: "7D4049E4E5D53C0D", type: "xp", xp: 75 }, { id: "427AE90F083497D4", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "5350EBB5491BC3FF", item: { count: 8, id: "minecraft:bone_meal" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "4CD137825E4D18FE", item: { count: 1, id: "vinery:red_grape_seeds" }, type: "item" }]
@@ -60,7 +60,7 @@
 		{
 			dependencies: ["005D30705E3EB7FC"]
 			id: "1BE2BF5FDF26A658"
-			rewards: [{ id: "1EB731F2AA7C3297", type: "xp", xp: 75 }, { id: "1F9B334F618F9239", table_id: 5197494948713895702L, type: "choice" }]
+			rewards: [{ id: "1EB731F2AA7C3297", type: "xp", xp: 75 }, { id: "2E36037777B9071C", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "1F9B334F618F9239", item: { count: 4, id: "minecraft:glass_bottle" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
@@ -72,6 +72,7 @@
 			dependencies: ["1BE2BF5FDF26A658"]
 			id: "000E28874054A1BF"
 			rewards: [{ id: "5889758B98712D30", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "77073CB187BE4BC0", item: { count: 1, id: "vinery:wine_box" }, type: "item" }]
 			x: 10d
@@ -81,6 +82,7 @@
 			dependencies: ["576080C5CFED18AC"]
 			id: "685B706000504761"
 			rewards: [{ id: "0A4FEB236CED0447", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "151E32999B6903D7", item: { count: 1, id: "vinery:straw_hat" }, type: "item" }]
 			x: 2d
@@ -90,6 +92,7 @@
 			dependencies: ["685B706000504761"]
 			id: "614B28BF33BE4D58"
 			rewards: [{ id: "77D342047A70BD01", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "4C381C2A91B4841E", item: { count: 1, id: "vinery:winemaker_apron" }, type: "item" }]
 			x: 4d
@@ -169,6 +172,7 @@
 			dependencies: ["4F4C0558A7658C4F"]
 			id: "40BBE54EED5A5184"
 			rewards: [{ id: "0A7D23D86D6FF7F3", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "0836949F70E2D364", item: { count: 1, id: "aquaculture:neptunium_ingot" }, type: "item" }]
 			x: 4d

@@ -1,155 +1,159 @@
 ﻿@{ t = 'Volta ao mundo'; g = 'Aventura'; icone = 'minecraft:compass'; sub = 'Biomas novos do Terralith, Biomes O'' Plenty e mais'; m = @(
     @{ t = 'Mundo novo'; marco = $true; sub = 'Comece a explorar'; d = @(
         'O &eTerralith&r, o &eBiomes O'' Plenty&r e o &eTectonic&r mudaram o relevo e os biomas do mundo. Cada missão abaixo manda você visitar um bioma.'
-        'Para achar um bioma, faça a &eNature''s Compass&r: 4 mudas, 4 troncos e 1 bússola na mesa de trabalho (aperte &eR&r para ver).'
-        'Segure a bússola, clique com o botão direito, escolha o bioma na lista (&eSelect Biome&r) e aperte &eStart Search&r. Ela aponta o caminho.'
+        ''
+        'Para achar um bioma, faça a &eBússola da Natureza&r (aperte &eR&r no item). Ela precisa de uma bússola comum: ganhe uma de prêmio ao concluir esta missão.'
+        ''
+        'Segure a bússola, clique com o botão direito, escolha o bioma em &eSelecionar Bioma&r e aperte &eIniciar Busca&r. Ela aponta o caminho.'
         ''
         'Quando terminar de ler, clique em &aConcluir&r.'
-    ) }
+    ); p = 'minecraft:compass'; n = 1 }
     @{ t = 'Cerejeiras'; depois = 'Mundo novo'; d = @(
-        'Vale das cerejeiras do Terralith (Sakura Valley). Procure pela bússola de biomas.'
+        'O &eVale de Sakura&r é um bioma do Terralith. Use a Bússola da Natureza para achar o caminho.'
         ''
-        'Objetivo: visitar o vale das cerejeiras.'
+        'Objetivo: visitar o Vale de Sakura.'
     ); bioma = 'terralith:sakura_valley' }
     @{ t = 'Cânion vermelho'; depois = 'Cerejeiras'; d = @(
-        'O Bryce Canyon do Terralith. Procure pela bússola de biomas.'
+        'O &eCânion Bryce&r é um bioma do Terralith. Use a Bússola da Natureza para achar o caminho.'
         ''
-        'Objetivo: visitar o cânion vermelho.'
+        'Objetivo: visitar o Cânion Bryce.'
     ); bioma = 'terralith:bryce_canyon' }
     @{ t = 'Vulcão'; depois = 'Cânion vermelho'; d = @(
-        'A cratera vulcânica do Terralith (Volcanic Crater). Tome cuidado com lava na beirada.'
+        'A &eCratera Vulcânica&r é um bioma do Terralith. Tome cuidado com lava na beirada.'
         ''
-        'Objetivo: visitar a cratera do vulcão.'
+        'Objetivo: visitar a Cratera Vulcânica.'
     ); bioma = 'terralith:volcanic_crater' }
     @{ t = 'Ilhas no céu'; depois = 'Vulcão'; marco = $true; sub = 'No alto'; d = @(
-        'As Skylands (Summer) do Terralith ficam no alto. Procure pela bússola e leve blocos para fazer uma ponte.'
+        'As &eTerras Celestes (Verão)&r do Terralith ficam no alto. Use a Bússola da Natureza e leve blocos para fazer uma ponte.'
         ''
-        'Objetivo: visitar as ilhas no céu.'
+        'Objetivo: visitar as Terras Celestes (Verão).'
     ); bioma = 'terralith:skylands_summer' }
     @{ t = 'Penhascos brancos'; depois = 'Ilhas no céu'; opcional = $true; d = @(
-        'White Cliffs do Terralith, na beira do mar. Procure pela bússola de biomas.'
+        'Os &ePenhascos Brancos&r são um bioma do Terralith. Use a Bússola da Natureza para achar o caminho.'
         ''
-        'Objetivo: visitar os penhascos brancos.'
+        'Objetivo: visitar os Penhascos Brancos.'
     ); bioma = 'terralith:white_cliffs' }
     @{ t = 'Oásis'; depois = 'Penhascos brancos'; opcional = $true; d = @(
-        'O Desert Oasis do Terralith fica dentro do deserto. Procure pela bússola de biomas.'
+        'O &eOásis do Deserto&r é um bioma do Terralith, dentro do deserto. Use a Bússola da Natureza para achar o caminho.'
         ''
-        'Objetivo: visitar o oásis.'
+        'Objetivo: visitar o Oásis do Deserto.'
     ); bioma = 'terralith:desert_oasis' }
     @{ t = 'Floresta de sequoias'; depois = 'Mundo novo'; d = @(
-        'O Redwood Forest do Biomes O'' Plenty. Procure pela bússola de biomas.'
+        'A &eFloresta de Sequóias&r é um bioma do Biomes O'' Plenty. Use a Bússola da Natureza para achar o caminho.'
         ''
-        'Objetivo: visitar a floresta de sequoias.'
+        'Objetivo: visitar a Floresta de Sequóias.'
     ); bioma = 'biomesoplenty:redwood_forest' }
     @{ t = 'Sequoia'; depois = 'Floresta de sequoias'; d = @(
-        'Quebre troncos de sequoia com um machado. É madeira nova para construir: aperte &eR&r para ver o que dá para fazer com ela.'
+        'Quebre troncos de sequóia com um machado. É madeira nova para construir: aperte &eR&r no item para ver o que dá para fazer com ela.'
         ''
-        'Objetivo: 16 troncos de sequoia.'
+        'Objetivo: 16 troncos de sequóia.'
     ); item = 'biomesoplenty:redwood_log'; q = 16 }
     @{ t = 'Bosque místico'; depois = 'Sequoia'; d = @(
-        'O Mystic Grove do Biomes O'' Plenty. Procure pela bússola de biomas.'
+        'O &eBosque Místico&r é um bioma do Biomes O'' Plenty. Use a Bússola da Natureza para achar o caminho.'
         ''
-        'Objetivo: visitar o bosque místico.'
+        'Objetivo: visitar o Bosque Místico.'
     ); bioma = 'biomesoplenty:mystic_grove' }
     @{ t = 'Campo de lavanda'; depois = 'Bosque místico'; opcional = $true; d = @(
-        'O Lavender Field do Biomes O'' Plenty. Procure pela bússola de biomas.'
+        'O &eCampo de Lavanda&r é um bioma do Biomes O'' Plenty. Use a Bússola da Natureza para achar o caminho.'
         ''
-        'Objetivo: visitar o campo de lavanda.'
+        'Objetivo: visitar o Campo de Lavanda.'
     ); bioma = 'biomesoplenty:lavender_field' }
     @{ t = 'Fontes termais'; depois = 'Campo de lavanda'; opcional = $true; d = @(
-        'Os Hot Springs do Biomes O'' Plenty. Procure pela bússola de biomas.'
+        'As &eFontes Termais&r são um bioma do Biomes O'' Plenty. Use a Bússola da Natureza para achar o caminho.'
         ''
-        'Objetivo: visitar as fontes termais.'
+        'Objetivo: visitar as Fontes Termais.'
     ); bioma = 'biomesoplenty:hot_springs' }
     @{ t = 'Vale da origem'; depois = 'Fontes termais'; opcional = $true; d = @(
-        'O Origin Valley do Biomes O'' Plenty. Procure pela bússola de biomas.'
+        'O &eVale de Origem&r é um bioma do Biomes O'' Plenty. Use a Bússola da Natureza para achar o caminho.'
         ''
-        'Objetivo: visitar o vale da origem.'
+        'Objetivo: visitar o Vale de Origem.'
     ); bioma = 'biomesoplenty:origin_valley' }
     @{ t = 'Vulcão do Biomes'; depois = 'Vale da origem'; opcional = $true; d = @(
-        'O Volcano do Biomes O'' Plenty. Procure pela bússola de biomas e tome cuidado com a lava.'
+        'O &eVulcão&r do Biomes O'' Plenty. Use a Bússola da Natureza para achar o caminho e tome cuidado com a lava.'
         ''
-        'Objetivo: visitar o vulcão.'
+        'Objetivo: visitar o Vulcão.'
     ); bioma = 'biomesoplenty:volcano' }
     @{ t = 'Quartzo rosa'; depois = 'Vulcão do Biomes'; opcional = $true; d = @(
-        'O quartzo rosa vem de cachos de cristal (rose quartz cluster). Quebre um cacho com uma picareta para pegar os pedaços.'
+        'O &eAglomerado de Quartzo Rosa&r é um cristal do Biomes O'' Plenty. Quebre o aglomerado com uma picareta para pegar pedaços de quartzo rosa.'
+        ''
         'Aperte &eR&r no pedaço para ver o que ele faz.'
         ''
         'Objetivo: 1 pedaço de quartzo rosa.'
     ); item = 'biomesoplenty:rose_quartz_chunk' }
     @{ t = 'Selva subterrânea'; depois = 'Mundo novo'; marco = $true; sub = 'Cavernas'; d = @(
-        'A Underground Jungle do Terralith fica dentro de uma caverna. Procure pela bússola de biomas e leve tochas.'
+        'A &eSelva Subterrânea&r do Terralith fica dentro de uma caverna. Use a Bússola da Natureza e leve tochas.'
         ''
-        'Objetivo: visitar a selva subterrânea.'
+        'Objetivo: visitar a Selva Subterrânea.'
     ); bioma = 'terralith:cave/underground_jungle' }
     @{ t = 'Cânion de cristal'; depois = 'Selva subterrânea'; marco = $true; sub = 'Galosphere'; d = @(
-        'O &eGalosphere&r tem as Crystal Canyons, cavernas com cristais de &eallurite&r e &elumiere&r. Procure pela bússola de biomas e leve tochas.'
+        'O &eGalosphere&r tem os &eCânions de Cristal&r, cavernas com cristais de &eallurite&r e &elumiere&r. Use a Bússola da Natureza e leve tochas.'
         ''
-        'Objetivo: visitar o cânion de cristal.'
+        'Objetivo: visitar os Cânions de Cristal.'
     ); bioma = 'galosphere:crystal_canyons' }
     @{ t = 'Cristal de allurite'; depois = 'Cânion de cristal'; opcional = $true; d = @(
-        'Pegue um fragmento de &eallurite&r nos cristais do cânion. 4 fragmentos fazem um bloco de allurite (aperte &eR&r para ver os usos).'
+        'Pegue um &eFragmento de Allurite&r nos cristais do cânion. Aperte &eR&r no item para ver o que dá para fazer com ele.'
         ''
         'Objetivo: 1 fragmento de allurite.'
     ); item = 'galosphere:allurite_shard' }
     @{ t = 'Cavernas de sal rosa'; depois = 'Cânion de cristal'; d = @(
-        'As Pink Salt Caves do Galosphere. Procure pela bússola de biomas e leve tochas.'
+        'As &eCavernas de Sal Rosa&r são outro bioma do Galosphere. Use a Bússola da Natureza e leve tochas.'
         ''
-        'Objetivo: visitar as cavernas de sal rosa.'
+        'Objetivo: visitar as Cavernas de Sal Rosa.'
     ); bioma = 'galosphere:pink_salt_caves' }
     @{ t = 'Paládio'; depois = 'Cavernas de sal rosa'; d = @(
-        'O &epaládio&r é o metal do Galosphere. Cave o minério de paládio e derreta o bruto em um alto-forno (blast furnace) para ter o lingote.'
+        'O &epaládio&r é o metal do Galosphere. Cave o minério de paládio e derreta o paládio bruto em uma fornalha ou em um &eAlto-Forno&r para ter a barra.'
         ''
-        'Objetivo: 1 lingote de paládio.'
+        'Objetivo: 1 barra de paládio.'
     ); item = 'galosphere:palladium_ingot' }
     @{ t = 'Capacete de sterling'; depois = 'Paládio'; d = @(
-        'Receita: 3 lingotes de paládio e 2 couros na mesa de trabalho. O capacete evita o congelamento da neve em pó e aceita um estandarte.'
+        'O &eCapacete Sterling&r é feito de paládio e couro na bancada de trabalho (aperte &eR&r no item). Ele pode segurar um estandarte.'
         ''
-        'Objetivo: fazer o capacete de sterling.'
+        'Objetivo: fazer o capacete sterling.'
     ); item = 'galosphere:sterling_helmet' }
     @{ t = 'Sinalizador brilhante'; depois = 'Cânion de cristal'; opcional = $true; d = @(
-        'Receita: 1 tinta brilhante, 1 lingote de cobre e 1 graveto em fila (rende 4). Jogue em uma caverna escura para iluminar.'
+        'O &eSinalizador Luminoso&r é um item que você joga para iluminar um lugar escuro. Aperte &eR&r no item para ver como fazer.'
         ''
-        'Objetivo: 1 sinalizador brilhante.'
+        'Objetivo: 1 sinalizador luminoso.'
     ); item = 'galosphere:glow_flare' }
     @{ t = 'Cavernas de gelo'; depois = 'Selva subterrânea'; sub = 'YUNG''s Cave Biomes'; d = @(
-        'As Frosted Caves do YUNG''s Cave Biomes são cavernas geladas. Procure pela bússola de biomas e leve roupa quente: tochas ajudam.'
+        'As &eCavernas Congeladas&r do YUNG''s Cave Biomes são cavernas cheias de gelo. Use a Bússola da Natureza e leve tochas.'
         ''
-        'Objetivo: visitar as cavernas de gelo.'
+        'Objetivo: visitar as Cavernas Congeladas.'
     ); bioma = 'yungscavebiomes:frosted_caves' }
     @{ t = 'Lírio de gelo'; depois = 'Cavernas de gelo'; opcional = $true; d = @(
-        'O lírio de gelo (Frost Lily) cresce nas cavernas geladas. Quebre para pegar.'
+        'O &eLírio de Gelo&r cresce nas Cavernas Congeladas. Quebre para pegar.'
         ''
         'Objetivo: 1 lírio de gelo.'
     ); item = 'yungscavebiomes:frost_lily' }
     @{ t = 'Cavernas perdidas'; depois = 'Cavernas de gelo'; sub = 'YUNG''s Cave Biomes'; d = @(
-        'As Lost Caves do YUNG''s Cave Biomes são um deserto embaixo da terra. Procure pela bússola de biomas.'
+        'As &eCavernas Perdidas&r do YUNG''s Cave Biomes são um deserto embaixo da terra. Use a Bússola da Natureza para achar o caminho.'
         ''
-        'Objetivo: visitar as cavernas perdidas.'
+        'Objetivo: visitar as Cavernas Perdidas.'
     ); bioma = 'yungscavebiomes:lost_caves' }
     @{ t = 'Arenito antigo'; depois = 'Cavernas perdidas'; d = @(
-        'O arenito antigo das cavernas perdidas serve para construir e tem várias versões (cortado, liso, em escada).'
+        'O &eArenito Antigo&r das Cavernas Perdidas serve para construir e tem várias versões (cortado, liso, em camadas).'
         ''
         'Objetivo: 16 blocos de arenito antigo.'
     ); item = 'yungscavebiomes:ancient_sandstone'; q = 16 }
     @{ t = 'Pêssego espinhoso'; depois = 'Arenito antigo'; opcional = $true; d = @(
-        'O pêssego espinhoso (Prickly Peach) vem do cacto de pêssego espinhoso (Prickly Peach Cactus) das cavernas perdidas.'
+        'O &eCacto de Pêssego Espinhoso&r cresce nas Cavernas Perdidas e dá o &ePêssego Espinhoso&r.'
         ''
         'Objetivo: 1 pêssego espinhoso.'
     ); item = 'yungscavebiomes:prickly_peach' }
     @{ t = 'Floresta invertida'; depois = 'Mundo novo'; marco = $true; sub = 'Nether'; d = @(
-        'No Nether, o &eIncendium&r tem a Inverted Forest. Procure pela bússola de biomas e leve blocos para andar com segurança.'
+        'No Nether, o &eIncendium&r tem a Floresta Invertida (Inverted Forest). Use a Bússola da Natureza e leve blocos para andar com segurança.'
         ''
-        'Objetivo: visitar a floresta invertida.'
+        'Objetivo: visitar a Floresta Invertida.'
     ); bioma = 'incendium:inverted_forest' }
     @{ t = 'Vale do choro'; depois = 'Floresta invertida'; opcional = $true; d = @(
-        'O Weeping Valley, outro bioma do Nether do Incendium. Procure pela bússola de biomas.'
+        'O Vale do Choro (Weeping Valley) é outro bioma do Nether, do Incendium. Use a Bússola da Natureza para achar o caminho.'
         ''
-        'Objetivo: visitar o vale do choro.'
+        'Objetivo: visitar o Vale do Choro.'
     ); bioma = 'incendium:weeping_valley' }
     @{ t = 'Calendário'; depois = 'Mundo novo'; sub = 'Serene Seasons'; d = @(
-        'O mundo tem &eestações do ano&r. O calendário mostra a estação e o dia dentro dela. Receita: 1 relógio cercado por 8 papéis.'
-        'As plantas só crescem bem nas estações certas. Leia as dicas do item ao passar o mouse.'
+        'O mundo tem &eestações do ano&r. O &eCalendário&r mostra a estação e o dia dentro dela. Aperte &eR&r no item para ver como fazer.'
+        ''
+        'As plantas só crescem bem nas &eEstações Férteis&r. Passe o mouse em uma semente ou planta para ler as dicas.'
         ''
         'Objetivo: fazer um calendário.'
     ); item = 'sereneseasons:calendar' }

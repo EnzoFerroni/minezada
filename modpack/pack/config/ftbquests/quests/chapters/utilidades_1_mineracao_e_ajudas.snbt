@@ -5,18 +5,18 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "ironfurnaces:iron_furnace" }
 	id: "6DE8CFFE1B0FFFF7"
-	order_index: 6
+	order_index: 7
 	quest_links: [ ]
 	quests: [
 		{
 			id: "722272C94722AFAA"
-			rewards: [{ id: "368DC7571B470CCC", type: "xp", xp: 150 }, { id: "0C7A6F04D197903E", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "368DC7571B470CCC", type: "xp", xp: 150 }, { id: "339D3E91F425F3E4", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "0C7A6F04D197903E", item: { count: 8, id: "minecraft:iron_ingot" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
 			tasks: [{ id: "735F67D993217F60", type: "checkmark" }]
 			x: 0d
-			y: 3.75d
+			y: 4.5d
 		}
 		{
 			dependencies: ["722272C94722AFAA"]
@@ -30,7 +30,7 @@
 		{
 			dependencies: ["722272C94722AFAA"]
 			id: "12740543A98D8EE8"
-			rewards: [{ id: "1CC7EE21D3670670", type: "xp", xp: 30 }, { id: "5F0F73EC4DB43DEE", item: { count: 16, id: "minecraft:coal" }, type: "item" }]
+			rewards: [{ id: "1CC7EE21D3670670", type: "xp", xp: 30 }]
 			tasks: [{ id: "3B33E2FF5F5F300E", item: { count: 1, id: "ironfurnaces:iron_furnace" }, type: "item" }]
 			x: 3.5d
 			y: 0d
@@ -48,11 +48,19 @@
 		{
 			dependencies: ["722272C94722AFAA"]
 			id: "099B8BCABBD120A7"
-			rewards: [{ id: "641E0D6D8EBAEE44", type: "xp", xp: 150 }, { id: "097F8C65290BE931", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "641E0D6D8EBAEE44", type: "xp", xp: 150 }, { id: "791794BB454F5553", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "097F8C65290BE931", item: { count: 8, id: "minecraft:lapis_lazuli" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "3FCAF7953BC0BD44", type: "checkmark" }]
 			x: 2d
+			y: 6.75d
+		}
+		{
+			dependencies: ["099B8BCABBD120A7"]
+			id: "21729E55399BF513"
+			rewards: [{ id: "5F8D11117D9E57B5", type: "xp", xp: 30 }]
+			tasks: [{ id: "5395EA3EC42A65FB", type: "checkmark" }]
+			x: 4d
 			y: 6d
 		}
 		{
@@ -62,7 +70,7 @@
 			min_width: 220
 			tasks: [{ id: "4A9E1BFFE2AEAA29", type: "checkmark" }]
 			x: 4d
-			y: 6d
+			y: 7.5d
 		}
 		{
 			dependencies: ["1DDA765ED69053FE"]
@@ -70,7 +78,17 @@
 			rewards: [{ id: "2D9FA4DC86061B0C", type: "xp", xp: 30 }]
 			tasks: [{ id: "3A8776983A773040", type: "checkmark" }]
 			x: 6d
-			y: 6d
+			y: 7.5d
+		}
+		{
+			dependencies: ["2460C724CC2E986A"]
+			id: "6CD7F4AE0D65948F"
+			rewards: [{ id: "15220E18F9663FF1", type: "xp", xp: 30 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "4A519EF25335EC3E", type: "checkmark" }]
+			x: 8d
+			y: 7.5d
 		}
 		{
 			dependencies: ["722272C94722AFAA"]
@@ -112,6 +130,7 @@
 			dependencies: ["722272C94722AFAA"]
 			id: "6769BB8BDB9FB348"
 			rewards: [{ id: "0A38110691395328", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "2AD093491C51FC55", type: "checkmark" }]
 			x: 6.5d
@@ -121,34 +140,46 @@
 		{
 			dependencies: ["722272C94722AFAA"]
 			id: "56AC9DA7D76CB4FD"
-			rewards: [{ id: "0496E2DD82CB4C8F", type: "xp", xp: 150 }, { id: "422D7D653118226B", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "0496E2DD82CB4C8F", type: "xp", xp: 150 }, { id: "7F12F59D66AF36EF", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "422D7D653118226B", item: { count: 1, id: "minecraft:netherite_ingot" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
-			tasks: [{ id: "5E56065D7D6CE519", item: { count: 1, id: "advancednetherite:netherite_diamond_ingot" }, type: "item" }]
+			tasks: [{ id: "5E56065D7D6CE519", type: "checkmark" }]
 			x: 2d
-			y: 7.5d
+			y: 9d
 		}
 		{
 			dependencies: ["56AC9DA7D76CB4FD"]
 			id: "1053DFC9464F68F9"
-			rewards: [{ id: "7B2FFE2FA97ACEA3", type: "xp", xp: 30 }]
+			rewards: [{ id: "7B2FFE2FA97ACEA3", type: "xp", xp: 30 }, { id: "26C9AAC9B1ECA96F", item: { count: 4, id: "minecraft:diamond" }, type: "item" }]
 			tasks: [{ id: "6138B19551ED21C3", item: { count: 1, id: "advancednetherite:netherite_iron_ingot" }, type: "item" }]
 			x: 4d
-			y: 7.5d
+			y: 9d
 		}
 		{
 			dependencies: ["1053DFC9464F68F9"]
+			id: "4E25D3987557CE6E"
+			rewards: [{ id: "6E6AB3E931C461BC", type: "xp", xp: 30 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "26EA918A01C0C82B", item: { count: 1, id: "advancednetherite:netherite_diamond_ingot" }, type: "item" }]
+			x: 6d
+			y: 9d
+		}
+		{
+			dependencies: ["4E25D3987557CE6E"]
 			id: "0F194C405D4B558E"
-			rewards: [{ id: "5545F02755E85B71", type: "xp", xp: 30 }]
+			rewards: [{ id: "5545F02755E85B71", type: "xp", xp: 30 }, { id: "36DD5D3BED8EB49D", item: { components: { "ftbquests:loot_crate": "minezada_comeco_epica_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "hexagon"
 			optional: true
 			tasks: [{ id: "0AEFAE50CF4B753E", item: { count: 1, id: "advancednetherite:netherite_diamond_pickaxe" }, type: "item" }]
-			x: 6d
-			y: 7.5d
+			x: 8d
+			y: 9d
 		}
 		{
 			dependencies: ["722272C94722AFAA"]
 			id: "12F3C2799BB6561D"
 			rewards: [{ id: "1583C31F69AF7A51", type: "xp", xp: 30 }]
+			shape: "circle"
 			min_width: 220
 			optional: true
 			tasks: [{ id: "41B81D0CC5A53A68", item: { count: 1, id: "buildinggadgets2:gadget_building" }, type: "item" }]
@@ -205,6 +236,7 @@
 			dependencies: ["722272C94722AFAA"]
 			id: "6174656E875E4EBA"
 			rewards: [{ id: "4568C8F029CC7EAE", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "7F6D0EF57CE0B89A", type: "checkmark" }]
 			x: 5d

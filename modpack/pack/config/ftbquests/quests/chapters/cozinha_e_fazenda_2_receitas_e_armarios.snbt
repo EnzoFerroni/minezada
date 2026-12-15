@@ -5,12 +5,12 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "culturaldelights:vat" }
 	id: "3D82B6A4CE7C6265"
-	order_index: 10
+	order_index: 12
 	quest_links: [ ]
 	quests: [
 		{
 			id: "1605DC346F41FE67"
-			rewards: [{ id: "29CCB0CF14331ECF", type: "xp", xp: 75 }, { id: "6ED134126B047147", item: { count: 1, id: "croptopia:cooking_pot" }, type: "item" }]
+			rewards: [{ id: "29CCB0CF14331ECF", type: "xp", xp: 75 }, { id: "42C88E8E16742AC5", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "6ED134126B047147", item: { count: 1, id: "croptopia:cooking_pot" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
@@ -21,6 +21,7 @@
 		{
 			id: "6B95B1D93DE23DC4"
 			rewards: [{ id: "002B785BC6A53F06", type: "xp", xp: 15 }, { id: "1901F089402915EE", item: { count: 1, id: "croptopia:guide" }, type: "item" }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "20160D1EB8AE065A", type: "checkmark" }]
 			x: 0d
@@ -46,6 +47,7 @@
 			dependencies: ["62A920E594613542"]
 			id: "641F8A44DA4F348B"
 			rewards: [{ id: "3A8522FCC2B47568", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "7929A61A8E2A99A9", item: { count: 4, id: "croptopia:cheese" }, type: "item" }]
 			x: 6d
@@ -55,6 +57,7 @@
 			dependencies: ["641F8A44DA4F348B"]
 			id: "011FCD20B4598F2A"
 			rewards: [{ id: "1B8AF1CB5EFC18E1", type: "xp", xp: 15 }, { id: "32591E40076FF865", item: { count: 4, id: "croptopia:cheese" }, type: "item" }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "18B5D684DBA28B01", item: { count: 1, id: "croptopia:pizza" }, type: "item" }]
 			x: 8d
@@ -71,6 +74,7 @@
 		{
 			id: "5EA19F0DF9042DDE"
 			rewards: [{ id: "231A182064BC7F32", type: "xp", xp: 15 }]
+			shape: "circle"
 			min_width: 220
 			optional: true
 			tasks: [{ id: "5FB47191F9EC1E28", item: { count: 1, id: "oceansdelight:squid_rings" }, type: "item" }]
@@ -80,6 +84,7 @@
 		{
 			id: "7DD58545DD338727"
 			rewards: [{ id: "293C7817583AA812", type: "xp", xp: 15 }, { id: "795FFD7B1213E5D7", item: { count: 2, id: "storagedelight:oak_cabinet_with_glass_doors" }, type: "item" }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "06A6CA5538A1C763", item: { count: 1, id: "storagedelight:oak_drawer" }, type: "item" }]
 			x: 0d
@@ -96,6 +101,7 @@
 			dependencies: ["064340FEB8805A99"]
 			id: "320E23FC7CE2E244"
 			rewards: [{ id: "20E58BC39928B85C", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "7DE48306E6182F55", item: { count: 1, id: "cookingforblockheads:toaster" }, type: "item" }]
 			x: 2d
@@ -105,6 +111,7 @@
 			dependencies: ["064340FEB8805A99"]
 			id: "4D74510034C65CE1"
 			rewards: [{ id: "381018A36DF2F2AD", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "39145D8FE014E59D", item: { count: 1, id: "cookingforblockheads:spice_rack" }, type: "item" }]
 			x: 2d
@@ -122,6 +129,7 @@
 			dependencies: ["15917D4170073341"]
 			id: "308CB3986053A160"
 			rewards: [{ id: "2D79D5FC74BA9D92", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "75FDEFE653E5C284", item: { count: 1, id: "storagedelight:oak_bookshelf_with_door" }, type: "item" }]
 			x: 4d
@@ -130,6 +138,7 @@
 		{
 			id: "521DF31DC000E22C"
 			rewards: [{ id: "589EEA9C5EBB88EF", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "02BB9D15EC8B5D58", item: { count: 1, id: "sliceanddice:slicer" }, type: "item" }]
 			x: 0d
@@ -139,6 +148,7 @@
 			dependencies: ["521DF31DC000E22C"]
 			id: "59F6AE879DC3D954"
 			rewards: [{ id: "3DA75E07587E27F3", type: "xp", xp: 15 }]
+			shape: "circle"
 			min_width: 220
 			optional: true
 			tasks: [{ id: "32DA9597D0E42234", item: { count: 1, id: "sliceanddice:sprinkler" }, type: "item" }]
@@ -149,6 +159,7 @@
 			dependencies: ["521DF31DC000E22C"]
 			id: "65BC63D16F7CBCEC"
 			rewards: [{ id: "25668CD4901E7ACB", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "5BC3576A906C5EBE", type: "checkmark" }]
 			x: 2d
@@ -165,7 +176,7 @@
 		{
 			dependencies: ["4D593288245BC93B"]
 			id: "127A94F295A5E774"
-			rewards: [{ id: "7729A1F7EA2FF7AF", type: "xp", xp: 75 }, { id: "54B1875DA12C071A", item: { count: 2, id: "minecraft:hopper" }, type: "item" }]
+			rewards: [{ id: "7729A1F7EA2FF7AF", type: "xp", xp: 75 }, { id: "779A0CC05F36529D", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "54B1875DA12C071A", item: { count: 2, id: "minecraft:hopper" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
@@ -177,6 +188,7 @@
 			dependencies: ["4D593288245BC93B"]
 			id: "3E69BFD467BA7C12"
 			rewards: [{ id: "74063308B90E540C", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "7EEDD8C8020B466F", item: { count: 1, id: "botanypots:bricks_botany_pot" }, type: "item" }]
 			x: 13d
@@ -186,6 +198,7 @@
 			dependencies: ["3E69BFD467BA7C12"]
 			id: "1B4EDD418916C639"
 			rewards: [{ id: "464C05A3F3A5FC82", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "72C298BB636289B4", item: { count: 1, id: "botanypots:stone_bricks_hopper_botany_pot" }, type: "item" }]
 			x: 15d
@@ -195,6 +208,7 @@
 			dependencies: ["4D593288245BC93B"]
 			id: "78BBE2ABFC15DC55"
 			rewards: [{ id: "1090DBC6AF54C88A", type: "xp", xp: 15 }, { id: "01CDAF9F34D96F06", item: { count: 2, id: "mysticalagriculture:prosperity_seed_base" }, type: "item" }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "27DE4B17652CB86A", item: { count: 8, id: "mysticalagriculture:inferium_essence" }, type: "item" }]
 			x: 13d

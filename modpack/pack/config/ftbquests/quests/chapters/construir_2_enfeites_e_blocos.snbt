@@ -1,0 +1,180 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "construir_2_enfeites_e_blocos"
+	group: "2A64FDD2182C23F1"
+	icon: { id: "supplementaries:jar" }
+	id: "2A3239492C1F788F"
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			id: "18D15E8A7AE11075"
+			rewards: [{ id: "6C72511C3C3AD142", type: "xp", xp: 75 }, { id: "2C56F9133A3718B5", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "4C22D83315012267", item: { count: 4, id: "minecraft:string" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "0BB779C61FB579A1", item: { count: 1, id: "supplementaries:jar" }, type: "item" }]
+			x: 0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["18D15E8A7AE11075"]
+			id: "4CC750DE01C63074"
+			rewards: [{ id: "7389D71DFFC407FD", type: "xp", xp: 15 }]
+			tasks: [{ id: "31469128A3A081BE", type: "checkmark" }]
+			x: 2d
+			y: 0.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["18D15E8A7AE11075"]
+			id: "72DA831030CFE01E"
+			rewards: [{ id: "3297A96D5DB65A70", type: "xp", xp: 15 }]
+			tasks: [{ id: "71123218FE624C17", item: { count: 16, id: "supplementaries:rope" }, type: "item" }]
+			x: 3.5d
+			y: 0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["18D15E8A7AE11075"]
+			id: "4100284185ED2778"
+			rewards: [{ id: "1965449C17455BFA", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "710A58E37DA07F5A", item: { count: 1, id: "supplementaries:slingshot" }, type: "item" }]
+			x: 5d
+			y: 0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["18D15E8A7AE11075"]
+			id: "61C928F424FBFD72"
+			rewards: [{ id: "2A38375C8D0931C5", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "00D3D863F450B86B", item: { count: 1, id: "supplementaries:quiver" }, type: "item" }]
+			x: 6.5d
+			y: 0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["18D15E8A7AE11075"]
+			id: "0837497CDD680739"
+			rewards: [{ id: "5F00DC19097BFA31", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "01BD2E4249B19C91", item: { count: 1, id: "supplementaries:globe" }, type: "item" }]
+			x: 2d
+			y: 2.25d
+		}
+		{
+			dependencies: ["0837497CDD680739"]
+			id: "3C0EB44BA90B5E16"
+			rewards: [{ id: "0FF5AA6D834D9C4D", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "578A314AB2949041", type: "checkmark" }]
+			x: 4d
+			y: 2.25d
+		}
+		{
+			dependencies: ["3C0EB44BA90B5E16"]
+			id: "30DD6BEB6B640D3B"
+			rewards: [{ id: "61550F75FC17D8BA", type: "xp", xp: 75 }, { id: "5A96749D9D58D87D", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "558F1BDA985573C1", item: { count: 16, id: "minecraft:stone" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "056E2D164BD1DBFA", type: "checkmark" }]
+			x: 6d
+			y: 2.25d
+		}
+		{
+			dependencies: ["30DD6BEB6B640D3B"]
+			id: "36D2305047342CB2"
+			rewards: [{ id: "75B306AEF58275D4", type: "xp", xp: 15 }]
+			tasks: [{ id: "67D36C9252677D83", item: { count: 4, id: "rechiseled:stone_big_tiles_slab" }, type: "item" }]
+			x: 8d
+			y: 2.25d
+		}
+		{
+			dependencies: ["36D2305047342CB2"]
+			id: "636D6DC4605BBD1C"
+			rewards: [{ id: "20A8022749F6FED0", type: "xp", xp: 75 }, { id: "20F1B294F4A21F89", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "2D3D4ABC5E5522FE", item: { count: 8, id: "minecraft:bamboo" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "18859B4B3E401D82", item: { count: 1, id: "twigs:twig" }, type: "item" }]
+			x: 10d
+			y: 2.25d
+		}
+		{
+			dependencies: ["636D6DC4605BBD1C"]
+			id: "25BA98A655F8A2F5"
+			rewards: [{ id: "79E833446C80468B", type: "xp", xp: 15 }]
+			tasks: [{ id: "207057B5211E99DB", item: { count: 1, id: "twigs:pebble" }, type: "item" }]
+			x: 12d
+			y: 1.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["636D6DC4605BBD1C"]
+			id: "31B61D819779B4AF"
+			rewards: [{ id: "59B08E4337BC420D", type: "xp", xp: 15 }]
+			tasks: [{ id: "30677002034E2395", item: { count: 8, id: "twigs:bamboo_thatch" }, type: "item" }]
+			x: 13.5d
+			y: 1.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["636D6DC4605BBD1C"]
+			id: "50927D062A54A7D4"
+			rewards: [{ id: "5CDD9739676978A2", type: "xp", xp: 15 }]
+			tasks: [{ id: "67AA7E4C71360EC5", item: { count: 1, id: "twigs:lamp" }, type: "item" }]
+			x: 15d
+			y: 1.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["636D6DC4605BBD1C"]
+			id: "7557D144F6D30EBE"
+			rewards: [{ id: "114B0C81EA029944", type: "xp", xp: 15 }]
+			tasks: [{ id: "7BE57D1EDCE02B06", item: { count: 8, id: "twigs:schist" }, type: "item" }]
+			x: 12d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7557D144F6D30EBE"]
+			id: "6DFDCDB02ECD50E9"
+			rewards: [{ id: "3431CFFA1DB281E9", type: "xp", xp: 15 }]
+			tasks: [{ id: "0CC8ED6BC64601B9", item: { count: 1, id: "mcwtrpdoors:oak_glass_trapdoor" }, type: "item" }]
+			x: 14d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6DFDCDB02ECD50E9"]
+			id: "5DAB8FB788C0ED7C"
+			rewards: [{ id: "4BC55B7DF481A2CE", type: "xp", xp: 75 }, { id: "622A7A1B8407F9A0", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "634B12FB8969AE1F", item: { count: 4, id: "minecraft:glass" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "134BFE47F1ED6279", item: { count: 1, id: "mcwtrpdoors:oak_barn_trapdoor" }, type: "item" }]
+			x: 16d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5DAB8FB788C0ED7C"]
+			id: "0AC44D80B8412189"
+			rewards: [{ id: "660BF0FF9CD99E7E", type: "xp", xp: 75 }, { id: "7A001374871E39BD", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "4FD0A4663F0FC6C0", item: { count: 8, id: "minecraft:stick" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "19574A1D18383E59", item: { count: 1, id: "mcwstairs:oak_compact_stairs" }, type: "item" }]
+			x: 18d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0AC44D80B8412189"]
+			id: "7EEB9406D3E7ECC2"
+			rewards: [{ id: "2AA4245C64D6C300", type: "xp", xp: 15 }]
+			tasks: [{ id: "174EC1B5002D618E", item: { count: 1, id: "mcwstairs:oak_railing" }, type: "item" }]
+			x: 20d
+			y: 3.0d
+		}
+	]
+}

@@ -5,7 +5,7 @@
         'Ele precisa de uma rede de trilhos pronta: veja o capítulo de trens.'
         ''
         'Objetivo: fazer o navegador.'
-    ); item = 'createrailwaysnavigator:navigator' }
+    ); item = 'createrailwaysnavigator:navigator'; p = 'create:brass_ingot'; n = 4 }
     @{ t = '> Create 5'; link = 'Create 5: trens > Trilhos'; depois = 'Navegador' }
     @{ t = 'Relógio de estação'; depois = 'Navegador'; d = @(
         'O &erelógio de estação&r mostra a hora atual na sua estação.'
@@ -30,7 +30,7 @@
         'Peças para deixar trens e estações mais bonitos. Comece pela &eplataforma de estação&r.'
         ''
         'Objetivo: fazer 1 plataforma de estação.'
-    ); item = 'bellsandwhistles:station_platform' }
+    ); item = 'bellsandwhistles:station_platform'; p = 'create:andesite_alloy'; n = 4 }
     @{ t = 'Farol'; depois = 'Plataforma de metrô'; d = @(
         'O &efarol&r vai na frente do trem.'
         ''

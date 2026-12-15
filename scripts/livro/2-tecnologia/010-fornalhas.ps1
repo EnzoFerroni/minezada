@@ -5,7 +5,7 @@
         'A primeira é feita na bancada a partir de uma &efornalha comum&r. Aperte &eR&r no item para ver como fazer.'
         ''
         'Objetivo: fazer a fornalha de ferro.'
-    ); item = 'ironfurnaces:iron_furnace' }
+    ); item = 'ironfurnaces:iron_furnace'; p = 'minecraft:gold_ingot'; n = 8 }
     @{ t = 'Melhorar sem quebrar'; depois = 'Fornalha de ferro'; d = @(
         'Agache (&eShift&r + botão direito) com a &emelhoria&r na fornalha já colocada: ela sobe de nível sem perder o que está dentro.'
         ''
@@ -20,7 +20,7 @@
         'A &efornalha de diamante&r é mais rápida ainda. Vale para quem cozinha muito.'
         ''
         'Objetivo: fazer a fornalha de diamante.'
-    ); item = 'ironfurnaces:diamond_furnace' }
+    ); item = 'ironfurnaces:diamond_furnace'; p = 'minecraft:emerald'; n = 8 }
     @{ t = 'Fornalha de esmeralda'; depois = 'Fornalha de diamante'; d = @(
         'A &efornalha de esmeralda&r é o próximo degrau depois do diamante.'
         ''
@@ -31,18 +31,18 @@
         ''
         'Objetivo: fazer a fornalha de obsidiana.'
     ); item = 'ironfurnaces:obsidian_furnace' }
-    @{ t = 'Fornalha de netherita'; depois = 'Fornalha de obsidiana'; marco = $true; opcional = $true; sub = 'A mais rápida'; d = @(
+    @{ t = 'Fornalha de netherita'; sacola = 'epica'; depois = 'Fornalha de obsidiana'; marco = $true; opcional = $true; sub = 'A mais rápida'; d = @(
         'A &efornalha de netherita&r é a mais rápida de todas. Projeto para quem já tem netherita sobrando.'
         ''
         'Objetivo: fazer a fornalha de netherita.'
-    ); item = 'ironfurnaces:netherite_furnace' }
+    ); item = 'ironfurnaces:netherite_furnace'; p = 'minecraft:blaze_rod'; n = 4 }
     @{ t = 'Aumentos'; depois = 'Fornalha de ferro'; marco = $true; sub = 'Poderes extras'; d = @(
         'Os &eaumentos&r dão poderes à fornalha: velocidade, economia de combustível, alto-forno, defumador e mais.'
         ''
         'Coloque o aumento no espaço dele na tela da fornalha. Comece pelo de velocidade.'
         ''
         'Objetivo: fazer o aumento de velocidade.'
-    ); item = 'ironfurnaces:augment_speed' }
+    ); item = 'ironfurnaces:augment_speed'; p = 'minecraft:redstone'; n = 8 }
     @{ t = 'Economia de combustível'; depois = 'Aumentos'; d = @(
         'O aumento de &eeconomia&r faz a fornalha gastar menos combustível para cozinhar a mesma coisa.'
         ''

@@ -5,14 +5,14 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "createrailwaysnavigator:navigator" }
 	id: "5B0C4AE660B9CDA6"
-	order_index: 34
+	order_index: 36
 	quest_links: [
 		{ id: "44317D696FA2A76D", linked_quest: "1105C4A2A5247B4C", x: 2d, y: 0d }
 	]
 	quests: [
 		{
 			id: "232471193654CCCC"
-			rewards: [{ id: "4BC8F3D4EC6A7D7C", type: "xp", xp: 300 }, { id: "57D7C1CFBB5E771E", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "4BC8F3D4EC6A7D7C", type: "xp", xp: 300 }, { id: "5FADBAED0570EF85", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "57D7C1CFBB5E771E", item: { count: 4, id: "create:brass_ingot" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "44048FE80A9D3EDE", item: { count: 1, id: "createrailwaysnavigator:navigator" }, type: "item" }]
@@ -31,6 +31,7 @@
 			dependencies: ["0727155A0ABCD7B8"]
 			id: "7BEF3A08107266A4"
 			rewards: [{ id: "4D4011B63D8FF0FE", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "379D87D3767F9003", item: { count: 1, id: "createrailwaysnavigator:advanced_display" }, type: "item" }]
 			x: 4d
@@ -40,6 +41,7 @@
 			dependencies: ["232471193654CCCC"]
 			id: "32543F767C50E2EA"
 			rewards: [{ id: "1E4FCA63C1FE2E9C", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "5E00DCF779B8C856", type: "checkmark" }]
 			x: 2d
@@ -48,7 +50,7 @@
 		{
 			dependencies: ["232471193654CCCC"]
 			id: "5DFC61C4A671F5CF"
-			rewards: [{ id: "5591FD9480F2F3A0", type: "xp", xp: 300 }, { id: "49F627E3A40E58A7", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "5591FD9480F2F3A0", type: "xp", xp: 300 }, { id: "1E9D66700EE47DDE", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "49F627E3A40E58A7", item: { count: 4, id: "create:andesite_alloy" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "0FD1C989BD098693", item: { count: 1, id: "bellsandwhistles:station_platform" }, type: "item" }]

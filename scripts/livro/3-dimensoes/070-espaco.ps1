@@ -4,6 +4,8 @@
         ''
         'É um capítulo longo: faça uma missão por vez. O capítulo seguinte continua até os outros planetas.'
         ''
+        'O pack também tem o &eGiselle Addon&r, que acrescenta itens extras ao Ad Astra. As missões dele são opcionais e dizem "Giselle Addon" no subtítulo.'
+        ''
         'Os nomes dos itens do Ad Astra aparecem em inglês no jogo. Aperte &eR&r em um item no JEI para ver a receita.'
         ''
         'Quando terminar de ler, clique em &aConcluir&r.'
@@ -83,7 +85,7 @@
     @{ t = 'Plataforma de lançamento'; depois = 'Bancada da NASA'; d = @(
         'A &eplataforma de lançamento&r (Launch Pad) é onde o foguete decola. Ponha em um lugar aberto, com espaço livre acima.'
         ''
-        'Fique com uma sobrando: você vai precisar levar uma para a volta da Lua. Se você ligar redstone na plataforma, o foguete abastecido lança sozinho.'
+        'Fique com uma sobrando: você vai precisar levar uma para a volta da Lua.'
         ''
         'Objetivo: fazer a plataforma de lançamento.'
     ); item = 'ad_astra:launch_pad' }
@@ -112,7 +114,7 @@
         'Objetivo: fazer o foguete nível 1.'
     ); item = 'ad_astra:tier_1_rocket' }
     @{ t = 'Lua'; depois = 'Foguete nível 1'; marco = $true; sub = 'Um pequeno passo'; d = @(
-        'Chegue na &eLua&r. Lá não tem ar e faz muito frio: &cSem traje com oxigênio você morre.&r Tochas comuns apagam: use tochas de alma ou glowstone. Água congela e plantas morrem.'
+        'Chegue na &eLua&r. Lá não tem ar e faz muito frio: &cSem traje com oxigênio você morre.&r'
         ''
         'O &edesh&r, metal do próximo foguete, fica embaixo da terra.'
         ''
@@ -134,11 +136,32 @@
         ''
         'Objetivo: achar uma vila lunar.'
     ); estrutura = 'ad_astra:lunarian_village' }
-    @{ t = 'Carregador de combustível'; depois = 'Rumo ao espaço'; opcional = $true; sub = 'Giselle Addon'; d = @(
-        'O &ecarregador de combustível&r abastece o foguete por você.'
+    @{ t = 'Carregador de combustível'; depois = 'Foguete nível 1'; opcional = $true; sub = 'Giselle Addon'; d = @(
+        'O &ecarregador de combustível&r (Fuel Loader) abastece sozinho um foguete ou um Rover que esteja perto dele. Ponha o carregador ao lado da plataforma e entregue o combustível a ele, em vez de despejar os baldes no foguete.'
         ''
-        'Aperte &eR&r no item, no JEI, para ver a receita.'
+        'Aperte &eR&r no item, no JEI, para ver a receita e o alcance.'
         ''
         'Objetivo: fazer 1 carregador de combustível.'
     ); item = 'ad_astra_giselle_addon:fuel_loader' }
+    @{ t = 'Sensor de foguete'; depois = 'Foguete nível 1'; opcional = $true; sub = 'Giselle Addon'; d = @(
+        'O &esensor de foguete&r (Rocket Sensor) procura um foguete por perto e envia o estado dele como sinal de &bredstone&r, por meio de um comparador. Dá para acender uma luz quando o foguete estiver pronto, por exemplo.'
+        ''
+        'Abra a tela dele para trocar o tipo de sinal. Aperte &eR&r no item, no JEI, para ver a receita.'
+        ''
+        'Objetivo: fazer 1 sensor de foguete.'
+    ); item = 'ad_astra_giselle_addon:rocket_sensor' }
+    @{ t = 'Bancada da NASA automatizada'; depois = 'Bancada da NASA'; opcional = $true; sub = 'Giselle Addon'; d = @(
+        'A &ebancada da NASA automatizada&r (Automation NASA Workbench) é uma versão da bancada que monta as peças de foguete sozinha, sem você abrir a mesa a cada uma.'
+        ''
+        'Aperte &eR&r no item, no JEI, para ver a receita.'
+        ''
+        'Objetivo: fazer 1 bancada da NASA automatizada.'
+    ); item = 'ad_astra_giselle_addon:automation_nasa_workbench' }
+    @{ t = 'Cilindro de oxigênio'; depois = 'Carregador de oxigênio'; opcional = $true; sub = 'Giselle Addon'; d = @(
+        'O &ecilindro de oxigênio&r (Oxygen Can) guarda oxigênio no inventário. Ele é o item que o encantamento &eRespiração Espacial&r pede para você respirar nos mundos do Ad Astra.'
+        ''
+        'Há versões melhores, como o cilindro de netherita. Aperte &eR&r no item, no JEI, para ver a receita.'
+        ''
+        'Objetivo: fazer 1 cilindro de oxigênio.'
+    ); item = 'ad_astra_giselle_addon:oxygen_can' }
 ) }

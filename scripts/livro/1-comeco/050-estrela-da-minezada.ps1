@@ -7,7 +7,7 @@
         'Jogando em grupo, cada amigo pode buscar uma parte. Não sabe fazer um item? Aperte &eR&r nele no JEI para ver a receita e &eU&r para ver para que ele serve.'
         ''
         'Quando terminar de ler, clique em &aConcluir&r.'
-    ) }
+    ); p = 'minecraft:golden_carrot'; n = 8 }
     @{ t = 'Mecanismo de precisão'; depois = 'A Estrela'; d = @(
         'Vem do capítulo &aCreate 3: era do latão&r.'
         ''

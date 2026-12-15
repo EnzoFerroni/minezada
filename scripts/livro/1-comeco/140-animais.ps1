@@ -1,163 +1,155 @@
 ﻿@{ t = 'Animais'; g = 'Começo'; icone = 'alexsmobs:banana'; sub = 'Bichos novos, pets e dragões'; m = @(
     @{ t = 'Dicionário animal'; marco = $true; sub = 'Alex''s Mobs'; d = @(
-        'O pack tem muitos bichos novos. O &eDicionário Animal&r do Alexs Mobs explica cada um: onde vive, o que come e como domesticar.'
+        'O pack tem muitos bichos novos. O &eDicionário de Animais&r do Alex''s Mobs é o livro que explica os bichos do mod.'
         ''
         'Clique com o botão direito com o livro na mão para abrir e escolha o bicho na lista.'
         ''
-        'Bicho desconhecido? Mire nele para ver o nome e o mod, ou procure o nome no JEI (aperte &eU&r em um item dele).'
+        'Bicho desconhecido? Mire nele para ver o nome e o mod, ou procure o nome no JEI.'
         ''
-        'Objetivo: pegar o Dicionário Animal. Aperte &eR&r no livro para ver a receita.'
-    ); item = 'alexsmobs:animal_dictionary' }
+        'Objetivo: pegar o Dicionário de Animais. Aperte &eR&r no livro para ver a receita.'
+    ); item = 'alexsmobs:animal_dictionary'; p = 'adorablehamsterpets:sliced_cucumber'; n = 8 }
     @{ t = 'Livro dos dinossauros'; depois = 'Dicionário animal'; opcional = $true; sub = 'Tutorial do Archie''s Dinosaurs'; d = @(
-        'O &eGuia do Archie&r mostra cada espécie de dinossauro: onde aparece e o que come.'
+        'O &eGuia do Archie&r é o livro do mod de dinossauros.'
         ''
         'Pegue o seu como prêmio desta missão. Clique em &aConcluir&r.'
     ); p = 'ec_ad:guidebook' }
     @{ t = 'Hamster'; depois = 'Dicionário animal'; marco = $true; sub = 'Adorable Hamster Pets'; d = @(
-        'Hamsters vivem nos campos. Para domesticar, dê &ePepino Fatiado&r.'
+        'Hamsters vivem soltos pelo mundo. Para domesticar, dê &ePepino Fatiado&r a um hamster selvagem.'
         ''
         'Aperte &eR&r no Pepino Fatiado, no JEI, para ver como fazer.'
         ''
-        'O hamster domesticado pode ir para o seu ombro e avisa quando há creeper perto.'
-        ''
         'Objetivo: domesticar um hamster.'
-    ); conquista = 'adorablehamsterpets:husbandry/tame_hamster'; p = 'adorablehamsterpets:sliced_cucumber'; n = 8 }
+    ); conquista = 'adorablehamsterpets:husbandry/tame_hamster'; p = 'adorablehamsterpets:cheese'; n = 2 }
     @{ t = 'Livro do hamster'; depois = 'Hamster'; opcional = $true; sub = 'Tutorial do mod'; d = @(
-        'O guia do hamster explica o mod: domesticar, comidas, camas e armadura.'
+        'O guia do hamster é o livro do mod Adorable Hamster Pets.'
         ''
         'Pegue o seu como prêmio desta missão. Clique em &aConcluir&r.'
     ); p = 'adorablehamsterpets:hamster_guide_book' }
     @{ t = 'Hamster no ombro'; depois = 'Hamster'; opcional = $true; d = @(
-        'Com um hamster domesticado, segure um &equeijo&r e clique com o botão direito nele: ele sobe no seu ombro. Queijo é o item padrão de atração.'
+        'Com um hamster domesticado, segure um &eQueijo&r e clique com o botão direito nele. O queijo é o item padrão que convence o hamster a subir no seu ombro.'
         ''
-        'Não subiu? Aperte &eU&r no queijo, no JEI, para confirmar o item, e chegue perto do hamster.'
+        'Não subiu? Chegue mais perto do hamster e tente de novo.'
         ''
         'Objetivo: colocar um hamster no ombro.'
     ); conquista = 'adorablehamsterpets:husbandry/shoulder_hamster' }
     @{ t = 'Banana'; depois = 'Dicionário animal'; sub = 'Alex''s Mobs'; d = @(
-        'As &eBananas&r caem das &efolhas da selva&r quando você quebra elas. Servem para domesticar macacos e gorilas.'
+        'A &eBanana&r serve para domesticar macacos e gorilas.'
         ''
-        'Quebre folhas de árvores da selva até cair uma banana.'
+        'Não achou? Aperte &eU&r na banana, no JEI, para ver de onde ela vem.'
         ''
         'Objetivo: 4 Bananas.'
     ); item = 'alexsmobs:banana'; q = 4 }
     @{ t = 'Macaco-prego'; depois = 'Banana'; d = @(
-        'O &eMacaco-prego&r vive na selva. Dê &ebananas&r para domesticar.'
+        'O &eMacaco-Prego&r é domesticado com &eBananas&r.'
         ''
-        'Domesticado, ele segue, fica parado ou passeia, e pode subir no seu ombro e jogar pedras nos inimigos.'
+        'Se não achar o macaco, abra o Dicionário de Animais: ele traz a página do bicho.'
         ''
         'Objetivo: domesticar um macaco-prego.'
     ); conquista = 'alexsmobs:alexsmobs/tame_capuchin' }
     @{ t = 'Gorila'; depois = 'Banana'; d = @(
-        'O &eGorila&r vive em grupos na selva. Dê &ebananas&r para ele ganhar confiança.'
-        ''
-        'Dando bananas o suficiente, você pode mandar o gorila sentar ou passear, e ele defende você.'
+        'O &eGorila&r também é domesticado com &eBananas&r. Dê várias até ele confiar em você.'
         ''
         'Objetivo: domesticar um gorila.'
     ); conquista = 'alexsmobs:alexsmobs/tame_gorilla' }
     @{ t = 'Urso amigo'; depois = 'Dicionário animal'; opcional = $true; sub = 'Alex''s Mobs'; d = @(
-        'O &eUrso-pardo&r vive em florestas e vira hostil se você chegar perto. Se ele acabou de comer mel (de uma colmeia), fica seguro.'
+        'O &eUrso-Cinzento&r é domesticado com &eMel&r e &eSalmão&r.'
         ''
-        'Depois que ele comeu mel, dê &esalmão&r para ele confiar em você. Isso é perigoso: leve armadura.'
+        '&cUrso selvagem ataca quem chega perto.&r Leve armadura.'
         ''
-        'Objetivo: domesticar um urso-pardo.'
+        'Objetivo: domesticar um urso-cinzento.'
     ); conquista = 'alexsmobs:alexsmobs/tame_grizzly_bear' }
     @{ t = 'Elefante'; depois = 'Dicionário animal'; opcional = $true; sub = 'Alex''s Mobs'; d = @(
-        'O &eElefante&r vive na savana. Elefante selvagem com presas &cnão&r pode ser domesticado: só filhotes e elefantes sem presas.'
+        'O &eElefante&r é domesticado com &eFlores de Acácia&r.'
         ''
-        'Dê &eFlores de Acácia&r (raras, caem das acácias). Domesticado, clique nele para montar; com um baú ele carrega itens.'
+        'Elefante adulto com presas &cnão&r pode ser domesticado. Só filhote com presas, ou elefante sem presas.'
         ''
         'Objetivo: domesticar um elefante.'
     ); conquista = 'alexsmobs:alexsmobs/tame_elephant' }
     @{ t = 'Águia caçadora'; depois = 'Dicionário animal'; opcional = $true; sub = 'Alex''s Mobs'; d = @(
-        'A &eÁguia-careca&r vive em montanhas com árvores. Para domesticar, use &eÓleo de Peixe&r (Fish Oil).'
+        'A &eÁguia-de-Cabeça-Branca&r é domesticada com &eÓleo de Peixe&r. Aperte &eR&r no óleo, no JEI, para ver como fazer.'
         ''
-        'Depois faça a &eLuva de Falcoaria&r e segure: ela pega a águia na mão. Soque para soltar; se estiver mirando um bicho, a águia ataca.'
+        'Depois, a &eLuva de Falcoaria&r permite pegar a águia domesticada na mão e lançar.'
         ''
-        'Aperte &eR&r no Óleo de Peixe para ver a receita.'
-        ''
-        'Objetivo: treinar uma águia-careca.'
+        'Objetivo: domesticar uma águia-de-cabeça-branca.'
     ); conquista = 'alexsmobs:alexsmobs/tame_bald_eagle' }
     @{ t = 'Rede de captura'; depois = 'Dicionário animal'; marco = $true; sub = 'Naturalist'; d = @(
-        'O &eNaturalist&r traz bichos realistas: urso, cervo, leão, elefante, cobra, borboleta.'
+        'O &eNaturalist&r traz bichos realistas: urso, leão, elefante, girafa, cobra, borboleta e mais.'
         ''
-        'A &eRede de captura&r pega bichinhos (borboletas, vagalumes, caracóis) para levar para casa. Receita: 4 bambus e 3 linhas (aperte &eR&r para ver o desenho).'
+        'A &eRede de captura&r serve para pegar bichos pequenos, como borboletas e vagalumes.'
         ''
-        'Objetivo: fazer 1 Rede de captura.'
-    ); item = 'naturalist:capture_net' }
+        'Objetivo: fazer 1 Rede de captura. Aperte &eR&r no item para ver a receita.'
+    ); item = 'naturalist:capture_net'; p = 'minecraft:honeycomb'; n = 2 }
     @{ t = 'Urso com mel'; depois = 'Rede de captura'; opcional = $true; sub = 'Naturalist'; d = @(
-        'Os ursos do Naturalist gostam de mel. Segure um &eFavo de mel&r e clique com o botão direito em um urso.'
+        'Os ursos do Naturalist gostam de mel. Segure um &eFavo de Mel&r e clique com o botão direito em um urso.'
         ''
-        'Faça isso de perto, mas com cuidado: ursos selvagens podem atacar.'
+        '&cUrso selvagem pode atacar.&r Chegue com cuidado.'
         ''
         'Objetivo: dar um favo de mel a um urso.'
     ); conquista = 'naturalist:husbandry/feed_bear_honeycomb' }
     @{ t = 'Hipopótamo'; depois = 'Rede de captura'; opcional = $true; sub = 'Naturalist'; d = @(
-        'Hipopótamos vivem em rios e pântanos. Segure uma &eMelancia&r e clique com o botão direito em um hipopótamo para dar a ele.'
+        'Segure uma &eMelancia&r (o bloco inteiro) e clique com o botão direito em um &eHipopótamo&r para dar a ele.'
         ''
         'Objetivo: dar uma melancia a um hipopótamo.'
     ); conquista = 'naturalist:husbandry/feed_hippo_melon' }
     @{ t = 'Golem de cobre'; depois = 'Dicionário animal'; marco = $true; sub = 'Friends and Foes'; d = @(
-        'O &eGolem de cobre&r aperta botões de cobre sozinho. Monte no mundo com blocos de cobre e uma abóbora, como o golem de ferro. Aperte &eU&r em um Bloco de Cobre no JEI para ver mais.'
+        'O &eGolem de Cobre&r é um ajudante do Friends and Foes, parente do golem de ferro.'
         ''
-        'Cuidado: ele enferruja com o tempo.'
+        'A conquista do jogo marca quando você invoca um. Procure no JEI como invocar.'
         ''
-        'Objetivo: criar um golem de cobre.'
-    ); conquista = 'friendsandfoes:adventure/summon_copper_golem' }
+        'Objetivo: invocar um golem de cobre.'
+    ); conquista = 'friendsandfoes:adventure/summon_copper_golem'; p = 'minecraft:glow_berries'; n = 4 }
     @{ t = 'Moobloom'; depois = 'Golem de cobre'; opcional = $true; sub = 'Friends and Foes'; d = @(
-        'A &eMoobloom&r é uma vaca com flores nas costas. Use a &etesoura&r nela para pegar flores.'
+        'A &eMoobloom&r é uma vaca com flores nas costas. Use uma &eTesoura&r nela para tosquiar.'
         ''
         'Objetivo: tosquiar uma moobloom.'
     ); conquista = 'friendsandfoes:husbandry/shear_a_moobloom' }
     @{ t = 'Glare'; depois = 'Golem de cobre'; opcional = $true; sub = 'Friends and Foes'; d = @(
-        'O &eGlare&r é um bichinho de musgo que vive em lugares escuros. Dê &eFrutas brilhantes&r (glow berries) para domesticar.'
+        'O &eBrilhoso&r (Glare) é um bichinho de caverna. Para domesticar, dê &eBagas Brilhantes&r a ele.'
         ''
-        'Procure em cavernas com musgo (cavernas exuberantes).'
+        'Procure em cavernas escuras, como as Cavernas verdejantes.'
         ''
-        'Objetivo: domesticar um glare.'
+        'Objetivo: domesticar um brilhoso.'
     ); conquista = 'friendsandfoes:husbandry/tame_a_glare' }
     @{ t = 'Gancho'; depois = 'Dicionário animal'; opcional = $true; sub = 'Critters and Companions'; d = @(
-        'O &eCritters and Companions&r traz lontras, libélulas, furões e outros bichos.'
+        'O &eCritters and Companions&r traz lontras, libélulas, furões e outros bichos pequenos.'
         ''
-        'O &eGancho de Escalada&r puxa você até onde ele prender. Receita: 4 sedas (Silk) e 1 barra de ferro (aperte &eR&r para ver o desenho).'
+        'O &eGancho de Escalada&r puxa você até onde ele prender.'
         ''
-        'Objetivo: fazer 1 Gancho de Escalada.'
+        'Objetivo: fazer 1 Gancho de Escalada. Aperte &eR&r no item para ver a receita.'
     ); item = 'crittersandcompanions:grappling_hook' }
     @{ t = 'Vila dos sapos'; depois = 'Dicionário animal'; opcional = $true; sub = 'Ribbits'; d = @(
-        'Nos &epântanos&r existem vilas de sapos (Ribbits).'
+        'O mod Ribbits cria vilas de sapos no mundo.'
         ''
-        'Procure uma vila de sapos andando pelo pântano. O mapa e o JEI ajudam a ver onde ela pode estar.'
+        'Procure uma vila andando pelos pântanos.'
         ''
         'Objetivo: achar uma vila de sapos.'
     ); estrutura = 'ribbits:ribbit_village' }
-    @{ t = 'Troféu de caça'; depois = 'Dicionário animal'; opcional = $true; sub = 'Wilder Nature'; d = @(
-        'O &eLets Do Wildernature&r traz bisões, cervos e lobos-vermelhos. O &eTroféu de Cervo&r não tem receita: sai de prêmio de um contrato.'
+    @{ t = 'Troféu de caça'; depois = 'Dicionário animal'; opcional = $true; sacola = 'epica'; sub = 'Let''s Do Wilder Nature'; d = @(
+        'O &eTroféu de Cervo&r é um bloco de enfeite. Ele sai de prêmio de um contrato do &eMural de Recompensas&r.'
         ''
-        'Faça um &eMural de Recompensas&r (6 tábuas e 2 gravetos; aperte &eR&r) e pegue um contrato nível 3 de cervo com arco. É difícil: precisa caçar 50 cervos com arco.'
+        'O contrato de nível 3 chamado Mestre Arqueiro pede para caçar 50 cervos com arco. É um desafio longo.'
         ''
         'Objetivo: ter 1 Troféu de Cervo.'
     ); item = 'wildernature:deer_trophy' }
     @{ t = 'Dinossauros'; mod = @('archies-dinosaurs'); depois = 'Dicionário animal'; opcional = $true; sub = 'Archie''s Dinosaurs'; d = @(
-        'Dinossauros vivem soltos pelo mundo, dos herbívoros grandes aos predadores. &cCuidado&r com os carnívoros.'
+        'O mod Archie''s Dinosaurs coloca dinossauros no mundo. Cada espécie vive em um bioma.'
         ''
-        'O Guia do Archie mostra cada espécie.'
+        '&cCuidado com os dinossauros grandes.&r O Guia do Archie mostra cada um.'
         ''
         'Quando vir o primeiro, clique em &aConcluir&r.'
     ) }
     @{ t = 'Ovo de dragão'; depois = 'Dicionário animal'; marco = $true; sub = 'Dragon Mounts'; d = @(
-        'Dragões nascem no mundo normal, no Nether e no End.'
+        'O Dragon Mounts Remaster tem dragões de tipos como fogo, gelo, água e Nether.'
         ''
-        'Para chocar: coloque o &eOvo de Dragão&r no chão e clique com o botão direito nele. Aperte &eU&r no ovo no JEI para ver de onde ele vem.'
+        'Para chocar, coloque o &eOvo de Dragão&r no chão e clique com o botão direito nele. Aperte &eU&r no ovo, no JEI, para ver de onde ele vem.'
         ''
         'Objetivo: chocar um ovo de dragão.'
-    ); conquista = 'dmr:hatch_1_dragon_egg' }
-    @{ t = 'Domar um dragão'; depois = 'Ovo de dragão'; marco = $true; sub = 'Dragon Mounts'; d = @(
-        'Dragão se doma dando &epeixe&r até aparecerem corações. Depois monte e voe.'
+    ); conquista = 'dmr:hatch_1_dragon_egg'; p = 'minecraft:cod'; n = 8 }
+    @{ t = 'Domar um dragão'; depois = 'Ovo de dragão'; marco = $true; sacola = 'epica'; sub = 'Dragon Mounts'; d = @(
+        'Dragão se doma dando &ePeixe&r. Depois de domado, dá para montar e voar.'
         ''
-        'Para chamar o dragão de longe, faça o &eApito de Dragão&r (ferro, tábuas e 1 tintura; aperte &eR&r para ver o desenho). Use o apito para ligar ao dragão e depois para chamar.'
-        ''
-        'As teclas (Chamar Dragão, Descer, Ataque, Menu de comandos) estão em &eControles&r > Dragon Mounts Remaster.'
+        'O &eApito de Dragão&r serve para chamar o dragão de longe. As teclas (Chamar Dragão, Descer, Atacar com Dragão) estão em &eControles&r, na categoria Dragon Mounts Remaster.'
         ''
         'Objetivo: domar um dragão.'
-    ); conquista = 'dmr:tame_dragon'; p = 'minecraft:saddle' }
+    ); conquista = 'dmr:tame_dragon' }
 ) }

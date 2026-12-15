@@ -7,7 +7,7 @@
         'Para outra madeira, troque o tronco pelo da madeira que quiser.'
         ''
         'Objetivo: 8 telhados de carvalho.'
-    ); item = 'mcwroofs:oak_roof'; q = 8 }
+    ); item = 'mcwroofs:oak_roof'; q = 8; p = 'minecraft:oak_planks'; n = 16 }
     @{ t = 'Sótão'; depois = 'Telhado de verdade'; d = @(
         'O &eTelhado de Sótão de Carvalho&r tem janela, para o quarto debaixo do telhado.'
         ''
@@ -79,7 +79,7 @@
         'Depois ponha &e4 bases&r em cruz com &e1 tronco de carvalho&r no meio. Rende 4 &eJanelas Redimensionáveis de Carvalho&r.'
         ''
         'Objetivo: 4 janelas de carvalho.'
-    ); item = 'mcwwindows:oak_window'; q = 4 }
+    ); item = 'mcwwindows:oak_window'; q = 4; p = 'minecraft:glass_pane'; n = 8 }
     @{ t = 'Janela de quatro'; depois = 'Janela'; d = @(
         'A &eJanela de Quatro Painéis de Carvalho&r tem quatro vidros.'
         ''

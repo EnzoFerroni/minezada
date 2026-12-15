@@ -93,3 +93,29 @@ Nunca usar `&` fora de código de cor: escrever "e".
 1. `pwsh scripts/missoes.ps1` (Mac) ou `powershell -File scripts/missoes.ps1` (PC): sem erro.
 2. `docs/missoes.md` sem `falta` no mod do capítulo.
 3. Abrir no jogo (mundo sozinho) e o Enzo conferir texto e desenho.
+
+## Metas (o `missoes.ps1` avisa quando um capítulo sai delas)
+
+Vieram da pesquisa de 15/12 sobre livros de packs grandes (comentário na #150).
+
+- Capítulo com 12 a 25 missões (alvo 15 a 20). Acima de 25, dividir.
+- 20% a 35% de opcionais por capítulo (o Museu é todo opcional).
+- Texto de 20 a 70 palavras.
+- Nada de "pegue 64": `q` acima de 16 só com `motivoQ` (ex.: 'so da com automacao').
+- Todo marco tem `p`: o item que a próxima missão ou a próxima trilha pede.
+
+## Prêmios
+
+- Toda missão dá XP da era.
+- Marco, chefe e fim de trilha dão uma **sacola** do tema do capítulo (`scripts/livro-premios.ps1`). Ela só sorteia itens da era do capítulo ou de antes.
+- Raridade: marco = comum, chefe (`forma = 'diamond'`) = rara, `sacola = 'epica'` no fim de uma trilha, `sacola = 'lendaria'` em desafio.
+- Folha comum não dá sacola, para a sacola continuar especial; pode dar um `p` pequeno que a próxima missão usa.
+- Tema do capítulo: regra em `$temaPorTitulo` ou o do grupo em `$temaPorGrupo`. Tema novo: acrescentar as 4 raridades em `$sacolas`.
+
+## Formas
+
+Engrenagem grande = marco, losango = chefe, hexágono = fim de trilha (sacola épica ou lendária), octógono = Museu, círculo = opcional. A legenda fica no capítulo "Comece aqui".
+
+## Museu
+
+Gerado sozinho pelo `missoes.ps1` a partir dos jars: Zoológico (ovos de bicho), Gourmet (tag `c:foods`), Cartógrafo (estruturas, variantes juntas e no máximo 8 por mod), Viajante (biomas) e Discoteca (tag `c:music_discs`). Uma missão por mod com até 12 tarefas. Não escrever missão de Museu à mão.

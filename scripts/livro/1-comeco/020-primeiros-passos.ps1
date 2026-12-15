@@ -13,7 +13,7 @@
         'Não precisa seguir na ordem. Quer só construir e explorar? Tudo bem. As missões são um guia, não uma obrigação.'
         ''
         'Clique em &aConcluir&r.'
-    ) }
+    ); p = 'minecraft:oak_log'; n = 4 }
     @{ t = 'Receitas: R e U'; marco = $true; mod = @('jei'); depois = 'Bem-vindo ao Minezada'; sub = 'A tecla mais importante'; d = @(
         'O pack tem centenas de itens novos. Ninguém decora receita: use o &eJEI&r, a lista de itens na direita do inventário.'
         ''
@@ -23,7 +23,7 @@
         'Use a barra de busca da lista para achar um item pelo nome. Comece o texto com &e@&r para ver só os itens de um mod (exemplo: &e@create&r).'
         ''
         'Clique em &aConcluir&r.'
-    ) }
+    ); p = 'minecraft:torch'; n = 8 }
     @{ t = 'O que é isso?'; mod = @('jade', 'jade-addons-forge'); depois = 'Bem-vindo ao Minezada'; sub = 'Jade'; d = @(
         'Mire em qualquer bloco ou bicho: o nome e o mod de onde ele vem aparecem no &etopo da tela&r.'
         ''
@@ -46,7 +46,7 @@
         'Outros jogadores aparecem no minimapa como cabecinhas. Se uma tecla não funcionar, veja Opções > Controles.'
         ''
         'Clique em &aConcluir&r.'
-    ) }
+    ); p = 'minecraft:bread'; n = 4 }
     @{ t = 'Mochila'; depois = 'Mesa de trabalho'; d = @(
         'Faça uma &eMochila&r: ela guarda muito mais que o inventário. Aperte &eR&r nela no JEI para ver a receita (precisa de couro, barbante e um baú de madeira).'
         ''
@@ -117,7 +117,7 @@
         'Para a receita, aperte &eR&r no mesmo item (JEI).'
         ''
         'Clique em &aConcluir&r.'
-    ) }
+    ); p = 'minecraft:book'; n = 1 }
     @{ t = 'Um livro para todos'; depois = 'Para que serve?'; sub = 'Tomo Akáshico'; opcional = $true; d = @(
         'Muitos mods têm um &elivro de guia&r. Em vez de carregar todos, faça o &eAkashic Tome&r (receita: um livro e uma estante de livros, sem forma fixa) e junte os livros de guia nele na mesa de trabalho.'
         ''

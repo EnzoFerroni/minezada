@@ -5,12 +5,12 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "mekanism:digital_miner" }
 	id: "60A767B2A79ABA0E"
-	order_index: 44
+	order_index: 46
 	quest_links: [ ]
 	quests: [
 		{
 			id: "40C43BD34032ECE6"
-			rewards: [{ id: "6340855ADFF4C39C", type: "xp", xp: 500 }, { id: "131EC00856A8179C", table_id: 4641684571452036406L, type: "choice" }]
+			rewards: [{ id: "6340855ADFF4C39C", type: "xp", xp: 500 }, { id: "7B48830AAFF10896", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "131EC00856A8179C", item: { count: 2, id: "mekanism:alloy_infused" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "38BD5D5D48EA2D63", item: { count: 2, id: "mekanism:advanced_control_circuit" }, type: "item" }]
@@ -52,7 +52,7 @@
 		{
 			dependencies: ["665E38B659B28A5E", "67A4DE2DA25CF08A"]
 			id: "78289405B4EEF4FF"
-			rewards: [{ id: "5AB12BFC0F54D23B", type: "xp", xp: 500 }, { id: "04EAE74680B5D528", table_id: 4641684571452036406L, type: "choice" }]
+			rewards: [{ id: "5AB12BFC0F54D23B", type: "xp", xp: 500 }, { id: "431BD2D2CFAF6589", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "04EAE74680B5D528", item: { count: 8, id: "mekanism:basic_universal_cable" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "1066A15FEA0C61D7", item: { count: 1, id: "mekanism:digital_miner" }, type: "item" }]
@@ -62,7 +62,7 @@
 		{
 			dependencies: ["665E38B659B28A5E"]
 			id: "02AE7F945C74E9B2"
-			rewards: [{ id: "5FA40C0D1C04E99A", type: "xp", xp: 500 }, { id: "036AAA531AEA86D2", table_id: 4641684571452036406L, type: "choice" }]
+			rewards: [{ id: "5FA40C0D1C04E99A", type: "xp", xp: 500 }, { id: "020B48C02D273BC7", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "036AAA531AEA86D2", item: { count: 2, id: "minecraft:ender_pearl" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "0523EC2E862F9CAE", item: { count: 1, id: "mekanism:teleporter" }, type: "item" }]
@@ -88,7 +88,7 @@
 		{
 			dependencies: ["151A7847816FED6C"]
 			id: "075DB1FF067573D1"
-			rewards: [{ id: "0DE06319B655EC61", type: "xp", xp: 500 }, { id: "35894246E0A041D5", table_id: 4641684571452036406L, type: "choice" }]
+			rewards: [{ id: "0DE06319B655EC61", type: "xp", xp: 500 }, { id: "20D59E6271F98DFA", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "35894246E0A041D5", item: { count: 4, id: "minecraft:glass_pane" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "0F81C49A66DF944E", item: { count: 1, id: "mekanism:qio_drive_array" }, type: "item" }]
@@ -106,7 +106,7 @@
 		{
 			dependencies: ["151A7847816FED6C"]
 			id: "51C1C995430DC003"
-			rewards: [{ id: "2CC5564769C14F82", type: "xp", xp: 500 }, { id: "777D12154D851F54", table_id: 4641684571452036406L, type: "choice" }]
+			rewards: [{ id: "2CC5564769C14F82", type: "xp", xp: 500 }, { id: "1BE5589F2787CB36", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_epica_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "777D12154D851F54", item: { count: 1, id: "mekanism:alloy_atomic" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			optional: true
@@ -134,6 +134,7 @@
 			dependencies: ["5BEAB8BD2ADB6C62"]
 			id: "2F4784CFEF41245E"
 			rewards: [{ id: "0542F53BA0D14B16", type: "xp", xp: 100 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "5C39AF6857ABA991", item: { count: 1, id: "mekanism:free_runners" }, type: "item" }]
 			x: 12d
@@ -142,7 +143,7 @@
 		{
 			dependencies: ["151A99C154A73E1C"]
 			id: "5BB4AE2C15399A28"
-			rewards: [{ id: "7ECBFC32BE56F2EC", type: "xp", xp: 500 }, { id: "183A31C978DC85B4", table_id: 4641684571452036406L, type: "choice" }]
+			rewards: [{ id: "7ECBFC32BE56F2EC", type: "xp", xp: 500 }, { id: "4B7A589F684B2855", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "183A31C978DC85B4", item: { count: 4, id: "mekanism:ingot_steel" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "5B4BEC0A590DA868", item: { count: 1, id: "mekanism:induction_casing" }, type: "item" }]

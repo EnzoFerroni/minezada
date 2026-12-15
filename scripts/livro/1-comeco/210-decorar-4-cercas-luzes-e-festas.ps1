@@ -5,7 +5,7 @@
         'Na &emesa de trabalho&r: &e4 troncos de carvalho&r, &e1 tábua de carvalho&r e &e1 graveto&r. Rende 3 &eCercas de Estacas de Carvalho&r. Veja o desenho com &eR&r no JEI.'
         ''
         'Objetivo: 8 cercas de estacas.'
-    ); item = 'mcwfences:oak_picket_fence'; q = 8 }
+    ); item = 'mcwfences:oak_picket_fence'; q = 8; p = 'minecraft:iron_bars'; n = 4 }
     @{ t = 'Paliçada'; depois = 'Cerca de estacas'; d = @(
         'A &eCerca de Paliçada de Carvalho&r é alta e fechada.'
         ''
@@ -68,7 +68,7 @@
         'Na &emesa de trabalho&r, em coluna: &e1 lampião&r, &e1 cerca de madeira&r e &e1 muro de tijolos de pedra&r. Rende 3 &ePostes de Luz&r.'
         ''
         'Objetivo: 1 poste de rua clássico.'
-    ); item = 'mcwlights:classic_street_lamp' }
+    ); item = 'mcwlights:classic_street_lamp'; p = 'minecraft:glowstone_dust'; n = 4 }
     @{ t = 'Tocha tiki'; depois = 'Poste de rua'; d = @(
         'A &eTocha Tiki de Carvalho&r é uma tocha alta de jardim.'
         ''

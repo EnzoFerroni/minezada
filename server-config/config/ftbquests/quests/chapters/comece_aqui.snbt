@@ -1,0 +1,45 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "comece_aqui"
+	group: "2A64FDD2182C23F1"
+	icon: { id: "ftbquests:book" }
+	id: "29888B15743333A9"
+	order_index: 0
+	quest_links: [
+		{ id: "44B44919B719FAEC", linked_quest: "29FDFF49B2FBA205", x: 2d, y: 0.0d }
+		{ id: "133AB47F01E82B25", linked_quest: "692EB052F9F3B141", x: 3.5d, y: 0d }
+		{ id: "4F054C4DE3577CBB", linked_quest: "743F2D5CC50C160E", x: 5d, y: 0d }
+		{ id: "09A0D3FA9926EFBB", linked_quest: "36676C6CCD56E1A0", x: 6.5d, y: 0d }
+		{ id: "47EF6D76FCE7AB8E", linked_quest: "21C5B7064481CEC8", x: 2d, y: 1.5d }
+		{ id: "2FB2899F945EF7A6", linked_quest: "126CF2440561A7F1", x: 3.5d, y: 1.5d }
+	]
+	quests: [
+		{
+			id: "330C57F93A194FF5"
+			rewards: [{ id: "768DEDD5341352AB", type: "xp", xp: 75 }, { id: "726E80A09E5FE077", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "5248E78E727BE427", item: { count: 16, id: "minecraft:torch" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			min_width: 220
+			tasks: [{ id: "3646A43FB3FA5D32", type: "checkmark" }]
+			x: 0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["330C57F93A194FF5"]
+			id: "313537F7C06CD7EF"
+			rewards: [{ id: "5AEB6488C5CD6AD9", type: "xp", xp: 15 }]
+			tasks: [{ id: "1B1AA2E0528BE799", type: "checkmark" }]
+			x: 2d
+			y: 3d
+		}
+		{
+			dependencies: ["313537F7C06CD7EF"]
+			id: "1E9B2B0E6D1B6D3F"
+			rewards: [{ id: "75E8349FA5BEE296", type: "xp", xp: 15 }]
+			tasks: [{ id: "4169A239F6B4087E", type: "checkmark" }]
+			x: 4d
+			y: 3d
+		}
+	]
+}

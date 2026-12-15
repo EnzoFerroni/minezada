@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-63 capitulos, 1081 missoes. Mods: 210 ok, 0 abaixo da meta, 0 faltando, 135 sem necessidade de missao. Traducao: 1 mods abaixo de 100% em pt-BR.
+73 capitulos, 1341 missoes. Mods: 212 ok, 0 abaixo da meta, 0 faltando, 135 sem necessidade de missao. Traducao: 2 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -32,7 +32,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | Enchantment Descriptions (`enchantment-descriptions`) | 0 | 1/1 | ok | 100% | Utilidades 1: mineração e ajudas |
 | Aprender e guias | ExtraQuests [FTB Quests] (`extraquests`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Aprender e guias | Fast IP Ping (`fast-ip-ping`) | 0 | 0/1 | nao precisa (ajuda no JEI) | - |  |
-| Aprender e guias | Field Guide (`field-guide`) | 3 | 41/3 | ok | 100% | Animais, Bichos do mundo 1: domar e caçar, Construir, Cozinha e fazenda 1: o básico, Estrela da Minezada, Primeiros passos, Volta ao mundo |
+| Aprender e guias | Field Guide (`field-guide`) | 3 | 41/3 | ok | 100% | Animais, Bichos do mundo 1: domar e caçar, Construir 2: enfeites e blocos, Cozinha e fazenda 1: o básico, Estrela da Minezada, Primeiros passos, Volta ao mundo |
 | Aprender e guias | FTB Filter System (`cf:943925`) | 1 | 0/3 | nao precisa (biblioteca) | 100% |  |
 | Aprender e guias | FTB Library (NeoForge) (`cf:404465`) | 2 | 0/3 | nao precisa (biblioteca) | 100% |  |
 | Aprender e guias | FTB Quests (NeoForge) (`cf:289412`) | 18 | 0/3 | nao precisa (o proprio livro) | 100% |  |
@@ -97,20 +97,20 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Comida e fazenda | Botany Pots - Mystical Agriculture Compat (`botany-pots-mystical-agriculture-compat`) | 0 | 5/1 | ok | - | Agricultura mística 2: addons, Cozinha e fazenda 2: receitas e armários |
 | Comida e fazenda | Brewin' And Chewin' (`brewin-and-chewin`) | 47 | 15/5 | ok | 100% | Cozinha e fazenda 1: o básico, Cozinha e fazenda 4: queijo, Nether e bebidas, Primeiros passos |
 | Comida e fazenda | Cooking for Blockheads (`cf:231484`) | 146 | 6/5 | ok | 100% | Cozinha e fazenda 1: o básico, Cozinha e fazenda 2: receitas e armários |
-| Comida e fazenda | Create: Mystical Agriculture Processing (`cf:1809837`) | 0 | 19/1 | ok | - | Agricultura mística, Agricultura mística 2: addons, Cozinha e fazenda 2: receitas e armários |
+| Comida e fazenda | Create: Mystical Agriculture Processing (`cf:1809837`) | 0 | 20/1 | ok | - | Agricultura mística, Agricultura mística 2: addons, Cozinha e fazenda 2: receitas e armários |
 | Comida e fazenda | Croptopia (`cf:415438`) | 537 | 8/8 | ok | 100% | Cozinha e fazenda 1: o básico, Cozinha e fazenda 2: receitas e armários, Volta ao mundo |
-| Comida e fazenda | Cultural Delights (`cultural-delights`) | 179 | 21/10 | ok | 100% | Construir, Cozinha e fazenda 1: o básico, Cozinha e fazenda 2: receitas e armários, Cozinha e fazenda 4: queijo, Nether e bebidas, Primeiros passos |
+| Comida e fazenda | Cultural Delights (`cultural-delights`) | 179 | 21/10 | ok | 100% | Construir 2: enfeites e blocos, Cozinha e fazenda 1: o básico, Cozinha e fazenda 2: receitas e armários, Cozinha e fazenda 4: queijo, Nether e bebidas, Primeiros passos |
 | Comida e fazenda | Display Delight (`display-delight`) | 399 | 10/10 | ok | 100% | Cozinha e fazenda 1: o básico, Primeiros passos |
 | Comida e fazenda | End's Delight (`ends-delight`) | 63 | 10/5 | ok | 100% | Cozinha e fazenda 1: o básico, Primeiros passos |
 | Comida e fazenda | EpheroLib (`cf:885449`) | 0 | 0/1 | nao precisa (biblioteca) | - |  |
 | Comida e fazenda | Farmer's (Delight) Croptopia (`cf:1132546`) | 0 | 25/1 | ok | - | Cozinha e fazenda 1: o básico, Cozinha e fazenda 2: receitas e armários, Cozinha e fazenda 4: queijo, Nether e bebidas, Primeiros passos |
-| Comida e fazenda | Farmer's Delight (`farmers-delight`) | 227 | 25/10 | ok | 100% | Cozinha e fazenda 1: o básico, Create: energia, Primeiros passos, Volta ao mundo |
-| Comida e fazenda | Farming for Blockheads (`farming-for-blockheads`) | 11 | 73/3 | ok | 100% | Construir, Cozinha e fazenda 1: o básico, Cozinha e fazenda 2: receitas e armários, Cozinha e fazenda 4: queijo, Nether e bebidas, Dimensões, Estrela da Minezada, Primeiros passos, Twilight Forest, Twilight Forest 2: torres e gelo, Volta ao mundo |
+| Comida e fazenda | Farmer's Delight (`farmers-delight`) | 227 | 57/10 | ok | 100% | Cozinha e fazenda 1: o básico, Create: energia, Primeiros passos, Tinkers 1: ferramentas, Tinkers 2: Nether e slime, Volta ao mundo |
+| Comida e fazenda | Farming for Blockheads (`farming-for-blockheads`) | 11 | 73/3 | ok | 100% | Construir 2: enfeites e blocos, Cozinha e fazenda 1: o básico, Cozinha e fazenda 2: receitas e armários, Cozinha e fazenda 4: queijo, Nether e bebidas, Dimensões, Estrela da Minezada, Primeiros passos, Twilight Forest, Twilight Forest 2: torres e gelo, Volta ao mundo |
 | Comida e fazenda | My Nether's Delight (`my-nethers-delight`) | 116 | 17/5 | ok | 100% | Cozinha e fazenda 1: o básico, Cozinha e fazenda 4: queijo, Nether e bebidas, Primeiros passos |
-| Comida e fazenda | Mystical Agradditions (`mystical-agradditions`) | 59 | 23/5 | ok | 100% | Agricultura mística, Agricultura mística 2: addons, Cozinha e fazenda 2: receitas e armários |
-| Comida e fazenda | Mystical Agriculture (`mystical-agriculture`) | 248 | 19/10 | ok | 100% | Agricultura mística, Agricultura mística 2: addons, Cozinha e fazenda 2: receitas e armários |
-| Comida e fazenda | Mystical Agriculture Tiered Crystals (`mystical-agriculture-tiered-crystals`) | 5 | 26/3 | ok | 100% | Agricultura mística, Agricultura mística 2: addons, Cozinha e fazenda 2: receitas e armários |
-| Comida e fazenda | Mystical Delight (`cf:1342057`) | 26 | 31/3 | ok | 100% | Agricultura mística, Agricultura mística 2: addons, Cozinha e fazenda 1: o básico, Cozinha e fazenda 2: receitas e armários, Primeiros passos |
+| Comida e fazenda | Mystical Agradditions (`mystical-agradditions`) | 59 | 24/5 | ok | 100% | Agricultura mística, Agricultura mística 2: addons, Cozinha e fazenda 2: receitas e armários |
+| Comida e fazenda | Mystical Agriculture (`mystical-agriculture`) | 248 | 20/10 | ok | 100% | Agricultura mística, Agricultura mística 2: addons, Cozinha e fazenda 2: receitas e armários |
+| Comida e fazenda | Mystical Agriculture Tiered Crystals (`mystical-agriculture-tiered-crystals`) | 5 | 30/3 | ok | 100% | Agricultura mística, Agricultura mística 2: addons, Cozinha e fazenda 2: receitas e armários |
+| Comida e fazenda | Mystical Delight (`cf:1342057`) | 26 | 32/3 | ok | 100% | Agricultura mística, Agricultura mística 2: addons, Cozinha e fazenda 1: o básico, Cozinha e fazenda 2: receitas e armários, Primeiros passos |
 | Comida e fazenda | Ocean's Delight (`oceans-delight`) | 25 | 11/3 | ok | 100% | Cozinha e fazenda 1: o básico, Cozinha e fazenda 2: receitas e armários, Primeiros passos |
 | Comida e fazenda | Smarter Farmers (farmers replant) (`smarter-farmers-farmers-replant`) | 0 | 1/1 | ok | - | Cozinha e fazenda 2: receitas e armários |
 | Comida e fazenda | Spice of Life: Carrot Edition (`cf:277616`) | 1 | 3/3 | ok | 100% | Cozinha e fazenda 1: o básico |
@@ -118,15 +118,15 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Comida e fazenda | Sushi Go Crafting (`sushigocrafting`) | 71 | 5/5 | ok | 100% | Cozinha e fazenda 3: vinho, sushi e pesca |
 | Comida e fazenda | Tobacconist (`cf:896915`) | 281 | 7/4 | ok | 100% | Utilidades 2: trocas, vilas e música |
 | Comida e fazenda | Twilight's Flavor & Delight (`twilight-delight`) | 252 | 52/10 | ok | 100% | Cozinha e fazenda 1: o básico, Dimensões, Estrela da Minezada, Primeiros passos, Twilight Forest, Twilight Forest 2: torres e gelo |
-| Construção e decoração | Amendments (`amendments`) | 15 | 5/3 | ok | 100% | Construir |
+| Construção e decoração | Amendments (`amendments`) | 15 | 5/3 | ok | 100% | Construir 2: enfeites e blocos |
 | Construção e decoração | Beautify! (`beautify`) | 53 | 7/5 | ok | 100% | Construir, Decorar 1: móveis e interior |
 | Construção e decoração | Bubblellaneous (`bubblellaneous`) | 0 | 2/1 | ok | - | Configurar o jogo, Decorar 1: móveis e interior |
 | Construção e decoração | Building Gadgets (`cf:298187`) | 9 | 4/3 | ok | 100% | Decorar 3: portas, pontes e gadgets, Utilidades 1: mineração e ajudas |
 | Construção e decoração | Connected Glass (`connected-glass`) | 119 | 5/5 | ok | 100% | Decorar 2: telhados, janelas e vidros |
 | Construção e decoração | Construction Sticks (`construction-sticks`) | 10 | 4/3 | ok | 100% | Construir |
-| Construção e decoração | Every Compat (Wood Good) (`every-compat`) | 0 | 13/1 | ok | 100% | Construir, Decorar 3: portas, pontes e gadgets, Dimensões |
+| Construção e decoração | Every Compat (Wood Good) (`every-compat`) | 0 | 13/1 | ok | 100% | Construir, Construir 2: enfeites e blocos, Decorar 3: portas, pontes e gadgets, Dimensões |
 | Construção e decoração | Handcrafted (`handcrafted`) | 301 | 11/4 | ok | 100% | Construir, Decorar 1: móveis e interior |
-| Construção e decoração | Macaw's Biomes O' Plenty (`macaws-biomes-o-plenty`) | 2035 | 66/2 | ok | 100% | Construir, Decorar 1: móveis e interior, Decorar 2: telhados, janelas e vidros, Decorar 3: portas, pontes e gadgets, Decorar 4: cercas, luzes e festas, Volta ao mundo |
+| Construção e decoração | Macaw's Biomes O' Plenty (`macaws-biomes-o-plenty`) | 2035 | 66/2 | ok | 100% | Construir, Construir 2: enfeites e blocos, Decorar 1: móveis e interior, Decorar 2: telhados, janelas e vidros, Decorar 3: portas, pontes e gadgets, Decorar 4: cercas, luzes e festas, Volta ao mundo |
 | Construção e decoração | Macaw's Bridges (`macaws-bridges`) | 152 | 10/2 | ok | 100% | Construir, Decorar 3: portas, pontes e gadgets |
 | Construção e decoração | Macaw's Doors (`macaws-doors`) | 282 | 10/2 | ok | 100% | Construir, Decorar 3: portas, pontes e gadgets |
 | Construção e decoração | Macaw's Fences and Walls (`macaws-fences-and-walls`) | 180 | 10/2 | ok | 100% | Construir, Decorar 4: cercas, luzes e festas |
@@ -135,15 +135,15 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Construção e decoração | Macaw's Lights and Lamps (`macaws-lights-and-lamps`) | 140 | 5/5 | ok | 100% | Decorar 4: cercas, luzes e festas |
 | Construção e decoração | Macaw's Paths and Pavings (`macaws-paths-and-pavings`) | 315 | 4/4 | ok | 100% | Decorar 4: cercas, luzes e festas |
 | Construção e decoração | Macaw's Roofs (`macaws-roofs`) | 607 | 11/2 | ok | 100% | Construir, Decorar 2: telhados, janelas e vidros |
-| Construção e decoração | Macaw's Stairs (`macaws-stairs`) | 224 | 2/2 | ok | 100% | Decorar 3: portas, pontes e gadgets |
-| Construção e decoração | Macaw's Trapdoors (`macaws-trapdoors`) | 199 | 2/2 | ok | 100% | Decorar 3: portas, pontes e gadgets |
+| Construção e decoração | Macaw's Stairs (`macaws-stairs`) | 224 | 2/2 | ok | 100% | Construir 2: enfeites e blocos |
+| Construção e decoração | Macaw's Trapdoors (`macaws-trapdoors`) | 199 | 2/2 | ok | 100% | Construir 2: enfeites e blocos |
 | Construção e decoração | Macaw's Windows (`macaws-windows`) | 315 | 10/2 | ok | 100% | Construir, Decorar 2: telhados, janelas e vidros |
 | Construção e decoração | MrCrayfish's Furniture Mod: Refurbished (`cf:897116`) | 473 | 12/10 | ok | 100% | Construir, Cozinha e fazenda 1: o básico, Primeiros passos |
-| Construção e decoração | Rechiseled (`rechiseled`) | 2418 | 2/2 | ok | 100% | Construir |
-| Construção e decoração | Supplementaries (`supplementaries`) | 304 | 18/10 | ok | 100% | Construir, Cozinha e fazenda 1: o básico, Primeiros passos, Volta ao mundo |
-| Construção e decoração | Supplementaries Squared (`supplementaries-squared`) | 55 | 15/5 | ok | 100% | Construir, Cozinha e fazenda 1: o básico, Primeiros passos |
-| Construção e decoração | Twigs (`twigs`) | 260 | 5/5 | ok | 100% | Construir |
-| Construção e decoração | Underlay (`underlay`) | 1 | 1/1 | ok | 100% | Construir |
+| Construção e decoração | Rechiseled (`rechiseled`) | 2418 | 2/2 | ok | 100% | Construir 2: enfeites e blocos |
+| Construção e decoração | Supplementaries (`supplementaries`) | 304 | 18/10 | ok | 100% | Construir 2: enfeites e blocos, Cozinha e fazenda 1: o básico, Primeiros passos, Volta ao mundo |
+| Construção e decoração | Supplementaries Squared (`supplementaries-squared`) | 55 | 15/5 | ok | 100% | Construir 2: enfeites e blocos, Cozinha e fazenda 1: o básico, Primeiros passos |
+| Construção e decoração | Twigs (`twigs`) | 260 | 5/5 | ok | 100% | Construir 2: enfeites e blocos |
+| Construção e decoração | Underlay (`underlay`) | 1 | 1/1 | ok | 100% | Construir 2: enfeites e blocos |
 | Create: addons | Create Aeronautics (`create-aeronautics`) | 0 | 3/1 | ok | - | Create: Aeronautics |
 | Create: addons | Create Confectionery (`create-confectionery`) | 86 | 5/5 | ok | 100% | Create: viagem e motores |
 | Create: addons | Create Contraption Terminals (`create-contraption-terminals`) | 0 | 5/1 | ok | 100% | Create: trens extras, Mochila e baús |
@@ -167,22 +167,22 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Create: addons | Create: Interiors (`interiors`) | 53 | 3/2 | ok | 100% | Construir, Create: decoração |
 | Create: addons | Create: Ultimate Factory (`create-ultimate-factory`) | 0 | 1/1 | ok | - | Create: addons |
 | Create: addons | CreateBetterFps (`createbetterfps`) | 0 | 0/1 | nao precisa (desempenho) | - |  |
-| Create: addons | Rechiseled: Create (`rechiseled-create`) | 57 | 2/2 | ok | 100% | Construir, Create: viagem e motores |
+| Create: addons | Rechiseled: Create (`rechiseled-create`) | 57 | 2/2 | ok | 100% | Construir 2: enfeites e blocos, Create: viagem e motores |
 | Create: addons | Sophisticated Backpacks Create Integration (`sophisticated-backpacks-create-integration`) | 0 | 11/1 | ok | - | Mochila e baús, Primeiros passos |
 | Create: addons | Sophisticated Storage Create Integration (`sophisticated-storage-create-integration`) | 0 | 6/1 | ok | - | Mochila e baús |
 | Create: addons | Waystones: Sable (Create Aeronautics Addon) (`waystones-sable`) | 0 | 5/1 | ok | 100% | Explorar, Primeiros passos |
 | Dimensões | Ad Astra (`ad-astra`) | 416 | 89/10 | ok | 100% | Dimensões, Espaço, Espaço: outros planetas, Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |
-| Dimensões | Ad-Astra: Giselle Addon (`ad-astra-giselle-addon`) | 12 | 37/3 | ok | 100% | Dimensões, Espaço, Espaço: outros planetas, Estrela da Minezada |
-| Dimensões | Aether Addon: Protect Your Moa (`aether-protect-your-moa`) | 6 | 25/3 | ok | 100% | Aether, Dimensões, Estrela da Minezada |
+| Dimensões | Ad-Astra: Giselle Addon (`ad-astra-giselle-addon`) | 12 | 40/3 | ok | 100% | Dimensões, Espaço, Espaço: outros planetas, Estrela da Minezada |
+| Dimensões | Aether Addon: Protect Your Moa (`aether-protect-your-moa`) | 6 | 26/3 | ok | 100% | Aether, Dimensões, Estrela da Minezada |
 | Dimensões | Aether Villages (`aether-villages`) | 0 | 1/1 | ok | - | Aether |
 | Dimensões | Deep Aether (`deep-aether`) | 448 | 36/10 | ok | 100% | Aether, Deep Aether, Dimensões, Estrela da Minezada |
-| Dimensões | Deeper and Darker (`deeperdarker`) | 231 | 76/10 | ok | 100% | Animais, Bichos do mundo 1: domar e caçar, Construir, Cozinha e fazenda 1: o básico, Create: energia, Dimensões, Espaço, Espaço: outros planetas, Estrela da Minezada, Primeiros passos |
+| Dimensões | Deeper and Darker (`deeperdarker`) | 231 | 76/10 | ok | 100% | Animais, Bichos do mundo 1: domar e caçar, Construir 2: enfeites e blocos, Cozinha e fazenda 1: o básico, Create: energia, Dimensões, Espaço, Espaço: outros planetas, Estrela da Minezada, Primeiros passos |
 | Dimensões | Incendium Legacy (`incendium`) | 0 | 4/1 | ok | - | Nether e End, Volta ao mundo |
 | Dimensões | Nullscape (`nullscape`) | 0 | 1/1 | ok | - | Nether e End |
-| Dimensões | The Aether (`aether`) | 287 | 29/10 | ok | 100% | Aether, Construir, Dimensões, Estrela da Minezada |
+| Dimensões | The Aether (`aether`) | 287 | 29/10 | ok | 100% | Aether, Construir 2: enfeites e blocos, Dimensões, Estrela da Minezada |
 | Dimensões | The Twilight Forest (`cf:227639`) | 765 | 93/10 | ok | 100% | Aether, Cozinha e fazenda 1: o básico, Create: energia, Dimensões, Estrela da Minezada, Masmorras e tesouros, Primeiros passos, Twilight Forest, Twilight Forest 2: torres e gelo |
 | Dimensões | The Undergarden (`the-undergarden`) | 350 | 26/10 | ok | 100% | Dimensões, Estrela da Minezada, Undergarden |
-| Dimensões | Umbral Skies (`cf:855821`) | 18 | 67/3 | ok | 100% | Aether, Dimensões, Estrela da Minezada, Twilight Forest, Twilight Forest 2: torres e gelo |
+| Dimensões | Umbral Skies (`cf:855821`) | 18 | 71/3 | ok | 100% | Aether, Dimensões, Estrela da Minezada, Twilight Forest, Twilight Forest 2: torres e gelo |
 | Estruturas | Dungeons and Taverns (`dungeons-and-taverns`) | 26 | 6/3 | ok | 100% | Caçador de chefes, Masmorras e tesouros, Nether e End, Pelo mundo |
 | Estruturas | Explorify (`explorify`) | 0 | 2/1 | ok | - | Pelo mundo |
 | Estruturas | Formations Nether (`formations-nether`) | 0 | 1/1 | ok | - | Nether e End |
@@ -195,8 +195,8 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Estruturas | Structory (`structory`) | 0 | 2/1 | ok | - | Pelo mundo |
 | Estruturas | Structory: Towers (`structory-towers`) | 0 | 1/1 | ok | - | Pelo mundo |
 | Estruturas | Towns and Towers (`towns-and-towers`) | 0 | 2/1 | ok | - | Pelo mundo |
-| Estruturas | YUNG's Better Desert Temples (`yungs-better-desert-temples`) | 0 | 1/1 | ok | 100% | Masmorras e tesouros |
-| Estruturas | YUNG's Better Dungeons (`yungs-better-dungeons`) | 0 | 2/1 | ok | 100% | Masmorras e tesouros |
+| Estruturas | YUNG's Better Desert Temples (`yungs-better-desert-temples`) | 0 | 2/1 | ok | 100% | Masmorras e tesouros |
+| Estruturas | YUNG's Better Dungeons (`yungs-better-dungeons`) | 0 | 5/1 | ok | 100% | Masmorras e tesouros |
 | Estruturas | YUNG's Better End Island (`yungs-better-end-island`) | 0 | 1/1 | ok | 100% | Nether e End |
 | Estruturas | YUNG's Better Jungle Temples (`yungs-better-jungle-temples`) | 0 | 1/1 | ok | 100% | Masmorras e tesouros |
 | Estruturas | YUNG's Better Mineshafts (`yungs-better-mineshafts`) | 0 | 1/1 | ok | 100% | Masmorras e tesouros |
@@ -209,6 +209,8 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Ferramentas | Advanced Netherite (`advanced-netherite`) | 44 | 3/3 | ok | 100% | Utilidades 1: mineração e ajudas |
 | Ferramentas | Aperture Innovations - Portal Gun (`aperture-innovations`) | 21 | 3/3 | ok | 100% | Utilidades 2: trocas, vilas e música |
 | Ferramentas | FTB Ultimine (NeoForge) (`cf:386134`) | 1 | 2/2 | ok | 100% | Utilidades 1: mineração e ajudas |
+| Ferramentas | Neo Mantle (`cf:1809664`) | 0 | 0/1 | nao precisa (biblioteca) | - |  |
+| Ferramentas | Neo Tinkers' (`cf:1809650`) | 762 | 74/10 | ok | 77% | Dimensões, Estrela da Minezada, Tinkers 1: ferramentas, Tinkers 2: Nether e slime, Twilight Forest, Twilight Forest 2: torres e gelo |
 | Interface e controles | Chat Heads (`chat-heads`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
 | Interface e controles | Controlling (`controlling`) | 0 | 2/1 | ok | 100% | Configurar o jogo, Primeiros passos |
 | Interface e controles | Cubes Without Borders (`cubes-without-borders`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
@@ -227,10 +229,10 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Mapas e viagem | Xaero's Minimap (`xaeros-minimap`) | 0 | 2/1 | ok | 100% | Configurar o jogo, Primeiros passos |
 | Mapas e viagem | Xaero's World Map (`xaeros-world-map`) | 0 | 2/1 | ok | 100% | Configurar o jogo, Primeiros passos |
 | Mobs e animais | [Let's Do] WilderNature (`lets-do-wildernature`) | 53 | 6/5 | ok | 100% | Animais, Bichos do mundo 1: domar e caçar |
-| Mobs e animais | Adorable Hamster Pets (`adorable-hamster-pets`) | 54 | 19/5 | ok | 100% | Animais, Construir, Cozinha e fazenda 1: o básico, Cozinha e fazenda 2: receitas e armários, Volta ao mundo |
+| Mobs e animais | Adorable Hamster Pets (`adorable-hamster-pets`) | 54 | 19/5 | ok | 100% | Animais, Construir 2: enfeites e blocos, Cozinha e fazenda 1: o básico, Cozinha e fazenda 2: receitas e armários, Volta ao mundo |
 | Mobs e animais | Alex's Mobs Continued (`alexs-mobs-continued`) | 294 | 12/10 | ok | 100% | Animais, Bichos do mundo 1: domar e caçar, Estrela da Minezada |
-| Mobs e animais | Aquaculture 2 (`aquaculture`) | 129 | 23/5 | ok | 100% | Cozinha e fazenda 3: vinho, sushi e pesca, Pesca 2: anzóis e tesouros |
-| Mobs e animais | Aquamirae (`aquamirae`) | 80 | 6/5 | ok | 100% | Bichos do mundo 2: monstros e perigos, Caçador de chefes |
+| Mobs e animais | Aquaculture 2 (`aquaculture`) | 129 | 26/5 | ok | 100% | Cozinha e fazenda 3: vinho, sushi e pesca, Pesca 2: anzóis e tesouros |
+| Mobs e animais | Aquamirae (`aquamirae`) | 80 | 7/5 | ok | 100% | Bichos do mundo 2: monstros e perigos, Caçador de chefes |
 | Mobs e animais | Archie's Dinosaurs (`archies-dinosaurs`) | 78 | 6/5 | ok | 100% | Animais, Bichos do mundo 1: domar e caçar |
 | Mobs e animais | Creeper Overhaul (`creeper-overhaul`) | 18 | 3/3 | ok | 100% | Bichos do mundo 2: monstros e perigos |
 | Mobs e animais | Critters and Companions (`critters-and-companions`) | 39 | 6/5 | ok | 100% | Animais, Bichos do mundo 1: domar e caçar |
@@ -258,7 +260,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Qualidade de vida | Cut Through (`cut-through`) | 0 | 1/1 | ok | - | Utilidades 1: mineração e ajudas |
 | Qualidade de vida | Death Finder (`death-finder`) | 0 | 1/1 | ok | 100% | Utilidades 1: mineração e ajudas |
 | Qualidade de vida | Double Doors (`double-doors`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | - |  |
-| Qualidade de vida | Easy Anvils (`easy-anvils`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
+| Qualidade de vida | Easy Anvils (`easy-anvils`) | 0 | 1/1 | ok | 100% | Utilidades 1: mineração e ajudas |
 | Qualidade de vida | Easy Magic (`easy-magic`) | 0 | 1/1 | ok | 100% | Utilidades 1: mineração e ajudas |
 | Qualidade de vida | Emotecraft (`emotecraft`) | 0 | 1/1 | ok | 100% | Jogar junto |
 | Qualidade de vida | Enchanted Book Redesign (`enchanted-book-redesign`) | 0 | 1/1 | ok | - | Utilidades 1: mineração e ajudas |
@@ -281,7 +283,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Servidor e login | Open Parties and Claims (`open-parties-and-claims`) | 0 | 2/1 | ok | 100% | Jogar junto |
 | Servidor e login | Skin Restorer (`skinrestorer`) | 0 | 0/1 | nao precisa (servidor, login ou skin) | 100% |  |
 | Servidor e login | Yeetus Experimentus (`yeetus-experimentus`) | 0 | 0/1 | nao precisa (desempenho) | - |  |
-| Tecnologia | Create (`create`) | 742 | 95/10 | ok | 100% | Create 1: o básico, Create 2: primeiras máquinas, Create 3: era do latão, Create 4: fluidos e vapor, Create 5: trens, Create 6: logística, Create: addons, Create: ferramentas, Estrela da Minezada |
+| Tecnologia | Create (`create`) | 742 | 96/10 | ok | 100% | Create 1: o básico, Create 2: primeiras máquinas, Create 3: era do latão, Create 4: fluidos e vapor, Create 5: trens, Create 6: logística, Create: addons, Create: ferramentas, Desafios, Estrela da Minezada |
 | Tecnologia | Iron Furnaces (`iron-furnaces`) | 44 | 15/5 | ok | 100% | Fornalhas, Utilidades 1: mineração e ajudas |
 | Tecnologia | Mekanism (`cf:268560`) | 368 | 53/10 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |
 | Tecnologia | Mekanism Generators (`cf:268566`) | 35 | 75/5 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |
