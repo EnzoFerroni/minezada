@@ -9,11 +9,11 @@
         'Clique em &aConcluir&r.'
     ); p = 'minecraft:iron_ingot'; n = 8 }
     @{ t = 'Bloco ou minério bruto'; depois = 'O projeto'; mod = 'mekanism'; d = @(
-        'O bloco inteiro (&eToque de Seda&r) rende mais que &eum&r minério bruto. Mas com &eFortuna III&r cada bloco solta em média 2,2 brutos.'
+        'O bloco inteiro (&eToque Suave&r) rende mais que &eum&r minério bruto. Mas com &eFortuna III&r cada bloco solta em média 2,2 brutos.'
         ''
         'A conta por bloco, com Fortuna III: &e2,9&r lingotes no 2x, &e4,4&r no 3x, &e5,9&r no 4x e &e7,3&r no 5x.'
         ''
-        'Tem Fortuna III? Use ela. Não tem? Pegue o bloco com Toque de Seda. Clique em &aConcluir&r.'
+        'Com Fortuna III, quebre e processe o bruto. Sem Fortuna, guarde o bloco com Toque Suave. Clique em &aConcluir&r.'
     ) }
     @{ t = 'Rodas moedoras'; depois = 'O projeto'; marco = $true; sub = 'Etapa Create'; d = @(
         'Ponha duas &erodas moedoras&r lado a lado, com um bloco de espaço no meio, girando &euma contra a outra&r. O minério cai por cima e sai esmagado por baixo.'

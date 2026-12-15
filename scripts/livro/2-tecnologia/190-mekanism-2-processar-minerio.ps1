@@ -4,7 +4,7 @@
         ''
         'Cada nível usa uma máquina nova mais a do nível anterior. Você não joga nada fora: só acrescenta peças na linha.'
         ''
-        'Dica: guarde os blocos de minério em vez de derreter. Eles valem mais depois.'
+        'Dica: com &eFortuna III&r, quebre o minério e processe o bruto, que rende mais. Sem Fortuna, guarde o bloco com &eToque Suave&r.'
         ''
         'Quando terminar de ler, clique em &aConcluir&r.'
     ); p = 'minecraft:redstone'; n = 8 }
