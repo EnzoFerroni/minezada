@@ -1391,6 +1391,16 @@ hash = "09bf2f21f74b3e9e88646bc31b034c9efc6c4249209d9241a4c8537512511e28"
 metafile = true
 
 [[files]]
+file = "mods/neomantle.pw.toml"
+hash = "4a41afcb18e607f12d0df97c196e7900239f15320e28b8850c58f1c17e258647"
+metafile = true
+
+[[files]]
+file = "mods/neotinkers.pw.toml"
+hash = "3613cedf8636f9bc417a0654d0a0a8ae8e5442ecb43034b7690718bfff06dc3e"
+metafile = true
+
+[[files]]
 file = "mods/neruina.pw.toml"
 hash = "b798bd7dbab9a017985f0d2e492e8d56f14d7fd66126186505bef2b0ada63914"
 metafile = true
@@ -3184,7 +3194,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "3a2474787b4379d7494fa44c7a7d6ee37d2bcaf6e81ea8bff5dbb0e5a0178867"
+hash = "f1713ac92150d675f6877bfbefac770496b90d282e37067b42116b4b7b43f24d"
 
 [[files]]
 file = "servers.dat"

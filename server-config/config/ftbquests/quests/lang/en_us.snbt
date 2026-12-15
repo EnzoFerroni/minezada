@@ -1895,6 +1895,79 @@
 	quest.697322DC4F141222.quest_desc: ["O &elaser&r aquece o combustível da fusão até começar a reação. Gasta muita &benergia&r de uma vez.", "", "Objetivo: fazer um laser."]
 	quest.2327CD6DFFDE57E3.title: "Hohlraum"
 	quest.2327CD6DFFDE57E3.quest_desc: ["O &ehohlraum&r é a cápsula que o laser acende para dar a partida no reator de fusão.", "", "Objetivo: fazer o hohlraum."]
+	chapter.3B4791ECC714DD92.title: "Tinkers 1: ferramentas"
+	chapter.3B4791ECC714DD92.chapter_subtitle: ["Neo Tinkers': ferramentas montadas por partes"]
+	quest.7331C590B886BEF5.title: "O que é o Tinkers"
+	quest.7331C590B886BEF5.quest_subtitle: "Comece por aqui"
+	quest.7331C590B886BEF5.quest_desc: ["No &eTinkers&r você monta ferramentas e armas por partes: cabeça, cabo e amarração. Cada parte pode ser de um material, e cada material dá um efeito.", "", "A ferramenta não quebra de vez: quando a durabilidade acaba, ela para de funcionar e você conserta.", "", "Objetivo: fazer o livro &eMateriais e Você&r. Aperte &eR&r nele para ver a receita."]
+	quest.2FF5D4B329CBCD77.title: "Montador de peças"
+	quest.2FF5D4B329CBCD77.quest_desc: ["O &eMontador de Peças&r transforma um &ePadrão&r e um material (madeira, pedra, osso) em uma peça de ferramenta.", "", "Objetivo: fazer o Montador de Peças."]
+	quest.76C629FB372E37B6.title: "Primeira peça"
+	quest.76C629FB372E37B6.quest_desc: ["Coloque um &ePadrão&r e o material no Montador de Peças e escolha a peça na lista do lado.", "", "Passe o mouse sobre o material para ver os números de cada um.", "", "Objetivo: fazer uma peça de ferramenta."]
+	quest.6C2C2A4CDDE190EE.title: "Estação do Tinker"
+	quest.6C2C2A4CDDE190EE.quest_desc: ["A &eEstação do Tinker&r junta as peças em uma ferramenta pronta. Escolha a ferramenta na lista e coloque as peças nos espaços.", "", "Objetivo: fazer a Estação do Tinker."]
+	quest.6C89C60A08D3136E.title: "Primeira ferramenta"
+	quest.6C89C60A08D3136E.quest_desc: ["Monte uma &ePicareta&r, uma &eespada&r ou outra ferramenta pequena na Estação do Tinker.", "", "Para consertar, coloque a ferramenta e o mesmo material da cabeça na Estação.", "", "Objetivo: fazer uma ferramenta do Tinkers."]
+	quest.7735839E56D07F3A.title: "Modificador"
+	quest.7735839E56D07F3A.quest_desc: ["Modificadores dão poderes a uma ferramenta: mais velocidade, mais dano, mais alcance. Cada ferramenta tem espaços de melhoria limitados.", "", "Coloque a ferramenta e o item do modificador na Estação. Segure &eShift&r sobre a ferramenta para ver os espaços livres.", "", "Objetivo: aplicar um modificador."]
+	quest.67996BAF4724EC3E.title: "Todas as pequenas"
+	quest.67996BAF4724EC3E.quest_desc: ["Faça uma de cada ferramenta pequena do Tinkers. Veja a lista na Estação do Tinker.", "", "Objetivo: fazer uma de cada ferramenta pequena."]
+	quest.6059758D5D2C2CA1.title: "Fundição frágil"
+	quest.6059758D5D2C2CA1.quest_subtitle: "Metal derretido"
+	quest.6059758D5D2C2CA1.quest_desc: ["Para usar metais nas peças, é preciso derretê-los. O livro &eFundições Frágeis&r ensina o primeiro passo.", "", "Os blocos carbonizados saem da &eArgamassa&r queimada na fornalha.", "", "Objetivo: fazer o livro Fundições Frágeis."]
+	quest.45073CA9723F401B.title: "Derretedor"
+	quest.45073CA9723F401B.quest_desc: ["Monte o &eFundidor Carbonizado&r em cima de um &eAquecedor Carbonizado&r com combustível, uma &eTorneira Carbonizada&r do lado e uma &eMesa de Fundição Carbonizada&r embaixo da torneira.", "", "Coloque metal no fundidor e clique com o direito na torneira para despejar.", "", "Objetivo: montar o derretedor completo."]
+	quest.7D8DDB816CE1437F.title: "Molde de areia"
+	quest.7D8DDB816CE1437F.quest_desc: ["Um molde de areia dá forma ao metal, mas some depois de um uso.", "", "Objetivo: fazer um molde de areia."]
+	quest.42709CB8DF5177AD.title: "Molde de ouro"
+	quest.42709CB8DF5177AD.quest_desc: ["O molde de ouro nunca gasta. Faça uma peça sobre a mesa e despeje ouro derretido em cima.", "", "Objetivo: fazer um molde de ouro."]
+	quest.3A781523A873E6BA.title: "Todos os moldes"
+	quest.3A781523A873E6BA.quest_desc: ["Junte um molde de ouro de cada tipo.", "", "Objetivo: ter um de cada molde de ouro."]
+	quest.7438D5CB8CED1065.title: "Fundição poderosa"
+	quest.7438D5CB8CED1065.quest_subtitle: "A fundição grande"
+	quest.7438D5CB8CED1065.quest_desc: ["A &eFundição&r grande derrete vários metais ao mesmo tempo e mistura ligas. O livro &eFundições Poderosas&r mostra como montar.", "", "Objetivo: fazer o livro Fundições Poderosas."]
+	quest.14BB48FACB3E222F.title: "Controlador da Fundição"
+	quest.14BB48FACB3E222F.quest_desc: ["O &eControlador da Fundição&r é feito despejando &ecobre derretido&r. Monte a estrutura com tijolos carbonizados, um &eDreno Carbonizado&r e um &eTanque de Combustível Carbonizado&r com lava.", "", "Veja o desenho no livro Fundições Poderosas.", "", "Objetivo: montar a fundição e abrir a tela dela."]
+	quest.7695E219FBE79729.title: "Bigorna do Tinker"
+	quest.7695E219FBE79729.quest_desc: ["A &eBigorna do Tinker&r faz as ferramentas grandes, como o martelo e o cutelo. Ela pede uma liga feita na fundição.", "", "Objetivo: fazer a Bigorna do Tinker."]
+	quest.112153C572755DB2.title: "Ferramentas grandes"
+	quest.112153C572755DB2.quest_desc: ["Forje uma de cada ferramenta grande na bigorna.", "", "Objetivo: fazer uma de cada ferramenta grande."]
+	quest.1D9852998E57726F.title: "Nível netherita"
+	quest.1D9852998E57726F.quest_desc: ["Algumas peças minam até blocos de nível netherita. Passe o mouse no material da cabeça para ver o nível.", "", "Objetivo: fazer uma ferramenta com nível de mineração netherita."]
+	quest.0A2595DB5C02898D.title: "Equipamento de viajante"
+	quest.0A2595DB5C02898D.quest_desc: ["O equipamento de viajante é uma armadura do Tinkers que aceita modificadores, igual às ferramentas.", "", "Objetivo: fazer o conjunto completo de viajante."]
+	chapter.3DA0A5246288DA62.title: "Tinkers 2: Nether e slime"
+	chapter.3DA0A5246288DA62.chapter_subtitle: ["Neo Tinkers': fundição do Nether e aparelhos"]
+	quest.71F63497279EA2E3.title: "Fundição fantástica"
+	quest.71F63497279EA2E3.quest_subtitle: "Comece por aqui"
+	quest.71F63497279EA2E3.quest_desc: ["A &eFundição do Nether&r usa tijolos chamuscados e dobra o metal de cada minério. O livro &eFundição Fantástica&r ensina a montar.", "", "Objetivo: fazer o livro Fundição Fantástica."]
+	quest.71DE1CE9803DD47F.title: "Fundidor de liga"
+	quest.71DE1CE9803DD47F.quest_desc: ["O fundidor de liga mistura metais derretidos sem precisar da fundição grande. Ele usa um tanque de combustível e tanques com os metais.", "", "Objetivo: montar o fundidor de liga."]
+	quest.2B1B43C66DFC5D09.title: "Controlador de Fundição"
+	quest.2B1B43C66DFC5D09.quest_desc: ["O &eControlador de Fundição&r do Nether é feito despejando metal em &eobsidiana&r. Monte a estrutura e abra a tela.", "", "Objetivo: montar a fundição do Nether."]
+	quest.2DE99E0470A78C24.title: "Sangue de Blaze"
+	quest.2DE99E0470A78C24.quest_desc: ["O &bsangue de blaze&r é um combustível mais quente que a lava.", "", "Objetivo: encher um tanque com sangue de blaze."]
+	quest.373EF47560C6FD96.title: "Armadura de placa"
+	quest.373EF47560C6FD96.quest_desc: ["A &earmadura de placa&r é a armadura mais forte do Tinkers e aceita modificadores.", "", "Objetivo: fazer o conjunto completo de armadura de placa."]
+	quest.17DB22906ED14F5F.title: "Manyullyn"
+	quest.17DB22906ED14F5F.quest_desc: ["O &eManyullyn&r é uma liga de &eCobalto&r, um dos melhores materiais de ferramenta. Aperte &eR&r no lingote para ver a mistura.", "", "Objetivo: ter 1 &eLingote de Manyullyn&r."]
+	quest.76EBC0823B5B7332.title: "Um tiro"
+	quest.76EBC0823B5B7332.quest_desc: ["Monte uma arma que mate um monstro comum em um golpe só, sem crítico.", "", "Objetivo: fazer a arma de um golpe."]
+	quest.1C41929E8746DA73.title: "Aparelhos do Tinker"
+	quest.1C41929E8746DA73.quest_subtitle: "Explorar"
+	quest.1C41929E8746DA73.quest_desc: ["O livro &eAparelhos do Tinker&r mostra os itens de slime e as ilhas de slime do mundo.", "", "Objetivo: fazer o livro Aparelhos do Tinker."]
+	quest.70D8417C007DB19C.title: "Ilha de slime da terra"
+	quest.70D8417C007DB19C.quest_desc: ["Ilhas de slime verde boiam no oceano.", "", "Objetivo: achar uma ilha de slime da terra."]
+	quest.1E30BB6B6336E6E0.title: "Ilha de slime do céu"
+	quest.1E30BB6B6336E6E0.quest_desc: ["Ilhas de slime azul flutuam no céu do mundo normal.", "", "Objetivo: achar uma ilha de slime do céu."]
+	quest.2872E867998BFDEA.title: "Ilha de sangue"
+	quest.2872E867998BFDEA.quest_desc: ["No &cNether&r, ilhas de sangue ficam no oceano de lava.", "", "Objetivo: achar uma ilha de sangue."]
+	quest.18C179680029E12E.title: "Ilha de slime do End"
+	quest.18C179680029E12E.quest_desc: ["Nas ilhas de fora do End há ilhas de slime roxo.", "", "Objetivo: achar uma ilha de slime do End."]
+	quest.20E31948E6753384.title: "Mochila de porco"
+	quest.20E31948E6753384.quest_desc: ["Com a &eMochila de Porco&r na mão, clique com o direito em um porco para carregá-lo nas costas.", "", "Objetivo: pegar um porco com a mochila."]
+	quest.6866FB7A7AD2DB40.title: "Traje de slime"
+	quest.6866FB7A7AD2DB40.quest_desc: ["O traje de slime é feito com materiais das ilhas de slime.", "", "Objetivo: fazer o traje de slime completo."]
 	chapter.3AFA20A348928003.title: "Dimensões"
 	chapter.3AFA20A348928003.chapter_subtitle: ["Outros mundos para visitar"]
 	quest.36676C6CCD56E1A0.title: "Além do mundo normal"
