@@ -2465,7 +2465,7 @@ hash = "9ca5313decfe1b73cab4e61bbd3d3b5a13b481175d91407b8c37a067a74bbd4b"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/aether/lang/pt_br.json"
-hash = "0f7827a49571e45228a5ee8f60596dd857d97a88bd68064382c8773738eb9508"
+hash = "bdae3ae0aaef7fbaaf6f67408d19f71d3026c9344859e816346ef8422e8ed7c3"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/alexsmobs/lang/pt_br.json"
@@ -2598,6 +2598,10 @@ hash = "30b5a3e25fbf8a5951916c4594f89bc3455682e3564dea3093a7f7e2d1e410e5"
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/deathfinder/lang/pt_br.json"
 hash = "0c94a0ca56eb02b76b76f3c28377b2fb4ed0e389d9f7dd7accc80db8c8e0522d"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/deep_aether/lang/pt_br.json"
+hash = "e027c8e607bd869e9c9471584595be95e1f7ff9b365ea473cea1237dca6dcd6a"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/displaydelight/lang/pt_br.json"
@@ -3018,7 +3022,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "670676e9146a26ec23a99d5f18f25eb3c058bce16e98e2f0635f0af408d55d06"
+hash = "178947a3e8b3b8ce53bafde9c13666e26746e70b4260f2476a3e8fa544b99ae0"
 
 [[files]]
 file = "servers.dat"
