@@ -1,0 +1,34 @@
+# Bot do Discord
+
+Liga e fecha o servidor pelo Discord. Roda em um Cloudflare Worker gratis (`bot/`), em `bot.minezada.dpdns.org`.
+
+## Comandos
+
+| Comando | Quem | O que faz |
+|---|---|---|
+| `/ligar` | lista do bot | Servidor fechado e PC desligado: liga a tomada (o PC liga e abre o servidor). PC ligado: pergunta ao dono no canal (Abrir no PC, Abrir no Mac, Recusar). |
+| `/desligar` | lista do bot | Fecha o servidor salvando o mundo, so com ninguem jogando (o host confere de novo antes). O dono pode fechar com gente, depois de confirmar em um botao. Nao desliga o PC. |
+| `/estado` | lista do bot | Servidor, PC, quantos jogando e bloqueio. |
+| `/permissoes` | lista do bot | Quem pode usar o bot e o que cada um pode. |
+| `/bloquear`, `/liberar` | dono | Impede ou libera o `/ligar`. |
+| `/adicionar`, `/remover` | dono | Poe ou tira alguem da lista do bot (escolhe a pessoa no Discord). |
+
+Cada pessoa espera 2 minutos entre um comando e outro. O bot nunca corta a tomada com o PC ligado (acima de 20 W).
+
+## Como funciona
+
+- O Worker confere a assinatura do Discord em cada comando, so aceita IDs da lista e do dono e so responde no canal `CANAL`.
+- O host roda `scripts/bot.ps1` (tarefa "Minezada bot" ao entrar no Windows). A cada 30 s ele pergunta ao Worker se ha pedido: `ligar` abre `iniciar.ps1 -Auto`; `desligar` grava `pedido.txt` no Drive.
+- O PC so liga sozinho pela tomada inteligente com "Restore on AC Power Loss" em Power On na BIOS e login automatico do Windows.
+- Desligar o PC depois fica com a tarefa de desligar por ociosidade do host.
+
+## Segredos
+
+Ficam so em `segredos/` no Drive e nos segredos do Worker, nunca no repo:
+- `discord.txt`: `APPLICATION_ID`, `PUBLIC_KEY`, `BOT_TOKEN`, `DONO`, `AMIGOS` (lista inicial; depois a lista fica no KV e muda por `/adicionar` e `/remover`), `CANAL`.
+- `tuya.txt`: `ACCESS_ID`, `ACCESS_SECRET`, `DEVICE_ID` (projeto da Tuya no data center Western America).
+- `bot-host.txt`: `URL` e `HOST_TOKEN` (aleatorio, so o host usa).
+
+Mudou o codigo: `npx wrangler deploy` dentro de `bot/`.
+
+A contagem de jogadores vem da resposta do `list` que o iniciar manda a cada 2 min; resposta com mais de 200 s nao vale (com `VAZIO_MINUTOS=0` o `/desligar` de amigos fica recusado).

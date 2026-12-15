@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Faz tudo para hospedar: atualiza o repo, instala Java, cria config.env, instala/atualiza o pack,
 # puxa o mundo da pasta sincronizada, liga os tuneis (Cloudflare e playit), roda e devolve o mundo.
-# Uso: ./iniciar.command (Mac, duplo clique) ou ./scripts/iniciar.sh [--forcar] [--sem-github] [--assumir | --esperar]
+# Uso: ./iniciar.command (Mac, duplo clique) ou ./scripts/iniciar.sh [--forcar] [--sem-github] [--assumir | --esperar] [--auto]
 # --assumir: pede para o host atual desligar e assume quando o mundo chegar. --esperar: assume quando ele desligar.
 # --sem-github: usa so o Drive, para voltar a um mundo antigo de proposito.
 set -euo pipefail
@@ -12,11 +12,13 @@ main() {
   server="$root/server"
   tools="$root/tools"
   eu="$(hostname -s)"
-  forcar=0; sem_github=0; assumir=0; esperar=0
+  forcar=0; sem_github=0; assumir=0; esperar=0; auto=0
   case " $* " in *" --assumir "*) assumir=1 ;; esac
   case " $* " in *" --esperar "*) esperar=1 ;; esac
   case " $* " in *" --forcar "*) forcar=1 ;; esac
   case " $* " in *" --sem-github "*) sem_github=1 ;; esac
+  # --auto: sem perguntas, para o bot do Discord (scripts/bot.sh).
+  case " $* " in *" --auto "*) auto=1 ;; esac
   shopt -s nullglob
 
   # 1. Repo atualizado: pack e scripts novos chegam sozinhos.
@@ -105,8 +107,12 @@ main() {
         if ! pgrep -x "Google Drive" > /dev/null; then
           echo "O Google Drive estava fechado. Abrindo agora..."
           open -a "Google Drive" || die "Nao deu para abrir o Google Drive. Abra ele e rode de novo."
-          echo "Espere o icone do Drive na barra de menus parar de sincronizar e aperte Enter."
-          read -r _ < /dev/tty
+          if [ "$auto" -eq 1 ]; then
+            sleep 90
+          else
+            echo "Espere o icone do Drive na barra de menus parar de sincronizar e aperte Enter."
+            read -r _ < /dev/tty
+          fi
           # A trava e o mundo precisam estar baixados de verdade antes de decidir (cat forca o download).
           cat "$SYNC_DIR/host.lock" > /dev/null 2>&1 || true
         fi ;;

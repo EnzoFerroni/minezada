@@ -1,0 +1,227 @@
+// Bot do Discord para ligar e desligar o servidor. Roda em um Cloudflare Worker (gratis).
+// Segredos (wrangler secret put): PUBLIC_KEY, BOT_TOKEN, APPLICATION_ID, DONO, AMIGOS, CANAL,
+// TUYA_ID, TUYA_SECRET, TUYA_DEVICE, HOST_TOKEN. Estado no KV "BOT".
+// Os hosts perguntam em /host a cada 30 s; o Worker nunca fala com o PC direto.
+
+const TUYA = 'https://openapi.tuyaus.com'
+const WATTS_PC_LIGADO = 20       // abaixo disso o PC esta desligado (a tomada fica em ~0-3 W)
+const ESPERA_USO = 120           // segundos entre dois /ligar ou /desligar da mesma pessoa
+const PEDIDO_VALE = 900          // pedido some depois de 15 min sem host buscar
+const HOST_VALE = 600            // sem noticia do host em 10 min: considera fechado
+const enc = new TextEncoder()
+
+const hex = (b) => [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, '0')).join('')
+const deHex = (s) => new Uint8Array(s.match(/../g).map((h) => parseInt(h, 16)))
+const json = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { 'content-type': 'application/json' } })
+const msg = (content, privada = false) => json({ type: 4, data: { content, flags: privada ? 64 : 0, allowed_mentions: { parse: [] } } })
+const dormir = (ms) => new Promise((r) => setTimeout(r, ms))
+
+async function assinaturaOk(req, corpo, env) {
+  const sig = req.headers.get('x-signature-ed25519'), ts = req.headers.get('x-signature-timestamp')
+  if (!sig || !ts || !/^[0-9a-f]{128}$/i.test(sig)) return false
+  const chave = await crypto.subtle.importKey('raw', deHex(env.PUBLIC_KEY), { name: 'Ed25519' }, false, ['verify'])
+  return crypto.subtle.verify('Ed25519', chave, deHex(sig), enc.encode(ts + corpo))
+}
+
+async function iguais(a, b) {
+  const [x, y] = [enc.encode(a), enc.encode(b)]
+  return x.length === y.length && crypto.subtle.timingSafeEqual(x, y)
+}
+
+// API da Tuya: assinatura HMAC-SHA256 de client_id + token + t + metodo/hash do corpo/caminho.
+async function tuya(env, metodo, caminho, corpo = '', token = '') {
+  const t = String(Date.now())
+  const hash = hex(await crypto.subtle.digest('SHA-256', enc.encode(corpo)))
+  const texto = `${env.TUYA_ID}${token}${t}${metodo}\n${hash}\n\n${caminho}`
+  const k = await crypto.subtle.importKey('raw', enc.encode(env.TUYA_SECRET), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign'])
+  const sign = hex(await crypto.subtle.sign('HMAC', k, enc.encode(texto))).toUpperCase()
+  const h = { client_id: env.TUYA_ID, sign, t, sign_method: 'HMAC-SHA256', 'content-type': 'application/json' }
+  if (token) h.access_token = token
+  const r = await (await fetch(TUYA + caminho, { method: metodo, headers: h, body: corpo || undefined })).json()
+  if (!r.success) throw new Error(`Tuya ${r.code}: ${r.msg}`)
+  return r.result
+}
+async function tomada(env) {
+  const token = (await tuya(env, 'GET', '/v1.0/token?grant_type=1')).access_token
+  const caminho = `/v1.0/iot-03/devices/${env.TUYA_DEVICE}`
+  const est = Object.fromEntries((await tuya(env, 'GET', `${caminho}/status`, '', token)).map((s) => [s.code, s.value]))
+  return {
+    ligada: est.switch_1 === true,
+    watts: (est.cur_power ?? 0) / 10,
+    mudar: (v) => tuya(env, 'POST', `${caminho}/commands`, JSON.stringify({ commands: [{ code: 'switch_1', value: v }] }), token),
+  }
+}
+
+// Lista de quem pode usar: fica no KV (muda por /adicionar e /remover). Na primeira vez vem do segredo AMIGOS.
+async function listaAmigos(env) {
+  const l = await env.BOT.get('amigos', 'json')
+  return l ?? (env.AMIGOS ?? '').split(',').map((s) => s.trim()).filter(Boolean)
+}
+
+async function hosts(env) {
+  const r = {}
+  for (const n of ['pc', 'mac']) {
+    const h = await env.BOT.get(`host:${n}`, 'json')
+    if (h && Date.now() - h.t < HOST_VALE * 1000) r[n] = h
+  }
+  return r
+}
+const pedir = (env, host, acao, quem) => env.BOT.put(`pedido:${host}`, JSON.stringify({ acao, quem, t: Date.now() }), { expirationTtl: PEDIDO_VALE })
+
+async function discord(env, caminho, metodo, corpo) {
+  const r = await fetch(`https://discord.com/api/v10${caminho}`, {
+    method: metodo, body: JSON.stringify(corpo),
+    // Sem User-Agent no formato do Discord a API recusa com 40333.
+    headers: { authorization: `Bot ${env.BOT_TOKEN}`, 'content-type': 'application/json', 'user-agent': 'DiscordBot (https://github.com/EnzoFerroni/minezada, 1.0)' },
+  })
+  if (!r.ok) throw new Error(`Discord ${r.status}: ${await r.text()}`)
+}
+const responderDepois = (env, i, content) =>
+  discord(env, `/webhooks/${env.APPLICATION_ID}/${i.token}/messages/@original`, 'PATCH', { content, allowed_mentions: { parse: [] } })
+
+// /ligar demora (Tuya + espera do rele): responde "pensando" e termina em segundo plano.
+async function ligar(env, i, quem) {
+  try {
+    const abertos = Object.entries(await hosts(env)).filter(([, h]) => h.rodando)
+    if (abertos.length) return await responderDepois(env, i, `O servidor ja esta aberto (${abertos[0][0]}).`)
+    const t = await tomada(env)
+    const pcVivo = (await hosts(env)).pc
+    if (pcVivo || (t.ligada && t.watts >= WATTS_PC_LIGADO)) {
+      // PC em uso: nunca corta a energia. Pergunta ao dono.
+      await discord(env, `/channels/${env.CANAL}/messages`, 'POST', {
+        content: `<@${env.DONO}>, <@${quem}> quer abrir o servidor e o PC esta ligado.`,
+        allowed_mentions: { users: [env.DONO] },
+        components: [{ type: 1, components: [
+          { type: 2, style: 3, label: 'Abrir no PC', custom_id: `abrir:pc:${quem}` },
+          { type: 2, style: 1, label: 'Abrir no Mac', custom_id: `abrir:mac:${quem}` },
+          { type: 2, style: 4, label: 'Recusar', custom_id: `recusar:${quem}` },
+        ] }],
+      })
+      return await responderDepois(env, i, 'O PC do dono esta em uso. Perguntei a ele no canal.')
+    }
+    await pedir(env, 'pc', 'ligar', quem)
+    if (t.ligada) { await t.mudar(false); await dormir(5000) }
+    await t.mudar(true)
+    await responderDepois(env, i, `<@${quem}> ligou o PC. O servidor abre em uns 5 minutos.`)
+  } catch (e) {
+    await responderDepois(env, i, `Deu erro: ${e.message}`).catch(() => {})
+  }
+}
+
+async function comando(env, i, ctx) {
+  const quem = i.member?.user?.id ?? i.user?.id
+  const dono = quem === env.DONO
+  const amigos = await listaAmigos(env)
+  const pode = dono || amigos.includes(quem)
+  if (!pode) return msg('Voce nao esta na lista do bot.', true)
+  if (i.channel_id !== env.CANAL) return msg(`Use o bot so no canal <#${env.CANAL}>.`, true)
+  const nome = i.data.name
+
+  if (nome === 'bloquear' || nome === 'liberar') {
+    if (!dono) return msg('So o dono usa este comando.', true)
+    if (nome === 'bloquear') await env.BOT.put('bloqueado', '1'); else await env.BOT.delete('bloqueado')
+    return msg(nome === 'bloquear' ? 'Bloqueado: ninguem abre o servidor pelo bot.' : 'Liberado.')
+  }
+  if (nome === 'adicionar' || nome === 'remover') {
+    if (!dono) return msg('So o dono usa este comando.', true)
+    const alvo = i.data.options?.find((o) => o.name === 'pessoa')?.value
+    if (!alvo || !/^\d{15,21}$/.test(alvo)) return msg('Escolha uma pessoa.', true)
+    if (alvo === env.DONO) return msg('O dono ja pode tudo.', true)
+    const nova = nome === 'adicionar' ? [...new Set([...amigos, alvo])] : amigos.filter((id) => id !== alvo)
+    await env.BOT.put('amigos', JSON.stringify(nova))
+    return msg(nome === 'adicionar' ? `<@${alvo}> agora pode usar o bot.` : `<@${alvo}> saiu da lista do bot.`)
+  }
+  if (nome === 'permissoes') {
+    const nomes = amigos.map((id) => `<@${id}>`).join(', ')
+    return msg([
+      `Dono: <@${env.DONO}> (todos os comandos, /bloquear, /liberar, fecha com gente depois de confirmar).`,
+      `Lista: ${nomes || 'ninguem'} (/ligar, /desligar so com o servidor vazio, /estado; 2 min entre comandos).`,
+      'O dono muda a lista com /adicionar e /remover.',
+    ].join('\n'), true)
+  }
+  if (nome === 'estado') {
+    const h = await hosts(env)
+    const abertos = Object.keys(h).filter((n) => h[n].rodando)
+    const t = await tomada(env).catch(() => null)
+    const pc = !t ? 'nao consegui ler a tomada' : t.ligada && t.watts >= WATTS_PC_LIGADO ? 'ligado' : 'desligado'
+    const bloq = (await env.BOT.get('bloqueado')) ? 'sim' : 'nao'
+    const gente = abertos.length && h[abertos[0]].jogadores >= 0 ? `, ${h[abertos[0]].jogadores} jogando` : ''
+    return msg(`Servidor: ${abertos.length ? 'aberto (' + abertos.join(', ') + gente + ')' : 'fechado'}. PC: ${pc}. Bloqueado: ${bloq}.`, true)
+  }
+
+  if (!dono) {
+    const chave = `uso:${quem}`
+    if (await env.BOT.get(chave)) return msg('Espere 2 minutos entre um comando e outro.', true)
+    await env.BOT.put(chave, '1', { expirationTtl: ESPERA_USO })
+  }
+  if (nome === 'ligar') {
+    if (await env.BOT.get('bloqueado')) return msg('O dono bloqueou o servidor por agora.', true)
+    ctx.waitUntil(ligar(env, i, quem))
+    return json({ type: 5 })
+  }
+  if (nome === 'desligar') {
+    const h = await hosts(env)
+    const alvo = Object.keys(h).find((n) => h[n].rodando)
+    if (!alvo) return msg('O servidor nao esta aberto.', true)
+    const n = h[alvo].jogadores ?? -1
+    if (!dono && n !== 0) return msg(n > 0 ? `Tem ${n} jogando agora. So fecha com o servidor vazio (ou pelo dono).` : 'Nao sei quantos estao jogando agora. Tente de novo em 2 minutos.', true)
+    // Dono com gente jogando: confirma antes, por botao que so ele ve.
+    if (n !== 0) return json({ type: 4, data: { flags: 64, content: n > 0 ? `Tem ${n} jogando. Fechar mesmo assim?` : 'Nao sei quantos estao jogando. Fechar mesmo assim?',
+      components: [{ type: 1, components: [{ type: 2, style: 4, label: 'Fechar mesmo assim', custom_id: `forcar:${alvo}` }] }] } })
+    await pedir(env, alvo, 'desligar', quem)
+    return msg(`<@${quem}> pediu para fechar o servidor${n > 0 ? ` com ${n} jogando` : ''}. Ele salva e fecha em ate 1 minuto.`)
+  }
+  return msg('Comando desconhecido.', true)
+}
+
+async function botao(env, i) {
+  const quem = i.member?.user?.id ?? i.user?.id
+  if (quem !== env.DONO) return msg('So o dono responde isto.', true)
+  const partes = i.data.custom_id.split(':')
+  if (partes[0] === 'forcar') {
+    if (partes[1] !== 'pc' && partes[1] !== 'mac') return msg('Botao invalido.', true)
+    await pedir(env, partes[1], 'forcar', quem)
+    return json({ type: 7, data: { content: 'Pedido enviado: o servidor salva e fecha em ate 1 minuto.', components: [] } })
+  }
+  if (partes[0] === 'recusar') return json({ type: 7, data: { content: `O dono recusou o pedido de <@${partes[1]}>.`, components: [], allowed_mentions: { parse: [] } } })
+  const [, host, pediu] = partes
+  if (host !== 'pc' && host !== 'mac') return msg('Botao invalido.', true)
+  await pedir(env, host, 'ligar', pediu)
+  return json({ type: 7, data: { content: `Abrindo no ${host.toUpperCase()} (pedido de <@${pediu}>). Uns 5 minutos.`, components: [], allowed_mentions: { parse: [] } } })
+}
+
+// Host pergunta: ?nome=pc|mac&rodando=0|1&jogadores=N (-1 = nao sabe). Resposta: {"acao": "ligar" | "desligar" | "forcar" | null}.
+// "desligar" o host so cumpre com 0 jogadores; "forcar" (so o dono) fecha mesmo com gente.
+async function host(req, env) {
+  const auth = req.headers.get('authorization') ?? ''
+  if (!(await iguais(auth, `Bearer ${env.HOST_TOKEN}`))) return json({ erro: 'sem permissao' }, 401)
+  const u = new URL(req.url)
+  const nome = u.searchParams.get('nome')
+  if (nome !== 'pc' && nome !== 'mac') return json({ erro: 'nome' }, 400)
+  const rodando = u.searchParams.get('rodando') === '1'
+  const n = parseInt(u.searchParams.get('jogadores') ?? '', 10)
+  const jogadores = Number.isInteger(n) && n >= 0 ? n : -1
+  // KV gratis tem 1000 gravacoes por dia: so grava quando muda ou a cada 5 min.
+  const antes = await env.BOT.get(`host:${nome}`, 'json')
+  if (!antes || antes.rodando !== rodando || antes.jogadores !== jogadores || Date.now() - antes.t > 300000) {
+    await env.BOT.put(`host:${nome}`, JSON.stringify({ t: Date.now(), rodando, jogadores }), { expirationTtl: HOST_VALE })
+  }
+  const p = await env.BOT.get(`pedido:${nome}`, 'json')
+  if (p) await env.BOT.delete(`pedido:${nome}`)
+  return json({ acao: p?.acao ?? null, quem: p?.quem ?? null })
+}
+
+export default {
+  async fetch(req, env, ctx) {
+    const u = new URL(req.url)
+    if (u.pathname === '/host' && req.method === 'GET') return host(req, env)
+    if (u.pathname !== '/' || req.method !== 'POST') return new Response('', { status: 404 })
+    const corpo = await req.text()
+    if (!(await assinaturaOk(req, corpo, env))) return new Response('assinatura invalida', { status: 401 })
+    const i = JSON.parse(corpo)
+    if (i.type === 1) return json({ type: 1 })
+    if (i.type === 2) return comando(env, i, ctx)
+    if (i.type === 3) return botao(env, i)
+    return new Response('', { status: 400 })
+  },
+}
