@@ -1,7 +1,7 @@
 # Liga o host ao bot do Discord: a cada 30 s pergunta ao Worker se ha pedido para esta maquina.
 # "ligar" abre o iniciar.ps1 -Auto; "desligar" (so com 0 jogadores) ou "forcar" (dono) grava pedido.txt no Drive.
 # Roda escondido pela tarefa "Minezada bot" ao entrar no Windows. Le URL e HOST_TOKEN de segredos/bot-host.txt.
-param([int]$Porta = 25565)
+param([int]$Porta = 25565, [string]$Tunel = 'https://mc.minezada.dpdns.org')
 $ErrorActionPreference = 'Stop'
 [Net.ServicePointManager]::SecurityProtocol = 'Tls12'
 $root = Split-Path $PSScriptRoot
@@ -12,6 +12,10 @@ if (-not $sync) { throw 'config.env sem SYNC_DIR.' }
 $log = Join-Path $root 'server\logs\bot.log'
 New-Item -ItemType Directory -Force (Split-Path $log) | Out-Null
 
+# PC voltou de uma queda com a trava ainda em nome dele: a sessao caiu sem stop, entao reabre o servidor (uma vez so).
+# Espera 3 min para o Drive sincronizar a trava e so abre se o tunel disser que nao ha servidor em outra maquina.
+$ligado = Get-Date
+$conferiuQueda = $false
 while ($true) {
     try {
         $seg = @{}
@@ -28,6 +32,20 @@ while ($true) {
             if ($ult -and $ult.Line -match ' (\d\d:\d\d:\d\d)[.,]\d+\]') {
                 $idade = ((Get-Date) - [datetime]::ParseExact($Matches[1], 'HH:mm:ss', $null)).TotalSeconds
                 if ($idade -ge 0 -and $idade -le 200) { $jogadores = [int]$ult.Matches[0].Groups[1].Value }
+            }
+        }
+        if (-not $conferiuQueda -and ((Get-Date) - $ligado).TotalMinutes -ge 3) {
+            $trava = "$(Get-Content (Join-Path $sync 'host.lock') -Raw -ErrorAction SilentlyContinue)".Trim()
+            $abrindo = Get-CimInstance Win32_Process -Filter "Name='powershell.exe'" | Where-Object { $_.CommandLine -match 'iniciar\.ps1' }
+            if ($trava -ne $env:COMPUTERNAME -or $rodando -or $abrindo) { $conferiuQueda = $true }
+            else {
+                # 101 = servidor aberto em algum lugar; 5xx = tunel sem servidor; outro (sem internet): tenta na proxima volta.
+                $codigo = & curl.exe -s -o NUL -m 8 --http1.1 -w '%{http_code}' -H 'Connection: Upgrade' -H 'Upgrade: websocket' -H 'Sec-WebSocket-Version: 13' -H 'Sec-WebSocket-Key: bWluZXphZGEtdGVzdGUtMQ==' $Tunel
+                if ($codigo -match '^(101|5\d\d)$') { $conferiuQueda = $true }
+                if ($codigo -match '^5\d\d$') {
+                    Add-Content $log "$(Get-Date -Format s) a sessao caiu sem stop: reabrindo o servidor"
+                    Start-Process powershell -ArgumentList '-ExecutionPolicy', 'Bypass', '-File', (Join-Path $root 'scripts\iniciar.ps1'), '-Auto'
+                }
             }
         }
         $r = Invoke-RestMethod "$($seg.URL)/host?nome=pc&rodando=$([int]$rodando)&pronto=$([int]$pronto)&jogadores=$jogadores" -Headers @{ Authorization = "Bearer $($seg.HOST_TOKEN)" } -TimeoutSec 20

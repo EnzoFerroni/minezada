@@ -1,10 +1,15 @@
+import java.io.ByteArrayInputStream;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
+import java.nio.ByteBuffer;
+import java.nio.channels.FileChannel;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
+import java.nio.file.NoSuchFileException;
 import java.nio.file.Path;
 import java.nio.file.StandardCopyOption;
+import java.nio.file.StandardOpenOption;
 import java.security.MessageDigest;
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
@@ -14,7 +19,10 @@ import java.util.List;
 import java.util.Map;
 import java.util.TreeMap;
 import java.util.stream.Stream;
+import java.util.zip.GZIPInputStream;
+import java.util.zip.InflaterInputStream;
 import java.util.zip.ZipEntry;
+import java.util.zip.ZipFile;
 import java.util.zip.ZipInputStream;
 import java.util.zip.ZipOutputStream;
 
@@ -26,6 +34,10 @@ import java.util.zip.ZipOutputStream;
 // confere cada arquivo contra ela. Arquivo faltando ou diferente = o Drive ainda nao sincronizou: sai com 3 e o
 // DESTINO nao fica pela metade. O baixar copia da PASTA_DO_SERVIDOR o que ja estiver igual (baixa so o que mudou).
 // O enviar move a versao antiga de cada arquivo trocado ou apagado para backups/espelho-AAAAMMDD-HHMM (3 ficam).
+// Com o servidor ligado, o iniciar tambem roda o enviar para server/.espelho a cada 10 minutos (copia da sessao). Depois
+// de uma queda, antes de abrir o mundo local:
+//   java scripts/MundoDrive.java conferir PASTA_DO_SERVIDOR PASTA_DO_ESPELHO
+// troca so os arquivos estragados pela versao do espelho; os estragados ficam em corrompidos/AAAAMMDD-HHMMSS.
 // Cada conteudo vai em mundo/obj/<sha256> (region, entities e poi) e os arquivos pequenos juntos em um
 // obj/<sha256>.zip: nada e reescrito com o mesmo nome (o Drive do Mac chegou a servir a versao velha de um arquivo
 // trocado por outro de mesmo tamanho).
@@ -43,8 +55,11 @@ public class MundoDrive {
         else if (args.length >= 3 && args[0].equals("baixar")) {
             System.exit(baixar(Path.of(args[1]), Path.of(args[2]), args.length > 3 ? Path.of(args[3]) : null));
         }
+        else if (args.length == 3 && args[0].equals("conferir")) {
+            conferir(Path.of(args[1]), Path.of(args[2]));
+        }
         else {
-            System.err.println("uso: enviar SERVIDOR DRIVE | baixar DRIVE DESTINO [SERVIDOR]");
+            System.err.println("uso: enviar SERVIDOR DRIVE | baixar DRIVE DESTINO [SERVIDOR] | conferir SERVIDOR ESPELHO");
             System.exit(2);
         }
     }
@@ -61,7 +76,13 @@ public class MundoDrive {
 
         for (String rel : listar(server)) {
             Path de = server.resolve(rel);
-            Item item = new Item(sha(de), Files.size(de));
+            Item item;
+            try {
+                item = new Item(sha(de), Files.size(de));
+            }
+            catch (NoSuchFileException e) {
+                continue;  // apagado com o servidor ligado, entre a listagem e a leitura
+            }
             agora.put(rel, item);
             if (!grande(rel)) {
                 pequenoMudou |= !item.equals(antes.get(rel));
@@ -72,8 +93,11 @@ public class MundoDrive {
                 continue;
             }
             Path tmp = obj.resolve(item.sha() + ".tmp");
-            Files.copy(de, tmp, StandardCopyOption.REPLACE_EXISTING);
-            Files.move(tmp, para, StandardCopyOption.REPLACE_EXISTING);
+            // O sha da lista e o do que foi copiado: com o servidor ligado, o arquivo pode mudar depois da primeira leitura.
+            item = new Item(copiar(de, tmp), Files.size(tmp));
+            agora.put(rel, item);
+            gravar(tmp);
+            Files.move(tmp, obj.resolve(item.sha()), StandardCopyOption.REPLACE_EXISTING);
             enviados += item.tamanho();
         }
         for (String rel : antes.keySet()) {
@@ -84,17 +108,30 @@ public class MundoDrive {
         String zipSha = zipAntes;
         if (pequenoMudou) {
             Path tmp = obj.resolve("pequenos.tmp");
+            List<String> sumiram = new ArrayList<>();
             try (ZipOutputStream z = new ZipOutputStream(Files.newOutputStream(tmp))) {
                 for (Map.Entry<String, Item> e : agora.entrySet()) {
                     if (grande(e.getKey())) {
                         continue;
                     }
+                    // Le uma vez so: a lista e o zip ficam com o mesmo conteudo.
+                    byte[] b;
+                    try {
+                        b = Files.readAllBytes(server.resolve(e.getKey()));
+                    }
+                    catch (NoSuchFileException x) {
+                        sumiram.add(e.getKey());
+                        continue;
+                    }
+                    e.setValue(new Item(sha(b), b.length));
                     z.putNextEntry(new ZipEntry(e.getKey()));
-                    Files.copy(server.resolve(e.getKey()), z);
+                    z.write(b);
                     z.closeEntry();
                     enviados += e.getValue().tamanho();
                 }
             }
+            sumiram.forEach(agora::remove);
+            gravar(tmp);
             zipSha = sha(tmp);
             Files.move(tmp, obj.resolve(zipSha + ".zip"), StandardCopyOption.REPLACE_EXISTING);
         }
@@ -104,6 +141,7 @@ public class MundoDrive {
         agora.forEach((rel, i) -> sb.append(i.sha()).append(' ').append(i.tamanho()).append(' ').append(rel).append('\n'));
         Path tmp = sync.resolve("mundo.lista.tmp");
         Files.writeString(tmp, sb, StandardCharsets.UTF_8);
+        gravar(tmp);
         Files.move(tmp, lista, StandardCopyOption.REPLACE_EXISTING);
 
         // Conteudo que nenhuma lista usa mais (e o espelho de antes do obj/) vai para o backup: mover so renomeia.
@@ -192,6 +230,117 @@ public class MundoDrive {
         Files.move(parte, destino);
         System.out.printf("Mundo baixado: %d MB vieram do Drive.%n", baixados >> 20);
         return 0;
+    }
+
+    static void conferir(Path server, Path sync) throws Exception {
+        Path lista = sync.resolve("mundo.lista"), obj = sync.resolve("mundo/obj");
+        Map<String, Item> itens = ler(lista);
+        String zipSha = pequenos(lista);
+        Path guarda = server.resolve("corrompidos").resolve(LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyyMMdd-HHmmss")));
+        List<String> todos = listar(server);
+        List<String> ruins = todos.parallelStream().filter(rel -> {
+            try {
+                return estragado(rel, Files.readAllBytes(server.resolve(rel)));
+            }
+            catch (IOException e) {
+                return true;
+            }
+        }).toList();
+        int trocados = 0;
+        for (String rel : ruins) {
+            Item bom = itens.get(rel);
+            byte[] b = null;
+            if (bom != null && grande(rel) && Files.isRegularFile(obj.resolve(bom.sha()))) {
+                b = Files.readAllBytes(obj.resolve(bom.sha()));
+            }
+            else if (bom != null && !grande(rel) && zipSha != null && Files.isRegularFile(obj.resolve(zipSha + ".zip"))) {
+                try (ZipFile z = new ZipFile(obj.resolve(zipSha + ".zip").toFile())) {
+                    ZipEntry e = z.getEntry(rel);
+                    b = e == null ? null : z.getInputStream(e).readAllBytes();
+                }
+                catch (IOException e) {
+                    b = null;
+                }
+            }
+            if (b == null || !sha(b).equals(bom.sha()) || estragado(rel, b)) {
+                System.out.println("AVISO: " + rel + " esta estragado e nao ha copia boa no espelho; ficou como estava.");
+                continue;
+            }
+            // Grava a copia boa ao lado antes de tirar a estragada: outra queda aqui nao deixa o mundo sem o arquivo.
+            Path alvo = server.resolve(rel), novo = alvo.resolveSibling(alvo.getFileName() + ".novo");
+            Files.write(novo, b);
+            gravar(novo);
+            Files.createDirectories(guarda.resolve(rel).getParent());
+            Files.copy(alvo, guarda.resolve(rel), StandardCopyOption.REPLACE_EXISTING);
+            Files.move(novo, alvo, StandardCopyOption.REPLACE_EXISTING);
+            System.out.println("Recuperado do espelho: " + rel);
+            trocados++;
+        }
+        System.out.println("Mundo conferido: " + todos.size() + " arquivos, " + ruins.size() + " estragados, " + trocados + " recuperados.");
+    }
+
+    // Estragado = cheio de zeros (queda de energia), .dat comprimido que nao abre ou region com pedaco que nao abre.
+    static boolean estragado(String rel, byte[] b) {
+        if (grande(rel) && rel.endsWith(".mca")) {
+            return regiaoEstragada(b);
+        }
+        // Vazio ou so zeros vale para .dat e .json: o .slvlr do Sable sem nada dentro e cheio de zeros mesmo.
+        boolean zeros = rel.endsWith(".dat") || rel.endsWith(".json");
+        for (int i = 0; i < b.length && zeros; i++) {
+            zeros = b[i] == 0;
+        }
+        return zeros || b.length > 1 && b[0] == 0x1f && b[1] == (byte) 0x8b && !abre(1, b, 0, b.length);
+    }
+
+    // Formato Anvil: 1024 posicoes (setor e quantidade de setores de 4 KB) e, em cada pedaco, tamanho, compressao e dados.
+    static boolean regiaoEstragada(byte[] b) {
+        if (b.length == 0) {
+            return false;
+        }
+        if (b.length < 8192) {
+            return true;
+        }
+        ByteBuffer d = ByteBuffer.wrap(b);
+        boolean algum = false;
+        for (int i = 0; i < 1024; i++) {
+            int pos = d.getInt(i * 4);
+            if (pos == 0) {
+                continue;
+            }
+            algum = true;
+            long inicio = (pos >>> 8) * 4096L;
+            if (inicio < 8192 || inicio + 5 > b.length) {
+                return true;
+            }
+            int tam = d.getInt((int) inicio), tipo = b[(int) inicio + 4] & 0xff;
+            if (tam < 1 || inicio + 4 + tam > b.length || tam + 4 > (pos & 0xff) * 4096) {
+                return true;
+            }
+            // 1 gzip, 2 zlib; 3 sem compressao, 4 LZ4 e 128 (pedaco em .mcc) ficam so com a conferencia do tamanho.
+            if (tipo == 0 || (tipo == 1 || tipo == 2) && !abre(tipo, b, (int) inicio + 5, tam - 1)) {
+                return true;
+            }
+        }
+        // Tabela zerada em arquivo com pedacos: o cabecalho (ou o arquivo todo) se perdeu na queda.
+        return !algum && b.length > 8192;
+    }
+
+    static boolean abre(int tipo, byte[] b, int inicio, int tam) {
+        InputStream in = new ByteArrayInputStream(b, inicio, tam);
+        try (InputStream z = tipo == 1 ? new GZIPInputStream(in) : new InflaterInputStream(in)) {
+            z.transferTo(OutputStream.nullOutputStream());
+            return true;
+        }
+        catch (IOException e) {
+            return false;
+        }
+    }
+
+    // Espera o disco gravar: sem isto uma queda de energia deixa o arquivo com o nome certo e cheio de zeros.
+    static void gravar(Path p) throws IOException {
+        try (FileChannel c = FileChannel.open(p, StandardOpenOption.WRITE)) {
+            c.force(true);
+        }
     }
 
     // sha do zip dos arquivos pequenos (primeira linha da lista); null em lista de antes do obj/.
@@ -294,6 +443,10 @@ public class MundoDrive {
             }
         }
         return HexFormat.of().formatHex(md.digest());
+    }
+
+    static String sha(byte[] b) throws Exception {
+        return HexFormat.of().formatHex(MessageDigest.getInstance("SHA-256").digest(b));
     }
 
     static String sha(Path p) throws Exception {
