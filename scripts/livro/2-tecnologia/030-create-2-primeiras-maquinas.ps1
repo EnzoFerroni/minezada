@@ -22,7 +22,7 @@
         'Jogue um lingote de ferro no depósito sob a prensa. Faça bastante: as chapas são a base do Create.'
         ''
         'Objetivo: 16 chapas de ferro.'
-    ); item = 'create:iron_sheet'; q = 16; p = 'minecraft:iron_ingot'; n = 16 }
+    ); item = 'create:iron_sheet'; q = 16 }
     @{ t = 'Chapa de ouro'; depois = 'Chapa de ferro'; opcional = $true; d = @(
         'A chapa de ouro serve no &emecanismo de precisão&r, lá na era do latão.'
         ''
@@ -41,7 +41,9 @@
         'Objetivo: 2 funis.'
     ); item = 'create:andesite_funnel'; q = 2 }
     @{ t = 'Calha'; depois = 'Funil'; d = @(
-        'A &ecalha&r é um cano de itens: leva para baixo e, com giro, também para cima.'
+        'A &ecalha&r é um cano de itens: leva para baixo sozinha.'
+        ''
+        'Para subir itens por ela, coloque um &eventilador&r em cima ou embaixo, soprando para cima.'
         ''
         'Objetivo: 4 calhas.'
     ); item = 'create:chute'; q = 4 }
@@ -86,7 +88,9 @@
         'Objetivo: fazer uma super cola.'
     ); item = 'create:super_glue' }
     @{ t = 'Pistão mecânico'; depois = 'Cola'; d = @(
-        'O &epistão mecânico&r empurra uma estrutura inteira para a frente e para trás. Use &eextensões de pistão&r para ir mais longe.'
+        'O &epistão mecânico&r empurra uma estrutura inteira para a frente e para trás.'
+        ''
+        'Coloque &eextensões de pistão&r atrás dele para funcionar: sem elas o pistão não se move, e o tamanho da fila define o alcance.'
         ''
         'Objetivo: fazer um pistão mecânico.'
     ); item = 'create:mechanical_piston' }

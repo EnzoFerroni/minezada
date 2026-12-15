@@ -20,12 +20,14 @@
         'Objetivo: 4 tanques.'
     ); item = 'create:fluid_tank'; q = 4 }
     @{ t = 'Bico'; depois = 'Bomba'; d = @(
-        'O &ebico&r enche itens com líquido: garrafas, baldes e receitas especiais no depósito.'
+        'O &ebico&r recebe fluido por cano e enche garrafas, baldes e receitas especiais em cima de um depósito ou esteira.'
         ''
         'Objetivo: fazer um bico.'
     ); item = 'create:spout' }
     @{ t = 'Ralo'; depois = 'Bomba'; d = @(
-        'O &eralo&r esvazia itens com líquido (baldes, poções) jogados nele.'
+        'O &eralo&r tira líquidos de baldes, garrafas e poções.'
+        ''
+        'Clique nele com o item na mão ou passe os itens pela lateral usando esteira ou funil.'
         ''
         'Objetivo: fazer um ralo.'
     ); item = 'create:item_drain' }
@@ -40,9 +42,9 @@
         'Objetivo: fazer uma válvula.'
     ); item = 'create:fluid_valve' }
     @{ t = 'Caldeira'; depois = @('Tanque', 'Bomba'); d = @(
-        'Uma &ecaldeira&r é um tanque com um &equeimador de blaze&r embaixo. Bombeie &eágua&r para dentro e ela vira vapor.'
+        'Uma &ecaldeira&r precisa de pelo menos &e4 tanques&r juntos com &equeimadores de blaze&r embaixo. Bombeie &bágua&r para dentro e ela vira vapor.'
         ''
-        'Olhe a caldeira com os óculos: ela diz quanto calor falta.'
+        'Olhe a caldeira com os óculos: ela mostra se falta água, tamanho ou calor.'
         ''
         'Objetivo: montar uma caldeira com água e clicar em &aConcluir&r.'
     ) }
@@ -59,7 +61,9 @@
         'Objetivo: fazer um apito de vapor.'
     ); item = 'create:steam_whistle' }
     @{ t = 'Chocolate e mel'; depois = 'Bico'; opcional = $true; d = @(
-        'O Create tem &echocolate&r e &emel&r líquidos. O bico cobre doces com eles: veja no JEI.'
+        'O Create tem &bchocolate&r e &bmel&r líquidos: o &ebico&r cobre doces com eles, e a barra sai compactando &bchocolate&r na &ebacia&r com a &eprensa&r.'
+        ''
+        'Aperte &eR&r no item para ver a receita.'
         ''
         'Objetivo: 4 barras de chocolate.'
     ); item = 'create:bar_of_chocolate'; q = 4 }

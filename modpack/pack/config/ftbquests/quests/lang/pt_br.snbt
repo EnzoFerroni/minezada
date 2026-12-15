@@ -21,13 +21,13 @@
 	quest.328911F1307CE659.title: "Pedra"
 	quest.328911F1307CE659.quest_desc: ["Cave um pouco para baixo com a picareta: embaixo da terra tem &epedra&r. Quebrada, ela vira &epedregulho&r.", "", "Objetivo: 16 pedregulhos."]
 	quest.3778D861B0A78464.title: "Ferramentas de pedra"
-	quest.3778D861B0A78464.quest_desc: ["Troque as tábuas por pedregulho na receita: a &epicareta de pedra&r dura mais e quebra minério de ferro.", "", "Faça também uma &eespada&r de pedra. Ela vai ajudar à noite.", "", "Objetivo: fazer a picareta de pedra."]
+	quest.3778D861B0A78464.quest_desc: ["Troque as tábuas por pedregulho na receita: a &epicareta de pedra&r dura mais e quebra minério de ferro.", "", "Objetivo: fazer a picareta de pedra."]
 	quest.6870EFBC745808BA.title: "Fornalha"
 	quest.6870EFBC745808BA.quest_desc: ["Oito pedregulhos em volta da mesa (meio vazio) fazem a &efornalha&r. Ela cozinha comida e derrete minério.", "", "Em cima vai o que você quer cozinhar, embaixo o combustível (madeira, carvão).", "", "Objetivo: fazer a fornalha."]
 	quest.5770D4CC48C8D1F0.title: "Luz"
 	quest.5770D4CC48C8D1F0.quest_desc: ["&eCarvão&r (minério preto na pedra) mais um graveto fazem 4 &etochas&r. Sem carvão? Queime um tronco na fornalha: vira &ecarvão vegetal&r, que serve igual.", "", "Monstros nascem no &eescuro&r. Tochas em volta da casa deixam tudo mais seguro.", "", "Objetivo: 16 tochas."]
 	quest.75C6A942B9834C37.title: "Comida"
-	quest.75C6A942B9834C37.quest_desc: ["A barra de &ecoxinhas&r embaixo é a fome. Com fome zerada, você perde vida.", "", "Carne de vaca, porco e galinha, cozida na fornalha, alimenta bem. Segure o botão direito com a comida na mão para comer.", "", "Objetivo: comer algo e clicar em &aConcluir&r."]
+	quest.75C6A942B9834C37.quest_desc: ["A barra de &ecoxinhas&r embaixo é a fome. Com fome zerada, você perde vida.", "", "Frutas, pão ou carne (cozida quando você fizer uma fornalha) enchem a fome. Segure o botão direito com a comida na mão para comer.", "", "Objetivo: comer algo e clicar em &aConcluir&r."]
 	quest.66525CADB258159E.title: "Um baú"
 	quest.66525CADB258159E.quest_desc: ["Oito tábuas em volta da mesa fazem um &ebaú&r. Guarde nele o que não cabe no inventário.", "", "Objetivo: fazer um baú."]
 	quest.40F5CB853E71DE80.title: "Dormir"
@@ -198,7 +198,7 @@
 	quest.0DECF1890C3ABC0D.quest_subtitle: "Melhoria de coleta"
 	quest.0DECF1890C3ABC0D.quest_desc: ["O &eMódulo de Coleta&r leva o que você pega do chão &adireto para a mochila&r. Receita: base do módulo, êmbolo pegajoso, redstone e fios (aperte &eR&r para ver).", "Dá para escolher o que ele pega em uma lista de filtro.", "", "Objetivo: 1 melhoria de coleta."]
 	quest.27310D6F4793230C.title: "Ímã"
-	quest.27310D6F4793230C.quest_desc: ["O &eMódulo de Ímã&r puxa itens de longe para a mochila. Ótimo para minerar e caçar.", "", "Objetivo: 1 melhoria de ímã."]
+	quest.27310D6F4793230C.quest_desc: ["O &eMódulo de Ímã&r puxa itens de longe direto para a mochila, sendo uma evolução do &eMódulo de Coleta&r.", "", "Ele é ótimo para minerar e caçar. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 melhoria de ímã."]
 	quest.4CDCCCF2E465DD33.title: "Comer sozinho"
 	quest.4CDCCCF2E465DD33.quest_desc: ["O &eMódulo de Alimentação&r dá de comer com a comida que está na mochila. Receita: base do módulo, maçã dourada, cenoura dourada e pérola do Ender (aperte &eR&r para ver o resto).", "", "Objetivo: 1 melhoria de alimentação."]
 	quest.69D979A64EB526B8.title: "Compactar"
@@ -231,14 +231,14 @@
 	quest.28315E407FFFB7DB.title: "Terminal com mesa"
 	quest.28315E407FFFB7DB.quest_desc: ["O &eTerminal de Criação&r junta o terminal com uma mesa de trabalho. Receita: terminal de armazenamento, 4 diamantes e 4 mesas de trabalho (aperte &eR&r).", "", "Objetivo: 1 terminal de criação."]
 	quest.28915A92C10ED59B.title: "Terminal sem fio"
-	quest.28915A92C10ED59B.quest_desc: ["O &eTerminal Sem Fio&r aumenta o alcance para abrir o terminal da rede. Passe o mouse sobre ele para ver o alcance.", "A tecla &eAlt + B&r abre o terminal. A versão avançada se liga a um terminal com Shift e botão direito nele.", "", "Objetivo: 1 terminal sem fio."]
+	quest.28915A92C10ED59B.quest_desc: ["O &eTerminal Sem Fio&r aumenta a distância de onde você consegue abrir o terminal da rede. Passe o mouse sobre ele para ver o alcance.", "", "A versão avançada (&eAdvanced Wireless Terminal&r) se liga a um terminal com &eShift + botão direito&r e abre por uma tecla configurada em &eControles&r. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 terminal sem fio."]
 	quest.1B1BEDBFE4FA66B9.title: "Barril de ferro"
-	quest.1B1BEDBFE4FA66B9.quest_desc: ["Barris e baús do Sophisticated Storage sobem de nível: cobre, ferro, ouro, diamante e netherita. O barril de ferro leva 8 barras de ferro em volta de um barril comum.", "", "Objetivo: 1 barril de ferro."]
+	quest.1B1BEDBFE4FA66B9.quest_desc: ["Barris e baús do Sophisticated Storage sobem de nível: cobre, ferro, ouro, diamante e netherita.", "", "O barril de ferro precisa de um barril do próprio &eSophisticated Storage&r como base (um barril comum precisa ser combinado com uma alavanca antes). Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 barril de ferro."]
 	quest.6B8BC4BEE714B52B.title: "Fita de mudança"
 	quest.6B8BC4BEE714B52B.quest_desc: ["A &eFita de Empacotamento&r serve para mudar um baú ou barril de lugar com os itens dentro. Ótimo para mudar de casa. Receita: 1 bola de gosma e 1 papel.", "", "Objetivo: 1 fita de empacotar."]
 	quest.7C9F822A0A6B37E5.title: "Controlador"
 	quest.7C9F822A0A6B37E5.quest_subtitle: "Organiza tudo sozinho"
-	quest.7C9F822A0A6B37E5.quest_desc: ["O &eControlador de Armazenamento&r junta os baús e barris dentro do alcance dele: coloque itens nele e eles vão para onde cabem. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 controlador."]
+	quest.7C9F822A0A6B37E5.quest_desc: ["O &eControlador de Armazenamento&r gerencia os baús e barris conectados a ele em sequência (encostados uns nos outros ou ligados com &eStorage Connector&r).", "", "Coloque itens no controlador para guardá-los automaticamente onde houver espaço. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 controlador."]
 	quest.02E8329E24B3169C.title: "Baú de diamante"
 	quest.02E8329E24B3169C.quest_desc: ["Os baús do Iron Chests vão do ferro ao &ediamante&r, depois &ecristal&r e &eobsidiana&r. O de diamante sai do de ouro (aperte &eR&r para ver).", "", "Objetivo: 1 baú de diamante."]
 	quest.6564B0FD60FACAA9.title: "Melhorar baú colocado"
@@ -470,7 +470,7 @@
 	quest.29A58947F00C532A.quest_subtitle: "Serene Seasons"
 	quest.29A58947F00C532A.quest_desc: ["O mundo tem &eprimavera, verão, outono e inverno&r. As plantas só crescem bem em certas estações: passe o mouse na semente para ver quais.", "", "Truque: um bloco de &evidro&r em cima da plantação (estufa) deixa ela crescer o ano todo.", "", "O &eCalendário&r mostra a estação. Receita: 1 relógio no meio e 8 papéis em volta.", "", "Objetivo: fazer 1 Calendário."]
 	quest.0BB16937B3652041.title: "Sensor de estação"
-	quest.0BB16937B3652041.quest_desc: ["O &eSensor de estações&r manda sinal de redstone conforme a estação. Serve para ligar luzes ou máquinas na época certa.", "", "Receita: precisa de 1 Calendário, 3 vidros, 2 quartzos e 3 lajes de pedra. Aperte &eR&r para ver.", "", "Objetivo: fazer 1 Sensor de estações."]
+	quest.0BB16937B3652041.quest_desc: ["O &eSensor de estações&r manda sinal de redstone conforme a estação. Serve para ligar luzes ou máquinas na época certa.", "", "Aperte &eR&r no &eSensor de estações&r para ver a receita.", "", "Objetivo: fazer 1 Sensor de estações."]
 	quest.51DB0E522BDF02BD.title: "Faca"
 	quest.51DB0E522BDF02BD.quest_subtitle: "Farmer's Delight"
 	quest.51DB0E522BDF02BD.quest_desc: ["A cozinha do &eFarmers Delight&r começa com uma &efaca&r. A mais simples é a &eFaca de sílex&r: na mesa de trabalho, 1 sílex em cima de 1 graveto.", "", "Quebre &egrama alta&r, trigo maduro ou arroz maduro com a faca para ter chance de ganhar &aPalha&r. Com a mão não cai.", "", "Aperte &eR&r na faca para ver a receita no JEI.", "", "Objetivo: fazer 1 Faca de sílex."]
@@ -482,7 +482,7 @@
 	quest.17489CD6E3FA0B0C.quest_subtitle: "A panela"
 	quest.17489CD6E3FA0B0C.quest_desc: ["A &ePanela&r cozinha vários ingredientes juntos e precisa de calor embaixo dela. Serve o &eFogão&r, a magma ou um caldeirão de lava.", "", "Para fazer: 1 pá de madeira, 1 balde de água, tijolos e barras de ferro. Aperte &eR&r na Panela para ver o desenho.", "", "Abra a Panela, ponha os ingredientes e, se a receita pedir, uma tigela ou garrafa no espaço de recipiente.", "", "Quebrou a Panela com comida dentro? A comida vai junto no item.", "", "Objetivo: fazer 1 Panela."]
 	quest.515FAAC871994F1F.title: "Frigideira"
-	quest.515FAAC871994F1F.quest_desc: ["A &eFrigideira&r frita uma comida por vez. Receita: 4 barras de ferro e 1 tijolo na mesa de trabalho (aperte &eR&r para ver).", "", "Ela precisa de calor embaixo, como o &eFogão&r. Coloque-a em cima, abra e ponha a comida.", "", "Objetivo: fazer 1 Frigideira."]
+	quest.515FAAC871994F1F.quest_desc: ["A &eFrigideira&r frita uma comida por vez. Aperte &eR&r no item para ver a receita.", "", "Ela precisa de calor embaixo, como o &eFogão&r. Coloque ela em cima e clique com o botão direito segurando a comida.", "", "Objetivo: fazer 1 Frigideira."]
 	quest.13DD88CFBFBD1E94.title: "Banquete"
 	quest.13DD88CFBFBD1E94.quest_desc: ["Alguns pratos grandes viram um &ebloco&r para dividir. O &eFrango recheado&r pede cebola, ovo, pão, 2 cenouras, frango assado, 2 batatas assadas e uma tigela.", "", "Coloque o bloco na mesa e clique com uma &etigela&r vazia para servir uma porção.", "", "Aperte &eR&r no item para ver todos os ingredientes.", "", "Objetivo: fazer 1 Frango recheado."]
 	quest.7A31D924FF08504B.title: "Terra rica"
@@ -492,9 +492,9 @@
 	quest.5EFEF7CE6259DFCE.quest_desc: ["Plante um cogumelo no &eSolo rico&r em lugar escuro: ele pode virar uma &eColônia de cogumelos&r.", "", "Use a &etesoura&r na colônia para colher sem destruir.", "", "Não deu certo? Escureça o lugar e aperte &eU&r na colônia no JEI para ver como ela aparece.", "", "Objetivo: ter 1 Colônia de cogumelos marrons."]
 	quest.6DD672512943E5B2.title: "Arroz e tomate"
 	quest.6DD672512943E5B2.quest_subtitle: "Plantas diferentes"
-	quest.6DD672512943E5B2.quest_desc: ["O &eArroz&r se planta na terra &edebaixo de água rasa&r: ponha a semente no fundo de um espaço com 1 bloco de água.", "", "Colha quando estiver crescido e ganhe também palha com a faca.", "", "Objetivo: 4 Arroz."]
+	quest.6DD672512943E5B2.quest_desc: ["Ache &eArroz&r selvagem em poças de pântanos e selvas, ou em baús.", "", "O &eArroz&r se planta na terra &edebaixo de água rasa&r: ponha a semente no fundo de um espaço com 1 bloco de água.", "", "Colha quando estiver crescido e ganhe também palha com a faca.", "", "Objetivo: 4 Arroz."]
 	quest.2B5BBEE260676729.title: "Tomate na corda"
-	quest.2B5BBEE260676729.quest_desc: ["O &eTomate&r cresce em &eCorda&r: pendure a corda em cima do pé e o tomate sobe por ela.", "", "Corda: 2 palhas na mesa de trabalho, uma em cima da outra, dão 4 cordas. Ponha em cima da muda.", "", "Clique em &aConcluir&r."]
+	quest.2B5BBEE260676729.quest_desc: ["Ache tomates selvagens em savanas e desertos, ou em baús, e transforme em sementes na mesa de trabalho.", "", "O &eTomate&r cresce em &eCorda&r: aperte &eR&r na corda para ver a receita e pendure em cima do pé.", "", "Clique em &aConcluir&r."]
 	quest.4B97F423F29DAE9F.title: "Cozinha montada"
 	quest.4B97F423F29DAE9F.quest_subtitle: "Cooking for Blockheads"
 	quest.4B97F423F29DAE9F.quest_desc: ["A &eMesa de Culinária&r (Cooking for Blockheads) mostra tudo o que dá para cozinhar com o que há nos blocos da cozinha ao redor.", "", "Receita: 3 pedras, terracotta e o livro &eCulinária para Quadradões II&r no meio. Aperte &eR&r para ver.", "", "Encoste a &eGeladeira&r, Bancadas e o resto na Mesa. Para longe ou em cantos, use o &eConector de Cozinha&r e o &ePiso de Cozinha&r.", "", "Abra a Mesa, clique em um prato para ver a receita e clique de novo para fazer.", "", "Objetivo: fazer 1 Mesa de Culinária."]
@@ -506,7 +506,7 @@
 	chapter.3D82B6A4CE7C6265.chapter_subtitle: ["Comidas do mundo, armários e vasos"]
 	quest.1605DC346F41FE67.title: "Frutas do mundo"
 	quest.1605DC346F41FE67.quest_subtitle: "Croptopia"
-	quest.1605DC346F41FE67.quest_desc: ["O &eCroptopia&r espalha frutas, verduras e árvores frutíferas pelos biomas. Coloque a fruta na mesa de trabalho para fazer a muda.", "", "O &eSalt&r (sal) aparece em muitas receitas. Para fazer: derreta uma &eWater Bottle&r do Croptopia no forno ou no defumador.", "", "Não achou a garrafa? Aperte &eR&r no Salt e siga a receita no JEI.", "", "Objetivo: 4 Salt."]
+	quest.1605DC346F41FE67.quest_desc: ["O &eCroptopia&r espalha frutas, verduras e árvores frutíferas pelos biomas. Para fazer uma muda frutífera, junte a fruta com uma muda comum (aperte &eR&r na muda para ver).", "", "O &eSalt&r aparece em muitas receitas. Para fazer, derreta uma &eWater Bottle&r do Croptopia no forno ou no defumador.", "", "Não achou a garrafa? Aperte &eR&r no &eSalt&r e siga a receita no JEI.", "", "Objetivo: 4 Salt."]
 	quest.6B95B1D93DE23DC4.title: "Livro do Croptopia"
 	quest.6B95B1D93DE23DC4.quest_subtitle: "Tutorial do mod"
 	quest.6B95B1D93DE23DC4.quest_desc: ["O &eguia do Croptopia&r lista as plantações novas, onde achar cada semente e as receitas.", "", "Pegue o seu como prêmio desta missão. Para fazer outro: mesa de trabalho com 3 plantações e 1 livro.", "", "Clique em &aConcluir&r."]
@@ -527,7 +527,7 @@
 	quest.5EA19F0DF9042DDE.quest_desc: ["Explorar libera pratos novos de vários mods:", "", "&eOceans Delight&r: pratos do mar, como lula.", "", "&eEnds Delight&r: pratos do End.", "", "&eTwilight Delight&r: comidas da Twilight Forest.", "", "Aperte &eR&r em um prato no JEI para ver os ingredientes e o fogo (Panela, Fogão).", "", "Objetivo: ter 1 Squid Rings."]
 	quest.7DD58545DD338727.title: "Armários de cozinha"
 	quest.7DD58545DD338727.quest_subtitle: "Storage Delight"
-	quest.7DD58545DD338727.quest_desc: ["Gavetas, armários com porta de vidro e estantes do &eStorage Delight&r, em todas as madeiras.", "", "Para o armário com portas de vidro: lajes de madeira em volta, 1 alçapão no meio e vidraças dos lados.", "", "Objetivo: fazer 1 Gaveta de Carvalho."]
+	quest.7DD58545DD338727.quest_desc: ["Gavetas, armários com porta de vidro e estantes do &eStorage Delight&r existem em todas as madeiras.", "", "Esta missão pede a &eGaveta de Carvalho&r. Aperte &eR&r no item para ver a receita.", "", "Objetivo: fazer 1 Gaveta de Carvalho."]
 	quest.064340FEB8805A99.title: "Balcão e torradeira"
 	quest.064340FEB8805A99.quest_desc: ["A &eBancada de Cozinha&r guarda ingredientes e conta como parte da cozinha.", "", "Receita: 3 pedras em cima, 1 baú de madeira e terracotta em volta (aperte &eR&r).", "", "Objetivo: fazer 1 Bancada de Cozinha."]
 	quest.320E23FC7CE2E244.title: "Torradeira"
@@ -573,14 +573,14 @@
 	quest.275B19F6949F9E6B.title: "Parreira"
 	quest.275B19F6949F9E6B.quest_desc: ["O &eCaule de Videira&r deixa a uva crescer em altura, como em um vinhedo.", "", "Receita: 2 troncos de qualquer madeira, um em cima do outro, dão 4 caules.", "", "Objetivo: fazer 1 Caule de Videira."]
 	quest.0BE2DBAF3DCCC9C2.title: "Prensa de frutas"
-	quest.0BE2DBAF3DCCC9C2.quest_desc: ["A &ePrensa de Maçã&r amassa a fruta. Receita: 1 alçapão de ferro em cima, 1 barril no meio e gravetos dos lados (aperte &eR&r).", "", "Coloque a prensa, clique com maçãs para virar purê e depois ferva no Barril de Fermentação.", "", "Objetivo: fazer 1 Prensa de Maçã."]
+	quest.0BE2DBAF3DCCC9C2.quest_desc: ["A &ePrensa de Maçã&r amassa maçãs em purê e também fermenta o purê em suco dentro dela mesma. Aperte &eR&r no item para ver a receita.", "", "Coloque a prensa no chão e abra para usar, sem precisar levar o purê ao Barril de Fermentação.", "", "Objetivo: fazer 1 Prensa de Maçã."]
 	quest.58EB885CF6A9E178.title: "Suco de maçã"
-	quest.58EB885CF6A9E178.quest_desc: ["O suco sai assim: maçã na Prensa vira purê, e o purê com uma garrafa de vidro vai ao Barril de Fermentação.", "", "Se não sair, aperte &eR&r no Suco de Maçã para ver a receita.", "", "Objetivo: fazer 1 Suco de Maçã."]
+	quest.58EB885CF6A9E178.quest_desc: ["Na própria &ePrensa de Maçã&r, a maçã vira purê e depois fermenta em suco usando uma &eGarrafa de Vinho&r do Vinery.", "", "Aperte &eR&r no &eSuco de Maçã&r e na &eGarrafa de Vinho&r para ver as receitas.", "", "Objetivo: fazer 1 Suco de Maçã."]
 	quest.005D30705E3EB7FC.title: "Barril de fermentação"
 	quest.005D30705E3EB7FC.quest_desc: ["O &eBarril de Fermentação&r transforma suco em vinho. Receita: 1 barril entre 2 gravetos (aperte &eR&r para ver).", "", "Objetivo: fazer 1 Barril de Fermentação."]
 	quest.1BE2BF5FDF26A658.title: "Vinho tinto"
 	quest.1BE2BF5FDF26A658.quest_subtitle: "Let's Do Vinery"
-	quest.1BE2BF5FDF26A658.quest_desc: ["No Barril de Fermentação, ponha suco de uva, 1 açúcar e 1 garrafa de vidro.", "", "Espere a fermentação e retire o &eVinho Tinto&r. Aperte &eR&r no vinho para ver como fazer o suco de uva.", "", "Objetivo: fazer 1 Vinho Tinto."]
+	quest.1BE2BF5FDF26A658.quest_desc: ["Para fazer o suco de uva, use o &ePote de Videira&r (aperte &eR&r para ver): coloque 6 uvas com o botão direito, pule dentro até virar suco e recolha com uma &eGarrafa de Vinho&r.", "", "No &eBarril de Fermentação&r, coloque o suco de uva vermelha, açúcar e uma &eGarrafa de Vinho&r (aperte &eR&r nela para ver a receita).", "", "Espere a fermentação e retire o &eVinho Tinto&r. Aperte &eR&r no vinho para ver os detalhes.", "", "Objetivo: fazer 1 Vinho Tinto."]
 	quest.000E28874054A1BF.title: "Caixa de vinho"
 	quest.000E28874054A1BF.quest_desc: ["A &eCaixa de Vinho&r guarda e enfeita as garrafas.", "", "Receita: 5 lajes de madeira e 1 vidraça no meio da fileira de cima (aperte &eR&r).", "", "Objetivo: fazer 1 Caixa de Vinho."]
 	quest.685B706000504761.title: "Chapéu de palha"
@@ -589,13 +589,13 @@
 	quest.614B28BF33BE4D58.quest_desc: ["Complete o visual com o &eAvental de Vinicultor&r: 7 lãs vermelhas no formato do avental (aperte &eR&r).", "", "Objetivo: fazer 1 Avental de Vinicultor."]
 	quest.3013EA0B5B5E5542.title: "Arroz para sushi"
 	quest.3013EA0B5B5E5542.quest_subtitle: "Sushi Go Crafting"
-	quest.3013EA0B5B5E5542.quest_desc: ["O &eSushi Go Crafting&r monta sushi peça por peça.", "", "Plante a semente de arroz e colha &eRice&r. A &eRice Cooker&r (panela de arroz) cozinha o arroz: aperte &eR&r nela para ver como fazer.", "", "Objetivo: 1 Rice."]
+	quest.3013EA0B5B5E5542.quest_desc: ["O &eSushi Go Crafting&r monta sushi peça por peça. Quebre grama para conseguir sementes e plante o arroz na terra debaixo da água.", "", "Depois de colher &eRice&r, cozinhe na &eRice Cooker&r com água e combustível para fazer &eCooked Rice&r (aperte &eR&r nela para ver a receita).", "", "Objetivo: 1 Rice."]
 	quest.43D14AC85B16FBA8.title: "Tábua de sushi"
-	quest.43D14AC85B16FBA8.quest_desc: ["A &eCutting Board&r do Sushi Go Crafting fatia peixe e legumes.", "", "Receita: 3 troncos embaixo e 3 lajes em cima (aperte &eR&r).", "", "Objetivo: fazer 1 Cutting Board."]
+	quest.43D14AC85B16FBA8.quest_desc: ["A &eCutting Board&r do Sushi Go Crafting fatia peixe e legumes. Aperte &eR&r no item para ver a receita.", "", "Coloque o ingrediente com o botão direito, corte usando uma &eCleaver Knife&r e use &eShift&r com clique direito para tirar.", "", "Objetivo: fazer 1 Cutting Board."]
 	quest.4319AC2E22640CD6.title: "Esteira de sushi"
-	quest.4319AC2E22640CD6.quest_desc: ["O &eRoller&r enrola os ingredientes no formato do sushi.", "", "Receita: 6 bambus e 3 linhas (barbante) no meio (aperte &eR&r para ver o desenho).", "", "Objetivo: fazer 1 Roller."]
+	quest.4319AC2E22640CD6.quest_desc: ["O &eRoller&r enrola os ingredientes no formato do sushi. Aperte &eR&r no item para ver a receita.", "", "Abra, escolha o tipo de sushi, ponha os ingredientes, ajuste o peso (clique esquerdo aumenta e direito diminui) e clique para rolar.", "", "Objetivo: fazer 1 Roller."]
 	quest.1E5FCEF013696B5D.title: "Oniguiri"
-	quest.1E5FCEF013696B5D.quest_desc: ["Um &eOnigiri&r simples de arroz. Aperte &eR&r no item para ver como montar.", "", "Objetivo: fazer 1 Onigiri."]
+	quest.1E5FCEF013696B5D.quest_desc: ["Um &eOnigiri&r usa arroz cozido na &eRice Cooker&r e &eNori Sheets&r, montados no &eRoller&r.", "", "Para fazer &eNori Sheets&r, jogue um bloco de alga seca sobre um bloco de ferro e esmague com um pistão. Aperte &eR&r no &eOnigiri&r para conferir.", "", "Objetivo: fazer 1 Onigiri."]
 	quest.0511704D3714FF4C.title: "Niguiri de salmão"
 	quest.0511704D3714FF4C.quest_desc: ["Monte um &eSalmon Nigiri&r. Aperte &eR&r no item para ver como montar.", "", "Objetivo: fazer 1 Salmon Nigiri."]
 	quest.3B339BEABDA23130.title: "Vara de pescador"
@@ -995,7 +995,7 @@
 	quest.20227248151DD44A.title: "Prateleira"
 	quest.20227248151DD44A.quest_desc: ["A &ePrateleira de Carvalho&r vai na parede e leva enfeites.", "", "Na &emesa de trabalho&r: &e6 lajes de carvalho&r, &e2 tábuas de carvalho&r e &e1 baú&r. Rende 2. Veja o desenho com &eR&r no JEI.", "", "Objetivo: 1 prateleira."]
 	quest.7459064FCE35FEAD.title: "Coifa"
-	quest.7459064FCE35FEAD.quest_desc: ["A &eCoifa&r completa a cozinha.", "", "Faça o &eDuto da Coifa&r na &emesa de trabalho&r: &e6 barras de ferro&r em duas colunas.", "", "Depois ponha o duto em cima de &e3 barras de ferro&r em linha.", "", "Objetivo: 1 coifa."]
+	quest.7459064FCE35FEAD.quest_desc: ["A &eCoifa&r completa a cozinha.", "", "Primeiro faça o &eDuto da Coifa&r usando grades de ferro, e depois junte o duto com mais grades de ferro para fazer a &eCoifa&r.", "", "Aperte &eR&r nos itens para ver as receitas.", "", "Objetivo: 1 coifa."]
 	quest.5B39406FF7D76C75.title: "Acabamento de pilar"
 	quest.5B39406FF7D76C75.quest_desc: ["A &eMoldura de Pilar de Carvalho&r enfeita as colunas.", "", "Na &emesa de trabalho&r: &e3 tábuas de carvalho&r em coluna. Rende 4.", "", "Objetivo: 1 acabamento de pilar."]
 	quest.57399C20A7835749.title: "Vaso dourado"
@@ -1055,11 +1055,11 @@
 	quest.0D87E5C2A3BF92FE.quest_desc: ["O &eParapeito de Tábuas de Carvalho&r vai embaixo da janela.", "", "Na &emesa de trabalho&r: &e5 gravetos&r e &e1 tábua de carvalho&r. Rende 5. Veja o desenho com &eR&r no JEI.", "", "Objetivo: 1 parapeito."]
 	quest.00972D8B14CA7B22.title: "Janela de tronco"
 	quest.00972D8B14CA7B22.quest_desc: ["A &eJanela Redimensionável de Carvalho Descascado&r usa o tronco descascado.", "", "Na &emesa de trabalho&r: &e4 Bases de Janela&r em cruz com &e1 tronco de carvalho descascado&r no meio. Rende 4.", "", "Objetivo: 1 janela de tronco."]
-	quest.01A8DA32C39D71C3.title: "Vidro limpo"
-	quest.01A8DA32C39D71C3.quest_subtitle: "Connected Glass"
-	quest.01A8DA32C39D71C3.quest_desc: ["O &eConnected Glass&r tem vidros que se conectam ao vidro vizinho, sem moldura entre eles.", "", "Primeiro faça o &eVidro Conectado&r: &e4 vidros&r em quadrado na &emesa de trabalho&r. Rende 4.", "", "Depois &e4 Vidros Conectados&r em quadrado fazem &e4 Vidros Límpidos&r.", "", "Objetivo: 8 vidros limpos."]
 	quest.1D43CAC887FA70FE.title: "Vidro sem borda"
 	quest.1D43CAC887FA70FE.quest_desc: ["O &eVidro Conectado&r junta com os vizinhos e forma uma janela só.", "", "Na &emesa de trabalho&r: &e4 vidros&r em quadrado. Rende 4.", "", "Objetivo: 8 vidros sem borda."]
+	quest.01A8DA32C39D71C3.title: "Vidro limpo"
+	quest.01A8DA32C39D71C3.quest_subtitle: "Connected Glass"
+	quest.01A8DA32C39D71C3.quest_desc: ["O &eVidro Límpido&r fica ainda mais limpo que o vidro sem borda da missão anterior.", "", "Use os &eVidros Conectados&r que você fez para fabricar o &eVidro Límpido&r (aperte &eR&r no item para ver a receita).", "", "Objetivo: 8 vidros limpos."]
 	quest.2B2F9B70F6195A1C.title: "Vidro arranhado"
 	quest.2B2F9B70F6195A1C.quest_desc: ["O &eVidro Arranhado&r tem riscos na textura.", "", "Na &emesa de trabalho&r: &e4 Vidros Límpidos&r em quadrado. Rende 4.", "", "Objetivo: 8 vidros arranhados."]
 	quest.0997963BCE21BC81.title: "Painel limpo"
@@ -1116,16 +1116,16 @@
 	quest.64A39B816D12A19B.quest_desc: ["O &eDispositivo de Copiar e Colar&r copia uma construção e cola em outro lugar.", "", "Na &emesa de trabalho&r: &e4 lingotes de ferro&r, &e2 esmeraldas&r, &e2 pós de redstone&r e &e1 lápis-lazúli&r.", "", "Para usar, no modo &eCopiar&r: botão direito em um canto da construção e &eShift + botão direito&r no canto oposto. Troque para o modo &eColar&r, veja a prévia e clique com o botão direito. Os itens saem do seu inventário.", "", "Objetivo: 1 gadget de copiar e colar."]
 	quest.28D0C7E1182F1CC8.title: "Gadget de destruição"
 	quest.28D0C7E1182F1CC8.quest_desc: ["O &eDispositivo de Destruição&r apaga uma área de blocos de uma vez, sem devolver itens.", "", "Na &emesa de trabalho&r: &e4 lingotes de ferro&r, &e2 pérolas de Ender&r, &e2 pós de redstone&r e &e1 lápis-lazúli&r.", "", "Abra as configurações (&eShift + Y&r) para ajustar a área, depois botão direito em um bloco. Dá para desfazer.", "", "Objetivo: 1 gadget de destruição."]
+	quest.628D37D9AE2E3548.title: "Alçapão de vidro"
+	quest.628D37D9AE2E3548.quest_desc: ["O &eAlçapão de Vidro de Carvalho&r deixa a luz passar mesmo fechado.", "", "Aperte &eR&r no item no JEI para ver como fazer na &emesa de trabalho&r.", "", "Objetivo: fazer 1 alçapão de vidro de carvalho."]
 	quest.550760B2EC86C734.title: "Alçapão de celeiro"
 	quest.550760B2EC86C734.quest_subtitle: "Macaw's Trapdoors"
-	quest.550760B2EC86C734.quest_desc: ["Alçapões novos em todas as madeiras. Servem de tampa, janela ou enfeite.", "", "Objetivo: fazer 1 alçapão de celeiro de carvalho."]
-	quest.628D37D9AE2E3548.title: "Alçapão de vidro"
-	quest.628D37D9AE2E3548.quest_desc: ["Este deixa a luz passar mesmo fechado.", "", "Objetivo: fazer 1 alçapão de vidro de carvalho."]
+	quest.550760B2EC86C734.quest_desc: ["Alçapões novos em todas as madeiras. Servem de tampa, janela ou enfeite.", "", "O &eAlçapão de Celeiro de Carvalho&r usa um &ealçapão de vidro&r na receita. Aperte &eR&r no item no JEI para ver como fazer.", "", "Objetivo: fazer 1 alçapão de celeiro de carvalho."]
 	quest.188ECC4E9E9EDF8A.title: "Escada compacta"
 	quest.188ECC4E9E9EDF8A.quest_subtitle: "Macaw's Stairs"
-	quest.188ECC4E9E9EDF8A.quest_desc: ["Escadas de construção que ocupam menos espaço, com &ecorrimão&r e &esacada&r combinando.", "", "Objetivo: fazer 1 escada compacta de carvalho."]
+	quest.188ECC4E9E9EDF8A.quest_desc: ["Escadas de construção que ocupam menos espaço, com &ecorrimão&r e &esacada&r combinando.", "", "Aperte &eR&r no item no JEI para ver como fazer na &emesa de trabalho&r.", "", "Objetivo: fazer 1 escada compacta de carvalho."]
 	quest.51E7188D5F617446.title: "Corrimão"
-	quest.51E7188D5F617446.quest_desc: ["O &ecorrimão&r vai nas laterais da escada.", "", "Objetivo: fazer 1 corrimão de carvalho."]
+	quest.51E7188D5F617446.quest_desc: ["O &ecorrimão&r vai nas laterais da escada, e você pode usar uma &etesoura&r para mudar o estilo.", "", "Ele é feito a partir da &eSacada de Carvalho&r. Aperte &eR&r nos itens no JEI para ver as receitas na &emesa de trabalho&r.", "", "Objetivo: fazer 1 corrimão de carvalho."]
 	chapter.0C4457EE43307267.title: "Decorar 4: cercas, luzes e festas"
 	chapter.0C4457EE43307267.chapter_subtitle: ["Cercas, luzes, caminhos e enfeites de festa"]
 	quest.189B55507FA50B8A.title: "Cerca de estacas"
@@ -1136,7 +1136,7 @@
 	quest.107496E37E5940B2.title: "Cerca de cavalo"
 	quest.107496E37E5940B2.quest_desc: ["A &eCerca de Cavalos de Carvalho&r tem travessas cruzadas.", "", "Na &emesa de trabalho&r: &e3 troncos de carvalho&r e &e3 gravetos&r. Rende 3.", "", "Objetivo: 1 cerca de cavalo."]
 	quest.1EEC998B48AB471F.title: "Cerca de arame"
-	quest.1EEC998B48AB471F.quest_desc: ["A &eCerca de Arame de Carvalho&r leva grade de ferro.", "", "Na &emesa de trabalho&r: &e4 gravetos&r, &e1 barra de ferro&r e &e1 tronco de carvalho&r. Rende 3.", "", "Objetivo: 1 cerca de arame."]
+	quest.1EEC998B48AB471F.quest_desc: ["A &eCerca de Arame de Carvalho&r leva &egrade de ferro&r.", "", "Aperte &eR&r no item no JEI para ver como fazer na &emesa de trabalho&r.", "", "Objetivo: 1 cerca de arame."]
 	quest.3C33235EF71397FB.title: "Portão"
 	quest.3C33235EF71397FB.quest_desc: ["O &ePortão Curvo de Carvalho&r combina com as cercas.", "", "Na &emesa de trabalho&r: &e2 troncos de carvalho&r e &e3 tábuas de carvalho&r. Rende 4. Veja o desenho com &eR&r no JEI.", "", "Objetivo: 1 portão."]
 	quest.5347D4BB9D1BF8F3.title: "Cerca viva"
@@ -1180,9 +1180,9 @@
 	chapter.64FBC3AE633D0A83.chapter_subtitle: ["Iron Furnaces: cozinhar mais rápido"]
 	quest.7A313F079B7BFBE4.title: "Fornalha de ferro"
 	quest.7A313F079B7BFBE4.quest_subtitle: "Iron Furnaces"
-	quest.7A313F079B7BFBE4.quest_desc: ["As fornalhas do &eIron Furnaces&r cozinham e derretem mais rápido que a comum e sobem de nível: ferro, ouro, diamante e mais.", "", "A primeira usa uma melhoria de ferro em uma fornalha de pedra. Aperte &eR&r no item para ver como.", "", "Objetivo: fazer a fornalha de ferro."]
+	quest.7A313F079B7BFBE4.quest_desc: ["As fornalhas do &eIron Furnaces&r cozinham e derretem mais rápido que a comum e sobem de nível: ferro, ouro, diamante e mais.", "", "A primeira é feita na bancada a partir de uma &efornalha comum&r. Aperte &eR&r no item para ver como fazer.", "", "Objetivo: fazer a fornalha de ferro."]
 	quest.7E7C87AB3D5FE39B.title: "Melhorar sem quebrar"
-	quest.7E7C87AB3D5FE39B.quest_desc: ["Clique com a &emelhoria&r direto na fornalha já colocada: ela sobe de nível sem perder o que está dentro.", "", "Objetivo: fazer a melhoria de ferro para ouro."]
+	quest.7E7C87AB3D5FE39B.quest_desc: ["Agache (&eShift&r + botão direito) com a &emelhoria&r na fornalha já colocada: ela sobe de nível sem perder o que está dentro.", "", "Objetivo: fazer a melhoria de ferro para ouro."]
 	quest.57AB008B581380CE.title: "Fornalha de ouro"
 	quest.57AB008B581380CE.quest_desc: ["A &efornalha dourada&r é mais rápida que a de ferro e cozinha mais com o mesmo combustível.", "", "Objetivo: fazer a fornalha dourada."]
 	quest.1797F477107C810E.title: "Fornalha de diamante"
@@ -1205,9 +1205,9 @@
 	quest.66EC22311C4BA53E.title: "Defumador"
 	quest.66EC22311C4BA53E.quest_desc: ["O aumento de &edefumador&r cozinha comida mais rápido, como o defumador do jogo.", "", "Objetivo: fazer o aumento de defumador."]
 	quest.75B2018A312275DF.title: "Fábrica de fornalha"
-	quest.75B2018A312275DF.quest_desc: ["O aumento de &efábrica&r deixa a fornalha trabalhar com vários itens de uma vez. Veja os detalhes no JEI.", "", "Objetivo: fazer o aumento de fábrica."]
+	quest.75B2018A312275DF.quest_desc: ["O aumento de &efábrica&r transforma a fornalha para trabalhar com vários itens de uma vez.", "", "Com ele, a fornalha para de usar combustível e passa a precisar de &benergia&r. Aperte &eR&r no item para ver a receita.", "", "Objetivo: fazer o aumento de fábrica."]
 	quest.35D036201CA7771D.title: "Fornalha geradora"
-	quest.35D036201CA7771D.quest_desc: ["O &eaumento gerador&r faz a fornalha queimar combustível para gerar &benergia&r. Veja no JEI.", "", "Objetivo: fazer o aumento gerador."]
+	quest.35D036201CA7771D.quest_desc: ["O &eaumento gerador&r faz a fornalha queimar combustível para gerar &benergia&r, mas ela para de assar itens enquanto usar ele.", "", "Configure um lado como saída na tela da fornalha para puxar a &benergia&r. Aperte &eR&r no item para ver a receita.", "", "Objetivo: fazer o aumento gerador."]
 	quest.4C4FF3629928EDFC.title: "Copiador de ajustes"
 	quest.4C4FF3629928EDFC.quest_desc: ["O &ecopiador de ajustes&r copia os lados e os ajustes de uma fornalha para outra, sem refazer tudo.", "", "Objetivo: fazer o copiador de ajustes."]
 	chapter.3BA9B6DE266CCBFE.title: "Create 1: o básico"
@@ -1216,20 +1216,20 @@
 	quest.743F2D5CC50C160E.quest_subtitle: "Comece por aqui"
 	quest.743F2D5CC50C160E.quest_desc: ["O &eCreate&r é um mod de máquinas movidas por &erotação&r, como um moinho de verdade. Algo gira (água, vento, vapor), &eeixos&r e &eengrenagens&r levam o giro, e as máquinas trabalham sozinhas.", "", "Ele entra na &eera do ferro&r. Este capítulo ensina a gerar e levar o giro. Os próximos usam esse giro para fazer máquinas.", "", "Quando terminar de ler, clique em &aConcluir&r."]
 	quest.5E315582F49FF822.title: "Ponder"
-	quest.5E315582F49FF822.quest_desc: ["Todo item do Create tem uma animação que mostra como ele funciona: o &aPonder&r. Ponha o mouse em cima de um item do Create na lista do JEI e aperte &eW&r.", "", "Use o Ponder sempre que uma missão deixar uma dúvida. É a melhor aula do mod.", "", "Objetivo: abrir um Ponder e clicar em &aConcluir&r."]
+	quest.5E315582F49FF822.quest_desc: ["Quase todo bloco e máquina do Create tem uma animação que mostra como ele funciona: o &aPonder&r. Ponha o mouse em cima de um bloco do Create na lista do JEI e aperte &eW&r.", "", "Use o Ponder sempre que uma missão deixar uma dúvida. É a melhor aula do mod.", "", "Objetivo: abrir um Ponder e clicar em &aConcluir&r."]
 	quest.693A83078EFA0FF8.title: "Zinco"
 	quest.693A83078EFA0FF8.quest_desc: ["O &ezinco&r é o minério novo do Create. Aparece em cavernas, mais fundo, como blocos verde-claros. Derreta o minério bruto na fornalha.", "", "Você só vai usar zinco na era do latão, mas é bom guardar já.", "", "Objetivo: 4 lingotes de zinco."]
 	quest.34E5D9F83BA191B7.title: "Liga de andesito"
 	quest.34E5D9F83BA191B7.quest_subtitle: "O material de quase tudo"
 	quest.34E5D9F83BA191B7.quest_desc: ["A &eliga de andesito&r está na receita de quase todas as peças do começo. Aperte &eR&r no item para ver como fazer.", "", "Faça bastante: eixos, engrenagens e revestimentos gastam muita.", "", "Objetivo: 16 ligas de andesito."]
-	quest.3428BD8E488309C6.title: "Chave inglesa"
-	quest.3428BD8E488309C6.quest_desc: ["A &echave inglesa&r é a ferramenta do Create. &eBotão direito&r gira o bloco para o outro lado.", "", "&eShift + botão direito&r em uma máquina pega ela de volta na hora, sem quebrar nem perder o que está dentro.", "", "Objetivo: fazer a chave inglesa."]
 	quest.4E782FDC8A29C55F.title: "Revestimento de andesito"
-	quest.4E782FDC8A29C55F.quest_desc: ["O &erevestimento de andesito&r é a carcaça de várias máquinas. Ele sai de um tronco descascado com a liga: aperte &eR&r no item para ver o passo a passo.", "", "Objetivo: 4 revestimentos de andesito."]
+	quest.4E782FDC8A29C55F.quest_desc: ["O &erevestimento de andesito&r é a carcaça de várias máquinas. Ele é feito no mundo, não na bancada.", "", "Coloque um tronco no chão, descasque com um machado e clique com o botão direito segurando a &eliga de andesito&r. Aperte &eR&r no item para ver.", "", "Objetivo: 4 revestimentos de andesito."]
 	quest.713CA83B402B1EBB.title: "Eixos"
 	quest.713CA83B402B1EBB.quest_desc: ["O &eeixo&r leva a rotação em linha reta. Encaixe um atrás do outro, na mesma direção.", "", "Dá para colocar eixo ao lado de máquina: ela recebe o giro por ele.", "", "Objetivo: 8 eixos."]
 	quest.769C72DE12C48B1B.title: "Engrenagens"
 	quest.769C72DE12C48B1B.quest_desc: ["A &eengrenagem&r passa o giro para os lados. Duas encostadas giram em &esentidos opostos&r.", "", "Ponha uma no meio de um eixo: o eixo gira junto com ela.", "", "Objetivo: 4 engrenagens."]
+	quest.3428BD8E488309C6.title: "Chave inglesa"
+	quest.3428BD8E488309C6.quest_desc: ["A &echave inglesa&r é a ferramenta do Create. &eBotão direito&r gira o bloco para o outro lado.", "", "&eShift + botão direito&r em uma máquina pega ela de volta na hora, sem quebrar nem perder o que está dentro.", "", "Ela usa chapas de ouro feitas na &eprensa&r (capítulo &aCreate 2&r). Aperte &eR&r no item para ver a receita.", "", "Objetivo: fazer a chave inglesa."]
 	quest.06EC2EE31BBAEFB3.title: "Engrenagem grande"
 	quest.06EC2EE31BBAEFB3.quest_desc: ["A &eengrenagem grande&r faz curvas e muda a velocidade junto com a pequena. Da grande para a pequena &aaumenta&r a velocidade, da pequena para a grande &adiminui&r.", "", "Objetivo: 2 engrenagens grandes."]
 	quest.495B4DD49D945339.title: "Caixa de engrenagens"
@@ -1240,7 +1240,7 @@
 	quest.15DA37216A7BAE21.quest_subtitle: "Primeira fonte de força"
 	quest.15DA37216A7BAE21.quest_desc: ["Coloque a &eroda d'água&r encostada em &eágua corrente&r: a água empurra a roda e ela gira o eixo. Ela funciona sem combustível, para sempre.", "", "Mais rodas no mesmo eixo, mais força. A &eroda d'água grande&r dá ainda mais.", "", "Objetivo: fazer uma roda d'água."]
 	quest.07DF67DB2ED1D8B5.title: "Óculos de engenheiro"
-	quest.07DF67DB2ED1D8B5.quest_desc: ["Com os &eóculos&r na cabeça, olhe para uma máquina: aparecem a &evelocidade&r e o &eesforço&r dela.", "", "Objetivo: fazer os óculos de engenheiro."]
+	quest.07DF67DB2ED1D8B5.quest_desc: ["Com os &eóculos&r na cabeça, olhe para uma máquina: aparecem a &evelocidade&r e o &eesforço&r dela.", "", "Eles pedem chapa de ouro feita na &eprensa&r (capítulo &aCreate 2&r). Aperte &eR&r no item para ver a receita.", "", "Objetivo: fazer os óculos de engenheiro."]
 	quest.40E31D6C06C810D7.title: "Stress"
 	quest.40E31D6C06C810D7.quest_subtitle: "Por que a máquina parou?"
 	quest.40E31D6C06C810D7.quest_desc: ["{image:create:textures/item/goggles.png width:32 height:32 align:center}", "Cada máquina gasta &eesforço&r (SU) e cada fonte de giro aguenta um tanto de SU. Passou do limite, &ctudo para&r.", "", "Ponha mais fontes de giro ou baixe a velocidade. O &emedidor de stress&r mostra quanto da rede está em uso.", "", "Objetivo: fazer um medidor de stress."]
@@ -1251,7 +1251,7 @@
 	quest.51514C90347049AC.title: "Câmbio"
 	quest.51514C90347049AC.quest_desc: ["O &ecâmbio&r inverte o sentido do giro quando recebe sinal de redstone. Bom para portas e elevadores que sobem e descem.", "", "Objetivo: fazer um câmbio."]
 	quest.4C24B4F488A34F95.title: "Correia"
-	quest.4C24B4F488A34F95.quest_desc: ["A &ecaixa de correia&r leva o giro para os lados sem engrenagem. A versão ajustável muda a velocidade com redstone.", "", "Objetivo: 2 caixas de correia."]
+	quest.4C24B4F488A34F95.quest_desc: ["A &ecaixa de correia&r leva o giro para os lados sem engrenagem. Coloque duas ou mais encostadas em linha para passar a rotação.", "", "Use a &echave inglesa&r para girar uma delas em 90 graus. A versão ajustável muda a velocidade com redstone.", "", "Objetivo: 2 caixas de correia."]
 	chapter.544787426C85E4FA.title: "Create 2: primeiras máquinas"
 	chapter.544787426C85E4FA.chapter_subtitle: ["Esteiras, prensa, moedor e ventilador"]
 	quest.7C462A98B72B51B6.title: "Primeiras máquinas"
@@ -1272,7 +1272,7 @@
 	quest.75F1FA0C80801AB8.title: "Funil"
 	quest.75F1FA0C80801AB8.quest_desc: ["O &efunil&r põe itens em esteiras e baús e tira de volta. Ponha ele ao lado de um baú, olhando para a esteira.", "", "Objetivo: 2 funis."]
 	quest.23A5E179CE9F6A5B.title: "Calha"
-	quest.23A5E179CE9F6A5B.quest_desc: ["A &ecalha&r é um cano de itens: leva para baixo e, com giro, também para cima.", "", "Objetivo: 4 calhas."]
+	quest.23A5E179CE9F6A5B.quest_desc: ["A &ecalha&r é um cano de itens: leva para baixo sozinha.", "", "Para subir itens por ela, coloque um &eventilador&r em cima ou embaixo, soprando para cima.", "", "Objetivo: 4 calhas."]
 	quest.5D406386B77211CF.title: "Serra"
 	quest.5D406386B77211CF.quest_desc: ["A &eserra&r corta tronco em tábuas no caminho da esteira. Em uma estrutura que anda, ela derruba árvores.", "", "Objetivo: fazer uma serra."]
 	quest.77552730F917B3A2.title: "Moedor"
@@ -1290,7 +1290,7 @@
 	quest.2B88F26A795CAB85.title: "Cola"
 	quest.2B88F26A795CAB85.quest_desc: ["A &esuper cola&r junta blocos para eles se moverem juntos. Clique em dois cantos para colar a área.", "", "Objetivo: fazer uma super cola."]
 	quest.3E0E9C0DF135D391.title: "Pistão mecânico"
-	quest.3E0E9C0DF135D391.quest_desc: ["O &epistão mecânico&r empurra uma estrutura inteira para a frente e para trás. Use &eextensões de pistão&r para ir mais longe.", "", "Objetivo: fazer um pistão mecânico."]
+	quest.3E0E9C0DF135D391.quest_desc: ["O &epistão mecânico&r empurra uma estrutura inteira para a frente e para trás.", "", "Coloque &eextensões de pistão&r atrás dele para funcionar: sem elas o pistão não se move, e o tamanho da fila define o alcance.", "", "Objetivo: fazer um pistão mecânico."]
 	quest.6E18F7126D48DC9D.title: "Rolamento mecânico"
 	quest.6E18F7126D48DC9D.quest_desc: ["O &erolamento mecânico&r gira uma estrutura inteira: roda-gigante, porta, ponte levadiça.", "", "Objetivo: fazer um rolamento mecânico."]
 	quest.777289BEFC4716B7.title: "Colheitadeira"
@@ -1306,43 +1306,43 @@
 	quest.078FCB844339FE00.quest_desc: ["Além das máquinas, o Create tem &eequipamentos&r para você usar (ar comprimido, mergulho, alcance) e uma forma de &econstruir casas inteiras&r de arquivos prontos.", "", "Quando terminar de ler, clique em &aConcluir&r."]
 	quest.1CD64CA9B6660FE5.title: "Tanque de ar"
 	quest.1CD64CA9B6660FE5.quest_subtitle: "Equipamento"
-	quest.1CD64CA9B6660FE5.quest_desc: ["{image:create:textures/block/copper_backtank.png width:32 height:32 align:center}", "O &etanque de ar&r nas costas guarda ar comprimido. Encha colocando ele no chão ligado a um giro.", "", "Objetivo: fazer um tanque de ar."]
+	quest.1CD64CA9B6660FE5.quest_desc: ["{image:create:textures/block/copper_backtank.png width:32 height:32 align:center}", "", "O &etanque de ar&r vai equipado no lugar do peitoral e guarda ar comprimido para os equipamentos.", "", "Para encher, coloque ele no chão ligado a um giro.", "", "Objetivo: fazer um tanque de ar."]
 	quest.7FFBADD6B554CD74.title: "Capacete de mergulho"
 	quest.7FFBADD6B554CD74.quest_desc: ["Com o tanque nas costas, o &ecapacete de mergulho&r deixa respirar embaixo da água.", "", "Objetivo: fazer o capacete de mergulho."]
 	quest.0829F371B1F1B55D.title: "Botas de mergulho"
 	quest.0829F371B1F1B55D.quest_desc: ["As &ebotas de mergulho&r deixam andar no fundo da água sem boiar e sem lentidão.", "", "Objetivo: fazer as botas de mergulho."]
 	quest.5D35A1A29A61402E.title: "Canhão de batata"
-	quest.5D35A1A29A61402E.quest_desc: ["O &ecanhão de batata&r atira comida e outros itens usando o ar do tanque.", "", "Objetivo: fazer um canhão de batata."]
+	quest.5D35A1A29A61402E.quest_desc: ["O &ecanhão de batata&r atira comida e outros itens usando o ar do tanque.", "", "A receita pede peças dos capítulos &aCreate 3&r e &aCreate 4&r (crafters mecânicos, mecanismo de precisão e canos). Aperte &eR&r no item para ver.", "", "Objetivo: fazer um canhão de batata."]
 	quest.28D8450C02496E45.title: "Braço extensor"
-	quest.28D8450C02496E45.quest_desc: ["Com o &ebraço extensor&r em uma mão, você alcança blocos bem mais longe.", "", "Objetivo: fazer um braço extensor."]
+	quest.28D8450C02496E45.quest_desc: ["Com o &ebraço extensor&r na segunda mão (tecla &eF&r), você alcança blocos e usa itens da mão principal bem mais longe.", "", "A receita pede peças da era do latão, ensinadas no capítulo &aCreate 3&r. Aperte &eR&r no item para ver.", "", "Objetivo: fazer um braço extensor."]
 	quest.468B0A77BDA39056.title: "Caixa de ferramentas"
-	quest.468B0A77BDA39056.quest_desc: ["A &ecaixa de ferramentas&r guarda itens em 8 compartimentos. Clique com o botão direito para abrir e guarde ali o que você usa junto.", "", "Objetivo: fazer uma caixa de ferramentas."]
+	quest.468B0A77BDA39056.quest_desc: ["A &ecaixa de ferramentas&r guarda itens em 8 compartimentos. Coloque ela no chão e clique com o botão direito para abrir.", "", "Quando estiver perto da caixa colocada, segure o atalho dela para acessar os itens à distância.", "", "Objetivo: fazer uma caixa de ferramentas."]
 	quest.2D34AA00C9371497.title: "Varinha de simetria"
-	quest.2D34AA00C9371497.quest_desc: ["Construa um lado e a &evarinha de simetria&r copia do outro lado. Ótima para castelos.", "", "Objetivo: fazer uma varinha de simetria."]
+	quest.2D34AA00C9371497.quest_desc: ["Construa um lado e a &evarinha de simetria&r copia do outro lado, ótima para castelos. Ela funciona enquanto estiver na barra rápida e exige peças de &aCreate 3&r.", "", "Clique com o botão direito em um bloco para colocar ou mover o espelho, &eShift&r + botão direito para configurar e clique no ar para remover.", "", "Objetivo: fazer uma varinha de simetria."]
 	quest.7D151FDC19987794.title: "Mesa de esquemas"
 	quest.7D151FDC19987794.quest_subtitle: "Construções prontas"
-	quest.7D151FDC19987794.quest_desc: ["{image:create:textures/item/schematic.png width:32 height:32 align:center}", "A &emesa de esquemas&r carrega construções prontas (arquivos .nbt). Ponha os arquivos na pasta &eschematics&r do jogo. Há muitas no site createmod.com.", "", "Objetivo: fazer uma mesa de esquemas."]
+	quest.7D151FDC19987794.quest_desc: ["{image:create:textures/item/schematic.png width:32 height:32 align:center}", "", "A &emesa de esquemas&r grava construções prontas (arquivos .nbt da pasta &eschematics&r) em um &eesquema vazio&r. Há muitas no site createmod.com.", "", "Com o esquema gravado na mão, clique com o botão direito no chão para posicionar o holograma no mundo.", "", "Objetivo: fazer uma mesa de esquemas."]
 	quest.3EE289BF1361F569.title: "Esquema e pena"
 	quest.3EE289BF1361F569.quest_desc: ["Com o &eesquema e pena&r você grava uma construção sua: marque dois cantos e salve. Depois dá para usar em outro mundo.", "", "Objetivo: fazer um esquema e pena."]
 	quest.5F9C011E549AB5C9.title: "Canhão de esquemas"
 	quest.5F9C011E549AB5C9.quest_subtitle: "Construir sozinho"
-	quest.5F9C011E549AB5C9.quest_desc: ["O &ecanhão de esquemas&r constrói o esquema inteiro sozinho, usando os blocos de um baú ao lado dele.", "", "Objetivo: fazer um canhão de esquemas."]
+	quest.5F9C011E549AB5C9.quest_desc: ["O &ecanhão de esquemas&r constrói o esquema inteiro sozinho, usando os blocos de um baú ao lado dele.", "", "Coloque o esquema já posicionado dentro do canhão, abasteça com &epólvora&r e inicie a construção.", "", "Objetivo: fazer um canhão de esquemas."]
 	chapter.0644469010B9DABD.title: "Create: minério"
 	chapter.0644469010B9DABD.chapter_subtitle: ["Create Ore Excavation: veios de minério sem fim"]
 	quest.66369D36609BD5F8.title: "Minério infinito"
 	quest.66369D36609BD5F8.quest_subtitle: "Comece por aqui"
 	quest.66369D36609BD5F8.quest_desc: ["Há &everos de minério&r escondidos embaixo dos chunks. O &elocalizador de veios&r diz o que tem no chunk onde você está.", "", "Depois de achar um veio, uma máquina tira minério dele &asem acabar&r.", "", "Objetivo: fazer o localizador de veios."]
 	quest.00181F0B0866AD70.title: "Broca"
-	quest.00181F0B0866AD70.quest_desc: ["A &ebroca&r é a peça que gasta e fura o veio. Quanto melhor o material, mais ela dura.", "", "Objetivo: fazer uma broca."]
+	quest.00181F0B0866AD70.quest_desc: ["A &ebroca&r vai dentro da perfuratriz para furar o veio. Brocas específicas liberam veios mais raros, como netherita.", "", "Objetivo: fazer uma broca."]
 	quest.39D969140E03999C.title: "Perfuratriz"
 	quest.39D969140E03999C.quest_subtitle: "Tirar minério"
-	quest.39D969140E03999C.quest_desc: ["A &eperfuratriz&r fica em cima de um veio. Com uma broca e giro, ela tira minério sem acabar.", "", "Veja no Ponder (&eW&r no item) como montar.", "", "Objetivo: fazer a perfuratriz."]
+	quest.39D969140E03999C.quest_desc: ["A &eperfuratriz&r fica em cima de um veio e exige crafters mecânicos e peças de &aCreate 3&r e &aCreate 4&r.", "", "Coloque uma broca nela, ligue o giro e extraia os minérios pela saída. Veja no Ponder (&eW&r no item) como montar.", "", "Objetivo: fazer a perfuratriz."]
 	quest.6B6357C33A5D35F3.title: "Ligar o giro"
 	quest.6B6357C33A5D35F3.quest_desc: ["A perfuratriz precisa de força de giro, como as outras máquinas do Create. Ligue um eixo na entrada dela.", "", "Objetivo: ligar a perfuratriz e clicar em &aConcluir&r."]
 	quest.51203A02C0D4D9A6.title: "Broca de diamante"
 	quest.51203A02C0D4D9A6.quest_desc: ["A &ebroca de diamante&r é uma broca melhor, para quem já tem diamante de sobra.", "", "Objetivo: fazer a broca de diamante."]
 	quest.1C44D852CC4492B2.title: "Atlas de veios"
-	quest.1C44D852CC4492B2.quest_desc: ["O &eatlas&r guarda os veios que você já achou, para não perder o lugar.", "", "Objetivo: fazer o atlas de veios."]
+	quest.1C44D852CC4492B2.quest_desc: ["O &eatlas&r guarda os veios que você já achou e filtra o &elocalizador de veios&r.", "", "Para registrar um veio, clique com o atlas em uma perfuratriz funcionando ou em uma broca de amostra depois de concluir um ciclo.", "", "Objetivo: fazer o atlas de veios."]
 	chapter.5484F5C3EA822981.title: "Create 3: era do latão"
 	chapter.5484F5C3EA822981.chapter_subtitle: ["Misturar, aquecer e montar peças"]
 	quest.0892D669EF6B9A9B.title: "Latão e precisão"
@@ -1360,22 +1360,22 @@
 	quest.35CF7E0EF578B3D8.quest_subtitle: "Calor para a bacia"
 	quest.35CF7E0EF578B3D8.quest_desc: ["Clique com o queimador vazio em um &eblaze&r para prendê-lo dentro. Debaixo da bacia, o queimador &aaquece&r as receitas. Alimente com carvão ou madeira.", "", "Objetivo: ter um queimador de blaze."]
 	quest.70E38E7D8B596DC1.title: "Superaquecido"
-	quest.70E38E7D8B596DC1.quest_desc: ["Com &ebolo de blaze&r o queimador fica &csuperaquecido&r, para receitas difíceis. O bolo sai do creme de magma com açúcar e ovo (veja no JEI).", "", "Objetivo: ter um bolo de blaze."]
+	quest.70E38E7D8B596DC1.quest_desc: ["Com &ebolo de blaze&r o queimador fica &csuperaquecido&r, para receitas difíceis. Ele não usa creme de magma: a base é compactada na bacia e enchida com lava no bico (&aCreate 4&r).", "", "Aperte &eR&r no item para ver a receita no JEI.", "", "Objetivo: ter um bolo de blaze."]
 	quest.396A729DC1F49665.title: "Latão"
 	quest.396A729DC1F49665.quest_subtitle: "O metal da automação"
 	quest.396A729DC1F49665.quest_desc: ["Ponha &ecobre&r e &ezinco&r na bacia aquecida e ligue o misturador: saem lingotes de &elatão&r. Receita no JEI com &eR&r.", "", "Objetivo: 16 lingotes de latão."]
 	quest.4586EE64BB7E2CB4.title: "Revestimento de latão"
 	quest.4586EE64BB7E2CB4.quest_desc: ["O &erevestimento de latão&r é a carcaça das máquinas avançadas. Sai do mesmo jeito que o de andesito, mas com latão.", "", "Objetivo: 4 revestimentos de latão."]
 	quest.7E1B436601F36D12.title: "Quartzo rosa"
-	quest.7E1B436601F36D12.quest_desc: ["O &equartzo rosa&r nasce de quartzo com redstone. Lixe com a &elixa&r para deixar polido.", "", "Objetivo: 4 quartzos rosa polidos."]
+	quest.7E1B436601F36D12.quest_desc: ["O &equartzo rosa&r precisa ser polido com uma &elixa&r (aperte &eR&r nos itens para ver as receitas).", "", "Segure o quartzo rosa na segunda mão (tecla &eF&r) ou jogue no chão, olhe para ele e segure o botão direito com a &elixa&r na mão principal.", "", "Objetivo: 4 quartzos rosa polidos."]
 	quest.39C529A3EA719B53.title: "Tubo de elétrons"
 	quest.39C529A3EA719B53.quest_desc: ["O &etubo de elétrons&r é a peça eletrônica do Create. Usa o quartzo rosa polido e a chapa de ferro.", "", "Objetivo: 4 tubos de elétrons."]
 	quest.5D8954105C424FBC.title: "Deployer"
 	quest.5D8954105C424FBC.quest_subtitle: "Uma mão de máquina"
-	quest.5D8954105C424FBC.quest_desc: ["O &edeployer&r usa o item da mão dele no bloco da frente, como um jogador. Põe blocos, usa ferramentas, até ataca.", "", "É a base da montagem automática.", "", "Objetivo: fazer um deployer."]
+	quest.5D8954105C424FBC.quest_desc: ["O &edeployer&r usa o item da mão dele no bloco da frente, como um jogador. Põe blocos, usa ferramentas, até ataca.", "", "Ele precisa de &elatão&r e é a base da montagem automática.", "", "Objetivo: fazer um deployer."]
 	quest.7C28ABE1AD660519.title: "Mecanismo de precisão"
 	quest.7C28ABE1AD660519.quest_subtitle: "Montagem em sequência"
-	quest.7C28ABE1AD660519.quest_desc: ["Esta peça sai de uma &emontagem em sequência&r: uma esteira passa o item por vários deployers e uma prensa. Aperte &eR&r no item e veja as etapas no JEI.", "", "Algumas peças saem quebradas: é normal, recicle.", "", "Objetivo: 2 mecanismos de precisão."]
+	quest.7C28ABE1AD660519.quest_desc: ["Esta peça sai de uma &emontagem em sequência&r: a esteira passa a chapa de ouro por três deployers, repetindo 5 vezes, sem prensa. Aperte &eR&r no item para ver as etapas no JEI.", "", "Algumas peças saem quebradas: é normal, recicle.", "", "Objetivo: 2 mecanismos de precisão."]
 	quest.7BC3C4803FA3464F.title: "Funil de latão"
 	quest.7BC3C4803FA3464F.quest_desc: ["O &efunil de latão&r tem &efiltro&r: escolha qual item passa. Também tira a quantidade exata.", "", "Objetivo: 2 funis de latão."]
 	quest.68EB7FC2303C16F5.title: "Túnel de latão"
@@ -1387,7 +1387,7 @@
 	quest.2FFCD2A06A46A4AE.quest_desc: ["Vários &ecrafters&r juntos fazem receitas grandes sozinhos. Use a chave inglesa para virar as setas.", "", "Objetivo: 9 crafters mecânicos."]
 	quest.23F4045B66346133.title: "Britadores"
 	quest.23F4045B66346133.quest_subtitle: "Mais minério por minério"
-	quest.23F4045B66346133.quest_desc: ["Duas &erodas trituradoras&r girando para dentro moem minério e dão &aminério moído&r e extras.", "", "Lave o minério moído com o ventilador e água para ganhar pepitas a mais.", "", "Objetivo: 2 rodas trituradoras."]
+	quest.23F4045B66346133.quest_desc: ["Junte 21 &ecrafters mecânicos&r em 5x5 para fazer duas &erodas trituradoras&r (aperte &eR&r no item). Coloque uma de frente para a outra girando para dentro e jogue minério por cima.", "", "Lave o minério moído com o ventilador e água para ganhar pepitas a mais.", "", "Objetivo: 2 rodas trituradoras."]
 	quest.7CAF4D4A7402A94D.title: "Cofre"
 	quest.7CAF4D4A7402A94D.quest_desc: ["O &ecofre&r guarda muito item. Vários juntos viram um cofre grande, e funis e braços tiram e põem itens nele.", "", "Objetivo: 4 cofres."]
 	quest.6BA48B9F7A4ABD5F.title: "Calha inteligente"
@@ -1400,9 +1400,9 @@
 	quest.047025B1EE2634F3.quest_subtitle: "Comece por aqui"
 	quest.047025B1EE2634F3.quest_desc: ["O &eCreate Crafts and Additions&r liga o Create à &eenergia elétrica&r (FE), a mesma que as máquinas de outros mods usam.", "", "O giro vira energia no &ealternador&r. A energia anda por &efio&r e vira giro de novo no &emotor elétrico&r. Assim uma fábrica longe recebe força sem eixos.", "", "Quando terminar de ler, clique em &aConcluir&r."]
 	quest.0DB3694569E089A1.title: "Laminador"
-	quest.0DB3694569E089A1.quest_desc: ["O &elaminador&r é uma máquina do Create que gira e achata lingotes em chapas ou estica em &efios&r. Ele precisa de força de giro.", "", "Veja no Ponder (&eW&r no item) como encaixar o laminador.", "", "Objetivo: fazer o laminador."]
+	quest.0DB3694569E089A1.quest_desc: ["O &elaminador&r gira e transforma lingotes em &ehastes&r e chapas em &efios&r. Ele precisa de força de giro.", "", "Veja no Ponder (&eW&r no item) como encaixar o laminador.", "", "Objetivo: fazer o laminador."]
 	quest.05547B220C858625.title: "Fio de cobre"
-	quest.05547B220C858625.quest_desc: ["Com o laminador girando, jogue um &elingote de cobre&r nele: sai &efio de cobre&r.", "", "Objetivo: 8 fios de cobre."]
+	quest.05547B220C858625.quest_desc: ["Com o laminador girando, ponha uma &echapa de cobre&r nele para sair &efio de cobre&r (lingote gera haste). Clique com o botão direito no laminador para pegar a saída.", "", "Objetivo: 8 fios de cobre."]
 	quest.658DF330EA8F6109.title: "Carretel"
 	quest.658DF330EA8F6109.quest_desc: ["O &ecarretel&r guarda o fio. Sem ele você não consegue ligar um conector ao outro.", "", "Não sabe a receita? Aperte &eR&r no item, no JEI.", "", "Objetivo: 2 carretéis de cobre."]
 	quest.531AFD0568A9BECA.title: "Alternador"
@@ -1415,21 +1415,21 @@
 	quest.23FB7B97FAF4EC21.title: "Motor elétrico"
 	quest.23FB7B97FAF4EC21.quest_subtitle: "Energia vira giro"
 	quest.23FB7B97FAF4EC21.quest_desc: ["O &emotor elétrico&r faz o contrário do alternador: &benergia&r vira giro. Dá para escolher a velocidade.", "", "Com ele, uma máquina do Create funciona longe da fonte, só com um fio.", "", "Objetivo: fazer o motor elétrico."]
-	quest.452D1ED958B227A4.title: "Acumulador"
-	quest.452D1ED958B227A4.quest_subtitle: "Guardar energia"
-	quest.452D1ED958B227A4.quest_desc: ["O &eacumulador&r é uma bateria grande. Guarda energia para a noite e para quando o giro para.", "", "Objetivo: fazer o acumulador."]
-	quest.188F08EF452DF009.title: "Energia portátil"
-	quest.188F08EF452DF009.quest_desc: ["A &einterface de energia portátil&r passa energia entre uma construção que se move (trem, veículo) e a sua base.", "", "Veja no Ponder (&eW&r no item) como ligar.", "", "Objetivo: fazer a interface de energia portátil."]
 	quest.1DCC81B43BD3F3DF.title: "Electrum"
 	quest.1DCC81B43BD3F3DF.quest_subtitle: "Fio melhor"
-	quest.1DCC81B43BD3F3DF.quest_desc: ["O &eelectrum&r é uma liga que leva energia melhor que o cobre. Misture os metais no misturador do Create.", "", "Aperte &eR&r no lingote, no JEI, para ver a mistura.", "", "Objetivo: 4 lingotes de electrum."]
+	quest.1DCC81B43BD3F3DF.quest_desc: ["O &eelectrum&r leva energia melhor que o cobre. Como o pack não tem prata, a mistura no misturador fica desativada.", "", "Triture &eocro&r ou &etufo&r nos britadores para conseguir pepitas de electrum. Aperte &eR&r no lingote para ver a receita no JEI.", "", "Objetivo: 4 lingotes de electrum."]
+	quest.452D1ED958B227A4.title: "Acumulador"
+	quest.452D1ED958B227A4.quest_subtitle: "Guardar energia"
+	quest.452D1ED958B227A4.quest_desc: ["O &eacumulador&r é uma bateria grande e pode ser montado em vários blocos juntos. Ele guarda energia para a noite e para quando o giro para.", "", "Configure um conector para entrada e outro para saída com a chave inglesa.", "", "Objetivo: fazer o acumulador."]
+	quest.188F08EF452DF009.title: "Energia portátil"
+	quest.188F08EF452DF009.quest_desc: ["A &einterface de energia portátil&r passa energia entre uma construção que se move (trem, veículo) e a sua base.", "", "Veja no Ponder (&eW&r no item) como ligar.", "", "Objetivo: fazer a interface de energia portátil."]
 	quest.4E9FAA82C2E43566.title: "Conector grande"
-	quest.4E9FAA82C2E43566.quest_desc: ["O &econector grande&r leva mais energia e mais longe. Use-o nos fios principais da base.", "", "Objetivo: 2 conectores grandes."]
+	quest.4E9FAA82C2E43566.quest_desc: ["O &econector grande&r é de alta corrente, levando mais energia e mais longe, e só liga com &ecarretel de ouro&r ou &ecarretel de electrum&r. Use nos fios principais da base.", "", "Objetivo: 2 conectores grandes."]
 	quest.1442DCECE23509B0.title: "Bobina de Tesla"
 	quest.1442DCECE23509B0.quest_desc: ["A &ebobina de Tesla&r carrega com energia os itens que passam embaixo dela e dá choque nos bichos.", "", "Objetivo: fazer a bobina de Tesla."]
 	quest.7B76C597FBAA7611.title: "Combustível líquido"
 	quest.7B76C597FBAA7611.quest_subtitle: "Biocombustível"
-	quest.7B76C597FBAA7611.quest_desc: ["Sementes na prensa dão &eóleo de sementes&r. Misturado, o óleo vira &ebiocombustível&r, um líquido que queima.", "", "Líquidos andam por canos: veja o capítulo de fluidos.", "", "Quando terminar de ler, clique em &aConcluir&r."]
+	quest.7B76C597FBAA7611.quest_desc: ["Compacte sementes na bacia com a prensa para fazer &bóleo de sementes&r, que já queima no queimador com canudo.", "", "Para fazer &bbioetanol&r (que &csuperaquece&r o queimador), misture o óleo aquecido com plantas para virar &ebiomassa&r e depois processe a biomassa no misturador. Aperte &eR&r no item para ver a receita.", "", "Líquidos andam por canos: veja o capítulo de fluidos.", "", "Quando terminar de ler, clique em &aConcluir&r."]
 	quest.3A92AA5D1C976178.title: "Canudo"
 	quest.3A92AA5D1C976178.quest_desc: ["O &ecanudo&r deixa o queimador de blaze usar combustível líquido em vez de itens.", "", "Objetivo: fazer um canudo."]
 	chapter.2FAD8A3B450887BF.title: "Create 4: fluidos e vapor"
@@ -1445,30 +1445,30 @@
 	quest.03E53EBB9D337B3B.title: "Tanque"
 	quest.03E53EBB9D337B3B.quest_desc: ["O &etanque&r guarda líquido. Vários tanques juntos viram um tanque grande, com mais espaço.", "", "Objetivo: 4 tanques."]
 	quest.35A6D64C2E361449.title: "Bico"
-	quest.35A6D64C2E361449.quest_desc: ["O &ebico&r enche itens com líquido: garrafas, baldes e receitas especiais no depósito.", "", "Objetivo: fazer um bico."]
+	quest.35A6D64C2E361449.quest_desc: ["O &ebico&r recebe fluido por cano e enche garrafas, baldes e receitas especiais em cima de um depósito ou esteira.", "", "Objetivo: fazer um bico."]
 	quest.1AD92E13DBC0B7F7.title: "Ralo"
-	quest.1AD92E13DBC0B7F7.quest_desc: ["O &eralo&r esvazia itens com líquido (baldes, poções) jogados nele.", "", "Objetivo: fazer um ralo."]
+	quest.1AD92E13DBC0B7F7.quest_desc: ["O &eralo&r tira líquidos de baldes, garrafas e poções.", "", "Clique nele com o item na mão ou passe os itens pela lateral usando esteira ou funil.", "", "Objetivo: fazer um ralo."]
 	quest.2646B4220FD325B6.title: "Mangueira"
 	quest.2646B4220FD325B6.quest_subtitle: "Água que nunca acaba"
 	quest.2646B4220FD325B6.quest_desc: ["A &epolia de mangueira&r tira ou põe líquido em uma área. Em um lago bem grande, a água &anunca acaba&r.", "", "Objetivo: fazer uma polia de mangueira."]
 	quest.1A5F6B1778F51BEC.title: "Válvula"
 	quest.1A5F6B1778F51BEC.quest_desc: ["A &eválvula&r abre e fecha o cano com giro. O &ecano inteligente&r tem filtro de líquido.", "", "Objetivo: fazer uma válvula."]
 	quest.75B4795855AE5F7D.title: "Caldeira"
-	quest.75B4795855AE5F7D.quest_desc: ["Uma &ecaldeira&r é um tanque com um &equeimador de blaze&r embaixo. Bombeie &eágua&r para dentro e ela vira vapor.", "", "Olhe a caldeira com os óculos: ela diz quanto calor falta.", "", "Objetivo: montar uma caldeira com água e clicar em &aConcluir&r."]
+	quest.75B4795855AE5F7D.quest_desc: ["Uma &ecaldeira&r precisa de pelo menos &e4 tanques&r juntos com &equeimadores de blaze&r embaixo. Bombeie &bágua&r para dentro e ela vira vapor.", "", "Olhe a caldeira com os óculos: ela mostra se falta água, tamanho ou calor.", "", "Objetivo: montar uma caldeira com água e clicar em &aConcluir&r."]
 	quest.1615B5298EDF8AEC.title: "Motor a vapor"
 	quest.1615B5298EDF8AEC.quest_subtitle: "A fonte de força mais forte"
 	quest.1615B5298EDF8AEC.quest_desc: ["Coloque o &emotor a vapor&r na lateral do tanque e um eixo nele. Mais queimadores e mais tanque, mais motores.", "", "Veja o Ponder (&eW&r) para o posicionamento certo.", "", "Objetivo: fazer um motor a vapor."]
 	quest.0E59C6FFDBA94B98.title: "Apito"
 	quest.0E59C6FFDBA94B98.quest_desc: ["O &eapito&r na caldeira toca com redstone. Empilhe vários para mudar a nota.", "", "Objetivo: fazer um apito de vapor."]
 	quest.758EBB8B17F7AFBE.title: "Chocolate e mel"
-	quest.758EBB8B17F7AFBE.quest_desc: ["O Create tem &echocolate&r e &emel&r líquidos. O bico cobre doces com eles: veja no JEI.", "", "Objetivo: 4 barras de chocolate."]
+	quest.758EBB8B17F7AFBE.quest_desc: ["O Create tem &bchocolate&r e &bmel&r líquidos: o &ebico&r cobre doces com eles, e a barra sai compactando &bchocolate&r na &ebacia&r com a &eprensa&r.", "", "Aperte &eR&r no item para ver a receita.", "", "Objetivo: 4 barras de chocolate."]
 	chapter.4B85C53618C28471.title: "Create: encantamento"
 	chapter.4B85C53618C28471.chapter_subtitle: ["Create Enchantment Industry: encantar com XP líquido"]
 	quest.4580884D2DDA4206.title: "Encantar com máquinas"
 	quest.4580884D2DDA4206.quest_subtitle: "Comece por aqui"
-	quest.4580884D2DDA4206.quest_desc: ["O &eencantador de blaze&r encanta itens sozinho, usando &eXP líquido&r no lugar da mesa de encantamento.", "", "Veja no JEI e no Ponder (&eW&r no item) como juntar o XP líquido e montar a linha.", "", "Objetivo: fazer o encantador de blaze."]
+	quest.4580884D2DDA4206.quest_desc: ["O &eencantador de blaze&r encanta itens sozinho, usando &bXP líquido&r no lugar da mesa de encantamento. Ele é feito na mesa de ferraria: aperte &eR&r no item para ver o molde e os materiais.", "", "Aperte &eW&r no item para ajustar o nível e ligar o &bXP líquido&r (que vem do &eesmeril mecânico&r ou do &eralo&r).", "", "Objetivo: fazer o encantador de blaze."]
 	quest.546FCB3759D59308.title: "Esmeril mecânico"
-	quest.546FCB3759D59308.quest_desc: ["O &eesmeril mecânico&r tira os encantos de um item e devolve o XP em líquido.", "", "Objetivo: fazer o esmeril mecânico."]
+	quest.546FCB3759D59308.quest_desc: ["O &eesmeril mecânico&r sozinho desencanta e lixa itens à mão. Para devolver o &bXP líquido&r, clique com ele em um &eralo&r e ponha outro &eesmeril mecânico&r em cima.", "", "Aperte &eW&r no item para ver a montagem.", "", "Objetivo: fazer o esmeril mecânico."]
 	quest.6B458A724FAA83E6.title: "Forja de blaze"
 	quest.6B458A724FAA83E6.quest_desc: ["A &eforja de blaze&r junta encantos e faz receitas especiais com XP líquido. Veja no JEI (&eR&r no item).", "", "Objetivo: fazer a forja de blaze."]
 	quest.4FDEF835250CDDCE.title: "Impressora"
@@ -1483,14 +1483,14 @@
 	quest.1105C4A2A5247B4C.title: "Trilhos"
 	quest.1105C4A2A5247B4C.quest_desc: ["Os &etrilhos do Create&r fazem curvas grandes e subidas. Clique em um ponto e depois no outro para a curva aparecer.", "", "Objetivo: 32 trilhos."]
 	quest.10B7A297094D9CEF.title: "Revestimento de trem"
-	quest.10B7A297094D9CEF.quest_desc: ["O &erevestimento de trem&r vem da chapa reforçada (feita com o ventilador e lava). Aperte &eR&r no item para ver.", "", "Objetivo: 4 revestimentos de trem."]
-	quest.12A7802643E8AEA6.title: "Truque"
-	quest.12A7802643E8AEA6.quest_desc: ["O &etruque&r (bogie) são as rodas do trem. Todo vagão precisa de pelo menos um, apoiado no trilho.", "", "Clique com o &erevestimento de trem&r em um trilho: o truque aparece. Em outros cliques ele troca de tamanho.", "", "Objetivo: colocar um truque em um trilho e clicar em &aConcluir&r."]
+	quest.10B7A297094D9CEF.quest_desc: ["O &erevestimento de trem&r é feito aplicando &echapa resistente&r em um &erevestimento de latão&r.", "", "A &echapa resistente&r vem de montagem sequenciada (não do ventilador): aperte &eR&r no item para ver as receitas.", "", "Objetivo: 4 revestimentos de trem."]
 	quest.4CB7357FE91F7DAB.title: "Estação"
 	quest.4CB7357FE91F7DAB.quest_subtitle: "Onde o trem para"
 	quest.4CB7357FE91F7DAB.quest_desc: ["A &eestação&r fica ao lado do trilho. É onde o trem para e onde ele é montado.", "", "Clique nela para dar um nome. Nomes diferentes deixam cada parada fácil de achar.", "", "Objetivo: fazer uma estação."]
+	quest.12A7802643E8AEA6.title: "Truque"
+	quest.12A7802643E8AEA6.quest_desc: ["O &etruque&r (bogie) são as rodas do trem. Todo vagão precisa de pelo menos um, apoiado no trilho.", "", "Na &eestação&r, entre no modo de montagem e clique nos trilhos destacados com o &erevestimento de trem&r para criar o truque. Outros cliques trocam o tamanho dele.", "", "Objetivo: colocar um truque em um trilho e clicar em &aConcluir&r."]
 	quest.37FFAEDF18523630.title: "Controles"
-	quest.37FFAEDF18523630.quest_desc: ["Os &econtroles&r são o volante do trem. Sem eles, o trem não anda. Sente neles e use &eW A S D&r.", "", "Objetivo: fazer os controles."]
+	quest.37FFAEDF18523630.quest_desc: ["Os &econtroles&r são o volante do trem e sem eles o trem não anda.", "", "Depois de montar o trem, clique neles com o botão direito para assumir a direção e use &eW A S D&r.", "", "Objetivo: fazer os controles."]
 	quest.5D0F1F80F49C538F.title: "Montar um trem"
 	quest.5D0F1F80F49C538F.quest_subtitle: "Seu primeiro trem"
 	quest.5D0F1F80F49C538F.quest_desc: ["Na estação, clique em &eMontar&r para entrar no modo de montagem. Ponha os truques no trilho e construa os blocos em cima.", "", "Cole tudo com &esuper cola&r, ponha os controles e clique em &eMontar&r de novo.", "", "Objetivo: ver o trem andar e clicar em &aConcluir&r."]
@@ -1509,9 +1509,9 @@
 	quest.232471193654CCCC.quest_subtitle: "Create Railways Navigator"
 	quest.232471193654CCCC.quest_desc: ["O &enavegador&r acha a rota de trem entre duas estações, com horários.", "", "Ele precisa de uma rede de trilhos pronta: veja o capítulo de trens.", "", "Objetivo: fazer o navegador."]
 	quest.0727155A0ABCD7B8.title: "Relógio de estação"
-	quest.0727155A0ABCD7B8.quest_desc: ["O &erelógio de estação&r mostra os horários e destinos dos trens.", "", "Objetivo: fazer o relógio de estação."]
+	quest.0727155A0ABCD7B8.quest_desc: ["O &erelógio de estação&r mostra a hora atual na sua estação.", "", "Clique nele com o botão direito para ver a hora acima da barra de itens.", "", "Objetivo: fazer o relógio de estação."]
 	quest.7BEF3A08107266A4.title: "Painel avançado"
-	quest.7BEF3A08107266A4.quest_desc: ["Monte um painel de partidas igual ao de estação de verdade.", "", "Objetivo: fazer o painel avançado."]
+	quest.7BEF3A08107266A4.quest_desc: ["Monte um painel de partidas melhor que o comum para mostrar informações dos trens e das estações.", "", "Ligue o painel a uma &eestação&r usando um &elink de display&r e clique nele com a &echave inglesa&r para configurar.", "", "Objetivo: fazer o painel avançado."]
 	quest.32543F767C50E2EA.title: "Terminal no trem"
 	quest.32543F767C50E2EA.quest_subtitle: "Contraption Terminals"
 	quest.32543F767C50E2EA.quest_desc: ["O terminal do &eTom's Storage&r funciona dentro de trens e máquinas que andam.", "", "Objetivo: usar um terminal dentro de um trem e clicar em &aConcluir&r."]
@@ -1543,36 +1543,36 @@
 	quest.6BC401F628D4F294.quest_desc: ["{image:create:textures/block/packager_frame.png width:32 height:32 align:center}", "O &eempacotador&r encostado em um baú põe os itens em &epacotes de papelão&r. Um pacote com &eendereço&r vai sozinho pelas esteiras e é aberto no lugar certo.", "", "Aperte &eW&r no item para ver o Ponder.", "", "Objetivo: fazer um empacotador."]
 	quest.36B698BAC8239E17.title: "Reempacotador"
 	quest.36B698BAC8239E17.quest_desc: ["O &ereempacotador&r junta pacotes que chegam aos pedaços em um só, antes de entregar.", "", "Objetivo: fazer um reempacotador."]
-	quest.4AB16776F87CDD24.title: "Sapo-porto"
-	quest.4AB16776F87CDD24.quest_desc: ["O &esapo-porto&r pega e entrega pacotes pelas &ecorrentes transportadoras&r, mesmo longe.", "", "Objetivo: fazer um sapo-porto."]
 	quest.46EBD663A6C6F940.title: "Corrente transportadora"
-	quest.46EBD663A6C6F940.quest_desc: ["Ligue duas engrenagens com a corrente: pacotes viajam pendurados nela. Dá para ligar vários pontos em rede.", "", "Objetivo: 2 correntes transportadoras."]
+	quest.46EBD663A6C6F940.quest_desc: ["Coloque dois blocos de &ecorrente transportadora&r e clique nos dois segurando uma &ecorrente&r de ferro para ligar um ao outro.", "", "Pacotes do &esapo-porto&r viajam pendurados nela entre vários pontos da rede.", "", "Objetivo: 2 correntes transportadoras."]
+	quest.4AB16776F87CDD24.title: "Sapo-porto"
+	quest.4AB16776F87CDD24.quest_desc: ["O &esapo-porto&r pega e entrega pacotes pelas &ecorrentes transportadoras&r, mesmo longe.", "", "Antes de colocar o sapo-porto em um baú ou empacotador, clique com ele em uma &ecorrente transportadora&r e dê um endereço.", "", "Objetivo: fazer um sapo-porto."]
 	quest.43EF528EEF1DD9DA.title: "Link de estoque"
-	quest.43EF528EEF1DD9DA.quest_desc: ["O &elink de estoque&r junta os baús e máquinas ao redor em uma rede de estoque. Ponha um em cada baú que você quer enxergar.", "", "Objetivo: 2 links de estoque."]
+	quest.43EF528EEF1DD9DA.quest_desc: ["O &elink de estoque&r só enxerga um inventário quando fica preso em um &eempacotador&r ligado ao baú.", "", "Antes de pôr o segundo link no mundo, clique com ele no primeiro para unir os dois na mesma rede.", "", "Objetivo: 2 links de estoque."]
 	quest.5DC3ABDE25A74521.title: "Painel de estoque"
 	quest.5DC3ABDE25A74521.quest_subtitle: "Todo o armazém na tela"
-	quest.5DC3ABDE25A74521.quest_desc: ["{image:create:textures/block/stock_ticker.png width:32 height:32 align:center}", "O &epainel de estoque&r (botão direito) mostra tudo da rede e &apede itens&r: eles chegam empacotados até você.", "", "Objetivo: fazer um painel de estoque."]
+	quest.5DC3ABDE25A74521.quest_desc: ["{image:create:textures/block/stock_ticker.png width:32 height:32 align:center}", "", "Clique com o &epainel de estoque&r em um &elink de estoque&r antes de pôr no chão. Depois coloque um mob sentado ou um &equeimador de blaze&r na frente dele como atendente.", "", "Clique com o botão direito no atendente para &apedir itens&r, que chegam empacotados pelas esteiras ou correntes.", "", "Objetivo: fazer um painel de estoque."]
 	quest.16125CE5A8D33529.title: "Medidor de fábrica"
 	quest.16125CE5A8D33529.quest_desc: ["O &emedidor de fábrica&r pede ingredientes sozinho quando falta algo e manda produzir. Uma fábrica que se gerencia.", "", "Objetivo: fazer um medidor de fábrica."]
 	chapter.33853DA4A52C53AD.title: "Create: Connected"
 	chapter.33853DA4A52C53AD.chapter_subtitle: ["Create Connected: as peças que faltam"]
 	quest.6A6630ACF27A679D.title: "Bateria cinética"
 	quest.6A6630ACF27A679D.quest_subtitle: "Guardar giro"
-	quest.6A6630ACF27A679D.quest_desc: ["O &eCreate Connected&r traz peças que faltam no Create. A &ebateria cinética&r guarda giro e solta quando você precisa.", "", "Objetivo: fazer a bateria cinética."]
+	quest.6A6630ACF27A679D.quest_desc: ["O &eCreate Connected&r traz peças que faltam no Create. A &ebateria cinética&r carrega quando recebe giro sem redstone e solta esse giro quando recebe sinal de redstone.", "", "Aperte &eW&r no item para ver no Ponder e &eR&r para ver a receita.", "", "Objetivo: fazer a bateria cinética."]
 	quest.37037489285EBDBE.title: "Freio"
-	quest.37037489285EBDBE.quest_desc: ["O &efreio&r segura o giro de uma máquina quando recebe redstone.", "", "Objetivo: fazer o freio."]
+	quest.37037489285EBDBE.quest_desc: ["O &efreio&r gera uma carga imensa quando recebe redstone e trava toda a rede ligada a ele por sobrecarga.", "", "Se quiser parar só uma máquina, use a embreagem comum.", "", "Objetivo: fazer o freio."]
 	quest.7CFA612F9BBAEA38.title: "Embreagem de sobrecarga"
-	quest.7CFA612F9BBAEA38.quest_desc: ["A &eembreagem de sobrecarga&r protege a rede: ela desliga quando a força passa do limite.", "", "Objetivo: fazer a embreagem de sobrecarga."]
+	quest.7CFA612F9BBAEA38.quest_desc: ["A &eembreagem de sobrecarga&r protege a rede: ela desliga quando a força passa do limite.", "", "Depois de aliviar a rede, clique nela com a &echave inglesa&r ou mande um pulso de redstone para religar.", "", "Objetivo: fazer a embreagem de sobrecarga."]
 	quest.575CB66AF87304EF.title: "Caixa de 6 lados"
 	quest.575CB66AF87304EF.quest_desc: ["A &ecaixa de engrenagens de 6 lados&r leva o giro para todas as direções ao mesmo tempo.", "", "Objetivo: fazer a caixa de 6 lados."]
 	quest.5DEA5F9EAAAE52E1.title: "Guardar muito"
 	quest.5DEA5F9EAAAE52E1.quest_subtitle: "Silo e vaso"
-	quest.5DEA5F9EAAAE52E1.quest_desc: ["O &esilo&r guarda muito item, empilhando em altura. O &evaso de fluido&r faz o mesmo com líquidos.", "", "Aperte &eR&r no item para ver a receita.", "", "Objetivo: fazer o silo de itens."]
+	quest.5DEA5F9EAAAE52E1.quest_desc: ["O &esilo&r guarda muitos itens empilhando na vertical. Já o &evaso de fluido&r guarda líquidos na horizontal.", "", "Aperte &eR&r no item para ver a receita.", "", "Objetivo: fazer o silo de itens."]
 	quest.2F5CEA0778C06159.title: "Vaso de fluido"
 	quest.2F5CEA0778C06159.quest_desc: ["O &evaso de fluido&r guarda líquidos em grande quantidade.", "", "Objetivo: fazer o vaso de fluido."]
 	quest.490988080582CFB7.title: "Controle sem fio"
 	quest.490988080582CFB7.quest_subtitle: "Alavanca ligada"
-	quest.490988080582CFB7.quest_desc: ["A &ealavanca ligada&r funciona sem fio, como a ligação de redstone do Create: ela liga e desliga o que estiver na mesma frequência.", "", "Aperte &eR&r no item para ver como fazer. Clique em &aConcluir&r."]
+	quest.490988080582CFB7.quest_desc: ["Para ter uma &ealavanca ligada&r sem fio, faça o &etransmissor ligado&r (aperte &eR&r nele no JEI) e clique com o botão direito em uma alavanca ou botão colocado no mundo.", "", "Coloque dois itens nos encaixes para combinar a frequência com a &eligação de redstone&r.", "", "Clique em &aConcluir&r."]
 	chapter.348BEEB13874443D.title: "Create: decoração"
 	chapter.348BEEB13874443D.chapter_subtitle: ["Copycats+, Create Deco e Interiors"]
 	quest.50C0CD8775C4F62F.title: "Blocos que copiam"
@@ -1591,16 +1591,16 @@
 	quest.4D5446FAF532E05D.quest_desc: ["Barras de metal em vários materiais, para jaulas e cercas.", "", "Objetivo: 8 barras de andesito."]
 	quest.394DE89C4FFC7404.title: "Cadeiras"
 	quest.394DE89C4FFC7404.quest_subtitle: "Interiors"
-	quest.394DE89C4FFC7404.quest_desc: ["O Interiors traz cadeiras e sofás no estilo do Create. Funcionam também dentro de trens.", "", "Objetivo: fazer uma cadeira de alga."]
-	quest.014D2090573C3C0F.title: "Mesa de parede"
-	quest.014D2090573C3C0F.quest_desc: ["A &emesa de parede&r ocupa pouco espaço e serve de apoio na cozinha ou na sala.", "", "Objetivo: fazer uma mesa de parede."]
+	quest.394DE89C4FFC7404.quest_desc: ["O Interiors traz cadeiras, cadeiras de chão e almofadas no estilo do Create, sem sofás. Elas também prendem você dentro de trens.", "", "Aperte &eR&r em uma cadeira colorida para ver a receita.", "", "Objetivo: fazer uma cadeira de alga."]
+	quest.6EE7D76F3AE58338.title: "Cadeira de chão"
+	quest.6EE7D76F3AE58338.quest_desc: ["A &ecadeira de chão&r é a versão baixa da cadeira, sem pés. Aperte &eR&r no item para ver a receita.", "", "Objetivo: fazer 1 cadeira de chão branca."]
 	chapter.352FDEAA5730E688.title: "Create: addons"
 	chapter.352FDEAA5730E688.chapter_subtitle: ["Equipamentos de ar e cozinha automática"]
 	quest.6D66792971F12FC0.title: "Equipamentos do Create"
 	quest.6D66792971F12FC0.quest_subtitle: "Comece por aqui"
 	quest.6D66792971F12FC0.quest_desc: ["Os &eaddons&r do Create são mods pequenos que acrescentam máquinas e equipamentos. Este capítulo trata do jetpack, dos óculos e da cozinha.", "", "Os outros addons têm capítulo próprio: &aencantamento&r, &aminério&r, &aConnected&r, &aDreams and Desires&r, &adecoração&r, &atrens extras&r e &aAeronautics&r.", "", "Quando terminar de ler, clique em &aConcluir&r."]
 	quest.147DB02B689DC09F.title: "Tanque de ar"
-	quest.147DB02B689DC09F.quest_desc: ["O &etanque de ar de cobre&r é uma mochila do Create que guarda ar. Os equipamentos deste capítulo usam esse ar.", "", "Objetivo: fazer o tanque de ar de cobre."]
+	quest.147DB02B689DC09F.quest_desc: ["O &etanque de ar de cobre&r ocupa o espaço do peitoral e serve como ingrediente para o &ejetpack&r e o &etanque de diamante&r, que já têm tanque próprio.", "", "Para encher de ar, coloque o tanque no chão e ligue a um giro. O capacete com óculos e os itens de cozinha não usam ar.", "", "Objetivo: fazer o tanque de ar de cobre."]
 	quest.07F95DF54233143C.title: "Jetpack"
 	quest.07F95DF54233143C.quest_subtitle: "Create Jetpack"
 	quest.07F95DF54233143C.quest_desc: ["O &ejetpack&r usa o ar do tanque para você &avoar&r. Ele é feito a partir do tanque de ar de cobre.", "", "Encha o jetpack de ar como o tanque normal. Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer o jetpack."]
@@ -1619,7 +1619,7 @@
 	quest.41ACC6F31407787B.quest_subtitle: "Slice and Dice"
 	quest.41ACC6F31407787B.quest_desc: ["A &ecortadora&r segura uma faca e corta comida no depósito: as receitas da tábua do Farmer's Delight, sozinhas.", "", "Veja no Ponder (&eW&r no item) como montar.", "", "Objetivo: fazer a cortadora."]
 	quest.551CAD9B6542F3AD.title: "Regador"
-	quest.551CAD9B6542F3AD.quest_desc: ["O &eregador&r molha a plantação em volta e faz as plantas crescerem mais rápido.", "", "Objetivo: fazer o regador."]
+	quest.551CAD9B6542F3AD.quest_desc: ["O &eregador&r fica embaixo de um cano de fluido com &bágua&r ou &bfertilizante líquido&r para molhar a plantação em volta e fazer as plantas crescerem mais rápido.", "", "Segure &eW&r no item para ver como montar no Ponder.", "", "Objetivo: fazer o regador."]
 	quest.577B50F4C3ED884A.title: "Cozinha automática"
 	quest.577B50F4C3ED884A.quest_subtitle: "Create Central Kitchen"
 	quest.577B50F4C3ED884A.quest_desc: ["Com o Central Kitchen, &ebicos&r, &ebraços&r e &edeployers&r cozinham as receitas da panela e da frigideira dos mods de comida.", "", "Objetivo: montar uma cozinha que prepare um prato e clicar em &aConcluir&r."]
@@ -1642,27 +1642,27 @@
 	quest.1B679C1F900CC7B1.quest_subtitle: "Create: Diesel Generators"
 	quest.1B679C1F900CC7B1.quest_desc: ["O &emotor a diesel&r queima combustível líquido e gera força de rotação para as suas máquinas.", "", "Aperte &eW&r no item para ver como ligar.", "", "Objetivo: fazer 1 motor a diesel."]
 	quest.320AB8B08B10C0CE.title: "Tampa de bacia"
-	quest.320AB8B08B10C0CE.quest_desc: ["A &etampa de bacia&r fecha a bacia do Create e transforma líquidos e itens em outros líquidos, como os combustíveis feitos de plantas.", "", "Objetivo: fazer 1 tampa de bacia."]
+	quest.320AB8B08B10C0CE.quest_desc: ["A &etampa de bacia&r fecha a bacia do Create para fermentar plantas com farinha de osso e gerar &betanol&r.", "", "Misture o etanol com óleo vegetal (prensado de sementes) no misturador para fazer &bbiodiesel&r. Aperte &eR&r nos combustíveis no JEI e &eW&r na tampa para ver no Ponder.", "", "Objetivo: fazer 1 tampa de bacia."]
 	quest.2BEBE01300A229EB.title: "Motor grande"
-	quest.2BEBE01300A229EB.quest_desc: ["O &emotor grande&r gera mais força que o comum.", "", "Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 motor a diesel grande."]
+	quest.2BEBE01300A229EB.quest_desc: ["O &emotor grande&r (modular) gera mais força que o comum e você pode empilhar vários em sequência para somar o estresse gerado.", "", "Aperte &eW&r no item para ver como montar no Ponder e &eR&r para ver a receita.", "", "Objetivo: fazer 1 motor a diesel grande."]
 	quest.55423C9DF5B6B4AF.title: "Exoesqueleto"
 	quest.55423C9DF5B6B4AF.quest_subtitle: "Create Stuff 'N Additions"
-	quest.55423C9DF5B6B4AF.quest_desc: ["O &eexoesqueleto de andesito&r é um peitoral com peças do Create. Ele é o primeiro dos equipamentos deste addon.", "", "Segure &eCtrl&r no item para ler o que ele faz.", "", "Objetivo: fazer 1 exoesqueleto de andesito."]
+	quest.55423C9DF5B6B4AF.quest_desc: ["O &eexoesqueleto de andesito&r é um peitoral que acelera a mineração gastando combustível.", "", "Segure &eShift&r no item para ler o resumo e &eCtrl&r para ver os controles. Recarregue levando um tanque de combustível ou segurando o exoesqueleto na mão secundária ao dropar carvão.", "", "Objetivo: fazer 1 exoesqueleto de andesito."]
 	quest.395C34344949C66B.title: "Tanque de combustível"
-	quest.395C34344949C66B.quest_desc: ["Vários equipamentos deste addon gastam combustível ou água. Os &etanques&r pequenos, médios e grandes guardam esse estoque.", "", "Objetivo: fazer 1 tanque de combustível pequeno."]
+	quest.395C34344949C66B.quest_desc: ["O &etanque de combustível pequeno&r guarda apenas combustível (clique com o botão direito na &clava&r para encher) e recarrega sozinho os equipamentos no seu inventário.", "", "Equipamentos que usam água precisam de outro item, o &etanque de enchimento&r, enchido clicando na &bágua&r.", "", "Objetivo: fazer 1 tanque de combustível pequeno."]
 	quest.3B1DAC2D4BBEDF21.title: "Broca portátil"
-	quest.3B1DAC2D4BBEDF21.quest_desc: ["A &ebroca portátil&r é uma ferramenta de mineração movida pelas peças do Create.", "", "Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 broca portátil."]
+	quest.3B1DAC2D4BBEDF21.quest_desc: ["A &ebroca portátil&r é uma ferramenta de mineração que funciona com &ecombustível e água&r ao mesmo tempo.", "", "Recarregue levando um tanque de combustível e um tanque de enchimento no inventário, ou segure a broca na mão secundária e drope carvão e água. Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 broca portátil."]
 	quest.614EA4B02BC3FE6F.title: "Gancho"
 	quest.614EA4B02BC3FE6F.quest_desc: ["O &egancho&r puxa você até um lugar. Segure &eCtrl&r no item para ler como usar.", "", "Objetivo: fazer 1 gancho."]
 	quest.699C29017E0399B6.title: "Ímã de cobre"
-	quest.699C29017E0399B6.quest_desc: ["O &eímã de cobre&r faz parte dos equipamentos do addon. Segure &eCtrl&r no item para ler o que ele faz.", "", "Objetivo: fazer 1 ímã de cobre."]
+	quest.699C29017E0399B6.quest_desc: ["O &eímã de cobre&r atrai itens em um raio de 4 blocos.", "", "Segure &eShift&r no item para ler o resumo, &eCtrl&r para ver os controles e aperte &eR&r para ver a receita, que pede barra de netherita.", "", "Objetivo: fazer 1 ímã de cobre."]
 	quest.7E028F2BACAF2AF6.title: "Cacau em pó"
 	quest.7E028F2BACAF2AF6.quest_subtitle: "Create Confectionery"
 	quest.7E028F2BACAF2AF6.quest_desc: ["Aqui começa a &efábrica de chocolate&r. As máquinas do Create transformam cacau em &epó&r e &emanteiga&r.", "", "Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: ter 1 cacau em pó."]
 	quest.1E30D33C23725DEB.title: "Manteiga de cacau"
 	quest.1E30D33C23725DEB.quest_desc: ["A &emanteiga de cacau&r entra nos chocolates do addon.", "", "Aperte &eU&r nela, no JEI, para ver tudo o que dá para fazer.", "", "Objetivo: ter 1 manteiga de cacau."]
 	quest.5ABE1E8BC4C84B82.title: "Barra de chocolate"
-	quest.5ABE1E8BC4C84B82.quest_desc: ["Derreta, misture e molde: no fim da linha sai uma &ebarra de chocolate&r.", "", "Objetivo: fazer 1 barra de chocolate inteira."]
+	quest.5ABE1E8BC4C84B82.quest_desc: ["A &ebarra de chocolate inteira&r é montada na mesa de trabalho a partir de barras comuns de chocolate do Create, sem usar manteiga de cacau.", "", "A manteiga de cacau entra nos chocolates branco e amargo do addon. Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 barra de chocolate inteira."]
 	quest.642678A29669230F.title: "Marshmallow"
 	quest.642678A29669230F.quest_desc: ["O &emarshmallow&r pode ganhar cobertura de chocolate.", "", "Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 marshmallow."]
 	quest.060E1C6F2D2D774F.title: "Biscoito de gengibre"
@@ -1674,7 +1674,7 @@
 	chapter.04C95C2C32D64E3D.chapter_subtitle: ["Velas, máquinas e milk-shakes"]
 	quest.6BF5B515A5AC73B0.title: "Velas especiais"
 	quest.6BF5B515A5AC73B0.quest_subtitle: "Dreams and Desires"
-	quest.6BF5B515A5AC73B0.quest_desc: ["As &evelas catalisadoras&r dão processos novos ao vento do ventilador: congelar, lixar, ferver e mais.", "", "Veja no Ponder (&eW&r no item) como usar.", "", "Objetivo: fazer a vela de congelar."]
+	quest.6BF5B515A5AC73B0.quest_desc: ["As &evelas catalisadoras&r dão processos novos ao vento do &eventilador revestido&r: congelar, lixar, ferver e mais.", "", "Coloque a vela na frente do ventilador para que o ar passe por ela e atinja os itens. Aperte &eR&r na vela para ver a receita.", "", "Objetivo: fazer a vela de congelar."]
 	quest.0B59C7DC2E9813A8.title: "Vela de lixar"
 	quest.0B59C7DC2E9813A8.quest_desc: ["A &evela de lixar&r faz o vento do ventilador lixar os itens que passam por ele.", "", "Objetivo: fazer a vela de lixar."]
 	quest.5686ED379A90752F.title: "Vela de ferver"
@@ -1710,35 +1710,35 @@
 	quest.0AC3BC569A4CB669.quest_desc: ["O &eMekanism&r é um mod de máquinas elétricas. Ele rende mais lingotes por minério, usa gases e fluidos e chega até teletransporte e armadura de ficção científica.", "", "Tudo anda com &benergia&r. É mais complexo que o Create, então vá com calma: este capítulo faz o básico e os próximos mostram o resto.", "", "Dica: com o mouse em cima de qualquer item, aperte &eR&r para ver a receita e &eU&r para ver onde ele é usado (JEI).", "", "Quando terminar de ler, clique em &aConcluir&r."]
 	quest.17E79A6A49696078.title: "Ósmio"
 	quest.17E79A6A49696078.quest_desc: ["O &eósmio&r é o metal do Mekanism. O &eminério de ósmio&r aparece dentro de cavernas, com pintas azuladas na pedra.", "", "Quebre com picareta de ferro ou melhor e derreta o minério bruto na fornalha.", "", "Objetivo: 8 lingotes de ósmio."]
-	quest.4DD1F750B3F87EDB.title: "Cabo universal"
-	quest.4DD1F750B3F87EDB.quest_subtitle: "Energia nos fios"
-	quest.4DD1F750B3F87EDB.quest_desc: ["Toda máquina do Mekanism precisa de &benergia&r. O &ecabo universal&r leva essa energia de onde ela é feita até onde ela é gasta.", "", "Sem energia, a barra vermelha ao lado da máquina fica vazia e nada acontece.", "", "Objetivo: 8 cabos universais."]
-	quest.15938FB5B9E6E4DD.title: "Cubo de energia"
-	quest.15938FB5B9E6E4DD.quest_desc: ["O &ecubo de energia&r guarda &benergia&r, como uma bateria grande. Máquinas e cabos puxam dele quando falta.", "", "Mais para a frente ele sobe de nível com instaladores.", "", "Objetivo: fazer um cubo de energia."]
 	quest.1B8D10C9945D8D0E.title: "Infusor metalúrgico"
 	quest.1B8D10C9945D8D0E.quest_subtitle: "Misturar materiais"
-	quest.1B8D10C9945D8D0E.quest_desc: ["O &einfusor metalúrgico&r junta um item com um material que fica ao lado, como &ecarvão&r ou &eredstone&r. É com ele que você faz o &eaço&r.", "", "Ligue a &benergia&r nele com um cabo.", "", "Objetivo: fazer o infusor metalúrgico."]
+	quest.1B8D10C9945D8D0E.quest_desc: ["O &einfusor metalúrgico&r junta um item com um material que fica ao lado, como &ecarvão&r ou &eredstone&r. É com ele que você faz o &eaço&r.", "", "Como os cabos vêm depois do aço, coloque &eredstone&r no espaço de &benergia&r da máquina ou ligue direto em uma fonte do capítulo &aMekanism 4: geradores&r.", "", "Objetivo: fazer o infusor metalúrgico."]
 	quest.5F7F9AB60373AEC3.title: "Ferro enriquecido"
 	quest.5F7F9AB60373AEC3.quest_desc: ["Ponha um lingote de ferro no infusor e carvão no espaço de material. O resultado é o &eferro enriquecido&r, o primeiro passo do aço.", "", "Objetivo: 8 ferros enriquecidos."]
 	quest.6C4823CA9031FDA5.title: "Pó de aço"
 	quest.6C4823CA9031FDA5.quest_desc: ["Ferro enriquecido com mais carvão no infusor vira &epó de aço&r.", "", "Objetivo: 8 pós de aço."]
 	quest.14D23ABF9A132A7B.title: "Aço"
 	quest.14D23ABF9A132A7B.quest_desc: ["Leve o pó de aço para a fornalha comum: sai o &elingote de aço&r, o metal das máquinas.", "", "Objetivo: 8 lingotes de aço."]
+	quest.4DD1F750B3F87EDB.title: "Cabo universal"
+	quest.4DD1F750B3F87EDB.quest_subtitle: "Energia nos fios"
+	quest.4DD1F750B3F87EDB.quest_desc: ["Toda máquina do Mekanism precisa de &benergia&r. O &ecabo universal&r leva essa energia de onde ela é feita até onde ela é gasta.", "", "Sem energia, a barra vermelha ao lado da máquina fica vazia e nada acontece.", "", "Objetivo: 8 cabos universais."]
 	quest.491D9C81557632D8.title: "Revestimento de aço"
 	quest.491D9C81557632D8.quest_subtitle: "Base das máquinas"
 	quest.491D9C81557632D8.quest_desc: ["{image:mekanism:textures/block/steel_casing.png width:32 height:32 align:center}", "O &erevestimento de aço&r é a base de quase todas as máquinas do Mekanism. Aperte &eR&r nele para ver o que leva.", "", "Objetivo: fazer o revestimento de aço."]
+	quest.15938FB5B9E6E4DD.title: "Cubo de energia"
+	quest.15938FB5B9E6E4DD.quest_desc: ["O &ecubo de energia&r guarda &benergia&r, como uma bateria grande. Máquinas e cabos puxam dele quando falta.", "", "Mais para a frente ele sobe de nível com instaladores.", "", "Objetivo: fazer um cubo de energia."]
+	quest.2057EBC983D012C8.title: "Circuito básico"
+	quest.2057EBC983D012C8.quest_desc: ["O &ecircuito de controle básico&r entra em muitas receitas do Mekanism, de máquinas a melhorias.", "", "Ele é feito no &einfusor metalúrgico&r: aperte &eR&r no item para ver a receita.", "", "Objetivo: 4 circuitos básicos."]
 	quest.576CD497AE1C6AC6.title: "Fornalha elétrica"
 	quest.576CD497AE1C6AC6.quest_desc: ["A &efornalha energizada&r cozinha sem carvão, só com &benergia&r, e mais rápido que a comum.", "", "Ligue um cabo nela, ponha o item em cima e veja o resultado sair.", "", "Objetivo: fazer a fornalha energizada."]
 	quest.31EC3E368E3D75E1.title: "Triturador"
 	quest.31EC3E368E3D75E1.quest_desc: ["O &etriturador&r mói lingotes e minérios em pó e quebra pedra em cascalho. Os próximos capítulos usam muito.", "", "Objetivo: fazer o triturador."]
-	quest.2057EBC983D012C8.title: "Circuito básico"
-	quest.2057EBC983D012C8.quest_desc: ["O &ecircuito de controle básico&r entra em muitas receitas do Mekanism, de máquinas a melhorias.", "", "Objetivo: 4 circuitos básicos."]
 	quest.2D989FEEE5DE2106.title: "Baú pessoal"
 	quest.2D989FEEE5DE2106.quest_desc: ["O &ebaú pessoal&r só abre para quem o colocou. Bom no servidor, para guardar o que é seu.", "", "Objetivo: fazer um baú pessoal."]
 	quest.791898F41F580311.title: "Configurador"
-	quest.791898F41F580311.quest_desc: ["O &econfigurador&r escolhe, lado por lado, o que entra e o que sai de uma máquina. Clique com ele na máquina e troque o modo com &eShift&r + clique direito.", "", "Objetivo: fazer um configurador."]
+	quest.791898F41F580311.quest_desc: ["O &econfigurador&r escolhe, lado por lado, o que entra e o que sai de uma máquina.", "", "Clique direito para ver o lado atual, &eShift&r + clique direito para mudar o lado e &eShift&r + scroll para trocar o modo da ferramenta.", "", "Objetivo: fazer um configurador."]
 	quest.7253E8380E5D4F88.title: "Melhorias"
-	quest.7253E8380E5D4F88.quest_desc: ["As &emelhorias&r de velocidade e de &benergia&r vão na aba de melhorias da máquina e deixam ela mais rápida.", "", "Objetivo: fazer uma melhoria de velocidade."]
+	quest.7253E8380E5D4F88.quest_desc: ["As &emelhorias&r de velocidade e de &benergia&r vão na aba de melhorias da máquina e deixam ela mais rápida.", "", "Para a de velocidade, moa ósmio no &etriturador&r para conseguir o &epó de ósmio&r e aperte &eR&r no item.", "", "Objetivo: fazer uma melhoria de velocidade."]
 	quest.7D0A13DA3CD47B59.title: "Instalador de nível"
 	quest.7D0A13DA3CD47B59.quest_desc: ["O &einstalador de nível básico&r sobe uma máquina um nível: uma máquina comum vira &efábrica&r. Clique com ele na máquina.", "", "Objetivo: fazer o instalador de nível básico."]
 	quest.1E86B4A3822DC922.title: "Fábrica"
@@ -1758,13 +1758,13 @@
 	quest.40D58A3138AF2C53.quest_subtitle: "2 lingotes por minério"
 	quest.40D58A3138AF2C53.quest_desc: ["{image:mekanism:textures/block/enrichment_chamber/front.png width:48 height:48 align:center}", "A &ecâmara de enriquecimento&r esmaga um minério em &edois pós&r.", "", "Ponha o minério no espaço da esquerda. O pó sai na direita. Leve o pó para a fornalha: cada pó vira um lingote.", "", "Objetivo: fazer a câmara de enriquecimento."]
 	quest.7966F2EA3B4D7D13.title: "Pó de ferro"
-	quest.7966F2EA3B4D7D13.quest_desc: ["Teste a câmara: ponha minério de ferro bruto e espere o &epó de ferro&r sair.", "", "Objetivo: 16 pós de ferro."]
+	quest.7966F2EA3B4D7D13.quest_desc: ["Teste a câmara: cada &ebloco de minério&r vira &e2 pós&r, mas se usar &eferro bruto&r coloque de &e3 em 3&r para virar 4 pós.", "", "Objetivo: 16 pós de ferro."]
 	quest.1297FB6C582F60AB.title: "Leitor sísmico"
 	quest.1297FB6C582F60AB.quest_desc: ["O &evibrador sísmico&r junto com o &eleitor sísmico&r mostra os minérios debaixo da terra, até o fundo. Bom para achar ferro e ósmio.", "", "Objetivo: fazer o leitor sísmico."]
 	quest.608558A2D00C24C6.title: "Água e bomba"
-	quest.608558A2D00C24C6.quest_desc: ["Os próximos níveis usam &bgás&r. O primeiro gás vem da &bágua&r.", "", "A &ebomba elétrica&r, em cima de uma fonte de água, puxa água sem acabar. Uma piscina de 3x3 de fontes basta.", "", "Objetivo: fazer a bomba elétrica."]
+	quest.608558A2D00C24C6.quest_desc: ["Os próximos níveis usam &bgás&r. O primeiro gás vem da &bágua&r.", "", "A &ebomba elétrica&r precisa de &benergia&r e, em cima de uma piscina 3x3 de fontes, puxa água sem acabar.", "", "Leve a água ao separador usando &ecanos mecânicos&r (aperte &eR&r no item).", "", "Objetivo: fazer a bomba elétrica."]
 	quest.529B838AFEE25ED9.title: "Oxigênio"
-	quest.529B838AFEE25ED9.quest_desc: ["O &eseparador eletrolítico&r quebra &bágua&r em &bhidrogênio&r (sai de um lado) e &boxigênio&r (sai do outro).", "", "Gás anda em &etubos pressurizados&r, não em cabos. Use o configurador para ver a cor de cada saída.", "", "Objetivo: fazer o separador eletrolítico."]
+	quest.529B838AFEE25ED9.quest_desc: ["O &eseparador eletrolítico&r quebra &bágua&r em &bhidrogênio&r (sai de um lado) e &boxigênio&r (sai do outro).", "", "Se o &bhidrogênio&r encher sem uso, a máquina trava: abra a tela dela e mude o hidrogênio para &eDespejar Excesso&r.", "", "Gás anda em &etubos pressurizados&r, não em cabos. Use o configurador para ver a cor de cada saída.", "", "Objetivo: fazer o separador eletrolítico."]
 	quest.0DBBD8DCA47CD8D1.title: "Nível 2: triplicar"
 	quest.0DBBD8DCA47CD8D1.quest_subtitle: "3 lingotes por minério"
 	quest.0DBBD8DCA47CD8D1.quest_desc: ["{image:mekanism:textures/block/purification_chamber/front.png width:48 height:48 align:center}", "A &ecâmara de purificação&r usa &boxigênio&r e transforma um minério em &etrês pedaços&r (clumps).", "", "Os pedaços vão para o triturador (viram pó sujo) e depois para a câmara de enriquecimento (viram pó). O pó na fornalha vira lingote.", "", "Objetivo: fazer a câmara de purificação."]
@@ -1778,14 +1778,14 @@
 	quest.7382E9D1E7AE9DE1.quest_desc: ["O &einfusor químico&r mistura dois gases em um terceiro. Com &bhidrogênio&r e &bcloro&r ele faz o &bcloreto de hidrogênio&r, que o próximo nível pede.", "", "Objetivo: fazer o infusor químico."]
 	quest.1782A4D3DD51DD51.title: "Nível 3: quadruplicar"
 	quest.1782A4D3DD51DD51.quest_subtitle: "4 lingotes por minério"
-	quest.1782A4D3DD51DD51.quest_desc: ["{image:mekanism:textures/block/chemical_injection_chamber/front.png width:48 height:48 align:center}", "A &ecâmara de injeção química&r usa &bcloreto de hidrogênio&r e faz &equatro fragmentos&r por minério. Os fragmentos seguem para a purificação e o resto da linha.", "", "O caminho do cloro (salmoura) está no JEI: aperte &eR&r no cloro.", "", "Objetivo: fazer a câmara de injeção química."]
+	quest.1782A4D3DD51DD51.quest_desc: ["{image:mekanism:textures/block/chemical_injection_chamber/front.png width:48 height:48 align:center}", "", "A &ecâmara de injeção química&r usa &bcloreto de hidrogênio&r e faz &equatro fragmentos&r por minério. Os fragmentos seguem para a purificação e o resto da linha.", "", "Para fazer &bcloro&r, monte a estrutura &ePlanta de Evaporação Térmica&r (aperte &eR&r nos blocos) para gerar &bsalmoura&r e passe no &eseparador eletrolítico&r.", "", "Objetivo: fazer a câmara de injeção química."]
 	quest.4ED2479EDA725088.title: "Fragmentos de ferro"
 	quest.4ED2479EDA725088.quest_desc: ["Ponha minério de ferro na câmara de injeção e ligue o gás. Saem &efragmentos&r em vez de pedaços.", "", "Objetivo: 16 fragmentos de ferro."]
 	quest.6C798E84B1C7EAB5.title: "Nível 4: quintuplicar"
 	quest.6C798E84B1C7EAB5.quest_subtitle: "5 lingotes por minério"
 	quest.6C798E84B1C7EAB5.quest_desc: ["{image:mekanism:textures/item/crystal_iron.png width:32 height:32 align:center}", "O último nível dissolve o minério em ácido: &ecâmara de dissolução química&r, &elavador químico&r e &ecristalizador químico&r. Cinco cristais por minério.", "", "Precisa de &bácido sulfúrico&r e muita &benergia&r. É projeto de base grande: veja a cadeia no JEI.", "", "Objetivo: fazer o cristalizador químico."]
 	quest.347B5BB4691227ED.title: "Cristais de ferro"
-	quest.347B5BB4691227ED.quest_desc: ["Cada cristal vai à fornalha ou ao triturador e vira lingote. É o melhor rendimento do Mekanism.", "", "Objetivo: 20 cristais de ferro."]
+	quest.347B5BB4691227ED.quest_desc: ["O cristal não vai direto para a fornalha: ele ainda passa por toda a linha (&ecâmara de injeção química&r, &ecâmara de purificação&r, &etriturador&r e &ecâmara de enriquecimento&r) antes da &efornalha&r para virar lingote.", "", "É o melhor rendimento do Mekanism.", "", "Objetivo: 20 cristais de ferro."]
 	quest.358568BAAEA9B4D6.title: "Fábrica de enriquecimento"
 	quest.358568BAAEA9B4D6.quest_desc: ["O &einstalador de nível&r transforma a câmara em &efábrica&r: vários minérios ao mesmo tempo.", "", "Objetivo: fazer a fábrica de enriquecimento básica."]
 	chapter.60A767B2A79ABA0E.title: "Mekanism 3: avançado"
@@ -1794,28 +1794,28 @@
 	quest.40C43BD34032ECE6.quest_subtitle: "Comece por aqui"
 	quest.40C43BD34032ECE6.quest_desc: ["{image:mekanism:textures/item/advanced_control_circuit.png width:32 height:32 align:center}", "Os &ecircuitos de controle&r têm quatro níveis: básico, &eavançado&r, &eelite&r e &esupremo&r. Cada um pede uma liga melhor e abre máquinas mais fortes.", "", "O avançado é o primeiro deste capítulo.", "", "Objetivo: 2 circuitos avançados."]
 	quest.570E78C1DE57C6F4.title: "Liga reforçada"
-	quest.570E78C1DE57C6F4.quest_desc: ["No infusor metalúrgico, a &eliga infundida&r com &ediamante&r no espaço de material vira &eliga reforçada&r.", "", "Objetivo: 4 ligas reforçadas."]
-	quest.78289405B4EEF4FF.title: "Mineradora digital"
-	quest.78289405B4EEF4FF.quest_subtitle: "Minera sozinha"
-	quest.78289405B4EEF4FF.quest_desc: ["A &emineradora digital&r quebra sozinha uma área grande. Você escolhe o que ela pega com filtros, por exemplo só minérios.", "", "Gasta muita &benergia&r. Ponha um baú atrás dela para receber os itens.", "", "Objetivo: fazer a mineradora digital."]
+	quest.570E78C1DE57C6F4.quest_desc: ["Diamante comum não entra direto no infusor metalúrgico: triture o &ediamante&r em pó (ou faça &ediamante enriquecido&r na câmara de enriquecimento para render 8x mais).", "", "Coloque no espaço de material do infusor com a &eliga infundida&r para fazer &eliga reforçada&r.", "", "Objetivo: 4 ligas reforçadas."]
 	quest.67A4DE2DA25CF08A.title: "Classificador logístico"
 	quest.67A4DE2DA25CF08A.quest_desc: ["O &eclassificador logístico&r tira de um baú só os itens que você filtrar e coloca nos transportadores.", "", "Ele fecha a automação da mineradora: tudo cai no baú e só o que você quer segue adiante.", "", "Objetivo: fazer um classificador logístico."]
+	quest.151A99C154A73E1C.title: "Circuito de elite"
+	quest.151A99C154A73E1C.quest_desc: ["O &ecircuito de elite&r usa a liga reforçada e entra nas máquinas de nível mais alto.", "", "Objetivo: 2 circuitos de elite."]
+	quest.665E38B659B28A5E.title: "Liga atômica"
+	quest.665E38B659B28A5E.quest_desc: ["No infusor metalúrgico, a &eliga reforçada&r com &epó de obsidiana refinada&r (ou &eobsidiana enriquecida&r, que rende 8x mais) vira &eliga atômica&r, para as coisas mais fortes.", "", "O lingote de obsidiana refinada não entra no infusor. Aperte &eR&r no pó de obsidiana refinada para ver como fazer.", "", "Objetivo: 4 ligas atômicas."]
+	quest.78289405B4EEF4FF.title: "Mineradora digital"
+	quest.78289405B4EEF4FF.quest_subtitle: "Minera sozinha"
+	quest.78289405B4EEF4FF.quest_desc: ["A &emineradora digital&r quebra sozinha uma área grande e gasta muita &benergia&r.", "", "Abra &eConfigurar&r, crie um &eNovo Filtro&r de &eMarcação&r (como &ec:ores&r), ative &eEjetar&r com um baú atrás dela e clique em &eIniciar&r.", "", "Objetivo: fazer a mineradora digital."]
 	quest.02AE7F945C74E9B2.title: "Teletransporte"
 	quest.02AE7F945C74E9B2.quest_subtitle: "Entre bases"
-	quest.02AE7F945C74E9B2.quest_desc: ["O &eteletransportador&r leva você de uma base para outra. Monte a moldura de blocos (aperte &eR&r no item) e dê a mesma &efrequência&r aos dois lados.", "", "Objetivo: fazer o teletransportador."]
+	quest.02AE7F945C74E9B2.quest_desc: ["O &eteletransportador&r leva você de uma base para outra. Ligue o bloco com &benergia&r e monte em volta uma moldura com 9 blocos de &eEstrutura do Teletransportador&r (aperte &eR&r nela para ver a receita).", "", "Dê a mesma &efrequência&r aos dois lados.", "", "Objetivo: fazer o teletransportador."]
 	quest.610EDE24BEB56D14.title: "Teletransportador portátil"
 	quest.610EDE24BEB56D14.quest_desc: ["O &eteletransportador portátil&r cabe no bolso e leva você para um teletransportador da mesma frequência.", "", "Objetivo: fazer o teletransportador portátil."]
+	quest.151A7847816FED6C.title: "Circuito supremo"
+	quest.151A7847816FED6C.quest_desc: ["O &ecircuito supremo&r é o último nível e usa a liga atômica.", "", "Objetivo: 2 circuitos supremos."]
 	quest.075DB1FF067573D1.title: "Armazenamento QIO"
 	quest.075DB1FF067573D1.quest_subtitle: "Armazém gigante"
 	quest.075DB1FF067573D1.quest_desc: ["{image:mekanism:textures/block/qio_drive_array/front.png width:48 height:48 align:center}", "O &eQIO&r guarda itens em discos e mostra tudo em um painel, até de longe. Tudo começa pela &ematriz de discos&r.", "", "Objetivo: fazer a matriz de discos QIO."]
 	quest.04589A548F6BEF21.title: "Painel QIO"
 	quest.04589A548F6BEF21.quest_desc: ["O &epainel QIO&r mostra tudo que está nos discos, como um baú gigante com busca. Dê a ele a mesma frequência da matriz.", "", "Objetivo: fazer o painel QIO."]
-	quest.151A99C154A73E1C.title: "Circuito de elite"
-	quest.151A99C154A73E1C.quest_desc: ["O &ecircuito de elite&r usa a liga reforçada e entra nas máquinas de nível mais alto.", "", "Objetivo: 2 circuitos de elite."]
-	quest.665E38B659B28A5E.title: "Liga atômica"
-	quest.665E38B659B28A5E.quest_desc: ["No infusor metalúrgico, a liga reforçada com &eobsidiana refinada&r vira &eliga atômica&r, para as coisas mais fortes.", "", "Objetivo: 4 ligas atômicas."]
-	quest.151A7847816FED6C.title: "Circuito supremo"
-	quest.151A7847816FED6C.quest_desc: ["O &ecircuito supremo&r é o último nível e usa a liga atômica.", "", "Objetivo: 2 circuitos supremos."]
 	quest.51C1C995430DC003.title: "MekaSuit"
 	quest.51C1C995430DC003.quest_subtitle: "O fim do Mekanism"
 	quest.51C1C995430DC003.quest_desc: ["{image:mekanism:textures/item/mekasuit_helmet.png width:32 height:32 align:center}", "A &eMekaSuit&r é a armadura mais forte do Mekanism, com módulos como voar e visão noturna. Gasta muita &benergia&r.", "", "É projeto para o fim do jogo. Aperte &eR&r no capacete para ver o que ele pede.", "", "Objetivo: fazer o capacete da MekaSuit."]
@@ -1827,9 +1827,9 @@
 	quest.2F4784CFEF41245E.quest_desc: ["As &ebotas de corrida&r (Free Runners) diminuem o dano de queda. Usam &benergia&r da própria bota.", "", "Objetivo: fazer as botas de corrida."]
 	quest.5BB4AE2C15399A28.title: "Matriz de indução"
 	quest.5BB4AE2C15399A28.quest_subtitle: "Bateria gigante"
-	quest.5BB4AE2C15399A28.quest_desc: ["A &ematriz de indução&r é uma bateria enorme feita de blocos: carcaça, células e provedores. Guarda muita &benergia&r para a base inteira.", "", "Monte com o JEI aberto: aperte &eR&r na carcaça.", "", "Objetivo: fazer a carcaça da matriz de indução."]
+	quest.5BB4AE2C15399A28.quest_desc: ["A &ematriz de indução&r é uma bateria enorme feita de blocos: carcaça, portas, células e provedores. Guarda muita &benergia&r para a base inteira.", "", "Monte com o JEI aberto: aperte &eR&r na carcaça.", "", "Objetivo: fazer a carcaça da matriz de indução."]
 	quest.0B78D6214091E1AC.title: "Célula de indução"
-	quest.0B78D6214091E1AC.quest_desc: ["A &ecélula de indução&r guarda a &benergia&r. Quanto mais células, mais a matriz guarda.", "", "Objetivo: fazer a célula de indução básica."]
+	quest.0B78D6214091E1AC.quest_desc: ["A &ecélula de indução&r guarda a &benergia&r da matriz. Quanto mais células, mais ela guarda.", "", "Ela pede &epó de lítio&r, feito na &eplanta de evaporação térmica&r e no &ecristalizador químico&r (aperte &eR&r no pó de lítio).", "", "Objetivo: fazer a célula de indução básica."]
 	quest.608F2B0DE06C2C69.title: "Provedor de indução"
 	quest.608F2B0DE06C2C69.quest_desc: ["O &eprovedor de indução&r controla quanta &benergia&r sai da matriz por segundo. Quanto mais provedores, mais rápido ela entrega.", "", "Objetivo: fazer o provedor de indução básico."]
 	chapter.07E05A69A5908454.title: "Mekanism 4: geradores"
@@ -1850,9 +1850,9 @@
 	quest.773E9DB04F7AD8E9.quest_desc: ["O &egerador a biocombustível&r queima &ebiocombustível&r, que sai de plantas.", "", "Objetivo: fazer o gerador a biocombustível."]
 	quest.618F2BABEE0CBF21.title: "Gerador a gás"
 	quest.618F2BABEE0CBF21.quest_subtitle: "Hidrogênio ou etileno"
-	quest.618F2BABEE0CBF21.quest_desc: ["O &egerador a gás&r queima &bhidrogênio&r (do separador eletrolítico) ou &betileno&r, que rende muito mais.", "", "Cuidado: separar a água gasta mais &benergia&r do que o hidrogênio devolve. O etileno vale a pena.", "", "Objetivo: fazer o gerador a gás."]
+	quest.618F2BABEE0CBF21.quest_desc: ["O &egerador a gás&r queima &bhidrogênio&r (do separador eletrolítico) ou &betileno&r, que rende muito mais.", "", "Cuidado: separar a água gasta mais &benergia&r do que o hidrogênio devolve. Para fazer &betileno&r, use a &ecâmara de reação pressurizada&r (aperte &eR&r no etileno).", "", "Objetivo: fazer o gerador a gás."]
 	quest.4E5F46469EAFCFFA.title: "Caldeira"
-	quest.4E5F46469EAFCFFA.quest_desc: ["A &ecaldeira&r esquenta &bágua&r e faz &bvapor&r, que gira a turbina. Ela é feita de blocos: carcaça, válvula e elementos de superaquecimento.", "", "Objetivo: fazer a carcaça da caldeira."]
+	quest.4E5F46469EAFCFFA.quest_desc: ["A &ecaldeira&r esquenta &bágua&r e faz &bvapor&r para a turbina. Ela usa carcaça, válvula, elementos de superaquecimento e uma camada fechada de &edispersor de pressão&r (aperte &eR&r nos blocos).", "", "Para aquecer a água, ligue um &eaquecedor resistivo&r com &econdutor termodinâmico&r em uma válvula da caldeira junto com a &bágua&r.", "", "Objetivo: fazer a carcaça da caldeira."]
 	quest.3B4F04A8D0539D6C.title: "Turbina industrial"
 	quest.3B4F04A8D0539D6C.quest_subtitle: "Vapor vira energia"
 	quest.3B4F04A8D0539D6C.quest_desc: ["{image:mekanismgenerators:textures/block/turbine_casing.png width:32 height:32 align:center}", "A &eturbina industrial&r é uma estrutura grande de blocos que gira com &bvapor&r e faz muita &benergia&r.", "", "Ela se monta peça por peça: as próximas missões mostram cada uma. Aperte &eR&r no bloco para abrir a receita.", "", "Objetivo: fazer a carcaça da turbina."]
@@ -1883,9 +1883,9 @@
 	quest.17163A502F16D83F.title: "Vidro do reator"
 	quest.17163A502F16D83F.quest_desc: ["O &evidro do reator&r deixa você ver por dentro e vale como parede da estrutura.", "", "Objetivo: fazer o vidro do reator."]
 	quest.3910E17CE5F97982.title: "Adaptador lógico"
-	quest.3910E17CE5F97982.quest_desc: ["O &eadaptador lógico&r liga o reator à redstone. Com ele, o reator desliga sozinho quando esquentar demais.", "", "Segurança primeiro: faça antes do combustível.", "", "Objetivo: fazer o adaptador lógico do reator de fissão."]
+	quest.3910E17CE5F97982.quest_desc: ["O &eadaptador lógico&r liga o reator à redstone. Um adaptador sozinho não desliga o reator ao esquentar.", "", "Use dois adaptadores: um no modo &eAtivação&r e outro em &eTemperatura&r, ligado por uma tocha de redstone para cortar o sinal se esquentar demais.", "", "Segurança primeiro: faça antes do combustível.", "", "Objetivo: fazer o adaptador lógico do reator de fissão."]
 	quest.6053DC4408C578D3.title: "Barras de controle"
-	quest.6053DC4408C578D3.quest_desc: ["As &ebarras de controle&r descem entre o combustível e deixam o reator mais frio.", "", "Objetivo: fazer o conjunto de barras de controle."]
+	quest.6053DC4408C578D3.quest_desc: ["O &econjunto de barras de controle&r fica sempre no topo de cada coluna de combustível, nunca entre blocos de combustível.", "", "Você controla o calor pela &etaxa de queima&r no painel do reator.", "", "Objetivo: fazer o conjunto de barras de controle."]
 	quest.680602A6D2C339B5.title: "Combustível nuclear"
 	quest.680602A6D2C339B5.quest_desc: ["O &econjunto de combustível&r vai no centro do reator e leva o combustível. Só coloque depois de conferir tudo.", "", "Objetivo: fazer o conjunto de combustível de fissão."]
 	quest.334004D829A6214E.title: "Reator de fusão"
@@ -1894,7 +1894,7 @@
 	quest.697322DC4F141222.title: "Laser"
 	quest.697322DC4F141222.quest_desc: ["O &elaser&r aquece o combustível da fusão até começar a reação. Gasta muita &benergia&r de uma vez.", "", "Objetivo: fazer um laser."]
 	quest.2327CD6DFFDE57E3.title: "Hohlraum"
-	quest.2327CD6DFFDE57E3.quest_desc: ["O &ehohlraum&r é a cápsula que o laser acende para dar a partida no reator de fusão.", "", "Objetivo: fazer o hohlraum."]
+	quest.2327CD6DFFDE57E3.quest_desc: ["O &ehohlraum&r é a cápsula que o laser acende para dar a partida no reator de fusão. Vazio ele não liga o reator.", "", "Misture &bdeutério&r e &btrítio&r no &einfusor químico&r para fazer &bcombustível D-T&r e encha o hohlraum antes de pôr no controlador (aperte &eR&r no combustível D-T).", "", "Objetivo: fazer o hohlraum."]
 	chapter.3AFA20A348928003.title: "Dimensões"
 	chapter.3AFA20A348928003.chapter_subtitle: ["Outros mundos para visitar"]
 	quest.36676C6CCD56E1A0.title: "Além do mundo normal"

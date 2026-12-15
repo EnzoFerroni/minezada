@@ -63,6 +63,7 @@
 			rewards: [{ id: "1EB731F2AA7C3297", type: "xp", xp: 75 }, { id: "1F9B334F618F9239", table_id: 5197494948713895702L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "585F4495A5154E55", item: { count: 1, id: "vinery:red_wine" }, type: "item" }]
 			x: 8d
 			y: 3d
@@ -107,7 +108,7 @@
 			rewards: [{ id: "3D76D6548ACB1F87", type: "xp", xp: 15 }]
 			tasks: [{ id: "460BB9CAB2B99775", item: { count: 1, id: "sushigocrafting:cutting_board" }, type: "item" }]
 			x: 2d
-			y: 8d
+			y: 7.25d
 		}
 		{
 			dependencies: ["43D14AC85B16FBA8"]
@@ -115,14 +116,14 @@
 			rewards: [{ id: "262D5F57B05EAE3F", type: "xp", xp: 15 }]
 			tasks: [{ id: "5BFBB5FD7F273FA0", item: { count: 1, id: "sushigocrafting:roller" }, type: "item" }]
 			x: 4d
-			y: 8d
+			y: 7.25d
 		}
 		{
-			dependencies: ["3013EA0B5B5E5542"]
+			dependencies: ["4319AC2E22640CD6"]
 			id: "1E5FCEF013696B5D"
 			rewards: [{ id: "12DBFD8B82DA9931", type: "xp", xp: 15 }]
 			tasks: [{ id: "2B8E90580178497F", item: { count: 1, id: "sushigocrafting:onigiri" }, type: "item" }]
-			x: 2d
+			x: 6d
 			y: 6.5d
 		}
 		{

@@ -121,9 +121,9 @@
     @{ t = 'Coifa'; depois = 'Feito à mão'; d = @(
         'A &eCoifa&r completa a cozinha.'
         ''
-        'Faça o &eDuto da Coifa&r na &emesa de trabalho&r: &e6 barras de ferro&r em duas colunas.'
+        'Primeiro faça o &eDuto da Coifa&r usando grades de ferro, e depois junte o duto com mais grades de ferro para fazer a &eCoifa&r.'
         ''
-        'Depois ponha o duto em cima de &e3 barras de ferro&r em linha.'
+        'Aperte &eR&r nos itens para ver as receitas.'
         ''
         'Objetivo: 1 coifa.'
     ); item = 'handcrafted:kitchen_hood' }

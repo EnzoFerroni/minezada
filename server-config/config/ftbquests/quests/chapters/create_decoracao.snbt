@@ -73,10 +73,10 @@
 		}
 		{
 			dependencies: ["394DE89C4FFC7404"]
-			id: "014D2090573C3C0F"
-			rewards: [{ id: "44DA06029BDA8DA6", type: "xp", xp: 30 }]
+			id: "6EE7D76F3AE58338"
+			rewards: [{ id: "28FFD137F74163A7", type: "xp", xp: 30 }]
 			optional: true
-			tasks: [{ id: "2288A77CC765CB58", item: { count: 1, id: "interiors:wall_mounted_table" }, type: "item" }]
+			tasks: [{ id: "2394F0120C135F2A", item: { count: 1, id: "interiors:white_floor_chair" }, type: "item" }]
 			x: 4d
 			y: 3d
 		}

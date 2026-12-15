@@ -23,6 +23,7 @@
 			rewards: [{ id: "2DBB1D0352F064B1", type: "xp", xp: 300 }, { id: "7F6618B0CD06916C", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "3C13317D3AD16526", item: { count: 1, id: "create:copper_backtank" }, type: "item" }]
 			x: 2d
 			y: 4.5d
@@ -84,6 +85,7 @@
 			rewards: [{ id: "26E52DD4737E0BBE", type: "xp", xp: 300 }, { id: "38F8DF706E28EDFB", table_id: 3468338482626281376L, type: "choice" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "5051AA12B009389B", item: { count: 1, id: "create:schematic_table" }, type: "item" }]
 			x: 2d
 			y: 8.25d

@@ -2,12 +2,12 @@
     @{ t = 'Fornalha de ferro'; marco = $true; sub = 'Iron Furnaces'; d = @(
         'As fornalhas do &eIron Furnaces&r cozinham e derretem mais rápido que a comum e sobem de nível: ferro, ouro, diamante e mais.'
         ''
-        'A primeira usa uma melhoria de ferro em uma fornalha de pedra. Aperte &eR&r no item para ver como.'
+        'A primeira é feita na bancada a partir de uma &efornalha comum&r. Aperte &eR&r no item para ver como fazer.'
         ''
         'Objetivo: fazer a fornalha de ferro.'
     ); item = 'ironfurnaces:iron_furnace' }
     @{ t = 'Melhorar sem quebrar'; depois = 'Fornalha de ferro'; d = @(
-        'Clique com a &emelhoria&r direto na fornalha já colocada: ela sobe de nível sem perder o que está dentro.'
+        'Agache (&eShift&r + botão direito) com a &emelhoria&r na fornalha já colocada: ela sobe de nível sem perder o que está dentro.'
         ''
         'Objetivo: fazer a melhoria de ferro para ouro.'
     ); item = 'ironfurnaces:upgrade_gold' }
@@ -59,12 +59,16 @@
         'Objetivo: fazer o aumento de defumador.'
     ); item = 'ironfurnaces:augment_smoking' }
     @{ t = 'Fábrica de fornalha'; depois = 'Defumador'; d = @(
-        'O aumento de &efábrica&r deixa a fornalha trabalhar com vários itens de uma vez. Veja os detalhes no JEI.'
+        'O aumento de &efábrica&r transforma a fornalha para trabalhar com vários itens de uma vez.'
+        ''
+        'Com ele, a fornalha para de usar combustível e passa a precisar de &benergia&r. Aperte &eR&r no item para ver a receita.'
         ''
         'Objetivo: fazer o aumento de fábrica.'
     ); item = 'ironfurnaces:augment_factory' }
     @{ t = 'Fornalha geradora'; depois = 'Fábrica de fornalha'; opcional = $true; d = @(
-        'O &eaumento gerador&r faz a fornalha queimar combustível para gerar &benergia&r. Veja no JEI.'
+        'O &eaumento gerador&r faz a fornalha queimar combustível para gerar &benergia&r, mas ela para de assar itens enquanto usar ele.'
+        ''
+        'Configure um lado como saída na tela da fornalha para puxar a &benergia&r. Aperte &eR&r no item para ver a receita.'
         ''
         'Objetivo: fazer o aumento gerador.'
     ); item = 'ironfurnaces:augment_generator' }
