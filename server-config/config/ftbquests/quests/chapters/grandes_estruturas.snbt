@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "33993A261AD763B4"
-			rewards: [{ id: "214FFF32D4422DCB", type: "xp", xp: 300 }, { id: "092AB0EC6EC82863", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "214FFF32D4422DCB", type: "xp", xp: 300 }, { id: "3DE15A2FF32034F8", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "4484555566BC8AC3", type: "checkmark" }]
@@ -20,7 +20,7 @@
 		{
 			dependencies: ["33993A261AD763B4"]
 			id: "37F8A1DF4CDF42BB"
-			rewards: [{ id: "1EE6A097C51CE505", type: "xp", xp: 300 }, { id: "6408F2B9CD392101", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "1EE6A097C51CE505", type: "xp", xp: 300 }, { id: "566B8085DC26AB12", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "4856171ABF84F9B6", structure: "dungeons_arise:illager_windmill", type: "structure" }]
@@ -65,7 +65,7 @@
 		{
 			dependencies: ["33993A261AD763B4"]
 			id: "21EA63751DD5340C"
-			rewards: [{ id: "51B8CF3461E147D2", type: "xp", xp: 300 }, { id: "0790DF7B6E5CFEBE", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "51B8CF3461E147D2", type: "xp", xp: 300 }, { id: "247B98AD070AD4C5", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "03784D64B325DED0", structure: "dungeons_arise:coliseum", type: "structure" }]
@@ -92,7 +92,7 @@
 		{
 			dependencies: ["59C9138E6BEA5CC0"]
 			id: "3944647F91250922"
-			rewards: [{ id: "09C543A3128B5A1B", type: "xp", xp: 300 }, { id: "6F2F748DF5AC89C1", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "09C543A3128B5A1B", type: "xp", xp: 300 }, { id: "507BC4B050C10ECD", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "07C9C15BC4775D61", structure: "dungeons_arise:plague_asylum", type: "structure" }]
@@ -120,7 +120,7 @@
 		{
 			dependencies: ["33993A261AD763B4"]
 			id: "1EE66CDA685B5F25"
-			rewards: [{ id: "49729C51E258A49E", type: "xp", xp: 300 }, { id: "04A3DF240123D9B0", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "49729C51E258A49E", type: "xp", xp: 300 }, { id: "0373260E531B400F", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "26241EAF7F81C6B5", structure: "dungeons_arise:small_blimp", type: "structure" }]

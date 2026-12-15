@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "66369D36609BD5F8"
-			rewards: [{ id: "592FABCE9E1041BB", type: "xp", xp: 300 }, { id: "4365A47874E07919", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "592FABCE9E1041BB", type: "xp", xp: 300 }, { id: "0AFAF4BABA7979E6", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "6B43AC8CCBCE8FBE", item: { count: 1, id: "createoreexcavation:vein_finder" }, type: "item" }]
@@ -28,7 +28,7 @@
 		{
 			dependencies: ["00181F0B0866AD70"]
 			id: "39D969140E03999C"
-			rewards: [{ id: "32C0EF751CCF0C8D", type: "xp", xp: 300 }, { id: "111B41DA23C83B08", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "32C0EF751CCF0C8D", type: "xp", xp: 300 }, { id: "55D4996F6AE5D03D", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "02F211916A66EA4D", item: { count: 1, id: "createoreexcavation:drilling_machine" }, type: "item" }]

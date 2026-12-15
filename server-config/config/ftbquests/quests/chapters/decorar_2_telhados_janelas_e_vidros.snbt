@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "04EB0D0B409672D4"
-			rewards: [{ id: "5722DE4D13D1B40B", type: "xp", xp: 75 }, { id: "3E870F779C3816F4", table_id: 5197494948713895702L, type: "choice" }]
+			rewards: [{ id: "5722DE4D13D1B40B", type: "xp", xp: 75 }, { id: "4BCEC5C123D866C8", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
@@ -97,7 +97,7 @@
 		}
 		{
 			id: "6B0036453CCC487C"
-			rewards: [{ id: "2D6BB39DA9BB324B", type: "xp", xp: 75 }, { id: "75A7EAEABC409BAA", table_id: 5197494948713895702L, type: "choice" }]
+			rewards: [{ id: "2D6BB39DA9BB324B", type: "xp", xp: 75 }, { id: "62A1685C2BEA6082", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220

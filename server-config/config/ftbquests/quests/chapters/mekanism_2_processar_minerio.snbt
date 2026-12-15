@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "398096F2C4654F15"
-			rewards: [{ id: "7D440E3A02D23F1F", type: "xp", xp: 300 }, { id: "592C43DE675ECA60", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "7D440E3A02D23F1F", type: "xp", xp: 300 }, { id: "19627E7FC2E06C69", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
@@ -29,7 +29,7 @@
 		{
 			dependencies: ["78DE4BEFFC4A7372"]
 			id: "40D58A3138AF2C53"
-			rewards: [{ id: "771E0E1D55F073DA", type: "xp", xp: 300 }, { id: "0F32668D3AFEFD42", item: { count: 8, id: "mekanism:basic_universal_cable" }, type: "item" }]
+			rewards: [{ id: "771E0E1D55F073DA", type: "xp", xp: 300 }, { id: "3E1A6EA08C6F617A", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "0F32668D3AFEFD42", item: { count: 8, id: "mekanism:basic_universal_cable" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "1A3213E05B0B602E", item: { count: 1, id: "mekanism:enrichment_chamber" }, type: "item" }]
@@ -72,7 +72,7 @@
 		{
 			dependencies: ["529B838AFEE25ED9"]
 			id: "0DBBD8DCA47CD8D1"
-			rewards: [{ id: "71892F242D0855AB", type: "xp", xp: 300 }, { id: "6AA59F92FCBBF453", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "71892F242D0855AB", type: "xp", xp: 300 }, { id: "63FD59D6BE46748C", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "1ABE190A58A581A6", item: { count: 1, id: "mekanism:purification_chamber" }, type: "item" }]
@@ -114,7 +114,7 @@
 		{
 			dependencies: ["7382E9D1E7AE9DE1"]
 			id: "1782A4D3DD51DD51"
-			rewards: [{ id: "5E801DADB1CAD532", type: "xp", xp: 300 }, { id: "72FF0308C55BB6AE", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "5E801DADB1CAD532", type: "xp", xp: 300 }, { id: "436780C2D1F09BC1", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "7805E1A5AC5778A8", item: { count: 1, id: "mekanism:chemical_injection_chamber" }, type: "item" }]
@@ -132,7 +132,7 @@
 		{
 			dependencies: ["4ED2479EDA725088"]
 			id: "6C798E84B1C7EAB5"
-			rewards: [{ id: "49D6FE7F24F0C7A7", type: "xp", xp: 300 }, { id: "5F6F0D1B5E425370", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "49D6FE7F24F0C7A7", type: "xp", xp: 300 }, { id: "1BAE6C04D8F7E88D", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			optional: true

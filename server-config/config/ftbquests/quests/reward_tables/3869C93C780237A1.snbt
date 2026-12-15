@@ -1,0 +1,13 @@
+{
+	id: "3869C93C780237A1"
+	loot_crate: { color: 14211288, drops: { boss: 0, monster: 0, passive: 0 }, glow: false, item_name: "Sacola comum: Aventura", string_id: "minezada_aventura_comum_3" }
+	loot_size: 2
+	order_index: 6
+	rewards: [
+		{ count: 32, id: "428F4A31E20AD1A6", item: { count: 1, id: "minecraft:arrow" }, weight: 10.0f }
+		{ count: 12, id: "3D161973D679B2F8", item: { count: 1, id: "minecraft:cooked_porkchop" }, weight: 10.0f }
+		{ count: 6, id: "367B4C5A8F404CA3", item: { count: 1, id: "minecraft:iron_ingot" }, weight: 10.0f }
+		{ count: 2, id: "7A4E6AFF57A6F200", item: { count: 1, id: "minecraft:map" }, weight: 10.0f }
+		{ count: 1, id: "06D6458B6C236EAD", item: { count: 1, id: "minecraft:spyglass" }, weight: 10.0f }
+	]
+}

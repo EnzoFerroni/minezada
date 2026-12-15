@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "585BC78BCC23604E"
-			rewards: [{ id: "30DCDB8987A1CF0E", type: "xp", xp: 75 }, { id: "40C6E5D8A42EC001", table_id: 5197494948713895702L, type: "choice" }]
+			rewards: [{ id: "30DCDB8987A1CF0E", type: "xp", xp: 75 }, { id: "111DB17893B51159", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
@@ -21,7 +21,7 @@
 		{
 			dependencies: ["585BC78BCC23604E"]
 			id: "31630AB2FE4C2B11"
-			rewards: [{ id: "08DA50751E71B700", type: "xp", xp: 75 }, { id: "0941CFC39555B4E1", item: { count: 8, id: "minecraft:leather" }, type: "item" }]
+			rewards: [{ id: "08DA50751E71B700", type: "xp", xp: 75 }, { id: "581DFB1778A9F26F", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "0941CFC39555B4E1", item: { count: 8, id: "minecraft:leather" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "0574A729CDC43D3D", item: { count: 1, id: "sophisticatedbackpacks:backpack" }, type: "item" }]
@@ -105,7 +105,7 @@
 		{
 			dependencies: ["7D754D469A6B4CB2"]
 			id: "29DEC27A9BCA7414"
-			rewards: [{ id: "003B8ABF67FD58B6", type: "xp", xp: 75 }, { id: "6927505B14382D38", table_id: 5197494948713895702L, type: "choice" }]
+			rewards: [{ id: "003B8ABF67FD58B6", type: "xp", xp: 75 }, { id: "6C79273C44A27EAA", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "3776C8285BFBB028", item: { count: 1, id: "sophisticatedbackpacks:diamond_backpack" }, type: "item" }]
@@ -115,7 +115,7 @@
 		{
 			dependencies: ["585BC78BCC23604E"]
 			id: "6D93AAA52D2FC80F"
-			rewards: [{ id: "32AF6CCF04A0B694", type: "xp", xp: 75 }, { id: "2F8E1B1F99973F2A", item: { count: 1, id: "sophisticatedstorage:basic_to_iron_tier_upgrade" }, type: "item" }]
+			rewards: [{ id: "32AF6CCF04A0B694", type: "xp", xp: 75 }, { id: "3EB2C7961809E9B1", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "2F8E1B1F99973F2A", item: { count: 1, id: "sophisticatedstorage:basic_to_iron_tier_upgrade" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "7B948442127C39BD", item: { count: 1, components: {"sophisticatedstorage:wood_type":"oak"}, id: "sophisticatedstorage:chest" }, match_components: "none", type: "item" }]
@@ -146,7 +146,7 @@
 		{
 			dependencies: ["585BC78BCC23604E"]
 			id: "4DD8BD036B5EA3BE"
-			rewards: [{ id: "4C3B96D5E86B3C91", type: "xp", xp: 75 }, { id: "717C55304EF89AF5", table_id: 5197494948713895702L, type: "choice" }]
+			rewards: [{ id: "4C3B96D5E86B3C91", type: "xp", xp: 75 }, { id: "2B74820EA6C1C83D", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "0AE358CED0498334", item: { count: 1, id: "ironchest:iron_chest" }, type: "item" }]
@@ -157,7 +157,7 @@
 		{
 			dependencies: ["585BC78BCC23604E"]
 			id: "14C3543BF6E08B2D"
-			rewards: [{ id: "3D3C9FE832CEA5FA", type: "xp", xp: 75 }, { id: "084CBA77524A1924", item: { count: 16, id: "toms_storage:inventory_cable" }, type: "item" }]
+			rewards: [{ id: "3D3C9FE832CEA5FA", type: "xp", xp: 75 }, { id: "28F0BA7AED4127B7", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "084CBA77524A1924", item: { count: 16, id: "toms_storage:inventory_cable" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "4C88C1156E4B3069", item: { count: 1, id: "toms_storage:storage_terminal" }, type: "item" }]
@@ -213,7 +213,7 @@
 		{
 			dependencies: ["1B1BEDBFE4FA66B9"]
 			id: "7C9F822A0A6B37E5"
-			rewards: [{ id: "701E9628CDA01C70", type: "xp", xp: 75 }, { id: "2AC03B879F6FA9C9", table_id: 5197494948713895702L, type: "choice" }]
+			rewards: [{ id: "701E9628CDA01C70", type: "xp", xp: 75 }, { id: "40F7C15AA40D3072", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "39CDBD373A1CF85E", item: { count: 1, id: "sophisticatedstorage:controller" }, type: "item" }]

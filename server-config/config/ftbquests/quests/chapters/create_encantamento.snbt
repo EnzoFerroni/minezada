@@ -12,7 +12,7 @@
 	quests: [
 		{
 			id: "4580884D2DDA4206"
-			rewards: [{ id: "79251C7FE0BE4CA0", type: "xp", xp: 300 }, { id: "216AEB92448DE53A", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "79251C7FE0BE4CA0", type: "xp", xp: 300 }, { id: "06B9F924D633C906", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "33EC648FF6A10E5F", item: { count: 1, id: "create_enchantment_industry:blaze_enchanter" }, type: "item" }]

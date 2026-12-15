@@ -12,7 +12,7 @@
 	quests: [
 		{
 			id: "547F60397016055A"
-			rewards: [{ id: "7B1B2ED0A7A1DB0E", type: "xp", xp: 500 }, { id: "0FF556D429B423CB", table_id: 4641684571452036406L, type: "choice" }]
+			rewards: [{ id: "7B1B2ED0A7A1DB0E", type: "xp", xp: 500 }, { id: "385493975653EB46", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "67B6737ACC269D8B", type: "checkmark" }]

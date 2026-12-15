@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "46E70C32234E4245"
-			rewards: [{ id: "4F6CB2550C65501F", type: "xp", xp: 75 }, { id: "507D011FBF742876", table_id: 5197494948713895702L, type: "choice" }]
+			rewards: [{ id: "4F6CB2550C65501F", type: "xp", xp: 75 }, { id: "1F099ACC312FF64D", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
@@ -21,7 +21,7 @@
 		{
 			dependencies: ["46E70C32234E4245"]
 			id: "240592376ED76A1E"
-			rewards: [{ id: "03C34633A31C9E19", type: "xp", xp: 75 }, { id: "151B6D73FDCBA066", table_id: 5197494948713895702L, type: "choice" }]
+			rewards: [{ id: "03C34633A31C9E19", type: "xp", xp: 75 }, { id: "1A973DA039B3D594", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
@@ -104,7 +104,7 @@
 		{
 			dependencies: ["46E70C32234E4245"]
 			id: "17F5EB0F8B13EBC5"
-			rewards: [{ id: "47E635B7FAA21221", type: "xp", xp: 75 }, { id: "7CBCE84AC228BCC2", table_id: 5197494948713895702L, type: "choice" }]
+			rewards: [{ id: "47E635B7FAA21221", type: "xp", xp: 75 }, { id: "0D70E5872FDD567D", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220

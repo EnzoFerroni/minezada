@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "1596320769463733"
-			rewards: [{ id: "19984D7EAF52826B", type: "xp", xp: 500 }, { id: "629C3668A0EBA5BB", table_id: 4641684571452036406L, type: "choice" }]
+			rewards: [{ id: "19984D7EAF52826B", type: "xp", xp: 500 }, { id: "1913938AFC33FFBE", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "42DB81AD0EFF302F", type: "checkmark" }]
@@ -20,7 +20,7 @@
 		{
 			dependencies: ["1596320769463733"]
 			id: "297C7628AC184CD5"
-			rewards: [{ id: "7C6381A95F476F8A", type: "xp", xp: 500 }, { id: "2086F1CC594B4417", table_id: 4641684571452036406L, type: "choice" }]
+			rewards: [{ id: "7C6381A95F476F8A", type: "xp", xp: 500 }, { id: "3F8C9DEBBF67647D", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "44F8F5A5203830EF", type: "checkmark" }]
@@ -30,7 +30,7 @@
 		{
 			dependencies: ["297C7628AC184CD5"]
 			id: "3BFCEC578D56343D"
-			rewards: [{ id: "27319468CC6EF97C", type: "xp", xp: 500 }, { id: "2251D357226EC887", table_id: 4641684571452036406L, type: "choice" }]
+			rewards: [{ id: "27319468CC6EF97C", type: "xp", xp: 500 }, { id: "1B6273BD14849110", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "6F073D3203231D97", type: "checkmark" }]
@@ -40,7 +40,7 @@
 		{
 			dependencies: ["1596320769463733"]
 			id: "77473CD1C5AD6B79"
-			rewards: [{ id: "54A2E0BFF9A73A58", type: "xp", xp: 500 }, { id: "56A4AA869FBBF5BA", table_id: 4641684571452036406L, type: "choice" }]
+			rewards: [{ id: "54A2E0BFF9A73A58", type: "xp", xp: 500 }, { id: "6085D7F0FD8AA2B6", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "74298F5CCA82EC2E", item: { count: 1, id: "matc:inferium_crystal" }, type: "item" }]
@@ -67,7 +67,7 @@
 		{
 			dependencies: ["1596320769463733"]
 			id: "67572E5C5FBB82ED"
-			rewards: [{ id: "2408D95BA564A583", type: "xp", xp: 500 }, { id: "5C1309528D387A97", table_id: 4641684571452036406L, type: "choice" }]
+			rewards: [{ id: "2408D95BA564A583", type: "xp", xp: 500 }, { id: "3632A882C876EEDA", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "4382435161B00BE1", item: { count: 1, id: "mysticaldelight:inferium_knife" }, type: "item" }]
@@ -93,7 +93,7 @@
 		{
 			dependencies: ["7CA54DE098F561E7"]
 			id: "711259CAD7887B2E"
-			rewards: [{ id: "3665747F3258B3A2", type: "xp", xp: 500 }, { id: "1B46C8BA64335B16", table_id: 4641684571452036406L, type: "choice" }]
+			rewards: [{ id: "3665747F3258B3A2", type: "xp", xp: 500 }, { id: "36D68FF686CED2AE", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "0AE62F495F3EA165", item: { count: 1, id: "mysticalagradditions:insanium_essence" }, type: "item" }]

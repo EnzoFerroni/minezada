@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "32D94C7A6E9E47F3"
-			rewards: [{ id: "0DD3EE6039AB85C9", type: "xp", xp: 150 }, { id: "6DE02E18A634A91C", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "0DD3EE6039AB85C9", type: "xp", xp: 150 }, { id: "7C1286BDE5B62CDD", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ advancement: "lootr:1chest", criterion: "", id: "55C28CFFE55A2896", type: "advancement" }]
@@ -37,7 +37,7 @@
 		{
 			dependencies: ["32D94C7A6E9E47F3"]
 			id: "5C0144FA3796F319"
-			rewards: [{ id: "45F275B973F72D7E", type: "xp", xp: 150 }, { id: "5BED232A6ABED791", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "45F275B973F72D7E", type: "xp", xp: 150 }, { id: "39AD1CF9C6E446B5", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ advancement: "betterdungeons:small_dungeon", criterion: "", id: "556DBA29228372BA", type: "advancement" }]
@@ -131,7 +131,7 @@
 		{
 			dependencies: ["32D94C7A6E9E47F3"]
 			id: "78C7BB77263FD95E"
-			rewards: [{ id: "14D8A041928E775E", type: "xp", xp: 150 }, { id: "2B1B9FB028660A08", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "14D8A041928E775E", type: "xp", xp: 150 }, { id: "7D9C5442017DBFB0", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "115205D43E93F02C", item: { count: 1, id: "artifacts:cloud_in_a_bottle" }, type: "item" }]

@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "20E1D56756C23546"
-			rewards: [{ id: "150BA264FD209EDE", type: "xp", xp: 75 }, { id: "0A3FC832D79CF7AD", table_id: 5197494948713895702L, type: "choice" }]
+			rewards: [{ id: "150BA264FD209EDE", type: "xp", xp: 75 }, { id: "2D8F38A63C7D108F", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
@@ -175,7 +175,7 @@
 		}
 		{
 			id: "06909E9BE559946B"
-			rewards: [{ id: "1DA159A4D1E92747", type: "xp", xp: 75 }, { id: "6169E4B38C346322", table_id: 5197494948713895702L, type: "choice" }]
+			rewards: [{ id: "1DA159A4D1E92747", type: "xp", xp: 75 }, { id: "6E53CCC962449F84", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
@@ -217,7 +217,7 @@
 		{
 			dependencies: ["20E1D56756C23546"]
 			id: "550760B2EC86C734"
-			rewards: [{ id: "66081F2FE7A9D51B", type: "xp", xp: 75 }, { id: "7B22DAFD4FD5AF32", table_id: 5197494948713895702L, type: "choice" }]
+			rewards: [{ id: "66081F2FE7A9D51B", type: "xp", xp: 75 }, { id: "1C2C5E58918D5685", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "36FF10EB0EEA76DA", item: { count: 1, id: "mcwtrpdoors:oak_barn_trapdoor" }, type: "item" }]
@@ -236,7 +236,7 @@
 		{
 			dependencies: ["20E1D56756C23546"]
 			id: "188ECC4E9E9EDF8A"
-			rewards: [{ id: "0DF60EDBF0EB1A28", type: "xp", xp: 75 }, { id: "7908DA5CEC0D0268", table_id: 5197494948713895702L, type: "choice" }]
+			rewards: [{ id: "0DF60EDBF0EB1A28", type: "xp", xp: 75 }, { id: "14CCA8C00EB3DE7D", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "44736A8D73F8A12A", item: { count: 1, id: "mcwstairs:oak_compact_stairs" }, type: "item" }]

@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "1BBD0EA7BF194810"
-			rewards: [{ id: "229646632D27E3B6", type: "xp", xp: 500 }, { id: "3580B5B77CF50124", table_id: 4641684571452036406L, type: "choice" }]
+			rewards: [{ id: "229646632D27E3B6", type: "xp", xp: 500 }, { id: "75829D0A4B309EFB", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "34FA2B28B3963504", type: "checkmark" }]
@@ -20,7 +20,7 @@
 		{
 			dependencies: ["1BBD0EA7BF194810"]
 			id: "59BFFC947AD5A0F2"
-			rewards: [{ id: "10F100F907C279B4", type: "xp", xp: 500 }, { id: "347CCF12B36F06AF", table_id: 4641684571452036406L, type: "choice" }]
+			rewards: [{ id: "10F100F907C279B4", type: "xp", xp: 500 }, { id: "143844E7F962F6F0", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "71EAEEA600A2F5C3", item: { count: 2, id: "create:redstone_link" }, type: "item" }]
@@ -47,7 +47,7 @@
 		{
 			dependencies: ["59BFFC947AD5A0F2"]
 			id: "6BC401F628D4F294"
-			rewards: [{ id: "7DD0D011CF346ED6", type: "xp", xp: 500 }, { id: "6D11F5705B77899A", table_id: 4641684571452036406L, type: "choice" }]
+			rewards: [{ id: "7DD0D011CF346ED6", type: "xp", xp: 500 }, { id: "5E1BA79DA85AD7AC", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "1DF1807742F85E78", item: { count: 1, id: "create:packager" }, type: "item" }]
@@ -90,7 +90,7 @@
 		{
 			dependencies: ["43EF528EEF1DD9DA"]
 			id: "5DC3ABDE25A74521"
-			rewards: [{ id: "7F5970DD0C24B379", type: "xp", xp: 500 }, { id: "4F4352AE482106BB", table_id: 4641684571452036406L, type: "choice" }]
+			rewards: [{ id: "7F5970DD0C24B379", type: "xp", xp: 500 }, { id: "7E39B1D77B1B7CE8", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "0E5A9FC8297254D3", item: { count: 1, id: "create:stock_ticker" }, type: "item" }]

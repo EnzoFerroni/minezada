@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "4C18048CCC7E2F79"
-			rewards: [{ id: "410CDA8C510B8D7D", type: "xp", xp: 300 }, { id: "36FE57243B3EC958", item: { count: 1, id: "minecraft:compass" }, type: "item" }]
+			rewards: [{ id: "410CDA8C510B8D7D", type: "xp", xp: 300 }, { id: "3B4A7D523EB19C08", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "36FE57243B3EC958", item: { count: 1, id: "minecraft:compass" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
@@ -46,7 +46,7 @@
 		{
 			dependencies: ["03E2F1D49DC8D627"]
 			id: "3A84C45EED62EAFB"
-			rewards: [{ id: "5543287FCAE7ACFE", type: "xp", xp: 300 }, { id: "04BC4DCBE904A145", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "5543287FCAE7ACFE", type: "xp", xp: 300 }, { id: "0B40141DC6657183", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ biome: "terralith:skylands_summer", id: "24FADF19A8B084B2", type: "biome" }]
@@ -144,7 +144,7 @@
 		{
 			dependencies: ["4C18048CCC7E2F79"]
 			id: "3B3207C8DEDCCC12"
-			rewards: [{ id: "194D68EAB74E9E78", type: "xp", xp: 300 }, { id: "07CE0F8CCDE4335A", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "194D68EAB74E9E78", type: "xp", xp: 300 }, { id: "51DA618A141E3024", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ biome: "terralith:cave/underground_jungle", id: "29B6045B4877DC5C", type: "biome" }]
@@ -155,7 +155,7 @@
 		{
 			dependencies: ["3B3207C8DEDCCC12"]
 			id: "7BC3B396EEDF2733"
-			rewards: [{ id: "621238F6A0EB17C9", type: "xp", xp: 300 }, { id: "355B5BD9AA629CE0", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "621238F6A0EB17C9", type: "xp", xp: 300 }, { id: "504C5AE86358D95B", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ biome: "galosphere:crystal_canyons", id: "0C4EDC5797880BAD", type: "biome" }]
@@ -249,7 +249,7 @@
 		{
 			dependencies: ["4C18048CCC7E2F79"]
 			id: "6841C627B5ED58C3"
-			rewards: [{ id: "3E1980C5656E185D", type: "xp", xp: 300 }, { id: "6D88544188BB0FC6", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "3E1980C5656E185D", type: "xp", xp: 300 }, { id: "4279AACE74092BB3", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ biome: "incendium:inverted_forest", id: "6745A1E322EA08E6", type: "biome" }]

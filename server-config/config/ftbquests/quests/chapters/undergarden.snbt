@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "42156E3A651C5450"
-			rewards: [{ id: "505739C51D94814F", type: "xp", xp: 300 }, { id: "24EAC3EC3FDD4E87", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "505739C51D94814F", type: "xp", xp: 300 }, { id: "6E2490DF7ABC026A", item: { components: { "ftbquests:loot_crate": "minezada_profundezas_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "56FB489AB314BEFC", type: "checkmark" }]
@@ -69,7 +69,7 @@
 		{
 			dependencies: ["0636BBBD4AA1B4E1"]
 			id: "09912EE1CD8CCEEA"
-			rewards: [{ id: "44D1A67E8F7AEB65", type: "xp", xp: 300 }, { id: "52D52E654C64B61E", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "44D1A67E8F7AEB65", type: "xp", xp: 300 }, { id: "4D75A7A2EF7B66E5", item: { components: { "ftbquests:loot_crate": "minezada_profundezas_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "3113A8487CFCCB82", item: { count: 4, id: "undergarden:cloggrum_ingot" }, type: "item" }]
@@ -128,7 +128,7 @@
 		{
 			dependencies: ["0F52191DDC195B95"]
 			id: "376BE10134E82C88"
-			rewards: [{ id: "16A979F9745C0D9C", type: "xp", xp: 300 }, { id: "33132A0C489F6493", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "16A979F9745C0D9C", type: "xp", xp: 300 }, { id: "0E7EC88BCC5E88FA", item: { components: { "ftbquests:loot_crate": "minezada_profundezas_rara_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "diamond"
 			size: 1.5d
 			tasks: [{ entity: "undergarden:forgotten_guardian", id: "0991500C3D320ED1", type: "kill", value: 1L }]
@@ -154,7 +154,7 @@
 		{
 			dependencies: ["5D4FF225B4A82584"]
 			id: "76E24874DA092A32"
-			rewards: [{ id: "01078F5382318AB3", type: "xp", xp: 300 }, { id: "4F9830A693F29629", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "01078F5382318AB3", type: "xp", xp: 300 }, { id: "2E52936A315FF180", item: { components: { "ftbquests:loot_crate": "minezada_profundezas_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ biome: "undergarden:depths", id: "411C68B6A84AD29C", type: "biome" }]
@@ -172,7 +172,7 @@
 		{
 			dependencies: ["72797FB1478FA9CB"]
 			id: "100EF18C7D07F1B4"
-			rewards: [{ id: "00ECA68F9C78F01A", type: "xp", xp: 300 }, { id: "5CBC6F4BFAE9F854", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "00ECA68F9C78F01A", type: "xp", xp: 300 }, { id: "31FADC3D54C72888", item: { components: { "ftbquests:loot_crate": "minezada_profundezas_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "49E7C21498326CA8", item: { count: 1, id: "undergarden:infuser" }, type: "item" }]

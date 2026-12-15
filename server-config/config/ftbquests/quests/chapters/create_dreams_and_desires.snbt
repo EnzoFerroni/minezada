@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "6BF5B515A5AC73B0"
-			rewards: [{ id: "16E7771185A1EC34", type: "xp", xp: 300 }, { id: "1AEB3784DD407259", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "16E7771185A1EC34", type: "xp", xp: 300 }, { id: "4B6F89B5FA08D6ED", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "33A73BD642052E1B", item: { count: 1, id: "dndesires:freezing_sail" }, type: "item" }]
@@ -37,7 +37,7 @@
 		{
 			dependencies: ["6BF5B515A5AC73B0"]
 			id: "10CF6C86C566D85F"
-			rewards: [{ id: "2138CB2B44631EA9", type: "xp", xp: 300 }, { id: "33F0CDDCD51A9C82", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "2138CB2B44631EA9", type: "xp", xp: 300 }, { id: "1CD13F74B7B29016", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "1AC26B8F348A29B1", item: { count: 1, id: "dndesires:hydraulic_press" }, type: "item" }]
@@ -56,7 +56,7 @@
 		{
 			dependencies: ["6BF5B515A5AC73B0"]
 			id: "50325B791736CE73"
-			rewards: [{ id: "4D33146E391D53A9", type: "xp", xp: 300 }, { id: "7E70E27E51F2A07F", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "4D33146E391D53A9", type: "xp", xp: 300 }, { id: "382E709CC6F2E9B7", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "40C5197DB5359022", item: { count: 1, id: "dndesires:stirling_engine" }, type: "item" }]
@@ -83,7 +83,7 @@
 		{
 			dependencies: ["6BF5B515A5AC73B0"]
 			id: "0A058744BB36E323"
-			rewards: [{ id: "4A924BF924BF7235", type: "xp", xp: 300 }, { id: "505A8E87E5E64DB2", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "4A924BF924BF7235", type: "xp", xp: 300 }, { id: "130A416C6E370C5A", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "69C23778C3ECA845", item: { count: 1, id: "dndesires:vanilla_milkshake" }, type: "item" }]

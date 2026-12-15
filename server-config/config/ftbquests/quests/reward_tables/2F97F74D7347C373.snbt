@@ -1,0 +1,11 @@
+{
+	id: "2F97F74D7347C373"
+	loot_crate: { color: 5614335, drops: { boss: 0, monster: 0, passive: 0 }, glow: false, item_name: "Sacola rara: Profundezas", string_id: "minezada_profundezas_rara_3" }
+	loot_size: 2
+	order_index: 25
+	rewards: [
+		{ count: 4, id: "3E00F00E14F75E33", item: { count: 1, id: "undergarden:froststeel_ingot" }, weight: 10.0f }
+		{ count: 4, id: "353BCA77227B8E49", item: { count: 1, id: "undergarden:regalium_crystal" }, weight: 10.0f }
+		{ count: 6, id: "7570F61D6E52545B", item: { count: 1, id: "undergarden:utherium_crystal" }, weight: 10.0f }
+	]
+}

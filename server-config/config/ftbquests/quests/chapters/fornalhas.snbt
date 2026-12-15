@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "7A313F079B7BFBE4"
-			rewards: [{ id: "0B6D1DA1774BE70C", type: "xp", xp: 150 }, { id: "7D8A7B8FE333F81B", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "0B6D1DA1774BE70C", type: "xp", xp: 150 }, { id: "3BC130EAB1C2BFDA", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "342F866FA3E23D8D", item: { count: 1, id: "ironfurnaces:iron_furnace" }, type: "item" }]
@@ -36,7 +36,7 @@
 		{
 			dependencies: ["57AB008B581380CE"]
 			id: "1797F477107C810E"
-			rewards: [{ id: "040805B9F69D97D8", type: "xp", xp: 150 }, { id: "78A7D7D1024CDE6B", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "040805B9F69D97D8", type: "xp", xp: 150 }, { id: "755C691A50B197DF", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "409554ADAE60D4AC", item: { count: 1, id: "ironfurnaces:diamond_furnace" }, type: "item" }]
@@ -63,7 +63,7 @@
 		{
 			dependencies: ["5AECC3560F242D59"]
 			id: "795D4ECE49370EDC"
-			rewards: [{ id: "0FB67781D8097B18", type: "xp", xp: 150 }, { id: "2D7237E93C9CBF1E", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "0FB67781D8097B18", type: "xp", xp: 150 }, { id: "7F273FCB37301FA2", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			optional: true
@@ -74,7 +74,7 @@
 		{
 			dependencies: ["7A313F079B7BFBE4"]
 			id: "690670CB60C03628"
-			rewards: [{ id: "5C7D1989F9D0C24B", type: "xp", xp: 150 }, { id: "74DC042E50283914", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "5C7D1989F9D0C24B", type: "xp", xp: 150 }, { id: "347EB56CF94BA33E", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "108C06F73A847E32", item: { count: 1, id: "ironfurnaces:augment_speed" }, type: "item" }]

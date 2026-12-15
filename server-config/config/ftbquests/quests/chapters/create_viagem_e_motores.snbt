@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "77E5AD8E96DBF695"
-			rewards: [{ id: "6349C2E1E0BB3674", type: "xp", xp: 300 }, { id: "23D35ED3DA830FEB", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "6349C2E1E0BB3674", type: "xp", xp: 300 }, { id: "7C362F793914CEB6", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "471ADF5B98EFCF8B", type: "checkmark" }]
@@ -20,7 +20,7 @@
 		{
 			dependencies: ["77E5AD8E96DBF695"]
 			id: "456FC8E376555BC7"
-			rewards: [{ id: "4055831FB029199F", type: "xp", xp: 300 }, { id: "6B59DAFAFB9125EC", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "4055831FB029199F", type: "xp", xp: 300 }, { id: "050FB2CA680567A4", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
@@ -48,7 +48,7 @@
 		{
 			dependencies: ["77E5AD8E96DBF695"]
 			id: "1B679C1F900CC7B1"
-			rewards: [{ id: "08302BC8E889ED73", type: "xp", xp: 300 }, { id: "73E98D370656A303", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "08302BC8E889ED73", type: "xp", xp: 300 }, { id: "0417DBA2D043A5B4", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "509C7BBE383F1193", item: { count: 1, id: "createdieselgenerators:diesel_engine" }, type: "item" }]
@@ -76,7 +76,7 @@
 		{
 			dependencies: ["77E5AD8E96DBF695"]
 			id: "55423C9DF5B6B4AF"
-			rewards: [{ id: "3D982C38D3AC0196", type: "xp", xp: 300 }, { id: "46284A91D5B1392D", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "3D982C38D3AC0196", type: "xp", xp: 300 }, { id: "3EDE475CBE965587", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "4B807713F760F0E7", item: { count: 1, id: "create_sa:andesite_exoskeleton_chestplate" }, type: "item" }]
@@ -119,7 +119,7 @@
 		{
 			dependencies: ["77E5AD8E96DBF695"]
 			id: "7E028F2BACAF2AF6"
-			rewards: [{ id: "5FFD1C10DD2A325C", type: "xp", xp: 300 }, { id: "083D7104EF287DC9", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "5FFD1C10DD2A325C", type: "xp", xp: 300 }, { id: "4BAC432F1FB6F43F", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "07ECA5A0F710E105", item: { count: 1, id: "create_confectionery:cocoa_powder" }, type: "item" }]

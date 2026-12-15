@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "1022CE03F88EBDD1"
-			rewards: [{ id: "067D76EB56624F42", type: "xp", xp: 750 }, { id: "2F307E84C864B281", table_id: 809148773807556139L, type: "choice" }]
+			rewards: [{ id: "067D76EB56624F42", type: "xp", xp: 750 }, { id: "72374710EFAB5053", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_5" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
@@ -117,7 +117,7 @@
 		{
 			dependencies: ["472F7BB9C5CBB6E0", "2C2C259A0596D5FB", "637C391FCB7706A9"]
 			id: "5CBA709ACA38C9D1"
-			rewards: [{ id: "080D2FDF20ECA49C", type: "xp", xp: 1000 }, { id: "660D83526A1486C6", item: { count: 1, id: "minecraft:nether_star" }, type: "item" }]
+			rewards: [{ id: "080D2FDF20ECA49C", type: "xp", xp: 1000 }, { id: "37D868B7EC30B8F2", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_5" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "660D83526A1486C6", item: { count: 1, id: "minecraft:nether_star" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "3766E3CEB6A64DBB", type: "checkmark" }]

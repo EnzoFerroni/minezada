@@ -1,0 +1,12 @@
+{
+	id: "0856F9FAF4A2B997"
+	loot_crate: { color: 5614335, drops: { boss: 0, monster: 0, passive: 0 }, glow: false, item_name: "Sacola rara: Aether", string_id: "minezada_aether_rara_3" }
+	loot_size: 2
+	order_index: 2
+	rewards: [
+		{ count: 10, id: "7546B427D21D065A", item: { count: 1, id: "aether:zanite_gemstone" }, weight: 10.0f }
+		{ count: 2, id: "3245BBB7AC0CC002", item: { count: 1, id: "aether:enchanted_gravitite" }, weight: 10.0f }
+		{ count: 8, id: "41733A1148C78B0E", item: { count: 1, id: "aether:golden_amber" }, weight: 10.0f }
+		{ count: 8, id: "22E7808E11719CF8", item: { count: 1, id: "aether:cold_aercloud" }, weight: 10.0f }
+	]
+}

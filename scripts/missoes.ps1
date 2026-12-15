@@ -28,16 +28,9 @@ $grupos = @(
 )
 
 # Premio por era do capitulo (1 madeira, 2 ferro, 3 diamante, 4 Nether, 5 End). Missao comum ganha o XP da era;
-# marco ganha 5x o XP e, se nao tiver p proprio, escolhe um dos itens da era ($eraEscolha). Todo capitulo precisa estar na lista.
+# marco ganha 5x o XP e uma sacola do tema do capitulo (scripts/livro-premios.ps1). Todo capitulo precisa estar na lista.
 $eraXp = @{ 1 = 15; 2 = 30; 3 = 60; 4 = 100; 5 = 150 }
-# Marco sem p proprio: o jogador escolhe 1 de 3 itens da era (premio "choice" do FTB Quests, tabela em reward_tables/).
-$eraEscolha = @{
-    1 = @(@('minecraft:bread', 16), @('minecraft:torch', 32), @('minecraft:leather', 8))
-    2 = @(@('minecraft:iron_ingot', 8), @('minecraft:golden_carrot', 8), @('minecraft:experience_bottle', 8))
-    3 = @(@('minecraft:diamond', 2), @('minecraft:ender_pearl', 4), @('minecraft:golden_apple', 2))
-    4 = @(@('minecraft:netherite_scrap', 1), @('minecraft:blaze_rod', 6), @('minecraft:diamond', 4))
-    5 = @(@('minecraft:diamond', 6), @('minecraft:totem_of_undying', 1), @('minecraft:enchanted_golden_apple', 1))
-}
+. (Join-Path $PSScriptRoot 'livro-premios.ps1')
 $eraNome = @{ 1 = 'Era da madeira'; 2 = 'Era do ferro'; 3 = 'Era do diamante'; 4 = 'Era do Nether'; 5 = 'Era do End' }
 $eraDe = @{
     'Nunca joguei Minecraft' = 1; 'Primeiros passos' = 1; 'Configurar o jogo' = 1; 'Jogar junto' = 1; 'Mochila e baús' = 1
@@ -110,6 +103,8 @@ if (Test-Path $jarsDir) {
     $faltam += @(foreach ($c in $capitulos) {
         foreach ($id in @($c.icone) + @($c.m | ForEach-Object { $_['item']; $_['p'] })) {
             if ($id -and $id -notlike 'minecraft:*' -and -not $usados.Contains($id) -and $semDados -notcontains $id) { "$($c.t): $id (nenhuma receita, loot ou tag cita: item desligado no mod?)" } } })
+    foreach ($tema in $sacolas.Keys) { foreach ($rar in $sacolas[$tema].Keys) { foreach ($it in $sacolas[$tema][$rar]) { $id = $it[0]
+        if ($id -notlike 'minecraft:*' -and -not ($existe.Contains($id) -and $usados.Contains($id))) { $faltam += "Sacola $tema/$($rar): $id" } } } }
     if ($faltam) { throw "Ids que nao existem no pack:`n$($faltam -join "`n")" }
 }
 else { Write-Warning 'Sem tools/jars (rode o montar-pack): ids nao conferidos.' }
@@ -150,11 +145,13 @@ foreach ($c in $capitulos) {
 $todas = @{}; foreach ($c in $capitulos) { foreach ($m in $c.m) { if (-not $m['link']) { $todas["$($c.t) > $($m.t)"] = Id "missao/$($c.t)/$($m.t)" } } }
 foreach ($c in $capitulos) { if (-not $eraDe.ContainsKey($c.t)) { throw "Capitulo $($c.t) sem era em `$eraDe" } }
 foreach ($k in $eraDe.Keys) { if (-not ($capitulos | Where-Object { $_.t -eq $k })) { throw "`$eraDe tem '$k', que nao e capitulo" } }
-$ordem = 0
+$ordem = 0; $sacolasUsadas = New-Object 'Collections.Generic.SortedSet[string]' ([StringComparer]::Ordinal)
 foreach ($c in $capitulos) {
     $cid = Id "capitulo/$($c.t)"; $nome = ((Sem $c.t).ToLower() -replace '[^a-z0-9]+', '_').Trim('_')
     if ($c['g'] -and -not $gids[$c['g']]) { throw "Capitulo $($c.t): grupo '$($c['g'])' nao esta em `$grupos" }
     $grupo = if ($c['g']) { $gids[$c['g']] } else { '' }
+    $temaCap = $temaPorGrupo[$c['g']]; foreach ($r in $temaPorTitulo) { if ($c.t -match $r[0]) { $temaCap = $r[1]; break } }
+    if (-not $sacolas[$temaCap]) { throw "Capitulo $($c.t): sem tema de sacola" }
     $lang += "`tchapter.$cid.title: $(Txt $c.t)"
     if ($c['sub']) { $lang += "`tchapter.$cid.chapter_subtitle: [$(Txt $c['sub'])]" }
     # Desenho em arvore: x pela profundidade (missao depois da outra vai para a direita). Cada ramo ganha uma faixa
@@ -178,7 +175,13 @@ foreach ($c in $capitulos) {
         $era = if ($eraDe.ContainsKey($c.t)) { $eraDe[$c.t] } else { 2 }
         $xp = if ($m['xp']) { $m['xp'] } elseif ($m['marco']) { 5 * $eraXp[$era] } else { $eraXp[$era] }
         $premios = @("{ id: `"$(Id "xp/$qid")`", type: `"xp`", xp: $xp }")
-        if ($m['marco'] -and -not $m['p'] -and -not $m['link']) { $premios += "{ id: `"$(Id "premio/$qid")`", table_id: $([Convert]::ToInt64((Id "tabela/era/$era"), 16))L, type: `"choice`" }" }
+        # Sacola: marco comum, chefe (forma diamond) rara; sacola = 'rara' escolhe. Folha sem sacola.
+        $rar = if ($m['sacola']) { $m['sacola'] } elseif ($m['forma'] -eq 'diamond') { 'rara' } elseif ($m['marco']) { 'comum' } else { $null }
+        if ($rar -and -not $m['link']) {
+            if (-not $sacolaTipo.Contains($rar)) { throw "Capitulo $($c.t), missao $($m.t): sacola '$rar' nao existe" }
+            $sid = "minezada_$($temaCap)_$($rar)_$era"; [void]$sacolasUsadas.Add($sid)
+            $premios += "{ id: `"$(Id "sacola/$qid")`", item: { components: { `"ftbquests:loot_crate`": `"$sid`" }, count: 1, id: `"ftbquests:lootcrate`" }, type: `"item`" }"
+        }
         if ($m['p']) { $premios += "{ id: `"$(Id "premio/$qid")`", item: { count: $(if ($m['n']) { $m['n'] } else { 1 })$(if ($m['livro']) { ', components: { "patchouli:book": "' + $m['livro'] + '" }' }), id: `"$($m['p'])`" }, type: `"item`" }" }
         $extra = "`n`t`t`trewards: [$($premios -join ', ')]"
         if ($m['marco']) { $extra += "`n`t`t`tshape: `"$(if ($m['forma']) { $m['forma'] } else { 'gear' })`"`n`t`t`tsize: 1.5d" }
@@ -293,13 +296,29 @@ foreach ($c in $capitulos) {
     [IO.File]::WriteAllText((Join-Path $destino "chapters/$nome.snbt"), $cap, $utf8)
     $ordem++
 }
+# Metas do docs/livro-estilo.md: avisam, sem falhar, para o capitulo ser ajustado aos poucos.
+$avisos = foreach ($c in $capitulos) {
+    $ms = @($c.m | Where-Object { -not $_['link'] }); $n = $ms.Count
+    if ($c['g'] -ne 'Museu' -and $n -gt 25) { "$($c.t): $n missoes (meta ate 25: dividir)" }
+    $sem = @($ms | Where-Object { $_['marco'] -and -not $_['p'] }).Count
+    if ($sem) { "$($c.t): $sem marco(s) sem item de progressao (p)" }
+    foreach ($m in $ms) { if ($m['q'] -gt 16 -and -not $m['motivoQ']) { "$($c.t) > $($m.t): q = $($m['q']) sem motivoQ" } }
+}
+if ($avisos) { Write-Host "Metas do livro ($(@($avisos).Count) avisos, ver docs/livro-estilo.md):"; $avisos | ForEach-Object { Write-Host "  $_" } }
 if ($erros) { throw "Livro com problemas:`n$($erros -join "`n")" }
 # pt_br para o jogo em portugues; en_us igual, para quem trocou o idioma nao ver chaves no lugar do texto.
 New-Item -ItemType Directory -Force (Join-Path $destino 'reward_tables') | Out-Null
-foreach ($e in 1..5) {
-    $tid = Id "tabela/era/$e"; $lang += "`treward_table.$tid.title: $(Txt $eraNome[$e])"
-    $rs = foreach ($it in $eraEscolha[$e]) { "`t`t{ count: $($it[1]), id: `"$(Id "tabela/era/$e/$($it[0])")`", item: { count: 1, id: `"$($it[0])`" } }" }
-    [IO.File]::WriteAllText((Join-Path $destino "reward_tables/$tid.snbt"), "{`n`tid: `"$tid`"`n`tloot_size: 1`n`torder_index: $e`n`trewards: [`n$($rs -join "`n")`n`t]`n}`n", $utf8)
+Get-ChildItem (Join-Path $destino 'reward_tables') -Filter *.snbt | Remove-Item
+$o = 0
+foreach ($sid in $sacolasUsadas) {
+    $null, $tema, $rar, $e = $sid.Split('_'); $e = [int]$e; $tp = $sacolaTipo[$rar]
+    $its = @($sacolas[$tema][$rar] | Where-Object { $_[2] -le $e })
+    if (-not $its) { throw "Sacola $tema/$rar sem item ate a era $e" }
+    $tid = Id "tabela/$sid"; $nomeS = "$($tp.nome): $($temaNome[$tema])"; $lang += "`treward_table.$tid.title: $(Txt $nomeS)"
+    $rs = foreach ($it in $its) { "`t`t{ count: $($it[1]), id: `"$(Id "tabela/$sid/$($it[0])")`", item: { count: 1, id: `"$($it[0])`" }, weight: 10.0f }" }
+    $crate = "{ color: $($tp.cor), drops: { boss: 0, monster: 0, passive: 0 }, glow: $(if ($tp.brilho) { 'true' } else { 'false' }), item_name: $(Txt $nomeS), string_id: `"$sid`" }"
+    [IO.File]::WriteAllText((Join-Path $destino "reward_tables/$tid.snbt"), "{`n`tid: `"$tid`"`n`tloot_crate: $crate`n`tloot_size: $($tp.sorteia)`n`torder_index: $o`n`trewards: [`n$($rs -join "`n")`n`t]`n}`n", $utf8)
+    $o++
 }
 foreach ($l in 'pt_br', 'en_us') { [IO.File]::WriteAllText((Join-Path $destino "lang/$l.snbt"), "{`n$($lang -join "`n")`n}`n", $utf8) }
 Write-Host "$($capitulos.Count) capitulos, $(@($capitulos | ForEach-Object { $_.m }).Count) missoes -> $destino"

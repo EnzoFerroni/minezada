@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "1ABACF903EF89C9A"
-			rewards: [{ id: "2069332149B1F994", type: "xp", xp: 500 }, { id: "402DC7E37E64C1F3", table_id: 4641684571452036406L, type: "choice" }]
+			rewards: [{ id: "2069332149B1F994", type: "xp", xp: 500 }, { id: "7F925709AA85E088", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "4C51D99046311B58", structure: "betterfortresses:fortress", type: "structure" }]
@@ -36,7 +36,7 @@
 		{
 			dependencies: ["1EF5CDD29801F9B9"]
 			id: "798EC7C28013C3FC"
-			rewards: [{ id: "3FEB3F109D422207", type: "xp", xp: 500 }, { id: "53537EE90E747F2A", table_id: 4641684571452036406L, type: "choice" }]
+			rewards: [{ id: "3FEB3F109D422207", type: "xp", xp: 500 }, { id: "7B5546DB70B6200E", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "7081228B2B998A6B", structure: "betterstrongholds:stronghold", type: "structure" }]
@@ -46,7 +46,7 @@
 		{
 			dependencies: ["798EC7C28013C3FC"]
 			id: "03708FB3F9B5A6A3"
-			rewards: [{ id: "38F8898B114B38CE", type: "xp", xp: 500 }, { id: "5C9E7FCE0224581C", item: { count: 4, id: "minecraft:ender_pearl" }, type: "item" }]
+			rewards: [{ id: "38F8898B114B38CE", type: "xp", xp: 500 }, { id: "2164B2AD6EB99619", item: { components: { "ftbquests:loot_crate": "minezada_aventura_rara_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "5C9E7FCE0224581C", item: { count: 4, id: "minecraft:ender_pearl" }, type: "item" }]
 			shape: "diamond"
 			size: 1.5d
 			tasks: [{ entity: "minecraft:ender_dragon", id: "02192D57D18A479F", type: "kill", value: 1L }]
@@ -56,7 +56,7 @@
 		{
 			dependencies: ["03708FB3F9B5A6A3"]
 			id: "5F71455E1E5953AA"
-			rewards: [{ id: "79E425C9205B4854", type: "xp", xp: 500 }, { id: "1DFC819508D2194A", table_id: 4641684571452036406L, type: "choice" }]
+			rewards: [{ id: "79E425C9205B4854", type: "xp", xp: 500 }, { id: "1217809762DDBA0A", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "243F6B97C09F829E", structure: "minecraft:end_city", type: "structure" }]
@@ -92,7 +92,7 @@
 		{
 			dependencies: ["5F71455E1E5953AA"]
 			id: "750817A51867C739"
-			rewards: [{ id: "617B8D220F3C8B1F", type: "xp", xp: 500 }, { id: "662A095DC8FBD594", table_id: 4641684571452036406L, type: "choice" }]
+			rewards: [{ id: "617B8D220F3C8B1F", type: "xp", xp: 500 }, { id: "44E1DA62E66519E0", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "24A46CBB177D0DEC", item: { count: 1, id: "minecraft:elytra" }, type: "item" }]

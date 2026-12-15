@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "576080C5CFED18AC"
-			rewards: [{ id: "7D4049E4E5D53C0D", type: "xp", xp: 75 }, { id: "5350EBB5491BC3FF", table_id: 5197494948713895702L, type: "choice" }]
+			rewards: [{ id: "7D4049E4E5D53C0D", type: "xp", xp: 75 }, { id: "427AE90F083497D4", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "4CD137825E4D18FE", item: { count: 1, id: "vinery:red_grape_seeds" }, type: "item" }]
@@ -60,7 +60,7 @@
 		{
 			dependencies: ["005D30705E3EB7FC"]
 			id: "1BE2BF5FDF26A658"
-			rewards: [{ id: "1EB731F2AA7C3297", type: "xp", xp: 75 }, { id: "1F9B334F618F9239", table_id: 5197494948713895702L, type: "choice" }]
+			rewards: [{ id: "1EB731F2AA7C3297", type: "xp", xp: 75 }, { id: "2E36037777B9071C", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "585F4495A5154E55", item: { count: 1, id: "vinery:red_wine" }, type: "item" }]

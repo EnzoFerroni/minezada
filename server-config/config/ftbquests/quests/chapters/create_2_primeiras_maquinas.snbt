@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "7C462A98B72B51B6"
-			rewards: [{ id: "2CAA935672E9A446", type: "xp", xp: 150 }, { id: "517C50B484DDE6E6", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "2CAA935672E9A446", type: "xp", xp: 150 }, { id: "3056D38DE47B24A5", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "7A7E17D0ED1C2A8D", type: "checkmark" }]
@@ -28,7 +28,7 @@
 		{
 			dependencies: ["0E9234D0A775C532"]
 			id: "24D45AE531CC8DD4"
-			rewards: [{ id: "0FCAD2150AF12E8C", type: "xp", xp: 150 }, { id: "36E66125C2226676", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "0FCAD2150AF12E8C", type: "xp", xp: 150 }, { id: "7FD195F6D56B5BD9", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "463F5966456D68E9", item: { count: 1, id: "create:mechanical_press" }, type: "item" }]
@@ -55,7 +55,7 @@
 		{
 			dependencies: ["0E9234D0A775C532"]
 			id: "08A9F0D3CB4E4ADF"
-			rewards: [{ id: "2E5FD74E8333C3C1", type: "xp", xp: 150 }, { id: "36A9905058BAB356", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "2E5FD74E8333C3C1", type: "xp", xp: 150 }, { id: "5FE71C14F784DA78", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "0E641DE24165110B", item: { count: 4, id: "create:belt_connector" }, type: "item" }]
@@ -97,7 +97,7 @@
 		{
 			dependencies: ["77552730F917B3A2"]
 			id: "71902CE9B4233470"
-			rewards: [{ id: "57D2AE362B41F45F", type: "xp", xp: 150 }, { id: "38542850FFB82B09", table_id: 2055784547218021831L, type: "choice" }]
+			rewards: [{ id: "57D2AE362B41F45F", type: "xp", xp: 150 }, { id: "319E8DCF28E0B20A", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "40C7DA0A84EB644B", item: { count: 1, id: "create:encased_fan" }, type: "item" }]
@@ -124,7 +124,7 @@
 		{
 			dependencies: ["24D45AE531CC8DD4"]
 			id: "59A226648CAE99CA"
-			rewards: [{ id: "40106640CC130943", type: "xp", xp: 150 }, { id: "4F02FB1048B05EF4", item: { count: 16, id: "create:white_sail" }, type: "item" }]
+			rewards: [{ id: "40106640CC130943", type: "xp", xp: 150 }, { id: "3D45FF7CCE863234", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "4F02FB1048B05EF4", item: { count: 16, id: "create:white_sail" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "17A0C2061CDB8E1D", item: { count: 1, id: "create:windmill_bearing" }, type: "item" }]

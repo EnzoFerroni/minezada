@@ -12,7 +12,7 @@
 	quests: [
 		{
 			id: "232471193654CCCC"
-			rewards: [{ id: "4BC8F3D4EC6A7D7C", type: "xp", xp: 300 }, { id: "57D7C1CFBB5E771E", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "4BC8F3D4EC6A7D7C", type: "xp", xp: 300 }, { id: "5FADBAED0570EF85", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "44048FE80A9D3EDE", item: { count: 1, id: "createrailwaysnavigator:navigator" }, type: "item" }]
@@ -48,7 +48,7 @@
 		{
 			dependencies: ["232471193654CCCC"]
 			id: "5DFC61C4A671F5CF"
-			rewards: [{ id: "5591FD9480F2F3A0", type: "xp", xp: 300 }, { id: "49F627E3A40E58A7", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "5591FD9480F2F3A0", type: "xp", xp: 300 }, { id: "1E9D66700EE47DDE", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "0FD1C989BD098693", item: { count: 1, id: "bellsandwhistles:station_platform" }, type: "item" }]

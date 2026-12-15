@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "4CF77308F69DB2E6"
-			rewards: [{ id: "4308D256B18B7C78", type: "xp", xp: 300 }, { id: "27003078F4376C1D", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "4308D256B18B7C78", type: "xp", xp: 300 }, { id: "64D6B5A6E9D574BE", item: { components: { "ftbquests:loot_crate": "minezada_twilight_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
@@ -99,7 +99,7 @@
 		{
 			dependencies: ["696945016EC617E4"]
 			id: "3C11C6E6C0EA5EDF"
-			rewards: [{ id: "19DA751E4B1823AA", type: "xp", xp: 300 }, { id: "2679BC123B27FF14", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "19DA751E4B1823AA", type: "xp", xp: 300 }, { id: "0D49172D19C8FCE8", item: { components: { "ftbquests:loot_crate": "minezada_twilight_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ advancement: "twilightforest:magic_map", criterion: "", id: "310D0B2B91236CF8", type: "advancement" }]
@@ -117,7 +117,7 @@
 		{
 			dependencies: ["66E0B669D7B60F75"]
 			id: "7DF21F3AFD83BEBE"
-			rewards: [{ id: "4A78E2616A2A6A13", type: "xp", xp: 300 }, { id: "23481DDDA6D4473B", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "4A78E2616A2A6A13", type: "xp", xp: 300 }, { id: "5129C9BFB9026768", item: { components: { "ftbquests:loot_crate": "minezada_twilight_rara_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "diamond"
 			size: 1.5d
 			tasks: [{ entity: "twilightforest:naga", id: "0B05D9475E4D42D0", type: "kill", value: 1L }]
@@ -153,7 +153,7 @@
 		{
 			dependencies: ["77E5A11F48E89C49"]
 			id: "4354333ECF296039"
-			rewards: [{ id: "7BFDB80C24740C0A", type: "xp", xp: 300 }, { id: "698E133830D8E42C", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "7BFDB80C24740C0A", type: "xp", xp: 300 }, { id: "2511F2CF5A7CA9C9", item: { components: { "ftbquests:loot_crate": "minezada_twilight_rara_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "diamond"
 			size: 1.5d
 			min_width: 220
@@ -181,7 +181,7 @@
 		{
 			dependencies: ["6EDAED69269DE6BC"]
 			id: "2F2717F37FD27C1D"
-			rewards: [{ id: "3D6808D5A989A52C", type: "xp", xp: 300 }, { id: "18CB5DCBC183E79C", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "3D6808D5A989A52C", type: "xp", xp: 300 }, { id: "02768925B20169CB", item: { components: { "ftbquests:loot_crate": "minezada_twilight_rara_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "diamond"
 			size: 1.5d
 			tasks: [{ entity: "twilightforest:minoshroom", id: "48F8E46F5BDD683A", type: "kill", value: 1L }]
@@ -217,7 +217,7 @@
 		{
 			dependencies: ["006DF76D6E065DD8"]
 			id: "4F3BC87AC1DE3236"
-			rewards: [{ id: "287BB977513D1693", type: "xp", xp: 300 }, { id: "118DDBD754D7AE25", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "287BB977513D1693", type: "xp", xp: 300 }, { id: "169C6FF412604740", item: { components: { "ftbquests:loot_crate": "minezada_twilight_rara_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "diamond"
 			size: 1.5d
 			min_width: 220

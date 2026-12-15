@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "0A565C2269B9F7C8"
-			rewards: [{ id: "477F0F95A57789AB", type: "xp", xp: 75 }, { id: "1AAF118A5C17DBAA", table_id: 5197494948713895702L, type: "choice" }]
+			rewards: [{ id: "477F0F95A57789AB", type: "xp", xp: 75 }, { id: "4FB8C5C2AB970EC4", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
@@ -30,7 +30,7 @@
 		{
 			dependencies: ["6EE6037AE605555F"]
 			id: "1AF7DF1023538F3D"
-			rewards: [{ id: "7C35CB6E0DE26452", type: "xp", xp: 75 }, { id: "46749A8906B34F76", table_id: 5197494948713895702L, type: "choice" }]
+			rewards: [{ id: "7C35CB6E0DE26452", type: "xp", xp: 75 }, { id: "795AC6EB77588B01", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "2C132E9C287A86A4", type: "checkmark" }]
@@ -40,7 +40,7 @@
 		{
 			dependencies: ["0A565C2269B9F7C8"]
 			id: "29A58947F00C532A"
-			rewards: [{ id: "7F66EC564D0B91F1", type: "xp", xp: 75 }, { id: "510832F0BB940ED2", item: { count: 16, id: "minecraft:glass" }, type: "item" }]
+			rewards: [{ id: "7F66EC564D0B91F1", type: "xp", xp: 75 }, { id: "48F6FC7DDF80AC4C", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "510832F0BB940ED2", item: { count: 16, id: "minecraft:glass" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
@@ -90,7 +90,7 @@
 		{
 			dependencies: ["57E7CCABB18FE490"]
 			id: "17489CD6E3FA0B0C"
-			rewards: [{ id: "4F154AE1EDF715BA", type: "xp", xp: 75 }, { id: "42C1AA959D334D68", item: { count: 8, id: "minecraft:bowl" }, type: "item" }]
+			rewards: [{ id: "4F154AE1EDF715BA", type: "xp", xp: 75 }, { id: "156E517F3737DDDF", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "42C1AA959D334D68", item: { count: 8, id: "minecraft:bowl" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
@@ -154,7 +154,7 @@
 		{
 			dependencies: ["17489CD6E3FA0B0C"]
 			id: "4B97F423F29DAE9F"
-			rewards: [{ id: "197EC87914DA5943", type: "xp", xp: 75 }, { id: "399162E3FFDBAFBB", item: { count: 1, id: "cookingforblockheads:white_fridge" }, type: "item" }]
+			rewards: [{ id: "197EC87914DA5943", type: "xp", xp: 75 }, { id: "21E90EF45E9C570D", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "399162E3FFDBAFBB", item: { count: 1, id: "cookingforblockheads:white_fridge" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220

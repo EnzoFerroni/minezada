@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "2DAF4161918683F6"
-			rewards: [{ id: "21176A9EEE46ED05", type: "xp", xp: 300 }, { id: "518930EC2C567281", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "21176A9EEE46ED05", type: "xp", xp: 300 }, { id: "5805AAC49EB47110", item: { components: { "ftbquests:loot_crate": "minezada_aether_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "7E73ED65E19E39EA", type: "checkmark" }]
@@ -62,7 +62,7 @@
 		{
 			dependencies: ["0D2620E5B1473973", "3B79E945D837AB5A"]
 			id: "128C4DC11A13D64B"
-			rewards: [{ id: "08659CCF7C9F1B50", type: "xp", xp: 300 }, { id: "7980D5AD8DC5DEEA", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "08659CCF7C9F1B50", type: "xp", xp: 300 }, { id: "0698D18783DBCA5D", item: { components: { "ftbquests:loot_crate": "minezada_aether_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "7B00B061C9A72588", item: { count: 1, id: "aether:altar" }, type: "item" }]
@@ -89,7 +89,7 @@
 		{
 			dependencies: ["787B744669ADA254"]
 			id: "29F3F379DDB5A907"
-			rewards: [{ id: "26C07F1D724B4D5A", type: "xp", xp: 300 }, { id: "3DE47FC9D6E97149", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "26C07F1D724B4D5A", type: "xp", xp: 300 }, { id: "3231C85F7A88BEB5", item: { components: { "ftbquests:loot_crate": "minezada_aether_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "5DA2A7F620B6C415", observe_type: 5, timer: 20L, to_observe: "aether:moa", type: "observation" }]
@@ -156,7 +156,7 @@
 		{
 			dependencies: ["45F2948DC467A190"]
 			id: "5B24BEC0B570ADC2"
-			rewards: [{ id: "07370B00E4D3D548", type: "xp", xp: 300 }, { id: "487A840588196D7A", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "07370B00E4D3D548", type: "xp", xp: 300 }, { id: "0B315BAC430426F4", item: { components: { "ftbquests:loot_crate": "minezada_aether_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "5E78B51807AEFF6A", structure: "aether:bronze_dungeon", type: "structure" }]
@@ -166,7 +166,7 @@
 		{
 			dependencies: ["5B24BEC0B570ADC2"]
 			id: "3B59C0915AC3B81C"
-			rewards: [{ id: "24FFBEAB37F0ED9C", type: "xp", xp: 60 }]
+			rewards: [{ id: "24FFBEAB37F0ED9C", type: "xp", xp: 60 }, { id: "2273DB589C53E6B6", item: { components: { "ftbquests:loot_crate": "minezada_aether_rara_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "diamond"
 			tasks: [{ entity: "aether:slider", id: "654A8AB362FA99EC", type: "kill", value: 1L }]
 			x: 14d
@@ -184,7 +184,7 @@
 		{
 			dependencies: ["3B59C0915AC3B81C"]
 			id: "42E0EBD20C241D12"
-			rewards: [{ id: "5BD5A67B643B1F5A", type: "xp", xp: 300 }, { id: "4CF467E3FB01324F", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "5BD5A67B643B1F5A", type: "xp", xp: 300 }, { id: "01FA3840382749DD", item: { components: { "ftbquests:loot_crate": "minezada_aether_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "57270CF507BFF78E", structure: "aether:silver_dungeon", type: "structure" }]
@@ -194,7 +194,7 @@
 		{
 			dependencies: ["42E0EBD20C241D12"]
 			id: "4AF87777C727F2E1"
-			rewards: [{ id: "0AB637D3A4839E09", type: "xp", xp: 60 }]
+			rewards: [{ id: "0AB637D3A4839E09", type: "xp", xp: 60 }, { id: "1887BF6253C179C4", item: { components: { "ftbquests:loot_crate": "minezada_aether_rara_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "diamond"
 			tasks: [{ entity: "aether:valkyrie_queen", id: "2FD1817A323AFC80", type: "kill", value: 1L }]
 			x: 18d
@@ -203,7 +203,7 @@
 		{
 			dependencies: ["4AF87777C727F2E1"]
 			id: "12F7B2FDB6EBBA4D"
-			rewards: [{ id: "792250EAA340CB57", type: "xp", xp: 300 }, { id: "1C296530D6A1F2B1", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "792250EAA340CB57", type: "xp", xp: 300 }, { id: "0CBB3C8BD656E712", item: { components: { "ftbquests:loot_crate": "minezada_aether_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "070F4AE929E83EF6", structure: "aether:gold_dungeon", type: "structure" }]
@@ -213,7 +213,7 @@
 		{
 			dependencies: ["12F7B2FDB6EBBA4D"]
 			id: "2696EF3E0D6E89B7"
-			rewards: [{ id: "40A7E62E3D4A4A6B", type: "xp", xp: 60 }]
+			rewards: [{ id: "40A7E62E3D4A4A6B", type: "xp", xp: 60 }, { id: "36D5DB93592AC99A", item: { components: { "ftbquests:loot_crate": "minezada_aether_rara_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "diamond"
 			tasks: [{ entity: "aether:sun_spirit", id: "64450036483C1F2E", type: "kill", value: 1L }]
 			x: 22d

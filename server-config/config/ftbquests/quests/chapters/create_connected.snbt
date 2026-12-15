@@ -12,7 +12,7 @@
 	quests: [
 		{
 			id: "6A6630ACF27A679D"
-			rewards: [{ id: "6FDD63350DBD3B94", type: "xp", xp: 300 }, { id: "52153F5F610A15DA", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "6FDD63350DBD3B94", type: "xp", xp: 300 }, { id: "473BC6831F5CCE95", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "210C146EE9A5A033", item: { count: 1, id: "create_connected:kinetic_battery" }, type: "item" }]
@@ -49,7 +49,7 @@
 		{
 			dependencies: ["6A6630ACF27A679D"]
 			id: "5DEA5F9EAAAE52E1"
-			rewards: [{ id: "3AA71E656D6ADB6B", type: "xp", xp: 300 }, { id: "45432B31C0A555C2", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "3AA71E656D6ADB6B", type: "xp", xp: 300 }, { id: "07075F7F6EF072FB", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "6A9CB360085D7A43", item: { count: 1, id: "create_connected:item_silo" }, type: "item" }]
@@ -68,7 +68,7 @@
 		{
 			dependencies: ["5DEA5F9EAAAE52E1"]
 			id: "490988080582CFB7"
-			rewards: [{ id: "2E62AED533B3F1B7", type: "xp", xp: 300 }, { id: "1974EA6EA480D5B9", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "2E62AED533B3F1B7", type: "xp", xp: 300 }, { id: "3153801ED878EFBA", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "216F7B6DD3306054", type: "checkmark" }]

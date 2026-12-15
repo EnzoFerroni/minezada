@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "189B55507FA50B8A"
-			rewards: [{ id: "3C5A52F068AFC563", type: "xp", xp: 75 }, { id: "7A500221352DFF5E", table_id: 5197494948713895702L, type: "choice" }]
+			rewards: [{ id: "3C5A52F068AFC563", type: "xp", xp: 75 }, { id: "25BAF6BB630EE061", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "779F890DC94284B0", item: { count: 8, id: "mcwfences:oak_picket_fence" }, type: "item" }]
@@ -91,7 +91,7 @@
 		}
 		{
 			id: "2CE01E50F5A5E304"
-			rewards: [{ id: "730A866AC76F377D", type: "xp", xp: 75 }, { id: "7AA41E2986DC0A4B", table_id: 5197494948713895702L, type: "choice" }]
+			rewards: [{ id: "730A866AC76F377D", type: "xp", xp: 75 }, { id: "605E178E19074DCB", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "46767B946E4E2B13", item: { count: 1, id: "mcwlights:classic_street_lamp" }, type: "item" }]

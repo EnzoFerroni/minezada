@@ -10,7 +10,7 @@
 	quests: [
 		{
 			id: "1605DC346F41FE67"
-			rewards: [{ id: "29CCB0CF14331ECF", type: "xp", xp: 75 }, { id: "6ED134126B047147", item: { count: 1, id: "croptopia:cooking_pot" }, type: "item" }]
+			rewards: [{ id: "29CCB0CF14331ECF", type: "xp", xp: 75 }, { id: "42C88E8E16742AC5", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "6ED134126B047147", item: { count: 1, id: "croptopia:cooking_pot" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
@@ -165,7 +165,7 @@
 		{
 			dependencies: ["4D593288245BC93B"]
 			id: "127A94F295A5E774"
-			rewards: [{ id: "7729A1F7EA2FF7AF", type: "xp", xp: 75 }, { id: "54B1875DA12C071A", item: { count: 2, id: "minecraft:hopper" }, type: "item" }]
+			rewards: [{ id: "7729A1F7EA2FF7AF", type: "xp", xp: 75 }, { id: "779A0CC05F36529D", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "54B1875DA12C071A", item: { count: 2, id: "minecraft:hopper" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
