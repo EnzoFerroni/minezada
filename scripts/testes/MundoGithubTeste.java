@@ -126,6 +126,12 @@ public class MundoGithubTeste {
         conteudo.put("mundo-20260402-110000.zip", conteudo.get("mundo-20260402-113000-desde-20260402-110000.zip"));
         espera("copia incompleta", 1, baixar(destino, 0));
         if (Files.exists(destino.resolve("mundo.lista"))) erros.add("copia incompleta: ficou com a mundo.lista");
+        conteudo.put("mundo-20260402-110000.zip", new byte[5000]);
+        espera("completa que nao abre", 1, baixar(destino, 0));
+        if (Files.exists(destino.resolve("mundo.lista"))) erros.add("completa que nao abre: ficou com a mundo.lista");
+        conteudo.remove("mundo-20260402-110000.zip");
+        espera("download que falha", 1, baixar(destino, 0));
+        if (Files.exists(destino.resolve("mundo.lista"))) erros.add("download que falha: ficou com a mundo.lista");
         conteudo.put("mundo-20260402-110000.zip", completa);
 
         // Copia de antes do zip: vem o proprio arquivo, com a data do nome.
@@ -244,6 +250,7 @@ public class MundoGithubTeste {
             manda(x, 200, b.append(']').toString());
         } else if (m.equals("GET") && p.startsWith(um)) {
             byte[] b = conteudo.get(assets.get(Integer.parseInt(p.substring(um.length()))));
+            if (b == null) { manda(x, 500, "{}"); return; }
             x.sendResponseHeaders(200, b.length);
             x.getResponseBody().write(b);
             x.close();

@@ -1,3 +1,4 @@
+import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
 import java.net.URI;
@@ -248,13 +249,13 @@ public class MundoGithub {
         Files.createDirectories(obj);
         // O pacote primeiro: a lista dele diz o que falta tirar da completa.
         Map<String, Long> faltam = null;
+        byte[] itens = null;
         for (String n : nome.contains("-desde-") ? List.of(nome, completa(nome)) : List.of(nome)) {
             baixarAsset(repo, achar(todos, n), zip);
             try (ZipFile z = new ZipFile(zip.toFile())) {
                 if (faltam == null) {
-                    byte[] b = z.getInputStream(z.getEntry("mundo.lista")).readAllBytes();
-                    faltam = objs(b);
-                    Files.write(lista, b);
+                    itens = z.getInputStream(z.getEntry("mundo.lista")).readAllBytes();
+                    faltam = objs(itens);
                 }
                 for (String o : List.copyOf(faltam.keySet())) {
                     ZipEntry e = o.matches("[0-9a-f]{64}(\\.zip)?") ? z.getEntry("mundo/obj/" + o) : null;
@@ -263,15 +264,15 @@ public class MundoGithub {
                         if (copiar(in, out).equals(o.substring(0, 64))) faltam.remove(o);
                     }
                 }
+            } catch (IOException e) {
+                falha(n + " nao abriu (" + e.getMessage() + ").");
             } finally {
                 Files.deleteIfExists(zip);
             }
         }
-        if (!faltam.isEmpty()) {
-            // Sem a lista, o MundoDrive e o iniciar nao veem uma copia aqui.
-            Files.delete(lista);
-            falha("a copia " + nome + " veio incompleta (" + faltam.size() + " arquivos, " + faltam.keySet().iterator().next() + ").");
-        }
+        if (!faltam.isEmpty()) falha("a copia " + nome + " veio incompleta (" + faltam.size() + " arquivos, " + faltam.keySet().iterator().next() + ").");
+        // Por ultimo: sem a lista, o iniciar nao ve uma copia aqui (download que caiu, zip que nao abre, arquivo faltando).
+        Files.write(lista, itens);
         Files.setLastModifiedTime(lista, FileTime.from(data));
     }
 
