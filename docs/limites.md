@@ -25,6 +25,31 @@ Tudo aqui usa plano grátis, e cada serviço tem um teto. Esta lista diz quanto 
 | API do Modrinth (montar o pack) | [300 pedidos por minuto](https://docs.modrinth.com/api/) | 395 mods por montagem | A montagem espera e tenta de novo |
 | Google Drive | o do plano de quem hospeda | 2,4 GB do mundo | O envio do mundo falha. A lixeira também conta: precisa esvaziar |
 
+## Como crescer sem pagar
+
+Ordem: gastar menos, depois dividir, e só então trocar de serviço. Nada de várias contas para somar cotas grátis: isso costuma violar os termos e pode derrubar tudo.
+
+**Mapa da página** (1,05 GB em 214 mil arquivos)
+1. Desenhar só o terreno visitado. Feito; falta medir.
+2. Se crescer de novo: um repositório só para o mapa. Cada repositório tem o [próprio site](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages), com o próprio 1 GB.
+3. Último caso: tirar a camada de perto (`enable-hires`). O mapa encolhe muito, mas perde o detalhe dos blocos.
+
+Descartados por enquanto: Cloudflare Pages (até [20 mil arquivos](https://developers.cloudflare.com/pages/platform/limits/) no grátis) e Cloudflare R2 ([10 GB grátis](https://developers.cloudflare.com/r2/pricing/), mas a ativação passa por uma tela de compra e o que exceder é cobrado).
+
+**Cópia do mundo**
+1. Só o que mudou, e em partes. Feito. As Releases não têm teto no total, só por arquivo.
+2. Se o mundo crescer demais: apagar os chunks que ninguém visitou (no mundo principal, 59% dos chunks). Eles nascem de novo iguais, mas custam a pré-geração. Só com cópia guardada e com o aval do dono.
+
+**Actions**
+1. Cache só com os 2 últimos mapas. Feito; falta medir.
+2. Rodar o teste do jogo só quando o pack muda. Já é assim: a fila cresce com vários envios seguidos, então vale juntar mudanças em uma PR.
+
+**API do GitHub sem login** (60 por hora)
+1. A Action gravar as novidades em um arquivo da própria página, no lugar de cada visita perguntar à API.
+
+**Bot do Discord**
+1. Se as gravações apertarem: gravar o estado do host a cada 8 minutos, no lugar de 5 (a validade é de 10).
+
 ## Limites do jogo
 
 | O quê | Limite | Por quê |
