@@ -1,6 +1,6 @@
 # Mods da Minezada
 
-> Versão mais visual, com busca: **[lista de mods no site](https://enzoferroni.github.io/minezada/mods.html)**.
+> Versão mais visual, com busca: **[lista de mods no site](https://enzoferroni.github.io/minezada/#mods)**.
 
 ## Primeiros passos
 

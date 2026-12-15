@@ -224,6 +224,29 @@ h3.grupo { margin: 20px 0 10px; font-size: 18px; font-weight: 600; }
 .novidades h3 { margin: 8px 0 2px; font-size: 17px; color: var(--amarelo); font-weight: 600; }
 .novidades ul { margin: 2px 0 6px; padding-left: 20px; }
 .novidades p { margin: 2px 0; }
+
+/* foco no teclado, hidden garantido mesmo com display:grid/flex e aba de mods */
+[hidden] { display: none !important; }
+.botao:focus-visible, .escolha select:focus-visible, .escolha input:focus-visible { outline: 2px solid var(--amarelo); outline-offset: 2px; }
+.mods-busca input { flex: 1 1 240px; min-width: 0; }
+#mods-painel .botao[aria-pressed="false"] { opacity: 1; }
+.mods-cat summary { cursor: pointer; font-size: 18px; font-weight: 600; padding: 8px 0; }
+.mods-cat summary:focus-visible { outline: 2px solid var(--amarelo); outline-offset: 2px; }
+.mods-obs { margin: -6px 0 10px; }
+.mods-grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr)); gap: 12px; }
+.mod {
+  display: flex; flex-direction: column; text-decoration: none; overflow: hidden;
+  background: #1b1022; color: var(--branco); text-shadow: 2px 2px 0 var(--borda);
+  border: 2px solid var(--borda); box-shadow: inset 0 0 0 2px #3b1478;
+}
+.mod:hover, .mod:focus-visible { box-shadow: inset 0 0 0 2px #8a4cff; outline: 2px solid var(--amarelo); outline-offset: 2px; transform: translateY(-2px); }
+.mod:hover:not(:focus-visible) { outline: none; }
+.mod .foto { aspect-ratio: 16 / 9; width: 100%; object-fit: cover; display: block; background: var(--borda); border-bottom: 2px solid var(--borda); image-rendering: auto; }
+.mod .corpo { padding: 10px 12px 12px; display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 4px 10px; }
+.mod .icone { width: 40px; height: 40px; background: var(--borda); }
+.mod b { color: var(--amarelo); font-weight: 600; font-size: 18px; align-self: center; overflow-wrap: anywhere; }
+.mod p { grid-column: 1 / -1; margin: 6px 0 0; font-size: 16px; color: #e4e4e4; overflow-wrap: anywhere; }
+@media (prefers-reduced-motion: reduce) { .mod:hover, .mod:focus-visible { transform: none; } }
 </style>
 </head>
 <body>
@@ -249,7 +272,7 @@ h3.grupo { margin: 20px 0 10px; font-size: 18px; font-weight: 600; }
     <a class="botao" href="#colecoes">Coleções</a>
     <a class="botao" href="#bichos">Bichos</a>
     <a class="botao" href="#mapa">Mapa</a>
-    <a class="botao" href="mods.html">Mods</a>
+    <a class="botao" href="#mods">Mods</a>
     <span class="salvo" id="salvo"></span>
   </nav>
 
@@ -258,9 +281,10 @@ h3.grupo { margin: 20px 0 10px; font-size: 18px; font-weight: 600; }
     <p class="nota">Primeira vez? Rode o comando de instalação do <a href="https://github.com/EnzoFerroni/minezada#readme">README</a> uma vez. Depois é só abrir o atalho Minezada.</p>
   </section>
 
-  <section class="painel" id="diario-painel" data-aba="inicio" hidden>
+  <section class="painel" id="diario-painel" data-aba="inicio">
     <h2>Diário</h2>
-    <ol class="diario" id="diario"></ol>
+    <p class="vazio-msg" id="diario-vazio">Nenhuma conquista registrada ainda.</p>
+    <ol class="diario" id="diario" hidden></ol>
     <button class="botao" id="diario-mais" hidden>Ver tudo</button>
   </section>
 
@@ -280,7 +304,7 @@ h3.grupo { margin: 20px 0 10px; font-size: 18px; font-weight: 600; }
   <section class="painel" data-aba="inicio">
     <h2>Mods do pack</h2>
     <p class="nota" style="margin:0 0 12px">O que tem no jogo, com foto e explicação de cada mod.</p>
-    <a class="botao" href="mods.html" style="text-decoration:none">Ver a lista de mods</a>
+    <a class="botao" href="#mods" style="text-decoration:none">Ver a lista de mods</a>
   </section>
   <section class="painel" data-aba="jogadores">
     <h2>Jogadores</h2>
@@ -326,6 +350,19 @@ h3.grupo { margin: 20px 0 10px; font-size: 18px; font-weight: 600; }
     <p id="mapa-3d" hidden style="text-align:center"><button class="botao" id="ver-3d" aria-pressed="true">3D em tempo real</button> <button class="botao" id="ver-marcas" aria-pressed="false">Mapa com marcadores</button> <a class="nota" href="https://mapa.minezada.dpdns.org/" target="_blank" rel="noopener">abrir em tela cheia</a></p>
     <div class="controles" id="camadas"></div>
     <p class="nota">Arraste para mover; roda do mouse ou dois dedos para aproximar. Os botões ligam e desligam o que aparece. <a href="mapa/">Abrir em tela cheia</a>.</p>
+  </section>
+
+  <section class="painel" id="mods-painel" data-aba="mods" aria-labelledby="mods-titulo">
+    <h2 id="mods-titulo">Mods do pack</h2>
+    <p class="nota" id="mods-resumo" aria-live="polite" style="margin:0 0 12px">Carregando a lista...</p>
+    <div class="escolha mods-busca">
+      <input id="mods-busca" type="search" placeholder="Procurar mod (nome ou o que ele faz)" aria-label="Procurar mod">
+      <button type="button" class="botao" id="mods-todos" aria-pressed="true">Todos</button>
+    </div>
+    <div class="controles" id="mods-cats" role="group" aria-label="Categorias de mods"></div>
+    <p class="nota" id="mods-status" aria-live="polite" aria-atomic="true" hidden></p>
+    <div id="mods-lista"></div>
+    <p class="nota">Clique em um mod para ver fotos e detalhes no site dele. Lista gerada a cada versão do pack.</p>
   </section>
 
   <p class="nota" style="text-align:center">Ícones: texturas do Minecraft (Mojang). Mapa: <a href="https://bluemap.bluecolored.de/">BlueMap</a>.</p>
@@ -916,12 +953,13 @@ function diario(d) {
     li.append(img, txt, q);
     return li;
   };
+  document.getElementById("diario-vazio").hidden = true;
+  ol.hidden = false;
   ol.append(...lista.slice(0, 10).map(linha));
   if (lista.length > 10) {
     mais.hidden = false; mais.textContent = `Ver tudo (${lista.length})`;
     mais.onclick = () => { ol.append(...lista.slice(10).map(linha)); mais.hidden = true; };
   }
-  document.getElementById("diario-painel").hidden = false;
 }
 
 
@@ -1050,20 +1088,119 @@ function botoesDoMapa() {
   }, 1000);
 }
 
-// Abas pelo endereco (#ranking): o link abre direto na aba e o botao voltar funciona. O mapa so carrega quando aparece.
+// Lista de mods do pack (site/mods.json), baixada so quando a aba #mods abre.
+const semAcento = s => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+const urlSegura = u => typeof u === "string" && /^https?:\/\//i.test(u.trim()) ? u.trim() : "";
+let modsCarregando = false, modsPronto = false;
+async function mods() {
+  if (modsCarregando || modsPronto) return;
+  modsCarregando = true;
+  const resumo = document.getElementById("mods-resumo"), busca = document.getElementById("mods-busca");
+  const todos = document.getElementById("mods-todos"), catsBox = document.getElementById("mods-cats");
+  const status = document.getElementById("mods-status"), lista = document.getElementById("mods-lista");
+  resumo.textContent = "Carregando a lista...";
+  const d = await pega("mods.json");
+  modsCarregando = false;
+  if (!d || !Array.isArray(d.mods)) { resumo.textContent = "Não foi possível carregar a lista."; return; }
+  modsPronto = true;
+  resumo.textContent = `${num(d.total ?? d.mods.length)} mods · Minecraft ${d.mc || ""} · pack ${d.versao || ""}`;
+  const itens = d.mods.map(m => ({ m, cat: m.cat || "Outros", texto: semAcento(`${m.nome || ""} ${m.desc || ""} ${m.cat || ""}`) }));
+  let cat = "";
+  const cartao = m => {
+    const link = urlSegura(m.link), el = document.createElement(link ? "a" : "div");
+    el.className = "mod";
+    if (link) { el.href = link; el.target = "_blank"; el.rel = "noopener"; }
+    const foto = urlSegura(m.foto);
+    if (foto) { const img = document.createElement("img"); img.className = "foto"; img.src = foto; img.alt = ""; img.loading = "lazy"; el.append(img); }
+    const corpo = document.createElement("div"); corpo.className = "corpo";
+    const icone = urlSegura(m.icone);
+    if (icone) { const img = document.createElement("img"); img.className = "icone"; img.src = icone; img.alt = ""; img.loading = "lazy"; corpo.append(img); }
+    else { const vazio = document.createElement("span"); vazio.className = "icone"; corpo.append(vazio); }
+    const nome = document.createElement("b"); nome.textContent = m.nome || "";
+    const desc = document.createElement("p"); desc.textContent = m.desc || "";
+    corpo.append(nome, desc); el.append(corpo);
+    return el;
+  };
+  const desenha = () => {
+    const q = semAcento(busca.value.trim()), porCat = new Map();
+    let visiveis = 0;
+    for (const item of itens) {
+      if (cat && item.cat !== cat) continue;
+      if (q && !item.texto.includes(q)) continue;
+      if (!porCat.has(item.cat)) porCat.set(item.cat, []);
+      porCat.get(item.cat).push(item.m);
+      visiveis++;
+    }
+    lista.textContent = "";
+    if (q || cat) {
+      status.hidden = false;
+      status.textContent = visiveis ? `Mostrando ${num(visiveis)} de ${num(itens.length)} mods.` : "Nenhum mod com esse filtro.";
+    } else {
+      status.hidden = true; status.textContent = "";
+    }
+    if (!porCat.size) {
+      if (!q && !cat) { const p = document.createElement("p"); p.className = "vazio-msg"; p.textContent = "Nenhum mod na lista."; lista.append(p); }
+      return;
+    }
+    const frag = document.createDocumentFragment();
+    for (const [c, grupo] of porCat) {
+      const i = c.indexOf(" ("), titulo = i > -1 ? c.slice(0, i) : c, obs = i > -1 ? c.slice(i + 2).replace(/\)$/, "") : "";
+      const bloco = document.createElement("details"); bloco.className = "mods-cat"; bloco.open = !!(q || cat);
+      const h = document.createElement("summary"); h.className = "grupo";
+      const cont = document.createElement("span"); cont.className = "nota"; cont.textContent = `(${grupo.length})`;
+      h.append(`${titulo} `, cont); bloco.append(h); frag.append(bloco);
+      if (obs) { const p = document.createElement("p"); p.className = "nota mods-obs"; p.textContent = obs; bloco.append(p); }
+      const grade = document.createElement("div"); grade.className = "mods-grade";
+      for (const m of grupo) grade.append(cartao(m));
+      bloco.append(grade);
+    }
+    lista.append(frag);
+  };
+  const escolher = (c, botao) => {
+    cat = c;
+    todos.setAttribute("aria-pressed", String(botao === todos));
+    catsBox.querySelectorAll(".botao").forEach(b => b.setAttribute("aria-pressed", String(b === botao)));
+    desenha();
+  };
+  catsBox.textContent = "";
+  for (const c of [...new Set(itens.map(x => x.cat))]) {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "botao"; b.setAttribute("aria-pressed", "false");
+    b.textContent = c.split(" (")[0];
+    b.onclick = () => escolher(c, b);
+    catsBox.append(b);
+  }
+  todos.onclick = () => escolher("", todos);
+  busca.oninput = desenha;
+  desenha();
+}
+
+// Abas pelo endereco (#ranking): o link abre direto na aba e o botao voltar funciona. Mapa e mods so carregam quando aparecem.
 let mapaAberto = false;
 function abas() {
+  const barra = document.getElementById("abas");
   const nomes = [...new Set([...document.querySelectorAll("[data-aba]")].map(s => s.dataset.aba))];
   const abre = () => {
     const pedida = location.hash.slice(1).split("/")[0], aba = nomes.includes(pedida) ? pedida : "inicio";
+    const ativoAntes = document.activeElement;
     document.querySelectorAll("[data-aba]").forEach(s => s.classList.toggle("fechada", s.dataset.aba !== aba));
     document.querySelectorAll("#abas a").forEach(a => a.getAttribute("href") === `#${aba}` ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+    const atual = barra.querySelector('a[aria-current="page"]');
+    if (atual) {
+      const br = barra.getBoundingClientRect(), ar = atual.getBoundingClientRect();
+      if (ar.left < br.left) barra.scrollLeft -= br.left - ar.left + 8;
+      else if (ar.right > br.right) barra.scrollLeft += ar.right - br.right + 8;
+    }
+    if (ativoAntes && ativoAntes.closest("[data-aba].fechada")) {
+      const h = document.querySelector(`[data-aba="${aba}"]:not(.fechada) h2`);
+      if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); }
+    }
     if (aba === "mapa" && !mapaAberto) { mapaAberto = true; mapa3d(); botoesDoMapa(); }
+    if (aba === "mods") mods();
     // Grafico desenhado com a aba fechada fica com largura zero: o resize desenha de novo.
     dispatchEvent(new Event("resize"));
   };
   // Aba nova comeca do topo dela, sem perder a barra de abas de vista.
-  const barra = document.getElementById("abas");
   addEventListener("hashchange", () => { const y = barra.parentElement.offsetTop + barra.offsetTop; abre(); if (scrollY > y) scrollTo(0, y); }); abre();
 }
 
