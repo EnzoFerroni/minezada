@@ -31,6 +31,24 @@ static final Pattern ESTRUTURA = Pattern.compile("\\{\"id\":\"([^\"]+)\",\"x\":(
     static final Pattern NOME_JSON = Pattern.compile("\"text\"\\s*:\\s*\"([^\"]*)\"");
     static final Pattern UUID_ARQ = Pattern.compile("([0-9a-f-]{36})\\.nbt");
 
+    // Nome das dimensoes dos mods nos botoes do mapa; fora daqui aparece o id sem o mod.
+    static final Map<String, String> NOMES = Map.ofEntries(
+        Map.entry("aether:the_aether", "Aether"),
+        Map.entry("twilightforest:twilight_forest", "Twilight Forest"),
+        Map.entry("undergarden:undergarden", "Undergarden"),
+        Map.entry("deeperdarker:otherside", "Otherside"),
+        Map.entry("ad_astra:earth_orbit", "Órbita da Terra"),
+        Map.entry("ad_astra:moon", "Lua"),
+        Map.entry("ad_astra:moon_orbit", "Órbita da Lua"),
+        Map.entry("ad_astra:mars", "Marte"),
+        Map.entry("ad_astra:mars_orbit", "Órbita de Marte"),
+        Map.entry("ad_astra:venus", "Vênus"),
+        Map.entry("ad_astra:venus_orbit", "Órbita de Vênus"),
+        Map.entry("ad_astra:mercury", "Mercúrio"),
+        Map.entry("ad_astra:mercury_orbit", "Órbita de Mercúrio"),
+        Map.entry("ad_astra:glacio", "Glacio"),
+        Map.entry("ad_astra:glacio_orbit", "Órbita de Glacio"));
+
     // Mapas: id do BlueMap, pasta do mundo (relativa a world/), dimensao, nome e ordem.
     record Mapa(String id, String pasta, String dimensao, String nome, int ordem, boolean nether) {}
 
@@ -59,8 +77,10 @@ static final Pattern ESTRUTURA = Pattern.compile("\\{\"id\":\"([^\"]+)\",\"x\":(
                         for (Path d : nomes.sorted().toList()) {
                             String ns = mod.getFileName().toString(), nome = d.getFileName().toString();
                             if (!ns.matches("[a-z0-9_.-]+") || !nome.matches("[a-z0-9_.-]+")) continue;
+                            // Mundos de teste que alguns mods criam (minecraft:server_faucet_test_level).
+                            if (ns.equals("minecraft")) continue;
                             mapas.add(new Mapa("dim-" + ns + "-" + nome, "dimensions/" + ns + "/" + nome,
-                                ns + ":" + nome, ns + ":" + nome, 300, false));
+                                ns + ":" + nome, NOMES.getOrDefault(ns + ":" + nome, nome.replace('_', ' ')), 300, false));
                         }
                     }
                 }
