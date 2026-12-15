@@ -120,7 +120,8 @@ async function comando(env, i, ctx) {
     const t = await tomada(env).catch(() => null)
     const pc = !t ? 'nao consegui ler a tomada' : t.ligada && t.watts >= WATTS_PC_LIGADO ? 'ligado' : 'desligado'
     const bloq = (await env.BOT.get('bloqueado')) ? 'sim' : 'nao'
-    return msg(`Servidor: ${abertos.length ? 'aberto (' + abertos.join(', ') + ')' : 'fechado'}. PC: ${pc}. Bloqueado: ${bloq}.`, true)
+    const gente = abertos.length && h[abertos[0]].jogadores >= 0 ? `, ${h[abertos[0]].jogadores} jogando` : ''
+    return msg(`Servidor: ${abertos.length ? 'aberto (' + abertos.join(', ') + gente + ')' : 'fechado'}. PC: ${pc}. Bloqueado: ${bloq}.`, true)
   }
 
   if (!dono) {
@@ -137,8 +138,13 @@ async function comando(env, i, ctx) {
     const h = await hosts(env)
     const alvo = Object.keys(h).find((n) => h[n].rodando)
     if (!alvo) return msg('O servidor nao esta aberto.', true)
+    const n = h[alvo].jogadores ?? -1
+    if (!dono && n !== 0) return msg(n > 0 ? `Tem ${n} jogando agora. So fecha com o servidor vazio (ou pelo dono).` : 'Nao sei quantos estao jogando agora. Tente de novo em 2 minutos.', true)
+    // Dono com gente jogando: confirma antes, por botao que so ele ve.
+    if (n !== 0) return json({ type: 4, data: { flags: 64, content: n > 0 ? `Tem ${n} jogando. Fechar mesmo assim?` : 'Nao sei quantos estao jogando. Fechar mesmo assim?',
+      components: [{ type: 1, components: [{ type: 2, style: 4, label: 'Fechar mesmo assim', custom_id: `forcar:${alvo}` }] }] } })
     await pedir(env, alvo, 'desligar', quem)
-    return msg(`<@${quem}> pediu para fechar o servidor. Ele salva e fecha em ate 1 minuto.`)
+    return msg(`<@${quem}> pediu para fechar o servidor${n > 0 ? ` com ${n} jogando` : ''}. Ele salva e fecha em ate 1 minuto.`)
   }
   return msg('Comando desconhecido.', true)
 }
@@ -147,6 +153,11 @@ async function botao(env, i) {
   const quem = i.member?.user?.id ?? i.user?.id
   if (quem !== env.DONO) return msg('So o dono responde isto.', true)
   const partes = i.data.custom_id.split(':')
+  if (partes[0] === 'forcar') {
+    if (partes[1] !== 'pc' && partes[1] !== 'mac') return msg('Botao invalido.', true)
+    await pedir(env, partes[1], 'forcar', quem)
+    return json({ type: 7, data: { content: 'Pedido enviado: o servidor salva e fecha em ate 1 minuto.', components: [] } })
+  }
   if (partes[0] === 'recusar') return json({ type: 7, data: { content: `O dono recusou o pedido de <@${partes[1]}>.`, components: [], allowed_mentions: { parse: [] } } })
   const [, host, pediu] = partes
   if (host !== 'pc' && host !== 'mac') return msg('Botao invalido.', true)
@@ -154,7 +165,8 @@ async function botao(env, i) {
   return json({ type: 7, data: { content: `Abrindo no ${host.toUpperCase()} (pedido de <@${pediu}>). Uns 5 minutos.`, components: [], allowed_mentions: { parse: [] } } })
 }
 
-// Host pergunta: ?nome=pc|mac&rodando=0|1. Resposta: {"acao": "ligar" | "desligar" | null}.
+// Host pergunta: ?nome=pc|mac&rodando=0|1&jogadores=N (-1 = nao sabe). Resposta: {"acao": "ligar" | "desligar" | "forcar" | null}.
+// "desligar" o host so cumpre com 0 jogadores; "forcar" (so o dono) fecha mesmo com gente.
 async function host(req, env) {
   const auth = req.headers.get('authorization') ?? ''
   if (!(await iguais(auth, `Bearer ${env.HOST_TOKEN}`))) return json({ erro: 'sem permissao' }, 401)
@@ -162,10 +174,12 @@ async function host(req, env) {
   const nome = u.searchParams.get('nome')
   if (nome !== 'pc' && nome !== 'mac') return json({ erro: 'nome' }, 400)
   const rodando = u.searchParams.get('rodando') === '1'
+  const n = parseInt(u.searchParams.get('jogadores') ?? '', 10)
+  const jogadores = Number.isInteger(n) && n >= 0 ? n : -1
   // KV gratis tem 1000 gravacoes por dia: so grava quando muda ou a cada 5 min.
   const antes = await env.BOT.get(`host:${nome}`, 'json')
-  if (!antes || antes.rodando !== rodando || Date.now() - antes.t > 300000) {
-    await env.BOT.put(`host:${nome}`, JSON.stringify({ t: Date.now(), rodando }), { expirationTtl: HOST_VALE })
+  if (!antes || antes.rodando !== rodando || antes.jogadores !== jogadores || Date.now() - antes.t > 300000) {
+    await env.BOT.put(`host:${nome}`, JSON.stringify({ t: Date.now(), rodando, jogadores }), { expirationTtl: HOST_VALE })
   }
   const p = await env.BOT.get(`pedido:${nome}`, 'json')
   if (p) await env.BOT.delete(`pedido:${nome}`)

@@ -1,5 +1,5 @@
 # Liga o host ao bot do Discord: a cada 30 s pergunta ao Worker se ha pedido para esta maquina.
-# "ligar" abre o iniciar.ps1 -Auto; "desligar" grava pedido.txt no Drive (o iniciar fecha e envia o mundo).
+# "ligar" abre o iniciar.ps1 -Auto; "desligar" (so com 0 jogadores) ou "forcar" (dono) grava pedido.txt no Drive.
 # Roda escondido pela tarefa "Minezada bot" ao entrar no Windows. Le URL e HOST_TOKEN de segredos/bot-host.txt.
 param([int]$Porta = 25565)
 $ErrorActionPreference = 'Stop'
@@ -17,11 +17,17 @@ while ($true) {
         $seg = @{}
         Get-Content (Join-Path $sync 'segredos\bot-host.txt') | Where-Object { $_ -match '^\s*(\w+)\s*=\s*(.+?)\s*$' } | ForEach-Object { $seg[$Matches[1]] = $Matches[2] }
         $rodando = [bool](Get-NetTCPConnection -LocalPort $Porta -State Listen -ErrorAction SilentlyContinue)
-        $r = Invoke-RestMethod "$($seg.URL)/host?nome=pc&rodando=$([int]$rodando)" -Headers @{ Authorization = "Bearer $($seg.HOST_TOKEN)" } -TimeoutSec 20
+        # Jogadores online pela ultima resposta do 'list' que o iniciar manda a cada 2 min (-1 = nao sei).
+        $jogadores = -1
+        if ($rodando) {
+            $ult = Select-String -Pattern '\]: There are (\d+) of a max' (Join-Path $root 'server\logs\latest.log') -ErrorAction SilentlyContinue | Select-Object -Last 1
+            if ($ult) { $jogadores = [int]$ult.Matches[0].Groups[1].Value }
+        }
+        $r = Invoke-RestMethod "$($seg.URL)/host?nome=pc&rodando=$([int]$rodando)&jogadores=$jogadores" -Headers @{ Authorization = "Bearer $($seg.HOST_TOKEN)" } -TimeoutSec 20
         if ($r.acao) { Add-Content $log "$(Get-Date -Format s) $($r.acao) pedido por $($r.quem)" }
         if ($r.acao -eq 'ligar' -and -not $rodando) {
             Start-Process powershell -ArgumentList '-ExecutionPolicy', 'Bypass', '-File', (Join-Path $root 'scripts\iniciar.ps1'), '-Auto'
-        } elseif ($r.acao -eq 'desligar' -and $rodando) {
+        } elseif ($rodando -and ($r.acao -eq 'forcar' -or ($r.acao -eq 'desligar' -and $jogadores -eq 0))) {
             Set-Content (Join-Path $sync 'pedido.txt') 'desligar'
         }
     } catch {

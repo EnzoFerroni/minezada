@@ -7,7 +7,7 @@ Liga e fecha o servidor pelo Discord. Roda em um Cloudflare Worker gratis (`bot/
 | Comando | Quem | O que faz |
 |---|---|---|
 | `/ligar` | lista do bot | Servidor fechado e PC desligado: liga a tomada (o PC liga e abre o servidor). PC ligado: pergunta ao dono no canal (Abrir no PC, Abrir no Mac, Recusar). |
-| `/desligar` | lista do bot | Fecha o servidor salvando o mundo. Nao desliga o PC. |
+| `/desligar` | lista do bot | Fecha o servidor salvando o mundo, so com ninguem jogando (o host confere de novo antes). O dono pode fechar com gente, depois de confirmar em um botao. Nao desliga o PC. |
 | `/estado` | lista do bot | Servidor, PC e bloqueio. |
 | `/bloquear`, `/liberar` | dono | Impede ou libera o `/ligar`. |
 
