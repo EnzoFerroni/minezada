@@ -16,6 +16,16 @@ hash = "626b3195cfdf95ca84345e19f97ad87f73b480862ce0967c98d135abdc31a282"
 metafile = true
 
 [[files]]
+file = "mods/ad-astra-giselle-addon.pw.toml"
+hash = "fb0d28a572eca7fe976e4eea6fe39bd3a0795dc345f2ab0c112d2d30caf7d4c2"
+metafile = true
+
+[[files]]
+file = "mods/addonslib.pw.toml"
+hash = "ce78f73e57c4ce3cc002faae66f68163a89c39449841cc009cbc45b4b515e43e"
+metafile = true
+
+[[files]]
 file = "mods/adorable-hamster-pets.pw.toml"
 hash = "30fcd1c02a4b0e9b8e8c09e1cf33e5ce2e67b5a9b81362b1e55e8c21238060fd"
 metafile = true
@@ -46,6 +56,11 @@ hash = "ee0793ec5d025f9101737934684bd5a16ca64843f460df7053b05c9a5f8830cb"
 metafile = true
 
 [[files]]
+file = "mods/aether-protect-your-moa.pw.toml"
+hash = "aaa505416fbd0d137534e97aab38f5e71054548929a49a4fb0f22e47c71952d1"
+metafile = true
+
+[[files]]
 file = "mods/aether-villages.pw.toml"
 hash = "365ce23003341244c8fe12ac591c18c31b36f02531a97ce3d5a664c6929118f4"
 metafile = true
@@ -62,7 +77,12 @@ metafile = true
 
 [[files]]
 file = "mods/alexs-mobs-continued.pw.toml"
-hash = "f07398538ea0a63e10cc94d4265e5fcd7612d8125ab54d27bc7945c62c730a5b"
+hash = "8456d6984cee81cad0fa442a67417c57d29f545f5e82450c93c3b61da3bc3f58"
+metafile = true
+
+[[files]]
+file = "mods/alexs-mobs-continued-delight.pw.toml"
+hash = "e4a5ef3cd397de0cf4f6d6375adab692c7215bb1b30fbae78bc4950c5db17e66"
 metafile = true
 
 [[files]]
@@ -166,6 +186,11 @@ hash = "af509fb90d3bc5230dc5f03cd48fbf63b69e463581270df50bede99d3f51034f"
 metafile = true
 
 [[files]]
+file = "mods/bellsandwhistles.pw.toml"
+hash = "5bbce879c361f1756ac776a30008c985b002c2a6bf7ae45e3f8af508b05fc684"
+metafile = true
+
+[[files]]
 file = "mods/best-in-pack.pw.toml"
 hash = "d914aa1de3120e15ecfbe37050147b56f90eb50b4f9c3c2efd71882c81eead0f"
 metafile = true
@@ -246,6 +271,16 @@ hash = "27c37a089870134e3a59d4df672613af656e6f7be6d20547b229012eb7319025"
 metafile = true
 
 [[files]]
+file = "mods/botany-pots-mystical-agriculture-compat.pw.toml"
+hash = "bf2d30de479707ee23dfc817a99544593ec4b7e3c1cf89b15324c8a39657c67b"
+metafile = true
+
+[[files]]
+file = "mods/brewin-and-chewin.pw.toml"
+hash = "f6acaf28be677f53700772c6bcc5ad65cfdf81ca9e19bad2ee4bd19d64cba36f"
+metafile = true
+
+[[files]]
 file = "mods/building-gadgets.pw.toml"
 hash = "ca46a93db74816eeeb181f88ffaf42a295f28835a20398f01cccff7d41c839c1"
 metafile = true
@@ -302,7 +337,7 @@ metafile = true
 
 [[files]]
 file = "mods/codxlib.pw.toml"
-hash = "31b0354f309bc0043371fc754f71edb11fcc9fda0ca976652353fecef916cf21"
+hash = "6ed20247c7b30e4f827343c61f23ba54c9639fde71c9b972b7e68b5e2aa5a41c"
 metafile = true
 
 [[files]]
@@ -406,6 +441,11 @@ hash = "fc48a65d1cb1c11a410bad02de3d4758b511597962acbf8a41a70937ecffc83f"
 metafile = true
 
 [[files]]
+file = "mods/create-confectionery.pw.toml"
+hash = "921bb2164b257801495bdb1d357ce8d4c2fad78a24c706f133287f4f1d6a81cf"
+metafile = true
+
+[[files]]
 file = "mods/create-connected.pw.toml"
 hash = "817fa2cb9218846da1032e1c33aa41086b9f0a666e6168bd7d8afb0156a85d11"
 metafile = true
@@ -418,6 +458,11 @@ metafile = true
 [[files]]
 file = "mods/create-deco.pw.toml"
 hash = "86a6be59b38831b5f3d0b1925c15cdfcaa2ddb436f7656d862810cd923143a18"
+metafile = true
+
+[[files]]
+file = "mods/create-diesel-generators.pw.toml"
+hash = "53543b2efaa0e057bd474321f190d35c3ddf4c72d96f5ae9d1238546aeee529a"
 metafile = true
 
 [[files]]
@@ -451,6 +496,11 @@ hash = "dec822b9d9f03600a4823bce191597989c1e803edd2f1d607c995450b6e6623e"
 metafile = true
 
 [[files]]
+file = "mods/create-mystical-agriculture-processing.pw.toml"
+hash = "f74dafcce11990b4ba9b860cec6689fc41095c0e30953c1ab352e58a6641c6b4"
+metafile = true
+
+[[files]]
 file = "mods/create-ore-excavation.pw.toml"
 hash = "46144721aff9c953185bc646506f73d9038619847a0be352076149fd4fa6c837"
 metafile = true
@@ -458,6 +508,11 @@ metafile = true
 [[files]]
 file = "mods/create-railways-navigator.pw.toml"
 hash = "4f5a6593eb3e80f6f5f52c22c5d9b762ddb70382e91953075e3f59e383648a8a"
+metafile = true
+
+[[files]]
+file = "mods/create-stuff-additions.pw.toml"
+hash = "3c1efa40d03b343762f37c63a36e52cd38b11f7cb4b3fb12a686bf5ab768d8ac"
 metafile = true
 
 [[files]]
@@ -661,6 +716,11 @@ hash = "331154b3ee77b55f92b8b46c7a5a0dee02f207bda7c3728e11cbcc3e1020ee3e"
 metafile = true
 
 [[files]]
+file = "mods/every-compat.pw.toml"
+hash = "2744278a1357cfc1f5ece7405454ec6eda22b0facd14c53bbfca77ec739da5e8"
+metafile = true
+
+[[files]]
 file = "mods/explorers-compass.pw.toml"
 hash = "464977b7a56fd85443b15cf0f36e3fd42c0752c1e84eced6be691d14d36c762e"
 metafile = true
@@ -678,6 +738,11 @@ metafile = true
 [[files]]
 file = "mods/extraquests.pw.toml"
 hash = "29790b8fb270aeffa6b2667b919af3831a2cd3beb8bf13b482b023e2ef6b8385"
+metafile = true
+
+[[files]]
+file = "mods/farmers-croptopia.pw.toml"
+hash = "82baa4f033211479ea406b07a606975b5cbdcdf131d880594b24aa5c13d87a5f"
 metafile = true
 
 [[files]]
@@ -848,6 +913,11 @@ metafile = true
 [[files]]
 file = "mods/hats-renewed.pw.toml"
 hash = "c98a6d22edc05607e28053274bfbcfa60b74dc6f85ac9a4cbe262068759087a3"
+metafile = true
+
+[[files]]
+file = "mods/hypertube.pw.toml"
+hash = "810c4c2b2c10a75bf7f37bffda14477a4a71f42a03862f9b543f0ae0881a6def"
 metafile = true
 
 [[files]]
@@ -1051,6 +1121,11 @@ hash = "5e14b25cc5e44b98c1d2e262cfffd628c24ebc824cebcc2671178a12bc6104e8"
 metafile = true
 
 [[files]]
+file = "mods/lets-do-meadow.pw.toml"
+hash = "4c19833278cf8a4b20bfdb7d24d778191338440d6dd4eac4e29691ba87156cc8"
+metafile = true
+
+[[files]]
 file = "mods/lets-do-vinery.pw.toml"
 hash = "af30fff59bf34179956e37fb1a9fd81257cad0599198b12cd2b9d258a83cdda5"
 metafile = true
@@ -1096,6 +1171,11 @@ hash = "f48216bb663c3c3c2c80c6e7cb961dbbd4bb93a85d18b67ae55ef151cd984673"
 metafile = true
 
 [[files]]
+file = "mods/macaws-biomes-o-plenty.pw.toml"
+hash = "d896f63ed1efb39f390971530e97fd0236c5588ed63362e3cbb4b3473f710d7a"
+metafile = true
+
+[[files]]
 file = "mods/macaws-bridges.pw.toml"
 hash = "0b2b043c11aa419122670a875193fdea853349ee6566ebcea28c836d353835fb"
 metafile = true
@@ -1136,6 +1216,16 @@ hash = "d5e57058cb26a38ceadf56c910a183ddeb90cac819098621013d888b08ff7c97"
 metafile = true
 
 [[files]]
+file = "mods/macaws-stairs.pw.toml"
+hash = "3707ee13118906225034d945bd7e202abecbd2d563bc1ad9e90cdfbbdbc918e6"
+metafile = true
+
+[[files]]
+file = "mods/macaws-trapdoors.pw.toml"
+hash = "b61a4d29dface733820352b3e0f5645bb297e618e0e3c82173a6e06f1e79d1c2"
+metafile = true
+
+[[files]]
 file = "mods/macaws-windows.pw.toml"
 hash = "1bc35d254927fa1c7bc60aba3555059fb4b98efc89e42bf36cc9df79337cca21"
 metafile = true
@@ -1163,6 +1253,11 @@ metafile = true
 [[files]]
 file = "mods/mekanism-ponders.pw.toml"
 hash = "fa5913a17c084f6132d752ca826e6c258fb758b93b26959a5d50f03a13d78778"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-tools.pw.toml"
+hash = "fa6e7f5b741cece9a27141a9a17d2a193154c138f9c4d37deafd835ca8e4fe05"
 metafile = true
 
 [[files]]
@@ -1256,8 +1351,28 @@ hash = "d0a960237d1fcf5e20e4fb390cbaf317c20a3a9abb38726906f28e4783795bc4"
 metafile = true
 
 [[files]]
+file = "mods/my-nethers-delight.pw.toml"
+hash = "7b35a0d6b3c0be6a26bb7bb809ce01118cbf3f90be9939465de9f9b87b7bb0fb"
+metafile = true
+
+[[files]]
+file = "mods/mystical-agradditions.pw.toml"
+hash = "b12c0269c24166050759a55121b02e3ef22395f79e081ef675d6fcfc86b2e7e3"
+metafile = true
+
+[[files]]
 file = "mods/mystical-agriculture.pw.toml"
 hash = "c0074f9829028009b8dd0f4e07fe9bae89a904592ef2ec229d295b3e9ba3404a"
+metafile = true
+
+[[files]]
+file = "mods/mystical-agriculture-tiered-crystals.pw.toml"
+hash = "eb991799fdf9fcd77912bc045ded5b96ef640a7f72731dcc1ce7cc2d6da818eb"
+metafile = true
+
+[[files]]
+file = "mods/mystical-delight.pw.toml"
+hash = "2167ea76dbdff0235659d561e409e9439b3777b092c0c04e89e7f7221433e31f"
 metafile = true
 
 [[files]]
@@ -1416,6 +1531,11 @@ hash = "9e13fd9868a7a357ee05649a7fb7e8e11cbd26c5d83fbecc627da5f1eab7d93c"
 metafile = true
 
 [[files]]
+file = "mods/rechiseled-create.pw.toml"
+hash = "35205962890b39da5d73950682c890b37026e35e2931a680b568adb899efb55c"
+metafile = true
+
+[[files]]
 file = "mods/refurbished-furniture.pw.toml"
 hash = "f83daec2cd4cb474d41205f11728b945516555e0b5c7fd9fcb4698e6d51ccc9f"
 metafile = true
@@ -1516,6 +1636,11 @@ hash = "940d4e3d69b3c7ab77f6cfb3e016373614f2e37576e4d062c8e3a806a5d910c3"
 metafile = true
 
 [[files]]
+file = "mods/sophisticated-backpacks-create-integration.pw.toml"
+hash = "104b47fbcaabcda2fe380416579ceb3b9a4184b013c5c56d1b723142ddf5f79e"
+metafile = true
+
+[[files]]
 file = "mods/sophisticated-core.pw.toml"
 hash = "0f52ef4a4492dc9fabbb22e81d46dc75af7cb16057c6134d4de0d9fac85adbcd"
 metafile = true
@@ -1528,6 +1653,11 @@ metafile = true
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
 hash = "0dd8fd7b0c61f568333b605992abed50d28e4e33f24c714dc3ba47c18625c5bf"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-storage-create-integration.pw.toml"
+hash = "4bf96030a92d3d7b346c7d2590ca0f02d9e0c0800b7fedac48b6ff735d3f4a8b"
 metafile = true
 
 [[files]]
@@ -1681,6 +1811,11 @@ hash = "1e061d90bc77ade947e97e6fa2fc4aa8dddaa827580ef06a9aff3c991d34d620"
 metafile = true
 
 [[files]]
+file = "mods/umbral-skies.pw.toml"
+hash = "badbe2282e175e9aeec9158ba21d812fa64a33aa6eb0da4c5321c80f1d8398d0"
+metafile = true
+
+[[files]]
 file = "mods/underlay.pw.toml"
 hash = "568b7aa0c62e8dc5170257f155070e4c958525076d55abe6d67422974bafd8be"
 metafile = true
@@ -1723,6 +1858,11 @@ metafile = true
 [[files]]
 file = "mods/waystones.pw.toml"
 hash = "2de6a5300309bdc084caabea9013c972aa2c6b1d37d2726fbc4969859e696863"
+metafile = true
+
+[[files]]
+file = "mods/waystones-sable.pw.toml"
+hash = "5acafe07ee38cabffc25e9760e194d69d1965fd027df6033cffd60ce5aa6dca6"
 metafile = true
 
 [[files]]
@@ -3032,7 +3172,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "bdbc660bb1d0d0b2832b08997f84b79ec2940ab27a4d07bcece1c4c34d2cd84a"
+hash = "3a2474787b4379d7494fa44c7a7d6ee37d2bcaf6e81ea8bff5dbb0e5a0178867"
 
 [[files]]
 file = "servers.dat"

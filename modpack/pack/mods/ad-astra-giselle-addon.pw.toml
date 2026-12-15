@@ -1,0 +1,8 @@
+name = "Ad-Astra: Giselle Addon"
+filename = "Ad-Astra-Giselle-Addon-neoforge-1.21.1-8.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XQDxCBVw/versions/ACL2XPNJ/Ad-Astra-Giselle-Addon-neoforge-1.21.1-8.1.jar"
+hash-format = "sha1"
+hash = "fb1425a7e4024a485e6790e17f53091610a53eb8"

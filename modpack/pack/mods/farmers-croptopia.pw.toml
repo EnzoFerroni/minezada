@@ -1,0 +1,12 @@
+name = "Farmer's (Delight) Croptopia"
+filename = "farmers_croptopia-1.21.1-3.2.5.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9945/179/farmers_croptopia-1.21.1-3.2.5.jar"
+hash-format = "sha1"
+hash = "89ff51d8d253ea49e36c71904425ef84fc251c80"
+
+[update.curseforge]
+project-id = 1132546
+file-id = 9945179
