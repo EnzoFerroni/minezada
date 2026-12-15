@@ -256,6 +256,16 @@ h3.grupo { margin: 20px 0 10px; font-size: 18px; font-weight: 600; }
 .novidades ul { margin: 2px 0 6px; padding-left: 20px; }
 .novidades p { margin: 2px 0; }
 
+/* celular: nada passa da largura, e o menu de tres linhas nao fica preso no topo */
+.jogadores { grid-template-columns: minmax(0, 1fr); }
+.jogador .resumo { flex-wrap: wrap; }
+.jogador .resumo a, .jogador .cab { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 560px) {
+  .abas { position: static; }
+  .medalhas th, .medalhas td { padding: 6px 4px; }
+  .medalhas td:nth-child(2) { overflow-wrap: anywhere; }
+}
+
 /* foco no teclado, hidden garantido mesmo com display:grid/flex e aba de mods */
 [hidden] { display: none !important; }
 .botao:focus-visible, .escolha select:focus-visible, .escolha input:focus-visible { outline: 2px solid var(--amarelo); outline-offset: 2px; }
@@ -1230,7 +1240,7 @@ async function mods() {
   modsCarregando = false;
   if (!d || !Array.isArray(d.mods)) { resumo.textContent = "Não foi possível carregar a lista."; return; }
   modsPronto = true;
-  resumo.textContent = `${num(d.total ?? d.mods.length)} mods · Minecraft ${d.mc || ""} · pack ${d.versao || ""}`;
+  resumo.textContent = `${num(d.mods.length)} mods · Minecraft ${d.mc || ""} · pack ${d.versao || ""}`;
   const itens = d.mods.map(m => ({ m, cat: m.cat || "Outros", texto: semAcento(`${m.nome || ""} ${m.desc || ""} ${m.cat || ""}`) }));
   let cat = "";
   const cartao = m => {
