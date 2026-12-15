@@ -332,6 +332,9 @@ cf:1091339 | AllTheLeaks: conserta vazamentos de memória do jogo e dos mods (se
 sodium | Deixa o jogo muito mais leve e com mais FPS.
 lithium | Otimiza a lógica do jogo e do servidor, menos lag.
 c2me-neoforge | Gera o terreno novo usando todos os núcleos do processador (cerca de 2x mais rápido): menos travadas quando alguém explora longe.
+cerulean-advancements | Confere conquistas de um jeito mais leve quando o inventário muda.
+ixeris | Mexer o mouse não derruba mais o FPS.
+gnetum | Desenha os elementos da tela (vida, mapa, barras) em partes: mais FPS.
 ferrite-core | Faz o jogo usar menos memória RAM.
 modernfix | O jogo abre mais rápido e usa menos memória.
 entityculling | Não desenha mobs e baús escondidos atrás de paredes.

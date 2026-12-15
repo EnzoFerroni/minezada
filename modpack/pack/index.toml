@@ -276,6 +276,11 @@ hash = "8297abae730de50f4e125a82dd45e32143a882506fd4f19987909a3861a58bc0"
 metafile = true
 
 [[files]]
+file = "mods/cerulean-advancements.pw.toml"
+hash = "0b81c3ba875b9b495b93a54024f36072b40d5bfb2a00a8813653a444cf4d35a0"
+metafile = true
+
+[[files]]
 file = "mods/chat-heads.pw.toml"
 hash = "e2ef12a257b286a7d757d4c26aa26cd387f6121bc50db41718c4d0fc2da73a8d"
 metafile = true
@@ -796,6 +801,11 @@ hash = "1dc2a4ba680137a58147d6300a12a07766213e27f35c12cf4b3e46edd48e7dc2"
 metafile = true
 
 [[files]]
+file = "mods/gnetum.pw.toml"
+hash = "c66aa791f9f82e6cdf2b46ccfcf871045a641fbf487d95ad5da315b1915ee4f1"
+metafile = true
+
+[[files]]
 file = "mods/grind-enchantments.pw.toml"
 hash = "e9f757c21e2953e7637cda1c2d606e589e2747ddf5eb1917592f3c19087bae3c"
 metafile = true
@@ -888,6 +898,11 @@ metafile = true
 [[files]]
 file = "mods/item-descriptions.pw.toml"
 hash = "d1bc1837a07dfc8c631c3db4f2fab3d33c5ae8ba2f98de16aef57afd931584e3"
+metafile = true
+
+[[files]]
+file = "mods/ixeris.pw.toml"
+hash = "ccacdcdc1ad6e491eb137b9302f764af8bd2c437d59a76dfdd82a58db1082107"
 metafile = true
 
 [[files]]
@@ -3003,7 +3018,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "cd2bebc7c8673c1ecd8338437b484586d6e10da1368fe594fbea3e7c3099c9d4"
+hash = "670676e9146a26ec23a99d5f18f25eb3c058bce16e98e2f0635f0af408d55d06"
 
 [[files]]
 file = "servers.dat"

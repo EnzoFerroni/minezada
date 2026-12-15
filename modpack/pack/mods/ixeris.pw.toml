@@ -1,0 +1,8 @@
+name = "Ixeris"
+filename = "Ixeris-4.7.1+1.21.1-neoforge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/p8RJPJIC/versions/Nj3Fk2Ev/Ixeris-4.7.1%2B1.21.1-neoforge.jar"
+hash-format = "sha1"
+hash = "c28fee52da5107796fc837b742dee52081a5d2bf"
