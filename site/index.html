@@ -234,13 +234,18 @@ h3.grupo { margin: 20px 0 10px; font-size: 18px; font-weight: 600; }
 .escolha select, .escolha input { font: inherit; font-size: 16px; padding: 6px 8px; background: #1e1e1e; color: var(--branco); border: 2px solid #000; max-width: 100%; }
 .progresso { height: 14px; background: #373737; border: 2px solid #000; }
 .progresso i { display: block; height: 100%; background: #5d8a3a; box-shadow: inset 0 2px 0 #8fc068; }
-.capitulos { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
+.capitulos { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; align-items: start; }
 .capitulo { padding: 8px 10px; background: #1e1e1e; border: 2px solid #000; color: var(--branco); text-shadow: 2px 2px 0 #000; font-size: 16px; }
 .capitulo.feito { border-color: #c6a24a; } .capitulo.feito .titulo { color: var(--amarelo); }
 .capitulo .linha { display: flex; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
 .capitulo .linha span:last-child { color: var(--cinza); white-space: nowrap; }
 .capitulo .quem { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; min-height: 18px; }
 .capitulo .quem img { width: 18px; height: 18px; }
+.capitulo summary { display: block; cursor: pointer; }
+.capitulo ul { list-style: none; margin: 8px 0 0; padding: 0; }
+.capitulo li { padding: 2px 0; overflow-wrap: anywhere; }
+.capitulo li::before { content: "[x] "; color: var(--amarelo); }
+.capitulo li.falta { color: var(--cinza); } .capitulo li.falta::before { content: "[ ] "; color: inherit; }
 .fichas { display: flex; flex-wrap: wrap; gap: 4px; }
 .fichas span { padding: 2px 7px; background: #1e1e1e; border: 2px solid #000; color: var(--verde); font-size: 15px; text-shadow: 1px 1px 0 #000; }
 .fichas span.falta { background: #9a9a9a; color: #5a5a5a; border-color: #7a7a7a; text-shadow: none; }
@@ -373,6 +378,7 @@ h3.grupo { margin: 20px 0 10px; font-size: 18px; font-weight: 600; }
     <h2>Livro de missões</h2>
     <div class="escolha"><label for="livro-quem">Jogador:</label> <select id="livro-quem"></select></div>
     <div id="livro-total"></div>
+    <p class="nota">Abra um capítulo para ver as missões dele.</p>
     <div id="livro-caps"><p class="vazio-msg">Sem dados do livro por enquanto.</p></div>
     <p class="nota">As cabeças mostram quem já terminou o capítulo.</p>
   </section>
@@ -807,12 +813,12 @@ function livro(c, js) {
   escolha("livro-quem", "livro", js.map(j => j.nick), nick => {
     const j = js.find(x => x.nick === nick);
     if (!j) return;
-    const meu = j.livro;
+    const meu = j.livro, feitas = new Set(j.feitas);
     document.getElementById("livro-total").innerHTML = barraDe(soma(meu), total, "Livro inteiro");
     document.getElementById("livro-caps").innerHTML = grupos.map(g => `<h3 class="grupo">${esc(g)}</h3><div class="capitulos">${c.livro.filter(x => x.grupo === g).map(x => {
       const n = meu[x.id] || 0, fim = js.filter(j => (j.livro[x.id] || 0) >= x.total);
-      return `<div class="capitulo${n >= x.total ? " feito" : ""}"><div class="linha"><span class="titulo">${esc(x.titulo)}</span><span>${n}/${x.total}</span></div>
-        <div class="progresso"><i style="width:${n / x.total * 100}%"></i></div><div class="quem">${fim.map(j => `<img src="${cabeca(j.nick)}" alt="${esc(j.nick)}" title="${esc(j.nick)}" loading="lazy">`).join("")}</div></div>`;
+      return `<details class="capitulo${n >= x.total ? " feito" : ""}"><summary><div class="linha"><span class="titulo">${esc(x.titulo)}</span><span>${n}/${x.total}</span></div>
+        <div class="progresso"><i style="width:${n / x.total * 100}%"></i></div><div class="quem">${fim.map(j => `<img src="${cabeca(j.nick)}" alt="${esc(j.nick)}" title="${esc(j.nick)}" loading="lazy">`).join("")}</div></summary><ul>${Object.entries(x.missoes || {}).map(([id, t]) => `<li class="${feitas.has(id) ? "" : "falta"}">${esc(t)}</li>`).join("")}</ul></details>`;
     }).join("")}</div>`).join("");
   });
 }
