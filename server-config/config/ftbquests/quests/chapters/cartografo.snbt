@@ -5,7 +5,7 @@
 	group: "694A51B9FC42FD86"
 	icon: { id: "minecraft:filled_map" }
 	id: "633E6EA6BF996BA7"
-	order_index: 70
+	order_index: 71
 	quest_links: [ ]
 	quests: [
 		{
@@ -30,22 +30,22 @@
 		}
 		{
 			dependencies: ["1B916D88A6AFD4AA"]
-			id: "6383E6086CC0E5D0"
-			rewards: [{ id: "1B1D4CC0D1B4D2D4", type: "xp", xp: 60 }, { id: "58BC7F7B3D80E191", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			id: "352F28750B694275"
+			rewards: [{ id: "49F03EB2A4CB4B49", type: "xp", xp: 60 }, { id: "3B461E654D4AECCD", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "octagon"
 			optional: true
-			tasks: [{ id: "6F31BA3F436FD37C", structure: "aether:bronze_dungeon", type: "structure" }, { id: "34E6F7E13B4EEB77", structure: "aether:gold_dungeon", type: "structure" }, { id: "5162AE386AC58068", structure: "aether:large_aercloud", type: "structure" }, { id: "3966CADE12CFED97", structure: "aether:silver_dungeon", type: "structure" }]
+			tasks: [{ id: "0CC4185579E3B806", structure: "aether_villages:olympic_citadel", type: "structure" }]
 			x: 3.5d
 			y: 0d
 			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["1B916D88A6AFD4AA"]
-			id: "352F28750B694275"
-			rewards: [{ id: "49F03EB2A4CB4B49", type: "xp", xp: 60 }, { id: "3B461E654D4AECCD", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			id: "6383E6086CC0E5D0"
+			rewards: [{ id: "1B1D4CC0D1B4D2D4", type: "xp", xp: 60 }, { id: "58BC7F7B3D80E191", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "octagon"
 			optional: true
-			tasks: [{ id: "0CC4185579E3B806", structure: "aether_villages:olympic_citadel", type: "structure" }]
+			tasks: [{ id: "6F31BA3F436FD37C", structure: "aether:bronze_dungeon", type: "structure" }, { id: "34E6F7E13B4EEB77", structure: "aether:gold_dungeon", type: "structure" }, { id: "5162AE386AC58068", structure: "aether:large_aercloud", type: "structure" }, { id: "3966CADE12CFED97", structure: "aether:silver_dungeon", type: "structure" }]
 			x: 5d
 			y: 0d
 			hide_dependency_lines: true
@@ -393,22 +393,22 @@
 		}
 		{
 			dependencies: ["1B916D88A6AFD4AA"]
-			id: "41E8EC501B9AF713"
-			rewards: [{ id: "1E2B0C31F9255EEB", type: "xp", xp: 60 }, { id: "36DE81A8C71B0DAD", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			id: "6AC3AF4935F333E1"
+			rewards: [{ id: "590FE1EAF53A9830", type: "xp", xp: 60 }, { id: "465D6736B0A136C8", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "octagon"
 			optional: true
-			tasks: [{ id: "6ED70BE643BEB8CA", structure: "structory:abandoned_camp", type: "structure" }, { id: "039BA8A1315AA216", structure: "structory:abandoned_chapel", type: "structure" }, { id: "2B1C70A66138A84A", structure: "structory:boat", type: "structure" }, { id: "1877EC89275528C3", structure: "structory:dense_forest_ruin", type: "structure" }, { id: "0809E242AA8092AC", structure: "structory:firetower", type: "structure" }, { id: "3E76209E0E45A41E", structure: "structory:graveyard", type: "structure" }, { id: "2C789DB2A7613E5D", structure: "structory:jungle_ruin", type: "structure" }, { id: "06B582565C871A07", structure: "structory:northern_ruin", type: "structure" }]
+			tasks: [{ id: "67952E23CAD6BE05", structure: "structory_towers:ancient_temple", type: "structure" }, { id: "286F7F66664E1764", structure: "structory_towers:end/end_tower", type: "structure" }, { id: "0FD6FAE58DF0982A", structure: "structory_towers:engineer_tower", type: "structure" }, { id: "2B4AAC32A88B6CEF", structure: "structory_towers:farmer_outpost", type: "structure" }, { id: "3A014ED258870AE9", structure: "structory_towers:foraging_outpost", type: "structure" }, { id: "7A65B8F6C685FF84", structure: "structory_towers:great_toadstool", type: "structure" }, { id: "5B3B87D0FEBF9D56", structure: "structory_towers:lighthouse", type: "structure" }, { id: "2D9D2C8579F3C483", structure: "structory_towers:mirage_outpost", type: "structure" }]
 			x: 5d
 			y: 12d
 			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["1B916D88A6AFD4AA"]
-			id: "6AC3AF4935F333E1"
-			rewards: [{ id: "590FE1EAF53A9830", type: "xp", xp: 60 }, { id: "465D6736B0A136C8", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			id: "41E8EC501B9AF713"
+			rewards: [{ id: "1E2B0C31F9255EEB", type: "xp", xp: 60 }, { id: "36DE81A8C71B0DAD", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "octagon"
 			optional: true
-			tasks: [{ id: "67952E23CAD6BE05", structure: "structory_towers:ancient_temple", type: "structure" }, { id: "286F7F66664E1764", structure: "structory_towers:end/end_tower", type: "structure" }, { id: "0FD6FAE58DF0982A", structure: "structory_towers:engineer_tower", type: "structure" }, { id: "2B4AAC32A88B6CEF", structure: "structory_towers:farmer_outpost", type: "structure" }, { id: "3A014ED258870AE9", structure: "structory_towers:foraging_outpost", type: "structure" }, { id: "7A65B8F6C685FF84", structure: "structory_towers:great_toadstool", type: "structure" }, { id: "5B3B87D0FEBF9D56", structure: "structory_towers:lighthouse", type: "structure" }, { id: "2D9D2C8579F3C483", structure: "structory_towers:mirage_outpost", type: "structure" }]
+			tasks: [{ id: "6ED70BE643BEB8CA", structure: "structory:abandoned_camp", type: "structure" }, { id: "039BA8A1315AA216", structure: "structory:abandoned_chapel", type: "structure" }, { id: "2B1C70A66138A84A", structure: "structory:boat", type: "structure" }, { id: "1877EC89275528C3", structure: "structory:dense_forest_ruin", type: "structure" }, { id: "0809E242AA8092AC", structure: "structory:firetower", type: "structure" }, { id: "3E76209E0E45A41E", structure: "structory:graveyard", type: "structure" }, { id: "2C789DB2A7613E5D", structure: "structory:jungle_ruin", type: "structure" }, { id: "06B582565C871A07", structure: "structory:northern_ruin", type: "structure" }]
 			x: 6.5d
 			y: 12d
 			hide_dependency_lines: true

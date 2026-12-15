@@ -23,6 +23,7 @@ $destino = Join-Path $root 'server-config/config/ftbquests/quests'
 $grupos = @(
     @{ t = 'Começo'; icone = 'minecraft:oak_sapling' }
     @{ t = 'Tecnologia'; icone = 'create:cogwheel' }
+    @{ t = 'Automação'; icone = 'create:mechanical_arm' }
     @{ t = 'Dimensões'; icone = 'minecraft:ender_eye' }
     @{ t = 'Aventura'; icone = 'minecraft:iron_sword' }
     @{ t = 'Museu'; icone = 'minecraft:item_frame' }
@@ -36,6 +37,7 @@ $eraNome = @{ 1 = 'Era da madeira'; 2 = 'Era do ferro'; 3 = 'Era do diamante'; 4
 $eraDe = @{
     'Nunca joguei Minecraft' = 1; 'Primeiros passos' = 1; 'Configurar o jogo' = 1; 'Jogar junto' = 1; 'Mochila e baús' = 1
     'Cozinha e fazenda 1: o básico' = 1; 'Cozinha e fazenda 2: receitas e armários' = 1; 'Cozinha e fazenda 3: vinho, sushi e pesca' = 1; 'Pesca 2: anzóis e tesouros' = 2; 'Construir' = 1; 'Construir 2: enfeites e blocos' = 1; 'Decorar 1: móveis e interior' = 1; 'Decorar 2: telhados, janelas e vidros' = 1; 'Decorar 3: portas, pontes e gadgets' = 1; 'Decorar 4: cercas, luzes e festas' = 1; 'Animais' = 1; 'Bichos do mundo 1: domar e caçar' = 1; 'Bichos do mundo 2: monstros e perigos' = 1; 'Utilidades 1: mineração e ajudas' = 2; 'Utilidades 2: trocas, vilas e música' = 2; 'Explorar' = 1
+    'Minério multiplicado' = 3
     'Create 1: o básico' = 2; 'Create 2: primeiras máquinas' = 2; 'Create 3: era do latão' = 3; 'Create 4: fluidos e vapor' = 3
     'Create 5: trens' = 3; 'Create 6: logística' = 4; 'Create: ferramentas' = 3; 'Create: energia' = 3; 'Create: addons' = 3; 'Create: viagem e motores' = 3
     'Mekanism 1: começo' = 3; 'Mekanism 2: processar minério' = 3; 'Mekanism 3: avançado' = 4; 'Mekanism 4: geradores' = 4; 'Mekanism 5: reatores' = 4; 'Tinkers 1: ferramentas' = 2; 'Tinkers 2: Nether e slime' = 4; 'Create: encantamento' = 3; 'Create: minério' = 3; 'Create: Connected' = 3; 'Create: Dreams and Desires' = 3; 'Create: decoração' = 2; 'Create: trens extras' = 3; 'Create: Aeronautics' = 4

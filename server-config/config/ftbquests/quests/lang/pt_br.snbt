@@ -1,6 +1,7 @@
 {
 	chapter_group.2A64FDD2182C23F1.title: "Começo"
 	chapter_group.75C4FBF5BDDE1148.title: "Tecnologia"
+	chapter_group.67DF22A308F3E34F.title: "Automação"
 	chapter_group.0B7482EA7957301C.title: "Dimensões"
 	chapter_group.0723197381022D89.title: "Aventura"
 	chapter_group.694A51B9FC42FD86.title: "Museu"
@@ -2840,6 +2841,52 @@
 	quest.583A36E73CF8DE32.quest_desc: ["Tenha todos os efeitos do Minecraft ao mesmo tempo. É o desafio mais difícil do jogo: planeje poções, sinalizador e bichos.", "", "Objetivo: ganhar a conquista A que ponto chegamos?."]
 	quest.16BEF048B367C870.title: "Fábrica de precisão"
 	quest.16BEF048B367C870.quest_desc: ["Faça uma linha do Create que monte &eMecanismos de Precisão&r sozinha. Na mão, isso leva horas.", "", "Veja a montagem com &eW&r no item (Ponder).", "", "Objetivo: ter 64 Mecanismos de Precisão."]
+	chapter.38ACBCDDC3F4924E.title: "Minério multiplicado"
+	chapter.38ACBCDDC3F4924E.chapter_subtitle: ["Uma linha só, do Create ao 5x do Mekanism"]
+	quest.43296D66B937E906.title: "O projeto"
+	quest.43296D66B937E906.quest_subtitle: "Leia antes"
+	quest.43296D66B937E906.quest_desc: ["Aqui você monta &euma linha só&r e vai aumentando: cada etapa põe máquinas novas &eantes&r das antigas e nada é jogado fora.", "", "Lingotes por bloco de minério: fornalha &e1&r, Create &e1,75&r, Mekanism &e2, 3, 4 e 5&r.", "", "Separe um espaço de uns 20 por 10 blocos perto de &bágua&r. O que cada máquina faz está em &aMekanism 2: processar minério&r.", "", "Clique em &aConcluir&r."]
+	quest.1D0917489727DA2B.title: "Bloco ou minério bruto"
+	quest.1D0917489727DA2B.quest_desc: ["O bloco inteiro (&eToque de Seda&r) rende mais que &eum&r minério bruto. Mas com &eFortuna III&r cada bloco solta em média 2,2 brutos.", "", "A conta por bloco, com Fortuna III: &e2,9&r lingotes no 2x, &e4,4&r no 3x, &e5,9&r no 4x e &e7,3&r no 5x.", "", "Tem Fortuna III? Use ela. Não tem? Pegue o bloco com Toque de Seda. Clique em &aConcluir&r."]
+	quest.05505EC566BCC3ED.title: "Rodas moedoras"
+	quest.05505EC566BCC3ED.quest_subtitle: "Etapa Create"
+	quest.05505EC566BCC3ED.quest_desc: ["Ponha duas &erodas moedoras&r lado a lado, com um bloco de espaço no meio, girando &euma contra a outra&r. O minério cai por cima e sai esmagado por baixo.", "", "Cada minério de ferro vira 1 ferro esmagado e tem 75% de chance de mais um. O de ardósia abissal rende 2, e 25% de chance de mais um.", "", "Aperte &eW&r no item para ver a montagem. Objetivo: 2 rodas moedoras."]
+	quest.187CDD2F8ECA6D3C.title: "Lavar o esmagado"
+	quest.187CDD2F8ECA6D3C.quest_desc: ["Um &eventilador revestido&r soprando através da &bágua&r lava o que passa na frente dele.", "", "Cada ferro esmagado vira &e9 pepitas&r (1 lingote) e tem 75% de chance de soltar &eredstone&r, que você vai usar nos circuitos do Mekanism.", "", "Objetivo: fazer o ventilador revestido."]
+	quest.3C406992A6973601.title: "Energia da linha"
+	quest.3C406992A6973601.quest_desc: ["Daqui em diante tudo usa &benergia&r. Ponha um &ecubo de energia&r entre o gerador e a linha: ele guarda energia quando as máquinas param e segura os picos.", "", "Como gerar está em &aMekanism 4: geradores&r.", "", "Objetivo: fazer o cubo de energia básico."]
+	quest.4A07635C2FC8691C.title: "Linha 2x"
+	quest.4A07635C2FC8691C.quest_subtitle: "O fim da linha vem primeiro"
+	quest.4A07635C2FC8691C.quest_desc: ["Monte em fila: &ebaú&r, &ecâmara de enriquecimento&r, &efundição energizada&r, &ebaú&r. Essas duas máquinas são o fim da linha em todos os níveis.", "", "A câmara faz 2 pós por bloco, ou 4 pós a cada 3 brutos. A fundição faz 1 lingote por pó.", "", "Objetivo: fazer a fundição energizada."]
+	quest.30B14BCB088549BA.title: "Lados e ejeção"
+	quest.30B14BCB088549BA.quest_desc: ["Abra a máquina e clique na aba &eConfiguração das laterais&r. Escolha o lado da saída e ligue &eEjetar automaticamente&r: ela passa o item sozinha para a vizinha.", "", "O &econfigurador&r faz o mesmo clicando direto no bloco. Faça isso em toda máquina da linha.", "", "Objetivo: fazer o configurador."]
+	quest.453688DCDE9F07A4.title: "Teste do 2x"
+	quest.453688DCDE9F07A4.quest_desc: ["Hora de medir. Ponha &e8 blocos de minério de ferro&r no baú da entrada e não toque em mais nada.", "", "Devem sair &e16 lingotes&r no baú do fim. Saiu menos? Veja qual máquina ficou com item parado: é o lado dela que está errado.", "", "Objetivo: 16 lingotes de ferro."]
+	quest.056DEEC9462BA40D.title: "Oxigênio sem parar"
+	quest.056DEEC9462BA40D.quest_desc: ["O próximo nível usa &boxigênio&r o tempo todo. Um &etanque químico&r entre o separador eletrolítico e a linha guarda uma reserva.", "", "O separador faz 2 de &bhidrogênio&r para 1 de oxigênio. Não jogue o hidrogênio fora: ponha outro tanque nele, porque o 4x vai precisar.", "", "Objetivo: 2 tanques químicos básicos."]
+	quest.7636A6CFC8DB1327.title: "Linha 3x"
+	quest.7636A6CFC8DB1327.quest_subtitle: "Mais duas máquinas na frente"
+	quest.7636A6CFC8DB1327.quest_desc: ["Na frente da câmara de enriquecimento, ponha a &ecâmara de purificação&r e depois o &etriturador&r.", "", "O caminho do minério: purificação, triturador, enriquecimento, fundição. O baú da entrada agora alimenta a purificação, que também recebe o tubo de &boxigênio&r.", "", "Objetivo: fazer o triturador."]
+	quest.24D8A0CE06642CB4.title: "Teste do 3x"
+	quest.24D8A0CE06642CB4.quest_desc: ["Ponha &e5 blocos de minério&r na entrada. Cada um vira 3 pedaços, e cada pedaço vira 1 lingote no fim: devem sair &e15 lingotes&r.", "", "Se a purificação parar no meio, faltou &boxigênio&r: olhe o tanque.", "", "Confira o baú e clique em &aConcluir&r."]
+	quest.368170669AE36826.title: "Torre de salmoura"
+	quest.368170669AE36826.quest_desc: ["O 4x precisa de &bcloro&r, que vem da &bsalmoura&r. A &eplanta de evaporação térmica&r tem base de 4 por 4 e de 3 a 18 blocos de altura.", "", "Entra &bágua&r por uma válvula e sai salmoura por outra: 10 de água fazem 1 de salmoura. Quanto mais quente, mais rápido.", "", "Objetivo: fazer o controlador de evaporação térmica."]
+	quest.602EF5E2D29D421C.title: "Linha 4x"
+	quest.602EF5E2D29D421C.quest_subtitle: "Cloreto de hidrogênio"
+	quest.602EF5E2D29D421C.quest_desc: ["Um segundo &eseparador&r tira &bcloro&r da salmoura. O &einfusor químico&r junta ele com o hidrogênio que você guardou: sai &bcloreto de hidrogênio&r.", "", "Esse gás entra na &ecâmara de injeção química&r, que fica na frente da purificação e passa a receber o minério.", "", "Teste: 4 blocos de minério dão 16 lingotes. Objetivo: fazer a câmara de injeção química."]
+	quest.53414268C71F46B0.title: "Enxofre"
+	quest.53414268C71F46B0.quest_desc: ["O 5x usa &bácido sulfúrico&r, e ele começa no &epó de enxofre&r. A mesma câmara de injeção faz: &epólvora&r com &bcloreto de hidrogênio&r vira enxofre, um por um.", "", "Cada pó rende 100 mB de ácido no fim. Uma farm de creeper perto da linha resolve.", "", "Objetivo: 8 pós de enxofre."]
+	quest.3D07D077A20EE592.title: "Ácido sulfúrico"
+	quest.3D07D077A20EE592.quest_desc: ["São três passos. O &eoxidador químico&r transforma o enxofre em gás. Um &einfusor&r junta esse gás com &boxigênio&r. Outro infusor junta o resultado com &bvapor de água&r.", "", "O vapor de água sai do &econdensentrador rotativo&r, com água dentro. Cada gás novo aparece no JEI: aperte &eR&r nele.", "", "Objetivo: fazer o oxidador químico."]
+	quest.76268F9EAB9A7D09.title: "Linha 5x"
+	quest.76268F9EAB9A7D09.quest_subtitle: "O fim do projeto"
+	quest.76268F9EAB9A7D09.quest_desc: ["Na frente de tudo entram três máquinas: &edissolução&r (minério e ácido), &elavadora&r (muita &bágua&r) e &ecristalizador&r. Os cristais entram na câmara de injeção e seguem a linha.", "", "Cada bloco gasta 5.000 mB (5 baldes) de água na lavadora e vira 5 cristais.", "", "Teste: 4 blocos dão 20 lingotes. Objetivo: fazer a lavadora química."]
+	quest.483A16532905FFD5.title: "Mais velocidade"
+	quest.483A16532905FFD5.quest_desc: ["A &emelhoria de velocidade&r entra na aba &eMelhorias&r da máquina. Cabem até 8 em cada uma.", "", "Comece pela máquina mais lenta, a que sempre tem item esperando. O gasto de &benergia&r sobe junto, então olhe o cubo de energia.", "", "Objetivo: fazer uma melhoria de velocidade."]
+	quest.2FBC81C9065F0691.title: "Fábrica de fundição"
+	quest.2FBC81C9065F0691.quest_desc: ["No 5x, uma fundição só não dá conta. A &efábrica&r é a mesma máquina com vários espaços trabalhando ao mesmo tempo.", "", "Use o &einstalador de nível&r na fundição que já está na linha: ela vira fábrica sem sair do lugar.", "", "Objetivo: fazer a fábrica de fundição básica."]
+	quest.659030DBA2FD5AB9.title: "Separar por filtro"
+	quest.659030DBA2FD5AB9.quest_desc: ["Quer jogar tudo da mina em um baú só? O &eseparador logístico&r encosta no baú e só puxa o que está no filtro, como os minérios.", "", "Pedra e terra ficam para trás e não entopem a linha.", "", "Objetivo: fazer o separador logístico."]
 	chapter.5907BF64BF87173C.title: "Zoológico"
 	chapter.5907BF64BF87173C.chapter_subtitle: ["Todos os bichos do pack, até os perigosos"]
 	quest.126CF2440561A7F1.title: "Como funciona"
@@ -3041,10 +3088,10 @@
 	quest.1B916D88A6AFD4AA.quest_desc: ["Todas as estruturas. Todas as missões deste capítulo são opcionais e cada uma dá uma sacola.  Passe o mouse nas tarefas para ver o nome de cada coisa.  Clique em &aConcluir&r."]
 	quest.44FF2E507FEFCBF6.title: "ad_astra"
 	quest.44FF2E507FEFCBF6.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
-	quest.6383E6086CC0E5D0.title: "The Aether"
-	quest.6383E6086CC0E5D0.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (4)."]
 	quest.352F28750B694275.title: "Aether Villages"
 	quest.352F28750B694275.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (1)."]
+	quest.6383E6086CC0E5D0.title: "The Aether"
+	quest.6383E6086CC0E5D0.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (4)."]
 	quest.1E2333CD5A605942.title: "Aquamirae"
 	quest.1E2333CD5A605942.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (6)."]
 	quest.5365F0CA96BFD100.title: "Beautify"
@@ -3107,10 +3154,10 @@
 	quest.14CE66E118CA7232.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
 	quest.13ACB67D31AC9D15.title: "Ribbits"
 	quest.13ACB67D31AC9D15.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (1)."]
-	quest.41E8EC501B9AF713.title: "Structory"
-	quest.41E8EC501B9AF713.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
 	quest.6AC3AF4935F333E1.title: "Structory: Towers"
 	quest.6AC3AF4935F333E1.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
+	quest.41E8EC501B9AF713.title: "Structory"
+	quest.41E8EC501B9AF713.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
 	quest.3AF1549F613BDDF4.title: "Supplementaries"
 	quest.3AF1549F613BDDF4.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (2)."]
 	quest.72513E9A88F8BE92.title: "Neo Tinkers'"
@@ -3256,6 +3303,7 @@
 	reward_table.1E30A499BC6B775C.title: "Sacola comum: Espaço"
 	reward_table.60B11806DED6A0D2.title: "Sacola comum: Mekanism"
 	reward_table.7672256DB378CA30.title: "Sacola comum: Mekanism"
+	reward_table.22BBE9A1A3D6363F.title: "Sacola épica: Mekanism"
 	reward_table.7B62A061B5F9804F.title: "Sacola épica: Mekanism"
 	reward_table.5A73FCBB507C03A5.title: "Sacola comum: Profundezas"
 	reward_table.2F97F74D7347C373.title: "Sacola rara: Profundezas"

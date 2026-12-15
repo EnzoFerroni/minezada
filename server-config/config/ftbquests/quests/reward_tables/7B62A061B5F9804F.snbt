@@ -2,7 +2,7 @@
 	id: "7B62A061B5F9804F"
 	loot_crate: { color: 12281599, drops: { boss: 0, monster: 0, passive: 0 }, glow: true, item_name: "Sacola épica: Mekanism", string_id: "minezada_mekanism_epica_4" }
 	loot_size: 1
-	order_index: 33
+	order_index: 34
 	rewards: [
 		{ count: 2, id: "4C5A2C56B2D5ECCC", item: { count: 1, id: "mekanism:advanced_control_circuit" }, weight: 10.0f }
 		{ count: 4, id: "68337D3FEFC12380", item: { count: 1, id: "mekanism:alloy_reinforced" }, weight: 10.0f }

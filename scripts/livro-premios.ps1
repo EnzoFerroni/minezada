@@ -14,11 +14,11 @@ $sacolaTipo = [ordered]@{
 
 # Tema de cada capítulo pelo título (primeira regra que casar). Sem regra: o tema do grupo.
 $temaPorTitulo = @(
-    @('^Create', 'create'), @('^Mekanism', 'mekanism'), @('^(Cozinha|Agricultura|Bichos em um bloco|Pesca)', 'cozinha')
+    @('^Create', 'create'), @('^(Mekanism|Minério multiplicado)', 'mekanism'), @('^(Cozinha|Agricultura|Bichos em um bloco|Pesca)', 'cozinha')
     @('^(Construir|Decorar)', 'construcao'), @('Aether', 'aether'), @('^Twilight', 'twilight')
     @('^(Undergarden|Dimensões)', 'profundezas'), @('^Espaço', 'espaco')
 )
-$temaPorGrupo = @{ 'Começo' = 'comeco'; 'Tecnologia' = 'create'; 'Dimensões' = 'profundezas'; 'Aventura' = 'aventura'; 'Museu' = 'aventura' }
+$temaPorGrupo = @{ 'Começo' = 'comeco'; 'Tecnologia' = 'create'; 'Automação' = 'create'; 'Dimensões' = 'profundezas'; 'Aventura' = 'aventura'; 'Museu' = 'aventura' }
 
 $temaNome = @{
     comeco = 'Começo'; cozinha = 'Cozinha e fazenda'; construcao = 'Construção'; create = 'Create'; mekanism = 'Mekanism'
