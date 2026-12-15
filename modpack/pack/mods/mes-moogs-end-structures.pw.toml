@@ -1,8 +1,8 @@
 name = "MES - Moog's End Structures"
-filename = "MoogsEndStructures-universal-1.21-2.2.0.jar"
+filename = "MoogsEndStructures-universal-1.21-2.2.1.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/r4PuRGfV/versions/oYzudvmq/MoogsEndStructures-universal-1.21-2.2.0.jar"
+url = "https://cdn.modrinth.com/data/r4PuRGfV/versions/dhC9IOqq/MoogsEndStructures-universal-1.21-2.2.1.jar"
 hash-format = "sha1"
-hash = "f1d19fcd63cdb57701811a7f58bc9b281c9295f5"
+hash = "add5fd8b7d9ddcbf37b3cdc84c818b198843beb7"

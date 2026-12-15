@@ -1,8 +1,8 @@
 name = "Collective"
-filename = "collective-1.21.1-8.89.jar"
+filename = "collective-1.21.1-8.99.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/e0M1UDsY/versions/5J3uMr4R/collective-1.21.1-8.89.jar"
+url = "https://cdn.modrinth.com/data/e0M1UDsY/versions/SU4OzVNQ/collective-1.21.1-8.99.jar"
 hash-format = "sha1"
-hash = "a4eca8ecf0ae7472d8096ba9aacc68bf95e20ef9"
+hash = "8bce375265133e7ade59bcc2422800dfed1f528d"

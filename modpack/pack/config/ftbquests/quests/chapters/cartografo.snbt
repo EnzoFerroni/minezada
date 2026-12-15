@@ -320,7 +320,7 @@
 			rewards: [{ id: "30A70BB517CD9B21", type: "xp", xp: 60 }, { id: "502315104F6CDF33", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "octagon"
 			optional: true
-			tasks: [{ id: "120C1F853209DB64", structure: "mns:bridge_1", type: "structure" }, { id: "6AF2A61B3C28095E", structure: "mns:circle_blackstone", type: "structure" }, { id: "49D1CBF8B08BF5D4", structure: "mns:circle_nether_brick", type: "structure" }, { id: "02825B8008505ABC", structure: "mns:copper_tower", type: "structure" }, { id: "75DE1BD8EEF2A309", structure: "mns:crimson_forge", type: "structure" }, { id: "195C28CFFBA42215", structure: "mns:crimson_lava_well", type: "structure" }, { id: "755A6874DE719BBE", structure: "mns:dragon_arena", type: "structure" }, { id: "148E7B50A5FC9ED4", structure: "mns:giant_skull", type: "structure" }]
+			tasks: [{ id: "120C1F853209DB64", structure: "mns:bridge_1", type: "structure" }, { id: "6AF2A61B3C28095E", structure: "mns:circle_blackstone", type: "structure" }, { id: "49D1CBF8B08BF5D4", structure: "mns:circle_nether_brick", type: "structure" }, { id: "02825B8008505ABC", structure: "mns:copper_tower", type: "structure" }, { id: "75DE1BD8EEF2A309", structure: "mns:crimson_forge", type: "structure" }, { id: "195C28CFFBA42215", structure: "mns:crimson_lava_well", type: "structure" }, { id: "755A6874DE719BBE", structure: "mns:crimson_library", type: "structure" }, { id: "148E7B50A5FC9ED4", structure: "mns:crimson_manor", type: "structure" }]
 			x: 6.5d
 			y: 9d
 			hide_dependency_lines: true
