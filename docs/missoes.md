@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-60 capitulos, 1024 missoes. Mods: 182 ok, 0 abaixo da meta, 0 faltando, 132 sem necessidade de missao. Traducao: 0 mods abaixo de 100% em pt-BR.
+60 capitulos, 1024 missoes. Mods: 182 ok, 0 abaixo da meta, 0 faltando, 131 sem necessidade de missao. Traducao: 1 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -261,9 +261,9 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Visual e ambiente | [EMF] Entity Model Features (`entity-model-features`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
 | Visual e ambiente | AmbientSounds (`ambientsounds`) | 0 | 0/1 | nao precisa (visual ou som) | - |  |
 | Visual e ambiente | Distant Horizons (`distanthorizons`) | 0 | 1/1 | ok | 100% | Configurar o jogo |
-| Visual e ambiente | Dynamic Lights (`dynamic-torches`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | - |  |
 | Visual e ambiente | Fresh Animations (`fresh-animations`) | 0 | 1/1 | ok | - | Configurar o jogo |
 | Visual e ambiente | Hats Renewed (`hats-renewed`) | 1 | 3/3 | ok | 100% | Explorar |
 | Visual e ambiente | Not Enough Animations (`not-enough-animations`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
+| Visual e ambiente | Sodium Dynamic Lights (`sodium-dynamic-lights`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 55% |  |
 | Visual e ambiente | Sound Physics Remastered (`sound-physics-remastered`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
 | Visual e ambiente | Traveler's Titles (`travelers-titles`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |

@@ -581,11 +581,6 @@ hash = "54bd36ecf965dee3a068ffc1a55e5c8b82c2daa62be88f51e4f2c9f5945df3f0"
 metafile = true
 
 [[files]]
-file = "mods/dynamic-torches.pw.toml"
-hash = "8948152948e23bfadde65643b0bb7924872f561065f5122ee2df0e98797de739"
-metafile = true
-
-[[files]]
 file = "mods/easy-anvils.pw.toml"
 hash = "9b825405ec04b3b440f657cb1f7ec28875643528f376a6071673792a33c77194"
 metafile = true
@@ -1396,11 +1391,6 @@ hash = "9e13fd9868a7a357ee05649a7fb7e8e11cbd26c5d83fbecc627da5f1eab7d93c"
 metafile = true
 
 [[files]]
-file = "mods/reeses-sodium-options.pw.toml"
-hash = "ee0766399aec0327cb41c717558fb37e0206a32cdf0d8d6e4c9d5e142fba52b3"
-metafile = true
-
-[[files]]
 file = "mods/refurbished-furniture.pw.toml"
 hash = "f83daec2cd4cb474d41205f11728b945516555e0b5c7fd9fcb4698e6d51ccc9f"
 metafile = true
@@ -1481,8 +1471,18 @@ hash = "afb648b9cf0ba5f67a13da37cf53df7d910c36ec49fdd26087333a3f2682e898"
 metafile = true
 
 [[files]]
+file = "mods/sodium-dynamic-lights.pw.toml"
+hash = "7106ef0e8830be171d6bf79be9afe74a3c116d538446c02cd3d7e8806223ef73"
+metafile = true
+
+[[files]]
 file = "mods/sodium-extra.pw.toml"
 hash = "78863f94a00b6d5317941266b33fcb6985e457f29430fc0e846e348f32e1ec30"
+metafile = true
+
+[[files]]
+file = "mods/sodium-options-api.pw.toml"
+hash = "2dbafcf81abb807d1eb2eeae692788d5370c4fcd2e5626aac3b92a559cf66e69"
 metafile = true
 
 [[files]]
@@ -1643,6 +1643,11 @@ metafile = true
 [[files]]
 file = "mods/twilight-delight.pw.toml"
 hash = "79af1f1da0ce1d74c7cec23e72d28d3eed45baf6ffc27b732800b6988522b534"
+metafile = true
+
+[[files]]
+file = "mods/txnilib.pw.toml"
+hash = "1ff88dd8081ff1abdcde2fb9d522f49948df6f4937a8a01a32b71d3dce070dc7"
 metafile = true
 
 [[files]]
@@ -2220,7 +2225,7 @@ hash = "456d0986874537436b04e718873d92ba6178dc76f3da0da736354e049cab6fa1"
 
 [[files]]
 file = "moonlight-global-datapacks/minezada-chapeus/data/minezada/function/chapeus_mobs.mcfunction"
-hash = "0e264ae4cd8684c48a93432c7d5a6acd841034c515f4de0bd4db89b35c141ed5"
+hash = "2b60b715b5e0f95f15f593982aa9fbb5b12cada9e86e378ce54cbd026336d3a3"
 
 [[files]]
 file = "moonlight-global-datapacks/minezada-chapeus/pack.mcmeta"
@@ -2998,7 +3003,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "ffb94a2e0c3b93e3b62a93888977e1d7a31a05d829cb9c71d4bebd50285afd3b"
+hash = "cd2bebc7c8673c1ecd8338437b484586d6e10da1368fe594fbea3e7c3099c9d4"
 
 [[files]]
 file = "servers.dat"
