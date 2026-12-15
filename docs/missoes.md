@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-73 capitulos, 1341 missoes. Mods: 212 ok, 0 abaixo da meta, 0 faltando, 135 sem necessidade de missao. Traducao: 0 mods abaixo de 100% em pt-BR.
+73 capitulos, 1340 missoes. Mods: 211 ok, 0 abaixo da meta, 0 faltando, 128 sem necessidade de missao. Traducao: 0 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -30,7 +30,6 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | Create: SchematicChecker (`createschematicchecker`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Aprender e guias | Durability Tooltip (`durability-tooltip`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Enchantment Descriptions (`enchantment-descriptions`) | 0 | 1/1 | ok | 100% | Utilidades 1: mineração e ajudas |
-| Aprender e guias | ExtraQuests [FTB Quests] (`extraquests`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Aprender e guias | Fast IP Ping (`fast-ip-ping`) | 0 | 0/1 | nao precisa (ajuda no JEI) | - |  |
 | Aprender e guias | Field Guide (`field-guide`) | 3 | 41/3 | ok | 100% | Animais, Bichos do mundo 1: domar e caçar, Construir 2: enfeites e blocos, Cozinha e fazenda 1: o básico, Estrela da Minezada, Primeiros passos, Volta ao mundo |
 | Aprender e guias | FTB Filter System (`cf:943925`) | 1 | 0/3 | nao precisa (biblioteca) | 100% |  |
@@ -40,7 +39,6 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | FTB Teams (NeoForge) (`cf:404468`) | 0 | 0/1 | nao precisa (biblioteca) | 100% |  |
 | Aprender e guias | FTB XMod Compat (`cf:889915`) | 0 | 5/1 | ok | - | Explorar, Primeiros passos |
 | Aprender e guias | Guide Shelf (`guide-shelf`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
-| Aprender e guias | GuideME (`guideme`) | 1 | 0/3 | nao precisa (biblioteca) | 100% |  |
 | Aprender e guias | Item Descriptions (`item-descriptions`) | 1 | 1/1 | ok | 100% | Primeiros passos |
 | Aprender e guias | Jade Addons (Neo/Forge) (`jade-addons-forge`) | 0 | 1/1 | ok | 100% | Primeiros passos |
 | Aprender e guias | Jade 🔍 (`jade`) | 0 | 1/1 | ok | 100% | Primeiros passos |
@@ -60,9 +58,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | Just Enough Professions (JEP) (`just-enough-professions-jep`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Repair Materials (JERM) (`jerm`) | 0 | 0/1 | nao precisa (ajuda no JEI) | - |  |
 | Aprender e guias | Just Enough Resources (JER) (`just-enough-resources-jer`) | 0 | 1/1 | ok | 100% | Utilidades 1: mineração e ajudas |
-| Aprender e guias | Just Enough Structures (`just-enough-structures`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Mekanism: Ponders (`mekanism-ponders`) | 0 | 75/1 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |
-| Aprender e guias | Modonomicon (`modonomicon`) | 1 | 0/3 | nao precisa (biblioteca) | 100% |  |
 | Aprender e guias | More Overlays Updated (`more-overlays-updated`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | NetherPortalFix (`netherportalfix`) | 0 | 0/1 | nao precisa (ajuda no JEI) | - |  |
 | Aprender e guias | Searchables (`searchables`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
@@ -290,11 +286,8 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Tecnologia | Mekanism Tools (`cf:268567`) | 72 | 54/5 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |
 | Visual e ambiente | 3D Skin Layers (`3dskinlayers`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
 | Visual e ambiente | [EMF] Entity Model Features (`entity-model-features`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
-| Visual e ambiente | AmbientSounds (`ambientsounds`) | 0 | 0/1 | nao precisa (visual ou som) | - |  |
-| Visual e ambiente | Distant Horizons (`distanthorizons`) | 0 | 1/1 | ok | 100% | Configurar o jogo |
 | Visual e ambiente | Fresh Animations (`fresh-animations`) | 0 | 1/1 | ok | - | Configurar o jogo |
 | Visual e ambiente | Hats Renewed (`hats-renewed`) | 1 | 3/3 | ok | 100% | Explorar |
 | Visual e ambiente | Not Enough Animations (`not-enough-animations`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
 | Visual e ambiente | Sodium Dynamic Lights (`sodium-dynamic-lights`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
-| Visual e ambiente | Sound Physics Remastered (`sound-physics-remastered`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
 | Visual e ambiente | Traveler's Titles (`travelers-titles`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |

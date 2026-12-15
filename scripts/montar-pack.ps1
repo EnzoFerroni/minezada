@@ -43,15 +43,12 @@ $pastas = @{ mod = 'mods'; resourcepack = 'resourcepacks'; shader = 'shaderpacks
 # Datapacks (loader "datapack" no Modrinth): o Moonlight carrega a pasta global em todo mundo do servidor. O pacote
 # de recursos que vem junto (required-resource-pack) vai para o jogo como "<slug>-recursos", ja ligado.
 $datapacks = @('bubblellaneous')
-# So de servidor mesmo que o Modrinth aceite no cliente: o Chunky no jogo faz o Distant Horizons chamar a
-# API dele sem servidor rodando (crash ao entrar no mundo).
+# So de servidor mesmo que o Modrinth aceite no cliente.
 $soServidor = @('chunky')
-# Opcional no servidor pelo Modrinth (ou mod do CurseForge), mas fica so no jogo: no servidor o Distant Horizons geraria terreno
-# distante para todos (pesado com Terralith/Tectonic num PC de casa).
-$soCliente = @('distanthorizons', 'best-in-pack')  # best-in-pack: so de jogo (o CurseForge nao diz o lado)
-# Opcionais: o packwiz mostra uma janela na primeira abertura para cada um marcar (vem desmarcado). O Iris
-# reserva as texturas do Distant Horizons so por ele estar instalado, e no Mac (16 texturas) o shader nao abre.
-$opcionais = @{ 'distanthorizons' = 'Ver muito mais longe (montanhas no horizonte). Funciona junto com shader. No Mac ele fica desligado.' }
+# Fica so no jogo, mesmo que o site diga outra coisa (o CurseForge nao diz o lado).
+$soCliente = @('best-in-pack')
+# Opcionais (slug = descricao): o packwiz mostra uma janela na primeira abertura para cada um marcar (vem desmarcado).
+$opcionais = @{}
 # Pacotes de recursos que ja vem ligados, nesta ordem (o ultimo tem prioridade:
 # Fresh Animations em cima para os mobs; a traducao pt-BR por ultimo, por cima de tudo). O jogar liga os desta lista ate em quem ja tinha options.txt.
 $rpLigados = @('fast-better-grass', 'simple-grass-flowers', 'better-leaves',

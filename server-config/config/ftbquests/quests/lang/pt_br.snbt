@@ -119,9 +119,6 @@
 	quest.664F6D458BB6D586.title: "Teclas"
 	quest.664F6D458BB6D586.quest_subtitle: "Opções > Controles"
 	quest.664F6D458BB6D586.quest_desc: ["Muitos mods usam teclas. Em &eOpções > Controles > Teclas&r tem busca por nome ou pela própria tecla.", "", "O pack já tirou os conflitos: a ação mais usada fica na tecla sozinha e as outras com &eAlt&r ou &eShift&r.", "", "Clique em &aConcluir&r."]
-	quest.207E1BAD8B7FB39B.title: "Ver mais longe"
-	quest.207E1BAD8B7FB39B.quest_subtitle: "Distant Horizons"
-	quest.207E1BAD8B7FB39B.quest_desc: ["O &aDistant Horizons&r desenha montanhas lá no horizonte. É opcional: o instalador pergunta na primeira vez.", "", "No PC fica bonito com shader. &cNo Mac fica desligado&r, porque ele fechou o jogo nos testes.", "", "Clique em &aConcluir&r."]
 	quest.2E7A69AA5A3421DE.title: "Opções de cada mod"
 	quest.2E7A69AA5A3421DE.quest_subtitle: "Opções > Mods"
 	quest.2E7A69AA5A3421DE.quest_desc: ["Quase todo mod tem opções. No menu, &eMods&r lista todos; escolha um e clique em &eConfig&r.", "", "Mudou algo e ficou estranho? Rode o comando de jogar de novo: ele reaplica o que o pack precisa.", "", "Clique em &aConcluir&r."]
