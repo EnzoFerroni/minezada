@@ -5,7 +5,7 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "sophisticatedbackpacks:backpack" }
 	id: "25D41E448E070155"
-	order_index: 5
+	order_index: 6
 	quest_links: [ ]
 	quests: [
 		{
@@ -68,6 +68,7 @@
 			dependencies: ["30E1A058E28935C6"]
 			id: "69D979A64EB526B8"
 			rewards: [{ id: "59E6A9AFE1491707", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "64D2EDAD1A0E9A66", item: { count: 1, id: "sophisticatedbackpacks:compacting_upgrade" }, type: "item" }]
 			x: 10.5d
@@ -78,6 +79,7 @@
 			dependencies: ["30E1A058E28935C6"]
 			id: "442202DBF99AE899"
 			rewards: [{ id: "2E0ABA8E8A75D351", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "1C4E04E30FCC37B2", item: { count: 1, id: "sophisticatedbackpacks:void_upgrade" }, type: "item" }]
 			x: 6d
@@ -88,6 +90,7 @@
 			dependencies: ["30E1A058E28935C6"]
 			id: "56D39669BB9D7774"
 			rewards: [{ id: "0D651EE5E4FB9F96", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "3A57728B9ADFCF1C", item: { count: 1, id: "sophisticatedbackpacks:crafting_upgrade" }, type: "item" }]
 			x: 7.5d
@@ -127,6 +130,7 @@
 			dependencies: ["6D93AAA52D2FC80F"]
 			id: "7BC3A5BD3552D288"
 			rewards: [{ id: "54490258F3573AA2", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "46E0D22A8401FD42", item: { count: 1, components: {"sophisticatedstorage:wood_type":"spruce"}, id: "sophisticatedstorage:limited_barrel_1" }, match_components: "none", type: "item" }]
 			x: 4d
@@ -137,6 +141,7 @@
 			dependencies: ["6D93AAA52D2FC80F"]
 			id: "4DDF47459511DAEB"
 			rewards: [{ id: "774C16BF52B97BE2", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "631B1D146CCD3174", item: { count: 1, id: "sophisticatedstorage:packing_tape" }, type: "item" }]
 			x: 5.5d
@@ -187,6 +192,7 @@
 			dependencies: ["14C3543BF6E08B2D"]
 			id: "28915A92C10ED59B"
 			rewards: [{ id: "36824A580AB61D2A", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "1D905711F75FC479", item: { count: 1, id: "toms_storage:wireless_terminal" }, type: "item" }]
 			x: 7d

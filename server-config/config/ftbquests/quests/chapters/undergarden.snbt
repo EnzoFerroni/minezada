@@ -5,7 +5,7 @@
 	group: "0B7482EA7957301C"
 	icon: { id: "undergarden:catalyst" }
 	id: "52600FF197F42E06"
-	order_index: 52
+	order_index: 53
 	quest_links: [ ]
 	quests: [
 		{
@@ -104,6 +104,7 @@
 			dependencies: ["492E6A440E59C51C"]
 			id: "3009C1F1D141E0D2"
 			rewards: [{ id: "53B7717164E3E309", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "2732E7856F761CDE", item: { count: 1, id: "undergarden:shard_torch" }, type: "item" }]
 			x: 12d
@@ -191,6 +192,7 @@
 			dependencies: ["76E24874DA092A32"]
 			id: "2C67769A84C41338"
 			rewards: [{ id: "574F9BFB5F179F7B", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "652635E2E68377F5", structure: "undergarden:denizen_camp", type: "structure" }]
 			x: 20d
@@ -210,6 +212,7 @@
 			dependencies: ["36E0BCF3D5F5CC5E"]
 			id: "056DFA7749AE60F8"
 			rewards: [{ id: "3FC75E8EA44CE1E3", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "undergarden:undergarden/plant_gloomgourd", criterion: "", id: "6521B71ADCD9CAE2", type: "advancement" }]
 			x: 8d
@@ -219,6 +222,7 @@
 			dependencies: ["0DAEA9FFA03C1228"]
 			id: "3BEA369351B43548"
 			rewards: [{ id: "42459958B60658D5", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "undergarden:undergarden/stoneborn_trade", criterion: "", id: "12EC54D76D12CF72", type: "advancement" }]
 			x: 6d

@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "mekanism:digital_miner" }
 	id: "60A767B2A79ABA0E"
-	order_index: 44
+	order_index: 45
 	quest_links: [ ]
 	quests: [
 		{
@@ -134,6 +134,7 @@
 			dependencies: ["5BEAB8BD2ADB6C62"]
 			id: "2F4784CFEF41245E"
 			rewards: [{ id: "0542F53BA0D14B16", type: "xp", xp: 100 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "5C39AF6857ABA991", item: { count: 1, id: "mekanism:free_runners" }, type: "item" }]
 			x: 6d

@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "create_hypertube:hypertube" }
 	id: "61EF0E66FA2FC31A"
-	order_index: 39
+	order_index: 40
 	quest_links: [ ]
 	quests: [
 		{
@@ -68,6 +68,7 @@
 			dependencies: ["1B679C1F900CC7B1"]
 			id: "2BEBE01300A229EB"
 			rewards: [{ id: "30A08DD56F8BAB8E", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "21C56C1B685E4BAB", item: { count: 1, id: "createdieselgenerators:large_diesel_engine" }, type: "item" }]
 			x: 4d
@@ -155,6 +156,7 @@
 			dependencies: ["7E028F2BACAF2AF6"]
 			id: "060E1C6F2D2D774F"
 			rewards: [{ id: "20F1EA156A4299DA", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "2C618CEC79F97FAA", item: { count: 1, id: "create_confectionery:gingerbread" }, type: "item" }]
 			x: 4d

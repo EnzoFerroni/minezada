@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "createrailwaysnavigator:navigator" }
 	id: "5B0C4AE660B9CDA6"
-	order_index: 34
+	order_index: 35
 	quest_links: [
 		{ id: "44317D696FA2A76D", linked_quest: "1105C4A2A5247B4C", x: 2d, y: 0d }
 	]
@@ -31,6 +31,7 @@
 			dependencies: ["0727155A0ABCD7B8"]
 			id: "7BEF3A08107266A4"
 			rewards: [{ id: "4D4011B63D8FF0FE", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "379D87D3767F9003", item: { count: 1, id: "createrailwaysnavigator:advanced_display" }, type: "item" }]
 			x: 4d
@@ -40,6 +41,7 @@
 			dependencies: ["232471193654CCCC"]
 			id: "32543F767C50E2EA"
 			rewards: [{ id: "1E4FCA63C1FE2E9C", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "5E00DCF779B8C856", type: "checkmark" }]
 			x: 2d

@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "createaddition:electric_motor" }
 	id: "4336DF8ADFC764BF"
-	order_index: 30
+	order_index: 31
 	quest_links: [
 		{ id: "0C6B1105C6C10C4C", linked_quest: "743F2D5CC50C160E", x: 2d, y: 0d }
 		{ id: "0056BE78B3D19C53", linked_quest: "29A5D1D83610A227", x: 16d, y: 4.5d }
@@ -94,6 +94,7 @@
 			dependencies: ["452D1ED958B227A4"]
 			id: "188F08EF452DF009"
 			rewards: [{ id: "0D5219AE57D1DA28", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "26219702EF3F388F", item: { count: 1, id: "createaddition:portable_energy_interface" }, type: "item" }]
 			x: 16d
@@ -121,6 +122,7 @@
 			dependencies: ["4E9FAA82C2E43566"]
 			id: "1442DCECE23509B0"
 			rewards: [{ id: "032F5D42707BFDB6", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "58EFA0ABF4E0F847", item: { count: 1, id: "createaddition:tesla_coil" }, type: "item" }]
 			x: 20d
@@ -140,6 +142,7 @@
 			dependencies: ["7B76C597FBAA7611"]
 			id: "3A92AA5D1C976178"
 			rewards: [{ id: "3775E4A7C7514F88", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "726FEBC387C3B093", item: { count: 1, id: "createaddition:straw" }, type: "item" }]
 			x: 16d

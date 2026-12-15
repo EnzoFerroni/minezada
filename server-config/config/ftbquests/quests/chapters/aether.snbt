@@ -5,7 +5,7 @@
 	group: "0B7482EA7957301C"
 	icon: { id: "aether:ambrosium_shard" }
 	id: "62BEA1E66A80BAE3"
-	order_index: 48
+	order_index: 49
 	quest_links: [ ]
 	quests: [
 		{
@@ -29,6 +29,7 @@
 			dependencies: ["6B1A452EC3CA1779"]
 			id: "61E28437F8B8F444"
 			rewards: [{ id: "7F7D4E9458C022F4", type: "xp", xp: 60 }, { id: "4B68253F51146694", item: { count: 1, id: "aether:book_of_lore" }, type: "item" }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "16B743E674652F80", type: "checkmark" }]
 			x: 4d
@@ -81,6 +82,7 @@
 			dependencies: ["128C4DC11A13D64B"]
 			id: "3539EFE299C02384"
 			rewards: [{ id: "4D588BF7FF2ABDBB", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "aether:ice_accessory", criterion: "", id: "03C454D8F1AEE5F5", type: "advancement" }]
 			x: 10d
@@ -109,6 +111,7 @@
 			dependencies: ["745C241BECCB4616"]
 			id: "2AC1A306495CC5C6"
 			rewards: [{ id: "35C88A2AD68178DA", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "aether:black_moa", criterion: "", id: "1ED6367A524A8149", type: "advancement" }]
 			x: 10d
@@ -118,6 +121,7 @@
 			dependencies: ["29F3F379DDB5A907"]
 			id: "4D3D7F2DF8702746"
 			rewards: [{ id: "34083B8A1DC50E8B", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "aether:mount_phyg", criterion: "", id: "19C1AE550C137A7C", type: "advancement" }]
 			x: 8d
@@ -137,6 +141,7 @@
 			dependencies: ["29F3F379DDB5A907"]
 			id: "57C811566B034B09"
 			rewards: [{ id: "0BC72EBBEF389098", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "5761C613BCE4E5B4", observe_type: 0, timer: 20L, to_observe: "aether:blue_aercloud", type: "observation" }]
 			x: 11d
@@ -147,6 +152,7 @@
 			dependencies: ["29F3F379DDB5A907"]
 			id: "621DB70B35FFD020"
 			rewards: [{ id: "6C721678599E2BDF", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "708A07E296DBF2C7", structure: "aether_villages:olympic_citadel", type: "structure" }]
 			x: 12.5d
@@ -176,6 +182,7 @@
 			dependencies: ["3B59C0915AC3B81C"]
 			id: "242726B82D0C75B9"
 			rewards: [{ id: "2C19C10C88456A7A", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "4C6F4214EF5E4C8F", item: { count: 1, id: "aether:hammer_of_kingbdogz" }, type: "item" }]
 			x: 16d
@@ -231,6 +238,7 @@
 			dependencies: ["2696EF3E0D6E89B7"]
 			id: "31D66D09635F63A8"
 			rewards: [{ id: "75869BD3F7091D2F", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "aether:phoenix_armor", criterion: "", id: "3E308E718C663D17", type: "advancement" }]
 			x: 24d
@@ -240,6 +248,7 @@
 			dependencies: ["745C241BECCB4616"]
 			id: "559ABC4DFFB484C5"
 			rewards: [{ id: "4B30E3B38E1A6904", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "765863405F96D4C0", item: { count: 1, id: "aether_protect_your_moa:iron_moa_armor" }, type: "item" }]
 			x: 10d
@@ -249,6 +258,7 @@
 			dependencies: ["559ABC4DFFB484C5"]
 			id: "50DB4FE414D079B8"
 			rewards: [{ id: "0A807C05D5F9B643", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "36859F8D94B493B5", item: { count: 1, id: "aether_protect_your_moa:gravitite_moa_armor" }, type: "item" }]
 			x: 12d
@@ -258,6 +268,7 @@
 			dependencies: ["128C4DC11A13D64B"]
 			id: "65A01EDAAD56EC3F"
 			rewards: [{ id: "103642520684E795", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "34A662663E57D1B8", item: { count: 1, id: "umbral_skies:ironwood_gloves" }, type: "item" }]
 			x: 10d
@@ -267,6 +278,7 @@
 			dependencies: ["65A01EDAAD56EC3F"]
 			id: "56E2C750EA756959"
 			rewards: [{ id: "74DF8DCEBECF0050", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "4949AE4027100C3D", item: { count: 1, id: "umbral_skies:steeleaf_gloves" }, type: "item" }]
 			x: 12d
@@ -276,6 +288,7 @@
 			dependencies: ["3B59C0915AC3B81C"]
 			id: "47DE8CCDED40F036"
 			rewards: [{ id: "00E37945F69E52F2", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "6DE484685436EF19", item: { count: 1, id: "umbral_skies:slider_trophy" }, type: "item" }]
 			x: 16d

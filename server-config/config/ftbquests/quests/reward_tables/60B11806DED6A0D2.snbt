@@ -2,7 +2,7 @@
 	id: "60B11806DED6A0D2"
 	loot_crate: { color: 14211288, drops: { boss: 0, monster: 0, passive: 0 }, glow: false, item_name: "Sacola comum: Mekanism", string_id: "minezada_mekanism_comum_3" }
 	loot_size: 2
-	order_index: 22
+	order_index: 23
 	rewards: [
 		{ count: 8, id: "424AB997B12BA254", item: { count: 1, id: "mekanism:ingot_osmium" }, weight: 10.0f }
 		{ count: 4, id: "2A02B958A8E1FB30", item: { count: 1, id: "mekanism:ingot_steel" }, weight: 10.0f }

@@ -5,7 +5,7 @@
 	group: "0723197381022D89"
 	icon: { id: "artifacts:cloud_in_a_bottle" }
 	id: "27715EDF11C7BB0D"
-	order_index: 59
+	order_index: 60
 	quest_links: [ ]
 	quests: [
 		{
@@ -29,6 +29,7 @@
 			dependencies: ["6A3F9F6160A24130"]
 			id: "7A482C17B4104DD7"
 			rewards: [{ id: "20BF32C2D0177C80", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "lootr:25loot", criterion: "", id: "7E4E95B0ECE49D5C", type: "advancement" }]
 			x: 4d
@@ -74,6 +75,7 @@
 			dependencies: ["5986D0349E56B5E6", "6BABF886E99DA889", "33F9E4AC341B7B5A"]
 			id: "14113656C9D6F019"
 			rewards: [{ id: "3691080D9866EB2C", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "betterdungeons:all_dungeons", criterion: "", id: "42E6BFE1F2B969A4", type: "advancement" }]
 			x: 6d
@@ -142,6 +144,7 @@
 			dependencies: ["78C7BB77263FD95E"]
 			id: "52B2EF0F2DB06B0F"
 			rewards: [{ id: "6ACB2153D248DB3A", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "052F9662D84E53CD", item: { count: 1, id: "artifacts:running_shoes" }, type: "item" }]
 			x: 4d
@@ -151,6 +154,7 @@
 			dependencies: ["52B2EF0F2DB06B0F"]
 			id: "65EE0EFB7FCD176D"
 			rewards: [{ id: "7EB07E4C10674143", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "69A5C9564B03F307", item: { count: 1, id: "artifacts:flame_pendant" }, type: "item" }]
 			x: 6d
@@ -160,6 +164,7 @@
 			dependencies: ["78C7BB77263FD95E"]
 			id: "5FD2F5CE674699FA"
 			rewards: [{ id: "462C1E2F03E01DBB", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "71854F1EC2EE8B1E", item: { count: 1, id: "artifacts:digging_claws" }, type: "item" }]
 			x: 4d
@@ -169,6 +174,7 @@
 			dependencies: ["78C7BB77263FD95E"]
 			id: "1F816EA6021ECBEB"
 			rewards: [{ id: "5FDD5C4498E1C1C2", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "artifacts:chest_slayer", criterion: "", id: "203B32EB68CA6B3E", type: "advancement" }]
 			x: 4d

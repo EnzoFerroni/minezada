@@ -5,7 +5,7 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "mysticalagriculture:inferium_essence" }
 	id: "64B22B4BB373E79A"
-	order_index: 14
+	order_index: 15
 	quest_links: [ ]
 	quests: [
 		{
@@ -22,6 +22,7 @@
 			dependencies: ["18C4838499E4AB07"]
 			id: "428E5846FA966742"
 			rewards: [{ id: "6D5FA68C07AD6115", type: "xp", xp: 60 }, { id: "57407F47A34EE559", item: { count: 1, components: { "patchouli:book": "mysticalagriculture:guide" }, id: "patchouli:guide_book" }, type: "item" }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "70537F4B3DE4E5E2", type: "checkmark" }]
 			x: 2d
@@ -130,6 +131,7 @@
 			dependencies: ["7EE69E94160A1599"]
 			id: "6D51DAA2524EFA51"
 			rewards: [{ id: "107F105C80061B1A", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "269B123884B02574", item: { count: 4, id: "mysticalagriculture:mystical_fertilizer" }, type: "item" }]
 			x: 10d
@@ -147,6 +149,7 @@
 			dependencies: ["23679B379BD7D916"]
 			id: "5E9396AF5661178A"
 			rewards: [{ id: "10C47A4963D7A7F6", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "28874D6F975A4A3F", item: { count: 1, id: "mysticalagriculture:tinkering_table" }, type: "item" }]
 			x: 10d
@@ -165,6 +168,7 @@
 			dependencies: ["64A1CBD6FB1C171D"]
 			id: "578BE3719C0828EF"
 			rewards: [{ id: "045F091C3BD52B16", type: "xp", xp: 60 }]
+			shape: "circle"
 			min_width: 220
 			optional: true
 			tasks: [{ id: "517B7B93440F3090", item: { count: 1, id: "mysticalagriculture:harvester" }, type: "item" }]

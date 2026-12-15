@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "mekanism:enrichment_chamber" }
 	id: "5706583A28DC2AD5"
-	order_index: 43
+	order_index: 44
 	quest_links: [ ]
 	quests: [
 		{
@@ -48,6 +48,7 @@
 			dependencies: ["7966F2EA3B4D7D13"]
 			id: "1297FB6C582F60AB"
 			rewards: [{ id: "4AFA68BB2549F243", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "75DC6717FCD68413", item: { count: 1, id: "mekanism:seismic_reader" }, type: "item" }]
 			x: 8d
@@ -144,6 +145,7 @@
 			dependencies: ["6C798E84B1C7EAB5"]
 			id: "347B5BB4691227ED"
 			rewards: [{ id: "4992627EFDE15B32", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "21DDD0FB57151D55", item: { count: 20, id: "mekanism:crystal_iron" }, type: "item" }]
 			x: 26d
@@ -153,6 +155,7 @@
 			dependencies: ["525A9AA96E94DF43"]
 			id: "358568BAAEA9B4D6"
 			rewards: [{ id: "39C8B8A67833C1DF", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "651CF31D29DDFCE1", item: { count: 1, id: "mekanism:basic_enriching_factory" }, type: "item" }]
 			x: 16d

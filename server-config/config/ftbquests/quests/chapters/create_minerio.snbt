@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "createoreexcavation:drilling_machine" }
 	id: "0644469010B9DABD"
-	order_index: 28
+	order_index: 29
 	quest_links: [ ]
 	quests: [
 		{
@@ -47,6 +47,7 @@
 			dependencies: ["00181F0B0866AD70"]
 			id: "51203A02C0D4D9A6"
 			rewards: [{ id: "7D619E220999EB2B", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "000684524AE94236", item: { count: 1, id: "createoreexcavation:diamond_drill" }, type: "item" }]
 			x: 4d
@@ -56,6 +57,7 @@
 			dependencies: ["66369D36609BD5F8"]
 			id: "1C44D852CC4492B2"
 			rewards: [{ id: "32ECAABD029D7CEE", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "2AE4D56AEE88516D", item: { count: 1, id: "createoreexcavation:vein_atlas" }, type: "item" }]
 			x: 2d

@@ -5,7 +5,7 @@
 	group: "0723197381022D89"
 	icon: { id: "minecraft:end_crystal" }
 	id: "246539DD4330908B"
-	order_index: 58
+	order_index: 59
 	quest_links: [ ]
 	quests: [
 		{
@@ -75,6 +75,7 @@
 			dependencies: ["2E103DA74704E977"]
 			id: "7DB1CCA26CFDACA3"
 			rewards: [{ id: "7893F1B457216465", type: "xp", xp: 100 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "7602A346A4DABCFD", structure: "incendium:piglin_village", type: "structure" }]
 			x: 4d
@@ -84,6 +85,7 @@
 			dependencies: ["2E103DA74704E977"]
 			id: "0E437A9918A685BE"
 			rewards: [{ id: "214E09FC45E00669", type: "xp", xp: 100 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "nova_structures:nether/find_donjon", criterion: "", id: "47FB3CBF4706EBC5", type: "advancement" }]
 			x: 4d
@@ -103,6 +105,7 @@
 			dependencies: ["03708FB3F9B5A6A3"]
 			id: "5C4C78112A7C5B76"
 			rewards: [{ id: "55F0BEA2991723A6", type: "xp", xp: 100 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "nova_structures:end/find_end_castle", criterion: "", id: "741EC11C270841C4", type: "advancement" }]
 			x: 10d
@@ -113,6 +116,7 @@
 			dependencies: ["03708FB3F9B5A6A3"]
 			id: "37C0D38C1566D566"
 			rewards: [{ id: "00300F55CE3BE732", type: "xp", xp: 100 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "3641547ED0FA7034", structure: "mes:mega_ship", type: "structure" }]
 			x: 11.5d
@@ -123,6 +127,7 @@
 			dependencies: ["03708FB3F9B5A6A3"]
 			id: "103B7D10CE1B5BF8"
 			rewards: [{ id: "690C7C35DD86C668", type: "xp", xp: 100 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "1548F545AA65089D", structure: "nullscape:dragon_skeleton", type: "structure" }]
 			x: 13d
@@ -133,6 +138,7 @@
 			dependencies: ["798EC7C28013C3FC"]
 			id: "7EAA212A72F20F59"
 			rewards: [{ id: "12F411A005DD5101", type: "xp", xp: 100 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "5D76A8787C1E0299", type: "checkmark" }]
 			x: 8d

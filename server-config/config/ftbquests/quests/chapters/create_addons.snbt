@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "create_jetpack:jetpack" }
 	id: "352FDEAA5730E688"
-	order_index: 38
+	order_index: 39
 	quest_links: [ ]
 	quests: [
 		{
@@ -47,6 +47,7 @@
 			dependencies: ["07F95DF54233143C"]
 			id: "06090F838D84D3BD"
 			rewards: [{ id: "49ADBE6303E16F2D", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "6C1C99929FD8A4CE", item: { count: 1, id: "create_jetpack:netherite_jetpack" }, type: "item" }]
 			x: 6d
@@ -74,6 +75,7 @@
 			dependencies: ["5FC9632E31CB5DFE"]
 			id: "09647B9BD774D086"
 			rewards: [{ id: "63ACF38C9E481DB4", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "08D83C3C86E126FA", item: { count: 1, id: "creategoggles:goggle_diving_helmet" }, type: "item" }]
 			x: 6d

@@ -18,7 +18,7 @@ $temaPorTitulo = @(
     @('^(Construir|Decorar)', 'construcao'), @('Aether', 'aether'), @('^Twilight', 'twilight')
     @('^(Undergarden|Dimensões)', 'profundezas'), @('^Espaço', 'espaco')
 )
-$temaPorGrupo = @{ 'Começo' = 'comeco'; 'Tecnologia' = 'create'; 'Dimensões' = 'profundezas'; 'Aventura' = 'aventura' }
+$temaPorGrupo = @{ 'Começo' = 'comeco'; 'Tecnologia' = 'create'; 'Dimensões' = 'profundezas'; 'Aventura' = 'aventura'; 'Museu' = 'aventura' }
 
 $temaNome = @{
     comeco = 'Começo'; cozinha = 'Cozinha e fazenda'; construcao = 'Construção'; create = 'Create'; mekanism = 'Mekanism'

@@ -5,7 +5,7 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "minecraft:crafting_table" }
 	id: "7219E05592DE0419"
-	order_index: 1
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
@@ -102,6 +102,7 @@
 			dependencies: ["692EB052F9F3B141"]
 			id: "611F5DC7B7E656E5"
 			rewards: [{ id: "757CB4F2D813C65A", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "3A77372E749DCC2F", type: "checkmark" }]
 			x: 6.5d
@@ -112,6 +113,7 @@
 			dependencies: ["0E19EE28A91186E6"]
 			id: "6234896076A0B526"
 			rewards: [{ id: "27BD4076D32DE8DE", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "2F365E15A3AABDA3", type: "checkmark" }]
 			x: 4d
@@ -121,6 +123,7 @@
 			dependencies: ["692EB052F9F3B141"]
 			id: "35B5A51B8EC8B211"
 			rewards: [{ id: "63C3FEB8714FBD50", type: "xp", xp: 15 }]
+			shape: "circle"
 			min_width: 220
 			optional: true
 			tasks: [{ id: "7BC69337705E367E", type: "checkmark" }]
@@ -132,6 +135,7 @@
 			dependencies: ["692EB052F9F3B141"]
 			id: "1C9212BF4A3DD9BC"
 			rewards: [{ id: "1F8F09359EE01AC0", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "1B4A9430915598F5", type: "checkmark" }]
 			x: 3.5d
@@ -152,6 +156,7 @@
 			dependencies: ["5E170B5BFD87255E"]
 			id: "5AD89A5124C6673F"
 			rewards: [{ id: "1C8EDAE117707A04", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "032E8A83F6D1A810", item: { count: 1, id: "akashictome:tome" }, type: "item" }]
 			x: 4d

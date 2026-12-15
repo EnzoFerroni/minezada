@@ -5,7 +5,7 @@
 	group: "0723197381022D89"
 	icon: { id: "minecraft:diamond" }
 	id: "4ED654CD8429AD9B"
-	order_index: 62
+	order_index: 63
 	quest_links: [ ]
 	quests: [
 		{
@@ -39,6 +39,7 @@
 			dependencies: ["7D39318A46A4A28E"]
 			id: "7A5E4996923A7CA6"
 			rewards: [{ id: "29698A48CBD38911", type: "xp", xp: 100 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "1E3C14AF5B54450A", item: { count: 1, id: "minecraft:trident" }, type: "item" }]
 			x: 4d
@@ -48,6 +49,7 @@
 			dependencies: ["7A5E4996923A7CA6"]
 			id: "2E2F0B64C34BD002"
 			rewards: [{ id: "1E4CB7ACF01A0CD4", type: "xp", xp: 100 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "7D91CA2794C1947E", item: { count: 1, id: "minecraft:dragon_head" }, type: "item" }]
 			x: 6d

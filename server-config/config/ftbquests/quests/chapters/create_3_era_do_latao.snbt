@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "create:brass_ingot" }
 	id: "5484F5C3EA822981"
-	order_index: 29
+	order_index: 30
 	quest_links: [ ]
 	quests: [
 		{
@@ -37,6 +37,7 @@
 			dependencies: ["0600E8BC2C175FA0"]
 			id: "10CE7A314C216C52"
 			rewards: [{ id: "335BE33A13C4222C", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "4B1AF6F4E8726457", type: "checkmark" }]
 			x: 4d
@@ -64,6 +65,7 @@
 			dependencies: ["35CF7E0EF578B3D8"]
 			id: "70E38E7D8B596DC1"
 			rewards: [{ id: "0DE9B236A10EFD11", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "34EDD09046B4CD19", item: { count: 1, id: "create:blaze_cake" }, type: "item" }]
 			x: 10d
@@ -180,6 +182,7 @@
 			dependencies: ["7BC3C4803FA3464F"]
 			id: "6BA48B9F7A4ABD5F"
 			rewards: [{ id: "793CFB4219D2A83D", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "62679D825C24F85E", item: { count: 1, id: "create:smart_chute" }, type: "item" }]
 			x: 17.5d
@@ -190,6 +193,7 @@
 			dependencies: ["7BC3C4803FA3464F"]
 			id: "7C4956DBF9F5A5EC"
 			rewards: [{ id: "15B0F29359767EE0", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "56C419DC0BBAFC64", item: { count: 1, id: "create:weighted_ejector" }, type: "item" }]
 			x: 19d

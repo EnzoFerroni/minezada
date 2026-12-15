@@ -5,7 +5,7 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "farmersdelight:cooking_pot" }
 	id: "37FE8692E27E8347"
-	order_index: 9
+	order_index: 10
 	quest_links: [ ]
 	quests: [
 		{
@@ -53,6 +53,7 @@
 			dependencies: ["29A58947F00C532A"]
 			id: "0BB16937B3652041"
 			rewards: [{ id: "616DCFCA3175CB51", type: "xp", xp: 15 }, { id: "57DE43457047FB9C", item: { count: 8, id: "minecraft:redstone" }, type: "item" }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "03CDB1C75FF8CE44", item: { count: 1, id: "sereneseasons:season_sensor" }, type: "item" }]
 			x: 4d
@@ -110,6 +111,7 @@
 			dependencies: ["17489CD6E3FA0B0C"]
 			id: "13DD88CFBFBD1E94"
 			rewards: [{ id: "46E8A0D9BE66BE8D", type: "xp", xp: 15 }, { id: "5B0EA18BE0B59112", item: { count: 1, id: "farmersdelight:sweet_berry_cheesecake" }, type: "item" }]
+			shape: "circle"
 			min_width: 220
 			optional: true
 			tasks: [{ id: "4A84B0D302B88CB5", item: { count: 1, id: "farmersdelight:roast_chicken_block" }, type: "item" }]
@@ -129,6 +131,7 @@
 			dependencies: ["7A31D924FF08504B"]
 			id: "5EFEF7CE6259DFCE"
 			rewards: [{ id: "165CFE3E217F7407", type: "xp", xp: 15 }, { id: "7B1355FDB80246A1", item: { count: 1, id: "farmersdelight:red_mushroom_colony" }, type: "item" }]
+			shape: "circle"
 			min_width: 220
 			optional: true
 			tasks: [{ id: "65DF820C116CB2C0", item: { count: 1, id: "farmersdelight:brown_mushroom_colony" }, type: "item" }]
@@ -175,6 +178,7 @@
 			dependencies: ["4B97F423F29DAE9F"]
 			id: "540443C29C0C5FC0"
 			rewards: [{ id: "5DDABED28688582C", type: "xp", xp: 15 }, { id: "34E67988B3DEF6BE", item: { count: 1, id: "cookingforblockheads:heating_unit" }, type: "item" }]
+			shape: "circle"
 			min_width: 220
 			optional: true
 			tasks: [{ id: "2D1F846CE3CAAFE5", item: { count: 1, id: "cookingforblockheads:ice_unit" }, type: "item" }]

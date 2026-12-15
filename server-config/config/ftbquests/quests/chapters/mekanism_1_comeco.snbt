@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "mekanism:metallurgic_infuser" }
 	id: "79135E8160B07546"
-	order_index: 42
+	order_index: 43
 	quest_links: [
 		{ id: "4B6F28FF52B23C39", linked_quest: "3AADFE4559F5E323", x: 8d, y: 1.5d }
 	]
@@ -102,6 +102,7 @@
 			dependencies: ["576CD497AE1C6AC6"]
 			id: "31EC3E368E3D75E1"
 			rewards: [{ id: "6A6D34EDC9EF1DED", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "66023AE8344301A9", item: { count: 1, id: "mekanism:crusher" }, type: "item" }]
 			x: 20d
@@ -119,6 +120,7 @@
 			dependencies: ["491D9C81557632D8"]
 			id: "2D989FEEE5DE2106"
 			rewards: [{ id: "14F8A97B5D3CC2C2", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "1ECD59C0043AF9EA", item: { count: 1, id: "mekanism:personal_chest" }, type: "item" }]
 			x: 18d
@@ -144,6 +146,7 @@
 			dependencies: ["7253E8380E5D4F88"]
 			id: "7D0A13DA3CD47B59"
 			rewards: [{ id: "0B6BB4DCB5054809", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "155C44F08C4DCEA5", item: { count: 1, id: "mekanism:basic_tier_installer" }, type: "item" }]
 			x: 22d
@@ -164,6 +167,7 @@
 			dependencies: ["0AC3BC569A4CB669"]
 			id: "1E3FF30F24283221"
 			rewards: [{ id: "4415C63C42AC1E22", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "6097ED427A8F1034", item: { count: 1, id: "mekanismtools:osmium_paxel" }, type: "item" }]
 			x: 2d

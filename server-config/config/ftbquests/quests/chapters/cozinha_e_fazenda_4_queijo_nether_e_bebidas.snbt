@@ -5,7 +5,7 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "brewinandchewin:keg" }
 	id: "4DD8502356236A51"
-	order_index: 12
+	order_index: 13
 	quest_links: [ ]
 	quests: [
 		{
@@ -55,6 +55,7 @@
 			dependencies: ["637CAEE7FEA9F7E4"]
 			id: "73896ACB65B2214B"
 			rewards: [{ id: "0F031CF33B2518DE", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "07A4F1214A06608C", item: { count: 1, id: "brewinandchewin:jerky" }, type: "item" }]
 			x: 4d

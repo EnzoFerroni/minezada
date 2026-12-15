@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "create:track_station" }
 	id: "147038098C16BC07"
-	order_index: 33
+	order_index: 34
 	quest_links: [ ]
 	quests: [
 		{
@@ -91,6 +91,7 @@
 			dependencies: ["0915FB2189E653C8"]
 			id: "26027CDBD390EA62"
 			rewards: [{ id: "2C0C39C3F16314B4", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "38E76849520B6CA1", item: { count: 1, id: "create:track_observer" }, type: "item" }]
 			x: 16d
@@ -100,6 +101,7 @@
 			dependencies: ["5D0F1F80F49C538F"]
 			id: "4DE18C1C30A3E260"
 			rewards: [{ id: "5D7CC0C7FD6893BF", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "3C6DBD18B23E51F6", item: { count: 1, id: "create:train_door" }, type: "item" }]
 			x: 14d

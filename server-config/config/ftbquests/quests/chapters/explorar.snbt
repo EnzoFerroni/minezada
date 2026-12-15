@@ -5,7 +5,7 @@
 	group: "0723197381022D89"
 	icon: { id: "naturescompass:naturescompass" }
 	id: "2BBF7954E151BB6E"
-	order_index: 55
+	order_index: 56
 	quest_links: [ ]
 	quests: [
 		{
@@ -39,6 +39,7 @@
 			dependencies: ["0F2CA8646830B374"]
 			id: "15790481D3B53A15"
 			rewards: [{ id: "54FB297551B5D249", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "033382B1266CF64D", type: "checkmark" }]
 			x: 6d
@@ -64,6 +65,7 @@
 			dependencies: ["7D9C14117A40C07E"]
 			id: "3279911A5DB8B383"
 			rewards: [{ id: "6D508F01C98E034C", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "50560CCF97B08BAC", type: "checkmark" }]
 			x: 8d
@@ -73,6 +75,7 @@
 			dependencies: ["3062EA0B7042C34D"]
 			id: "333B894B34D3932D"
 			rewards: [{ id: "2EC54BEB7C6DA1D2", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "380B469D7D30E15C", item: { count: 1, id: "map_atlases:atlas" }, type: "item" }]
 			x: 6d
@@ -82,6 +85,7 @@
 			dependencies: ["333B894B34D3932D"]
 			id: "10C2B5264399FEA5"
 			rewards: [{ id: "71584C51520F789D", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "0CCBC57D3F0C0084", type: "checkmark" }]
 			x: 8d
@@ -91,6 +95,7 @@
 			dependencies: ["10C2B5264399FEA5"]
 			id: "471065B0B84C2C3D"
 			rewards: [{ id: "118A1B50CE50DBF3", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "4A69FC26B6AD511C", type: "checkmark" }]
 			x: 10d
@@ -127,6 +132,7 @@
 			dependencies: ["45B29C1183D9355C"]
 			id: "6CF18EE2919C3934"
 			rewards: [{ id: "09FB5F0A786BE7B1", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "6A391655197ABBF6", item: { count: 1, id: "waystones:warp_plate" }, type: "item" }]
 			x: 6d
@@ -164,6 +170,7 @@
 			dependencies: ["7D250E356A95F3AE"]
 			id: "40C8BA337F5391E1"
 			rewards: [{ id: "354B702D12E96E36", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "7F3AE2C0690106BF", type: "checkmark" }]
 			x: 8d
@@ -208,6 +215,7 @@
 			dependencies: ["606B7B591E4D7E89"]
 			id: "09EDBCDFB95505AE"
 			rewards: [{ id: "6FC2529B95AF0BFB", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "4BA014570979D3E9", item: { count: 1, id: "betterarcheology:growth_totem" }, type: "item" }]
 			x: 10d
@@ -217,6 +225,7 @@
 			dependencies: ["21C5B7064481CEC8"]
 			id: "6C649EF7320B4B28"
 			rewards: [{ id: "193FF7DA5CEC6902", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "4200B9EE67DAE750", type: "checkmark" }]
 			x: 2d
@@ -227,6 +236,7 @@
 			dependencies: ["6C649EF7320B4B28"]
 			id: "7C24927A6C7803B9"
 			rewards: [{ id: "1AD277D3FE56A140", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "2245F7DDA2FA2D4B", type: "checkmark" }]
 			x: 4d
@@ -236,6 +246,7 @@
 			dependencies: ["7C24927A6C7803B9"]
 			id: "7A18AD9F90331E63"
 			rewards: [{ id: "13C21D3AFFA5831A", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "1EB3EF2265B2C1ED", type: "checkmark" }]
 			x: 6d
@@ -320,6 +331,7 @@
 			dependencies: ["6BBBE3B0B0D14D20"]
 			id: "7F73BF0CBE7A3444"
 			rewards: [{ id: "67B315CD3D043B4C", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "14B7E2BB2FC79043", item: { count: 8, id: "minecraft:leaf_litter" }, type: "item" }]
 			x: 18d
@@ -397,6 +409,7 @@
 			dependencies: ["6FDDBF122D241828"]
 			id: "178B75253596F1FE"
 			rewards: [{ id: "66B97F3784A1D239", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "49C12F3B564B24C3", item: { count: 1, id: "camping:mosquito_repellent" }, type: "item" }]
 			x: 16d

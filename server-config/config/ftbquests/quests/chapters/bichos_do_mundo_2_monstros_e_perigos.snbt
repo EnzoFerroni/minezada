@@ -5,7 +5,7 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "minecraft:spider_eye" }
 	id: "282CF2B5910F7D68"
-	order_index: 18
+	order_index: 19
 	quest_links: [ ]
 	quests: [
 		{
@@ -37,6 +37,7 @@
 			dependencies: ["1FA6141C6CCC66CF"]
 			id: "45CC4711659789CE"
 			rewards: [{ id: "044DF61600027AD4", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "aquamirae:adventure/tame_shellback", criterion: "", id: "41ED8D5A5221C445", type: "advancement" }]
 			x: 6d
@@ -61,6 +62,7 @@
 			dependencies: ["62A9D5CD6955188D"]
 			id: "4CDA5B48BD55FA68"
 			rewards: [{ id: "757E53662B98C5CB", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "friendsandfoes:nether/kill_wildfire", criterion: "", id: "5C946157D1E7A171", type: "advancement" }]
 			x: 4d
@@ -77,6 +79,7 @@
 			dependencies: ["54B3009DF47EC508"]
 			id: "35845196EA60A07A"
 			rewards: [{ id: "018CDB83F9AAAE2D", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "mowziesmobs:sneak_grove", criterion: "", id: "7E278DE85925FC7E", type: "advancement" }]
 			x: 2d

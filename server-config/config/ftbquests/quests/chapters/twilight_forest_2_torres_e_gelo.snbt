@@ -5,7 +5,7 @@
 	group: "0B7482EA7957301C"
 	icon: { id: "twilightforest:knightmetal_ingot" }
 	id: "09BC14909F1011BA"
-	order_index: 51
+	order_index: 52
 	quest_links: [ ]
 	quests: [
 		{
@@ -97,6 +97,7 @@
 			dependencies: ["65AB7E321EDAE3FC"]
 			id: "38B47F8627445AE6"
 			rewards: [{ id: "00514C396B601C4E", type: "xp", xp: 100 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "72BCBECF363BC05E", item: { count: 1, id: "twilightforest:arctic_chestplate" }, type: "item" }]
 			x: 8d
@@ -106,6 +107,7 @@
 			dependencies: ["38B47F8627445AE6"]
 			id: "3199C4367738400A"
 			rewards: [{ id: "1EF5F1207C0812D0", type: "xp", xp: 100 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "573E98D044EF18DE", item: { count: 1, id: "umbral_skies:arctic_gloves" }, type: "item" }]
 			x: 10d
@@ -177,6 +179,7 @@
 			dependencies: ["7E10844F4191E8D9"]
 			id: "2881D19B7F81E664"
 			rewards: [{ id: "48162C28CD867DC8", type: "xp", xp: 100 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "67C6FD9A6BC0E7FF", structure: "twilightforest:hedge_maze", type: "structure" }]
 			x: 2d

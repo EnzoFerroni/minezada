@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "ironfurnaces:iron_furnace" }
 	id: "64FBC3AE633D0A83"
-	order_index: 24
+	order_index: 25
 	quest_links: [ ]
 	quests: [
 		{
@@ -55,6 +55,7 @@
 			dependencies: ["60195517A39E7F17"]
 			id: "5AECC3560F242D59"
 			rewards: [{ id: "6B22EDAC6F96A9DA", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "7C687BF18BB053E8", item: { count: 1, id: "ironfurnaces:obsidian_furnace" }, type: "item" }]
 			x: 10d
@@ -117,6 +118,7 @@
 			dependencies: ["75B2018A312275DF"]
 			id: "35D036201CA7771D"
 			rewards: [{ id: "414A83764998A03D", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "3A2C2C18A6930E82", item: { count: 1, id: "ironfurnaces:augment_generator" }, type: "item" }]
 			x: 12d
@@ -126,6 +128,7 @@
 			dependencies: ["690670CB60C03628"]
 			id: "4C4FF3629928EDFC"
 			rewards: [{ id: "46EFBC2A44F77FA6", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "57D989E626E98EAF", item: { count: 1, id: "ironfurnaces:item_copy" }, type: "item" }]
 			x: 4d

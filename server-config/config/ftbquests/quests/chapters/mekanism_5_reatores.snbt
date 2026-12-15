@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "mekanismgenerators:fission_reactor_casing" }
 	id: "5991059045FAF716"
-	order_index: 46
+	order_index: 47
 	quest_links: [ ]
 	quests: [
 		{
@@ -82,6 +82,7 @@
 			dependencies: ["334004D829A6214E"]
 			id: "697322DC4F141222"
 			rewards: [{ id: "7FBAB0516940585D", type: "xp", xp: 100 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "3A75864F13D84415", item: { count: 1, id: "mekanism:laser" }, type: "item" }]
 			x: 16d
@@ -91,6 +92,7 @@
 			dependencies: ["697322DC4F141222"]
 			id: "2327CD6DFFDE57E3"
 			rewards: [{ id: "74F07C5A84316ED1", type: "xp", xp: 100 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "2CE00BB033064A3C", item: { count: 1, id: "mekanismgenerators:hohlraum" }, type: "item" }]
 			x: 18d

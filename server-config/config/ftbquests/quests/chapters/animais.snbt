@@ -5,7 +5,7 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "alexsmobs:banana" }
 	id: "0681A168F2C7C697"
-	order_index: 16
+	order_index: 17
 	quest_links: [ ]
 	quests: [
 		{
@@ -22,6 +22,7 @@
 			dependencies: ["709A1A630889A48A"]
 			id: "47398E162CBB6327"
 			rewards: [{ id: "793BBCE5F807EF66", type: "xp", xp: 15 }, { id: "2BF94A9F9AE26EB6", item: { count: 1, id: "ec_ad:guidebook" }, type: "item" }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "09868D26A0CD012E", type: "checkmark" }]
 			x: 2d
@@ -44,6 +45,7 @@
 			dependencies: ["4ADAEBCD1EB47A95"]
 			id: "342A03ED32B8AF65"
 			rewards: [{ id: "2142BF92EAB80412", type: "xp", xp: 15 }, { id: "65ECC57062C79903", item: { count: 1, id: "adorablehamsterpets:hamster_guide_book" }, type: "item" }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "3745286F5EA37A57", type: "checkmark" }]
 			x: 4d
@@ -53,6 +55,7 @@
 			dependencies: ["4ADAEBCD1EB47A95"]
 			id: "61C61A081520CB2D"
 			rewards: [{ id: "18D9870453F08149", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "adorablehamsterpets:husbandry/shoulder_hamster", criterion: "", id: "3B7C80D4864488C7", type: "advancement" }]
 			x: 4d
@@ -87,6 +90,7 @@
 			dependencies: ["709A1A630889A48A"]
 			id: "49AB300C67D3AA1F"
 			rewards: [{ id: "569672297C07142F", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "alexsmobs:alexsmobs/tame_grizzly_bear", criterion: "", id: "3999EEF5F674670E", type: "advancement" }]
 			x: 3.5d
@@ -97,6 +101,7 @@
 			dependencies: ["709A1A630889A48A"]
 			id: "097CC09B429254A5"
 			rewards: [{ id: "768303D275CEB7D8", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "alexsmobs:alexsmobs/tame_elephant", criterion: "", id: "7CD583BDB92F83D3", type: "advancement" }]
 			x: 5d
@@ -107,6 +112,7 @@
 			dependencies: ["709A1A630889A48A"]
 			id: "6150E244CB3DEF29"
 			rewards: [{ id: "472779BB11FBC78B", type: "xp", xp: 15 }]
+			shape: "circle"
 			min_width: 220
 			optional: true
 			tasks: [{ advancement: "alexsmobs:alexsmobs/tame_bald_eagle", criterion: "", id: "36D5A71D8D98F041", type: "advancement" }]
@@ -129,6 +135,7 @@
 			dependencies: ["0A838F3BD45A0086"]
 			id: "6D1B85B0167C383F"
 			rewards: [{ id: "2D57DD81C14DC8FA", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "naturalist:husbandry/feed_bear_honeycomb", criterion: "", id: "187BECAA7167DA45", type: "advancement" }]
 			x: 4d
@@ -138,6 +145,7 @@
 			dependencies: ["0A838F3BD45A0086"]
 			id: "44B56177CD82D0CA"
 			rewards: [{ id: "21481582174E1218", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "naturalist:husbandry/feed_hippo_melon", criterion: "", id: "78CE9DD2335AA11A", type: "advancement" }]
 			x: 4d
@@ -158,6 +166,7 @@
 			dependencies: ["1BC70B92D74B0EE0"]
 			id: "1327834361AA2D2E"
 			rewards: [{ id: "24649CD7030808A1", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "friendsandfoes:husbandry/shear_a_moobloom", criterion: "", id: "009D194391EDD249", type: "advancement" }]
 			x: 4d
@@ -167,6 +176,7 @@
 			dependencies: ["1BC70B92D74B0EE0"]
 			id: "0A85DA39533066FF"
 			rewards: [{ id: "792670EC1A99DD26", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "friendsandfoes:husbandry/tame_a_glare", criterion: "", id: "6CBBE13AE21583A3", type: "advancement" }]
 			x: 4d
@@ -176,6 +186,7 @@
 			dependencies: ["709A1A630889A48A"]
 			id: "22B41F73D0FF5EEC"
 			rewards: [{ id: "537EA8013675BE4B", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "461A221D90E93094", item: { count: 1, id: "crittersandcompanions:grappling_hook" }, type: "item" }]
 			x: 2d
@@ -186,6 +197,7 @@
 			dependencies: ["709A1A630889A48A"]
 			id: "7E43CEFFCC4BB081"
 			rewards: [{ id: "625887AACDD664AC", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "397D0CFEF9E4549C", structure: "ribbits:ribbit_village", type: "structure" }]
 			x: 3.5d
@@ -196,6 +208,7 @@
 			dependencies: ["709A1A630889A48A"]
 			id: "78FAE471475BB2C4"
 			rewards: [{ id: "5F92384B013622CF", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "586CB946C6876E59", item: { count: 1, id: "wildernature:deer_trophy" }, type: "item" }]
 			x: 5d
@@ -206,6 +219,7 @@
 			dependencies: ["709A1A630889A48A"]
 			id: "59E080926C5F84D3"
 			rewards: [{ id: "680EF3530675B7EA", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "116DCB35DE3CF09E", type: "checkmark" }]
 			x: 6.5d

@@ -5,7 +5,7 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "mcwdoors:oak_cottage_door" }
 	id: "0DE84273BF36D1C9"
-	order_index: 22
+	order_index: 23
 	quest_links: [ ]
 	quests: [
 		{
@@ -49,6 +49,7 @@
 			dependencies: ["40B8D0164C9FCED0"]
 			id: "04695A22288C8152"
 			rewards: [{ id: "3A10E58EF5DF2882", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "31484BFFDB92ED4C", item: { count: 1, id: "mcwdoors:oak_barn_glass_door" }, type: "item" }]
 			x: 4d
@@ -58,6 +59,7 @@
 			dependencies: ["20E1D56756C23546"]
 			id: "6AC9AC8E63559DAD"
 			rewards: [{ id: "746B59A85D949B06", type: "xp", xp: 15 }]
+			shape: "circle"
 			min_width: 220
 			optional: true
 			tasks: [{ id: "120795A2B4653312", item: { count: 1, id: "mcwdoors:oak_beach_door" }, type: "item" }]
@@ -68,6 +70,7 @@
 			dependencies: ["1C399CDE3A82D06B"]
 			id: "3A229BC1C19FBC47"
 			rewards: [{ id: "3113F412C1144843", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "69F71CC8C941AA89", item: { count: 1, id: "mcwdoors:oak_paper_door" }, type: "item" }]
 			x: 4d
@@ -77,6 +80,7 @@
 			dependencies: ["20E1D56756C23546"]
 			id: "3766EDEC4DD4592E"
 			rewards: [{ id: "48B2A9BF5D1D2761", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "3CCDA8B4DEB9F4D4", item: { count: 1, id: "mcwdoors:oak_four_panel_door" }, type: "item" }]
 			x: 2d
@@ -86,6 +90,7 @@
 			dependencies: ["26F5BB57E049E69A"]
 			id: "7BF05268193B30D2"
 			rewards: [{ id: "78CED81A245E6704", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "0B2E569411BC1FB9", item: { count: 1, id: "mcwdoors:dark_oak_modern_door" }, type: "item" }]
 			x: 4d
@@ -137,6 +142,7 @@
 			dependencies: ["3133694B2F9038FB"]
 			id: "52EAD66E527A5C3F"
 			rewards: [{ id: "780483FC27770BD1", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "55A714AFEE137FB2", item: { count: 1, id: "mcwbridges:iron_bridge" }, type: "item" }]
 			x: 3.5d
@@ -147,6 +153,7 @@
 			dependencies: ["3133694B2F9038FB"]
 			id: "1B964CCE468DC958"
 			rewards: [{ id: "781914720D96A0BA", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "76D99C811650EC29", item: { count: 1, id: "mcwbridges:glass_bridge" }, type: "item" }]
 			x: 5d
@@ -157,6 +164,7 @@
 			dependencies: ["3133694B2F9038FB"]
 			id: "4DEEB91B0DA2A01B"
 			rewards: [{ id: "500E4CF57A39A30A", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "072FE06024EAAFA0", item: { count: 1, id: "mcwbridges:oak_rail_bridge" }, type: "item" }]
 			x: 6.5d
@@ -167,6 +175,7 @@
 			dependencies: ["4B6407115C35C5DF"]
 			id: "67DD9CD2ED3227F1"
 			rewards: [{ id: "7D783746BA878DC9", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "0B4EE23D28B36DA0", item: { count: 1, id: "mcwbridges:brick_bridge" }, type: "item" }]
 			x: 7d
@@ -187,6 +196,7 @@
 			dependencies: ["06909E9BE559946B"]
 			id: "2AA22E9445A3C4C0"
 			rewards: [{ id: "144C50BF28D40838", type: "xp", xp: 15 }, { id: "1E713A9F9D11AAD1", item: { count: 1, components: { "patchouli:book": "buildinggadgets2:buildinggadgets2book" }, id: "patchouli:guide_book" }, type: "item" }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "15C4A10AD2D931E7", type: "checkmark" }]
 			x: 12d
@@ -207,6 +217,7 @@
 			dependencies: ["06909E9BE559946B"]
 			id: "28D0C7E1182F1CC8"
 			rewards: [{ id: "2C979B11CB8E9F30", type: "xp", xp: 15 }]
+			shape: "circle"
 			min_width: 220
 			optional: true
 			tasks: [{ id: "5DA1405C3A729B6B", item: { count: 1, id: "buildinggadgets2:gadget_destruction" }, type: "item" }]

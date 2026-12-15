@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "create:cogwheel" }
 	id: "3BA9B6DE266CCBFE"
-	order_index: 25
+	order_index: 26
 	quest_links: [ ]
 	quests: [
 		{
@@ -139,6 +139,7 @@
 			dependencies: ["40E31D6C06C810D7"]
 			id: "3B3A6C9AB74DB911"
 			rewards: [{ id: "6E693B721A48E5BE", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "7100C1E1B99C5C93", item: { count: 1, id: "create:clutch" }, type: "item" }]
 			x: 14d
@@ -148,6 +149,7 @@
 			dependencies: ["3B3A6C9AB74DB911"]
 			id: "51514C90347049AC"
 			rewards: [{ id: "41D40F0B5F1F01A6", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "00C79A3C212C8C14", item: { count: 1, id: "create:gearshift" }, type: "item" }]
 			x: 16d
@@ -157,6 +159,7 @@
 			dependencies: ["40E31D6C06C810D7"]
 			id: "4C24B4F488A34F95"
 			rewards: [{ id: "6C2F344FC610CB77", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "6E48F1BD9F2A0706", item: { count: 2, id: "create:encased_chain_drive" }, type: "item" }]
 			x: 14d

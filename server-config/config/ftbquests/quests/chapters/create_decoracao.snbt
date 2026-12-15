@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "copycats:copycat_slope" }
 	id: "348BEEB13874443D"
-	order_index: 37
+	order_index: 38
 	quest_links: [ ]
 	quests: [
 		{
@@ -29,6 +29,7 @@
 			dependencies: ["092E708F0DE6BD3F"]
 			id: "494E946DB06DB115"
 			rewards: [{ id: "15202D6FA73FB481", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "71645ACC7627304A", item: { count: 1, id: "copycats:copycat_fence" }, type: "item" }]
 			x: 4d
@@ -56,6 +57,7 @@
 			dependencies: ["7A3CC8AD8B7B660B"]
 			id: "4D5446FAF532E05D"
 			rewards: [{ id: "23572E70E3599057", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "61924347314189EC", item: { count: 8, id: "createdeco:andesite_bars" }, type: "item" }]
 			x: 6d
@@ -75,6 +77,7 @@
 			dependencies: ["394DE89C4FFC7404"]
 			id: "014D2090573C3C0F"
 			rewards: [{ id: "44DA06029BDA8DA6", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "2288A77CC765CB58", item: { count: 1, id: "interiors:wall_mounted_table" }, type: "item" }]
 			x: 4d

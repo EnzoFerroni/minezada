@@ -5,7 +5,7 @@
 	group: "0723197381022D89"
 	icon: { id: "minecraft:filled_map" }
 	id: "39F8AA372D9DED95"
-	order_index: 56
+	order_index: 57
 	quest_links: [ ]
 	quests: [
 		{
@@ -32,6 +32,7 @@
 			dependencies: ["1BE8ABF8FDAFF487"]
 			id: "10D04A508457776F"
 			rewards: [{ id: "3F6AD333BB352B6C", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "6714ADB8230B2DD0", structure: "towns_and_towers:exclusives/village_mediterranean", type: "structure" }]
 			x: 4d
@@ -42,6 +43,7 @@
 			dependencies: ["1BE8ABF8FDAFF487"]
 			id: "6168181D56121897"
 			rewards: [{ id: "1218D466F895F7E9", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "2B288B7C37DB8D44", structure: "ribbits:ribbit_village", type: "structure" }]
 			x: 5.5d
@@ -52,6 +54,7 @@
 			dependencies: ["1BE8ABF8FDAFF487"]
 			id: "5014951852DE8B41"
 			rewards: [{ id: "30FA95EC42FA8D5B", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "nova_structures:adventure/find_swamp_village", criterion: "", id: "39E800CD523329DD", type: "advancement" }]
 			x: 7d
@@ -80,6 +83,7 @@
 			dependencies: ["26E7AC659E8C7E0E"]
 			id: "13CE0BB221A84F19"
 			rewards: [{ id: "0A018D06C5E655BD", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "0A65753F279E1FFC", structure: "structory:graveyard", type: "structure" }]
 			x: 6d
@@ -97,6 +101,7 @@
 			dependencies: ["394247738FB30054"]
 			id: "684AC7F9E5B4D61F"
 			rewards: [{ id: "1464032414C88704", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "14FF951C1F66AFB6", structure: "explorify:mausoleum", type: "structure" }]
 			x: 6d
@@ -114,6 +119,7 @@
 			dependencies: ["394247738FB30054"]
 			id: "2CFD320264430E6D"
 			rewards: [{ id: "4006512EC5B65910", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "galosphere:adventure/find_forgotten_ruins", criterion: "", id: "27487081839E8A0C", type: "advancement" }]
 			x: 6d
@@ -151,6 +157,7 @@
 			dependencies: ["6D5E864441F67FE3"]
 			id: "5B7FA431FCA96E9D"
 			rewards: [{ id: "1AA40019C650D040", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "7D01556CFBB6F963", type: "checkmark" }]
 			x: 2d

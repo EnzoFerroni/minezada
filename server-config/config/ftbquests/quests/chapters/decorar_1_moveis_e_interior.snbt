@@ -5,7 +5,7 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "mcwfurnitures:oak_wardrobe" }
 	id: "3048495F49580FBD"
-	order_index: 20
+	order_index: 21
 	quest_links: [ ]
 	quests: [
 		{
@@ -69,6 +69,7 @@
 			dependencies: ["240592376ED76A1E"]
 			id: "67ECA8429DB884DB"
 			rewards: [{ id: "7F4792B455C92D1B", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "441FA5553935EE64", item: { count: 1, id: "mcwfurnitures:oak_desk" }, type: "item" }]
 			x: 7d
@@ -87,6 +88,7 @@
 			dependencies: ["1740D76C9DC5F2A9"]
 			id: "573B70BB723A6205"
 			rewards: [{ id: "6899B15629F3483E", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "20CFF266474B5F83", item: { count: 1, id: "mcwfurnitures:oak_drawer_counter" }, type: "item" }]
 			x: 6d
@@ -96,6 +98,7 @@
 			dependencies: ["619C186D2CBC336A"]
 			id: "73770B863564762A"
 			rewards: [{ id: "60852CAD004460D9", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "2FA8C742C2D5DB86", item: { count: 1, id: "mcwfurnitures:oak_coffee_table" }, type: "item" }]
 			x: 6d
@@ -162,6 +165,7 @@
 			dependencies: ["17F5EB0F8B13EBC5"]
 			id: "5B39406FF7D76C75"
 			rewards: [{ id: "72C14302DA6B4592", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "54A8B5A083328594", item: { count: 1, id: "handcrafted:oak_pillar_trim" }, type: "item" }]
 			x: 5.5d
@@ -172,6 +176,7 @@
 			dependencies: ["17F5EB0F8B13EBC5"]
 			id: "57399C20A7835749"
 			rewards: [{ id: "227D40A27D79C9CB", type: "xp", xp: 15 }]
+			shape: "circle"
 			min_width: 220
 			optional: true
 			tasks: [{ id: "263FC0D57D4EF952", item: { count: 1, id: "handcrafted:golden_wide_pot" }, type: "item" }]
@@ -183,6 +188,7 @@
 			dependencies: ["17F5EB0F8B13EBC5"]
 			id: "704DBAD6EC0CF89B"
 			rewards: [{ id: "6F0C198B77904B0D", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "5CC2A17B788123A1", item: { count: 1, id: "handcrafted:fox_trophy" }, type: "item" }]
 			x: 8.5d
@@ -219,6 +225,7 @@
 			dependencies: ["4B12C600D51320C5"]
 			id: "22A394E271A9FD1B"
 			rewards: [{ id: "05A5361DB007570B", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "050C2A01A8E46121", item: { count: 1, id: "beautify:bookstack" }, type: "item" }]
 			x: 7d
@@ -229,6 +236,7 @@
 			dependencies: ["4B12C600D51320C5"]
 			id: "088BE1C3A9D7ED83"
 			rewards: [{ id: "09B48DE2A98DA577", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "23750449FE23C40F", item: { count: 1, id: "beautify:oak_trellis" }, type: "item" }]
 			x: 8.5d

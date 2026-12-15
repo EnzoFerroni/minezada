@@ -5,7 +5,7 @@
 	group: "0B7482EA7957301C"
 	icon: { id: "ad_astra:tier_1_rocket" }
 	id: "6CDFF22C3CFE2200"
-	order_index: 53
+	order_index: 54
 	quest_links: [ ]
 	quests: [
 		{
@@ -22,6 +22,7 @@
 			dependencies: ["51BBD2A5867D2DC1"]
 			id: "6A9F1875F60CF620"
 			rewards: [{ id: "752DC4FFE4B48404", type: "xp", xp: 100 }, { id: "61611E8542ADBB02", item: { count: 1, components: { "patchouli:book": "ad_astra:astrodux" }, id: "patchouli:guide_book" }, type: "item" }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "109DD6BA3B6F7047", type: "checkmark" }]
 			x: 2d
@@ -162,6 +163,7 @@
 			dependencies: ["72366A0DEA4B1515"]
 			id: "624E7920FAAD6862"
 			rewards: [{ id: "0F298E9D06CA1318", type: "xp", xp: 100 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "4688C831D293633F", structure: "ad_astra:lunarian_village", type: "structure" }]
 			x: 20d
@@ -171,6 +173,7 @@
 			dependencies: ["69087F843B801DBE"]
 			id: "3DA3333CB7C5BDDD"
 			rewards: [{ id: "160F06C93A1AFC4D", type: "xp", xp: 100 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "5CBAA6A8E0A07DE4", item: { count: 1, id: "ad_astra_giselle_addon:fuel_loader" }, type: "item" }]
 			x: 18d
@@ -180,6 +183,7 @@
 			dependencies: ["69087F843B801DBE"]
 			id: "7202EB196BF33058"
 			rewards: [{ id: "27AAD572317996FF", type: "xp", xp: 100 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "1FF8E6FC960D9C68", item: { count: 1, id: "ad_astra_giselle_addon:rocket_sensor" }, type: "item" }]
 			x: 18d
@@ -189,6 +193,7 @@
 			dependencies: ["78643149D88DB1BF"]
 			id: "0E516ACDE35FC05D"
 			rewards: [{ id: "35D713066F33C6A9", type: "xp", xp: 100 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "763E0CAE97397454", item: { count: 1, id: "ad_astra_giselle_addon:automation_nasa_workbench" }, type: "item" }]
 			x: 14d
@@ -198,6 +203,7 @@
 			dependencies: ["3FA240CCE87A060E"]
 			id: "3EB30B92922586B8"
 			rewards: [{ id: "449E6364221D863A", type: "xp", xp: 100 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "5085A4EA1E3C2262", item: { count: 1, id: "ad_astra_giselle_addon:oxygen_can" }, type: "item" }]
 			x: 16d

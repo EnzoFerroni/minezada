@@ -5,7 +5,7 @@
 	group: "0B7482EA7957301C"
 	icon: { id: "deep_aether:skyjade" }
 	id: "0FE52597AAC5D12A"
-	order_index: 49
+	order_index: 50
 	quest_links: [ ]
 	quests: [
 		{
@@ -29,6 +29,7 @@
 			dependencies: ["7F196CDEA0EFD4D5"]
 			id: "57D7ED8E6B610148"
 			rewards: [{ id: "0CB6484873B25B94", type: "xp", xp: 100 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ biome: "deep_aether:aerglow_forest", id: "0406AE30D93A73B6", type: "biome" }]
 			x: 4d
@@ -64,6 +65,7 @@
 			dependencies: ["542A67A65B15B7CB"]
 			id: "0B12964C4A1AD629"
 			rewards: [{ id: "7DDBA16549695C65", type: "xp", xp: 100 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "0923FC1EB758009C", item: { count: 1, id: "deep_aether:skyjade_chestplate" }, type: "item" }]
 			x: 8d
@@ -92,6 +94,7 @@
 			dependencies: ["674E72ACE183B902"]
 			id: "096E9BF5B9C27E95"
 			rewards: [{ id: "5619148EDCD95AB4", type: "xp", xp: 100 }]
+			shape: "circle"
 			min_width: 220
 			optional: true
 			tasks: [{ id: "27ED38A76C265AF6", item: { count: 1, id: "deep_aether:stormforged_chestplate" }, type: "item" }]

@@ -2,7 +2,7 @@
 	id: "40920326935FA55A"
 	loot_crate: { color: 14211288, drops: { boss: 0, monster: 0, passive: 0 }, glow: false, item_name: "Sacola comum: Cozinha e fazenda", string_id: "minezada_cozinha_comum_4" }
 	loot_size: 2
-	order_index: 16
+	order_index: 17
 	rewards: [
 		{ count: 16, id: "4222642968AC5246", item: { count: 1, id: "minecraft:wheat_seeds" }, weight: 10.0f }
 		{ count: 8, id: "5F4E23455CC3D954", item: { count: 1, id: "farmersdelight:tomato_seeds" }, weight: 10.0f }

@@ -5,7 +5,7 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "easy_villagers:iron_farm" }
 	id: "35C8E53E2B59B9B9"
-	order_index: 19
+	order_index: 20
 	quest_links: [ ]
 	quests: [
 		{
@@ -41,6 +41,7 @@
 			dependencies: ["7984EC01842FD988"]
 			id: "02B76E4A9AF2D879"
 			rewards: [{ id: "1A9D14BC9CDAE0D5", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "6EA7CCDC6BCC15B2", item: { count: 1, id: "easy_villagers:auto_trader" }, type: "item" }]
 			x: 6d
@@ -61,6 +62,7 @@
 			dependencies: ["445AEC5920F30E30"]
 			id: "2EF2A98548B159AF"
 			rewards: [{ id: "2E60ABEF71C339BC", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "636D8F7028B5AC3D", item: { count: 1, id: "easy_villagers:farmer" }, type: "item" }]
 			x: 5.5d
@@ -71,6 +73,7 @@
 			dependencies: ["445AEC5920F30E30"]
 			id: "7683E87C1DCD2894"
 			rewards: [{ id: "707A394E9F11F050", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "028A316199DFD4D4", item: { count: 1, id: "easy_villagers:breeder" }, type: "item" }]
 			x: 7d
@@ -127,6 +130,7 @@
 			dependencies: ["77693C5EABE4B5C0"]
 			id: "26D706CA18886782"
 			rewards: [{ id: "3995A217E817F089", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "2F14FA680F2BF04A", item: { count: 1, id: "easy_mob_farm:experience_enhancement" }, type: "item" }]
 			x: 8d
@@ -136,6 +140,7 @@
 			dependencies: ["0060BB7EDAC1BDCF"]
 			id: "37D0F9CF8FE3DEEC"
 			rewards: [{ id: "39AA9F773A5B66D9", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "60A142611167E0F4", item: { count: 1, id: "easy_mob_farm:card_binder" }, type: "item" }]
 			x: 6d

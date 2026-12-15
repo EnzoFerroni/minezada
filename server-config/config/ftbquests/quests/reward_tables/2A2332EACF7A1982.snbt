@@ -2,7 +2,7 @@
 	id: "2A2332EACF7A1982"
 	loot_crate: { color: 5614335, drops: { boss: 0, monster: 0, passive: 0 }, glow: false, item_name: "Sacola rara: Twilight Forest", string_id: "minezada_twilight_rara_3" }
 	loot_size: 2
-	order_index: 28
+	order_index: 29
 	rewards: [
 		{ count: 6, id: "2AAFE11807C85783", item: { count: 1, id: "twilightforest:ironwood_ingot" }, weight: 10.0f }
 		{ count: 6, id: "3E5ACFBE5DB30784", item: { count: 1, id: "twilightforest:steeleaf_ingot" }, weight: 10.0f }

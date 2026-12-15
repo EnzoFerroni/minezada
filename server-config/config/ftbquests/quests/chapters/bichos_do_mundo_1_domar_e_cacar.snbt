@@ -5,7 +5,7 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "crittersandcompanions:koi_fish" }
 	id: "52E20992E3F1267A"
-	order_index: 17
+	order_index: 18
 	quest_links: [ ]
 	quests: [
 		{
@@ -56,6 +56,7 @@
 			dependencies: ["12A22F5FD487C0A6"]
 			id: "79ACD34CDB42EC61"
 			rewards: [{ id: "08AFA5EB2F27A3F6", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "7333BD9045F3FE3A", item: { count: 1, id: "crittersandcompanions:acorn_hat" }, type: "item" }]
 			x: 10d
@@ -101,6 +102,7 @@
 			dependencies: ["061A17F495C56EAC"]
 			id: "46AEE289C78AB285"
 			rewards: [{ id: "6CBA39952D7FB1DA", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "406CEC4FBD1A4E9F", item: { count: 1, id: "wildernature:truffle" }, type: "item" }]
 			x: 4d
@@ -145,6 +147,7 @@
 			dependencies: ["33F333A9982ABB11"]
 			id: "22C452F0A83CCDEA"
 			rewards: [{ id: "5B118B49382989DD", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "ec_ad:kill_sculkraptor", criterion: "", id: "242096F095ED8EEC", type: "advancement" }]
 			x: 10d
@@ -181,6 +184,7 @@
 			dependencies: ["7E70444407EFCE7A"]
 			id: "43295E55DA6965A3"
 			rewards: [{ id: "6490F2EE06AC3C75", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "alexsmobs:alexsmobs/crocodile_chestplate", criterion: "", id: "03572357620097D0", type: "advancement" }]
 			x: 8d
@@ -201,6 +205,7 @@
 			dependencies: ["1A17A240C903B661"]
 			id: "0A0E6E53C41A658D"
 			rewards: [{ id: "215338013220E391", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "dmr:hatch_5_dragon_eggs", criterion: "", id: "020B0E7C924B069D", type: "advancement" }]
 			x: 4d

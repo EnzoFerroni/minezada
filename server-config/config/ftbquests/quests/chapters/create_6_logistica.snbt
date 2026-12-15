@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "create:packager" }
 	id: "2C1570C5830A1593"
-	order_index: 35
+	order_index: 36
 	quest_links: [ ]
 	quests: [
 		{
@@ -39,6 +39,7 @@
 			dependencies: ["59BFFC947AD5A0F2"]
 			id: "17FC3A05E63E0F3A"
 			rewards: [{ id: "645401B190F87CC5", type: "xp", xp: 100 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "5FD4C9E59434C758", item: { count: 1, id: "create:clipboard" }, type: "item" }]
 			x: 4d
@@ -58,6 +59,7 @@
 			dependencies: ["6BC401F628D4F294"]
 			id: "36B698BAC8239E17"
 			rewards: [{ id: "085714CE1B6C5FBE", type: "xp", xp: 100 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "05BF60FE8772A585", item: { count: 1, id: "create:repackager" }, type: "item" }]
 			x: 6d
@@ -101,6 +103,7 @@
 			dependencies: ["5DC3ABDE25A74521"]
 			id: "16125CE5A8D33529"
 			rewards: [{ id: "01B9B421836B81C0", type: "xp", xp: 100 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "535C3F37F593FEF4", item: { count: 1, id: "create:factory_gauge" }, type: "item" }]
 			x: 10d

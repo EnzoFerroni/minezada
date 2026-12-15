@@ -5,7 +5,7 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "ironfurnaces:iron_furnace" }
 	id: "6DE8CFFE1B0FFFF7"
-	order_index: 6
+	order_index: 7
 	quest_links: [ ]
 	quests: [
 		{
@@ -112,6 +112,7 @@
 			dependencies: ["722272C94722AFAA"]
 			id: "6769BB8BDB9FB348"
 			rewards: [{ id: "0A38110691395328", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "2AD093491C51FC55", type: "checkmark" }]
 			x: 6.5d
@@ -140,6 +141,7 @@
 			dependencies: ["1053DFC9464F68F9"]
 			id: "0F194C405D4B558E"
 			rewards: [{ id: "5545F02755E85B71", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "0AEFAE50CF4B753E", item: { count: 1, id: "advancednetherite:netherite_diamond_pickaxe" }, type: "item" }]
 			x: 6d
@@ -149,6 +151,7 @@
 			dependencies: ["722272C94722AFAA"]
 			id: "12F3C2799BB6561D"
 			rewards: [{ id: "1583C31F69AF7A51", type: "xp", xp: 30 }]
+			shape: "circle"
 			min_width: 220
 			optional: true
 			tasks: [{ id: "41B81D0CC5A53A68", item: { count: 1, id: "buildinggadgets2:gadget_building" }, type: "item" }]
@@ -205,6 +208,7 @@
 			dependencies: ["722272C94722AFAA"]
 			id: "6174656E875E4EBA"
 			rewards: [{ id: "4568C8F029CC7EAE", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "7F6D0EF57CE0B89A", type: "checkmark" }]
 			x: 5d

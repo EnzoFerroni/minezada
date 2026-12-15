@@ -3,6 +3,16 @@
 	chapter_group.75C4FBF5BDDE1148.title: "Tecnologia"
 	chapter_group.0B7482EA7957301C.title: "Dimensões"
 	chapter_group.0723197381022D89.title: "Aventura"
+	chapter_group.694A51B9FC42FD86.title: "Museu"
+	chapter.29888B15743333A9.title: "Comece aqui"
+	chapter.29888B15743333A9.chapter_subtitle: ["Como usar este livro"]
+	quest.330C57F93A194FF5.title: "Como usar o livro"
+	quest.330C57F93A194FF5.quest_subtitle: "Leia primeiro"
+	quest.330C57F93A194FF5.quest_desc: ["Este livro guia você por todo o pack. Cada página é um capítulo; os grupos ficam na lateral esquerda.", "", "Clique em uma missão para ler. As &eengrenagens grandes&r são marcos; os &ecírculos&r são opcionais e não travam nada.", "", "Em qualquer item da missão, aperte &eR&r para ver a receita no JEI e &eU&r para ver onde ele é usado.", "", "Quando terminar de ler, clique em &aConcluir&r."]
+	quest.313537F7C06CD7EF.title: "Formas das missões"
+	quest.313537F7C06CD7EF.quest_desc: ["&eEngrenagem grande&r: marco, o começo de um ramo. Dá uma &esacola&r do tema do capítulo.", "", "&eLosango&r: chefe. Dá uma &bsacola rara&r. &eHexágono&r: o fim de uma trilha. &eOctógono&r: coleção do Museu. &eCírculo&r: opcional.", "", "Clique em &aConcluir&r."]
+	quest.1E9B2B0E6D1B6D3F.title: "Sacolas"
+	quest.1E9B2B0E6D1B6D3F.quest_desc: ["Segure a &esacola&r e clique com o direito para abrir. Ela traz itens do tema do capítulo, sempre da sua era ou de antes.", "", "Comum, rara, épica e lendária: quanto mais rara, melhor o que vem dentro.", "", "Clique em &aConcluir&r."]
 	chapter.3E9DF1CCD991257B.title: "Nunca joguei Minecraft"
 	chapter.3E9DF1CCD991257B.chapter_subtitle: ["O básico do zero: andar, quebrar, fazer e sobreviver à primeira noite"]
 	quest.29FDFF49B2FBA205.title: "Primeira vez?"
@@ -2708,6 +2718,440 @@
 	quest.1D6864C2EF09DA59.title: "Catálogo de itens"
 	quest.1D6864C2EF09DA59.quest_subtitle: "Completionist's Index"
 	quest.1D6864C2EF09DA59.quest_desc: ["O &ecatálogo&r mostra todos os itens do jogo e dos mods, separados por mod, com uma barra de quanto você já pegou.", "", "Abra pelo &ebotão no inventário&r ou no &emenu de pausa&r. Tem busca.", "", "Quando abrir o catálogo, clique em &aConcluir&r."]
+	chapter.3415B9E250710297.title: "Desafios"
+	chapter.3415B9E250710297.chapter_subtitle: ["Para quem quer suar"]
+	quest.58601FA0388A1EA1.title: "Hora do desafio"
+	quest.58601FA0388A1EA1.quest_subtitle: "Tudo aqui é opcional"
+	quest.58601FA0388A1EA1.quest_desc: ["Estas missões são difíceis de propósito. Nenhuma trava o resto do livro.", "", "Cada uma dá uma &6sacola lendária&r de Aventura. Faça com os amigos: o progresso é do time.", "", "Clique em &aConcluir&r."]
+	quest.6FE9284676AE7DB6.title: "Monstros caçados"
+	quest.6FE9284676AE7DB6.quest_desc: ["Mate pelo menos um de cada monstro do Minecraft. A conquista mostra quais faltam: abra os &eProgressos&r (tecla &eL&r) e procure \"Sem piedade\".", "", "Objetivo: ganhar a conquista Sem piedade."]
+	quest.436330D8E0315AAE.title: "Dois a dois"
+	quest.436330D8E0315AAE.quest_desc: ["Faça filhotes de todos os bichos do Minecraft que podem cruzar. A conquista mostra os que faltam.", "", "Objetivo: ganhar a conquista De dois em dois."]
+	quest.6C14C60CADA1395F.title: "Hora da aventura"
+	quest.6C14C60CADA1395F.quest_desc: ["Pise em todos os biomas do mundo normal do Minecraft. A &eBússola da Natureza&r ajuda a achar cada um.", "", "Objetivo: ganhar a conquista Hora de aventura."]
+	quest.4E05536216CE0D3C.title: "Dieta balanceada"
+	quest.4E05536216CE0D3C.quest_desc: ["Coma todas as comidas do Minecraft, até as ruins. Cuidado com a &cBatata Venenosa&r e o &cOlho de Aranha&r.", "", "Objetivo: ganhar a conquista Uma dieta equilibrada."]
+	quest.44C0AB2FE16FEEE7.title: "Sinalizador completo"
+	quest.44C0AB2FE16FEEE7.quest_desc: ["Monte um &esinalizador&r em cima de uma pirâmide completa de 4 andares. São 164 blocos de minério.", "", "Objetivo: ganhar a conquista E houve luz!."]
+	quest.317C47EA20B2DB66.title: "Aliança incômoda"
+	quest.317C47EA20B2DB66.quest_desc: ["Traga um &eGhast&r vivo do Nether para o mundo normal e mate ele lá. Prenda com laço ou barco e passe pelo portal.", "", "Objetivo: ganhar a conquista Falsa aliança."]
+	quest.7A42585F4AF7197D.title: "Duelo de atiradores"
+	quest.7A42585F4AF7197D.quest_desc: ["Mate um esqueleto com uma flecha de pelo menos 50 blocos de distância.", "", "Objetivo: ganhar a conquista Duelo de atiradores."]
+	quest.01B2A91EE382D531.title: "Catálogo completo"
+	quest.01B2A91EE382D531.quest_desc: ["Dome um gato de cada tipo. Gatos aparecem nas vilas e nas cabanas de bruxa.", "", "Objetivo: ganhar a conquista Um gatálogo completo."]
+	quest.583A36E73CF8DE32.title: "Como chegamos aqui"
+	quest.583A36E73CF8DE32.quest_desc: ["Tenha todos os efeitos do Minecraft ao mesmo tempo. É o desafio mais difícil do jogo: planeje poções, sinalizador e bichos.", "", "Objetivo: ganhar a conquista A que ponto chegamos?."]
+	quest.16BEF048B367C870.title: "Fábrica de precisão"
+	quest.16BEF048B367C870.quest_desc: ["Faça uma linha do Create que monte &eMecanismos de Precisão&r sozinha. Na mão, isso leva horas.", "", "Veja a montagem com &eW&r no item (Ponder).", "", "Objetivo: ter 64 Mecanismos de Precisão."]
+	chapter.5907BF64BF87173C.title: "Zoológico"
+	chapter.5907BF64BF87173C.chapter_subtitle: ["Todos os bichos do pack, até os perigosos"]
+	quest.126CF2440561A7F1.title: "Como funciona"
+	quest.126CF2440561A7F1.quest_subtitle: "Coleção"
+	quest.126CF2440561A7F1.quest_desc: ["Todos os bichos do pack, até os perigosos. Todas as missões deste capítulo são opcionais e cada uma dá uma sacola.  Passe o mouse nas tarefas para ver o nome de cada coisa.  Clique em &aConcluir&r."]
+	quest.1E5BC11813936B9C.title: "ad_astra"
+	quest.1E5BC11813936B9C.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.33D1BDF58436C5B7.title: "Adorable Hamster Pets"
+	quest.33D1BDF58436C5B7.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (1)."]
+	quest.6C1A69412F0AA664.title: "The Aether 1"
+	quest.6C1A69412F0AA664.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.0DDEE9729CB1B9D8.title: "The Aether 2"
+	quest.0DDEE9729CB1B9D8.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (8)."]
+	quest.674117A3F34BE9F1.title: "Aquaculture 2"
+	quest.674117A3F34BE9F1.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (3)."]
+	quest.4106030E791BEA2A.title: "Aquamirae"
+	quest.4106030E791BEA2A.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (11)."]
+	quest.60B3E09BA8F27655.title: "Artifacts"
+	quest.60B3E09BA8F27655.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (1)."]
+	quest.71B39BC8295D1FBE.title: "[Let's Do] Camping"
+	quest.71B39BC8295D1FBE.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (1)."]
+	quest.02C672402B1DF752.title: "Create Confectionery"
+	quest.02C672402B1DF752.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (1)."]
+	quest.61AEBA860BC87140.title: "Creeper Overhaul 1"
+	quest.61AEBA860BC87140.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.1256E2BB244F22C5.title: "Creeper Overhaul 2"
+	quest.1256E2BB244F22C5.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (4)."]
+	quest.66FE333647E90E70.title: "Critters and Companions 1"
+	quest.66FE333647E90E70.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.745D71C748721B6B.title: "Critters and Companions 2"
+	quest.745D71C748721B6B.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (4)."]
+	quest.782FD0F282737ED7.title: "Deep Aether"
+	quest.782FD0F282737ED7.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (5)."]
+	quest.34382CE0DE1F0329.title: "Deeper and Darker"
+	quest.34382CE0DE1F0329.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (11)."]
+	quest.5BAB89D1559E1EF3.title: "Archies Dinosaurs"
+	quest.5BAB89D1559E1EF3.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (7)."]
+	quest.69E9F866794F34CE.title: "Eternal Starlight 1"
+	quest.69E9F866794F34CE.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.67C24DB58FBE8017.title: "Eternal Starlight 2"
+	quest.67C24DB58FBE8017.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.2864793FAE4DF497.title: "Eternal Starlight 3"
+	quest.2864793FAE4DF497.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (8)."]
+	quest.217B6290802461D2.title: "Friends and Foes"
+	quest.217B6290802461D2.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.6D6AC1598052417F.title: "Galosphere"
+	quest.6D6AC1598052417F.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (6)."]
+	quest.1B2C21C455F99D7C.title: "Guard Villagers"
+	quest.1B2C21C455F99D7C.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (1)."]
+	quest.33095BA660A6D5F9.title: "Pigeon"
+	quest.33095BA660A6D5F9.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (1)."]
+	quest.5CC244EC4953751C.title: "[Let's Do] Meadow"
+	quest.5CC244EC4953751C.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (2)."]
+	quest.0E87369F33BAA9E2.title: "Minecraft 1"
+	quest.0E87369F33BAA9E2.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.18487AD2CA360F4E.title: "Minecraft 2"
+	quest.18487AD2CA360F4E.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.6EBE21471C0F8971.title: "Minecraft 3"
+	quest.6EBE21471C0F8971.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.1C13B32C416A5BFE.title: "Minecraft 4"
+	quest.1C13B32C416A5BFE.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.009A6DAB5A300CC1.title: "Mowzie's Mobs"
+	quest.009A6DAB5A300CC1.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.7BF3876560ACA496.title: "Naturalist 1"
+	quest.7BF3876560ACA496.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.6951171FA20555FF.title: "Naturalist 2"
+	quest.6951171FA20555FF.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.7D9A4D3BC47499A9.title: "Naturalist 3"
+	quest.7D9A4D3BC47499A9.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.027C7D0AE9F98721.title: "Naturalist 4"
+	quest.027C7D0AE9F98721.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (11)."]
+	quest.06D54FB9F37F6C57.title: "Supplementaries"
+	quest.06D54FB9F37F6C57.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (2)."]
+	quest.051555077EFA7120.title: "Neo Tinkers'"
+	quest.051555077EFA7120.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (4)."]
+	quest.1E0090A89BCD870D.title: "The Twilight Forest 1"
+	quest.1E0090A89BCD870D.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.657225E57E7CB126.title: "The Twilight Forest 2"
+	quest.657225E57E7CB126.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.44EC439641431910.title: "The Twilight Forest 3"
+	quest.44EC439641431910.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.49F8D91EC9BD941E.title: "The Twilight Forest 4"
+	quest.49F8D91EC9BD941E.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.1F947489AAAEFAEF.title: "The Twilight Forest 5"
+	quest.1F947489AAAEFAEF.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (3)."]
+	quest.08983651FDF062D3.title: "The Undergarden 1"
+	quest.08983651FDF062D3.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.0FAEE80B86DF71DF.title: "The Undergarden 2"
+	quest.0FAEE80B86DF71DF.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (10)."]
+	quest.6FECF39BB9B39882.title: "Variants and Ventures"
+	quest.6FECF39BB9B39882.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (4)."]
+	quest.6ED95DE50C2C996C.title: "[Let's Do] Vinery"
+	quest.6ED95DE50C2C996C.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (2)."]
+	quest.11D5B6A383B36AAD.title: "[Let's Do] Wilder Nature 1"
+	quest.11D5B6A383B36AAD.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.42AA93F65BA63B09.title: "[Let's Do] Wilder Nature 2"
+	quest.42AA93F65BA63B09.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (4)."]
+	quest.6F8054D901E1399F.title: "YUNG's Cave Biomes"
+	quest.6F8054D901E1399F.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (2)."]
+	chapter.111A41E1ACDC4A89.title: "Gourmet"
+	chapter.111A41E1ACDC4A89.chapter_subtitle: ["Uma de cada comida"]
+	quest.0C5FF53C7B98A218.title: "Como funciona"
+	quest.0C5FF53C7B98A218.quest_subtitle: "Coleção"
+	quest.0C5FF53C7B98A218.quest_desc: ["Uma de cada comida. Todas as missões deste capítulo são opcionais e cada uma dá uma sacola.  Passe o mouse nas tarefas para ver o nome de cada coisa.  Clique em &aConcluir&r."]
+	quest.15F23059B0ED4975.title: "The Aether"
+	quest.15F23059B0ED4975.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (8)."]
+	quest.160BEE6DD6E96294.title: "Aquaculture 2 1"
+	quest.160BEE6DD6E96294.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.43DFE6CABA78F4F2.title: "Aquaculture 2 2"
+	quest.43DFE6CABA78F4F2.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.67AD53E9E490AC1F.title: "Aquaculture 2 3"
+	quest.67AD53E9E490AC1F.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (8)."]
+	quest.26A0D6AF14B3F74F.title: "Brewin' And Chewin' 1"
+	quest.26A0D6AF14B3F74F.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.624D9BDF1A804C45.title: "Brewin' And Chewin' 2"
+	quest.624D9BDF1A804C45.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (7)."]
+	quest.1D4432606B5AE7E4.title: "Create"
+	quest.1D4432606B5AE7E4.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (6)."]
+	quest.462A3DA3D6231983.title: "Create Crafts and Additions"
+	quest.462A3DA3D6231983.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (2)."]
+	quest.20B5284939424321.title: "Croptopia 1"
+	quest.20B5284939424321.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.7097C01D02CCD963.title: "Croptopia 2"
+	quest.7097C01D02CCD963.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.3B65747E95A7C637.title: "Croptopia 3"
+	quest.3B65747E95A7C637.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.160F1D3EF506C3BA.title: "Croptopia 4"
+	quest.160F1D3EF506C3BA.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.7CDBDBF462C3571C.title: "Croptopia 5"
+	quest.7CDBDBF462C3571C.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.7596865179258959.title: "Croptopia 6"
+	quest.7596865179258959.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.28CB635E452E33F6.title: "Croptopia 7"
+	quest.28CB635E452E33F6.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.1803025D7F4912D1.title: "Croptopia 8"
+	quest.1803025D7F4912D1.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.50F08FCD1DE1DC52.title: "Croptopia 9"
+	quest.50F08FCD1DE1DC52.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.306AF08FC4D62221.title: "Croptopia 10"
+	quest.306AF08FC4D62221.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.69F5EDB8B4CB3204.title: "Croptopia 11"
+	quest.69F5EDB8B4CB3204.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.64D51D9CB0D2D39A.title: "Croptopia 12"
+	quest.64D51D9CB0D2D39A.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.4AA10D207CC75B5F.title: "Croptopia 13"
+	quest.4AA10D207CC75B5F.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.3289EA721B93E38B.title: "Croptopia 14"
+	quest.3289EA721B93E38B.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (3)."]
+	quest.24DCECD208E1BF94.title: "Cultural Delights 1"
+	quest.24DCECD208E1BF94.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.153539944B9770E8.title: "Cultural Delights 2"
+	quest.153539944B9770E8.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (10)."]
+	quest.08639E84EF962B65.title: "Deep Aether"
+	quest.08639E84EF962B65.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (9)."]
+	quest.6BA3297AA8B1465C.title: "Deeper and Darker"
+	quest.6BA3297AA8B1465C.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (2)."]
+	quest.1471711384CB98D9.title: "Archies Dinosaurs"
+	quest.1471711384CB98D9.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (1)."]
+	quest.35BDF373382053F7.title: "End's Delight"
+	quest.35BDF373382053F7.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (9)."]
+	quest.743766912307DF23.title: "Eternal Starlight 1"
+	quest.743766912307DF23.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.30ED9A33DEEB9678.title: "Eternal Starlight 2"
+	quest.30ED9A33DEEB9678.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.7D2AED9FFF2B92D5.title: "Eternal Starlight 3"
+	quest.7D2AED9FFF2B92D5.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (7)."]
+	quest.2FE4E8ECB5F3B52D.title: "Farmer's Delight 1"
+	quest.2FE4E8ECB5F3B52D.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.343627FAB1A4AC37.title: "Farmer's Delight 2"
+	quest.343627FAB1A4AC37.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.6EEB44E631CB6FDC.title: "Farmer's Delight 3"
+	quest.6EEB44E631CB6FDC.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.4DC49101DE5420B9.title: "Farmer's Delight 4"
+	quest.4DC49101DE5420B9.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (7)."]
+	quest.187CB51482852C21.title: "Galosphere"
+	quest.187CB51482852C21.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (4)."]
+	quest.30B70CEFF8F416BF.title: "Minecraft 1"
+	quest.30B70CEFF8F416BF.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.4CDC9F7DDC00353C.title: "Minecraft 2"
+	quest.4CDC9F7DDC00353C.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.7EFA8976AA96BC83.title: "Minecraft 3"
+	quest.7EFA8976AA96BC83.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (11)."]
+	quest.262DDB71C76D667C.title: "My Nether's Delight 1"
+	quest.262DDB71C76D667C.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.14F75F24030E7CC4.title: "My Nether's Delight 2"
+	quest.14F75F24030E7CC4.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (8)."]
+	quest.13FA86FA5F4E5E39.title: "Naturalist 1"
+	quest.13FA86FA5F4E5E39.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.2EACB5DEFDCADDB1.title: "Naturalist 2"
+	quest.2EACB5DEFDCADDB1.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.6FBDDD8B27FE86FF.title: "Naturalist 3"
+	quest.6FBDDD8B27FE86FF.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (4)."]
+	quest.6285EF1A50A088B2.title: "MrCrayfish's Furniture Mod: Refurbished"
+	quest.6285EF1A50A088B2.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (2)."]
+	quest.3B24E9A07ED2883A.title: "Supplementaries"
+	quest.3B24E9A07ED2883A.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (2)."]
+	quest.12EB2D4EEF478BD0.title: "The Twilight Forest 1"
+	quest.12EB2D4EEF478BD0.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.24A78AE78FB41566.title: "The Twilight Forest 2"
+	quest.24A78AE78FB41566.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.3E5CF37BA3F11F8B.title: "The Twilight Forest 3"
+	quest.3E5CF37BA3F11F8B.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.78CD2F92C83D191F.title: "The Undergarden 1"
+	quest.78CD2F92C83D191F.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.54706D65D777E400.title: "The Undergarden 2"
+	quest.54706D65D777E400.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (7)."]
+	chapter.633E6EA6BF996BA7.title: "Cartógrafo"
+	chapter.633E6EA6BF996BA7.chapter_subtitle: ["Todas as estruturas"]
+	quest.1B916D88A6AFD4AA.title: "Como funciona"
+	quest.1B916D88A6AFD4AA.quest_subtitle: "Coleção"
+	quest.1B916D88A6AFD4AA.quest_desc: ["Todas as estruturas. Todas as missões deste capítulo são opcionais e cada uma dá uma sacola.  Passe o mouse nas tarefas para ver o nome de cada coisa.  Clique em &aConcluir&r."]
+	quest.44FF2E507FEFCBF6.title: "ad_astra"
+	quest.44FF2E507FEFCBF6.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
+	quest.352F28750B694275.title: "Aether Villages"
+	quest.352F28750B694275.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (1)."]
+	quest.6383E6086CC0E5D0.title: "The Aether"
+	quest.6383E6086CC0E5D0.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (4)."]
+	quest.1E2333CD5A605942.title: "Aquamirae"
+	quest.1E2333CD5A605942.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (6)."]
+	quest.5365F0CA96BFD100.title: "Beautify"
+	quest.5365F0CA96BFD100.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (1)."]
+	quest.61FC8C66A7A6A8D3.title: "Better Archeology"
+	quest.61FC8C66A7A6A8D3.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
+	quest.2A0D1DB11D36D43A.title: "YUNG's Better Desert Temples"
+	quest.2A0D1DB11D36D43A.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (1)."]
+	quest.54651A8261F3A1CD.title: "YUNG's Better Dungeons"
+	quest.54651A8261F3A1CD.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (4)."]
+	quest.1F6FECA735C949D4.title: "YUNG's Better Nether Fortresses"
+	quest.1F6FECA735C949D4.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (1)."]
+	quest.02CFA755DE870853.title: "YUNG's Better Jungle Temples"
+	quest.02CFA755DE870853.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (1)."]
+	quest.2441D3FD74A15161.title: "YUNG's Better Mineshafts"
+	quest.2441D3FD74A15161.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (2)."]
+	quest.6BF14250D2132355.title: "YUNG's Better Ocean Monuments"
+	quest.6BF14250D2132355.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (1)."]
+	quest.3FC4C7491744F5C2.title: "YUNG's Better Strongholds"
+	quest.3FC4C7491744F5C2.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (1)."]
+	quest.658484C0B2546C17.title: "YUNG's Better Witch Huts"
+	quest.658484C0B2546C17.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (2)."]
+	quest.0A2060476F0D1DDA.title: "Deep Aether"
+	quest.0A2060476F0D1DDA.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (4)."]
+	quest.77EA70BD3C188649.title: "Deeper and Darker"
+	quest.77EA70BD3C188649.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (1)."]
+	quest.0929B6FB00416FD1.title: "When Dungeons Arise"
+	quest.0929B6FB00416FD1.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
+	quest.2F6A2B33305BA92B.title: "Archies Dinosaurs"
+	quest.2F6A2B33305BA92B.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (6)."]
+	quest.625B9CF5F8FC01E4.title: "Eternal Starlight"
+	quest.625B9CF5F8FC01E4.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (5)."]
+	quest.656A1B6A6E1DE07F.title: "Explorify"
+	quest.656A1B6A6E1DE07F.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
+	quest.575320B0B011B4E7.title: "Formations Nether"
+	quest.575320B0B011B4E7.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
+	quest.16D16D9F5A7CC911.title: "Friends and Foes"
+	quest.16D16D9F5A7CC911.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (4)."]
+	quest.3C52C8D63BE4A0CA.title: "Galosphere"
+	quest.3C52C8D63BE4A0CA.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (2)."]
+	quest.6D5D37B22EADEFC2.title: "Incendium"
+	quest.6D5D37B22EADEFC2.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
+	quest.3DBDEFFFE6A0F36D.title: "[Let's Do] Meadow"
+	quest.3DBDEFFFE6A0F36D.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (5)."]
+	quest.5DBFB6C1363A1519.title: "mes"
+	quest.5DBFB6C1363A1519.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
+	quest.61012D0B1D3E571F.title: "Minecraft"
+	quest.61012D0B1D3E571F.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
+	quest.3D08B92D81625506.title: "mmv"
+	quest.3D08B92D81625506.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (1)."]
+	quest.58D3BDC682F01BE1.title: "mns"
+	quest.58D3BDC682F01BE1.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
+	quest.69C00C223FB712DD.title: "Mowzie's Mobs"
+	quest.69C00C223FB712DD.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (4)."]
+	quest.09471A83658F32D8.title: "mvs"
+	quest.09471A83658F32D8.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
+	quest.4FD8DA10A8936E89.title: "nova_structures"
+	quest.4FD8DA10A8936E89.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
+	quest.224EA0661E6F7226.title: "Nullscape"
+	quest.224EA0661E6F7226.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (2)."]
+	quest.443CDD40D3ACD4D3.title: "Philip's Ruins"
+	quest.443CDD40D3ACD4D3.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
+	quest.14CE66E118CA7232.title: "Repurposed Structures"
+	quest.14CE66E118CA7232.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
+	quest.13ACB67D31AC9D15.title: "Ribbits"
+	quest.13ACB67D31AC9D15.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (1)."]
+	quest.6AC3AF4935F333E1.title: "Structory: Towers"
+	quest.6AC3AF4935F333E1.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
+	quest.41E8EC501B9AF713.title: "Structory"
+	quest.41E8EC501B9AF713.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
+	quest.3AF1549F613BDDF4.title: "Supplementaries"
+	quest.3AF1549F613BDDF4.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (2)."]
+	quest.72513E9A88F8BE92.title: "Neo Tinkers'"
+	quest.72513E9A88F8BE92.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (6)."]
+	quest.3CB1E31AF935756C.title: "terralith"
+	quest.3CB1E31AF935756C.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
+	quest.1AF106C96F4CF5F8.title: "towns_and_towers"
+	quest.1AF106C96F4CF5F8.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
+	quest.47ACB491C712FA08.title: "Twigs"
+	quest.47ACB491C712FA08.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (1)."]
+	quest.1BF64D9239C9677D.title: "The Twilight Forest"
+	quest.1BF64D9239C9677D.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (8)."]
+	quest.478B7C10FD3DC522.title: "The Undergarden"
+	quest.478B7C10FD3DC522.quest_desc: ["Cada missão tem as estruturas de um mod. Entre em cada uma para a tarefa contar. A &eBússola do Explorador&r aponta para a estrutura que você escolher.", "", "Objetivo: entrar em cada estrutura da lista (4)."]
+	chapter.498382C5431D989F.title: "Viajante"
+	chapter.498382C5431D989F.chapter_subtitle: ["Todos os biomas"]
+	quest.07E63E7BFCB7D956.title: "Como funciona"
+	quest.07E63E7BFCB7D956.quest_subtitle: "Coleção"
+	quest.07E63E7BFCB7D956.quest_desc: ["Todos os biomas. Todas as missões deste capítulo são opcionais e cada uma dá uma sacola.  Passe o mouse nas tarefas para ver o nome de cada coisa.  Clique em &aConcluir&r."]
+	quest.75D93DE10A917629.title: "ad_astra"
+	quest.75D93DE10A917629.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (10)."]
+	quest.6505ACAC93ECB27D.title: "The Aether"
+	quest.6505ACAC93ECB27D.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (4)."]
+	quest.0159A23EEDC7549F.title: "Biomes O' Plenty 1"
+	quest.0159A23EEDC7549F.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (12)."]
+	quest.29314792BD44515A.title: "Biomes O' Plenty 2"
+	quest.29314792BD44515A.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (12)."]
+	quest.41A03359EA137F9A.title: "Biomes O' Plenty 3"
+	quest.41A03359EA137F9A.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (12)."]
+	quest.59AC3A914DE1C4A3.title: "Biomes O' Plenty 4"
+	quest.59AC3A914DE1C4A3.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (12)."]
+	quest.227CA1F8C4558CED.title: "Biomes O' Plenty 5"
+	quest.227CA1F8C4558CED.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (12)."]
+	quest.0972E8E431225D2F.title: "Biomes O' Plenty 6"
+	quest.0972E8E431225D2F.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (9)."]
+	quest.28338751BB583E6E.title: "Deep Aether"
+	quest.28338751BB583E6E.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (11)."]
+	quest.43EB6D487D3D7AA2.title: "Deeper and Darker"
+	quest.43EB6D487D3D7AA2.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (4)."]
+	quest.303B42DBD48B6531.title: "Dimensional Dungeons"
+	quest.303B42DBD48B6531.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (1)."]
+	quest.58E8B69C1A412A08.title: "Eternal Starlight 1"
+	quest.58E8B69C1A412A08.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (12)."]
+	quest.34B2E29BD7078B7B.title: "Eternal Starlight 2"
+	quest.34B2E29BD7078B7B.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (11)."]
+	quest.4D1E6494618D313C.title: "Galosphere"
+	quest.4D1E6494618D313C.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (3)."]
+	quest.32DA86DDCAC79D94.title: "Incendium"
+	quest.32DA86DDCAC79D94.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (8)."]
+	quest.554A9D41D5F663F0.title: "Minecraft 1"
+	quest.554A9D41D5F663F0.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (12)."]
+	quest.36124CD4CCBD5894.title: "Minecraft 2"
+	quest.36124CD4CCBD5894.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (12)."]
+	quest.3C2E2A2DC2E7F6DC.title: "Minecraft 3"
+	quest.3C2E2A2DC2E7F6DC.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (12)."]
+	quest.7F9A4D5645784862.title: "Minecraft 4"
+	quest.7F9A4D5645784862.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (12)."]
+	quest.1869DC1B0A587FFA.title: "Nullscape"
+	quest.1869DC1B0A587FFA.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (3)."]
+	quest.39D53CE941D2D823.title: "TerraBlender"
+	quest.39D53CE941D2D823.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (1)."]
+	quest.033EFFCE2ACB2758.title: "terralith 1"
+	quest.033EFFCE2ACB2758.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (12)."]
+	quest.033D0A666623DAE7.title: "terralith 2"
+	quest.033D0A666623DAE7.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (12)."]
+	quest.2CF8E5A44CDCDB97.title: "terralith 3"
+	quest.2CF8E5A44CDCDB97.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (12)."]
+	quest.50EA8A4BF9CEA80B.title: "terralith 4"
+	quest.50EA8A4BF9CEA80B.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (12)."]
+	quest.4BFF61F749E544B0.title: "terralith 5"
+	quest.4BFF61F749E544B0.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (12)."]
+	quest.56AFCCAC8F679465.title: "terralith 6"
+	quest.56AFCCAC8F679465.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (12)."]
+	quest.3B72AAD8A4950425.title: "terralith 7"
+	quest.3B72AAD8A4950425.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (12)."]
+	quest.0F23A3D2414476C7.title: "terralith 8"
+	quest.0F23A3D2414476C7.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (11)."]
+	quest.27EB8AD6019ACDC0.title: "The Twilight Forest 1"
+	quest.27EB8AD6019ACDC0.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (12)."]
+	quest.124AACDF8F1E5C29.title: "The Twilight Forest 2"
+	quest.124AACDF8F1E5C29.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (10)."]
+	quest.5ACD5187F79D3D09.title: "The Undergarden 1"
+	quest.5ACD5187F79D3D09.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (12)."]
+	quest.26CA7EA823313B8A.title: "The Undergarden 2"
+	quest.26CA7EA823313B8A.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (8)."]
+	quest.3D73E76EF1F0F052.title: "YUNG's Cave Biomes"
+	quest.3D73E76EF1F0F052.quest_desc: ["Cada missão tem os biomas de um mod. Pise em cada um para a tarefa contar. A &eBússola da Natureza&r aponta para o bioma que você escolher.", "", "Objetivo: visitar cada bioma da lista (2)."]
+	chapter.14BA9C3827CD73B1.title: "Discoteca"
+	chapter.14BA9C3827CD73B1.chapter_subtitle: ["Todos os discos"]
+	quest.3E24988407687890.title: "Como funciona"
+	quest.3E24988407687890.quest_subtitle: "Coleção"
+	quest.3E24988407687890.quest_desc: ["Todos os discos. Todas as missões deste capítulo são opcionais e cada uma dá uma sacola.  Passe o mouse nas tarefas para ver o nome de cada coisa.  Clique em &aConcluir&r."]
+	quest.3AF81F4AA85434C6.title: "The Aether"
+	quest.3AF81F4AA85434C6.quest_desc: ["Cada missão tem os discos de um mod. Alguns caem quando um esqueleto mata um creeper; outros vêm de baús de estruturas.", "", "Objetivo: ter cada disco da lista (6)."]
+	quest.78E422D8442BEE71.title: "Better Archeology"
+	quest.78E422D8442BEE71.quest_desc: ["Cada missão tem os discos de um mod. Alguns caem quando um esqueleto mata um creeper; outros vêm de baús de estruturas.", "", "Objetivo: ter cada disco da lista (1)."]
+	quest.1C1912552BDCEBF4.title: "Biomes O' Plenty"
+	quest.1C1912552BDCEBF4.quest_desc: ["Cada missão tem os discos de um mod. Alguns caem quando um esqueleto mata um creeper; outros vêm de baús de estruturas.", "", "Objetivo: ter cada disco da lista (1)."]
+	quest.49DB0ADE43D06735.title: "Create: Connected"
+	quest.49DB0ADE43D06735.quest_desc: ["Cada missão tem os discos de um mod. Alguns caem quando um esqueleto mata um creeper; outros vêm de baús de estruturas.", "", "Objetivo: ter cada disco da lista (2)."]
+	quest.3B5A746990CDF072.title: "Deep Aether"
+	quest.3B5A746990CDF072.quest_desc: ["Cada missão tem os discos de um mod. Alguns caem quando um esqueleto mata um creeper; outros vêm de baús de estruturas.", "", "Objetivo: ter cada disco da lista (7)."]
+	quest.0A0FFAB15ECAA3F6.title: "Eternal Starlight 1"
+	quest.0A0FFAB15ECAA3F6.quest_desc: ["Cada missão tem os discos de um mod. Alguns caem quando um esqueleto mata um creeper; outros vêm de baús de estruturas.", "", "Objetivo: ter cada disco da lista (12)."]
+	quest.66F5EAAD855AFF0E.title: "Eternal Starlight 2"
+	quest.66F5EAAD855AFF0E.quest_desc: ["Cada missão tem os discos de um mod. Alguns caem quando um esqueleto mata um creeper; outros vêm de baús de estruturas.", "", "Objetivo: ter cada disco da lista (12)."]
+	quest.02C25DDCE92F2AA9.title: "Friends and Foes"
+	quest.02C25DDCE92F2AA9.quest_desc: ["Cada missão tem os discos de um mod. Alguns caem quando um esqueleto mata um creeper; outros vêm de baús de estruturas.", "", "Objetivo: ter cada disco da lista (1)."]
+	quest.0C585A0CF053D85F.title: "Minecraft 1"
+	quest.0C585A0CF053D85F.quest_desc: ["Cada missão tem os discos de um mod. Alguns caem quando um esqueleto mata um creeper; outros vêm de baús de estruturas.", "", "Objetivo: ter cada disco da lista (12)."]
+	quest.01C32FB18AC4DE85.title: "Minecraft 2"
+	quest.01C32FB18AC4DE85.quest_desc: ["Cada missão tem os discos de um mod. Alguns caem quando um esqueleto mata um creeper; outros vêm de baús de estruturas.", "", "Objetivo: ter cada disco da lista (10)."]
+	quest.38F511AB9C603857.title: "Mowzie's Mobs"
+	quest.38F511AB9C603857.quest_desc: ["Cada missão tem os discos de um mod. Alguns caem quando um esqueleto mata um creeper; outros vêm de baús de estruturas.", "", "Objetivo: ter cada disco da lista (1)."]
+	quest.4F001236926AD6AB.title: "Naturalist"
+	quest.4F001236926AD6AB.quest_desc: ["Cada missão tem os discos de um mod. Alguns caem quando um esqueleto mata um creeper; outros vêm de baús de estruturas.", "", "Objetivo: ter cada disco da lista (2)."]
+	quest.53B8128FB74B27DE.title: "Supplementaries"
+	quest.53B8128FB74B27DE.quest_desc: ["Cada missão tem os discos de um mod. Alguns caem quando um esqueleto mata um creeper; outros vêm de baús de estruturas.", "", "Objetivo: ter cada disco da lista (1)."]
+	quest.05C2078B0ACCE9C4.title: "The Twilight Forest"
+	quest.05C2078B0ACCE9C4.quest_desc: ["Cada missão tem os discos de um mod. Alguns caem quando um esqueleto mata um creeper; outros vêm de baús de estruturas.", "", "Objetivo: ter cada disco da lista (9)."]
+	quest.132932A8AB678E69.title: "The Undergarden"
+	quest.132932A8AB678E69.quest_desc: ["Cada missão tem os discos de um mod. Alguns caem quando um esqueleto mata um creeper; outros vêm de baús de estruturas.", "", "Objetivo: ter cada disco da lista (5)."]
 	reward_table.42D61549B927A9E9.title: "Sacola comum: Aether"
 	reward_table.4C92B0975BB28332.title: "Sacola comum: Aether"
 	reward_table.0856F9FAF4A2B997.title: "Sacola rara: Aether"
@@ -2716,6 +3160,7 @@
 	reward_table.7D6B786EF250896F.title: "Sacola comum: Aventura"
 	reward_table.3869C93C780237A1.title: "Sacola comum: Aventura"
 	reward_table.40B6AAA17B425913.title: "Sacola comum: Aventura"
+	reward_table.0A868C0534C49733.title: "Sacola lendária: Aventura"
 	reward_table.24AC378BDFAA2D26.title: "Sacola rara: Aventura"
 	reward_table.56244356FF465222.title: "Sacola comum: Começo"
 	reward_table.168FCB4A56D36AC9.title: "Sacola comum: Começo"

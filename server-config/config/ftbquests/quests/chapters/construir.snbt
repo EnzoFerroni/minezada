@@ -5,7 +5,7 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "mcwroofs:oak_roof" }
 	id: "1CC3B8CA7BE5A04E"
-	order_index: 8
+	order_index: 9
 	quest_links: [ ]
 	quests: [
 		{
@@ -31,6 +31,7 @@
 			dependencies: ["227F73BECB601476"]
 			id: "76F957EED4BF88A9"
 			rewards: [{ id: "30F5CE1570D26070", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "04240AE88D56FA25", item: { count: 1, id: "constructionstick:diamond_stick" }, type: "item" }]
 			x: 4d
@@ -40,6 +41,7 @@
 			dependencies: ["227F73BECB601476"]
 			id: "2F1F3B4D5D9BA85C"
 			rewards: [{ id: "5C4C1D1C9AC15F18", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "433BC7498B728F03", item: { count: 1, id: "constructionstick:template_angel" }, type: "item" }]
 			x: 4d
@@ -78,6 +80,7 @@
 			dependencies: ["24EE59817D3CC496"]
 			id: "6BBB6CBA86C4DF12"
 			rewards: [{ id: "7DEA8D60EAE0B425", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "6A92D252D06CBDF6", item: { count: 8, id: "mcwfences:oak_picket_fence" }, type: "item" }]
 			x: 6.5d
@@ -88,6 +91,7 @@
 			dependencies: ["24EE59817D3CC496"]
 			id: "1C41171CF78F7CDC"
 			rewards: [{ id: "2D092D347A245F04", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "3F837ED14909FA3D", item: { count: 8, id: "mcwbridges:rope_oak_bridge" }, type: "item" }]
 			x: 2d
@@ -117,6 +121,7 @@
 			dependencies: ["30B02B690AB5AC39"]
 			id: "221E6B6B9FB62673"
 			rewards: [{ id: "5C549422756B15EA", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "39864A6789EC8B90", item: { count: 1, id: "handcrafted:creeper_trophy" }, type: "item" }]
 			x: 6d
@@ -136,6 +141,7 @@
 			dependencies: ["02065EF22CBA3472"]
 			id: "49614AE1A15F40D4"
 			rewards: [{ id: "0115DD14C46089C9", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "40AC920B9F1F5652", item: { count: 1, id: "refurbished_furniture:oak_mail_box" }, type: "item" }]
 			x: 6d
@@ -174,6 +180,7 @@
 			dependencies: ["0ABD29E83E16B4DF"]
 			id: "34FD72549F95D0C2"
 			rewards: [{ id: "19CD4304AD5C01C8", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "516ACD7C93C64C43", item: { count: 1, id: "supplementaries:slingshot" }, type: "item" }]
 			x: 7d
@@ -184,6 +191,7 @@
 			dependencies: ["0ABD29E83E16B4DF"]
 			id: "3D9DD83025FC71A6"
 			rewards: [{ id: "5CF64CA032F57B23", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "6230B66AB93FC246", item: { count: 1, id: "supplementaries:quiver" }, type: "item" }]
 			x: 8.5d
@@ -194,6 +202,7 @@
 			dependencies: ["0ABD29E83E16B4DF"]
 			id: "019F5CBDF8ABFD78"
 			rewards: [{ id: "5120325E04828957", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "4C66BECE68A296A2", item: { count: 1, id: "supplementaries:globe" }, type: "item" }]
 			x: 4d
@@ -213,6 +222,7 @@
 			dependencies: ["7029E4B1CD69178F"]
 			id: "1C07E6854A7704A2"
 			rewards: [{ id: "09712E8E1983A722", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "7942B0150BDFCBEA", item: { count: 1, id: "beautify:hanging_pot" }, type: "item" }]
 			x: 4d
@@ -222,6 +232,7 @@
 			dependencies: ["2273EE0F20F897A0"]
 			id: "16853D93B6377171"
 			rewards: [{ id: "5B47566F0A2A3144", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "32E41A8907EDD825", item: { count: 1, id: "interiors:kelp_chair" }, type: "item" }]
 			x: 4d
@@ -231,6 +242,7 @@
 			dependencies: ["24EE59817D3CC496"]
 			id: "3DA6D83330290EBF"
 			rewards: [{ id: "26BBB5F24FA9E857", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "247B6C2D3EEB62B9", type: "checkmark" }]
 			x: 3.5d

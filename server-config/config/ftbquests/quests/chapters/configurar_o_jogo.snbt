@@ -5,7 +5,7 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "minecraft:comparator" }
 	id: "418DA1DC5D9E60E8"
-	order_index: 2
+	order_index: 3
 	quest_links: [ ]
 	quests: [
 		{
@@ -54,6 +54,7 @@
 			dependencies: ["3746488C5D50F6FE"]
 			id: "5667A3F9C840FF8D"
 			rewards: [{ id: "5A188FDF02EC0B29", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "17A7D42949744811", type: "checkmark" }]
 			x: 4d
@@ -104,6 +105,7 @@
 			dependencies: ["4660402F42D5CF4A"]
 			id: "207E1BAD8B7FB39B"
 			rewards: [{ id: "1AFDE2F700601D96", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "1319963F1724BFCE", type: "checkmark" }]
 			x: 4d

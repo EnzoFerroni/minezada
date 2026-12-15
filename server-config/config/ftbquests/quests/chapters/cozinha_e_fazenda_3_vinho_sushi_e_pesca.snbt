@@ -5,7 +5,7 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "vinery:red_grape_seeds" }
 	id: "2042597CC1A96E42"
-	order_index: 11
+	order_index: 12
 	quest_links: [ ]
 	quests: [
 		{
@@ -71,6 +71,7 @@
 			dependencies: ["1BE2BF5FDF26A658"]
 			id: "000E28874054A1BF"
 			rewards: [{ id: "5889758B98712D30", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "77073CB187BE4BC0", item: { count: 1, id: "vinery:wine_box" }, type: "item" }]
 			x: 10d
@@ -80,6 +81,7 @@
 			dependencies: ["576080C5CFED18AC"]
 			id: "685B706000504761"
 			rewards: [{ id: "0A4FEB236CED0447", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "151E32999B6903D7", item: { count: 1, id: "vinery:straw_hat" }, type: "item" }]
 			x: 2d
@@ -89,6 +91,7 @@
 			dependencies: ["685B706000504761"]
 			id: "614B28BF33BE4D58"
 			rewards: [{ id: "77D342047A70BD01", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "4C381C2A91B4841E", item: { count: 1, id: "vinery:winemaker_apron" }, type: "item" }]
 			x: 4d
@@ -168,6 +171,7 @@
 			dependencies: ["4F4C0558A7658C4F"]
 			id: "40BBE54EED5A5184"
 			rewards: [{ id: "0A7D23D86D6FF7F3", type: "xp", xp: 15 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "0836949F70E2D364", item: { count: 1, id: "aquaculture:neptunium_ingot" }, type: "item" }]
 			x: 4d

@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-63 capitulos, 1094 missoes. Mods: 210 ok, 0 abaixo da meta, 0 faltando, 135 sem necessidade de missao. Traducao: 10 mods abaixo de 100% em pt-BR.
+70 capitulos, 1311 missoes. Mods: 210 ok, 0 abaixo da meta, 0 faltando, 135 sem necessidade de missao. Traducao: 10 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -281,7 +281,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Servidor e login | Open Parties and Claims (`open-parties-and-claims`) | 0 | 2/1 | ok | 100% | Jogar junto |
 | Servidor e login | Skin Restorer (`skinrestorer`) | 0 | 0/1 | nao precisa (servidor, login ou skin) | 100% |  |
 | Servidor e login | Yeetus Experimentus (`yeetus-experimentus`) | 0 | 0/1 | nao precisa (desempenho) | - |  |
-| Tecnologia | Create (`create`) | 742 | 95/10 | ok | 100% | Create 1: o básico, Create 2: primeiras máquinas, Create 3: era do latão, Create 4: fluidos e vapor, Create 5: trens, Create 6: logística, Create: addons, Create: ferramentas, Estrela da Minezada |
+| Tecnologia | Create (`create`) | 742 | 96/10 | ok | 100% | Create 1: o básico, Create 2: primeiras máquinas, Create 3: era do latão, Create 4: fluidos e vapor, Create 5: trens, Create 6: logística, Create: addons, Create: ferramentas, Desafios, Estrela da Minezada |
 | Tecnologia | Iron Furnaces (`iron-furnaces`) | 44 | 15/5 | ok | 100% | Fornalhas, Utilidades 1: mineração e ajudas |
 | Tecnologia | Mekanism (`cf:268560`) | 368 | 53/10 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |
 | Tecnologia | Mekanism Generators (`cf:268566`) | 35 | 75/5 | ok | 100% | Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |

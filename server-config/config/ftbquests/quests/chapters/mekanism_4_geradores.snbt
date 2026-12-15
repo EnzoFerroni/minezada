@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "mekanismgenerators:wind_generator" }
 	id: "07E05A69A5908454"
-	order_index: 45
+	order_index: 46
 	quest_links: [
 		{ id: "6DC0C45739087AC7", linked_quest: "745D7C2ACA5436BA", x: 24d, y: 4.5d }
 	]
@@ -39,6 +39,7 @@
 			dependencies: ["007047594EEC7C71"]
 			id: "0C7A8E77F0F0348B"
 			rewards: [{ id: "1E516C43A38EAEAB", type: "xp", xp: 100 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "58FA9CC1F5A29400", item: { count: 1, id: "mekanismgenerators:advanced_solar_generator" }, type: "item" }]
 			x: 6d
@@ -56,6 +57,7 @@
 			dependencies: ["3AADFE4559F5E323"]
 			id: "773E9DB04F7AD8E9"
 			rewards: [{ id: "0A59F0FB5D92303D", type: "xp", xp: 100 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "02D81E15C38D0644", item: { count: 1, id: "mekanismgenerators:bio_generator" }, type: "item" }]
 			x: 4d

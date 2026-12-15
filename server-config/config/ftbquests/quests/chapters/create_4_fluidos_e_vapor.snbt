@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "create:steam_engine" }
 	id: "2FAD8A3B450887BF"
-	order_index: 31
+	order_index: 32
 	quest_links: [ ]
 	quests: [
 		{
@@ -73,6 +73,7 @@
 			dependencies: ["29A5D1D83610A227"]
 			id: "1A5F6B1778F51BEC"
 			rewards: [{ id: "0282CDAC704C8F78", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "6F00C42F61EAC004", item: { count: 1, id: "create:fluid_valve" }, type: "item" }]
 			x: 4d
@@ -100,6 +101,7 @@
 			dependencies: ["1615B5298EDF8AEC"]
 			id: "0E59C6FFDBA94B98"
 			rewards: [{ id: "0E337AB053B75F9F", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "639FE7C60B3D8F20", item: { count: 1, id: "create:steam_whistle" }, type: "item" }]
 			x: 10d
@@ -109,6 +111,7 @@
 			dependencies: ["35A6D64C2E361449"]
 			id: "758EBB8B17F7AFBE"
 			rewards: [{ id: "27DA77C9262990CA", type: "xp", xp: 60 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "7247318A93203DF3", item: { count: 4, id: "create:bar_of_chocolate" }, type: "item" }]
 			x: 8d

@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "create:mechanical_press" }
 	id: "544787426C85E4FA"
-	order_index: 26
+	order_index: 27
 	quest_links: [ ]
 	quests: [
 		{
@@ -47,6 +47,7 @@
 			dependencies: ["0FFB8A4F6D765047"]
 			id: "7CE4E4F1ED13A0DA"
 			rewards: [{ id: "50438DC68DADF9D1", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "34AF99FA437E6851", item: { count: 4, id: "create:golden_sheet" }, type: "item" }]
 			x: 8d
@@ -108,6 +109,7 @@
 			dependencies: ["71902CE9B4233470"]
 			id: "44E57A2A09B6F12B"
 			rewards: [{ id: "43FCE58FF3DD3ED5", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "75602EB1BA86FAF9", item: { count: 8, id: "create:dough" }, type: "item" }]
 			x: 10d
@@ -167,6 +169,7 @@
 			dependencies: ["777289BEFC4716B7"]
 			id: "6C16949AF40EC86F"
 			rewards: [{ id: "714B5428A1D3DB57", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "4E9C445F46A54404", item: { count: 1, id: "create:mechanical_plough" }, type: "item" }]
 			x: 14d
@@ -176,6 +179,7 @@
 			dependencies: ["2B88F26A795CAB85"]
 			id: "54B9D99EC3B487D9"
 			rewards: [{ id: "4377D66040C6F494", type: "xp", xp: 30 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "76CC30770E5269F7", item: { count: 1, id: "create:rope_pulley" }, type: "item" }]
 			x: 10d

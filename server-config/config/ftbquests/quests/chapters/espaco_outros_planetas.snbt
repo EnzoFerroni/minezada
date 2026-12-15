@@ -5,7 +5,7 @@
 	group: "0B7482EA7957301C"
 	icon: { id: "ad_astra:tier_3_rocket" }
 	id: "507636F8744DE44D"
-	order_index: 54
+	order_index: 55
 	quest_links: [ ]
 	quests: [
 		{
@@ -29,6 +29,7 @@
 			dependencies: ["4ACDE5382C24FB3F"]
 			id: "395A01DAA291F9E0"
 			rewards: [{ id: "24AA3EBFA7B7F52E", type: "xp", xp: 150 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "05FC8E2AC676A6E8", item: { count: 1, id: "ad_astra:solar_panel" }, type: "item" }]
 			x: 4d
@@ -38,6 +39,7 @@
 			dependencies: ["395A01DAA291F9E0"]
 			id: "7C079C43AA96911F"
 			rewards: [{ id: "13F2C3DAAD8441E5", type: "xp", xp: 150 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "30DB2F29E580DFCD", item: { count: 1, id: "ad_astra:oxygen_distributor" }, type: "item" }]
 			x: 6d
@@ -73,6 +75,7 @@
 			dependencies: ["512A3F4F2C0B353A"]
 			id: "240D541B0A02D626"
 			rewards: [{ id: "7D202F86A03E6008", type: "xp", xp: 150 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "04B582455C8D0CD2", structure: "ad_astra:mars_temple", type: "structure" }]
 			x: 8d
@@ -132,6 +135,7 @@
 			dependencies: ["5711846B3000D98C"]
 			id: "1671A109D4871B1F"
 			rewards: [{ id: "0A5774F6C7F8C979", type: "xp", xp: 150 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ id: "1DE74123DFADE1D8", item: { count: 1, id: "ad_astra:jet_suit" }, type: "item" }]
 			x: 18d
@@ -141,6 +145,7 @@
 			dependencies: ["5EA3B5731EABFE4B"]
 			id: "030F92032100FBA3"
 			rewards: [{ id: "3360713D39D77105", type: "xp", xp: 150 }]
+			shape: "circle"
 			optional: true
 			tasks: [{ dimension: "ad_astra:mercury", id: "02904D62BFAEC152", type: "dimension" }]
 			x: 14d
