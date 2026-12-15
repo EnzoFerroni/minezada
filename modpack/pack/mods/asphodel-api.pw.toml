@@ -1,8 +1,8 @@
 name = "Asphodel API"
-filename = "asphodel_api-1.4.3+1.21.1-neoforge.jar"
+filename = "asphodel_api-1.4.4+1.21.1-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ZLBHdIxU/versions/4LBSnhrb/asphodel_api-1.4.3%2B1.21.1-neoforge.jar"
+url = "https://cdn.modrinth.com/data/ZLBHdIxU/versions/bdJTCpig/asphodel_api-1.4.4%2B1.21.1-neoforge.jar"
 hash-format = "sha1"
-hash = "d4680c75bf1f6bfdf058898e2e744286bf5ba103"
+hash = "26c931247542f585a6f51f89e0c503e53a757b88"

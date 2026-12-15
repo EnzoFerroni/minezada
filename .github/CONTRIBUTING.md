@@ -7,7 +7,7 @@
 - **Mudanças no `main`**: só por pull request com squash, aprovado pelo dono (CODEOWNERS) e com as conversas resolvidas. Force push e apagar o `main` são bloqueados.
 
 - **O que falta fazer**: [issues](https://github.com/EnzoFerroni/minezada/issues), no [quadro do projeto](https://github.com/users/EnzoFerroni/projects/3) (Ideias, A fazer, Fazendo, Feito). Milestone
-  **Abrir para os amigos** = o que falta antes de chamar todo mundo; **Depois** = melhorias. Label
+  **Depois** = melhorias sem data. Label
   `ideia` = ainda não decidido. Labels de área: `servidor`, `jogo`, `rede`, `mac`, `windows`. Campo
   **Prioridade** no quadro: **Alta** = jogo fechando ou sem conseguir conectar; **Média** = simplificar instalação e
   configuração; **Baixa** = o resto.
@@ -20,17 +20,7 @@
   Perfis de gráfico: tabela em `scripts/perfis.ps1` (gera `modpack/arquivos/`). Configuração do servidor:
   `server-config/` (copiada para `server/` a cada start). Servidor (Windows e Mac) e jogadores
   instalam pelo `pack/` (packwiz).
-- **Pastas**:
-  - raiz: só o que jogador e host rodam (`jogar`, `desinstalar`, `logs`, `hospedar`, `iniciar`). O atalho do jogo baixa
-    `jogar.ps1`/`jogar.sh` da raiz a cada abertura: não mova nem renomeie esses arquivos.
-  - `modpack/`: lista de mods, pack gerado e arquivos que vão para o jogo (`arquivos/`).
-  - `server-config/`: configs do servidor. O livro de missões (`config/ftbquests/quests`) é gerado pelo
-    `scripts/missoes.ps1`: edite o capítulo em `scripts/livro/`, não os `.snbt`.
-  - `scripts/`: o que monta e roda tudo (pack, perfis, livro, servidor) e `testes/`.
-  - `site/`: a página do GitHub Pages. `site/mods.json` é gerado pelo `montar-pack.ps1`.
-  - `sword/`: programas em [Sword](https://swordlang.com) que leem o mundo e desenham o mapa, o placar e as conquistas da página.
-  - `docs/`: `hospedar.md` (quem hospeda), `manutencao.md` (configuração única do dono: túneis, página, selo),
-    `decisoes.md` (por que cada coisa é assim) e `mods.md` (gerado).
+- **Pastas e o que editar**: [docs/README.md](../docs/README.md).
 - **Testes**: `scripts/testes/` (desligar o servidor por stop, Ctrl+C e janela fechada; whitelist, que é um arquivo
   só para Windows e Mac: `scripts/Whitelist.java`). A Action **Testes dos scripts** roda no Linux e no Windows a cada
   push que mexe nos scripts; o macOS so na semanal (a fila de Mac do GitHub trava). Mexeu em `.sh`? Rode os testes

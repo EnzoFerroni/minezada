@@ -24,7 +24,7 @@ features:
 # Automatically modifies dynamic settings based on the server performance.
 dynamic:
   # Enables dynamic performance checks.
-  enabled: false
+  enabled: true
   # The average MSPT to target.
   target-mspt: 35
   # The default values for dynamic settings.
@@ -41,27 +41,22 @@ dynamic:
   # ► increment = The amount the setting will be increased or decreased by.
   # ► interval = The amount of seconds between each check to increase or decrease.
   dynamic-settings:
-    - setting: 'CHUNK_TICK_DISTANCE'
-      max: 10
-      min: 6
-      increment: 1
-      interval: 15
-
+    # max igual ao server.properties (view 8, simulacao 6): com folga, nunca passa do normal.
     - setting: 'MOBCAP_PERCENTAGE'
       max: 100
       min: 50
       increment: 10
       interval: 15
 
-    - setting: 'SIMULATION_DISTANCE'
-      max: 10
-      min: 6
+    - setting: 'VIEW_DISTANCE'
+      max: 8
+      min: 5
       increment: 1
-      interval: 15
+      interval: 60
 
-    - setting: 'CHUNK_TICK_DISTANCE'
+    - setting: 'SIMULATION_DISTANCE'
       max: 6
-      min: 2
+      min: 4
       increment: 1
       interval: 15
 
@@ -70,18 +65,6 @@ dynamic:
       min: 30
       increment: 10
       interval: 15
-
-    - setting: 'SIMULATION_DISTANCE'
-      max: 6
-      min: 2
-      increment: 1
-      interval: 15
-
-    - setting: 'VIEW_DISTANCE'
-      max: 10
-      min: 5
-      increment: 1
-      interval: 150
 
 
 # A special mobcap that only affects the breeding of animals and villagers.
