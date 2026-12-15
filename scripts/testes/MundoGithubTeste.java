@@ -38,7 +38,7 @@ public class MundoGithubTeste {
         int s = roda(mundo, drive);
         if (s != 0 || pedidos != 0) erros.add("sem segredos/github.txt: saiu com " + s + " e fez " + pedidos + " pedidos");
 
-        // Primeira vez: cria o release, sobe o arquivo e apaga os antigos, deixando os dois mais novos.
+        // Primeira vez: cria o release, sobe o arquivo e apaga os antigos, deixando os seis mais novos e o ultimo de cada um dos 7 dias mais novos.
         Files.createDirectories(drive.resolve("segredos"));
         Files.writeString(drive.resolve("segredos/github.txt"), "﻿token-de-teste\nalguem/mundo-teste\n");
         assets.put(1, "mundo-20260101-100000.tar.gz");
@@ -50,8 +50,8 @@ public class MundoGithubTeste {
         if (s != 0) erros.add("envio: saiu com " + s);
         if (!temRelease) erros.add("envio: o release nao foi criado");
         if (recebido == null || !Arrays.equals(recebido, conteudo)) erros.add("envio: o arquivo chegou diferente");
-        if (!apagados.equals(List.of(4, 1))) erros.add("envio: apagou " + apagados + ", esperado [4, 1]");
-        if (!assets.containsKey(3) || assets.size() != 7) erros.add("envio: ficaram " + assets.values());
+        if (!apagados.equals(List.of(1))) erros.add("envio: apagou " + apagados + ", esperado [1]");
+        if (!assets.containsKey(3) || assets.size() != 8) erros.add("envio: ficaram " + assets.values());
 
         // Sem segredos/dispatch.txt a pagina nao e avisada; com ele, o envio pede a Action pagina.yml do repositorio dele.
         if (paginas != 0) erros.add("aviso da pagina sem segredos/dispatch.txt");

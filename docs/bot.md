@@ -21,6 +21,7 @@ O bot avisa no canal quando o servidor termina de abrir e quando fecha. O dono r
 
 - O Worker confere a assinatura do Discord em cada comando, so aceita IDs da lista e do dono e so responde no canal `CANAL`.
 - O host roda `scripts/bot.ps1` (tarefa "Minezada bot" ao entrar no Windows). A cada 30 s ele pergunta ao Worker se ha pedido: `ligar` abre `iniciar.ps1 -Auto`; `desligar` grava `pedido.txt` no Drive.
+- Se o PC caiu com o servidor aberto (a trava do Drive ainda e dele), o `bot.ps1` reabre o servidor 3 min depois do login, so se o tunel mostrar que nao ha outro aberto.
 - No Mac, `scripts/bot.sh` roda por um LaunchAgent (`org.minezada.bot`). Ele abre um app pequeno feito com `osacompile`, porque o macOS nao deixa um processo do launchd ler a pasta do Google Drive.
 - Sem noticia do host em 10 min, o `/estado` e o `/ligar` conferem pelo tunel se o servidor esta aberto.
 - O PC so liga sozinho pela tomada inteligente com "Restore on AC Power Loss" em Power On na BIOS e login automatico do Windows.
