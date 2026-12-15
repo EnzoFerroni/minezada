@@ -21,7 +21,11 @@ while ($true) {
         $jogadores = -1
         if ($rodando) {
             $ult = Select-String -Pattern '\]: There are (\d+) of a max' (Join-Path $root 'server\logs\latest.log') -ErrorAction SilentlyContinue | Select-Object -Last 1
-            if ($ult) { $jogadores = [int]$ult.Matches[0].Groups[1].Value }
+            # So vale resposta de ate 200 s (o list vem a cada 2 min; sem ele a contagem velha nao serve). Hora do log = hora local.
+            if ($ult -and $ult.Line -match ' (\d\d:\d\d:\d\d)[.,]\d+\]') {
+                $idade = ((Get-Date) - [datetime]::ParseExact($Matches[1], 'HH:mm:ss', $null)).TotalSeconds
+                if ($idade -ge 0 -and $idade -le 200) { $jogadores = [int]$ult.Matches[0].Groups[1].Value }
+            }
         }
         $r = Invoke-RestMethod "$($seg.URL)/host?nome=pc&rodando=$([int]$rodando)&jogadores=$jogadores" -Headers @{ Authorization = "Bearer $($seg.HOST_TOKEN)" } -TimeoutSec 20
         if ($r.acao) { Add-Content $log "$(Get-Date -Format s) $($r.acao) pedido por $($r.quem)" }

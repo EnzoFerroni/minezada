@@ -20,8 +20,14 @@ while true; do
   # Jogadores online pela ultima resposta do 'list' que o iniciar manda a cada 2 min (-1 = nao sei).
   jogadores=-1
   if [ "$rodando" -eq 1 ]; then
-    n="$(grep -o ']: There are [0-9]* of a max' "$root/server/logs/latest.log" 2>/dev/null | tail -1 | tr -dc '0-9')"
-    [ -z "$n" ] || jogadores="$n"
+    linha="$(grep ']: There are [0-9]* of a max' "$root/server/logs/latest.log" 2>/dev/null | tail -1)"
+    n="$(printf '%s' "$linha" | sed -n 's/.*]: There are \([0-9]*\) of a max.*/\1/p')"
+    hora="$(printf '%s' "$linha" | sed -n 's/^[^ ]* \([0-9][0-9]:[0-9][0-9]:[0-9][0-9]\).*/\1/p')"
+    # So vale resposta de ate 200 s (o list vem a cada 2 min; sem ele a contagem velha nao serve).
+    if [ -n "$n" ] && [ -n "$hora" ]; then
+      idade=$(( $(date +%s) - $(date -j -f '%H:%M:%S' "$hora" +%s 2>/dev/null || date -d "$hora" +%s) ))
+      [ "$idade" -lt 0 ] || [ "$idade" -gt 200 ] || jogadores="$n"
+    fi
   fi
   # Token pelo stdin do curl (-H @-): nunca aparece no ps.
   if r="$(printf 'Authorization: Bearer %s\n' "$token" | curl -fsS -m 20 -H @- "$url/host?nome=mac&rodando=$rodando&jogadores=$jogadores" 2>&1)"; then

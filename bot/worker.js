@@ -114,6 +114,14 @@ async function comando(env, i, ctx) {
     if (nome === 'bloquear') await env.BOT.put('bloqueado', '1'); else await env.BOT.delete('bloqueado')
     return msg(nome === 'bloquear' ? 'Bloqueado: ninguem abre o servidor pelo bot.' : 'Liberado.')
   }
+  if (nome === 'permissoes') {
+    const amigos = env.AMIGOS.split(',').map((s) => s.trim()).filter(Boolean).map((id) => `<@${id}>`).join(', ')
+    return msg([
+      `Dono: <@${env.DONO}> (todos os comandos, /bloquear, /liberar, fecha com gente depois de confirmar).`,
+      `Lista: ${amigos || 'ninguem'} (/ligar, /desligar so com o servidor vazio, /estado; 2 min entre comandos).`,
+      'A lista muda pelo dono no arquivo segredos/discord.txt do Drive.',
+    ].join('\n'), true)
+  }
   if (nome === 'estado') {
     const h = await hosts(env)
     const abertos = Object.keys(h).filter((n) => h[n].rodando)

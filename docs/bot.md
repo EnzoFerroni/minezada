@@ -8,7 +8,8 @@ Liga e fecha o servidor pelo Discord. Roda em um Cloudflare Worker gratis (`bot/
 |---|---|---|
 | `/ligar` | lista do bot | Servidor fechado e PC desligado: liga a tomada (o PC liga e abre o servidor). PC ligado: pergunta ao dono no canal (Abrir no PC, Abrir no Mac, Recusar). |
 | `/desligar` | lista do bot | Fecha o servidor salvando o mundo, so com ninguem jogando (o host confere de novo antes). O dono pode fechar com gente, depois de confirmar em um botao. Nao desliga o PC. |
-| `/estado` | lista do bot | Servidor, PC e bloqueio. |
+| `/estado` | lista do bot | Servidor, PC, quantos jogando e bloqueio. |
+| `/permissoes` | lista do bot | Quem pode usar o bot e o que cada um pode. |
 | `/bloquear`, `/liberar` | dono | Impede ou libera o `/ligar`. |
 
 Cada pessoa espera 2 minutos entre um comando e outro. O bot nunca corta a tomada com o PC ligado (acima de 20 W).
@@ -23,8 +24,10 @@ Cada pessoa espera 2 minutos entre um comando e outro. O bot nunca corta a tomad
 ## Segredos
 
 Ficam so em `segredos/` no Drive e nos segredos do Worker, nunca no repo:
-- `discord.txt`: `APPLICATION_ID`, `PUBLIC_KEY`, `BOT_TOKEN`, `DONO`, `AMIGOS` (IDs separados por virgula), `CANAL`.
+- `discord.txt` (a lista de quem pode usar o bot fica aqui): `APPLICATION_ID`, `PUBLIC_KEY`, `BOT_TOKEN`, `DONO`, `AMIGOS` (IDs separados por virgula), `CANAL`.
 - `tuya.txt`: `ACCESS_ID`, `ACCESS_SECRET`, `DEVICE_ID` (projeto da Tuya no data center Western America).
 - `bot-host.txt`: `URL` e `HOST_TOKEN` (aleatorio, so o host usa).
 
 Mudou a lista de amigos: `npx wrangler secret put AMIGOS` dentro de `bot/`. Mudou o codigo: `npx wrangler deploy` dentro de `bot/`.
+
+A contagem de jogadores vem da resposta do `list` que o iniciar manda a cada 2 min; resposta com mais de 200 s nao vale (com `VAZIO_MINUTOS=0` o `/desligar` de amigos fica recusado).
