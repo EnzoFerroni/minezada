@@ -27,8 +27,8 @@ caso() {
 #!/usr/bin/env bash
 MINEZADA_TESTE=1 . "$raiz/scripts/iniciar.sh"
 server="$t/server"; SYNC_DIR="$t/sync"; eu=teste; lista="$t/sync/jogadores.txt"; intervalo=1
-# foto: foto do mundo a cada 2 s, o java-teste pula o envio ao GitHub e o cp da copia da sessao demora 3 s (Drive lento).
-[ "$nome" != foto ] || { intervalo_foto=2; JAVA="$t/bin/java-teste"; mkdir -p "$t/sync/segredos"; echo teste > "$t/sync/segredos/github.txt"; PATH="$t/bin:\$PATH"; }
+# foto: copia da sessao e foto do mundo a cada 2 s, o java-teste pula o envio ao GitHub e o cp da copia da sessao demora 3 s (Drive lento).
+[ "$nome" != foto ] || { intervalo_foto=2; intervalo_espelho=2; JAVA="$t/bin/java-teste"; mkdir -p "$t/sync/segredos"; echo teste > "$t/sync/segredos/github.txt"; PATH="$t/bin:\$PATH"; }
 # vazio e cheio: pergunta quem esta online a cada 2 s e desliga depois de 4 s sem ninguem.
 case "$nome" in vazio|cheio) intervalo_lista=2; vazio_seg=4 ;; esac
 rodar_servidor java Servidor.java
@@ -81,6 +81,7 @@ EOF
     elif [ "$nome" = whitelist ] && ! grep -q 'whitelist reload' "$t/server/console.txt" 2>/dev/null; then erro="o servidor nao recebeu whitelist reload"
     elif [ "$nome" = foto ] && ! grep -q save-off "$t/server/console.txt"; then erro="a foto do mundo nao rodou"
     elif [ "$nome" = foto ] && [ -f "$t/sync/backups/sessao-atual.tar.gz" ]; then erro="a copia da sessao ficou no Drive depois do stop"
+    elif [ "$nome" = foto ] && ! grep -q 'Tempo de envio ao GitHub: [0-9]* s' "$t/server/logs/iniciar.log"; then erro="sem o tempo das etapas em iniciar.log"
     elif [ "$nome" = whitelist ] && ! grep -q 'ZzTesteMz' "$t/server/whitelist.json" 2>/dev/null; then erro="o nick novo nao entrou no whitelist.json"
     fi
   fi

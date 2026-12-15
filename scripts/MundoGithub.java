@@ -1,39 +1,57 @@
+import java.io.IOException;
+import java.io.InputStream;
+import java.io.OutputStream;
 import java.net.URI;
 import java.net.URLEncoder;
 import java.net.http.HttpClient;
 import java.net.http.HttpRequest;
 import java.net.http.HttpResponse;
 import java.nio.charset.StandardCharsets;
+import java.nio.file.DirectoryStream;
 import java.nio.file.Files;
+import java.nio.file.NoSuchFileException;
 import java.nio.file.Path;
 import java.nio.file.StandardCopyOption;
 import java.nio.file.attribute.FileTime;
+import java.security.DigestInputStream;
+import java.security.MessageDigest;
 import java.time.Duration;
 import java.time.Instant;
 import java.time.ZoneOffset;
 import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
 import java.util.HashSet;
+import java.util.HexFormat;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
+import java.util.zip.Deflater;
+import java.util.zip.ZipEntry;
+import java.util.zip.ZipFile;
+import java.util.zip.ZipOutputStream;
 
 // Sobe o mundo para o repositorio do mundo no GitHub, de onde a Action da pagina tira o mapa e o placar.
-// O iniciar.sh e o iniciar.ps1 rodam depois de enviar o mundo para o Drive, com o Java do servidor:
-//   java scripts/MundoGithub.java MUNDO.TAR.GZ PASTA_DO_DRIVE
+// O iniciar.sh e o iniciar.ps1 rodam com o Java do servidor, depois de atualizar o espelho (MundoDrive.java enviar):
+//   java scripts/MundoGithub.java PASTA_DO_ESPELHO PASTA_DO_DRIVE
 // segredos/github.txt na pasta do Drive: na primeira linha o token (fine-grained, Contents: read and write so no
 // repositorio do mundo); numa segunda linha opcional, outro repositorio no lugar de EnzoFerroni/minezada-mundo.
-// Sem segredos/github.txt nao faz nada. Cada envio vira um arquivo mundo-AAAAMMDD-HHMMSS.tar.gz ou .tar.zst (data do arquivo, UTC)
-// no release "mundo"; ficam os seis mais novos e o ultimo de cada um dos 7 dias mais novos. Tambem e a reserva do Drive: se o envio de um
-// host para o Drive nao sobe (Drive cheio), o proximo host baixa a copia mais nova daqui:
+// Sem segredos/github.txt nao faz nada. No release "mundo" ficam (data da mundo.lista, UTC):
+//   mundo-DATA.zip              copia completa, uma por dia: mundo.lista e mundo/obj/ do espelho
+//   mundo-DATA.lista            a mundo.lista dela, para o proximo envio saber o que ja foi
+//   mundo-DATA-desde-BASE.zip   mundo.lista e so os obj/ que nao estao na completa BASE
+// Ficam os seis envios mais novos e o ultimo de cada um dos 7 dias mais novos, com as completas de que dependem. Tambem
+// e a reserva do Drive: se o envio de um host para o Drive nao sobe (Drive cheio), o proximo host baixa daqui:
 //   java scripts/MundoGithub.java --baixar PASTA_DO_DRIVE DESTINO DEPOIS_DE
-// DESTINO so aparece se houver copia mais de 2 minutos mais nova que DEPOIS_DE (segundos desde 1970).
+// DESTINO so aparece se houver copia mais de 2 minutos mais nova que DEPOIS_DE (segundos desde 1970): uma pasta com
+// mundo.lista e mundo/obj/, conferida pelo sha256, para o MundoDrive.java baixar. Copia de antes do zip
+// (mundo-DATA.tar.gz ou .tar.zst): DESTINO e o proprio arquivo.
 // Qualquer falha aqui so avisa.
 public class MundoGithub {
     static final String REPO = "EnzoFerroni/minezada-mundo";
     static final String TAG = "mundo";
     static final int FICAM = 6, DIAS = 7;
+    static final long LIMITE = 2L << 30;  // o GitHub recusa arquivo de 2 GB ou mais em release
     static final DateTimeFormatter DATA = DateTimeFormatter.ofPattern("yyyyMMdd-HHmmss").withZone(ZoneOffset.UTC);
     static final HttpClient HTTP = HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(15))
         .followRedirects(HttpClient.Redirect.NEVER).build();
@@ -57,41 +75,155 @@ public class MundoGithub {
 
         if (baixar) { baixar(repo, arquivo, Long.parseLong(args[3])); return; }
 
+        Path lista = arquivo.resolve("mundo.lista");
+        if (!Files.exists(lista)) falha("sem mundo.lista em " + arquivo + ".");
         System.out.println("Enviando o mundo para o GitHub (" + repo + "), para o mapa e o placar da pagina...");
         Map<String, Object> rel = release(repo);
-        // Data do arquivo, nao a do envio: e ela que o proximo host compara com a do Drive.
-        String ext = arquivo.toString().endsWith(".zst") ? ".tar.zst" : ".tar.gz";
-        String nome = "mundo-" + DATA.format(Files.getLastModifiedTime(arquivo).toInstant()) + ext;
-        String upload = ((String) rel.get("upload_url")).replaceAll("\\{.*\\}$", "")
-            + "?name=" + URLEncoder.encode(nome, StandardCharsets.UTF_8);
-        HttpResponse<String> r = HTTP.send(pedido(upload).timeout(Duration.ofMinutes(15))
-            .header("Content-Type", ext.equals(".tar.gz") ? "application/gzip" : "application/zstd")
-            .POST(HttpRequest.BodyPublishers.ofFile(arquivo)).build(), HttpResponse.BodyHandlers.ofString());
-        if (r.statusCode() != 201) falha("o GitHub recusou o arquivo (HTTP " + r.statusCode() + "): " + curto(r.body()));
-
-        List<Map<String, Object>> velhos = mundos(repo, rel);
-        Set<String> dias = new HashSet<>();
-        for (int i = 0; i < velhos.size(); i++) {
-            Map<String, Object> a = velhos.get(i);
-            // A lista vem do mais novo para o mais velho: o primeiro de cada dia e o ultimo daquele dia.
-            boolean ultimoDoDia = dias.add(((String) a.get("name")).substring(6, 14)) && dias.size() <= DIAS;
-            if (i < FICAM || ultimoDoDia) continue;
-            HttpResponse<String> d = HTTP.send(pedido(API + "/repos/" + repo + "/releases/assets/" + num(a.get("id"))).DELETE().build(),
-                HttpResponse.BodyHandlers.ofString());
-            if (d.statusCode() != 204) System.out.println("AVISO: nao consegui apagar " + a.get("name") + " (HTTP " + d.statusCode() + ").");
+        // Data da lista, nao a do envio: e ela que o proximo host compara com a do Drive.
+        Instant data = Files.getLastModifiedTime(lista).toInstant();
+        String quando = DATA.format(data);
+        List<Map<String, Object>> todos = assets(repo, rel);
+        if (mundos(todos).stream().anyMatch(a -> nome(a).startsWith("mundo-" + quando))) {
+            System.out.println("Esta copia do mundo ja esta no GitHub.");
+            return;
         }
-        System.out.println("Mundo no GitHub: " + nome + ".");
+        byte[] l = Files.readAllBytes(lista);
+        Map<String, Long> objs = objs(l), faltam = new LinkedHashMap<>(objs);
+        String base = null;
+        for (Map<String, Object> a : todos) {
+            String n = nome(a);
+            // Completa das ultimas 24 horas, com a lista dela.
+            if (!n.matches("mundo-\\d{8}-\\d{6}\\.lista") || achar(todos, n.replace(".lista", ".zip")) == null) continue;
+            Instant d = DATA.parse(n.substring(6, 21), Instant::from);
+            if (d.isAfter(data) || d.isBefore(data.minus(Duration.ofDays(1)))) continue;
+            if (base == null || n.substring(6, 21).compareTo(base) > 0) base = n.substring(6, 21);
+        }
+        // Sobra de um envio que a queda da maquina interrompeu.
+        try (DirectoryStream<Path> sobras = Files.newDirectoryStream(arquivo, "github-*.tmp")) {
+            for (Path p : sobras) {
+                if (Files.getLastModifiedTime(p).toInstant().isBefore(Instant.now().minus(Duration.ofHours(1)))) Files.delete(p);
+            }
+        }
+        Path tmp = Files.createTempFile(arquivo, "github-", ".tmp");
+        tmp.toFile().deleteOnExit();
+        if (base != null) {
+            baixarAsset(repo, achar(todos, "mundo-" + base + ".lista"), tmp);
+            faltam.keySet().removeAll(objs(Files.readAllBytes(tmp)).keySet());
+            // Mudou mais da metade: outra completa sai quase pelo mesmo preco, e os proximos pacotes ficam pequenos.
+            if (soma(faltam) > soma(objs) / 2) { base = null; faltam = objs; }
+        }
+        zipar(arquivo, l, faltam, tmp);
+        if (Files.size(tmp) >= LIMITE) falha("a copia tem " + (Files.size(tmp) >> 20) + " MB, e o GitHub aceita menos de 2048.");
+        String nome = "mundo-" + quando + (base == null ? "" : "-desde-" + base) + ".zip";
+        subir(rel, nome, tmp);
+        // Depois do zip: completa sem lista so deixa de servir de base.
+        if (base == null) subir(rel, "mundo-" + quando + ".lista", HttpRequest.BodyPublishers.ofByteArray(l));
+
+        limpar(repo, assets(repo, rel));
+        System.out.println("Mundo no GitHub: " + nome + " (" + (Files.size(tmp) >> 20) + " MB, "
+            + (base == null ? "copia completa" : "so o que mudou") + ").");
         avisarPagina(Path.of(args[1]).resolve("segredos/dispatch.txt"));
     }
 
-    // Copias do mundo no release, as mais novas primeiro: o nome tem a data.
-    static List<Map<String, Object>> mundos(String repo, Map<String, Object> rel) throws Exception {
+    // Conteudos que a lista usa (nome em mundo/obj/) e o tamanho de cada um.
+    static Map<String, Long> objs(byte[] lista) {
+        Map<String, Long> m = new LinkedHashMap<>();
+        for (String linha : new String(lista, StandardCharsets.UTF_8).split("\n")) {
+            String[] c = linha.split(" ", 3);
+            if (c.length == 2 && c[0].equals("pequenos")) m.put(c[1] + ".zip", 0L);
+            // Os arquivos pequenos vao so dentro do zip deles.
+            else if (c.length == 3 && c[2].matches(".*/(region|entities|poi)/[^/]+")) m.put(c[0], Long.parseLong(c[1]));
+        }
+        return m;
+    }
+
+    static long soma(Map<String, Long> m) { return m.values().stream().mapToLong(Long::longValue).sum(); }
+
+    static void zipar(Path espelho, byte[] lista, Map<String, Long> objs, Path destino) throws Exception {
+        try (ZipOutputStream z = new ZipOutputStream(Files.newOutputStream(destino))) {
+            z.setLevel(Deflater.BEST_SPEED);  // as regioes ja sao comprimidas por dentro
+            z.putNextEntry(new ZipEntry("mundo.lista"));
+            z.write(lista);
+            for (String o : objs.keySet()) {
+                z.putNextEntry(new ZipEntry("mundo/obj/" + o));
+                // Conferido aqui: um arquivo estragado na completa estragaria todos os pacotes do dia.
+                try (InputStream in = Files.newInputStream(espelho.resolve("mundo/obj").resolve(o))) {
+                    if (!copiar(in, z).equals(o.substring(0, 64))) falha(o + " esta estragado no espelho.");
+                }
+            }
+        } catch (NoSuchFileException e) {
+            falha("o espelho mudou durante o envio (" + e.getMessage() + ").");
+        }
+    }
+
+    // Copia e devolve o sha256 do que passou.
+    static String copiar(InputStream in, OutputStream out) throws Exception {
+        MessageDigest md = MessageDigest.getInstance("SHA-256");
+        new DigestInputStream(in, md).transferTo(out);
+        return HexFormat.of().formatHex(md.digest());
+    }
+
+    static void subir(Map<String, Object> rel, String nome, Path arquivo) throws Exception {
+        subir(rel, nome, HttpRequest.BodyPublishers.ofFile(arquivo));
+    }
+
+    static void subir(Map<String, Object> rel, String nome, HttpRequest.BodyPublisher corpo) throws Exception {
+        String upload = ((String) rel.get("upload_url")).replaceAll("\\{.*\\}$", "")
+            + "?name=" + URLEncoder.encode(nome, StandardCharsets.UTF_8);
+        HttpResponse<String> r = HTTP.send(pedido(upload).timeout(Duration.ofMinutes(15))
+            .header("Content-Type", "application/octet-stream").POST(corpo).build(), HttpResponse.BodyHandlers.ofString());
+        if (r.statusCode() != 201) falha("o GitHub recusou " + nome + " (HTTP " + r.statusCode() + "): " + curto(r.body()));
+    }
+
+    static void limpar(String repo, List<Map<String, Object>> todos) throws Exception {
+        List<Map<String, Object>> l = mundos(todos);
+        Set<String> dias = new HashSet<>(), ficam = new HashSet<>();
+        for (int i = 0; i < l.size(); i++) {
+            String n = nome(l.get(i));
+            // A lista vem do mais novo para o mais velho: o primeiro de cada dia e o ultimo daquele dia.
+            boolean ultimoDoDia = dias.add(n.substring(6, 14)) && dias.size() <= DIAS;
+            if (i >= FICAM && !ultimoDoDia) continue;
+            ficam.add(n);
+            String c = n.contains("-desde-") ? completa(n) : n;
+            ficam.add(c);
+            ficam.add(c.replace(".zip", ".lista"));
+        }
+        for (Map<String, Object> a : todos) {
+            String n = nome(a);
+            if (ficam.contains(n) || !n.matches(MUNDO + "|mundo-\\d{8}-\\d{6}\\.lista")) continue;
+            HttpResponse<String> d = HTTP.send(pedido(API + "/repos/" + repo + "/releases/assets/" + num(a.get("id"))).DELETE().build(),
+                HttpResponse.BodyHandlers.ofString());
+            if (d.statusCode() != 204) System.out.println("AVISO: nao consegui apagar " + n + " (HTTP " + d.statusCode() + ").");
+        }
+    }
+
+    static final String MUNDO = "mundo-\\d{8}-\\d{6}(\\.tar\\.gz|\\.tar\\.zst|(-desde-\\d{8}-\\d{6})?\\.zip)";
+
+    static String nome(Map<String, Object> a) { return (String) a.get("name"); }
+
+    // Completa de que o pacote depende.
+    static String completa(String pacote) { return "mundo-" + pacote.substring(28, 43) + ".zip"; }
+
+    static Map<String, Object> achar(List<Map<String, Object>> l, String nome) {
+        for (Map<String, Object> a : l) if (nome(a).equals(nome)) return a;
+        return null;
+    }
+
+    static List<Map<String, Object>> assets(String repo, Map<String, Object> rel) throws Exception {
         List<Map<String, Object>> l = new ArrayList<>();
         for (Object o : (List<?>) json(get(API + "/repos/" + repo + "/releases/" + num(rel.get("id")) + "/assets?per_page=100", 200).body())) {
             @SuppressWarnings("unchecked") Map<String, Object> a = (Map<String, Object>) o;
-            if (((String) a.get("name")).matches("mundo-\\d{8}-\\d{6}\\.tar\\.(gz|zst)")) l.add(a);
+            // Envio que caiu no meio fica no release com outro estado.
+            if ("uploaded".equals(a.getOrDefault("state", "uploaded"))) l.add(a);
         }
-        l.sort((a, b) -> ((String) b.get("name")).compareTo((String) a.get("name")));
+        return l;
+    }
+
+    // Copias do mundo que da para baixar, as mais novas primeiro: o nome tem a data.
+    static List<Map<String, Object>> mundos(List<Map<String, Object>> todos) {
+        List<Map<String, Object>> l = new ArrayList<>(todos);
+        l.removeIf(a -> !nome(a).matches(MUNDO) || nome(a).contains("-desde-") && achar(todos, completa(nome(a))) == null);
+        l.sort((a, b) -> nome(b).compareTo(nome(a)));
         return l;
     }
 
@@ -100,27 +232,62 @@ public class MundoGithub {
         if (r.statusCode() == 404) return;
         if (r.statusCode() != 200) falha("o GitHub respondeu HTTP " + r.statusCode() + ".");
         @SuppressWarnings("unchecked") Map<String, Object> rel = (Map<String, Object>) json(r.body());
-        List<Map<String, Object>> l = mundos(repo, rel);
-        // Host sem zstd (Mac sem o do Homebrew) nao abre .tar.zst: so olha os .tar.gz.
-        if ("1".equals(System.getenv("MUNDO_SO_GZ"))) l.removeIf(a -> !((String) a.get("name")).endsWith(".gz"));
+        List<Map<String, Object>> todos = assets(repo, rel), l = mundos(todos);
+        // Host sem zstd (Mac sem o do Homebrew) nao abre .tar.zst: pula.
+        if ("1".equals(System.getenv("MUNDO_SO_GZ"))) l.removeIf(a -> nome(a).endsWith(".zst"));
         if (l.isEmpty()) return;
-        String nome = (String) l.get(0).get("name");
+        String nome = nome(l.get(0));
         Instant data = DATA.parse(nome.substring(6, 21), Instant::from);
         if (data.getEpochSecond() <= depois + 120) return;
         System.out.println("O GitHub tem um mundo mais novo que o do Drive (" + nome + "). Baixando...");
+        if (!nome.endsWith(".zip")) {
+            baixarAsset(repo, l.get(0), destino);
+            Files.setLastModifiedTime(destino, FileTime.from(data));
+            return;
+        }
+        Path zip = Path.of(destino + ".zip"), lista = destino.resolve("mundo.lista"), obj = destino.resolve("mundo/obj");
+        Files.createDirectories(obj);
+        // O pacote primeiro: a lista dele diz o que falta tirar da completa.
+        Map<String, Long> faltam = null;
+        byte[] itens = null;
+        for (String n : nome.contains("-desde-") ? List.of(nome, completa(nome)) : List.of(nome)) {
+            baixarAsset(repo, achar(todos, n), zip);
+            try (ZipFile z = new ZipFile(zip.toFile())) {
+                if (faltam == null) {
+                    itens = z.getInputStream(z.getEntry("mundo.lista")).readAllBytes();
+                    faltam = objs(itens);
+                }
+                for (String o : List.copyOf(faltam.keySet())) {
+                    ZipEntry e = o.matches("[0-9a-f]{64}(\\.zip)?") ? z.getEntry("mundo/obj/" + o) : null;
+                    if (e == null) continue;
+                    try (InputStream in = z.getInputStream(e); OutputStream out = Files.newOutputStream(obj.resolve(o))) {
+                        if (copiar(in, out).equals(o.substring(0, 64))) faltam.remove(o);
+                    }
+                }
+            } catch (IOException e) {
+                falha(n + " nao abriu (" + e.getMessage() + ").");
+            } finally {
+                Files.deleteIfExists(zip);
+            }
+        }
+        if (!faltam.isEmpty()) falha("a copia " + nome + " veio incompleta (" + faltam.size() + " arquivos, " + faltam.keySet().iterator().next() + ").");
+        // Por ultimo: sem a lista, o iniciar nao ve uma copia aqui (download que caiu, zip que nao abre, arquivo faltando).
+        Files.write(lista, itens);
+        Files.setLastModifiedTime(lista, FileTime.from(data));
+    }
+
+    static void baixarAsset(String repo, Map<String, Object> a, Path destino) throws Exception {
         Path parte = Path.of(destino + ".parte");
-        HttpResponse<Path> d = HTTP.send(pedido(API + "/repos/" + repo + "/releases/assets/" + num(l.get(0).get("id")))
+        HttpResponse<Path> d = HTTP.send(pedido(API + "/repos/" + repo + "/releases/assets/" + num(a.get("id")))
             .setHeader("Accept", "application/octet-stream").timeout(Duration.ofMinutes(30)).build(), HttpResponse.BodyHandlers.ofFile(parte));
         // O GitHub manda para outro endereco, que recusa o token: segue sem ele.
         if (d.statusCode() == 302) d = HTTP.send(HttpRequest.newBuilder(URI.create(d.headers().firstValue("location").orElseThrow()))
             .timeout(Duration.ofMinutes(30)).build(), HttpResponse.BodyHandlers.ofFile(parte));
-        long tamanho = ((Number) l.get(0).get("size")).longValue();
-        if (d.statusCode() != 200 || Files.size(parte) != tamanho) {
+        if (d.statusCode() != 200 || Files.size(parte) != ((Number) a.get("size")).longValue()) {
             Files.deleteIfExists(parte);
-            falha("o download de " + nome + " falhou (HTTP " + d.statusCode() + ").");
+            falha("o download de " + nome(a) + " falhou (HTTP " + d.statusCode() + ").");
         }
         Files.move(parte, destino, StandardCopyOption.REPLACE_EXISTING);
-        Files.setLastModifiedTime(destino, FileTime.from(data));
     }
 
     // Pede a Action da pagina agora (o cron dela o GitHub atrasa por horas). Usa o segredos/dispatch.txt do selo, porque o token
@@ -148,7 +315,7 @@ public class MundoGithub {
     static Map<String, Object> release(String repo) throws Exception {
         HttpResponse<String> r = get(API + "/repos/" + repo + "/releases/tags/" + TAG, -1);
         if (r.statusCode() == 404) {
-            String corpo = "{\"tag_name\":\"" + TAG + "\",\"name\":\"Mundo\",\"body\":\"O mundo da Minezada, enviado pelo iniciar a cada stop.\"}";
+            String corpo = "{\"tag_name\":\"" + TAG + "\",\"name\":\"Mundo\",\"body\":\"O mundo da Minezada, enviado pelo iniciar (scripts/MundoGithub.java).\"}";
             r = HTTP.send(pedido(API + "/repos/" + repo + "/releases").header("Content-Type", "application/json")
                 .POST(HttpRequest.BodyPublishers.ofString(corpo)).build(), HttpResponse.BodyHandlers.ofString());
             if (r.statusCode() == 404) falha("repositorio " + repo + " nao encontrado, ou o token nao tem acesso a ele.");

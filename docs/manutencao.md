@@ -16,7 +16,7 @@ Configuração feita uma vez só, ou quando um token vence. Quem hospeda não pr
 
 A página do GitHub Pages mostra o mapa do mundo, o placar e o céu como o mundo ficou. Ela sai do mundo que o
 `iniciar` sobe para o GitHub a cada `stop`, depois de mandar para o Drive, e a cada 30 minutos com o servidor
-ligado (um `save-off` e `save-all flush` no console antes da cópia, e `save-on` depois). Sem `segredos/github.txt` na
+ligado (a partir da cópia da sessão em `server/.espelho`, sem pausar a gravação). Sem `segredos/github.txt` na
 pasta do Drive o `iniciar` não sobe nada, e a página fica sem mapa e sem placar; o resto funciona igual.
 Configurado uma vez só:
 
