@@ -40,7 +40,7 @@ while ($true) {
             if ($trava -ne $env:COMPUTERNAME -or $rodando -or $abrindo) { $conferiuQueda = $true }
             else {
                 # 101 = servidor aberto em algum lugar; 5xx = tunel sem servidor; outro (sem internet): tenta na proxima volta.
-                $codigo = & curl.exe -s -o NUL -m 8 --http1.1 -w '%{http_code}' -H 'Connection: Upgrade' -H 'Upgrade: websocket' -H 'Sec-WebSocket-Version: 13' -H 'Sec-WebSocket-Key: bWluZXphZGEtdGVzdGUtMQ==' $Tunel
+                $codigo = & curl.exe -s -o NUL -m 8 --http1.1 -w '%{http_code}' -H 'Connection: Upgrade' -H 'Upgrade: websocket' -H 'Sec-WebSocket-Version: 13' -H "Sec-WebSocket-Key: $([Convert]::ToBase64String([guid]::NewGuid().ToByteArray()))" $Tunel
                 if ($codigo -match '^(101|5\d\d)$') { $conferiuQueda = $true }
                 if ($codigo -match '^5\d\d$') {
                     Add-Content $log "$(Get-Date -Format s) a sessao caiu sem stop: reabrindo o servidor"
