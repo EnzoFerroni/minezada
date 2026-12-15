@@ -59,6 +59,8 @@ jobs:
         run: /bin/bash scripts/testes/escolher-mundo.sh
       - name: resetar.sh (repo, servidor e Drive falsos)
         run: /bin/bash scripts/testes/resetar.sh
+      - name: Java 25 do jogar.sh (baixa, liga e volta ao do Prism se falhar)
+        run: /bin/bash scripts/testes/java25.sh
       - name: jogar.sh no Linux (HOME falso, launcher falso)
         if: runner.os == 'Linux'
         run: bash scripts/testes/jogar.sh

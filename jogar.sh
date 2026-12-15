@@ -221,6 +221,63 @@ rm -rf "$tmp"
 curl -fsSL --max-time 15 -o "$inst/.minecraft/minezada.sh.novo" https://raw.githubusercontent.com/EnzoFerroni/minezada/main/modpack/pack/minezada.sh \
   && mv -f "$inst/.minecraft/minezada.sh.novo" "$inst/.minecraft/minezada.sh" || rm -f "$inst/.minecraft/minezada.sh.novo"
 
+# 3b. Java 25 so desta instancia: cabecalho de objeto menor gasta menos memoria e quase acaba com as travadas.
+# Versao e SHA-256 fixos. Atualizar: https://api.adoptium.net/v3/assets/latest/25/hotspot?image_type=jre&vendor=eclipse
+# Roda a cada abertura e depois do zip, que reescreve o instance.cfg. Qualquer falha volta ao Java automatico do Prism.
+jre_versao="25.0.5.1_2"
+jre_opcoes="-XX:+UseCompactObjectHeaders -XX:+UseStringDeduplication"
+case "$(uname -s)-$(uname -m)" in
+  Darwin-arm64) jre_so=aarch64_mac; jre_sha=70adbb3ce5cf924c8b60dd84272fdd5fba6d021014aa0c1f5cf66a198bd270c5 ;;
+  Darwin-*) jre_so=x64_mac; jre_sha=fac7e81bba96b45cfc3381dbc8bbca6ffd129e3e30aed70493245b61dde7d639 ;;
+  *-aarch64|*-arm64) jre_so=aarch64_linux; jre_sha=c6161dcfb365024fbfbcda265343d562d6f821c78dd8e7aeaeaf294893f6ff8b ;;
+  *) jre_so=x64_linux; jre_sha=2edef9e4f81ec5ee426d023336d4cfbd7b4644e99884e7a73a6a867b70b17acf ;;
+esac
+jre_dir="$dados/java/minezada-25"
+jre_bin="$jre_dir/bin/java"; [ "$(uname -s)" != "Darwin" ] || jre_bin="$jre_dir/Contents/Home/bin/java"
+# Com as mesmas opcoes do jogo: o Java 21 nao conhece a primeira e nem abriria.
+# shellcheck disable=SC2086
+jre_ok() { case "$("$jre_bin" $jre_opcoes -version 2>&1)" in *'version "25'*) ;; *) return 1 ;; esac; }
+jre_baixar() {
+  local t soma
+  [ "$(cat "$jre_dir/minezada-versao.txt" 2>/dev/null)" != "$jre_versao" ] || return 0
+  echo "Baixando o Java 25 (uns 60 MB)..."
+  # Na mesma pasta do destino, para o mv ser imediato e nunca deixar um Java pela metade.
+  mkdir -p "$dados/java" && t="$(mktemp -d "$dados/java/.minezada.XXXXXX")" || return 1
+  if curl -fsSL --connect-timeout 10 --max-time 300 -o "$t/jre.tgz" \
+      "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-${jre_versao/_/%2B}/OpenJDK25U-jre_${jre_so}_hotspot_$jre_versao.tar.gz" \
+    && soma="$(shasum -a 256 "$t/jre.tgz" 2>/dev/null || sha256sum "$t/jre.tgz")" && [ "${soma%% *}" = "$jre_sha" ] \
+    && mkdir "$t/x" && tar -xzf "$t/jre.tgz" -C "$t/x" --strip-components 1; then
+    echo "$jre_versao" > "$t/x/minezada-versao.txt"
+    rm -rf "$jre_dir" && mv "$t/x" "$jre_dir" && rm -rf "$t" && return 0
+  fi
+  rm -rf "$t"; return 1
+}
+# Tira as chaves do Java so se forem deste script: Java que o jogador escolheu no Prism fica.
+jre_tirar() {
+  grep -q '^JavaPath=.*/minezada-25/' "$inst/instance.cfg" || return 0
+  sed -i.bak -E '/^(JavaPath|JavaVersion|JavaVendor|JavaSignature|JavaArchitecture|JavaRealArchitecture|AutomaticJava|OverrideJavaLocation|IgnoreJavaCompatibility|OverrideJavaArgs|JvmArgs)=/d' \
+    "$inst/instance.cfg" && rm -f "$inst/instance.cfg.bak"
+}
+# Sem internet para a versao nova, o Java 25 que ja estava na pasta continua servindo.
+jre_baixar || true
+if jre_ok; then
+  # Dentro de [General]: no fim do arquivo as chaves cairiam em outra secao e o Prism ignoraria.
+  JP="$jre_bin" JA="$jre_opcoes" awk '
+    /^(JavaPath|JavaVersion|JavaVendor|JavaSignature|JavaArchitecture|JavaRealArchitecture|AutomaticJava|OverrideJavaLocation|IgnoreJavaCompatibility|OverrideJavaArgs|JvmArgs)=/ { next }
+    { print }
+    /^\[General\]/ {
+      print "JavaPath=" ENVIRON["JP"]; print "AutomaticJava=false"; print "OverrideJavaLocation=true"
+      print "IgnoreJavaCompatibility=true"; print "OverrideJavaArgs=true"; print "JvmArgs=" ENVIRON["JA"]
+    }' "$inst/instance.cfg" > "$inst/instance.cfg.tmp" && mv -f "$inst/instance.cfg.tmp" "$inst/instance.cfg"
+else
+  echo "AVISO: sem o Java 25 desta vez; o jogo abre com o Java do launcher."
+  # Pasta que nao roda (apagada pela metade, disco com defeito) e baixada de novo na proxima abertura.
+  rm -f "$jre_dir/minezada-versao.txt"
+  jre_tirar
+fi
+
+# 3c. fim do Java 25 (scripts/testes/java25.sh roda o trecho entre 3b e 3c)
+
 # 4. Atalho opcional na Mesa (Mac). Quem ja tem o atalho ganha a versao nova sem pergunta.
 # O atalho baixa este script a cada abertura (--abrir) e atualiza o que mudou; sem internet, abre o launcher direto.
 # open -n -a abre o Prism como app normal: com "&" o macOS avisava que o Minezada roda em segundo plano.
