@@ -20,7 +20,7 @@
 		{
 			dependencies: ["4A95AE35C356C0E0"]
 			id: "542C1529514AFB08"
-			rewards: [{ id: "4B0380E37C51D1A9", type: "xp", xp: 100 }, { id: "51D87FA02B82B072", item: { count: 4, id: "minecraft:sponge" }, type: "item" }]
+			rewards: [{ id: "4B0380E37C51D1A9", type: "xp", xp: 100 }, { id: "51D87FA02B82B072", item: { count: 4, id: "minecraft:soul_sand" }, type: "item" }]
 			shape: "diamond"
 			tasks: [{ entity: "minecraft:elder_guardian", id: "6DC8D495F32202E5", type: "kill", value: 1L }]
 			x: 2d
@@ -80,18 +80,26 @@
 			rewards: [{ id: "6D74F1BE62321D50", type: "xp", xp: 100 }]
 			shape: "diamond"
 			optional: true
-			tasks: [{ entity: "mowziesmobs:sculptor", id: "136B03C048273A76", type: "kill", value: 1L }]
+			tasks: [{ advancement: "mowziesmobs:sculptor_challenge", criterion: "", id: "136B03C048273A76", type: "advancement" }]
 			x: 8d
 			y: 3d
 		}
 		{
 			dependencies: ["4A95AE35C356C0E0"]
+			id: "54E18E87E8CA9A57"
+			rewards: [{ id: "39620976E33AB3E0", type: "xp", xp: 100 }]
+			tasks: [{ advancement: "aquamirae:adventure/find_ice_maze", criterion: "", id: "39F9585952ACEECB", type: "advancement" }]
+			x: 2d
+			y: 4.5d
+		}
+		{
+			dependencies: ["54E18E87E8CA9A57"]
 			id: "0E303137846E5107"
 			rewards: [{ id: "3F791E1C5A842336", type: "xp", xp: 500 }, { id: "3A164F1595D59992", table_id: 4641684571452036406L, type: "choice" }]
 			shape: "diamond"
 			size: 1.5d
 			tasks: [{ entity: "aquamirae:captain_cornelia", id: "78BDE3620FF1B0A7", type: "kill", value: 1L }]
-			x: 2d
+			x: 4d
 			y: 4.5d
 		}
 		{
@@ -101,7 +109,7 @@
 			shape: "diamond"
 			optional: true
 			tasks: [{ entity: "aquamirae:maw", id: "43C6A0FCD12B709E", type: "kill", value: 1L }]
-			x: 4d
+			x: 6d
 			y: 4.5d
 		}
 		{

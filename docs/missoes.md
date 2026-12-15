@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-63 capitulos, 1081 missoes. Mods: 210 ok, 0 abaixo da meta, 0 faltando, 135 sem necessidade de missao. Traducao: 10 mods abaixo de 100% em pt-BR.
+63 capitulos, 1094 missoes. Mods: 210 ok, 0 abaixo da meta, 0 faltando, 135 sem necessidade de missao. Traducao: 10 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -172,8 +172,8 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Create: addons | Sophisticated Storage Create Integration (`sophisticated-storage-create-integration`) | 0 | 6/1 | ok | - | Mochila e baús |
 | Create: addons | Waystones: Sable (Create Aeronautics Addon) (`waystones-sable`) | 0 | 5/1 | ok | 50% | Explorar, Primeiros passos |
 | Dimensões | Ad Astra (`ad-astra`) | 416 | 89/10 | ok | 100% | Dimensões, Espaço, Espaço: outros planetas, Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |
-| Dimensões | Ad-Astra: Giselle Addon (`ad-astra-giselle-addon`) | 12 | 37/3 | ok | 100% | Dimensões, Espaço, Espaço: outros planetas, Estrela da Minezada |
-| Dimensões | Aether Addon: Protect Your Moa (`aether-protect-your-moa`) | 6 | 25/3 | ok | 100% | Aether, Dimensões, Estrela da Minezada |
+| Dimensões | Ad-Astra: Giselle Addon (`ad-astra-giselle-addon`) | 12 | 40/3 | ok | 100% | Dimensões, Espaço, Espaço: outros planetas, Estrela da Minezada |
+| Dimensões | Aether Addon: Protect Your Moa (`aether-protect-your-moa`) | 6 | 26/3 | ok | 100% | Aether, Dimensões, Estrela da Minezada |
 | Dimensões | Aether Villages (`aether-villages`) | 0 | 1/1 | ok | - | Aether |
 | Dimensões | Deep Aether (`deep-aether`) | 448 | 36/10 | ok | 100% | Aether, Deep Aether, Dimensões, Estrela da Minezada |
 | Dimensões | Deeper and Darker (`deeperdarker`) | 231 | 76/10 | ok | 100% | Animais, Bichos do mundo 1: domar e caçar, Construir, Cozinha e fazenda 1: o básico, Create: energia, Dimensões, Espaço, Espaço: outros planetas, Estrela da Minezada, Primeiros passos |
@@ -182,7 +182,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Dimensões | The Aether (`aether`) | 287 | 29/10 | ok | 100% | Aether, Construir, Dimensões, Estrela da Minezada |
 | Dimensões | The Twilight Forest (`cf:227639`) | 765 | 93/10 | ok | 100% | Aether, Cozinha e fazenda 1: o básico, Create: energia, Dimensões, Estrela da Minezada, Masmorras e tesouros, Primeiros passos, Twilight Forest, Twilight Forest 2: torres e gelo |
 | Dimensões | The Undergarden (`the-undergarden`) | 350 | 26/10 | ok | 100% | Dimensões, Estrela da Minezada, Undergarden |
-| Dimensões | Umbral Skies (`cf:855821`) | 18 | 67/3 | ok | 0% | Aether, Dimensões, Estrela da Minezada, Twilight Forest, Twilight Forest 2: torres e gelo |
+| Dimensões | Umbral Skies (`cf:855821`) | 18 | 71/3 | ok | 0% | Aether, Dimensões, Estrela da Minezada, Twilight Forest, Twilight Forest 2: torres e gelo |
 | Estruturas | Dungeons and Taverns (`dungeons-and-taverns`) | 26 | 6/3 | ok | 100% | Caçador de chefes, Masmorras e tesouros, Nether e End, Pelo mundo |
 | Estruturas | Explorify (`explorify`) | 0 | 2/1 | ok | - | Pelo mundo |
 | Estruturas | Formations Nether (`formations-nether`) | 0 | 1/1 | ok | - | Nether e End |
@@ -195,8 +195,8 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Estruturas | Structory (`structory`) | 0 | 2/1 | ok | - | Pelo mundo |
 | Estruturas | Structory: Towers (`structory-towers`) | 0 | 1/1 | ok | - | Pelo mundo |
 | Estruturas | Towns and Towers (`towns-and-towers`) | 0 | 2/1 | ok | - | Pelo mundo |
-| Estruturas | YUNG's Better Desert Temples (`yungs-better-desert-temples`) | 0 | 1/1 | ok | 100% | Masmorras e tesouros |
-| Estruturas | YUNG's Better Dungeons (`yungs-better-dungeons`) | 0 | 2/1 | ok | 100% | Masmorras e tesouros |
+| Estruturas | YUNG's Better Desert Temples (`yungs-better-desert-temples`) | 0 | 2/1 | ok | 100% | Masmorras e tesouros |
+| Estruturas | YUNG's Better Dungeons (`yungs-better-dungeons`) | 0 | 5/1 | ok | 100% | Masmorras e tesouros |
 | Estruturas | YUNG's Better End Island (`yungs-better-end-island`) | 0 | 1/1 | ok | 100% | Nether e End |
 | Estruturas | YUNG's Better Jungle Temples (`yungs-better-jungle-temples`) | 0 | 1/1 | ok | 100% | Masmorras e tesouros |
 | Estruturas | YUNG's Better Mineshafts (`yungs-better-mineshafts`) | 0 | 1/1 | ok | 100% | Masmorras e tesouros |
@@ -230,7 +230,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Mobs e animais | Adorable Hamster Pets (`adorable-hamster-pets`) | 54 | 19/5 | ok | 100% | Animais, Construir, Cozinha e fazenda 1: o básico, Cozinha e fazenda 2: receitas e armários, Volta ao mundo |
 | Mobs e animais | Alex's Mobs Continued (`alexs-mobs-continued`) | 294 | 12/10 | ok | 100% | Animais, Bichos do mundo 1: domar e caçar, Estrela da Minezada |
 | Mobs e animais | Aquaculture 2 (`aquaculture`) | 129 | 23/5 | ok | 100% | Cozinha e fazenda 3: vinho, sushi e pesca, Pesca 2: anzóis e tesouros |
-| Mobs e animais | Aquamirae (`aquamirae`) | 80 | 6/5 | ok | 100% | Bichos do mundo 2: monstros e perigos, Caçador de chefes |
+| Mobs e animais | Aquamirae (`aquamirae`) | 80 | 7/5 | ok | 100% | Bichos do mundo 2: monstros e perigos, Caçador de chefes |
 | Mobs e animais | Archie's Dinosaurs (`archies-dinosaurs`) | 78 | 6/5 | ok | 100% | Animais, Bichos do mundo 1: domar e caçar |
 | Mobs e animais | Creeper Overhaul (`creeper-overhaul`) | 18 | 3/3 | ok | 100% | Bichos do mundo 2: monstros e perigos |
 | Mobs e animais | Critters and Companions (`critters-and-companions`) | 39 | 6/5 | ok | 100% | Animais, Bichos do mundo 1: domar e caçar |

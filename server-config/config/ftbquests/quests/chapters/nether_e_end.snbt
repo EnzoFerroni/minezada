@@ -20,7 +20,7 @@
 		{
 			dependencies: ["1ABACF903EF89C9A"]
 			id: "058886F33C547D44"
-			rewards: [{ id: "57EA45DFE7C0453B", type: "xp", xp: 100 }]
+			rewards: [{ id: "57EA45DFE7C0453B", type: "xp", xp: 100 }, { id: "67B87D90647CD6CC", item: { count: 2, id: "minecraft:ender_pearl" }, type: "item" }]
 			tasks: [{ id: "43B241A0E8DAD89E", item: { count: 6, id: "minecraft:blaze_rod" }, type: "item" }]
 			x: 2d
 			y: 4.5d
@@ -46,7 +46,7 @@
 		{
 			dependencies: ["798EC7C28013C3FC"]
 			id: "03708FB3F9B5A6A3"
-			rewards: [{ id: "38F8898B114B38CE", type: "xp", xp: 500 }, { id: "5C9E7FCE0224581C", item: { count: 8, id: "minecraft:diamond" }, type: "item" }]
+			rewards: [{ id: "38F8898B114B38CE", type: "xp", xp: 500 }, { id: "5C9E7FCE0224581C", item: { count: 4, id: "minecraft:ender_pearl" }, type: "item" }]
 			shape: "diamond"
 			size: 1.5d
 			tasks: [{ entity: "minecraft:ender_dragon", id: "02192D57D18A479F", type: "kill", value: 1L }]

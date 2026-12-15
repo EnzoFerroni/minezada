@@ -10,9 +10,10 @@
 	quests: [
 		{
 			id: "4C18048CCC7E2F79"
-			rewards: [{ id: "410CDA8C510B8D7D", type: "xp", xp: 300 }, { id: "36FE57243B3EC958", table_id: 3468338482626281376L, type: "choice" }]
+			rewards: [{ id: "410CDA8C510B8D7D", type: "xp", xp: 300 }, { id: "36FE57243B3EC958", item: { count: 1, id: "minecraft:compass" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "570C7DAE5DF19F56", type: "checkmark" }]
 			x: 0d
 			y: 0d

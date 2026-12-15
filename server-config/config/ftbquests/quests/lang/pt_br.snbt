@@ -1944,258 +1944,273 @@
 	chapter.62BEA1E66A80BAE3.chapter_subtitle: ["Ilhas no céu, três masmorras e um chefe final"]
 	quest.2DAF4161918683F6.title: "O que é o Aether"
 	quest.2DAF4161918683F6.quest_subtitle: "Comece por aqui"
-	quest.2DAF4161918683F6.quest_desc: ["{image:aether:textures/item/materials/zanite_gemstone.png width:32 height:32 align:center}", "O &eAether&r é um mundo de &eilhas flutuantes&r sobre as nuvens, com bichos mansos, ferramentas e armaduras próprias e três masmorras com chefes.", "", "Aqui tudo está no alto. Os minérios têm nomes novos: ambrosium, zanite e gravitite.", "", "Quando terminar de ler, clique em &aConcluir&r."]
+	quest.2DAF4161918683F6.quest_desc: ["{image:aether:textures/item/materials/zanite_gemstone.png width:32 height:32 align:center}", "O &eAether&r é um mundo de &eilhas flutuantes&r sobre as nuvens, com bichos mansos, ferramentas e armaduras próprias e três masmorras com chefes.", "", "Aqui tudo está no alto. Os minérios têm nomes novos: &eAmbrósio&r, &eZanita&r e &eGravitita&r.", "", "Quando terminar de ler, clique em &aConcluir&r."]
 	quest.6B1A452EC3CA1779.title: "Chegar no Aether"
-	quest.6B1A452EC3CA1779.quest_desc: ["Faça uma moldura de &eglowstone&r no formato do portal do Nether e jogue um &ebalde de água&r dentro dela.", "", "&cCuidado:&r cair da beira de uma ilha leva de volta ao mundo normal, de bem alto. Ande agachado (&eShift&r) perto das bordas.", "", "Objetivo: entrar no Aether."]
+	quest.6B1A452EC3CA1779.quest_desc: ["Faça uma moldura de &eglowstone&r no formato do portal do Nether e jogue um &ebalde de água&r dentro dela. O portal acende e leva você ao Aether.", "", "&cCuidado:&r as ilhas flutuam sobre o vazio. Ande agachado (&eShift&r) perto das bordas para não cair.", "", "Objetivo: entrar no Aether."]
 	quest.61E28437F8B8F444.title: "Livro do saber"
 	quest.61E28437F8B8F444.quest_subtitle: "Tutorial do mod"
-	quest.61E28437F8B8F444.quest_desc: ["{image:aether:textures/item/miscellaneous/book_of_lore.png width:32 height:32 align:center}", "O &eBook of Lore&r explica cada item e bloco do Aether em detalhe. Segure o livro e clique com o botão direito para abrir, depois escolha um item para ler sobre ele.", "", "Para fazer outro: aperte &eR&r no livro no JEI.", "", "Pegue o seu como prêmio desta missão. Clique em &aConcluir&r."]
+	quest.61E28437F8B8F444.quest_desc: ["{image:aether:textures/item/miscellaneous/book_of_lore.png width:32 height:32 align:center}", "O &eLivro de Lore&r descreve cada item e bloco do Aether em detalhe. Use o livro para ler sobre o que você achar.", "", "Para fazer outro: aperte &eR&r no livro no JEI.", "", "Pegue o seu como prêmio desta missão. Clique em &aConcluir&r."]
 	quest.787B744669ADA254.title: "Ferramentas do céu"
-	quest.787B744669ADA254.quest_desc: ["Ferramentas normais rendem pouco aqui. Faça as do Aether: primeiro as de &eskyroot&r (a madeira do céu) e depois as de &eholystone&r (a pedra do céu).", "", "A Skyroot Pickaxe &edobra&r o que cai de holystone e de ambrosium. A Holystone Pickaxe também solta fragmentos de ambrosium ao quebrar.", "", "Aperte &eR&r na picareta no JEI para ver o que ela leva.", "", "Objetivo: fazer a picareta de holystone."]
+	quest.787B744669ADA254.quest_desc: ["As ferramentas do Aether são feitas de &eskyroot&r (a madeira do céu) e de &ePedra Sagrada&r (a pedra do céu).", "", "A &ePicareta de Skyroot&r &edobra&r o que cai da Pedra Sagrada e do Minério de Ambrósio. A &ePicareta de Pedra Sagrada&r minera Zanita e solta Fragmentos de Ambrósio de vez em quando.", "", "Aperte &eR&r na picareta no JEI para ver o que ela leva.", "", "Objetivo: fazer a Picareta de Pedra Sagrada."]
 	quest.0D2620E5B1473973.title: "Ambrosium"
-	quest.0D2620E5B1473973.quest_desc: ["{image:aether:textures/item/materials/ambrosium_shard.png width:32 height:32 align:center}", "O &eAmbrosium Shard&r vem do &eAmbrosium Ore&r, o minério mais comum do Aether. Quebre com picareta de skyroot para dobrar o que cai.", "", "É o &acarvão&r do Aether: serve de combustível e de ingrediente. Comido, &acura&r um pouco de vida.", "", "Objetivo: 8 fragmentos de ambrosium."]
+	quest.0D2620E5B1473973.quest_desc: ["{image:aether:textures/item/materials/ambrosium_shard.png width:32 height:32 align:center}", "O &eFragmento de Ambrósio&r vem do &eMinério de Ambrósio&r, o minério mais comum do Aether. Quebre com a picareta de skyroot para dobrar o que cai.", "", "É o &acarvão&r do Aether: serve de combustível no Altar e na Incubadora. Comido, &acura&r um pouco de vida.", "", "Objetivo: 8 Fragmentos de Ambrósio."]
 	quest.3B79E945D837AB5A.title: "Zanite"
-	quest.3B79E945D837AB5A.quest_desc: ["A &eZanite Gemstone&r é o ferro do Aether: serve para ferramentas, armadura, anéis e pingentes. Ela cai do &eZanite Ore&r, que é mais raro.", "", "Ferramentas de zanite ficam &amais rápidas&r quanto mais gastas, mas voltam a ficar lentas depois de consertadas.", "", "Objetivo: 3 gemas de zanite."]
+	quest.3B79E945D837AB5A.quest_desc: ["A &eGema de Zanita&r é o ferro do Aether: vira ferramentas e armadura. Ela cai do &eMinério de Zanita&r, que é incomum e quebra com ferramenta de pedra.", "", "A Picareta de Zanita fica &amais rápida&r quanto mais gasta, mas volta a ficar lenta depois de consertada.", "", "Objetivo: 3 Gemas de Zanita."]
 	quest.128C4DC11A13D64B.title: "Altar"
 	quest.128C4DC11A13D64B.quest_subtitle: "Encantar e consertar"
-	quest.128C4DC11A13D64B.quest_desc: ["O &eAltar&r encanta itens e conserta armaduras. Ele funciona com fragmentos de ambrosium como combustível.", "", "Faça com holystone e uma gema de zanite. Aperte &eR&r no altar no JEI para ver o formato.", "", "Objetivo: fazer o altar."]
+	quest.128C4DC11A13D64B.quest_desc: ["O &eAltar&r encanta itens e conserta armaduras. Ele funciona com Fragmentos de Ambrósio como combustível.", "", "Aperte &eR&r no Altar no JEI para ver o que ele leva.", "", "Objetivo: fazer o altar."]
 	quest.45F2948DC467A190.title: "Gravitite"
-	quest.45F2948DC467A190.quest_desc: ["O &eGravitite Ore&r é o minério mais raro do Aether e flutua para cima quando não tem nada em cima dele.", "", "Ponha o minério no altar, com ambrosium de combustível, para fazer o &eEnchanted Gravitite&r. Com ele se faz o set de gravitite, que dá um &apulo extra alto&r quando você veste o set completo.", "", "Objetivo: 1 gravitite encantada."]
+	quest.45F2948DC467A190.quest_desc: ["O &eMinério de Gravitita&r é o minério mais raro do Aether e &esobe&r quando não tem nada em cima dele.", "", "Ponha o minério no Altar, com Ambrósio de combustível, para fazer a &eGravitita Encantada&r. Dela saem as ferramentas e armaduras de Gravitita.", "", "Objetivo: 1 Gravitita Encantada."]
 	quest.3539EFE299C02384.title: "Gelo nos acessórios"
-	quest.3539EFE299C02384.quest_desc: ["O &eFreezer&r usa &eicestone&r como combustível. Dentro dele, um anel ou pingente de ferro ou de ouro vira um de &egelo&r.", "", "Quem usa o &eIce Ring&r ou o &eIce Pendant&r congela a água e a lava onde pisa.", "", "Objetivo: criar um acessório de gelo."]
+	quest.3539EFE299C02384.quest_desc: ["O &eCongelador&r usa &ePedra de Gelo&r como combustível e congela itens como aernuvens e baldes de água.", "", "Quem usa o &eAnel de Gelo&r ou o &ePingente de Gelo&r congela a água e a lava onde pisa. Aperte &eR&r no anel no JEI para ver como se faz.", "", "Objetivo: fazer um acessório de gelo."]
 	quest.29F3F379DDB5A907.title: "Bichos do céu"
 	quest.29F3F379DDB5A907.quest_subtitle: "Mansos e perigosos"
-	quest.29F3F379DDB5A907.quest_desc: ["As &emoas&r são aves grandes do Aether. Elas pulam várias vezes no ar e viram &amontaria&r.", "", "Quanto mais pulos a moa dá, mais rara ela é: a azul dá 3, a branca 4 e a preta 8.", "", "Objetivo: olhar uma moa."]
+	quest.29F3F379DDB5A907.quest_desc: ["As &emoas&r são aves grandes do Aether. Elas pulam várias vezes no ar e, com uma &esela&r, viram &amontaria&r.", "", "Quanto mais pulos a moa dá, mais rara ela é: a azul dá 3, a branca 4 e a preta 8.", "", "Objetivo: olhar uma moa."]
 	quest.745C241BECCB4616.title: "Ovo de moa"
-	quest.745C241BECCB4616.quest_desc: ["As moas botam &eovos&r. Há ovo azul, branco (sai de baús da masmorra de prata) e preto.", "", "Ponha o ovo na &eincubadora&r, que usa &eAmbrosium Torch&r de combustível. Demora um pouco. Aperte &eR&r na incubadora no JEI para ver o que ela leva.", "", "O filhote nasce com fome: dê uma &eAechor Petal&r (a pétala da Aechor Plant). Depois ponha uma &esela&r (saddle) nele para montar.", "", "Objetivo: chocar uma moa."]
+	quest.745C241BECCB4616.quest_desc: ["As moas botam &eovos&r: azul, branco e preto.", "", "Ponha o ovo na &eIncubadora&r, que usa &eTocha de Ambrósio&r de combustível. Demora um pouco. Aperte &eR&r na Incubadora no JEI para ver o que ela leva.", "", "O filhote come &ePétala de Aechor&r, a pétala da Planta Aechor. Depois ponha uma &esela&r nele para montar.", "", "Objetivo: incubar uma moa."]
 	quest.2AC1A306495CC5C6.title: "Voar de moa preta"
-	quest.2AC1A306495CC5C6.quest_desc: ["A &emoa preta&r é a mais rara e a que dá mais pulos no ar (8).", "", "Você precisa do ovo preto, que é raro. Choque como o ovo comum e monte nela com uma sela.", "", "Objetivo: montar em uma moa preta."]
+	quest.2AC1A306495CC5C6.quest_desc: ["A &emoa preta&r é a mais rara e a que dá mais pulos no ar (8).", "", "Você precisa do &eOvo de Moa Preto&r, que é raro. Incube como o ovo comum e monte nela com uma sela.", "", "Objetivo: montar em uma moa preta."]
 	quest.4D3D7F2DF8702746.title: "Porco voador"
-	quest.4D3D7F2DF8702746.quest_desc: ["O &ePhyg&r é um porco com asas. Coloque uma &esela&r (saddle) nele com o botão direito e monte.", "", "Objetivo: montar em um phyg."]
+	quest.4D3D7F2DF8702746.quest_desc: ["O &ePhyg&r é um porco com asas. Coloque uma &esela&r nele com o botão direito e monte.", "", "Objetivo: montar em um phyg."]
 	quest.38E839578952D8CA.title: "Cockatrice"
-	quest.38E839578952D8CA.quest_desc: ["&cPerigo:&r a &eCockatrice&r é uma ave hostil do Aether. Olhe de longe, atrás de um bloco, e só chegue perto com escudo e armadura.", "", "Objetivo: olhar uma cockatrice."]
+	quest.38E839578952D8CA.quest_desc: ["&cPerigo:&r a &eCocatriz&r é uma ave hostil do Aether e atira em você. Olhe de longe, atrás de um bloco, e só chegue perto com escudo e armadura.", "", "Objetivo: olhar uma cocatriz."]
 	quest.57C811566B034B09.title: "Nuvem azul"
-	quest.57C811566B034B09.quest_desc: ["A &eBlue Aercloud&r é uma nuvem azul bem perto do chão. Quem pula nela é lançado para o alto: é o jeito mais rápido de chegar em ilhas altas.", "", "Objetivo: olhar uma nuvem azul."]
-	quest.5B24BEC0B570ADC2.title: "Masmorra de bronze"
-	quest.5B24BEC0B570ADC2.quest_subtitle: "Primeira masmorra"
-	quest.5B24BEC0B570ADC2.quest_desc: ["A &eBronze Dungeon&r é feita de pedra cinza esculpida (Carved Stone). O chefe é o &eSlider&r.", "", "&cCuidado:&r as salas têm armadilhas. Leve armadura boa, comida e uma picareta.", "", "Objetivo: entrar na masmorra de bronze."]
-	quest.3B59C0915AC3B81C.title: "Slider"
-	quest.3B59C0915AC3B81C.quest_desc: ["O &eSlider&r é um bloco gigante que desliza pela sala. Ele só leva dano de &epicareta&r: use a melhor que tiver.", "", "Saia do caminho quando ele avançar. Ele deixa cair a &eBronze Dungeon Key&r. Use a chave no &eTreasure Chest&r que aparece depois da luta.", "", "Objetivo: derrotar o Slider."]
-	quest.242726B82D0C75B9.title: "Martelo dos deuses"
-	quest.242726B82D0C75B9.quest_desc: ["O &eHammer of Kingbdogz&r pode sair do baú da masmorra de bronze. Ele atira projéteis pesados nos bichos.", "", "Objetivo: ter o martelo."]
-	quest.42E0EBD20C241D12.title: "Masmorra de prata"
-	quest.42E0EBD20C241D12.quest_subtitle: "A Rainha Valquíria"
-	quest.42E0EBD20C241D12.quest_desc: ["A &eSilver Dungeon&r é feita de &eAngelic Stone&r e flutua acima do terreno. Dentro moram as &evalquírias&r.", "", "Vá com armadura boa e escudo. O desafio é longo: leve comida e poções de cura.", "", "Objetivo: entrar na masmorra de prata."]
-	quest.4AF87777C727F2E1.title: "Rainha Valquíria"
-	quest.4AF87777C727F2E1.quest_desc: ["No fim do templo espera a &eValkyrie Queen&r. Quando ela cair, o Treasure Chest abre com a chave que ela deixa.", "", "O baú pode ter a &eRegeneration Stone&r (cura quem usa), armas e outros tesouros.", "", "Objetivo: derrotar a Rainha Valquíria."]
-	quest.12F7B2FDB6EBBA4D.title: "Masmorra de ouro"
-	quest.12F7B2FDB6EBBA4D.quest_subtitle: "O chefe final do Aether"
-	quest.12F7B2FDB6EBBA4D.quest_desc: ["A &eGold Dungeon&r fica em uma ilha. O interior é de &eHellfire Stone&r, que só quebra depois que o chefe morre. O chefe é o &eSun Spirit&r.", "", "&cCuidado:&r leve armadura boa, comida e poções. Esta é a masmorra mais difícil.", "", "Objetivo: entrar na masmorra de ouro."]
-	quest.2696EF3E0D6E89B7.title: "Espírito do Sol"
-	quest.2696EF3E0D6E89B7.quest_desc: ["O &eSun Spirit&r é o chefe final do Aether e solta fogo em você. Ele só leva dano quando está &acongelado&r: o jogo avisa na tela quando for a hora de bater.", "", "No baú do fim ficam a &ePhoenix Armor&r e o &eEnchanted Gravitite&r.", "", "Objetivo: derrotar o Espírito do Sol."]
-	quest.12837178E917598E.title: "Dormir no céu"
-	quest.12837178E917598E.quest_desc: ["Faça uma &eSkyroot Bed&r (lã mais tábuas de skyroot; aperte &eR&r no item no JEI). Ela só pula a noite se você dormir de noite.", "", "De dia, ela só marca o seu ponto de volta no Aether. Não dá para dormir com monstro por perto.", "", "Objetivo: dormir no Aether."]
-	quest.31D66D09635F63A8.title: "Armadura de fênix"
-	quest.31D66D09635F63A8.quest_desc: ["A &ePhoenix Armor&r vem do baú da masmorra de ouro. Com as 5 peças, você fica &aresistente ao fogo&r e nada na lava.", "", "&cCuidado:&r em contato com a água, a armadura vira obsidiana.", "", "Objetivo: conseguir a armadura de fênix."]
+	quest.57C811566B034B09.quest_desc: ["A &eAernuvem Azul&r é uma nuvem azul pálida perto do chão. Ela é muito elástica e ajuda a alcançar lugares altos.", "", "Objetivo: olhar uma Aernuvem Azul."]
 	quest.621DB70B35FFD020.title: "Vila do Aether"
 	quest.621DB70B35FFD020.quest_subtitle: "Aether Villages"
-	quest.621DB70B35FFD020.quest_desc: ["Pelas ilhas do Aether tem uma &ecidadela&r grande, com moradores e baús.", "", "Objetivo: achar a cidadela do Aether."]
+	quest.621DB70B35FFD020.quest_desc: ["O addon Aether Villages põe uma &ecidadela&r grande, com moradores e baús, nas ilhas do Aether.", "", "Objetivo: achar a cidadela do Aether."]
+	quest.5B24BEC0B570ADC2.title: "Masmorra de bronze"
+	quest.5B24BEC0B570ADC2.quest_subtitle: "Primeira masmorra"
+	quest.5B24BEC0B570ADC2.quest_desc: ["A &eMasmorra de Bronze&r é a primeira do Aether. O chefe é o &eSlider&r.", "", "&cCuidado:&r as salas têm armadilhas. Leve armadura boa, comida e uma picareta.", "", "Objetivo: entrar na masmorra de bronze."]
+	quest.3B59C0915AC3B81C.title: "Slider"
+	quest.3B59C0915AC3B81C.quest_desc: ["O &eSlider&r é um bloco gigante que desliza pela sala. Se você bater com o item errado, o jogo avisa: troque de ferramenta.", "", "Saia do caminho quando ele avançar. Ele solta a &eChave de Bronze&r. Use a chave no &eBaú do Tesouro&r da masmorra.", "", "Objetivo: derrotar o Slider."]
+	quest.242726B82D0C75B9.title: "Martelo dos deuses"
+	quest.242726B82D0C75B9.quest_desc: ["O &eMartelo de Kingbdogz&r pode ser achado na Masmorra de Bronze. Ele atira projéteis pesados nos bichos.", "", "Objetivo: ter o martelo."]
+	quest.42E0EBD20C241D12.title: "Masmorra de prata"
+	quest.42E0EBD20C241D12.quest_subtitle: "A Rainha Valquíria"
+	quest.42E0EBD20C241D12.quest_desc: ["A &eMasmorra de Prata&r fica depois da de bronze. Antes, pegue a &eLança de Valquíria&r na Masmorra de Bronze.", "", "Vá com armadura boa e escudo. O desafio é longo: leve comida e poções de cura.", "", "Objetivo: entrar na masmorra de prata."]
+	quest.4AF87777C727F2E1.title: "Rainha Valquíria"
+	quest.4AF87777C727F2E1.quest_desc: ["No fim da masmorra espera a &eRainha Valquíria&r. Quando ela cair, deixa a &eChave de Prata&r, que abre o Baú do Tesouro.", "", "A masmorra tem a &ePedra de Regeneração&r, que cura quem a usa, e equipamento de Valquíria.", "", "Objetivo: derrotar a Rainha Valquíria."]
+	quest.12F7B2FDB6EBBA4D.title: "Masmorra de ouro"
+	quest.12F7B2FDB6EBBA4D.quest_subtitle: "O chefe final do Aether"
+	quest.12F7B2FDB6EBBA4D.quest_desc: ["A &eMasmorra de Ouro&r é a última do Aether. O chefe é o &eEspírito do Sol&r.", "", "&cCuidado:&r leve armadura boa, comida e poções. Esta é a masmorra mais difícil.", "", "Objetivo: entrar na masmorra de ouro."]
+	quest.2696EF3E0D6E89B7.title: "Espírito do Sol"
+	quest.2696EF3E0D6E89B7.quest_desc: ["O &eEspírito do Sol&r é o chefe final do Aether e atira cristais de fogo e de gelo. Ele só leva dano quando está &acongelado&r: o jogo avisa na tela quando for a hora de bater.", "", "Ele solta a &eChave de Ouro&r e o &eAltar do Sol&r, que controla a hora do dia. Na masmorra há peças da Armadura de Fênix.", "", "Objetivo: derrotar o Espírito do Sol."]
+	quest.12837178E917598E.title: "Dormir no céu"
+	quest.12837178E917598E.quest_desc: ["Enquanto o Espírito do Sol vive, o Aether fica em dia eterno. Depois da luta, a noite volta.", "", "A &eCama de Skyroot&r (lã e tábuas de skyroot; aperte &eR&r no item no JEI) só pula a noite se você dormir de noite. De dia, ela só marca o seu ponto de volta. Não dá para dormir com monstro por perto.", "", "Objetivo: dormir no Aether."]
+	quest.31D66D09635F63A8.title: "Armadura de fênix"
+	quest.31D66D09635F63A8.quest_desc: ["A &eArmadura de Fênix&r vem da Masmorra de Ouro. Com o conjunto completo, você fica &aresistente ao fogo&r e nada na lava.", "", "&cCuidado:&r ficar na água por tempo suficiente transforma a armadura em obsidiana.", "", "Objetivo: conseguir a armadura de fênix."]
 	quest.559ABC4DFFB484C5.title: "Armadura de Moa"
 	quest.559ABC4DFFB484C5.quest_subtitle: "Protect Your Moa"
-	quest.559ABC4DFFB484C5.quest_desc: ["O seu &eMoa&r pode usar armadura. Ela vai de couro até Gravitita.", "", "Objetivo: fazer 1 armadura de Moa de ferro."]
+	quest.559ABC4DFFB484C5.quest_desc: ["O addon &eProtect Your Moa&r deixa a sua moa usar armadura. Ela vai de couro até Gravitita.", "", "Aperte &eR&r na armadura no JEI para ver o que ela leva.", "", "Objetivo: fazer 1 Armadura de Ferro para Moas."]
+	quest.50DB4FE414D079B8.title: "Moa de gravitita"
+	quest.50DB4FE414D079B8.quest_subtitle: "Protect Your Moa"
+	quest.50DB4FE414D079B8.quest_desc: ["A &eArmadura de Gravitita para Moas&r protege e ainda &eaumenta os pulos&r que a moa consegue dar.", "", "Objetivo: fazer 1 Armadura de Gravitita para Moas."]
 	quest.65A01EDAAD56EC3F.title: "Luvas do crepúsculo"
 	quest.65A01EDAAD56EC3F.quest_subtitle: "Umbral Skies"
-	quest.65A01EDAAD56EC3F.quest_desc: ["O &eUmbral Skies&r faz luvas do Aether com materiais da &eTwilight Forest&r.", "", "Objetivo: fazer 1 par de luvas de Ironwood."]
+	quest.65A01EDAAD56EC3F.quest_desc: ["O addon &eUmbral Skies&r liga o Aether à &eTwilight Forest&r. Ele cria luvas, acessórios das armaduras da Twilight Forest.", "", "Aperte &eR&r nas Ironwood Gloves no JEI para ver o que elas levam.", "", "Objetivo: fazer 1 par de Ironwood Gloves."]
+	quest.56E2C750EA756959.title: "Luvas de Steeleaf"
+	quest.56E2C750EA756959.quest_subtitle: "Umbral Skies"
+	quest.56E2C750EA756959.quest_desc: ["As &eSteeleaf Gloves&r são o acessório do conjunto de Steeleaf, outra armadura da Twilight Forest.", "", "Objetivo: fazer 1 par de Steeleaf Gloves."]
+	quest.47DE8CCDED40F036.title: "Troféu do Slider"
+	quest.47DE8CCDED40F036.quest_subtitle: "Umbral Skies"
+	quest.47DE8CCDED40F036.quest_desc: ["O &eUmbral Skies&r cria troféus de enfeite dos chefes do Aether. O &eSlider Trophy&r é o do Slider.", "", "Aperte &eR&r ou &eU&r no troféu no JEI para ver como conseguir.", "", "Objetivo: ter 1 Slider Trophy."]
 	chapter.0FE52597AAC5D12A.title: "Deep Aether"
 	chapter.0FE52597AAC5D12A.chapter_subtitle: ["Mais biomas, bichos e uma masmorra nova no Aether"]
 	quest.2831C726BF3D218F.title: "O que é o Deep Aether"
 	quest.2831C726BF3D218F.quest_subtitle: "Comece por aqui"
 	quest.2831C726BF3D218F.quest_desc: ["{image:deep_aether:textures/item/skyjade.png width:32 height:32 align:center}", "O &eDeep Aether&r acrescenta ao Aether &ebiomas novos&r, bichos, um metal (a &eJade Celeste&r, ou skyjade), uma masmorra de latão e armaduras.", "", "Tudo fica no mesmo mundo do Aether: entre pelo mesmo portal.", "", "Quando terminar de ler, clique em &aConcluir&r."]
 	quest.7F196CDEA0EFD4D5.title: "Explorar o Aether"
-	quest.7F196CDEA0EFD4D5.quest_desc: ["Ande pelo Aether e visite 10 biomas: os 4 de skyroot do Aether original (floresta, bosque, prado e mata) e 6 do Deep Aether (Floresta Brilhariso, Campos de Lavandérea, Floresta Brilhariso Azul, Floresta Brilhariso Mítica, Pântano Venenoso e Colinas Douradas).", "", "O jogo avisa quando você entra em um bioma novo. Ao completar a lista, sai a conquista &aAtrações Paradisíacas&r.", "", "Objetivo: visitar todos os biomas do Aether."]
+	quest.7F196CDEA0EFD4D5.quest_desc: ["Ande pelo Aether e visite todos os biomas: os de skyroot do Aether original (Floresta, Bosque, Campo e Mata de Skyroot) e os do Deep Aether (Floresta Brilhariso, Campos de Lavandérea, Floresta Brilhariso Azul, Floresta Brilhariso Mítica e Bosque Dourado).", "", "Ao completar a lista, sai a conquista &aAtrações Paradisíacas&r.", "", "Objetivo: visitar todos os biomas do Aether."]
 	quest.57D7ED8E6B610148.title: "Floresta Aerglow"
-	quest.57D7ED8E6B610148.quest_desc: ["A &eFloresta Brilhariso&r (aerglow forest) é um dos biomas novos do Deep Aether. O nome dela aparece na tela quando você entra.", "", "Objetivo: visitar a Floresta Brilhariso."]
+	quest.57D7ED8E6B610148.quest_desc: ["A &eFloresta Brilhariso&r é um dos biomas novos do Deep Aether. O chão é de &eGrama Brilhariso&r, uma grama mais azulada.", "", "Objetivo: visitar a Floresta Brilhariso."]
 	quest.30A755191D2B2734.title: "Codorna"
-	quest.30A755191D2B2734.quest_desc: ["A &ecodorna&r é a galinha do Aether. Ela solta &ecodorna crua&r e bota &eovos de codorna&r, que dá para comer.", "", "Chegue perto de uma e olhe para ela.", "", "Objetivo: olhar uma codorna."]
+	quest.30A755191D2B2734.quest_desc: ["A &eCodorna&r é a galinha do Aether. Ela solta &eCodorna Crua&r, que assada restaura mais fome, e bota &eOvos de Codorna&r, que dá para comer.", "", "Objetivo: olhar uma codorna."]
 	quest.3DD8B31C11C50716.title: "Skyjade"
 	quest.3DD8B31C11C50716.quest_subtitle: "Metal novo"
-	quest.3DD8B31C11C50716.quest_desc: ["O &eMinério de Jade Celeste&r fica dentro das ilhas, na pedra (holystone). Quebre com picareta de &eferro&r ou melhor: ele solta a &eJade Celeste&r direto, sem fornalha.", "", "Se não achar, aperte &eU&r na Jade Celeste no JEI para ver de onde ela vem.", "", "Objetivo: 4 Jades Celestes."]
+	quest.3DD8B31C11C50716.quest_desc: ["O &eMinério de Jade Celeste&r é raro. Quebre com picareta de &eferro&r ou melhor para ele soltar a &eJade Celeste&r.", "", "Se não achar, aperte &eU&r na Jade Celeste no JEI para ver de onde ela vem.", "", "Objetivo: 4 Jades Celestes."]
 	quest.542A67A65B15B7CB.title: "Ferramentas de skyjade"
-	quest.542A67A65B15B7CB.quest_desc: ["A picareta de Jade Celeste minera pedra mais rápido que a de diamante, mas fica mais lenta conforme gasta.", "", "Aperte &eR&r na Picareta de Jade Celeste no JEI para ver a receita. Ela usa Jade Celeste e gravetos de skyroot.", "", "Objetivo: fazer a Picareta de Jade Celeste."]
+	quest.542A67A65B15B7CB.quest_desc: ["A Picareta de Jade Celeste minera pedra mais rápido que a de diamante, mas fica mais lenta conforme gasta.", "", "Aperte &eR&r na Picareta de Jade Celeste no JEI para ver o que ela leva.", "", "Objetivo: fazer a Picareta de Jade Celeste."]
 	quest.0B12964C4A1AD629.title: "Armadura de skyjade"
-	quest.0B12964C4A1AD629.quest_desc: ["O Peitoral de Jade Celeste protege muito, mas tem pouca durabilidade e protege menos conforme gasta.", "", "Aperte &eR&r no item para ver a receita.", "", "Objetivo: fazer o Peitoral de Jade Celeste."]
+	quest.0B12964C4A1AD629.quest_desc: ["O Peitoral de Jade Celeste protege muito, mas tem pouca durabilidade e protege menos conforme se gasta.", "", "Aperte &eR&r no item para ver a receita.", "", "Objetivo: fazer o Peitoral de Jade Celeste."]
 	quest.5956B3C533CEE9A6.title: "Masmorra de latão"
 	quest.5956B3C533CEE9A6.quest_subtitle: "A masmorra do Deep Aether"
-	quest.5956B3C533CEE9A6.quest_desc: ["A &eMasmorra de Latão&r fica nas &enuvens&r, bem no alto do Aether. O chefe dela é o &eOlho da Tempestade&r.", "", "&cCuidado:&r leve armadura boa, comida e poções. Sem isso, é fácil morrer lá dentro.", "", "Objetivo: entrar na Masmorra de Latão."]
+	quest.5956B3C533CEE9A6.quest_desc: ["A &eMasmorra de Latão&r é a masmorra que o Deep Aether acrescenta ao Aether. O chefe dela é o &eOlho da Tempestade&r.", "", "&cCuidado:&r leve armadura boa, comida e poções. Sem isso, é fácil morrer lá dentro.", "", "Objetivo: entrar na Masmorra de Latão."]
 	quest.674E72ACE183B902.title: "Chefe da tempestade"
-	quest.674E72ACE183B902.quest_desc: ["Vença o &eOlho da Tempestade&r, o chefe da masmorra. Ele solta a &eChave de Latão&r, que abre o baú do tesouro.", "", "A conquista que o jogo marca se chama &aRei da Tempestade&r.", "", "Objetivo: vencer o Olho da Tempestade."]
+	quest.674E72ACE183B902.quest_desc: ["Vença o &eOlho da Tempestade&r, o chefe da masmorra. Ele solta a &eChave de Latão&r, que abre o &eBaú do Tesouro de Latão&r.", "", "O jogo marca a conquista &aRei da Tempestade&r.", "", "Objetivo: vencer o Olho da Tempestade."]
 	quest.096E9BF5B9C27E95.title: "Armadura de tempestade"
-	quest.096E9BF5B9C27E95.quest_desc: ["A armadura da tempestade vem em um baú da masmorra ou do molde de ferraria com uma &eChapa de Aço dos Ventos&r e uma peça de Jade Celeste.", "", "Ela segura quase toda a repulsão que você sofreria e empurra quem te ataca.", "", "Aperte &eR&r no Peitoral da Tempestade para ver como se faz.", "", "Objetivo: ter o Peitoral da Tempestade."]
+	quest.096E9BF5B9C27E95.quest_desc: ["A armadura da tempestade é uma melhoria de uma peça de Jade Celeste, feita em uma mesa de ferraria com o &eMolde de Ferraria&r da tempestade e uma &eChapa de Aço dos Ventos&r.", "", "Ela nega quase toda a repulsão que você sofreria e empurra quem te ataca.", "", "Aperte &eR&r no Peitoral da Tempestade no JEI para ver como se faz.", "", "Objetivo: ter o Peitoral da Tempestade."]
 	quest.4B3694B4AC096C04.title: "Lingote de stratus"
 	quest.4B3694B4AC096C04.quest_subtitle: "O metal final"
-	quest.4B3694B4AC096C04.quest_desc: ["O &eLingote de Stratus&r é o metal final. Ele leva 5 &eaeronuvens cromáticas&r, 1 gravitita, 1 gema de zanita, 1 fragmento de ambrosia e 1 Jade Celeste.", "", "A aeronuvem cromática sai de uma &eAeronuvem Esterlina&r encantada no altar (Altar do Aether). Aperte &eR&r no lingote para ver tudo.", "", "Objetivo: 1 Lingote de Stratus."]
+	quest.4B3694B4AC096C04.quest_desc: ["O &eLingote de Stratus&r é o metal final. Ele é feito de &eFragmentos de Stratus&r e Gravitita, e a &eAeronuvem Cromática&r também entra na receita.", "", "Os Fragmentos vêm dos &eDetritos Divinos&r, achados raramente dentro de nuvens. A Aeronuvem Cromática sai de uma &eAeronuvem Esterlina&r (alta, perto do limite de altura) encantada no Altar. Aperte &eR&r no lingote no JEI para ver tudo.", "", "Objetivo: 1 Lingote de Stratus."]
 	quest.09EF8A67F65FCE6C.title: "Armadura de stratus"
-	quest.09EF8A67F65FCE6C.quest_desc: ["A armadura de stratus é um upgrade da armadura de gravitita. Você usa a peça de gravitita, o Lingote de Stratus e o &eMolde de Ferraria de Stratus&r em uma mesa de ferraria.", "", "O molde fica em Masmorras de Ouro. A conquista &aCubra-me de Nuvens&r pede as 4 peças.", "", "Objetivo: ter a armadura de stratus completa."]
+	quest.09EF8A67F65FCE6C.quest_desc: ["A armadura de Stratus é uma melhoria da armadura de Gravitita. Em uma mesa de ferraria, junte a peça de Gravitita, o Lingote de Stratus e o &eMolde de Ferraria&r de Stratus.", "", "O molde fica nas Masmorras de Ouro do Aether. Com o conjunto completo, a conquista &aCubra-me de Nuvens&r sai.", "", "Objetivo: ter a armadura de stratus completa."]
 	quest.23FA6A5331A3ABB8.title: "Campeão do Aether"
 	quest.23FA6A5331A3ABB8.quest_subtitle: "Fim do Deep Aether"
-	quest.23FA6A5331A3ABB8.quest_desc: ["A conquista &aCampeão do Aether&r pede vencer &etodos os chefes do Aether sem levar nenhum golpe&r: Slider, Olho da Tempestade, Valquíria Rainha e Espírito do Sol.", "", "Vá bem preparado e use escudo.", "", "Objetivo: virar campeão do Aether."]
+	quest.23FA6A5331A3ABB8.quest_desc: ["A conquista &aCampeão do Aether&r pede derrotar &etodos os chefes do Aether sem sofrer nenhum ataque&r.", "", "Vá bem preparado e use escudo.", "", "Objetivo: virar campeão do Aether."]
 	chapter.58CDF0B4C55394C9.title: "Twilight Forest"
 	chapter.58CDF0B4C55394C9.chapter_subtitle: ["Chefes em ordem: cada um libera a próxima região"]
 	quest.4CF77308F69DB2E6.title: "O que é a Twilight Forest"
 	quest.4CF77308F69DB2E6.quest_subtitle: "Comece por aqui"
 	quest.4CF77308F69DB2E6.quest_desc: ["{image:twilightforest:textures/item/naga_scale.png width:32 height:32 align:center}", "A &eTwilight Forest&r é uma floresta em eterno pôr do sol, cheia de &eestruturas&r, bichos novos e &echefes&r em sequência.", "", "Algumas estruturas têm uma &ebarreira mágica&r: você precisa vencer o chefe anterior para abrir. Siga a ordem deste capítulo.", "", "&cLeve comida, cama e armadura: é fácil se perder.&r", "", "Quando terminar de ler, clique em &aConcluir&r."]
 	quest.7F94D60B33668C50.title: "Entrar no crepúsculo"
-	quest.7F94D60B33668C50.quest_desc: ["Faça uma poça de &eágua&r em um buraco no chão, com terra em volta, e coloque &eflores&r ou plantas em volta. Depois jogue um &ediamante&r na água (tecla &eQ&r).", "", "Se o portal não abrir, o jogo avisa na tela: confira se a poça está cercada.", "", "Objetivo: entrar na Twilight Forest."]
+	quest.7F94D60B33668C50.quest_desc: ["Faça uma poça de &eágua&r em um buraco no chão, com &eterra&r em volta, e coloque &eflores&r, grama ou outras plantas ao redor. Depois jogue um &ediamante&r na água (tecla &eQ&r).", "", "Se o portal não abrir, confira se a água está cercada de terra e se há plantas em volta.", "", "Objetivo: entrar na Twilight Forest."]
 	quest.2C80CC49B4FBC637.title: "Livro da cozinha do crepúsculo"
 	quest.2C80CC49B4FBC637.quest_subtitle: "Tutorial do Twilight Delight"
 	quest.2C80CC49B4FBC637.quest_desc: ["O livro do &eTwilight Delight&r ensina as comidas feitas com o que você acha na Twilight Forest.", "", "Pegue o seu como prêmio desta missão. Clique em &aConcluir&r."]
 	quest.77375CC947BC0956.title: "Colinas ocas"
-	quest.77375CC947BC0956.quest_desc: ["As &eColinas Ocas&r (pequena, média e grande) são montes de terra com uma entrada. Comece pela &eColina Oca Pequena&r.", "", "Entre e explore por dentro.", "", "Objetivo: entrar em uma Colina Oca Pequena."]
+	quest.77375CC947BC0956.quest_desc: ["As &eColinas Ocas&r (pequena, média e grande) são montes de terra com uma entrada, escondidos na floresta. Comece pela &eColina Oca Pequena&r.", "", "Entre e explore por dentro: há baús e monstros.", "", "Objetivo: entrar em uma Colina Oca Pequena."]
 	quest.7D5D10F15C5BC10E.title: "Ironwood"
-	quest.7D5D10F15C5BC10E.quest_desc: ["{image:twilightforest:textures/item/ironwood_ingot.png width:32 height:32 align:center}", "A &eBarra de Madeira-Ferro&r (ironwood) é o primeiro metal da floresta. Você faz ela na fornalha com &eMadeira-ferro bruta&r.", "", "Aperte &eR&r na barra para ver a receita completa.", "", "Objetivo: 4 Barras de Madeira-Ferro."]
+	quest.7D5D10F15C5BC10E.quest_desc: ["{image:twilightforest:textures/item/ironwood_ingot.png width:32 height:32 align:center}", "O &eLingote de Madeira de Ferro&r (ironwood) é o primeiro metal da floresta. Você faz ele na fornalha com &eMadeira de Ferro Bruta&r, que aparece em baús de poços da floresta.", "", "Aperte &eR&r no lingote para ver a receita completa.", "", "Objetivo: 4 Lingotes de Madeira de Ferro."]
 	quest.6013E76D290A8B55.title: "Equipamento de viajante"
-	quest.6013E76D290A8B55.quest_desc: ["A &earmadura de viajante&r (Traveller's) é feita com couro curtido (&eTanned Leather&r) e fio.", "", "Aperte &eR&r em Traveller's Boots para ver a receita.", "", "Objetivo: fazer uma peça de equipamento de viajante."]
+	quest.6013E76D290A8B55.quest_desc: ["O &eequipamento do viajante&r é feito com &eCouro Curtido&r. Você faz o couro deixando &eCouro Tratado&r secar em um &eVaral de Secagem&r.", "", "Aperte &eR&r nas &eBotas do Viajante&r para ver a receita.", "", "Objetivo: fazer uma peça do equipamento do viajante."]
 	quest.0251A3CB7BE19B4E.title: "Corvo"
-	quest.0251A3CB7BE19B4E.quest_desc: ["O &eCorvo&r é um pássaro da floresta. Ele solta &epenas de corvo&r, usadas no mapa mágico.", "", "Objetivo: olhar um corvo."]
+	quest.0251A3CB7BE19B4E.quest_desc: ["O &eCorvo&r é um pássaro da floresta. Ele solta &ePenas de Corvo&r, usadas no Foco de Mapa Mágico.", "", "Objetivo: olhar um corvo."]
 	quest.123F169534945439.title: "Pena de corvo"
-	quest.123F169534945439.quest_desc: ["Derrote corvos para pegar uma &ePena de Corvo&r.", "", "Objetivo: 1 Pena de Corvo."]
+	quest.123F169534945439.quest_desc: ["Derrote um corvo para pegar uma &ePena de Corvo&r.", "", "Objetivo: 1 Pena de Corvo."]
 	quest.340B94694F7C5160.title: "Torchberries"
-	quest.340B94694F7C5160.quest_desc: ["As &eBagas de Tocha&r (torchberries) crescem em plantas da floresta e brilham. Colha da planta.", "", "Objetivo: 1 Baga de Tocha."]
+	quest.340B94694F7C5160.quest_desc: ["As &eBagalumes&r (torchberries) são frutos que crescem em uma planta da floresta. Colha da planta.", "", "Objetivo: 1 Bagalumes."]
 	quest.696945016EC617E4.title: "Foco do mapa"
-	quest.696945016EC617E4.quest_desc: ["{image:twilightforest:textures/item/magic_map_focus.png width:32 height:32 align:center}", "O &eFoco do Mapa Mágico&r leva 1 pena de corvo, 1 baga de tocha e 1 pó de glowstone. É só juntar os três na bancada de trabalho.", "", "Objetivo: fazer o Foco do Mapa Mágico."]
+	quest.696945016EC617E4.quest_desc: ["{image:twilightforest:textures/item/magic_map_focus.png width:32 height:32 align:center}", "O &eFoco de Mapa Mágico&r leva 1 &ePena de Corvo&r, 1 &eBagalumes&r e 1 &epó de glowstone&r. É só juntar os três na bancada de trabalho.", "", "Objetivo: fazer o Foco de Mapa Mágico."]
 	quest.3C11C6E6C0EA5EDF.title: "Mapa mágico"
 	quest.3C11C6E6C0EA5EDF.quest_subtitle: "Ache os chefes"
-	quest.3C11C6E6C0EA5EDF.quest_desc: ["O &eMapa Mágico&r ajuda a &eachar as estruturas&r da floresta. Faça com o foco no meio e 8 papéis em volta (aperte &eR&r no mapa para ver).", "", "Segure o mapa e ande: ele vai se preenchendo.", "", "Objetivo: fazer o Mapa Mágico."]
+	quest.3C11C6E6C0EA5EDF.quest_desc: ["O &eMapa Mágico&r mostra a região da floresta no mapa. Faça com o foco no meio e 8 papéis em volta (aperte &eR&r no mapa para ver).", "", "Segure o mapa e ande: ele vai se preenchendo.", "", "Objetivo: fazer o Mapa Mágico."]
 	quest.66E0B669D7B60F75.title: "Pátio da Naga"
 	quest.66E0B669D7B60F75.quest_desc: ["Use o mapa para achar o &ePátio da Naga&r, uma área aberta na floresta onde vive o chefe.", "", "Objetivo: chegar ao Pátio da Naga."]
 	quest.7DF21F3AFD83BEBE.title: "Naga"
 	quest.7DF21F3AFD83BEBE.quest_subtitle: "Chefe 1"
-	quest.7DF21F3AFD83BEBE.quest_desc: ["A &eNaga&r é uma cobra gigante. Fique longe do corpo dela e bata quando ela passar.", "", "Ela solta &eEscamas da Naga&r, que abrem a barreira da torre do Lich.", "", "Objetivo: derrotar a Naga."]
+	quest.7DF21F3AFD83BEBE.quest_desc: ["A &eNaga&r é uma cobra gigante e mora no pátio. Leve armadura boa e comida.", "", "Ela solta &eEscamas de Naga&r, que deixam você passar pela barreira mágica da torre do Lich.", "", "Objetivo: derrotar a Naga."]
 	quest.015FE3E52C62267B.title: "Armadura de naga"
-	quest.015FE3E52C62267B.quest_desc: ["Com as escamas você faz a &eTúnica de Escama da Naga&r e as &eCalças de Escama da Naga&r.", "", "Aperte &eR&r em cada peça para ver a receita.", "", "Objetivo: fazer a túnica e as calças de Escama da Naga."]
+	quest.015FE3E52C62267B.quest_desc: ["Com as escamas você faz a &eTúnica de Escamas de Naga&r e as &eCalças de Escamas de Naga&r.", "", "Aperte &eR&r em cada peça para ver a receita.", "", "Objetivo: fazer a túnica e as calças de Escamas de Naga."]
+	quest.79281336E125BEF7.title: "Luvas de naga"
+	quest.79281336E125BEF7.quest_subtitle: "Umbral Skies"
+	quest.79281336E125BEF7.quest_desc: ["O mod &eUmbral Skies&r liga a Twilight Forest ao Aether: ele cria &eluvas&r para cada armadura da floresta. Elas vão no espaço de luvas do Aether.", "", "As &eNaga Scale Gloves&r levam 2 &eEscamas de Naga&r. Aperte &eR&r nelas para ver o desenho.", "", "Objetivo: fazer as Naga Scale Gloves."]
 	quest.77E5A11F48E89C49.title: "Torre do Lich"
 	quest.77E5A11F48E89C49.quest_desc: ["A &eTorre do Lich&r é alta e tem uma barreira mágica. Com a Escama da Naga você passa. Suba até o topo.", "", "Objetivo: chegar à Torre do Lich."]
 	quest.4354333ECF296039.title: "Lich"
 	quest.4354333ECF296039.quest_subtitle: "Chefe 2"
-	quest.4354333ECF296039.quest_desc: ["O &eLich&r mora no topo da torre.", "", "&cPerigo:&r ele ataca de longe e chama ajudantes.", "", "Ele solta um &ecetro&r. Os cetros protegem de perigos de outras regiões: os mosquitos do pântano, a escuridão da floresta negra e o frio da floresta de neve.", "", "Objetivo: derrotar o Lich."]
+	quest.4354333ECF296039.quest_desc: ["O &eLich&r mora no topo da torre.", "", "&cPerigo:&r ele ataca de longe e chama ajudantes.", "", "Ele solta &ecetros&r. Segundo o jogo, eles ajudam contra os mosquitos venenosos do Pântano, a escuridão da Floresta Escura e o frio da Floresta Nevada.", "", "Objetivo: derrotar o Lich."]
 	quest.2F95DFA5385F8875.title: "Quatro cetros"
-	quest.2F95DFA5385F8875.quest_desc: ["Junte os &equatro cetros&r: do Crepúsculo, da Drenagem de Vida, Zumbi e da Fortificação.", "", "O Lich solta um deles. Aperte &eU&r em cada cetro para ver de onde vem.", "", "Objetivo: ter os quatro cetros."]
+	quest.2F95DFA5385F8875.quest_desc: ["Junte os &equatro cetros&r: o Cetro do Crepúsculo, o Cetro Vampírico, o Cetro Zumbi e o Cetro da Fortificação.", "", "Eles saem do Lich. Aperte &eU&r em cada cetro para ver o que ele faz.", "", "Objetivo: ter os quatro cetros."]
 	quest.6EDAED69269DE6BC.title: "Labirinto do minotauro"
 	quest.6EDAED69269DE6BC.quest_subtitle: "No pântano"
-	quest.6EDAED69269DE6BC.quest_desc: ["O &eLabirinto&r fica no pântano, embaixo da terra, e é feito de pedra. Leve tochas para não se perder.", "", "Objetivo: entrar no Labirinto."]
+	quest.6EDAED69269DE6BC.quest_desc: ["O &eLabirinto&r fica no &ePântano&r e é feito de pedra de labirinto. Leve tochas para não se perder.", "", "Objetivo: entrar no Labirinto."]
 	quest.2F2717F37FD27C1D.title: "Minoshroom"
 	quest.2F2717F37FD27C1D.quest_subtitle: "Chefe 3"
-	quest.2F2717F37FD27C1D.quest_desc: ["No fundo do labirinto vive o &eMinogumelo&r (Minoshroom), um minotauro de cogumelo.", "", "Ele solta o &eEstrogonofe de Carne&r e às vezes o Machado de Minotauro de Diamante.", "", "Objetivo: derrotar o Minogumelo."]
+	quest.2F2717F37FD27C1D.quest_desc: ["No fundo do labirinto vive o &eMinogumelo&r (Minoshroom), um minotauro de cogumelo.", "", "Ele solta o &eEstrogonofe de Minotauro&r e o &eMachado de Minotauro de Diamante&r.", "", "Objetivo: derrotar o Minogumelo."]
 	quest.707D54F645603EFE.title: "Mesa de desmontar"
-	quest.707D54F645603EFE.quest_desc: ["A &eBancada de Desfabricação&r (Uncrafting Table) desfaz itens e devolve os materiais. Ela também recria, repara e passa encantamento entre peças.", "", "Para fazer, você precisa de um &eFoco do Mapa de Labirinto&r, que o Minogumelo às vezes solta.", "", "Objetivo: fazer a Bancada de Desfabricação."]
+	quest.707D54F645603EFE.quest_desc: ["A &eBancada de Trabalho de Desfabricação&r (Uncrafting Table) desfaz itens fabricados e devolve os materiais.", "", "A receita pede um &eFoco de Mapa de Labirinto&r, que aparece em baús do Labirinto e da Fortaleza do Cavaleiro e com os minotauros.", "", "Objetivo: fazer a Bancada de Trabalho de Desfabricação."]
 	quest.4E6A33EFDA8310FC.title: "Estrogonofe de Meef"
-	quest.4E6A33EFDA8310FC.quest_desc: ["O &eEstrogonofe de Carne&r (Meef Stroganoff) é solto pelo Minogumelo.", "", "Comer ele prepara o corpo para o calor do &ePântano de Fogo&r. A conquista se chama &aO Poderoso Estrogonofe&r.", "", "Objetivo: ter um Estrogonofe de Carne."]
+	quest.4E6A33EFDA8310FC.quest_desc: ["O &eEstrogonofe de Minotauro&r (Meef Stroganoff) é solto pelo Minogumelo.", "", "Comer ele prepara o corpo para o calor do &ePântano de Fogo&r. A conquista se chama &aO Poderoso Estrogonofe&r.", "", "Objetivo: ter um Estrogonofe de Minotauro."]
 	quest.006DF76D6E065DD8.title: "Covil da Hidra"
 	quest.006DF76D6E065DD8.quest_subtitle: "Pântano de fogo"
-	quest.006DF76D6E065DD8.quest_desc: ["O &eCovil da Hidra&r fica no &ePântano de Fogo&r. Coma o estrogonofe antes de entrar.", "", "Objetivo: chegar ao Covil da Hidra."]
+	quest.006DF76D6E065DD8.quest_desc: ["O &eCovil da Hidra&r fica no &ePântano de Fogo&r, que queima. Coma o estrogonofe antes de entrar.", "", "Objetivo: chegar ao Covil da Hidra."]
 	quest.4F3BC87AC1DE3236.title: "Hidra"
 	quest.4F3BC87AC1DE3236.quest_subtitle: "Chefe 4"
-	quest.4F3BC87AC1DE3236.quest_desc: ["A &eHidra&r é um chefe grande com várias cabeças.", "", "&cPerigo:&r o Pântano de Fogo queima. Leve comida.", "", "Ela solta &eSangue Ardente&r e costela de Hidra.", "", "Objetivo: derrotar a Hidra."]
+	quest.4F3BC87AC1DE3236.quest_desc: ["A &eHidra&r é um chefe grande com várias cabeças.", "", "&cPerigo:&r o Pântano de Fogo queima. Leve comida.", "", "Ela solta &eSangue Ardente&r e &eCostela de Hidra&r.", "", "Objetivo: derrotar a Hidra."]
 	quest.19494C781D43E575.title: "Ferramentas de fogo"
-	quest.19494C781D43E575.quest_desc: ["Com o &eSangue Ardente&r e ferro você faz a &eBarra Ardente&r (aperte &eR&r para ver). Ela vira ferramentas e armadura que queimam o inimigo.", "", "A conquista &aGalões de Sangue e Lágrimas&r pede a armadura completa e também a picareta ou a espada ardente.", "", "Objetivo: fazer o conjunto ardente."]
+	quest.19494C781D43E575.quest_desc: ["Com &eSangue Ardente&r e ferro você faz o &eLingote Ardente&r (aperte &eR&r para ver). Ele vira ferramentas e armadura ardentes.", "", "A conquista &aGalões de Sangue e Lágrimas&r pede a armadura completa e também a picareta ou a espada ardente.", "", "Objetivo: fazer o conjunto ardente."]
 	chapter.09BC14909F1011BA.title: "Twilight Forest 2: torres e gelo"
 	chapter.09BC14909F1011BA.chapter_subtitle: ["Floresta escura, neve e planaltos"]
 	quest.7E10844F4191E8D9.title: "Três caminhos"
 	quest.7E10844F4191E8D9.quest_subtitle: "Comece por aqui"
-	quest.7E10844F4191E8D9.quest_desc: ["Depois do Lich a floresta abre dois caminhos novos: a &eFloresta Sombria&r (cavaleiros e torre negra) e a &eFloresta Nevada&r (Iéti e palácio). Você pode fazer em qualquer ordem.", "", "Vencer o Ur-Ghast, a Rainha da Neve e a Hidra abre os &ePlanaltos&r.", "", "Quando terminar de ler, clique em &aConcluir&r."]
+	quest.7E10844F4191E8D9.quest_desc: ["Depois do Lich a floresta abre dois caminhos novos: a &eFloresta Escura&r (cavaleiros e Torre Sombria) e a &eFloresta Nevada&r (Iéti e palácio). Você pode fazer em qualquer ordem.", "", "Vencer o Ur-Ghast, a Rainha Gelada e a Hidra abre as &eTerras Altas&r.", "", "Quando terminar de ler, clique em &aConcluir&r."]
 	quest.728A7C850E625279.title: "Floresta escura"
-	quest.728A7C850E625279.quest_desc: ["A &eFloresta Sombria&r tem árvores escuras que bloqueiam a luz. Monstros aparecem mesmo de dia.", "", "&cLeve tochas e uma arma boa.&r", "", "Objetivo: visitar a Floresta Sombria."]
+	quest.728A7C850E625279.quest_desc: ["A &eFloresta Escura&r tem árvores escuras que bloqueiam a luz. Monstros aparecem mesmo de dia.", "", "&cLeve tochas e uma arma boa.&r", "", "Objetivo: visitar a Floresta Escura."]
 	quest.00B87525292CA9C4.title: "Fortaleza dos cavaleiros"
-	quest.00B87525292CA9C4.quest_desc: ["A &eFortaleza do Cavaleiro&r fica dentro da Floresta Sombria. Explore a floresta a pé até o jogo avisar a estrutura.", "", "Objetivo: entrar na Fortaleza do Cavaleiro."]
+	quest.00B87525292CA9C4.quest_desc: ["A &eFortaleza do Cavaleiro&r fica dentro da Floresta Escura. Explore a floresta a pé até achar a estrutura.", "", "Objetivo: entrar na Fortaleza do Cavaleiro."]
 	quest.1C944F787BC213F0.title: "Cavaleiros fantasmas"
-	quest.1C944F787BC213F0.quest_desc: ["Na fortaleza vivem os &eCavaleiros Espectrais&r, chefes que deixam um troféu. Derrote todos eles.", "", "Isso libera os aparelhos da &etorre de carminite&r (a Torre Negra).", "", "Objetivo: derrotar todos os cavaleiros espectrais."]
+	quest.1C944F787BC213F0.quest_desc: ["Na fortaleza vivem os &eCavaleiros Espectros&r (os Cavaleiros Fantasmas), chefes que deixam um troféu. Derrote todos eles.", "", "Isso faz os aparelhos da &etorre de carminita&r (a Torre Sombria) obedecerem a você.", "", "Objetivo: derrotar os Cavaleiros Espectros."]
 	quest.03D0269880C29FC4.title: "Knightmetal"
-	quest.03D0269880C29FC4.quest_desc: ["Os monstros da fortaleza deixam &eFragmentos de Armadura&r. Junte 9 deles na bancada para fazer um &eConjunto de Fragmentos de Armadura&r e leve ele ao forno.", "", "O resultado é a &eBarra de Metal de Cavaleiro&r, usada em ferramentas e armadura fortes. Aperte &eR&r na barra para ver as receitas.", "", "Objetivo: 1 barra de metal de cavaleiro."]
+	quest.03D0269880C29FC4.quest_desc: ["Os Cavaleiros Goblin e outros monstros da floresta deixam &eFragmentos de Armadura&r. Junte 9 deles na bancada para fazer um &eAmontoado de Fragmentos de Armadura&r e leve ele ao forno.", "", "O resultado é o &eLingote de Metal de Cavaleiro&r, usado em ferramentas e armadura fortes. Aperte &eR&r no lingote para ver as receitas.", "", "Objetivo: 1 Lingote de Metal de Cavaleiro."]
 	quest.512EB99E0CC8BBD3.title: "Torre escura"
-	quest.512EB99E0CC8BBD3.quest_desc: ["A &eTorre Negra&r fica no centro da Floresta Sombria e tem armadilhas dentro. Leve armadura e poções.", "", "Objetivo: chegar à Torre Negra."]
+	quest.512EB99E0CC8BBD3.quest_desc: ["A &eTorre Sombria&r fica no centro da Floresta Escura e tem armadilhas dentro. Leve armadura e poções.", "", "Objetivo: chegar à Torre Sombria."]
 	quest.42AE3B81215AE1EA.title: "Ur-Ghast"
 	quest.42AE3B81215AE1EA.quest_subtitle: "Chefe da torre escura"
-	quest.42AE3B81215AE1EA.quest_desc: ["No topo da torre, mate os ghasts que rodeiam a &eArmadilha de Ghast&r e ative ela. Isso puxa o &eUr-Ghast&r do céu.", "", "Depois de derrotar o chefe, toque nas lágrimas vermelhas dele para registrar o progresso.", "", "Objetivo: derrotar o Ur-Ghast."]
+	quest.42AE3B81215AE1EA.quest_desc: ["No topo da torre, mate os ghasts em volta da &eArmadilha de Ghast&r e ative ela. Isso puxa o &eUr-Ghast&r do céu.", "", "Depois de derrotar o chefe, toque nas &eLágrimas Ardentes&r dele para registrar o progresso.", "", "Objetivo: derrotar o Ur-Ghast."]
 	quest.3633F3AF78E9BAFE.title: "Floresta de neve"
 	quest.3633F3AF78E9BAFE.quest_desc: ["A &eFloresta Nevada&r é fria e silenciosa. Leve comida e luz.", "", "Objetivo: visitar a Floresta Nevada."]
 	quest.185EE658644746A5.title: "Caverna do Yeti"
-	quest.185EE658644746A5.quest_desc: ["A &eCaverna do Iéti&r fica na Floresta Nevada.", "", "Os &eIétis&r de dentro soltam &ePelo Ártico&r, que serve para a armadura.", "", "Objetivo: entrar na Caverna do Iéti."]
+	quest.185EE658644746A5.quest_desc: ["A &eCaverna do Iéti&r fica na Floresta Nevada.", "", "Os &eIétis&r e os Lobos-do-Inverno soltam &ePelo Ártico&r, que serve para a armadura.", "", "Objetivo: entrar na Caverna do Iéti."]
 	quest.65AB7E321EDAE3FC.title: "Yeti alfa"
 	quest.65AB7E321EDAE3FC.quest_subtitle: "Floresta de neve"
-	quest.65AB7E321EDAE3FC.quest_desc: ["Na caverna vive o &eIéti Alfa&r. Ele solta &ePelo de Iéti Alfa&r, que protege do frio da &eGeleira&r.", "", "Leve armadura e comida. Fique em movimento e bata de longe quando puder.", "", "Objetivo: derrotar o Iéti Alfa."]
+	quest.65AB7E321EDAE3FC.quest_desc: ["Na caverna vive o &eIéti Alfa&r. Ele solta &ePelo de Iéti Alfa&r, usado para forrar a armadura e se proteger do frio da &eGeleira&r.", "", "Leve armadura e comida. Fique em movimento e bata de longe quando puder.", "", "Objetivo: derrotar o Iéti Alfa."]
 	quest.38B47F8627445AE6.title: "Armadura ártica"
-	quest.38B47F8627445AE6.quest_desc: ["O &ePelo Ártico&r (dos Iétis e Lobos do Inverno) vira armadura. A &eJaqueta Ártica&r usa 8 pelos.", "", "Aperte &eR&r na jaqueta no JEI para ver o desenho na bancada.", "", "Objetivo: fazer a Jaqueta Ártica."]
+	quest.38B47F8627445AE6.quest_desc: ["O &ePelo Ártico&r (dos Iétis e Lobos-do-Inverno) vira armadura. O &ePeitoral Ártico&r usa 8 pelos.", "", "Aperte &eR&r no peitoral no JEI para ver o desenho na bancada.", "", "Objetivo: fazer o Peitoral Ártico."]
+	quest.3199C4367738400A.title: "Luvas árticas"
+	quest.3199C4367738400A.quest_subtitle: "Umbral Skies"
+	quest.3199C4367738400A.quest_desc: ["O mod &eUmbral Skies&r liga a Twilight Forest ao Aether e cria &eluvas&r para as armaduras da floresta. Elas vão no espaço de luvas do Aether.", "", "As &eArctic Mittens&r levam 2 &ePelos Árticos&r. Aperte &eR&r nelas para ver o desenho.", "", "Objetivo: fazer as Arctic Mittens."]
 	quest.4C26E28F3B465788.title: "Palácio da Aurora"
-	quest.4C26E28F3B465788.quest_desc: ["O &ePalácio Aurora&r fica na &eGeleira do Crepúsculo&r. Explore a neve a pé até o jogo avisar a estrutura.", "", "Objetivo: chegar ao Palácio Aurora."]
+	quest.4C26E28F3B465788.quest_desc: ["O &ePalácio da Aurora&r fica na &eGeleira&r. Explore a neve a pé até achar a estrutura.", "", "Objetivo: chegar ao Palácio da Aurora."]
 	quest.573A4CAC00A17F61.title: "Rainha da Neve"
 	quest.573A4CAC00A17F61.quest_subtitle: "Chefe do palácio"
-	quest.573A4CAC00A17F61.quest_desc: ["No topo do palácio está a &eRainha da Neve&r. Leve armadura boa e poções.", "", "Objetivo: derrotar a Rainha da Neve."]
+	quest.573A4CAC00A17F61.quest_desc: ["No topo do palácio está a &eRainha Gelada&r (Snow Queen). Leve armadura boa e poções.", "", "Objetivo: derrotar a Rainha Gelada."]
 	quest.0E73A5C1864DD703.title: "Planaltos"
 	quest.0E73A5C1864DD703.quest_subtitle: "Fim da chuva ácida"
-	quest.0E73A5C1864DD703.quest_desc: ["Matar o &eUr-Ghast&r, a &eRainha da Neve&r e a &eHidra&r limpa a chuva ácida e abre os &ePlanaltos do Crepúsculo&r.", "", "Objetivo: abrir os Planaltos."]
+	quest.0E73A5C1864DD703.quest_desc: ["Matar o &eUr-Ghast&r, a &eRainha Gelada&r e a &eHidra&r acaba com a chuva ácida e prepara você para as &eTerras Altas&r.", "", "Objetivo: abrir os Planaltos."]
 	quest.11B69C65D97E4BE0.title: "Cavernas dos trolls"
-	quest.11B69C65D97E4BE0.quest_desc: ["As &eCavernas dos Trolls&r ficam nos Planaltos do Crepúsculo. Lá vivem os &eTrolls&r.", "", "Mate um troll para ganhar os &eFeijões Mágicos&r.", "", "Objetivo: entrar em uma Caverna dos Trolls."]
+	quest.11B69C65D97E4BE0.quest_desc: ["As &eCavernas dos Trolls&r ficam nas Terras Altas. Lá vivem os &eTrolls&r.", "", "Mate um troll para ganhar &eFeijões Mágicos&r.", "", "Objetivo: entrar em uma Caverna dos Trolls."]
 	quest.499C47962114DE93.title: "Pé de feijão"
-	quest.499C47962114DE93.quest_desc: ["Use os &eFeijões Mágicos&r no solo luminoso embaixo das nuvens. Um &ePé de Feijão Enorme&r cresce e leva você até as nuvens.", "", "Objetivo: subir o Pé de Feijão."]
+	quest.499C47962114DE93.quest_desc: ["Use os &eFeijões Mágicos&r no solo luminoso embaixo das nuvens. Um pé de feijão enorme cresce e leva você até as nuvens.", "", "Objetivo: subir o Pé de Feijão."]
 	quest.0657CB30CAA9B637.title: "Gigante"
-	quest.0657CB30CAA9B637.quest_desc: ["Nas nuvens vivem os &eMineiros Gigantes&r. Derrote um e pegue a &ePicareta do Gigante&r que ele solta.", "", "Objetivo: derrotar um Mineiro Gigante."]
+	quest.0657CB30CAA9B637.quest_desc: ["Nas nuvens vivem os &eGigantes Mineradores&r. Derrote um e pegue a &ePicareta de Gigante&r que ele solta.", "", "Objetivo: derrotar um Gigante Minerador."]
 	quest.1AB4E62A606DB581.title: "Lâmpada de cinzas"
-	quest.1AB4E62A606DB581.quest_desc: ["Volte às Cavernas dos Trolls com a picareta e procure o cofre dos trolls. Lá dentro está a &eLâmpada de Cinzas&r, que queima as barreiras de espinhos.", "", "&7Por enquanto este é o fim da história do Twilight. O resto dos Planaltos ainda está em construção no mod.&r", "", "Objetivo: pegar a Lâmpada de Cinzas."]
+	quest.1AB4E62A606DB581.quest_desc: ["Volte às Cavernas dos Trolls com a picareta e procure o cofre dos trolls. Lá dentro está a &eLâmpada das Cinzas&r, que queima as barreiras de espinhos.", "", "&7Por enquanto este é o fim da história do Twilight. O resto das Terras Altas ainda está em construção no mod.&r", "", "Objetivo: pegar a Lâmpada das Cinzas."]
 	quest.2881D19B7F81E664.title: "Labirinto de sebes"
-	quest.2881D19B7F81E664.quest_desc: ["O &eLabirinto de Cobertura&r tem baús e &eAranhas de Cobertura&r. Ele aparece em bosques e florestas comuns da dimensão.", "", "Objetivo: entrar no Labirinto de Cobertura."]
+	quest.2881D19B7F81E664.quest_desc: ["O &eLabirinto de Cercas Vivas&r tem baús e aranhas. Ele aparece em florestas comuns da dimensão.", "", "Objetivo: entrar no Labirinto de Cercas Vivas."]
 	chapter.52600FF197F42E06.title: "Undergarden"
 	chapter.52600FF197F42E06.chapter_subtitle: ["Um mundo escuro embaixo de tudo"]
 	quest.42156E3A651C5450.title: "O Undergarden"
 	quest.42156E3A651C5450.quest_subtitle: "Uma dimensão nova"
-	quest.42156E3A651C5450.quest_desc: ["O &eUndergarden&r é uma dimensão &eescura&r, embaixo de tudo, com cavernas, cogumelos gigantes e criaturas podres.", "", "Ele tem metais próprios, armas novas e chefes. Leve armadura de ferro ou melhor, comida e muitas tochas.", "", "Quando terminar de ler, clique em &aConcluir&r."]
+	quest.42156E3A651C5450.quest_desc: ["O &eUndergarden&r é uma dimensão &eescura&r, embaixo de tudo, com cavernas, florestas de cogumelos e monstros chamados &eApodrecidos&r.", "", "Ele tem metais próprios, armas novas e chefes. Leve armadura de ferro ou melhor, comida e muitas tochas.", "", "Quando terminar de ler, clique em &aConcluir&r."]
 	quest.49ABA829AA40AE05.title: "Catalisador"
 	quest.49ABA829AA40AE05.quest_desc: ["{image:undergarden:textures/item/catalyst.png width:32 height:32 align:center}", "O &eCatalisador&r é a chave do portal. Ele leva &e4 lingotes de cobre&r, &e4 pedras&r e &e1 pérola do Fim&r.", "", "Aperte &eR&r no item no JEI para ver o desenho na bancada.", "", "Objetivo: fazer o Catalisador."]
 	quest.0DAEA9FFA03C1228.title: "Entrar no Undergarden"
 	quest.0DAEA9FFA03C1228.quest_desc: ["Monte uma moldura no formato do portal do Nether com &etijolos de pedra&r (ou tijolos de ardósia, entre outros). Segure o Catalisador e clique com o &ebotão direito&r na moldura.", "", "Se o portal não acender, confira se a moldura está completa e só com blocos permitidos.", "", "Lá é escuro o tempo todo. Ponha &etochas&r por onde passar para achar a volta.", "", "Objetivo: entrar no Undergarden."]
 	quest.0AE903E65DE45509.title: "Cuidado com os podres"
-	quest.0AE903E65DE45509.quest_desc: ["Os &ePodres&r são os monstros do Undergarden. O &ePodrito&r é o mais fraco deles.", "", "Olhe para um Podrito de longe. Depois decida se enfrenta ou foge.", "", "Objetivo: olhar para um Podrito."]
+	quest.0AE903E65DE45509.quest_desc: ["Os &eApodrecidos&r são os monstros do Undergarden. O &ePodrito&r é o mais fraco deles.", "", "Olhe para um Podrito de longe. Depois decida se enfrenta ou foge.", "", "Objetivo: olhar para um Podrito."]
 	quest.4A4DF9CF5C9EA79A.title: "Estilingue"
-	quest.4A4DF9CF5C9EA79A.quest_desc: ["O &eEstilingue&r atira &eseixos&r e outras munições que você acha por lá. Ele faz o dano de longe.", "", "A receita pede um &eGalho Retorcido&r (cai das folhas de madeira ondulante) e gravetos. Aperte &eR&r no JEI.", "", "Objetivo: fazer o Estilingue."]
+	quest.4A4DF9CF5C9EA79A.quest_desc: ["O &eEstilingue&r atira &eseixos&r e outras munições que você acha por lá. Ele faz o dano de longe.", "", "A receita pede um &eGalho Retorcido&r (feito com &eTábuas de Onduleira&r) e gravetos. Aperte &eR&r no estilingue no JEI.", "", "Objetivo: fazer o Estilingue."]
 	quest.250A24F31B1A401D.title: "Primeiro tiro"
-	quest.250A24F31B1A401D.quest_desc: ["Segure o &ebotão direito&r para esticar o estilingue e solte para atirar. Os &eseixos de rocha das profundezas&r são a munição mais fácil.", "", "Objetivo: atirar um seixo em algo."]
+	quest.250A24F31B1A401D.quest_desc: ["Segure o &ebotão direito&r para esticar o estilingue e solte para atirar. O &eSeixo de Rocha das Profundezas&r é a munição mais fácil: você faz ele na serra de pedra com &eRocha das Profundezas&r.", "", "Objetivo: atirar um seixo em algo."]
 	quest.0636BBBD4AA1B4E1.title: "Minério"
 	quest.0636BBBD4AA1B4E1.quest_desc: ["A pedra do Undergarden se chama &eRocha das Profundezas&r e guarda minérios que não existem lá em cima. Cave com a sua melhor picareta.", "", "Objetivo: pegar qualquer minério do Undergarden."]
 	quest.09912EE1CD8CCEEA.title: "Cloggrum"
 	quest.09912EE1CD8CCEEA.quest_subtitle: "Metais do Undergarden"
-	quest.09912EE1CD8CCEEA.quest_desc: ["{image:undergarden:textures/item/cloggrum_ingot.png width:32 height:32 align:center}", "O &eObstrúmio&r é o primeiro metal do Undergarden. O minério solta obstrúmio bruto: leve ao forno ou à fornalha de minérios.", "", "Com ele você faz ferramentas, armadura e um escudo.", "", "Objetivo: 4 lingotes de obstrúmio."]
+	quest.09912EE1CD8CCEEA.quest_desc: ["{image:undergarden:textures/item/cloggrum_ingot.png width:32 height:32 align:center}", "O &eObstrúmio&r é o primeiro metal do Undergarden. Leve o minério ou o &eObstrúmio Bruto&r ao forno ou ao alto-forno.", "", "Com ele você faz ferramentas, armadura e um escudo.", "", "Objetivo: 4 lingotes de obstrúmio."]
 	quest.7153B097E36B8EE3.title: "Armadura de cloggrum"
 	quest.7153B097E36B8EE3.quest_desc: ["Faça &ecapacete, peitoral, calças e botas&r de obstrúmio. Aperte &eR&r em cada peça no JEI.", "", "Objetivo: vestir a armadura de obstrúmio completa."]
 	quest.2B4732C93C19A1AF.title: "Froststeel"
-	quest.2B4732C93C19A1AF.quest_desc: ["O &eAço Gélido&r vem de um minério que fica na &ePedra dos Calafrios&r (bioma gelado). Derreta o bruto como o obstrúmio.", "", "Objetivo: 1 lingote de aço gélido."]
+	quest.2B4732C93C19A1AF.quest_desc: ["O &eAço Gélido&r vem de um minério que fica na &ePedra dos Calafrios&r. Cave com picareta de ferro ou melhor e derreta o bruto como o obstrúmio.", "", "Objetivo: 1 Lingote de Aço Gélido."]
 	quest.492E6A440E59C51C.title: "Utherium"
-	quest.492E6A440E59C51C.quest_desc: ["O minério de &eutherium&r solta um &eAglomerado Utárico&r. Você também faz um juntando 9 &eFragmentos Utáricos&r na bancada.", "", "&cCuidado:&r o Undergarden tem uma &einfecção utárica&r. Fique longe dos blocos de crescimento de utherium.", "", "Objetivo: pegar 1 aglomerado utárico."]
+	quest.492E6A440E59C51C.quest_desc: ["Derreta o minério de &eutherium&r no forno para ganhar um &eAglomerado Utárico&r. Você também faz um juntando 9 &eFragmentos Utáricos&r na bancada.", "", "&cCuidado:&r o Undergarden tem a &eInfecção Utárica&r, uma doença perigosa. A conquista &aUm Antídoto Necessário&r pede para achar um jeito de curar.", "", "Objetivo: 1 Aglomerado Utárico."]
 	quest.3009C1F1D141E0D2.title: "Tocha de fragmento"
-	quest.3009C1F1D141E0D2.quest_desc: ["A &eTocha de Fragmento&r leva um Fragmento Utárico e um graveto. Aperte &eR&r no item no JEI.", "", "Objetivo: fazer uma Tocha de Fragmento."]
+	quest.3009C1F1D141E0D2.quest_desc: ["A &eTocha de Fragmento&r leva um &eFragmento Utárico&r e um graveto. Ela dá luz e causa dano aos Apodrecidos.", "", "Aperte &eR&r no item no JEI.", "", "Objetivo: fazer uma Tocha de Fragmento."]
 	quest.1A74A41A0FAFB4B3.title: "Catacumbas"
 	quest.1A74A41A0FAFB4B3.quest_desc: ["As &eCatacumbas&r são corredores antigos com baús de tesouro. Dentro vivem os &eEsquecidos&r.", "", "&cLeve armadura boa:&r eles batem forte.", "", "Objetivo: achar as Catacumbas."]
 	quest.0F52191DDC195B95.title: "Molde de ferreiro"
-	quest.0F52191DDC195B95.quest_desc: ["Nos baús das catacumbas dá para achar o &eMolde de Ferraria&r esquecido. Ele é usado na &emesa de ferraria&r para melhorar ferramentas de obstrúmio.", "", "Objetivo: pegar o Molde de Ferraria esquecido."]
+	quest.0F52191DDC195B95.quest_desc: ["Nos baús das catacumbas dá para achar o &eMolde de Ferraria&r. Ele é usado na &emesa de ferraria&r para melhorar ferramentas de obstrúmio com um Lingote Esquecido.", "", "Objetivo: pegar o Molde de Ferraria."]
 	quest.376BE10134E82C88.title: "Guardião esquecido"
 	quest.376BE10134E82C88.quest_subtitle: "Chefe"
-	quest.376BE10134E82C88.quest_desc: ["O &eGuardião Esquecido&r protege as catacumbas. É um chefe perigoso: leve armadura, poções e use o estilingue de longe.", "", "Se você matar ele, ele solta de 4 a 16 &epepitas esquecidas&r.", "", "Objetivo: derrotar um Guardião Esquecido."]
+	quest.376BE10134E82C88.quest_desc: ["O &eGuardião Esquecido&r protege as catacumbas. É um chefe perigoso: leve armadura, poções e use o estilingue de longe.", "", "Se você matar ele, ele solta de 4 a 16 &ePepitas Esquecidas&r.", "", "Objetivo: derrotar um Guardião Esquecido."]
 	quest.5D4FF225B4A82584.title: "Lingote esquecido"
-	quest.5D4FF225B4A82584.quest_desc: ["Junte 9 pepitas do guardião na bancada para fazer o &eLingote Esquecido&r.", "", "Objetivo: fazer 1 Lingote Esquecido."]
+	quest.5D4FF225B4A82584.quest_desc: ["Junte 9 &ePepitas Esquecidas&r na bancada para fazer o &eLingote Esquecido&r.", "", "Objetivo: fazer 1 Lingote Esquecido."]
 	quest.089297FCA82479EA.title: "Picareta esquecida"
-	quest.089297FCA82479EA.quest_desc: ["Na &emesa de ferraria&r, ponha o molde, uma picareta de obstrúmio e o lingote esquecido. A &ePicareta Esquecida&r quebra blocos que as outras não quebram.", "", "Objetivo: fazer uma Picareta Esquecida."]
+	quest.089297FCA82479EA.quest_desc: ["Na &emesa de ferraria&r, ponha o molde, uma &ePicareta de Obstrúmio&r e o &eLingote Esquecido&r. A &ePicareta Esquecida&r quebra a Pavorrocha, que as outras picaretas não quebram.", "", "Objetivo: fazer uma Picareta Esquecida."]
 	quest.76E24874DA092A32.title: "As profundezas"
 	quest.76E24874DA092A32.quest_subtitle: "O fundo do mundo"
-	quest.76E24874DA092A32.quest_desc: ["No fundo do Undergarden há uma barreira de &ePavorrocha&r. Só ferramentas esquecidas quebram ela. Quebre e entre nas &eProfundezas&r.", "", "Lá tem minérios raros. &cOs podres são mais fortes.&r", "", "Objetivo: entrar nas Profundezas."]
+	quest.76E24874DA092A32.quest_desc: ["No fundo do Undergarden há uma barreira de &ePavorrocha&r. Só ferramentas esquecidas quebram ela. Quebre e entre nas &eProfundezas&r.", "", "Lá embaixo a Pavorrocha esconde minérios que você não acha em outro lugar.", "", "Objetivo: entrar nas Profundezas."]
 	quest.72797FB1478FA9CB.title: "Rogdorium"
-	quest.72797FB1478FA9CB.quest_desc: ["O &eRogdório&r vem de um minério em &ePavorrocha&r, e só ferramentas esquecidas quebram ela. Ele é usado no infusor.", "", "Objetivo: pegar 1 rogdório."]
+	quest.72797FB1478FA9CB.quest_desc: ["O &eRogdório&r vem do &eMinério de Rogdório em Pavorrocha&r. Derreta o minério no forno. Ele é usado para fazer o infusor e como combustível dele.", "", "Objetivo: 1 Rogdório."]
 	quest.100EF18C7D07F1B4.title: "Infusor"
 	quest.100EF18C7D07F1B4.quest_subtitle: "Purificar e infundir"
-	quest.100EF18C7D07F1B4.quest_desc: ["{image:undergarden:textures/block/infuser_inactive.png width:48 height:48 align:center}", "O &eInfusor&r usa rogdório para transformar itens. Ele leva um &eAglomerado Utárico&r, pavorrocha e rogdório para ser feito.", "", "Veja o que ele faz apertando &eU&r no JEI.", "", "Objetivo: fazer o Infusor."]
+	quest.100EF18C7D07F1B4.quest_desc: ["{image:undergarden:textures/block/infuser_inactive.png width:48 height:48 align:center}", "O &eInfusor&r transforma itens usando &eRogdório&r como combustível. Ele leva 5 &ePavorrocha&r, 1 &eAglomerado Utárico&r e 1 &eRogdório&r para ser feito.", "", "Veja o que ele faz apertando &eU&r no JEI.", "", "Objetivo: fazer o Infusor."]
 	quest.3BB08916F60DB99E.title: "Cristal de utherium"
-	quest.3BB08916F60DB99E.quest_desc: ["Ponha o &eAglomerado Utárico&r no infusor junto com o rogdório. O resultado é o &eCristal de Utherium&r.", "", "Objetivo: 1 cristal de utherium."]
+	quest.3BB08916F60DB99E.quest_desc: ["Ponha o &eAglomerado Utárico&r no infusor e o &eRogdório&r no espaço de combustível. O resultado é o &eCristal de Utário&r.", "", "Objetivo: 1 Cristal de Utário."]
 	quest.2C67769A84C41338.title: "Acampamento dos Denizens"
-	quest.2C67769A84C41338.quest_desc: ["Os &eCidadãos&r (Denizens) são o povo do Undergarden. Procure um acampamento deles.", "", "&cNão quebre a fogueira:&r eles ficam bravos.", "", "Objetivo: achar um acampamento de Cidadãos."]
+	quest.2C67769A84C41338.quest_desc: ["Os &eCidadãos&r (Denizens) são o povo do Undergarden. Procure um acampamento deles.", "", "&cNão quebre a fogueira:&r os Cidadãos ao redor ficam irritados.", "", "Objetivo: achar um acampamento de Cidadãos."]
 	quest.36E0BCF3D5F5CC5E.title: "Feijões"
-	quest.36E0BCF3D5F5CC5E.quest_desc: ["O &eFeijão Subterrâneo&r cresce em &earbustos&r e serve de comida para a viagem.", "", "Objetivo: achar um arbusto de feijões subterrâneos."]
+	quest.36E0BCF3D5F5CC5E.quest_desc: ["O &eFeijão Subterrâneo&r cresce em &earbustos&r. Procure um para colher.", "", "Objetivo: achar um arbusto de feijões subterrâneos."]
 	quest.056DFA7749AE60F8.title: "Abóbora roxa"
 	quest.056DFA7749AE60F8.quest_desc: ["O &eJerimum Deprimido&r é a abóbora do Undergarden. Plante a semente como a de abóbora e espere o talo crescer.", "", "Objetivo: plantar uma semente de jerimum deprimido."]
 	quest.3BEA369351B43548.title: "Negociar com Stoneborn"
@@ -2204,7 +2219,7 @@
 	chapter.6CDFF22C3CFE2200.chapter_subtitle: ["Energia, aço, combustível e o primeiro foguete"]
 	quest.51BBD2A5867D2DC1.title: "Rumo ao espaço"
 	quest.51BBD2A5867D2DC1.quest_subtitle: "Ad Astra"
-	quest.51BBD2A5867D2DC1.quest_desc: ["O &eAd Astra&r leva você para fora do planeta. O caminho é: &benergia&r, chapas, &eaço&r, combustível, &efoguete&r e Lua.", "", "É um capítulo longo: faça uma missão por vez. O capítulo seguinte continua até os outros planetas.", "", "Os nomes dos itens do Ad Astra aparecem em inglês no jogo. Aperte &eR&r em um item no JEI para ver a receita.", "", "Quando terminar de ler, clique em &aConcluir&r."]
+	quest.51BBD2A5867D2DC1.quest_desc: ["O &eAd Astra&r leva você para fora do planeta. O caminho é: &benergia&r, chapas, &eaço&r, combustível, &efoguete&r e Lua.", "", "É um capítulo longo: faça uma missão por vez. O capítulo seguinte continua até os outros planetas.", "", "O pack também tem o &eGiselle Addon&r, que acrescenta itens extras ao Ad Astra. As missões dele são opcionais e dizem \"Giselle Addon\" no subtítulo.", "", "Os nomes dos itens do Ad Astra aparecem em inglês no jogo. Aperte &eR&r em um item no JEI para ver a receita.", "", "Quando terminar de ler, clique em &aConcluir&r."]
 	quest.6A9F1875F60CF620.title: "Astrodux"
 	quest.6A9F1875F60CF620.quest_subtitle: "Tutorial do Ad Astra"
 	quest.6A9F1875F60CF620.quest_desc: ["O &eAstrodux&r é o livro-guia do Ad Astra: o primeiro lançamento, a Lua, Marte e os planetas quentes.", "", "Pegue o seu como prêmio desta missão. Clique direito com o livro na mão para abrir.", "", "Clique em &aConcluir&r."]
@@ -2229,7 +2244,7 @@
 	quest.310B0B930748753D.title: "Combustível"
 	quest.310B0B930748753D.quest_desc: ["Refine o petróleo na refinaria e pegue o combustível com um balde vazio (Fuel Bucket).", "", "Para ir e voltar da Lua, você usa 6 baldes: 3 para a ida e 3 para guardar no foguete para a volta.", "", "Objetivo: encher um balde de combustível."]
 	quest.6C12134BDFD678D1.title: "Plataforma de lançamento"
-	quest.6C12134BDFD678D1.quest_desc: ["A &eplataforma de lançamento&r (Launch Pad) é onde o foguete decola. Ponha em um lugar aberto, com espaço livre acima.", "", "Fique com uma sobrando: você vai precisar levar uma para a volta da Lua. Se você ligar redstone na plataforma, o foguete abastecido lança sozinho.", "", "Objetivo: fazer a plataforma de lançamento."]
+	quest.6C12134BDFD678D1.quest_desc: ["A &eplataforma de lançamento&r (Launch Pad) é onde o foguete decola. Ponha em um lugar aberto, com espaço livre acima.", "", "Fique com uma sobrando: você vai precisar levar uma para a volta da Lua.", "", "Objetivo: fazer a plataforma de lançamento."]
 	quest.7B3831876F704DD4.title: "Traje espacial"
 	quest.7B3831876F704DD4.quest_desc: ["Fora da Terra não tem ar. O &etraje espacial&r (Space Suit) dá oxigênio e protege do frio extremo do espaço.", "", "São 4 peças: capacete (Space Helmet), traje (Space Suit), calças (Space Pants) e botas (Space Boots). Aperte &eR&r no JEI para ver cada receita. O objetivo pede o traje (peitoral).", "", "Objetivo: fazer o traje espacial."]
 	quest.3FA240CCE87A060E.title: "Carregador de oxigênio"
@@ -2239,14 +2254,23 @@
 	quest.69087F843B801DBE.quest_desc: ["Na bancada da NASA monte o &efoguete nível 1&r: 1 cone, 4 aletas, 2 tanques de aço, 1 motor de aço e 6 blocos de aço. Aperte &eR&r no JEI em cada peça para ver a receita.", "", "{@pagebreak}", "Ponha o foguete no centro da plataforma. Abra com &eShift&r + clique direito, ponha 3 baldes de combustível na entrada e 3 dentro do inventário do foguete (para a volta). Leve também uma plataforma e comida.", "", "Entre no foguete e aperte &eEspaço&r para decolar.", "", "Objetivo: fazer o foguete nível 1."]
 	quest.72366A0DEA4B1515.title: "Lua"
 	quest.72366A0DEA4B1515.quest_subtitle: "Um pequeno passo"
-	quest.72366A0DEA4B1515.quest_desc: ["Chegue na &eLua&r. Lá não tem ar e faz muito frio: &cSem traje com oxigênio você morre.&r Tochas comuns apagam: use tochas de alma ou glowstone. Água congela e plantas morrem.", "", "O &edesh&r, metal do próximo foguete, fica embaixo da terra.", "", "Para voltar: &eShift&r + clique direito no foguete, pegue o foguete, o combustível e a plataforma, monte tudo e aperte &eEspaço&r.", "", "Objetivo: chegar na Lua."]
+	quest.72366A0DEA4B1515.quest_desc: ["Chegue na &eLua&r. Lá não tem ar e faz muito frio: &cSem traje com oxigênio você morre.&r", "", "O &edesh&r, metal do próximo foguete, fica embaixo da terra.", "", "Para voltar: &eShift&r + clique direito no foguete, pegue o foguete, o combustível e a plataforma, monte tudo e aperte &eEspaço&r.", "", "Objetivo: chegar na Lua."]
 	quest.27A76541B900CE62.title: "Rastejador estelar"
 	quest.27A76541B900CE62.quest_desc: ["O &erastejador estelar&r (Star Crawler) é um bicho que nasce na Lua, no bioma Lunar Wastelands.", "", "Chegue perto com cuidado e olhe para um. Ele vive sem oxigênio.", "", "Objetivo: olhar para um rastejador estelar."]
 	quest.624E7920FAAD6862.title: "Vila lunar"
 	quest.624E7920FAAD6862.quest_desc: ["Os &elunarianos&r têm vilas grandes e subterrâneas na Lua, no bioma Lunar Wastelands. Eles vivem sem oxigênio e trocam itens como aldeões.", "", "Se não achar, procure em outro lugar da Lua. Esta missão é opcional.", "", "Objetivo: achar uma vila lunar."]
 	quest.3DA3333CB7C5BDDD.title: "Carregador de combustível"
 	quest.3DA3333CB7C5BDDD.quest_subtitle: "Giselle Addon"
-	quest.3DA3333CB7C5BDDD.quest_desc: ["O &ecarregador de combustível&r abastece o foguete por você.", "", "Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 carregador de combustível."]
+	quest.3DA3333CB7C5BDDD.quest_desc: ["O &ecarregador de combustível&r (Fuel Loader) abastece sozinho um foguete ou um Rover que esteja perto dele. Ponha o carregador ao lado da plataforma e entregue o combustível a ele, em vez de despejar os baldes no foguete.", "", "Aperte &eR&r no item, no JEI, para ver a receita e o alcance.", "", "Objetivo: fazer 1 carregador de combustível."]
+	quest.7202EB196BF33058.title: "Sensor de foguete"
+	quest.7202EB196BF33058.quest_subtitle: "Giselle Addon"
+	quest.7202EB196BF33058.quest_desc: ["O &esensor de foguete&r (Rocket Sensor) procura um foguete por perto e envia o estado dele como sinal de &bredstone&r, por meio de um comparador. Dá para acender uma luz quando o foguete estiver pronto, por exemplo.", "", "Abra a tela dele para trocar o tipo de sinal. Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 sensor de foguete."]
+	quest.0E516ACDE35FC05D.title: "Bancada da NASA automatizada"
+	quest.0E516ACDE35FC05D.quest_subtitle: "Giselle Addon"
+	quest.0E516ACDE35FC05D.quest_desc: ["A &ebancada da NASA automatizada&r (Automation NASA Workbench) é uma versão da bancada que monta as peças de foguete sozinha, sem você abrir a mesa a cada uma.", "", "Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 bancada da NASA automatizada."]
+	quest.3EB30B92922586B8.title: "Cilindro de oxigênio"
+	quest.3EB30B92922586B8.quest_subtitle: "Giselle Addon"
+	quest.3EB30B92922586B8.quest_desc: ["O &ecilindro de oxigênio&r (Oxygen Can) guarda oxigênio no inventário. Ele é o item que o encantamento &eRespiração Espacial&r pede para você respirar nos mundos do Ad Astra.", "", "Há versões melhores, como o cilindro de netherita. Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 cilindro de oxigênio."]
 	chapter.507636F8744DE44D.title: "Espaço: outros planetas"
 	chapter.507636F8744DE44D.chapter_subtitle: ["Marte, Vênus, Mercúrio e Glacio"]
 	quest.7EF89C3BA5902FC0.title: "Mais longe"
@@ -2262,7 +2286,7 @@
 	quest.423CA70D95B007DF.quest_desc: ["Monte o &efoguete nível 2&r na bancada da NASA. A receita é igual à do nível 1, mas com peças de desh. Aperte &eR&r no JEI para ver.", "", "Objetivo: fazer o foguete nível 2."]
 	quest.512A3F4F2C0B353A.title: "Marte"
 	quest.512A3F4F2C0B353A.quest_subtitle: "O planeta vermelho"
-	quest.512A3F4F2C0B353A.quest_desc: ["Chegue em &eMarte&r. Também não tem ar: leve o traje com oxigênio.", "", "Lá fica o &eostrum&r, o metal do nível 3. Leve combustível, plataforma e oxigênio para a volta.", "", "Objetivo: chegar em Marte."]
+	quest.512A3F4F2C0B353A.quest_desc: ["Chegue em &eMarte&r. Lá também não tem ar: leve o traje com oxigênio.", "", "Lá fica o &eostrum&r, o metal do nível 3. Leve combustível, plataforma e oxigênio para a volta.", "", "Objetivo: chegar em Marte."]
 	quest.3C8698E205B4A1AF.title: "Raptor marciano"
 	quest.3C8698E205B4A1AF.quest_desc: ["O &eraptor marciano&r (Martian Raptor) nasce em Marte, nos biomas Martian Wastelands, Canyon Creek e Polar Caps.", "", "Olhe para um com cuidado.", "", "Objetivo: olhar para um raptor marciano."]
 	quest.240D541B0A02D626.title: "Templo marciano"
@@ -2298,285 +2322,293 @@
 	quest.21C5B7064481CEC8.quest_subtitle: "Comece por aqui"
 	quest.21C5B7064481CEC8.quest_desc: ["O mundo do Minezada tem muitas &eestruturas&r e muitos &ebiomas&r para descobrir. Os capítulos deste grupo mostram as ferramentas para achar tudo.", "", "Os &ebaús de estruturas&r são de cada jogador (&eLootr&r): quem chega depois também ganha o tesouro.", "", "&7Leve cama, comida, tochas e blocos. Marque o caminho no mapa (tecla &eM&7).", "", "Quando terminar de ler, clique em &aConcluir&r."]
 	quest.076BEA6CFE9209A1.title: "Bússola de biomas"
-	quest.076BEA6CFE9209A1.quest_desc: ["A &eBússola da natureza&r aponta para o bioma que você escolher. Aperte &eR&r no item para ver a receita: ela leva uma bússola comum, mudas e troncos.", "", "Clique com o botão direito no ar para abrir a lista. Escolha o bioma, clique no botão de buscar e siga a agulha.", "", "Objetivo: 1 Bússola da natureza."]
+	quest.076BEA6CFE9209A1.quest_desc: ["A &eBússola da natureza&r aponta para o bioma que você escolher. Aperte &eR&r no item para ver a receita.", "", "Clique com o botão direito no ar para abrir a lista. Escolha o bioma, clique no botão de buscar e siga a agulha.", "", "Objetivo: 1 Bússola da natureza."]
 	quest.0F2CA8646830B374.title: "Ilha de cogumelos"
 	quest.0F2CA8646830B374.quest_desc: ["Escolha &ecampos de cogumelo&r na lista da bússola e siga a agulha. Nesse bioma monstros não nascem sozinhos.", "", "&7Se a busca falhar, tente de novo de outro ponto: ela olha só uma área ao redor de você.", "", "Objetivo: visitar os campos de cogumelo."]
 	quest.15790481D3B53A15.title: "Bioma raro"
 	quest.15790481D3B53A15.quest_desc: ["Abra a bússola, escolha um bioma que você nunca viu e vá até ele.", "", "Quando chegar, clique em &aConcluir&r."]
 	quest.3062EA0B7042C34D.title: "Bússola de estruturas"
-	quest.3062EA0B7042C34D.quest_desc: ["A &eBússola do Explorador&r faz o mesmo com &eestruturas&r: vilas, templos, masmorras e castelos. Aperte &eR&r no item para ver a receita: ela leva uma bússola comum, teia de aranha e tijolos de pedra rachados.", "", "Clique com o botão direito no ar para abrir a lista de estruturas.", "", "Objetivo: 1 Bússola do Explorador."]
+	quest.3062EA0B7042C34D.quest_desc: ["A &eBússola do Explorador&r faz o mesmo com &eestruturas&r: vilas, templos, masmorras e castelos. Aperte &eR&r no item para ver a receita.", "", "Clique com o botão direito no ar para abrir a lista de estruturas.", "", "Objetivo: 1 Bússola do Explorador."]
 	quest.7D9C14117A40C07E.title: "Mansão da floresta"
 	quest.7D9C14117A40C07E.quest_desc: ["Abra a &eBússola do Explorador&r, escolha a &emansão da floresta&r e siga a busca. A mansão fica longe e tem &eillagers&r dentro.", "", "&cLeve armadura, comida e armas:&r os illagers são fortes.", "", "Objetivo: achar uma mansão da floresta."]
 	quest.3279911A5DB8B383.title: "Estrutura rara"
 	quest.3279911A5DB8B383.quest_desc: ["Abra a bússola, escolha uma estrutura que você nunca visitou e vá até ela.", "", "Quando chegar, clique em &aConcluir&r."]
 	quest.333B894B34D3932D.title: "Atlas"
-	quest.333B894B34D3932D.quest_desc: ["O &eAtlas&r junta mapas em um livro e mostra um minimapa na tela. Aperte &eR&r no item para ver a receita: ela leva um livro e uma bola de slime ou um frasco de mel.", "", "Deixe o atlas na &ebarra de itens&r (a faixa de baixo da tela). É lá que ele funciona.", "", "Objetivo: 1 Atlas."]
+	quest.333B894B34D3932D.quest_desc: ["O &eAtlas&r junta vários mapas em um item só. Aperte &eR&r no item para ver a receita.", "", "Passe o mouse sobre o atlas para ver quantos mapas ele guarda, a escala e se está cheio.", "", "Objetivo: 1 Atlas."]
 	quest.10C2B5264399FEA5.title: "Atlas na mão secundária"
-	quest.10C2B5264399FEA5.quest_desc: ["Com o atlas na barra de itens, o minimapa aparece na tela enquanto você anda.", "", "Para guardar mapas nele, junte o atlas e mapas na mesa de trabalho. Em &eControles&r tem teclas do atlas, como abrir o mapa e marcar um ponto.", "", "Clique em &aConcluir&r."]
+	quest.10C2B5264399FEA5.quest_desc: ["Com o atlas na mão ou na barra de itens, ele mostra o mapa da sua região enquanto você anda.", "", "Para guardar mapas nele, junte o atlas e mapas na mesa de trabalho. Em &eControles&r veja as teclas do atlas.", "", "Clique em &aConcluir&r."]
 	quest.471065B0B84C2C3D.title: "Atlas em outra dimensão"
-	quest.471065B0B84C2C3D.quest_desc: ["Leve o atlas para o &eNether&r ou o &eEnd&r, mantenha ele na barra de itens e faça mapas lá também.", "", "Passe o mouse sobre o atlas para ver quantos mapas ele tem.", "", "Clique em &aConcluir&r."]
+	quest.471065B0B84C2C3D.quest_desc: ["Leve o atlas para o &eNether&r ou o &eEnd&r e faça mapas lá também. Existem também o &eNether Atlas&r e o &eEnd Atlas&r, para essas dimensões.", "", "Passe o mouse sobre o atlas para ver quantos mapas ele tem.", "", "Clique em &aConcluir&r."]
 	quest.3D16CF125CA71F15.title: "Waystone"
 	quest.3D16CF125CA71F15.quest_subtitle: "Waystones"
-	quest.3D16CF125CA71F15.quest_desc: ["Os &eobeliscos&r (waystones) são pedras de teletransporte. Ache um em uma vila ou faça o seu: aperte &eR&r no item para ver a receita, que leva uma Pedra de Teletransporte.", "", "Clique com o botão direito no obelisco para ativar. Depois, em qualquer obelisco ativado, escolha o destino na lista.", "", "Objetivo: 1 obelisco."]
+	quest.3D16CF125CA71F15.quest_desc: ["Os &eobeliscos&r (waystones) são pedras de teletransporte. Ache um pelo mundo ou faça o seu: aperte &eR&r no item para ver a receita.", "", "Clique com o botão direito no obelisco para ativar. Depois, em qualquer obelisco ativado, escolha o destino na lista.", "", "Objetivo: 1 obelisco."]
 	quest.6181CF23667BE12E.title: "Pergaminho de volta"
-	quest.6181CF23667BE12E.quest_desc: ["O &ePergaminho de Retorno&r é feito com papel, tinta e pepitas de ouro: aperte &eR&r no item para ver a receita.", "", "Segure o botão direito até a barra encher para usar. Passe o mouse sobre o item para ver o destino.", "", "Objetivo: 1 Pergaminho de Retorno."]
+	quest.6181CF23667BE12E.quest_desc: ["O &ePergaminho de Retorno&r leva você de volta ao último obelisco que você usou. Aperte &eR&r no item para ver a receita.", "", "Segure o botão direito até a barra encher para usar. Passe o mouse sobre o item para ver o destino.", "", "Objetivo: 1 Pergaminho de Retorno."]
 	quest.45B29C1183D9355C.title: "Pedra de teleporte"
-	quest.45B29C1183D9355C.quest_desc: ["A &ePedra de Teletransporte&r leva você a um obelisco que você já ativou. Aperte &eR&r no item para ver a receita.", "", "Segure o botão direito para usar e escolha o destino na lista. Ela gasta durabilidade e tem tempo de recarga.", "", "Objetivo: 1 Pedra de Teletransporte."]
+	quest.45B29C1183D9355C.quest_desc: ["A &ePedra de Teletransporte&r leva você a um obelisco que você já ativou. Aperte &eR&r no item para ver a receita.", "", "Segure o botão direito para usar e escolha o destino na lista. Passe o mouse sobre o item para ver os detalhes.", "", "Objetivo: 1 Pedra de Teletransporte."]
 	quest.6CF18EE2919C3934.title: "Placa de teleporte"
-	quest.6CF18EE2919C3934.quest_desc: ["A &ePlaca de Teletransporte&r liga dois pontos: pise em uma e saia na outra. Aperte &eR&r no item para ver a receita.", "", "Para ligar duas placas, coloque um &eDormant Shard&r em uma delas, leve o fragmento já sintonizado até a outra e coloque lá. Passe o mouse sobre o fragmento para ver a dica.", "", "Objetivo: 1 Placa de Teletransporte."]
+	quest.6CF18EE2919C3934.quest_desc: ["A &ePlaca de Teletransporte&r liga dois pontos: pise em uma e saia na outra. Aperte &eR&r no item para ver a receita.", "", "Para ligar duas placas, use um &eFragmento Adormecido&r: ele vira um &eFragmento Sintonizado&r, que liga a placa ao destino. Passe o mouse sobre os fragmentos para ver a dica.", "", "Objetivo: 1 Placa de Teletransporte."]
 	quest.22CC8B3A2D25E984.title: "Saco de dormir"
 	quest.22CC8B3A2D25E984.quest_subtitle: "Comforts"
-	quest.22CC8B3A2D25E984.quest_desc: ["O &eSaco de Dormir&r deixa você dormir em qualquer lugar. Aperte &eR&r no item para ver a receita: é só lã.", "", "Segure &eShift&r e clique com o botão direito no chão para colocar. Ele tenta dormir sozinho.", "", "&7Às vezes o saco quebra depois de usar. Se aparecer \"ainda não está com sono\", espere um pouco.", "", "Objetivo: 1 Saco de Dormir."]
+	quest.22CC8B3A2D25E984.quest_desc: ["O &eSaco de Dormir&r deixa você dormir em qualquer lugar. Aperte &eR&r no item para ver a receita.", "", "Segure &eShift&r e clique com o botão direito no chão para colocar. Ele tenta dormir sozinho.", "", "&7Às vezes o saco quebra depois de usar. Se aparecer \"ainda não está com sono\", espere um pouco.", "", "Objetivo: 1 Saco de Dormir."]
 	quest.0FA3ED4C02DAED99.title: "Rede"
-	quest.0FA3ED4C02DAED99.quest_desc: ["O &ePano de Rede&r é a cama de dia. Aperte &eR&r no item para ver a receita.", "", "Para colocar, você precisa de &eCorda e Prego&r no inventário. Se aparecer aviso de horário, leia o que ele pede.", "", "Objetivo: 1 Pano de Rede."]
+	quest.0FA3ED4C02DAED99.quest_desc: ["A &eRede&r (Pano de Rede) é uma cama para descansar. Aperte &eR&r no item para ver a receita.", "", "Para colocar, você precisa de &eCorda e Prego&r. Se aparecer um aviso, leia o que ele pede.", "", "Objetivo: 1 Pano de Rede."]
 	quest.7D250E356A95F3AE.title: "Corda e prego"
-	quest.7D250E356A95F3AE.quest_desc: ["A &eCorda e Prego&r é usada para colocar a rede. Aperte &eR&r no item para ver a receita: leva barbante e ferro.", "", "Objetivo: 1 Corda e Prego."]
+	quest.7D250E356A95F3AE.quest_desc: ["A &eCorda e Prego&r é usada para pendurar a rede. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 Corda e Prego."]
 	quest.40C8BA337F5391E1.title: "Cochilo na rede"
 	quest.40C8BA337F5391E1.quest_desc: ["Coloque o pano de rede e clique com o botão direito nele para deitar. Se o jogo disser que você não pode descansar agora, leia o aviso: ele diz o motivo.", "", "Quando acordar, clique em &aConcluir&r."]
 	quest.6002DB317112ED35.title: "Escova de ferro"
 	quest.6002DB317112ED35.quest_subtitle: "Better Archeology"
-	quest.6002DB317112ED35.quest_desc: ["O &eBetter Archeology&r deixa a arqueologia maior. Escove &eterra fossilífera&r e areia ou cascalho suspeitos para achar tesouros. Aperte &eR&r na Iron Brush para ver a receita: pena, ferro e graveto.", "", "Segure o botão direito sobre o bloco para escovar.", "", "Objetivo: 1 Iron Brush."]
+	quest.6002DB317112ED35.quest_desc: ["O &eBetter Archeology&r deixa a arqueologia maior. Escove blocos suspeitos para achar tesouros. Aperte &eR&r no &ePincel de Ferro&r para ver a receita.", "", "Segure o botão direito sobre o bloco para escovar.", "", "Objetivo: 1 Pincel de Ferro."]
 	quest.532237DB08A13D9A.title: "Cacos de artefato"
-	quest.532237DB08A13D9A.quest_desc: ["Escove blocos suspeitos (areia do deserto, cascalho da planície, areia vermelha, areia debaixo dágua) e a &eterra fossilífera&r. Às vezes saem &eArtifact Shards&r.", "", "Objetivo: 1 Artifact Shards."]
+	quest.532237DB08A13D9A.quest_desc: ["Escove blocos suspeitos de arqueologia, como areia e cascalho suspeitos. Às vezes saem &eFragmentos de Artefato&r.", "", "Objetivo: 1 Fragmentos de Artefato."]
 	quest.1F4181BB61FAFA1B.title: "Mesa de arqueologia"
-	quest.1F4181BB61FAFA1B.quest_desc: ["A &eArcheology Table&r identifica os artefatos. Aperte &eR&r no item para ver a receita: leva uma escova, cacos e tábuas.", "", "Objetivo: 1 Archeology Table."]
+	quest.1F4181BB61FAFA1B.quest_desc: ["A &eBancada Arqueológica&r identifica os artefatos. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 Bancada Arqueológica."]
 	quest.606B7B591E4D7E89.title: "Artefato identificado"
-	quest.606B7B591E4D7E89.quest_desc: ["Junte 9 cacos na mesa de trabalho para fazer um &eUnidentified Artifact&r.", "", "Ponha ele na &eArcheology Table&r (botão direito) e pegue o resultado. Alguns dão livros com encantamentos novos.", "", "Quando identificar um, clique em &aConcluir&r."]
+	quest.606B7B591E4D7E89.quest_desc: ["Os fragmentos viram um &eArtefato Não Identificado&r (aperte &eR&r nele para ver como).", "", "Ponha o artefato na &eBancada Arqueológica&r (botão direito) para identificar e ver o que sai.", "", "Quando identificar um, clique em &aConcluir&r."]
 	quest.09EDBCDFB95505AE.title: "Totem do crescimento"
-	quest.09EDBCDFB95505AE.quest_desc: ["O &eTotem of Growth&r não tem receita: ele aparece no mundo, entre ruínas. Perto dele, plantas crescem mais rápido.", "", "Aperte &eU&r no item para ver mais.", "", "Objetivo: 1 Totem of Growth."]
+	quest.09EDBCDFB95505AE.quest_desc: ["O &eTotem do Crescimento&r acelera o crescimento das plantas próximas quando colocado. Aperte &eR&r no item para ver como obter.", "", "Aperte &eU&r no item para ver mais.", "", "Objetivo: 1 Totem do Crescimento."]
 	quest.6C649EF7320B4B28.title: "Chapéus"
 	quest.6C649EF7320B4B28.quest_subtitle: "Hats Renewed"
-	quest.6C649EF7320B4B28.quest_desc: ["O &eHats Renewed&r tem centenas de chapéus que enfeitam o seu personagem. Derrote bichos para desbloquear o chapéu deles.", "", "Abra o menu com a tecla &eOpen Hats Menu&r (veja em Controles, categoria Hats) e clique em &eEquip&r.", "", "Clique em &aConcluir&r."]
+	quest.6C649EF7320B4B28.quest_desc: ["O &eHats Renewed&r tem muitos chapéus que enfeitam o seu personagem.", "", "Abra o menu com a tecla &eAbrir menu de chapéus&r (veja em Controles, categoria Chapéus) e clique em &eEquipar&r.", "", "Clique em &aConcluir&r."]
 	quest.7C24927A6C7803B9.title: "Coleção de chapéus"
-	quest.7C24927A6C7803B9.quest_desc: ["No menu dos chapéus, veja a raridade de cada um (comum, incomum, raro, épico e lendário). Junte chapéus de cinco bichos diferentes.", "", "Quando tiver os cinco, clique em &aConcluir&r."]
+	quest.7C24927A6C7803B9.quest_desc: ["No menu dos chapéus, veja a raridade de cada um: &eComum&r, &eIncomum&r, &eRaro&r, &eÉpico&r e &eLendário&r. Experimente cinco chapéus diferentes, um de cada vez.", "", "Quando terminar, clique em &aConcluir&r."]
 	quest.7A18AD9F90331E63.title: "Chapéu de mob raro"
-	quest.7A18AD9F90331E63.quest_desc: ["Derrote um bicho difícil, como um chefe ou um monstro do Nether, para tentar desbloquear o chapéu dele. Depois use ele no menu.", "", "Clique em &aConcluir&r."]
+	quest.7A18AD9F90331E63.quest_desc: ["Procure no menu um chapéu &eRaro&r, &eÉpico&r ou &eLendário&r e equipe.", "", "Clique em &aConcluir&r."]
 	quest.50611B65C38690C6.title: "Minecraft mais novo"
 	quest.50611B65C38690C6.quest_subtitle: "Vanilla Backport"
-	quest.50611B65C38690C6.quest_desc: ["O pack traz para a 1.21.1 coisas de versões mais novas do Minecraft: ferramentas de cobre, o jardim pálido, o ghast feliz e mais.", "", "Cada ramo abaixo mostra uma novidade.", "", "Clique em &aConcluir&r."]
+	quest.50611B65C38690C6.quest_desc: ["O pack traz para a 1.21.1 coisas de versões mais novas do Minecraft: ferramentas de cobre, o jardim pálido, o ghast seco e mais.", "", "Cada ramo abaixo mostra uma novidade.", "", "Clique em &aConcluir&r."]
 	quest.7FAC6B22C7C44086.title: "Picareta de cobre"
-	quest.7FAC6B22C7C44086.quest_desc: ["O cobre agora faz ferramentas e armadura. Aperte &eR&r na &eCopper Pickaxe&r para ver a receita.", "", "Objetivo: 1 Copper Pickaxe."]
+	quest.7FAC6B22C7C44086.quest_desc: ["O cobre agora faz ferramentas e armadura. Aperte &eR&r na picareta de cobre para ver a receita.", "", "Objetivo: 1 picareta de cobre."]
 	quest.4B598C26DE11A203.title: "Espada de cobre"
-	quest.4B598C26DE11A203.quest_desc: ["A &eCopper Sword&r também usa cobre. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 Copper Sword."]
+	quest.4B598C26DE11A203.quest_desc: ["A espada de cobre também usa cobre. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 espada de cobre."]
 	quest.1BAE627A3AD4BAA0.title: "Capacete de cobre"
-	quest.1BAE627A3AD4BAA0.quest_desc: ["A armadura de cobre começa pelo &eCopper Helmet&r. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 Copper Helmet."]
+	quest.1BAE627A3AD4BAA0.quest_desc: ["A armadura de cobre começa pelo capacete. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 capacete de cobre."]
 	quest.2CD6D653FA12D1D4.title: "Tocha de cobre"
-	quest.2CD6D653FA12D1D4.quest_desc: ["A &eCopper Torch&r é feita com pepita de cobre, carvão e graveto. Ela rende 4 por receita. Aperte &eR&r no item para ver como.", "", "Objetivo: 8 Copper Torch."]
+	quest.2CD6D653FA12D1D4.quest_desc: ["A &etocha de cobre&r é uma tocha nova. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 8 tochas de cobre."]
 	quest.729E8B3430AF26D7.title: "Baú de cobre"
-	quest.729E8B3430AF26D7.quest_desc: ["O &eCopper Chest&r é um baú feito de lingotes de cobre ao redor de um baú comum. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 Copper Chest."]
+	quest.729E8B3430AF26D7.quest_desc: ["O &ebaú de cobre&r é um baú novo. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 baú de cobre."]
 	quest.4B9F7C3C9699D4CF.title: "Jardim pálido"
-	quest.4B9F7C3C9699D4CF.quest_desc: ["O &ejardim pálido&r é uma floresta cinza e silenciosa. Ache uma e corte o &eTronco de Carvalho Pálido&r.", "", "Objetivo: 8 Tronco de Carvalho Pálido."]
+	quest.4B9F7C3C9699D4CF.quest_desc: ["O &ejardim pálido&r é uma floresta cinza e silenciosa. Ache uma e corte o &etronco de carvalho pálido&r.", "", "Objetivo: 8 troncos de carvalho pálido."]
 	quest.0201F713BD5D19A6.title: "Coração do rangedor"
-	quest.0201F713BD5D19A6.quest_desc: ["O &eCoração de Rangente&r fica em árvores do jardim pálido e os &eRangentes&r (monstros de madeira) vêm dele. Também dá para fazer um: aperte &eR&r no item para ver a receita.", "", "&cO Rangente só anda quando você não olha para ele.&r", "", "Objetivo: 1 Coração de Rangente."]
+	quest.0201F713BD5D19A6.quest_desc: ["O &ecoração do rangedor&r fica em árvores do jardim pálido e o &erangedor&r (monstro de madeira) vem dele. Aperte &eR&r no item para ver a receita.", "", "&cO rangedor só anda quando você não olha para ele.&r", "", "Objetivo: 1 coração do rangedor."]
 	quest.6BBBE3B0B0D14D20.title: "Prateleira nova"
-	quest.6BBBE3B0B0D14D20.quest_desc: ["A &eprateleira&r (Oak Shelf) mostra itens na parede. Aperte &eR&r no item para ver a receita: leva troncos descascados.", "", "Objetivo: 1 Oak Shelf."]
+	quest.6BBBE3B0B0D14D20.quest_desc: ["A &eprateleira&r mostra itens na parede. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 prateleira de carvalho."]
 	quest.7F73BF0CBE7A3444.title: "Folhas caídas"
-	quest.7F73BF0CBE7A3444.quest_desc: ["A &eSerrapilheira&r enfeita o chão. Para fazer, derreta folhas na fornalha. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 8 Serrapilheira."]
+	quest.7F73BF0CBE7A3444.quest_desc: ["A &eserrapilheira&r enfeita o chão. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 8 serrapilheiras."]
 	quest.3897AC80E01AB795.title: "Ghast seco"
-	quest.3897AC80E01AB795.quest_desc: ["O &eGhast Seco&r é um bloco que você faz com lágrimas de ghast e areia de almas. Aperte &eR&r no item para ver a receita.", "", "Ponha ele na água: ele se hidrata e vira um &eGhast Feliz&r, que dá para montar com um arreio.", "", "Objetivo: 1 Ghast Seco."]
+	quest.3897AC80E01AB795.quest_desc: ["O &eghast seco&r é um bloco. Aperte &eR&r no item para ver a receita.", "", "Ponha ele na água: ele se hidrata e vira um &eGhast Feliz&r, que dá para montar com um arreio.", "", "Objetivo: 1 ghast seco."]
 	quest.0605C375A867947E.title: "Vilas e caminhos"
 	quest.0605C375A867947E.quest_subtitle: "Moog"
 	quest.0605C375A867947E.quest_desc: ["Agora tem &evilas na selva, no pântano e na floresta escura&r. Também aparecem &ecaminhos de terra&r pelo mundo.", "", "Dica: aldeões cartógrafos podem vender mapas que apontam para essas vilas.", "", "Quando achar uma dessas vilas, clique em &aConcluir&r."]
 	quest.6FDDBF122D241828.title: "Acampar"
 	quest.6FDDBF122D241828.quest_subtitle: "Let's Do Camping"
-	quest.6FDDBF122D241828.quest_desc: ["O &eLets Do Camping&r traz barraca, mochila, churrasqueira e marshmallow para viagens longas. Aperte &eR&r em cada item para ver a receita.", "", "Clique em &aConcluir&r."]
+	quest.6FDDBF122D241828.quest_desc: ["O &eLet's Do Camping&r traz barraca, mochila, grelha e marshmallow para viagens longas. Aperte &eR&r em cada item para ver a receita.", "", "Clique em &aConcluir&r."]
 	quest.0FD4E7D03AD04BBB.title: "Barraca"
-	quest.0FD4E7D03AD04BBB.quest_desc: ["A &eTenda&r (Tent) é uma cama que você monta longe de casa. É feita com lã e gravetos. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 tenda (White Tent ou outra cor)."]
+	quest.0FD4E7D03AD04BBB.quest_desc: ["A &eBarraca&r é uma cama que você monta longe de casa. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 Barraca Branca (ou de outra cor)."]
 	quest.3FC69846534798A1.title: "Mochila pequena"
-	quest.3FC69846534798A1.quest_desc: ["A &eSmall Backpack&r guarda itens extras. Clique com o botão direito no chão para colocar, ou equipe nas costas pelo Curios (espaço &eback&r).", "", "Objetivo: 1 Small Backpack."]
+	quest.3FC69846534798A1.quest_desc: ["A &eMochila Pequena&r guarda itens extras. Em &eControles&r tem a tecla &eAbrir mochila&r.", "", "Objetivo: 1 Mochila Pequena."]
 	quest.6DFE71A9DE3F6AD8.title: "Mochila de trilha"
-	quest.6DFE71A9DE3F6AD8.quest_desc: ["A &eHiking Backpack&r guarda mais. Ela vem da mochila pequena melhorada com saco de dormir, ferro e couro. Aperte &eR&r no item para ver.", "", "Objetivo: 1 Hiking Backpack."]
+	quest.6DFE71A9DE3F6AD8.quest_desc: ["A &eMochila de Trilha&r guarda mais que a pequena. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 Mochila de Trilha."]
 	quest.143DB82EF358383A.title: "Churrasqueira"
-	quest.143DB82EF358383A.quest_desc: ["A &eGrill&r assa carne. Aperte &eR&r no item para ver a receita: leva uma fogueira e ferro. Ponha carne crua nela.", "", "Objetivo: 1 Grill."]
+	quest.143DB82EF358383A.quest_desc: ["A &eGrelha&r assa comida: clique com o botão direito com a comida na mão. Ela precisa de calor por baixo. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 Grelha."]
 	quest.6F241118CAB08E0D.title: "Marshmallow assado"
-	quest.6F241118CAB08E0D.quest_desc: ["Faça &eMarshmallow&r com açúcar e ovo (aperte &eR&r para ver) e asse na fogueira, esperando uns segundos.", "", "Objetivo: 1 Roasted Marshmallow."]
+	quest.6F241118CAB08E0D.quest_desc: ["Faça &eMarshmallow&r (aperte &eR&r para ver a receita) e toste na fogueira, esperando uns segundos.", "", "Objetivo: 1 Marshmallow Tostado."]
 	quest.178B75253596F1FE.title: "Repelente"
-	quest.178B75253596F1FE.quest_desc: ["O &eMosquito Repellent&r é feito com frasco de vidro, frutinha doce e samambaia. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 Mosquito Repellent."]
+	quest.178B75253596F1FE.quest_desc: ["Mosquitos picam e deixam você com coceira e mais fome. O &eRepelente de Mosquitos&r afasta os enxames. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 Repelente de Mosquitos."]
 	chapter.39F8AA372D9DED95.title: "Pelo mundo"
 	chapter.39F8AA372D9DED95.chapter_subtitle: ["Vilas, ruínas, torres e acampamentos"]
 	quest.6D5E864441F67FE3.title: "Viajante"
 	quest.6D5E864441F67FE3.quest_subtitle: "Comece por aqui"
-	quest.6D5E864441F67FE3.quest_desc: ["Vários mods espalham &eestruturas pequenas&r pelo mundo: ruínas, torres, acampamentos, pontes e vilas novas.", "", "Para achar uma estrutura sem andar à toa, faça uma &eBússola do Explorador&r (aperte &eR&r no item). Clique direito com ela, escolha a estrutura na lista e clique em &eBuscar grupo&r.", "", "Quase todas as construções têm baú. Vale parar para olhar.", "", "Quando terminar de ler, clique em &aConcluir&r."]
+	quest.6D5E864441F67FE3.quest_desc: ["Vários mods espalham &eestruturas pequenas&r pelo mundo: ruínas, torres, acampamentos, pontes e vilas novas.", "", "Para achar uma estrutura sem andar à toa, faça uma &eBússola do Explorador&r (aperte &eR&r no item). Clique direito com ela, escolha a estrutura em &eSelecionar Estrutura&r e clique em &eBuscar Grupo&r.", "", "Quase todas as construções têm baú. Vale parar para olhar.", "", "Quando terminar de ler, clique em &aConcluir&r."]
 	quest.1BE8ABF8FDAFF487.title: "Vila nova"
 	quest.1BE8ABF8FDAFF487.quest_subtitle: "Vilas"
 	quest.1BE8ABF8FDAFF487.quest_desc: ["O &eTowns and Towers&r traz vilas de estilos diferentes. A &evila sueca&r aparece em florestas e taigas frias.", "", "Clique direito em um aldeão para trocar esmeraldas por itens úteis.", "", "Objetivo: achar uma vila sueca."]
 	quest.10D04A508457776F.title: "Vila mediterrânea"
-	quest.10D04A508457776F.quest_desc: ["Outra vila do Towns and Towers. Ela aparece em matagais e terras secas e quentes.", "", "Objetivo: achar uma vila mediterrânea."]
+	quest.10D04A508457776F.quest_desc: ["Outra vila do Towns and Towers. Ela aparece em matagais e arbustais de clima quente.", "", "Objetivo: achar uma vila mediterrânea."]
 	quest.6168181D56121897.title: "Vila dos sapos"
-	quest.6168181D56121897.quest_desc: ["O &eRibbits&r tem vilas de sapos no &epântano&r. Eles trocam itens por &efragmentos de ametista&r: clique direito em um sapo para ver as ofertas.", "", "Objetivo: achar uma vila de sapos."]
+	quest.6168181D56121897.quest_desc: ["O &eRibbits&r tem vilas de sapos nos &epântanos&r. Os sapos trocam itens com você usando &efragmentos de ametista&r: clique direito em um sapo para ver as ofertas.", "", "Objetivo: achar uma vila de sapos."]
 	quest.5014951852DE8B41.title: "Vila do pântano"
 	quest.5014951852DE8B41.quest_desc: ["Uma &evila no pântano&r do Dungeons and Taverns. Procure em biomas de pântano.", "", "Objetivo: achar uma vila no pântano."]
 	quest.2BEDE7C4AEFC5ABF.title: "Torre do mago"
 	quest.2BEDE7C4AEFC5ABF.quest_subtitle: "Torres e ruínas"
 	quest.2BEDE7C4AEFC5ABF.quest_desc: ["O &eStructory Towers&r espalha torres pelo mundo. A &etorre do mago&r aparece em florestas.", "", "Entre com cuidado: pode ter bichos no caminho.", "", "Objetivo: achar a torre do mago."]
 	quest.26E7AC659E8C7E0E.title: "Mansão velha"
-	quest.26E7AC659E8C7E0E.quest_desc: ["O &eStructory&r tem ruínas com história. A &emansão velha&r aparece em floresta escura e em taiga de árvores gigantes.", "", "Objetivo: achar a mansão velha."]
+	quest.26E7AC659E8C7E0E.quest_desc: ["O &eStructory&r tem ruínas com história. A &emansão velha&r aparece na floresta escura e nas taigas de pinheiros e abetos antigos.", "", "Objetivo: achar a mansão velha."]
 	quest.13CE0BB221A84F19.title: "Cemitério"
-	quest.13CE0BB221A84F19.quest_desc: ["Um &ecemitério&r com uma capela abandonada, do Structory.", "", "Objetivo: achar um cemitério."]
+	quest.13CE0BB221A84F19.quest_desc: ["Um &ecemitério&r abandonado, também do Structory. Leve tochas e uma espada.", "", "Objetivo: achar um cemitério."]
 	quest.394247738FB30054.title: "Acampamento"
 	quest.394247738FB30054.quest_desc: ["O &eExplorify&r tem acampamentos, mausoléus e torres de vigia. O &eacampamento&r aparece em taigas.", "", "Objetivo: achar um acampamento."]
 	quest.684AC7F9E5B4D61F.title: "Mausoléu"
 	quest.684AC7F9E5B4D61F.quest_desc: ["Um &emausoléu&r do Explorify. Procure em florestas e taigas.", "", "Objetivo: achar um mausoléu."]
 	quest.5EC0C96FA0278BF9.title: "Mansão illager"
-	quest.5EC0C96FA0278BF9.quest_desc: ["O &eDungeons and Taverns&r tem uma &emansão illager&r nova. Dentro moram illagers: leve armadura e espada.", "", "Objetivo: achar uma mansão illager."]
+	quest.5EC0C96FA0278BF9.quest_desc: ["O &eDungeons and Taverns&r tem um &ecasarão illager&r novo. Dentro moram illagers: leve armadura e espada.", "", "Objetivo: achar um casarão illager."]
 	quest.2CFD320264430E6D.title: "Ruínas de cristal"
-	quest.2CFD320264430E6D.quest_desc: ["As &eruínas esquecidas&r do Galosphere ficam na superfície, em rios, montanhas, taigas e selvas.", "", "Elas têm blocos suspeitos. Faça uma &epincel&r (aperte &eR&r no item) e use nos blocos para escavar tesouros.", "", "Objetivo: achar as ruínas esquecidas."]
+	quest.2CFD320264430E6D.quest_desc: ["As &eRuínas Esquecidas&r do Galosphere aparecem em vários biomas da superfície, como rios, montanhas, taigas, florestas e selvas.", "", "Elas têm blocos suspeitos. Faça um &ePincel&r (aperte &eR&r no item) e use nos blocos para escavar tesouros.", "", "Objetivo: achar as Ruínas Esquecidas."]
 	quest.2E082671975A7DED.title: "Cidade antiga"
-	quest.2E082671975A7DED.quest_subtitle: "Cuidado com o Warden"
-	quest.2E082671975A7DED.quest_desc: ["No subsolo bem fundo e escuro ficam as &ecidades antigas&r. Ande agachado: o barulho chama o &eWarden&r.", "", "Objetivo: achar uma cidade antiga."]
+	quest.2E082671975A7DED.quest_subtitle: "Cuidado com a Sentinela"
+	quest.2E082671975A7DED.quest_desc: ["No subsolo bem fundo e escuro ficam as &ecidades ancestrais&r (cidades antigas). Ande agachado: o barulho chama a &eSentinela&r, um monstro muito forte.", "", "Objetivo: achar uma cidade antiga."]
 	quest.1CC03AE1679F7062.title: "Câmaras de desafio"
-	quest.1CC03AE1679F7062.quest_desc: ["Salas com &egeradores de desafio&r. Vença as ondas de bichos para ganhar &echaves de desafio&r e abrir os cofres.", "", "Objetivo: achar uma câmara de desafio."]
+	quest.1CC03AE1679F7062.quest_desc: ["Salas com &eGeradores do Desafio&r. Vença as ondas de bichos para ganhar &eChaves do Desafio&r e abrir os cofres.", "", "Objetivo: achar uma câmara de desafio."]
 	quest.31CFA7991AFA9DC3.title: "Monumento do oceano"
 	quest.31CFA7991AFA9DC3.quest_subtitle: "Oceano"
-	quest.31CFA7991AFA9DC3.quest_desc: ["O monumento do oceano fica em oceano fundo. Leve &epoção de respirar na água&r e leite para tirar a fadiga dos guardiões.", "", "Objetivo: achar um monumento do oceano."]
+	quest.31CFA7991AFA9DC3.quest_desc: ["O monumento do oceano fica em oceano fundo. Leve uma &ePoção de Respiração Aquática&r e um &eBalde de Leite&r: o leite tira a &eExaustão&r que o Guardião-Mestre causa.", "", "Objetivo: achar um monumento do oceano."]
 	quest.5B7FA431FCA96E9D.title: "Cem estruturas"
 	quest.5B7FA431FCA96E9D.quest_subtitle: "Moog's Voyager Structures"
-	quest.5B7FA431FCA96E9D.quest_desc: ["O &eMoog's Voyager Structures&r espalha mais de 130 estruturas pequenas pelo mundo: casas, poços, ilhas flutuantes e muito mais.", "", "Ache três diferentes e clique em &aConcluir&r."]
+	quest.5B7FA431FCA96E9D.quest_desc: ["O &eMoog's Voyager Structures&r espalha mais de 100 estruturas pequenas pelo mundo: casas, poços, ilhas flutuantes e muito mais.", "", "Objetivo: achar três estruturas diferentes e clicar em &aConcluir&r."]
 	chapter.6E3919EFC5A2EEF7.title: "Volta ao mundo"
 	chapter.6E3919EFC5A2EEF7.chapter_subtitle: ["Biomas novos do Terralith, Biomes O' Plenty e mais"]
 	quest.4C18048CCC7E2F79.title: "Mundo novo"
 	quest.4C18048CCC7E2F79.quest_subtitle: "Comece a explorar"
-	quest.4C18048CCC7E2F79.quest_desc: ["O &eTerralith&r, o &eBiomes O' Plenty&r e o &eTectonic&r mudaram o relevo e os biomas do mundo. Cada missão abaixo manda você visitar um bioma.", "Para achar um bioma, faça a &eNature's Compass&r: 4 mudas, 4 troncos e 1 bússola na mesa de trabalho (aperte &eR&r para ver).", "Segure a bússola, clique com o botão direito, escolha o bioma na lista (&eSelect Biome&r) e aperte &eStart Search&r. Ela aponta o caminho.", "", "Quando terminar de ler, clique em &aConcluir&r."]
+	quest.4C18048CCC7E2F79.quest_desc: ["O &eTerralith&r, o &eBiomes O' Plenty&r e o &eTectonic&r mudaram o relevo e os biomas do mundo. Cada missão abaixo manda você visitar um bioma.", "", "Para achar um bioma, faça a &eBússola da Natureza&r (aperte &eR&r no item). Ela precisa de uma bússola comum: ganhe uma de prêmio ao concluir esta missão.", "", "Segure a bússola, clique com o botão direito, escolha o bioma em &eSelecionar Bioma&r e aperte &eIniciar Busca&r. Ela aponta o caminho.", "", "Quando terminar de ler, clique em &aConcluir&r."]
 	quest.2D8F878CD7BC1FBE.title: "Cerejeiras"
-	quest.2D8F878CD7BC1FBE.quest_desc: ["Vale das cerejeiras do Terralith (Sakura Valley). Procure pela bússola de biomas.", "", "Objetivo: visitar o vale das cerejeiras."]
+	quest.2D8F878CD7BC1FBE.quest_desc: ["O &eVale de Sakura&r é um bioma do Terralith. Use a Bússola da Natureza para achar o caminho.", "", "Objetivo: visitar o Vale de Sakura."]
 	quest.21DD0E73C9F46759.title: "Cânion vermelho"
-	quest.21DD0E73C9F46759.quest_desc: ["O Bryce Canyon do Terralith. Procure pela bússola de biomas.", "", "Objetivo: visitar o cânion vermelho."]
+	quest.21DD0E73C9F46759.quest_desc: ["O &eCânion Bryce&r é um bioma do Terralith. Use a Bússola da Natureza para achar o caminho.", "", "Objetivo: visitar o Cânion Bryce."]
 	quest.03E2F1D49DC8D627.title: "Vulcão"
-	quest.03E2F1D49DC8D627.quest_desc: ["A cratera vulcânica do Terralith (Volcanic Crater). Tome cuidado com lava na beirada.", "", "Objetivo: visitar a cratera do vulcão."]
+	quest.03E2F1D49DC8D627.quest_desc: ["A &eCratera Vulcânica&r é um bioma do Terralith. Tome cuidado com lava na beirada.", "", "Objetivo: visitar a Cratera Vulcânica."]
 	quest.3A84C45EED62EAFB.title: "Ilhas no céu"
 	quest.3A84C45EED62EAFB.quest_subtitle: "No alto"
-	quest.3A84C45EED62EAFB.quest_desc: ["As Skylands (Summer) do Terralith ficam no alto. Procure pela bússola e leve blocos para fazer uma ponte.", "", "Objetivo: visitar as ilhas no céu."]
+	quest.3A84C45EED62EAFB.quest_desc: ["As &eTerras Celestes (Verão)&r do Terralith ficam no alto. Use a Bússola da Natureza e leve blocos para fazer uma ponte.", "", "Objetivo: visitar as Terras Celestes (Verão)."]
 	quest.401E53260B046572.title: "Penhascos brancos"
-	quest.401E53260B046572.quest_desc: ["White Cliffs do Terralith, na beira do mar. Procure pela bússola de biomas.", "", "Objetivo: visitar os penhascos brancos."]
+	quest.401E53260B046572.quest_desc: ["Os &ePenhascos Brancos&r são um bioma do Terralith. Use a Bússola da Natureza para achar o caminho.", "", "Objetivo: visitar os Penhascos Brancos."]
 	quest.09D5A586382C5BAE.title: "Oásis"
-	quest.09D5A586382C5BAE.quest_desc: ["O Desert Oasis do Terralith fica dentro do deserto. Procure pela bússola de biomas.", "", "Objetivo: visitar o oásis."]
+	quest.09D5A586382C5BAE.quest_desc: ["O &eOásis do Deserto&r é um bioma do Terralith, dentro do deserto. Use a Bússola da Natureza para achar o caminho.", "", "Objetivo: visitar o Oásis do Deserto."]
 	quest.37008FBC14F46A83.title: "Floresta de sequoias"
-	quest.37008FBC14F46A83.quest_desc: ["O Redwood Forest do Biomes O' Plenty. Procure pela bússola de biomas.", "", "Objetivo: visitar a floresta de sequoias."]
+	quest.37008FBC14F46A83.quest_desc: ["A &eFloresta de Sequóias&r é um bioma do Biomes O' Plenty. Use a Bússola da Natureza para achar o caminho.", "", "Objetivo: visitar a Floresta de Sequóias."]
 	quest.372A40FEA08957FE.title: "Sequoia"
-	quest.372A40FEA08957FE.quest_desc: ["Quebre troncos de sequoia com um machado. É madeira nova para construir: aperte &eR&r para ver o que dá para fazer com ela.", "", "Objetivo: 16 troncos de sequoia."]
+	quest.372A40FEA08957FE.quest_desc: ["Quebre troncos de sequóia com um machado. É madeira nova para construir: aperte &eR&r no item para ver o que dá para fazer com ela.", "", "Objetivo: 16 troncos de sequóia."]
 	quest.3EB32C924FED67C3.title: "Bosque místico"
-	quest.3EB32C924FED67C3.quest_desc: ["O Mystic Grove do Biomes O' Plenty. Procure pela bússola de biomas.", "", "Objetivo: visitar o bosque místico."]
+	quest.3EB32C924FED67C3.quest_desc: ["O &eBosque Místico&r é um bioma do Biomes O' Plenty. Use a Bússola da Natureza para achar o caminho.", "", "Objetivo: visitar o Bosque Místico."]
 	quest.17BDBDBC5BC45F13.title: "Campo de lavanda"
-	quest.17BDBDBC5BC45F13.quest_desc: ["O Lavender Field do Biomes O' Plenty. Procure pela bússola de biomas.", "", "Objetivo: visitar o campo de lavanda."]
+	quest.17BDBDBC5BC45F13.quest_desc: ["O &eCampo de Lavanda&r é um bioma do Biomes O' Plenty. Use a Bússola da Natureza para achar o caminho.", "", "Objetivo: visitar o Campo de Lavanda."]
 	quest.0DECB30F00F11804.title: "Fontes termais"
-	quest.0DECB30F00F11804.quest_desc: ["Os Hot Springs do Biomes O' Plenty. Procure pela bússola de biomas.", "", "Objetivo: visitar as fontes termais."]
+	quest.0DECB30F00F11804.quest_desc: ["As &eFontes Termais&r são um bioma do Biomes O' Plenty. Use a Bússola da Natureza para achar o caminho.", "", "Objetivo: visitar as Fontes Termais."]
 	quest.11EEDA407562C864.title: "Vale da origem"
-	quest.11EEDA407562C864.quest_desc: ["O Origin Valley do Biomes O' Plenty. Procure pela bússola de biomas.", "", "Objetivo: visitar o vale da origem."]
+	quest.11EEDA407562C864.quest_desc: ["O &eVale de Origem&r é um bioma do Biomes O' Plenty. Use a Bússola da Natureza para achar o caminho.", "", "Objetivo: visitar o Vale de Origem."]
 	quest.7993A8F8E6B1E182.title: "Vulcão do Biomes"
-	quest.7993A8F8E6B1E182.quest_desc: ["O Volcano do Biomes O' Plenty. Procure pela bússola de biomas e tome cuidado com a lava.", "", "Objetivo: visitar o vulcão."]
+	quest.7993A8F8E6B1E182.quest_desc: ["O &eVulcão&r do Biomes O' Plenty. Use a Bússola da Natureza para achar o caminho e tome cuidado com a lava.", "", "Objetivo: visitar o Vulcão."]
 	quest.621BD6D49D51FC75.title: "Quartzo rosa"
-	quest.621BD6D49D51FC75.quest_desc: ["O quartzo rosa vem de cachos de cristal (rose quartz cluster). Quebre um cacho com uma picareta para pegar os pedaços.", "Aperte &eR&r no pedaço para ver o que ele faz.", "", "Objetivo: 1 pedaço de quartzo rosa."]
+	quest.621BD6D49D51FC75.quest_desc: ["O &eAglomerado de Quartzo Rosa&r é um cristal do Biomes O' Plenty. Quebre o aglomerado com uma picareta para pegar pedaços de quartzo rosa.", "", "Aperte &eR&r no pedaço para ver o que ele faz.", "", "Objetivo: 1 pedaço de quartzo rosa."]
 	quest.3B3207C8DEDCCC12.title: "Selva subterrânea"
 	quest.3B3207C8DEDCCC12.quest_subtitle: "Cavernas"
-	quest.3B3207C8DEDCCC12.quest_desc: ["A Underground Jungle do Terralith fica dentro de uma caverna. Procure pela bússola de biomas e leve tochas.", "", "Objetivo: visitar a selva subterrânea."]
+	quest.3B3207C8DEDCCC12.quest_desc: ["A &eSelva Subterrânea&r do Terralith fica dentro de uma caverna. Use a Bússola da Natureza e leve tochas.", "", "Objetivo: visitar a Selva Subterrânea."]
 	quest.7BC3B396EEDF2733.title: "Cânion de cristal"
 	quest.7BC3B396EEDF2733.quest_subtitle: "Galosphere"
-	quest.7BC3B396EEDF2733.quest_desc: ["O &eGalosphere&r tem as Crystal Canyons, cavernas com cristais de &eallurite&r e &elumiere&r. Procure pela bússola de biomas e leve tochas.", "", "Objetivo: visitar o cânion de cristal."]
+	quest.7BC3B396EEDF2733.quest_desc: ["O &eGalosphere&r tem os &eCânions de Cristal&r, cavernas com cristais de &eallurite&r e &elumiere&r. Use a Bússola da Natureza e leve tochas.", "", "Objetivo: visitar os Cânions de Cristal."]
 	quest.0B064D049AB97F8A.title: "Cristal de allurite"
-	quest.0B064D049AB97F8A.quest_desc: ["Pegue um fragmento de &eallurite&r nos cristais do cânion. 4 fragmentos fazem um bloco de allurite (aperte &eR&r para ver os usos).", "", "Objetivo: 1 fragmento de allurite."]
+	quest.0B064D049AB97F8A.quest_desc: ["Pegue um &eFragmento de Allurite&r nos cristais do cânion. Aperte &eR&r no item para ver o que dá para fazer com ele.", "", "Objetivo: 1 fragmento de allurite."]
 	quest.64B96F0B1E7C9085.title: "Cavernas de sal rosa"
-	quest.64B96F0B1E7C9085.quest_desc: ["As Pink Salt Caves do Galosphere. Procure pela bússola de biomas e leve tochas.", "", "Objetivo: visitar as cavernas de sal rosa."]
+	quest.64B96F0B1E7C9085.quest_desc: ["As &eCavernas de Sal Rosa&r são outro bioma do Galosphere. Use a Bússola da Natureza e leve tochas.", "", "Objetivo: visitar as Cavernas de Sal Rosa."]
 	quest.05B0D934F088BC87.title: "Paládio"
-	quest.05B0D934F088BC87.quest_desc: ["O &epaládio&r é o metal do Galosphere. Cave o minério de paládio e derreta o bruto em um alto-forno (blast furnace) para ter o lingote.", "", "Objetivo: 1 lingote de paládio."]
+	quest.05B0D934F088BC87.quest_desc: ["O &epaládio&r é o metal do Galosphere. Cave o minério de paládio e derreta o paládio bruto em uma fornalha ou em um &eAlto-Forno&r para ter a barra.", "", "Objetivo: 1 barra de paládio."]
 	quest.62C1279EF5A8255B.title: "Capacete de sterling"
-	quest.62C1279EF5A8255B.quest_desc: ["Receita: 3 lingotes de paládio e 2 couros na mesa de trabalho. O capacete evita o congelamento da neve em pó e aceita um estandarte.", "", "Objetivo: fazer o capacete de sterling."]
+	quest.62C1279EF5A8255B.quest_desc: ["O &eCapacete Sterling&r é feito de paládio e couro na bancada de trabalho (aperte &eR&r no item). Ele pode segurar um estandarte.", "", "Objetivo: fazer o capacete sterling."]
 	quest.05DEC6F5A8DA38F6.title: "Sinalizador brilhante"
-	quest.05DEC6F5A8DA38F6.quest_desc: ["Receita: 1 tinta brilhante, 1 lingote de cobre e 1 graveto em fila (rende 4). Jogue em uma caverna escura para iluminar.", "", "Objetivo: 1 sinalizador brilhante."]
+	quest.05DEC6F5A8DA38F6.quest_desc: ["O &eSinalizador Luminoso&r é um item que você joga para iluminar um lugar escuro. Aperte &eR&r no item para ver como fazer.", "", "Objetivo: 1 sinalizador luminoso."]
 	quest.18014FAD5C025736.title: "Cavernas de gelo"
 	quest.18014FAD5C025736.quest_subtitle: "YUNG's Cave Biomes"
-	quest.18014FAD5C025736.quest_desc: ["As Frosted Caves do YUNG's Cave Biomes são cavernas geladas. Procure pela bússola de biomas e leve roupa quente: tochas ajudam.", "", "Objetivo: visitar as cavernas de gelo."]
+	quest.18014FAD5C025736.quest_desc: ["As &eCavernas Congeladas&r do YUNG's Cave Biomes são cavernas cheias de gelo. Use a Bússola da Natureza e leve tochas.", "", "Objetivo: visitar as Cavernas Congeladas."]
 	quest.4B657FA898BB041A.title: "Lírio de gelo"
-	quest.4B657FA898BB041A.quest_desc: ["O lírio de gelo (Frost Lily) cresce nas cavernas geladas. Quebre para pegar.", "", "Objetivo: 1 lírio de gelo."]
+	quest.4B657FA898BB041A.quest_desc: ["O &eLírio de Gelo&r cresce nas Cavernas Congeladas. Quebre para pegar.", "", "Objetivo: 1 lírio de gelo."]
 	quest.10D39B57C7A1C28C.title: "Cavernas perdidas"
 	quest.10D39B57C7A1C28C.quest_subtitle: "YUNG's Cave Biomes"
-	quest.10D39B57C7A1C28C.quest_desc: ["As Lost Caves do YUNG's Cave Biomes são um deserto embaixo da terra. Procure pela bússola de biomas.", "", "Objetivo: visitar as cavernas perdidas."]
+	quest.10D39B57C7A1C28C.quest_desc: ["As &eCavernas Perdidas&r do YUNG's Cave Biomes são um deserto embaixo da terra. Use a Bússola da Natureza para achar o caminho.", "", "Objetivo: visitar as Cavernas Perdidas."]
 	quest.4B471B0C6B400B1C.title: "Arenito antigo"
-	quest.4B471B0C6B400B1C.quest_desc: ["O arenito antigo das cavernas perdidas serve para construir e tem várias versões (cortado, liso, em escada).", "", "Objetivo: 16 blocos de arenito antigo."]
+	quest.4B471B0C6B400B1C.quest_desc: ["O &eArenito Antigo&r das Cavernas Perdidas serve para construir e tem várias versões (cortado, liso, em camadas).", "", "Objetivo: 16 blocos de arenito antigo."]
 	quest.0C86122E5C8E6FB5.title: "Pêssego espinhoso"
-	quest.0C86122E5C8E6FB5.quest_desc: ["O pêssego espinhoso (Prickly Peach) vem do cacto de pêssego espinhoso (Prickly Peach Cactus) das cavernas perdidas.", "", "Objetivo: 1 pêssego espinhoso."]
+	quest.0C86122E5C8E6FB5.quest_desc: ["O &eCacto de Pêssego Espinhoso&r cresce nas Cavernas Perdidas e dá o &ePêssego Espinhoso&r.", "", "Objetivo: 1 pêssego espinhoso."]
 	quest.6841C627B5ED58C3.title: "Floresta invertida"
 	quest.6841C627B5ED58C3.quest_subtitle: "Nether"
-	quest.6841C627B5ED58C3.quest_desc: ["No Nether, o &eIncendium&r tem a Inverted Forest. Procure pela bússola de biomas e leve blocos para andar com segurança.", "", "Objetivo: visitar a floresta invertida."]
+	quest.6841C627B5ED58C3.quest_desc: ["No Nether, o &eIncendium&r tem a Floresta Invertida (Inverted Forest). Use a Bússola da Natureza e leve blocos para andar com segurança.", "", "Objetivo: visitar a Floresta Invertida."]
 	quest.40C014566C6CA7D2.title: "Vale do choro"
-	quest.40C014566C6CA7D2.quest_desc: ["O Weeping Valley, outro bioma do Nether do Incendium. Procure pela bússola de biomas.", "", "Objetivo: visitar o vale do choro."]
+	quest.40C014566C6CA7D2.quest_desc: ["O Vale do Choro (Weeping Valley) é outro bioma do Nether, do Incendium. Use a Bússola da Natureza para achar o caminho.", "", "Objetivo: visitar o Vale do Choro."]
 	quest.59CBD97D652943BA.title: "Calendário"
 	quest.59CBD97D652943BA.quest_subtitle: "Serene Seasons"
-	quest.59CBD97D652943BA.quest_desc: ["O mundo tem &eestações do ano&r. O calendário mostra a estação e o dia dentro dela. Receita: 1 relógio cercado por 8 papéis.", "As plantas só crescem bem nas estações certas. Leia as dicas do item ao passar o mouse.", "", "Objetivo: fazer um calendário."]
+	quest.59CBD97D652943BA.quest_desc: ["O mundo tem &eestações do ano&r. O &eCalendário&r mostra a estação e o dia dentro dela. Aperte &eR&r no item para ver como fazer.", "", "As plantas só crescem bem nas &eEstações Férteis&r. Passe o mouse em uma semente ou planta para ler as dicas.", "", "Objetivo: fazer um calendário."]
 	chapter.246539DD4330908B.title: "Nether e End"
 	chapter.246539DD4330908B.chapter_subtitle: ["Fortalezas, castelos e a luta com o dragão"]
 	quest.1ABACF903EF89C9A.title: "Fortaleza do Nether"
 	quest.1ABACF903EF89C9A.quest_subtitle: "Casa dos blazes"
-	quest.1ABACF903EF89C9A.quest_desc: ["A fortaleza do Nether ficou maior e mais bonita (YUNG's). Procure no Nether, andando com cuidado. Lá nascem os &eblazes&r e os &eesqueletos wither&r.", "", "Leve armadura boa, blocos para ponte e comida. Cair na lava é o perigo número um.", "", "Objetivo: achar a fortaleza do Nether."]
+	quest.1ABACF903EF89C9A.quest_desc: ["A fortaleza do Nether ficou maior e mais bonita (YUNG's Better Nether Fortresses). Procure no Nether, andando com cuidado. Lá nascem os &eblazes&r e os &eesqueletos-wither&r.", "", "Leve armadura boa, blocos para ponte e comida. Cair na lava é o perigo número um.", "", "Objetivo: achar a fortaleza do Nether."]
 	quest.058886F33C547D44.title: "Vara de blaze"
-	quest.058886F33C547D44.quest_desc: ["Os blazes voam e atiram bolas de fogo. Use um &earco&r ou bolas de neve, e bata de perto só quando eles descerem.", "", "Eles deixam a &evara de blaze&r. Na mesa de trabalho ela vira pó de blaze, usado nos olhos de ender.", "", "Objetivo: 6 varas de blaze."]
+	quest.058886F33C547D44.quest_desc: ["Os blazes voam e atiram bolas de fogo. Use um &earco&r ou bolas de neve, e bata de perto só quando eles descerem.", "", "Eles deixam a &eVara de Blaze&r. Ela vira &ePó de Blaze&r, usado nos olhos de ender (aperte &eR&r no item). As duas pérolas de prêmio ajudam na próxima missão.", "", "Objetivo: 6 varas de blaze."]
 	quest.1EF5CDD29801F9B9.title: "Seguir o olho"
-	quest.1EF5CDD29801F9B9.quest_desc: ["Faça um &eolho de ender&r e jogue (clique direito): ele voa na direção da fortaleza onde fica o portal do End. Aperte &eR&r no item para ver a receita.", "", "Objetivo: seguir um olho de ender."]
+	quest.1EF5CDD29801F9B9.quest_desc: ["Faça um &eOlho de Ender&r e jogue (clique direito): ele voa na direção da fortaleza onde fica o portal do End. Aperte &eR&r no item para ver como fazer.", "", "Objetivo: seguir um olho de ender."]
 	quest.798EC7C28013C3FC.title: "Fortaleza do End"
 	quest.798EC7C28013C3FC.quest_subtitle: "Caminho do dragão"
-	quest.798EC7C28013C3FC.quest_desc: ["Esta é a fortaleza do mundo normal, em versão &emaior&r do YUNG's Better Strongholds. O portal para o End fica no fundo. Use os olhos de ender para achar o caminho.", "", "Objetivo: achar a fortaleza do End."]
+	quest.798EC7C28013C3FC.quest_desc: ["Esta fortaleza fica embaixo da terra, no mundo normal, em uma versão &emaior&r do YUNG's Better Strongholds. O portal para o End fica no fundo. Use os olhos de ender para achar o caminho.", "", "Objetivo: achar a fortaleza do End."]
 	quest.03708FB3F9B5A6A3.title: "Dragão do Ender"
 	quest.03708FB3F9B5A6A3.quest_subtitle: "Ilha do dragão reformulada"
-	quest.03708FB3F9B5A6A3.quest_desc: ["Entre no portal e enfrente o dragão. Destrua os &ecristais&r nas torres antes de bater nele.", "", "Leve arco, muitos blocos e um &ebalde de água&r.", "", "Objetivo: matar o dragão do Ender."]
+	quest.03708FB3F9B5A6A3.quest_desc: ["Entre no portal e enfrente o &eDragão de Ender&r. Destrua os &eCristais do End&r nas torres antes de bater nele.", "", "Leve arco, muitos blocos e um &eBalde de Água&r. As pérolas de prêmio abrem o caminho para a próxima missão.", "", "Objetivo: matar o Dragão de Ender."]
 	quest.5F71455E1E5953AA.title: "Cidade do End"
 	quest.5F71455E1E5953AA.quest_subtitle: "Ilhas de fora"
 	quest.5F71455E1E5953AA.quest_desc: ["Depois do dragão, jogue uma pérola de ender no portal pequeno que aparece. Ele leva às &eilhas de fora&r, onde ficam as &ecidades do End&r, com baús e navios.", "", "Objetivo: achar uma cidade do End."]
 	quest.2E103DA74704E977.title: "Castelo proibido"
-	quest.2E103DA74704E977.quest_desc: ["O &eIncendium&r tem estruturas novas no Nether. O &ecastelo proibido&r é uma delas, grande e com muitos inimigos.", "", "Objetivo: achar o castelo proibido."]
+	quest.2E103DA74704E977.quest_desc: ["O &eIncendium&r tem estruturas novas no Nether. O &ecastelo proibido&r é uma delas, grande e perigosa. Ele aparece no bioma Ash Barrens.", "", "Objetivo: achar o castelo proibido."]
 	quest.7DB1CCA26CFDACA3.title: "Vila piglin"
-	quest.7DB1CCA26CFDACA3.quest_desc: ["Uma &evila de piglins&r do Incendium. Vista uma peça de armadura de &eouro&r para os piglins não atacarem.", "", "Objetivo: achar a vila piglin."]
+	quest.7DB1CCA26CFDACA3.quest_desc: ["Uma &evila de piglins&r do Incendium, nas florestas carmesim e distorcida. Vista uma peça de armadura de &eouro&r para os piglins não atacarem.", "", "Objetivo: achar a vila piglin."]
 	quest.0E437A9918A685BE.title: "Fortaleza dos piglins"
 	quest.0E437A9918A685BE.quest_desc: ["O &eDungeons and Taverns&r tem um &edonjon&r dos piglins no Nether.", "", "Objetivo: achar o donjon dos piglins."]
 	quest.750817A51867C739.title: "Elytra"
-	quest.750817A51867C739.quest_desc: ["Ache o &enavio&r de uma cidade do End: no fim dele, em uma moldura, fica a &eelytra&r. Vestida no peito, ela deixa você planar. Com foguetes, você voa.", "", "Objetivo: 1 elytra."]
+	quest.750817A51867C739.quest_desc: ["Ache o &enavio&r de uma cidade do End: no fim dele, em uma moldura, ficam os &eÉlitros&r. Vestidos no peito, eles deixam você planar. Com &eFogos de Artifício&r, você voa.", "", "Objetivo: 1 par de élitros."]
 	quest.5C4C78112A7C5B76.title: "Castelo do End"
 	quest.5C4C78112A7C5B76.quest_desc: ["O &eDungeons and Taverns&r tem um &ecastelo&r nas ilhas de fora do End.", "", "Objetivo: achar um castelo do End."]
 	quest.37C0D38C1566D566.title: "Navio gigante do End"
 	quest.37C0D38C1566D566.quest_desc: ["O mod &eMoogs End Structures&r espalha estruturas pelas ilhas de fora do End. Ache um &enavio gigante&r.", "", "Objetivo: achar um navio gigante do End."]
 	quest.103B7D10CE1B5BF8.title: "Esqueleto de dragão"
-	quest.103B7D10CE1B5BF8.quest_desc: ["O &eNullscape&r muda o End. Ache um &eesqueleto de dragão&r gigante nas ilhas.", "", "Objetivo: achar um esqueleto de dragão."]
+	quest.103B7D10CE1B5BF8.quest_desc: ["O &eNullscape&r muda o End. Ache um &eesqueleto de dragão&r gigante no bioma Shadowlands.", "", "Objetivo: achar um esqueleto de dragão."]
 	quest.7EAA212A72F20F59.title: "Ilha do dragão nova"
 	quest.7EAA212A72F20F59.quest_subtitle: "YUNG's Better End Island"
-	quest.7EAA212A72F20F59.quest_desc: ["O mod &eYUNG's Better End Island&r reformula a ilha do dragão. Olhe em volta quando chegar ao End.", "", "Clique em &aConcluir&r."]
+	quest.7EAA212A72F20F59.quest_desc: ["O mod &eYUNG's Better End Island&r reformula a ilha do dragão. Olhe em volta quando chegar ao End.", "", "Quando terminar de ler, clique em &aConcluir&r."]
 	quest.16D83DBA586E7DF3.title: "Castelo de pedra-negra"
 	quest.16D83DBA586E7DF3.quest_subtitle: "Formations Nether"
-	quest.16D83DBA586E7DF3.quest_desc: ["O mod &eFormations Nether&r traz construções pequenas e médias para o Nether, como castelos, templos e acampamentos.", "", "Objetivo: achar um &ecastelo de pedra-negra&r."]
+	quest.16D83DBA586E7DF3.quest_desc: ["O mod &eFormations Nether&r traz construções pequenas e médias para o Nether, como castelos, templos e acampamentos.", "", "Objetivo: achar um castelo de pedra-negra."]
 	quest.1041FBAAE9A485C3.title: "Nether mais cheio"
-	quest.1041FBAAE9A485C3.quest_desc: ["Os mods de estruturas do Moogs e o Repurposed Structures colocam &econstruções&r novas no Nether.", "", "Explore e ache pelo menos uma construção que você nunca viu.", "", "Clique em &aConcluir&r quando achar."]
+	quest.1041FBAAE9A485C3.quest_desc: ["Os mods de estruturas do Moogs e o Repurposed Structures colocam &econstruções&r novas no Nether.", "", "Explore e ache pelo menos uma construção que você nunca viu.", "", "Objetivo: achar uma construção nova e clicar em &aConcluir&r."]
 	chapter.27715EDF11C7BB0D.title: "Masmorras e tesouros"
 	chapter.27715EDF11C7BB0D.chapter_subtitle: ["Masmorras, templos e minas reformulados"]
 	quest.32D94C7A6E9E47F3.title: "Baú só seu"
 	quest.32D94C7A6E9E47F3.quest_subtitle: "Tesouro para cada jogador"
-	quest.32D94C7A6E9E47F3.quest_desc: ["Baús de masmorras, templos e minas são do &eLootr&r: cada jogador ganha o &apróprio tesouro&r em cada baú, então ninguém leva a sua parte.", "", "Não quebre o baú: é só clicar com o botão direito e pegar o que aparecer.", "", "Objetivo: abrir um baú de estrutura."]
+	quest.32D94C7A6E9E47F3.quest_desc: ["Os baús de masmorras, templos e minas são &eBaús de Saque&r, do mod &eLootr&r. Cada jogador ganha o &apróprio tesouro&r em cada baú, então ninguém leva a sua parte.", "", "Não quebre o baú: clique com o botão direito e pegue o que aparecer.", "", "Objetivo: abrir um baú de saque."]
 	quest.6A3F9F6160A24130.title: "Barril do tesouro"
-	quest.6A3F9F6160A24130.quest_desc: ["O Lootr também vale para &ebarris&r. Procure barris em estruturas e abra um com o botão direito.", "", "Objetivo: abrir um barril de estrutura."]
+	quest.6A3F9F6160A24130.quest_desc: ["O Lootr também vale para &eBarris de Saque&r. Procure barris em estruturas e abra um com o botão direito.", "", "Objetivo: abrir um barril de saque."]
 	quest.7A482C17B4104DD7.title: "Caçador de baús"
-	quest.7A482C17B4104DD7.quest_desc: ["Abra &e25 recipientes do Lootr&r (baús ou barris de estrutura). Vá explorando: o livro conta sozinho.", "", "Objetivo: abrir 25 baús ou barris do Lootr."]
+	quest.7A482C17B4104DD7.quest_desc: ["Abra &e25 contêineres do Lootr&r (baús, barris e outros). Vá explorando: o livro conta sozinho.", "", "Objetivo: abrir 25 contêineres do Lootr."]
 	quest.5C0144FA3796F319.title: "Masmorra"
 	quest.5C0144FA3796F319.quest_subtitle: "YUNG's Better Dungeons"
-	quest.5C0144FA3796F319.quest_desc: ["As salas de monstro pequenas ficaram maiores e mudam conforme o bicho: zumbi, esqueleto ou aranha. Ache uma andando por cavernas e minas.", "", "Cuidado com o &egerador de monstros&r no meio: quebre com a picareta ou ilumine tudo com tochas. Depois abra os baús.", "", "Objetivo: achar uma sala de monstro reformada (masmorra pequena)."]
+	quest.5C0144FA3796F319.quest_desc: ["As salas de monstro pequenas ficaram maiores e mudam conforme o bicho: zumbi, esqueleto ou aranha. Ache uma andando por cavernas e minas.", "", "Cuidado com o &egerador de monstros&r no meio: quebre com a picareta ou ilumine tudo com tochas. Depois abra os baús.", "", "Objetivo: achar uma sala de monstros reformada."]
+	quest.5986D0349E56B5E6.title: "Catacumbas"
+	quest.5986D0349E56B5E6.quest_desc: ["As &eCatacumbas&r são a masmorra grande dos zumbis. Leve tochas e uma boa espada.", "", "Objetivo: entrar em uma catacumba."]
+	quest.6BABF886E99DA889.title: "Fortaleza dos mortos"
+	quest.6BABF886E99DA889.quest_desc: ["A &eFortaleza dos Mortos&r é a masmorra grande dos esqueletos. Cuidado com as flechas: use escudo.", "", "Objetivo: entrar em uma fortaleza dos mortos."]
+	quest.33F9E4AC341B7B5A.title: "Caverna de aranhas"
+	quest.33F9E4AC341B7B5A.quest_desc: ["A &eCaverna de Aranhas&r é a masmorra grande das aranhas, cheia de teias. Leve uma espada para cortar as teias mais rápido.", "", "Objetivo: achar uma caverna de aranhas."]
 	quest.14113656C9D6F019.title: "Todas as masmorras"
-	quest.14113656C9D6F019.quest_desc: ["Explore todos os tipos de masmorra do YUNG's Better Dungeons (zumbi, esqueleto e aranha, entre outros). Pode demorar: faça no seu ritmo.", "", "Objetivo: visitar todos os tipos de masmorra."]
+	quest.14113656C9D6F019.quest_desc: ["Explore todos os tipos de masmorra do YUNG's Better Dungeons. Pode demorar: faça no seu ritmo.", "", "Objetivo: visitar todos os tipos de masmorra."]
 	quest.0554847C6B75FAFD.title: "Mina abandonada"
 	quest.0554847C6B75FAFD.quest_desc: ["As minas abandonadas mudam com o bioma: de gelo, de deserto, de selva, de cogumelo, de mesa e outras.", "", "Leve tochas e uma picareta para não se perder no escuro. Para entrar em uma, ache a boca da mina na superfície ou cave e cruze com ela.", "", "Objetivo: achar uma mina abandonada."]
+	quest.4D430287DEF613F6.title: "Tumba antiga"
+	quest.4D430287DEF613F6.quest_desc: ["O templo do deserto foi reformado pelo &eYUNG's Better Desert Temples&r e fica no meio do deserto. Leve tochas, comida e muitas flechas.", "", "Objetivo: entrar em um templo do deserto."]
 	quest.2FA4E4C4A25029E0.title: "Templo do deserto"
-	quest.2FA4E4C4A25029E0.quest_desc: ["O templo do deserto virou um &elabirinto com armadilhas&r, com um &aFaraó&r como chefe no fim.", "", "&cOlhe onde pisa.&r", "", "Objetivo: matar o Faraó do templo."]
+	quest.2FA4E4C4A25029E0.quest_desc: ["No fim do templo mora o &aFaraó&r, o chefe do lugar. Matar o Faraó liberta o templo da maldição.", "", "&cOlhe onde pisa.&r", "", "Objetivo: matar o Faraó do templo."]
 	quest.683D02C3F87080FA.title: "Templo da selva"
-	quest.683D02C3F87080FA.quest_desc: ["O templo da selva ficou maior e cheio de salas.", "", "Leve tochas, ande devagar e abra todos os baús que achar.", "", "Objetivo: achar um templo da selva."]
+	quest.683D02C3F87080FA.quest_desc: ["O &eYUNG's Better Jungle Temples&r refez o templo da selva. Ele fica nas selvas.", "", "Leve tochas, ande devagar e abra todos os baús que achar.", "", "Objetivo: achar um templo da selva."]
 	quest.483C00533D048B09.title: "Cabana da bruxa"
 	quest.483C00533D048B09.quest_desc: ["As cabanas de bruxa ficam em pântanos. Ande pelo pântano com cuidado: a bruxa joga poções.", "", "Objetivo: achar uma cabana de bruxa."]
 	quest.6E9DF870F1EE70DB.title: "Taverna"
-	quest.6E9DF870F1EE70DB.quest_desc: ["O &eDungeons and Taverns&r espalha &etavernas&r pelo mundo. O &ecartógrafo&r da taverna vende um &emapa de aventura&r que leva a uma missão.", "", "Objetivo: achar uma taverna."]
+	quest.6E9DF870F1EE70DB.quest_desc: ["O &eDungeons and Taverns&r espalha &etavernas&r pelo mundo, de vários tipos de madeira. Entre, converse e veja o que tem lá dentro.", "", "Objetivo: achar uma taverna."]
 	quest.78C7BB77263FD95E.title: "Artefato"
 	quest.78C7BB77263FD95E.quest_subtitle: "Artifacts"
-	quest.78C7BB77263FD95E.quest_desc: ["Os &eArtifacts&r são itens mágicos achados em acampamentos subterrâneos, baús de estruturas e mímicos: &eNuvem na Garrafa&r (pulo duplo), &eTênis de Corrida&r, &ePingente de Chamas&r e muito mais.", "", "Para usar, coloque no espaço de &eacessório&r do inventário. Aperte &eU&r em um item no JEI para ver onde ele aparece.", "", "Objetivo: 1 Nuvem na Garrafa."]
+	quest.78C7BB77263FD95E.quest_desc: ["Os &eArtifacts&r são itens mágicos achados em acampamentos e em baús: &eNuvem na Garrafa&r (pulo duplo), &eTênis de Corrida&r, &ePingente de Chamas&r e muito mais.", "", "Para usar, coloque o artefato no &eespaço de acessório&r certo do inventário. Aperte &eR&r no item no JEI para ver a receita, se tiver.", "", "Objetivo: 1 Nuvem na Garrafa."]
 	quest.52B2EF0F2DB06B0F.title: "Tênis de corrida"
-	quest.52B2EF0F2DB06B0F.quest_desc: ["O &eTênis de Corrida&r deixa você mais rápido.", "", "Ele vai em um espaço de acessório.", "", "Objetivo: 1 Tênis de Corrida."]
+	quest.52B2EF0F2DB06B0F.quest_desc: ["O &eTênis de Corrida&r aumenta a sua velocidade ao correr.", "", "Ele vai no espaço de acessório dos pés.", "", "Objetivo: 1 Tênis de Corrida."]
 	quest.65EE0EFB7FCD176D.title: "Pingente de fogo"
 	quest.65EE0EFB7FCD176D.quest_desc: ["O &ePingente de Chamas&r tem chance de incendiar quem ataca você.", "", "Ele vai em um espaço de acessório.", "", "Objetivo: 1 Pingente de Chamas."]
 	quest.5FD2F5CE674699FA.title: "Garras de cavar"
 	quest.5FD2F5CE674699FA.quest_desc: ["As &eGarras de Escavação&r aumentam a velocidade de quebrar blocos.", "", "Elas vão nos espaços de acessório.", "", "Objetivo: 1 Garras de Escavação."]
 	quest.1F816EA6021ECBEB.title: "Baú que morde"
-	quest.1F816EA6021ECBEB.quest_desc: ["Às vezes um baú de acampamento é um &emímico&r. Ele ataca quando você abre. Mate um: ele deixa artefatos.", "", "Objetivo: matar um mímico."]
+	quest.1F816EA6021ECBEB.quest_desc: ["Às vezes o baú de um acampamento é um &emímico&r. Ele ataca quando você abre. Mate um para ganhar a conquista &aMatador de baús&r.", "", "Objetivo: matar um mímico."]
 	chapter.5FCBD0E696C50B49.title: "Grandes estruturas"
 	chapter.5FCBD0E696C50B49.chapter_subtitle: ["When Dungeons Arise: castelos, navios e torres gigantes"]
 	quest.33993A261AD763B4.title: "Estruturas gigantes"
@@ -2584,40 +2616,40 @@
 	quest.33993A261AD763B4.quest_desc: ["O &eWhen Dungeons Arise&r espalha construções enormes, cheias de inimigos e baús.", "", "Vá com &earmadura de ferro ou melhor&r, comida e amigos. Cada missão diz em que bioma procurar. Os &eMapas do Explorador&r (baús de acampamentos de mercador) apontam algumas delas.", "", "Quando terminar de ler, clique em &aConcluir&r."]
 	quest.37F8A1DF4CDF42BB.title: "Moinho dos illagers"
 	quest.37F8A1DF4CDF42BB.quest_subtitle: "Os illagers"
-	quest.37F8A1DF4CDF42BB.quest_desc: ["Um &emoinho dos illagers&r, guardado por saqueadores. Procure em &aplanícies&r e campos floridos.", "", "Ataque de longe com arco e não entre sozinho. Dica: o arco é feito na mesa de trabalho (aperte &eR&r no item).", "", "Objetivo: achar um moinho dos illagers."]
+	quest.37F8A1DF4CDF42BB.quest_desc: ["Um &emoinho de vento illager&r, construção dos illagers. Procure em &aplanícies&r e &aprados&r.", "", "Ataque de longe com arco e não entre sozinho. Dica: o arco é feito na mesa de trabalho (aperte &eR&r no item).", "", "Objetivo: achar um moinho dos illagers."]
 	quest.6B02D1746070AA28.title: "Forte illager"
-	quest.6B02D1746070AA28.quest_desc: ["Um &eforte&r inteiro de illagers, com várias salas e baús. Procure em &abiomas de neve e taiga&r.", "", "Objetivo: achar um forte illager."]
+	quest.6B02D1746070AA28.quest_desc: ["Um &eforte illager&r, bem maior que uma casa de illager comum. Procure em &abiomas de neve e taiga&r.", "", "Objetivo: achar um forte illager."]
 	quest.40FF9A8D7069477E.title: "Galé illager"
 	quest.40FF9A8D7069477E.quest_desc: ["Os illagers também navegam: ache uma &egalé&r (navio grande) no &amar&r. Use um barco ou o mapa (&eM&r) para explorar.", "", "Objetivo: achar uma galé illager."]
 	quest.54CDC75564BF2FFA.title: "Vila dos bandidos"
-	quest.54CDC75564BF2FFA.quest_desc: ["Uma &evila de bandidos&r em &abiomas de mesa (badlands)&r. Os bandidos atacam em grupo.", "", "Objetivo: achar uma vila de bandidos."]
+	quest.54CDC75564BF2FFA.quest_desc: ["Uma &evila de bandidos&r em &abiomas de mesa (badlands)&r. Vá com armadura e não entre sozinho.", "", "Objetivo: achar uma vila de bandidos."]
 	quest.719BD8C2A50534DD.title: "Palácio Shiraz"
-	quest.719BD8C2A50534DD.quest_desc: ["Um &epalácio&r enorme no &adeserto&r, com muitos salões.", "", "Objetivo: achar o palácio Shiraz."]
+	quest.719BD8C2A50534DD.quest_desc: ["O &ePalácio de Shiraz&r fica no &adeserto&r. Um &eMapa do Explorador&r de acampamento de mercador pode apontar o caminho.", "", "Objetivo: achar o palácio Shiraz."]
 	quest.21EA63751DD5340C.title: "Coliseu"
 	quest.21EA63751DD5340C.quest_subtitle: "Arenas e templos"
-	quest.21EA63751DD5340C.quest_desc: ["Uma &earena&r gigante, cheia de inimigos. Fica em &aplanícies&r.", "", "Entre com vida cheia e comida boa.", "", "Objetivo: achar um coliseu."]
+	quest.21EA63751DD5340C.quest_desc: ["Um &ecoliseu&r grande, em &aplanícies&r e &aprados&r.", "", "Entre com vida cheia e comida boa.", "", "Objetivo: achar um coliseu."]
 	quest.17E12284F9388CD2.title: "Templo infestado"
-	quest.17E12284F9388CD2.quest_desc: ["Um templo tomado por &etraças&r, em &ataiga ou colinas&r.", "", "Traças saem de blocos infestados quando você os quebra. Cuidado.", "", "Objetivo: achar um templo infestado."]
+	quest.17E12284F9388CD2.quest_desc: ["Um &etemplo infestado&r, em &ataiga, colinas ou biomas de neve&r.", "", "Bloco infestado solta traças quando é quebrado. Cuidado.", "", "Objetivo: achar um templo infestado."]
 	quest.59C9138E6BEA5CC0.title: "Torres espinhosas"
-	quest.59C9138E6BEA5CC0.quest_desc: ["As &eThornborn Towers&r ficam em &aflorestas&r e são cheias de espinhos.", "", "Objetivo: achar as torres espinhosas."]
+	quest.59C9138E6BEA5CC0.quest_desc: ["As &eTorres de Espinhos&r (Thornborn Towers) ficam em &aflorestas&r.", "", "Objetivo: achar as torres espinhosas."]
 	quest.3944647F91250922.title: "Asilo da praga"
-	quest.3944647F91250922.quest_subtitle: "O lugar mais assustador do pack"
-	quest.3944647F91250922.quest_desc: ["O &eAsilo da Praga&r aparece em florestas e taigas. É perigoso: &cvá bem preparado&r, com armadura boa, poções e amigos.", "", "Objetivo: achar o asilo da praga."]
+	quest.3944647F91250922.quest_subtitle: "Muito perigoso"
+	quest.3944647F91250922.quest_desc: ["O &eAsilo da Peste&r aparece em florestas, taigas e montanhas. É perigoso: &cvá bem preparado&r, com armadura boa, poções e amigos.", "", "Objetivo: achar o asilo da praga."]
 	quest.027D36F5ADBBD43B.title: "Navio pirata fantasma"
-	quest.027D36F5ADBBD43B.quest_desc: ["Um &enavio pirata morto-vivo&r no &amar&r, cheio de inimigos.", "", "Objetivo: achar um navio pirata fantasma."]
+	quest.027D36F5ADBBD43B.quest_desc: ["Um &enavio pirata morto-vivo&r no &amar&r. Use um barco e leve armadura.", "", "Objetivo: achar um navio pirata fantasma."]
 	quest.715FC5C1E8E2578B.title: "Farol"
 	quest.715FC5C1E8E2578B.quest_desc: ["Um &efarol&r em &apraias ou planícies&r.", "", "Objetivo: achar um farol."]
 	quest.1EE66CDA685B5F25.title: "Dirigível"
 	quest.1EE66CDA685B5F25.quest_subtitle: "Estruturas no céu"
-	quest.1EE66CDA685B5F25.quest_desc: ["Um &edirigível&r voando alto no céu, sobre vários biomas de terra. Leve blocos para chegar até ele.", "", "Objetivo: achar um dirigível."]
+	quest.1EE66CDA685B5F25.quest_desc: ["Um &epequeno dirigível&r flutuando acima do chão, em vários biomas de terra. Leve blocos para chegar até ele.", "", "Objetivo: achar um dirigível."]
 	quest.3A25E0C03985EE30.title: "Conquistador celeste"
-	quest.3A25E0C03985EE30.quest_desc: ["O &eConquistador Celestial&r é um navio voador gigante, também no céu sobre terra firme.", "", "Objetivo: achar o conquistador celeste."]
+	quest.3A25E0C03985EE30.quest_desc: ["O &eConquistador Celestial&r fica bem no alto do céu, a uns 200 blocos de altura. Leve blocos para subir.", "", "Objetivo: achar o conquistador celeste."]
 	quest.281948E0C5CF0B8C.title: "Minas profundas"
 	quest.281948E0C5CF0B8C.quest_desc: ["Um &ecomplexo de mineração&r abandonado, no &asubsolo&r. Cave com cuidado e leve tochas.", "", "Objetivo: achar um complexo de mineração."]
 	quest.064A88FE51F8C6C1.title: "Vila dos cogumelos"
-	quest.064A88FE51F8C6C1.quest_desc: ["Uma &evila de cogumelos&r gigantes, em &aflorestas&r.", "", "Objetivo: achar uma vila de cogumelos."]
+	quest.064A88FE51F8C6C1.quest_desc: ["Uma &evila de cogumelo&r em &aflorestas&r.", "", "Objetivo: achar uma vila de cogumelos."]
 	quest.22979B76051D46E0.title: "Monastério"
-	quest.22979B76051D46E0.quest_desc: ["Um &emosteiro&r em taigas, colinas e montanhas.", "", "Objetivo: achar um monastério."]
+	quest.22979B76051D46E0.quest_desc: ["Um &emosteiro&r em &ataigas, colinas e montanhas&r.", "", "Objetivo: achar um monastério."]
 	chapter.671D011D2029328F.title: "Caçador de chefes"
 	chapter.671D011D2029328F.chapter_subtitle: ["Os monstros mais fortes do pack"]
 	quest.4A95AE35C356C0E0.title: "Armado até os dentes"
@@ -2632,25 +2664,28 @@
 	quest.3B675ADFEB3DC4A5.quest_desc: ["Mora nas &ecidades antigas&r, no fundo das cavernas. Ele é cego e acha você pelo barulho. Ande agachado (&eShift&r) e, se puder, fuja em vez de lutar.", "", "Objetivo: matar o Warden."]
 	quest.6EAA7D65C829EAEC.title: "Cavaleiro de ferro"
 	quest.6EAA7D65C829EAEC.quest_subtitle: "Mowzie's Mobs"
-	quest.6EAA7D65C829EAEC.quest_desc: ["O &eFerrous Wroughtnaut&r guarda uma câmara de ferro (&ecâmara forjada&r) em um bioma do mundo normal. Desvie do machado e bata nele logo depois que ele errar o golpe.", "", "Objetivo: matar o Ferrous Wroughtnaut."]
+	quest.6EAA7D65C829EAEC.quest_desc: ["O &eForjonauta Férreo&r (Ferrous Wroughtnaut) guarda uma câmara de ferro em qualquer bioma do mundo normal. Ele ataca com um machado grande: &ecuidado com os golpes&r e lute com vida cheia.", "", "Objetivo: matar o Ferrous Wroughtnaut."]
 	quest.0D06AEA7DF8858A2.title: "Frostmaw"
 	quest.0D06AEA7DF8858A2.quest_subtitle: "Mowzie's Mobs"
-	quest.0D06AEA7DF8858A2.quest_desc: ["Um gigante de gelo que &edorme&r em um local de gelo (&eFrostmaw&r) no mundo normal.", "", "Objetivo: matar o Frostmaw."]
+	quest.0D06AEA7DF8858A2.quest_desc: ["O &eGeada&r (Frostmaw) é um chefe do Mowzie's Mobs que aparece em um local próprio no mundo normal. Leve armadura boa e comida.", "", "Objetivo: matar o Frostmaw."]
 	quest.308D71C4D5520C9A.title: "Umvuthi"
 	quest.308D71C4D5520C9A.quest_subtitle: "Mowzie's Mobs"
-	quest.308D71C4D5520C9A.quest_desc: ["O líder dos &eumvuthana&r, o povo da máscara de sol. Procure um &abosque dos umvuthana&r no mundo normal.", "", "Objetivo: matar o Umvuthi."]
+	quest.308D71C4D5520C9A.quest_desc: ["&eUmvuthi, o Pássaro do Sol&r, é o líder dos &eumvuthana&r. Procure um &abosque dos umvuthana&r no mundo normal.", "", "Objetivo: matar o Umvuthi."]
 	quest.36E81DAF9E4A2C77.title: "Escultor"
 	quest.36E81DAF9E4A2C77.quest_subtitle: "Mowzie's Mobs"
-	quest.36E81DAF9E4A2C77.quest_desc: ["O &eEscultor&r espera em um &emosteiro&r do Mowzie's Mobs, em uma montanha.", "", "Objetivo: matar o Escultor."]
+	quest.36E81DAF9E4A2C77.quest_desc: ["&eTongbi, o Escultor&r espera em um &emosteiro&r do Mowzie's Mobs, no mundo normal. Ele não é uma luta: é um &eteste de percurso&r.", "", "Clique em &eComeçar Teste&r, chegue ao topo do percurso e clique com o botão direito no Escultor. Colocar ou quebrar blocos, teletransportar e voar não são permitidos, e cair do percurso mata.", "", "Objetivo: completar o desafio do Escultor."]
+	quest.54E18E87E8CA9A57.title: "Labirinto de gelo"
+	quest.54E18E87E8CA9A57.quest_subtitle: "Aquamirae"
+	quest.54E18E87E8CA9A57.quest_desc: ["O &eAquamirae&r cobre o &aOceano Congelado Profundo&r com um &elabirinto de gelo&r, cheio de navios piratas e monstros. Vá de barco e com armadura boa.", "", "Objetivo: entrar no Labirinto de Gelo."]
 	quest.0E303137846E5107.title: "Capitã Cornélia"
 	quest.0E303137846E5107.quest_subtitle: "Aquamirae"
-	quest.0E303137846E5107.quest_desc: ["O fantasma da capitã mora em &enavios piratas&r do mod Aquamirae, no &aoceano congelado profundo&r.", "", "Objetivo: matar a Capitã Cornélia."]
+	quest.0E303137846E5107.quest_desc: ["O &eFantasma da Capitã Cornelia&r mora nos &enavios piratas&r do Aquamirae, no labirinto de gelo do &aOceano Congelado Profundo&r.", "", "Objetivo: matar a Capitã Cornélia."]
 	quest.6A04EA7B733F51D5.title: "Maw"
 	quest.6A04EA7B733F51D5.quest_subtitle: "Aquamirae"
-	quest.6A04EA7B733F51D5.quest_desc: ["Um monstro do Aquamirae. Leve armadura boa e prepare-se: ele luta no mar gelado.", "", "Objetivo: matar o Maw."]
+	quest.6A04EA7B733F51D5.quest_desc: ["A &eMandíbula&r (Maw) é um monstro do Aquamirae. Leve armadura boa e prepare-se.", "", "Objetivo: matar o Maw."]
 	quest.2BF59C25B1CFA6A9.title: "Chefes das estruturas"
 	quest.2BF59C25B1CFA6A9.quest_subtitle: "Dungeons and Taverns"
-	quest.2BF59C25B1CFA6A9.quest_desc: ["Várias estruturas do Dungeons and Taverns têm um &eminichefe&r. Vença cada um uma vez. O jogo conta sozinho.", "", "Objetivo: matar todos os minichefes."]
+	quest.2BF59C25B1CFA6A9.quest_desc: ["Várias estruturas do &eDungeons and Taverns&r têm um &eminichefe&r. Vença cada um uma vez. O jogo conta sozinho.", "", "Objetivo: matar todos os minichefes."]
 	chapter.4ED654CD8429AD9B.title: "Colecionador"
 	chapter.4ED654CD8429AD9B.chapter_subtitle: ["Os itens mais raros do jogo"]
 	quest.030337DA57D9612C.title: "Montinho de diamante"

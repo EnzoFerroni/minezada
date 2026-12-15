@@ -103,6 +103,15 @@
 			y: 4.5d
 		}
 		{
+			dependencies: ["38B47F8627445AE6"]
+			id: "3199C4367738400A"
+			rewards: [{ id: "1EF5F1207C0812D0", type: "xp", xp: 100 }]
+			optional: true
+			tasks: [{ id: "573E98D044EF18DE", item: { count: 1, id: "umbral_skies:arctic_gloves" }, type: "item" }]
+			x: 10d
+			y: 4.5d
+		}
+		{
 			dependencies: ["65AB7E321EDAE3FC"]
 			id: "4C26E28F3B465788"
 			rewards: [{ id: "45FEC034C3F26C87", type: "xp", xp: 100 }]

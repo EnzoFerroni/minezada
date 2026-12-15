@@ -134,6 +134,15 @@
 			y: 1.5d
 		}
 		{
+			dependencies: ["015FE3E52C62267B"]
+			id: "79281336E125BEF7"
+			rewards: [{ id: "7922694E06B8A59F", type: "xp", xp: 60 }]
+			optional: true
+			tasks: [{ id: "27CBB7C8F6FD5D0C", item: { count: 1, id: "umbral_skies:naga_gloves" }, type: "item" }]
+			x: 20d
+			y: 1.5d
+		}
+		{
 			dependencies: ["7DF21F3AFD83BEBE"]
 			id: "77E5A11F48E89C49"
 			rewards: [{ id: "2E765BF31F4421CA", type: "xp", xp: 60 }]
