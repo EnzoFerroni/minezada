@@ -397,8 +397,8 @@ if (-not $Rodar) {
             }
             else { $origem = Get-ChildItem $bk -Filter '*.tar.gz' -ErrorAction SilentlyContinue | Sort-Object LastWriteTimeUtc | Select-Object -Last 1 }
             # Reserva no GitHub: pega o caso do host com Drive cheio, cujo envio nunca chega aqui.
-            $gh = Join-Path $server '.mundo-github.tar.gz'
-            Remove-Item $gh -ErrorAction SilentlyContinue
+            $gh = Join-Path $server '.mundo-github'
+            Remove-Item -Recurse -Force $gh -ErrorAction SilentlyContinue
             if (-not $SemGithub) {
                 $depois = if ($origem) { ([DateTimeOffset]$origem.LastWriteTimeUtc).ToUnixTimeSeconds() } else { 0 }
                 # Copia de antes do ultimo reset nao volta.
@@ -410,7 +410,9 @@ if (-not $Rodar) {
                 # tar sem zstd nao abre .tar.zst: o MundoGithub so olha os .tar.gz.
                 if (-not $zstd) { $env:MUNDO_SO_GZ = '1' }
                 & $cfg.JAVA (Join-Path $PSScriptRoot 'MundoGithub.java') --baixar $sync $gh $depois
-                if (Test-Path $gh) { $origem = Get-Item $gh }
+                # Pasta com mundo.lista, como o espelho do Drive; copia antiga (.tar.gz ou .tar.zst) vem como arquivo.
+                if (Test-Path "$gh\mundo.lista") { $origem = Get-Item "$gh\mundo.lista" }
+                elseif (Test-Path -PathType Leaf $gh) { $origem = Get-Item -Force $gh }
             }
             if (-not $origem -and (Test-Path (Join-Path $server 'world')) -and -not $Forcar) {
                 throw "Nenhum mundo na pasta do Drive, e o desta maquina pode ser antigo. Espere o Drive sincronizar. Para usar o daqui mesmo assim: -Forcar."
@@ -459,7 +461,7 @@ if (-not $Rodar) {
                 Move-Item $_.FullName $server
             }
             Remove-Item -Recurse -Force $novo
-            Remove-Item (Join-Path $server '.mundo-github.tar.gz') -ErrorAction SilentlyContinue
+            Remove-Item -Recurse -Force (Join-Path $server '.mundo-github') -ErrorAction SilentlyContinue
         }
         # shortcut: a trava depende da nuvem ja ter sincronizado; dois hosts iniciando no mesmo minuto podem passar os dois.
         Set-Content $lock $eu
@@ -492,65 +494,53 @@ function Avisar-Selo($motivo) {
     Start-Process -WindowStyle Hidden -FilePath $cfg.JAVA -ArgumentList @("`"$(Join-Path $PSScriptRoot 'Selo.java')`"", "`"$sync`"", $motivo)
 }
 
-# Copia do mundo com o servidor ligado, para a pagina (o do Drive so muda no stop). save-off para o jogo nao gravar
-# no meio da copia, save-all flush para o que esta na memoria ir para o disco; sem "Saved the game" em um minuto,
-# desiste. Anda um passo a cada volta do laco (30 s) e o tar roda escondido: o laco nao para. Sem segredos/github.txt, nada.
-# -Espelho: copia da sessao em server/.espelho (so o que mudou), que com rclone sobe para o Drive em segundo plano.
-$foto = @{ Fase = ''; Antes = 0; Volta = 0; Tar = $null; Espelho = $false; Envio = $null }
-$extTar = if ($zstd) { '.tar.zst' } else { '.tar.gz' }
-$optTar = if ($zstd) { @('--zstd', '-cf') } else { @('-czf') }
-function Foto-Passo([switch]$Comecar, [switch]$Espelho) {
+# Copia do mundo com o servidor ligado, para a pagina (o do Drive so muda no stop). Sai do server/.espelho, que a copia
+# da sessao atualizou ha poucos minutos: nao pausa a gravacao. So para o GitHub: copias no Drive enchiam a lixeira dele.
+# Se o PC cair, o proximo host baixa de la. Sem segredos/github.txt, nada.
+function Foto-Github {
+    if (-not $sync -or -not (Test-Path (Join-Path $sync 'segredos/github.txt')) -or -not (Test-Path (Join-Path $server '.espelho\mundo.lista'))) { return }
+    Start-Process -WindowStyle Hidden -FilePath $cfg.JAVA -ArgumentList @("`"$(Join-Path $PSScriptRoot 'MundoGithub.java')`"", "`"$server\.espelho`"", "`"$sync`"")
+}
+
+# Copia da sessao em server/.espelho: so o que mudou; com rclone, sobe para o Drive em segundo plano. save-off para o
+# jogo nao gravar no meio da copia, save-all flush para o que esta na memoria ir para o disco; sem "Saved the game" em um
+# minuto, desiste. Anda um passo a cada volta do laco (30 s) e a copia roda escondida: o laco nao para.
+$foto = @{ Fase = ''; Antes = 0; Volta = 0; Copia = $null; Envio = $null }
+function Foto-Passo([switch]$Comecar) {
     $wlog = Join-Path $server 'logs\latest.log'
-    $arq = Join-Path $server "logs\mundo-agora$extTar"
     $salvos = @(Select-String -SimpleMatch 'Saved the game' $wlog -ErrorAction SilentlyContinue).Count
     if ($Comecar) {
-        if ($foto.Fase) { return }
-        if ($Espelho) { if ($foto.Envio -and $foto.Envio.State -eq 'Running') { return } }
-        elseif (-not $sync -or -not (Test-Path (Join-Path $sync 'segredos/github.txt'))) { return }
-        $foto.Espelho = [bool]$Espelho
+        if ($foto.Fase -or ($foto.Envio -and $foto.Envio.State -eq 'Running')) { return }
         try { $proc.StandardInput.WriteLine('save-off'); $proc.StandardInput.WriteLine('save-all flush') } catch { return }
         $foto.Fase = 'salvando'; $foto.Antes = $salvos; $foto.Volta = $voltas
         return
     }
     if ($foto.Fase -eq 'salvando') {
         if ($salvos -gt $foto.Antes) {
-            $itens = @('world', 'ops.json', 'whitelist.json', 'banned-players.json', 'banned-ips.json') |
-                Where-Object { Test-Path (Join-Path $server $_) }
-            # session.lock fica travado pelo servidor ligado no Windows e o tar falha com "(null)" sem este exclude.
             try {
-                $foto.Tar = if ($foto.Espelho) {
-                    Start-Process -PassThru -WindowStyle Hidden -FilePath $cfg.JAVA -ErrorAction Stop -ArgumentList "`"$(Join-Path $PSScriptRoot 'MundoDrive.java')`"", 'enviar', "`"$server`"", "`"$server\.espelho`""
-                }
-                else { Start-Process -PassThru -WindowStyle Hidden -FilePath $tar -ErrorAction Stop -ArgumentList ($optTar + @("`"$arq.tmp`"", '--exclude', 'session.lock', '-C', "`"$server`"") + $itens) }
-                $null = $foto.Tar.Handle  # sem pegar o Handle antes de sair, o ExitCode do Start-Process vem vazio
-                $foto.Fase = 'tar'
+                $foto.Copia = Start-Process -PassThru -WindowStyle Hidden -FilePath $cfg.JAVA -ErrorAction Stop -ArgumentList "`"$(Join-Path $PSScriptRoot 'MundoDrive.java')`"", 'enviar', "`"$server`"", "`"$server\.espelho`""
+                $null = $foto.Copia.Handle  # sem pegar o Handle antes de sair, o ExitCode do Start-Process vem vazio
+                $foto.Fase = 'copiando'
                 return
             }
-            catch { Write-Warning "Foto do mundo sem tar: $($_.Exception.Message)" }
+            catch { Write-Warning "Copia da sessao nao comecou: $($_.Exception.Message)" }
         }
-        # Sem tar ou sem "Saved the game" em um minuto: volta a salvar e desiste desta foto.
+        # Sem copia ou sem "Saved the game" em um minuto: volta a salvar e desiste desta vez.
         if ($salvos -gt $foto.Antes -or $voltas - $foto.Volta -ge 2) {
             try { $proc.StandardInput.WriteLine('save-on') } catch { }
             $foto.Fase = ''
         }
         return
     }
-    if ($foto.Fase -ne 'tar' -or -not $foto.Tar.HasExited) { return }
+    if ($foto.Fase -ne 'copiando' -or -not $foto.Copia.HasExited) { return }
     try { $proc.StandardInput.WriteLine('save-on') } catch { }
     $foto.Fase = ''
-    if ($foto.Espelho) {
-        if ($foto.Tar.ExitCode) { Write-Warning 'A copia da sessao falhou; tento de novo na proxima.'; return }
-        $rc = Preparar-Rclone $sync
-        if (-not $rc) { return }
-        if ($foto.Envio) { Remove-Job $foto.Envio -Force }
-        # Limite de 2 MB/s: o envio nao toma a internet de quem esta jogando.
-        $foto.Envio = Start-Job -ScriptBlock ${function:Enviar-Rclone} -ArgumentList $rc, (Join-Path $server '.espelho'), (Remoto-Mundo), @('--bwlimit', '2M')
-        return
-    }
-    if ($foto.Tar.ExitCode) { Remove-Item -Force "$arq.tmp" -ErrorAction SilentlyContinue; return }
-    Move-Item -Force "$arq.tmp" $arq
-    # So para o GitHub: copias de 500 MB no Drive enchiam a lixeira dele. Se o PC cair, o proximo host baixa de la.
-    Start-Process -WindowStyle Hidden -FilePath $cfg.JAVA -ArgumentList @("`"$(Join-Path $PSScriptRoot 'MundoGithub.java')`"", "`"$arq`"", "`"$sync`"")
+    if ($foto.Copia.ExitCode) { Write-Warning 'A copia da sessao falhou; tento de novo na proxima.'; return }
+    $rc = Preparar-Rclone $sync
+    if (-not $rc) { return }
+    if ($foto.Envio) { Remove-Job $foto.Envio -Force }
+    # Limite de 2 MB/s: o envio nao toma a internet de quem esta jogando.
+    $foto.Envio = Start-Job -ScriptBlock ${function:Enviar-Rclone} -ArgumentList $rc, (Join-Path $server '.espelho'), (Remoto-Mundo), @('--bwlimit', '2M')
 }
 
 # Servidor vazio por VAZIO_MINUTOS (config.env; 0 desliga isso): manda stop, que salva e envia o mundo como sempre.
@@ -635,7 +625,8 @@ try {
             Conferir-Vazio $t
             if ($t % 20 -eq 0) { Avisar-Selo 'ligado' }
             # Copia da sessao logo ao abrir e a cada 10 minutos, longe da foto da pagina (a cada 30).
-            if ($t % 60 -eq 0) { Foto-Passo -Comecar } elseif ($t -eq 1 -or $t % 20 -eq 10) { Foto-Passo -Comecar -Espelho } else { Foto-Passo }
+            if ($t % 60 -eq 0) { Foto-Github }
+            if ($t -eq 1 -or $t % 20 -eq 10) { Foto-Passo -Comecar } else { Foto-Passo }
         }
         $jogo = & $datas $jsons
         if ($jogo -ne $vistoJogo) {
@@ -656,6 +647,12 @@ try {
 }
 finally {
     Pop-Location
+    # Quanto durou cada etapa do stop, no iniciar.log.
+    $etapa = [Diagnostics.Stopwatch]::StartNew()
+    function Mostrar-Tempo($nome) {
+        Write-Host ('{0:dd/MM HH:mm} Tempo de {1}: {2:n0} s' -f (Get-Date), $nome, $etapa.Elapsed.TotalSeconds)
+        $etapa.Restart()
+    }
     [void][Minezada.Energia]::SetThreadExecutionState(2147483648)  # 0x80000000 = volta ao normal
     foreach ($t in $cf, $tunel) { if ($t) { Stop-Process -Id $t.Id -Force -ErrorAction SilentlyContinue } }
     if ($sync -and (Test-Path (Join-Path $sync 'segredos/dispatch.txt'))) {
@@ -680,8 +677,10 @@ finally {
         catch { Write-Warning "Nao guardei os logs: $($_.Exception.Message)" }
     }
     # Copia da sessao ainda rodando: espera, para as duas nao mexerem no mesmo espelho.
-    if ($foto.Espelho -and $foto.Tar -and -not $foto.Tar.HasExited) { [void]$foto.Tar.WaitForExit(120000) }
+    $etapa.Restart()
+    if ($foto.Copia -and -not $foto.Copia.HasExited) { [void]$foto.Copia.WaitForExit(120000) }
     if ($foto.Envio) { [void](Wait-Job $foto.Envio -Timeout 600); Remove-Job $foto.Envio -Force }
+    Mostrar-Tempo 'espera da copia em andamento'
     if ($sync) {
         # Espelho: so os arquivos que mudaram (MundoDrive.java); a versao antiga de cada um vai para backups/espelho-*.
         # Com rclone, o espelho fica em server/.espelho e sobe pela API; sem ele (ou se falhar), vai pela pasta do app.
@@ -690,7 +689,11 @@ finally {
         if ($rc) {
             Write-Host 'Enviando mundo para o Drive (rclone)...'
             & $cfg.JAVA (Join-Path $PSScriptRoot 'MundoDrive.java') enviar $server (Join-Path $server '.espelho') | Out-Host
-            if (-not $LASTEXITCODE -and (Enviar-Rclone $rc (Join-Path $server '.espelho') (Remoto-Mundo))) {
+            $falhou = $LASTEXITCODE
+            Mostrar-Tempo 'copia para o espelho'
+            $subiu = -not $falhou -and (Enviar-Rclone $rc (Join-Path $server '.espelho') (Remoto-Mundo))
+            Mostrar-Tempo 'envio ao Drive'
+            if ($subiu) {
                 $ok = $true
                 # O espelho antigo do app do Drive sai: a copia certa agora e a minezada-mundo.
                 Remove-Item -Recurse -Force (Join-Path $sync 'mundo'), (Join-Path $sync 'mundo.lista'), (Join-Path $sync 'mundo.sha256') -ErrorAction SilentlyContinue
@@ -700,7 +703,9 @@ finally {
         if (-not $ok) {
             Write-Host 'Enviando mundo para a pasta sincronizada...'
             & $cfg.JAVA (Join-Path $PSScriptRoot 'MundoDrive.java') enviar $server $sync | Out-Host
-            if (-not $LASTEXITCODE) {
+            $falhou = $LASTEXITCODE
+            Mostrar-Tempo 'copia para a pasta do Drive'
+            if (-not $falhou) {
                 $ok = $true
                 Set-Content (Join-Path $sync 'mundo.sha256') (Get-FileHash (Join-Path $sync 'mundo.lista')).Hash
             }
@@ -719,15 +724,16 @@ finally {
             Remove-Item (Join-Path $bk 'sessao-atual.tar.gz') -ErrorAction SilentlyContinue
             Remove-Item $lock
             Write-Host 'Pronto. Outro host ja pode iniciar.'
-            # Depois da trava: a copia inteira vai ao GitHub (ficam 6 e uma por dia, de 7 dias). Sem segredos/github.txt, o MundoGithub nao faz nada.
-            $copia = Join-Path $server ".mundo-envio$extTar"
-            $itens = @('world', 'ops.json', 'whitelist.json', 'banned-players.json', 'banned-ips.json') |
-                Where-Object { Test-Path (Join-Path $server $_) }
-            & $tar @optTar $copia --exclude session.lock -C $server @itens
-            if (-not $LASTEXITCODE) {
-                & $cfg.JAVA (Join-Path $PSScriptRoot 'MundoGithub.java') $copia $sync | ForEach-Object { Write-Host $_ }
+            # Depois da trava: ao GitHub vai so o que mudou desde a copia completa do dia. Sem rclone, o server/.espelho
+            # ainda nao tem o fim da sessao.
+            if (Test-Path (Join-Path $sync 'segredos/github.txt')) {
+                if (-not $rc) {
+                    & $cfg.JAVA (Join-Path $PSScriptRoot 'MundoDrive.java') enviar $server (Join-Path $server '.espelho') | Out-Host
+                    Mostrar-Tempo 'copia para o espelho'
+                }
+                & $cfg.JAVA (Join-Path $PSScriptRoot 'MundoGithub.java') (Join-Path $server '.espelho') $sync | ForEach-Object { Write-Host $_ }
+                Mostrar-Tempo 'envio ao GitHub'
             }
-            Remove-Item $copia -ErrorAction SilentlyContinue
         }
     }
 }

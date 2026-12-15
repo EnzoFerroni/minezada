@@ -165,7 +165,7 @@ main() {
       fi
       if [ -d "$server/world" ]; then rm -rf "$server/world.bak"; mv "$server/world" "$server/world.bak"; fi
       for f in "$novo"/*; do rm -rf "${server:?}/$(basename "$f")"; mv "$f" "$server/"; done
-      rm -rf "$novo" "$server/.mundo.tar.gz" "$server/.mundo-github.tar.gz"
+      rm -rf "$novo" "$server/.mundo.tar.gz" "$server/.mundo-github"
     fi
     # shortcut: a trava depende da nuvem ja ter sincronizado; dois hosts iniciando no mesmo minuto podem passar os dois.
     echo "$eu" > "$lock"
@@ -347,32 +347,23 @@ copia_da_sessao() {
   enviar_rclone --bwlimit 2M > /dev/null 2>&1 || true
 }
 
-# Copia do mundo com o servidor ligado, para a pagina (o do Drive so muda no stop). Sem segredos/github.txt no
-# Drive, nada.
+# Copia do mundo com o servidor ligado, para a pagina (o do Drive so muda no stop). Sai do server/.espelho, que a copia
+# da sessao atualizou ha poucos minutos: nao pausa a gravacao. So para o GitHub: copias no Drive enchiam a lixeira dele.
+# Se a maquina cair, o proximo host baixa de la. Sem segredos/github.txt no Drive, nada.
 foto_do_mundo() {
-  [ -n "${SYNC_DIR:-}" ] && [ -f "$SYNC_DIR/segredos/github.txt" ] || return 0
-  local foto="$server/logs/mundo-agora.tar" f itens=() ok=1
-  if pausar_gravacao; then
-    ok=0
-    for f in world ops.json whitelist.json banned-players.json banned-ips.json; do [ -e "$server/$f" ] && itens+=("$f"); done
-    # Sem compressao durante o save-off: so copia (1-2 s no SSD); comprime depois, com o servidor salvando de novo.
-    rm -f "$foto".*
-    COPYFILE_DISABLE=1 tar -cf "$foto" --exclude session.lock -C "$server" "${itens[@]}" || ok=1
-  fi
-  echo "save-on" >&4 2>/dev/null || true
-  [ $ok -eq 0 ] || { rm -f "$foto"; return 0; }
-  foto="$(compactar "$foto")" || { rm -f "$server/logs/mundo-agora".tar*; return 0; }
-  # So para o GitHub: copias de 500 MB no Drive enchiam a lixeira dele. Se a maquina cair, o proximo host baixa de la.
-  "${JAVA:-java}" "$(dirname "${BASH_SOURCE[0]}")/MundoGithub.java" "$foto" "$SYNC_DIR" > /dev/null || true
+  [ -n "${SYNC_DIR:-}" ] && [ -f "$SYNC_DIR/segredos/github.txt" ] && [ -f "$server/.espelho/mundo.lista" ] || return 0
+  "${JAVA:-java}" "$(dirname "${BASH_SOURCE[0]}")/MundoGithub.java" "$server/.espelho" "$SYNC_DIR" > /dev/null || true
 }
 
-# Comprime um .tar e escreve o caminho final: zstd se houver (bem mais rapido, mesmo tamanho), senao gzip.
-compactar() {
-  if command -v zstd > /dev/null; then
-    zstd -q -T0 -f --rm "$1" -o "$1.zst" && echo "$1.zst"
-  else
-    gzip -f "$1" && echo "$1.gz"
-  fi
+# Roda o comando e diz quanto durou: "Tempo de ETAPA: N s", tambem no server/logs/iniciar.log.
+medir() {
+  local etapa=$1 t=$SECONDS r=0; shift
+  "$@" || r=$?
+  t="$(date '+%d/%m %H:%M') Tempo de $etapa: $((SECONDS - t)) s"
+  echo "$t"
+  # Janela fechada: a saida ja vai para o registro.
+  [ ! -t 1 ] || echo "$t" >> "$server/logs/iniciar.log" || true
+  return $r
 }
 
 # Logs da sessao no Drive: latest.log, erros.txt, logs da virada do dia (.log.gz), crash reports e hs_err da sessao (sem inicio: ultimas 12 h).
@@ -431,7 +422,7 @@ esperar_entrega() {
 # nova (o ultimo host caiu antes do stop); sem mundo.tar.gz, o backup mais novo. A reserva no GitHub ganha se for
 # mais nova: pega o caso do host com Drive cheio, cujo envio nunca chega aqui.
 escolher_mundo() {
-  local estado="$SYNC_DIR/mundo.tar.gz" sessao="$SYNC_DIR/backups/sessao-atual.tar.gz" gh="$server/.mundo-github.tar.gz"
+  local estado="$SYNC_DIR/mundo.tar.gz" sessao="$SYNC_DIR/backups/sessao-atual.tar.gz" gh="$server/.mundo-github"
   local depois=0 id reset f
   origem=""
   # Espelho do rclone (ja baixado para server/.espelho) ganha de tudo que esta na pasta do app.
@@ -449,7 +440,7 @@ escolher_mundo() {
       if [ -z "$origem" ] || [ "$f" -nt "$origem" ]; then origem="$f"; fi
     done
   fi
-  mkdir -p "$server"; rm -f "$gh"
+  mkdir -p "$server"; rm -rf "$gh"
   [ "${sem_github:-0}" -eq 0 ] || return 0
   [ -z "$origem" ] || depois="$(modificado "$origem")"
   # Copia de antes do ultimo reset nao volta.
@@ -460,7 +451,8 @@ escolher_mundo() {
   fi
   command -v zstd > /dev/null || export MUNDO_SO_GZ=1
   "${JAVA:-java}" "$(dirname "${BASH_SOURCE[0]}")/MundoGithub.java" --baixar "$SYNC_DIR" "$gh" "$depois" || true
-  [ ! -f "$gh" ] || origem="$gh"
+  # Pasta com mundo.lista, como o espelho do Drive; copia antiga (.tar.gz ou .tar.zst) vem como arquivo.
+  if [ -f "$gh/mundo.lista" ]; then origem="$gh/mundo.lista"; elif [ -f "$gh" ]; then origem="$gh"; fi
 }
 
 # rclone: fala direto com a API do Drive (sem esperar o app sincronizar). Login em segredos/rclone.conf (escopo
@@ -519,12 +511,13 @@ enviar_rclone() {
 # Envia o mundo para o espelho (so o que mudou; MundoDrive.java) e libera a trava. Com rclone, o espelho fica em
 # server/.espelho e sobe pela API; sem ele (ou se falhar), vai para a pasta do app do Drive como antes.
 enviar_mundo() {
-  local copia="$server/.mundo-envio.tar" f itens ok=0
-  itens=()
-  [ -z "${foto_pid:-}" ] || wait "$foto_pid" 2>/dev/null || true
+  local ok=0 drive
+  drive="$(dirname "${BASH_SOURCE[0]}")/MundoDrive.java"
+  mkdir -p "$server/logs"
+  [ -z "${foto_pid:-}" ] || medir "espera da copia em andamento" wait "$foto_pid" 2>/dev/null || true
   if [ ${#rc[@]} -gt 0 ]; then
     echo "Enviando mundo para o Drive (rclone)..."
-    if "${JAVA:-java}" "$(dirname "${BASH_SOURCE[0]}")/MundoDrive.java" enviar "$server" "$server/.espelho" && enviar_rclone; then
+    if medir "copia para o espelho" "${JAVA:-java}" "$drive" enviar "$server" "$server/.espelho" && medir "envio ao Drive" enviar_rclone; then
       ok=1
       # O espelho antigo do app do Drive sai: a copia certa agora e a minezada-mundo.
       rm -rf "$SYNC_DIR/mundo" "$SYNC_DIR/mundo.lista" "$SYNC_DIR/mundo.sha256"
@@ -533,7 +526,7 @@ enviar_mundo() {
     fi
   fi
   [ $ok -eq 1 ] || echo "Enviando mundo para a pasta sincronizada..."
-  if [ $ok -eq 1 ] || { "${JAVA:-java}" "$(dirname "${BASH_SOURCE[0]}")/MundoDrive.java" enviar "$server" "$SYNC_DIR" \
+  if [ $ok -eq 1 ] || { medir "copia para a pasta do Drive" "${JAVA:-java}" "$drive" enviar "$server" "$SYNC_DIR" \
       && sha256 "$SYNC_DIR/mundo.lista" > "$SYNC_DIR/mundo.sha256"; }; then
     # O mundo.tar.gz de antes do espelho vira backup (o Drive so renomeia); sessao-atual e de versoes antigas.
     mkdir -p "$SYNC_DIR/backups"
@@ -542,14 +535,12 @@ enviar_mundo() {
     rm -f "$SYNC_DIR/backups/sessao-atual.tar.gz"
     rm -f "$SYNC_DIR/host.lock"
     echo "Pronto. Outro host ja pode iniciar."
-    # Depois da trava: a copia inteira vai ao GitHub (ficam 6 e uma por dia, de 7 dias). Sem segredos/github.txt, o MundoGithub nao faz nada.
-    for f in world ops.json whitelist.json banned-players.json banned-ips.json; do [ -e "$server/$f" ] && itens+=("$f"); done
-    # COPYFILE_DISABLE: o tar do macOS nao embute arquivos ._* (metadados) que iriam parar no Windows.
-    if COPYFILE_DISABLE=1 tar -cf "$copia" --exclude session.lock -C "$server" "${itens[@]}" \
-      && copia="$(compactar "$copia")"; then
-      "${JAVA:-java}" "$(dirname "${BASH_SOURCE[0]}")/MundoGithub.java" "$copia" "$SYNC_DIR" || true
+    # Depois da trava: ao GitHub vai so o que mudou desde a copia completa do dia. Sem rclone, o server/.espelho ainda
+    # nao tem o fim da sessao.
+    if [ -f "$SYNC_DIR/segredos/github.txt" ]; then
+      [ ${#rc[@]} -gt 0 ] || medir "copia para o espelho" "${JAVA:-java}" "$drive" enviar "$server" "$server/.espelho" || true
+      medir "envio ao GitHub" "${JAVA:-java}" "$(dirname "${BASH_SOURCE[0]}")/MundoGithub.java" "$server/.espelho" "$SYNC_DIR" || true
     fi
-    rm -f "$server/.mundo-envio".tar*
   else
     echo "AVISO: falha ao enviar o mundo. Trava mantida em $eu; rode de novo nesta maquina." >&2
   fi

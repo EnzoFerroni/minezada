@@ -1,6 +1,6 @@
 # Pagina (GitHub Pages): o site de site/ com o mapa do mundo (BlueMap), o placar e o ceu do ultimo salvamento.
 # O mundo vem do repositorio privado do mundo (MUNDO_REPO, por padrao EnzoFerroni/minezada-mundo), onde o
-# iniciar sobe o mundo.tar.gz a cada stop (scripts/MundoGithub.java). O segredo MUNDO_TOKEN le esse
+# iniciar sobe o mundo a cada stop (scripts/MundoGithub.java). O segredo MUNDO_TOKEN le esse
 # repositorio. A cada meia hora olha se chegou mundo novo; so desenha e publica de novo quando chegou, ou quando site/ ou sword/ mudam.
 # O estado e o historico do servidor a pagina le direto do branch status, entao andam sem publicar de novo.
 # Sem MUNDO_TOKEN a pagina sai sem mapa e sem placar.
@@ -60,7 +60,7 @@ jobs:
           esac
           nome=""; id=""
           if [ ! -e nenhum ]; then
-            jq -r '[.assets[] | select(.name | test("^mundo-[0-9]{8}-[0-9]{6}\\.tar\\.(gz|zst)$"))] | sort_by(.name) | last
+            jq -r '[.assets[] | select(.name | test("^mundo-[0-9]{8}-[0-9]{6}(\\.tar\\.(gz|zst)|(-desde-[0-9]{8}-[0-9]{6})?\\.zip)$"))] | sort_by(.name) | last
               | if . then "\(.name) \(.id)" else "" end' rel.json > ultimo.txt
             read -r nome id < ultimo.txt || true
           fi
@@ -87,6 +87,11 @@ jobs:
           cd sword
           mkdir -p bin
           for p in placar estado pontos conquistas bichos calor mortes estruturas; do "$HOME/sword/shield" "$p" -o "bin/$p"; done
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        if: steps.mundo.outputs.pular != 'true' && steps.mundo.outputs.id != ''
+        with:
+          distribution: temurin
+          java-version: '25'
       # O mundo baixado fica so nesta maquina: o que vai para a pagina e o que os programas tiram dele.
       - name: Desenhar
         if: steps.mundo.outputs.pular != 'true'
@@ -105,11 +110,18 @@ jobs:
           command -v convert >/dev/null || sudo apt-get install -y -q imagemagick
           bash scripts/icones.sh "$RUNNER_TEMP/client.jar" _site/icones
           if [ -n "$ID" ]; then
-            # O link de download leva ao armazenamento do GitHub; o curl nao repassa o token para outro endereco.
-            curl -fsSL --retry 5 --retry-all-errors --retry-delay 15 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/octet-stream' \
-              "https://api.github.com/repos/$MUNDO_REPO/releases/assets/$ID" -o "$RUNNER_TEMP/mundo.tar.gz"
-            mkdir -p "$RUNNER_TEMP/mundo"
-            tar -xf "$RUNNER_TEMP/mundo.tar.gz" -C "$RUNNER_TEMP/mundo"  # detecta gzip ou zstd pelo conteudo
+            # O mesmo caminho do iniciar: a copia completa e o pacote do que mudou, conferidos pela mundo.lista.
+            mkdir -p "$RUNNER_TEMP/drive/segredos"
+            (set +x; printf '%s\n%s\n' "$GH_TOKEN" "$MUNDO_REPO" > "$RUNNER_TEMP/drive/segredos/github.txt")
+            java scripts/MundoGithub.java --baixar "$RUNNER_TEMP/drive" "$RUNNER_TEMP/copia" 0
+            rm -r "$RUNNER_TEMP/drive"
+            if [ -d "$RUNNER_TEMP/copia" ]; then
+              java scripts/MundoDrive.java baixar "$RUNNER_TEMP/copia" "$RUNNER_TEMP/mundo"
+            else
+              mkdir -p "$RUNNER_TEMP/mundo"
+              tar -xf "$RUNNER_TEMP/copia" -C "$RUNNER_TEMP/mundo"  # copia de antes do zip, em .tar.gz ou .tar.zst
+            fi
+            rm -r "$RUNNER_TEMP/copia"
             # Onde cada um saiu do jogo so vai para a pagina com a variavel MOSTRAR_POSICOES = sim: mostra a base de cada um.
             if [ "$POSICOES" = sim ]; then pos=--posicoes; portais=--portais; else pos=; portais=; fi
             sword/bin/placar "$RUNNER_TEMP/mundo" _site/placar.json $pos
@@ -135,11 +147,6 @@ jobs:
       # Mapa do mundo com BlueMap 5.31 (Java): renderiza as dimensoes com regiao em partes, com zoom. Os blocos
       # vem dos jars do servidor (packwiz -s server, como o servidor.yml) e as texturas do cliente 1.21.1 que o
       # BlueMap baixa da Mojang. Vai para _site/mapa/.
-      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
-        if: steps.mundo.outputs.pular != 'true' && steps.mundo.outputs.id != ''
-        with:
-          distribution: temurin
-          java-version: '25'
       - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         if: steps.mundo.outputs.pular != 'true' && steps.mundo.outputs.id != ''
         id: jars
