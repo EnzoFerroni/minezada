@@ -34,7 +34,6 @@ A coluna Mínimo do Windows é estimada a partir das medidas abaixo (nenhum PC f
 | Do atalho até o menu | 170 s (abertura que baixou mods novos) | 98 s |
 | Até entrar em um mundo | 179 s | 115 s |
 | FPS | fluido no perfil padrão | 57 fps no limite de 60, GPU em 18%, distância 4 |
-| Distant Horizons | ligado | sempre desligado (fechava o jogo no Mac) |
 
 O `jogar` escolhe a memória do jogo pela RAM do computador: 6 GB com 16 GB ou mais, 4 GB abaixo de 12 GB. Com 4 GB em um computador de 16 GB, o jogo descarregava chunks na frente do jogador e engasgava (28/11). Com 3 GB o pack trava.
 

@@ -95,7 +95,7 @@ jobs:
           if-no-files-found: ignore
 
   # Abre o jogo com os mods de cliente (HeadlessMC em tela virtual), entra em um mundo novo e fecha: pega mod so de
-  # cliente com dependencia errada, que o servidor nao carrega. Sem o Distant Horizons (ver o passo abaixo).
+  # cliente com dependencia errada, que o servidor nao carrega.
   jogo:
     if: ${{ !github.event.forced }}
     runs-on: ubuntu-latest
@@ -118,8 +118,6 @@ jobs:
               -g -s client "file://$GITHUB_WORKSPACE/modpack/pack/pack.toml" && break
             [ "$i" = 3 ] && exit 1; sleep 30
           done
-          # Distant Horizons (opcional, desligado por padrao) as vezes trava no GLProxy da tela virtual (#31).
-          rm -f mods/DistantHorizons*
           ls mods | wc -l
           # Mundo plano so no CI: o preset normal gastava ~3 min achando o spawn. A geracao real fica no job servidor.
           dp=moonlight-global-datapacks/ci-mundo-plano
