@@ -12,10 +12,10 @@ on:
   # Push so na dev (main e tag ja passaram pelo PR); o force push main:dev depois do squash e pulado nos jobs.
   push:
     branches: [dev]
-    paths: ['scripts/**', '*.sh', '*.ps1', '*.command', '*.bat', 'modpack/arquivos/minezada.*', '.github/workflows/scripts.yml']
+    paths: ['scripts/**', '*.sh', '*.ps1', '*.command', '*.bat', 'modpack/arquivos/minezada.*', 'bot/**', '.github/workflows/scripts.yml']
   # PR comum (nunca pull_request_target): PR de fork roda sem segredo e com token so de leitura.
   pull_request:
-    paths: ['scripts/**', '*.sh', '*.ps1', '*.command', '*.bat', 'modpack/arquivos/minezada.*', '.github/workflows/scripts.yml']
+    paths: ['scripts/**', '*.sh', '*.ps1', '*.command', '*.bat', 'modpack/arquivos/minezada.*', 'bot/**', '.github/workflows/scripts.yml']
   workflow_dispatch:
   # Toda semana, para pegar quebra de fora (Prism novo, link morto, Modrinth).
   schedule:
@@ -70,6 +70,8 @@ jobs:
       # /bin/bash: no macOS e o 3.2, o mesmo que roda o iniciar.command (o do Homebrew pode vir antes no PATH).
       - name: Desligar o servidor (stop, Ctrl+C, janela fechada)
         run: /bin/bash scripts/testes/desligar.sh
+      - name: Bot do Discord (avisos, Discord falso)
+        run: node scripts/testes/bot.mjs
       - name: Whitelist
         run: java scripts/testes/WhitelistTeste.java
       - name: Mundo no GitHub (GitHub falso, local)
