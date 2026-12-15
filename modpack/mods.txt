@@ -143,6 +143,8 @@ create-railways-navigator | Addon do Create: painéis de estação melhores e bu
 copycats | Addon do Create: blocos que copiam a textura de qualquer outro (degraus, cercas, painéis) para construir.
 create-deco | Addon do Create: blocos industriais de decoração, como tijolos, grades, portas e luzes de metal.
 create-dreams-and-desires | Addon do Create: itens e máquinas variadas no estilo do Create.
+create-ultimate-factory | Addon do Create: mais de 30 receitas novas para as máquinas (redstone, pólvora, diamante, ardósia profunda), para automatizar recursos que só vinham da mineração.
+create-aeronautics-ultimatefactory-recipe-fix | Evita conflito de receitas entre o Ultimate Factory e o Create Aeronautics no servidor.
 interiors | Móveis novos no estilo do Create.
 
 ## Baús e armazenamento

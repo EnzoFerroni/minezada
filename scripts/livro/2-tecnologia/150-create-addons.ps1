@@ -64,4 +64,17 @@
         ''
         'Objetivo: montar uma cozinha que prepare um prato e clicar em &aConcluir&r.'
     ) }
+    @{ t = 'Recursos sem minerar'; depois = 'Equipamentos do Create'; marco = $true; mod = @('create-ultimate-factory'); sub = 'Ultimate Factory'; d = @(
+        'O &eUltimate Factory&r não tem bloco novo: ele dá mais receitas às máquinas do Create, para fabricar o que antes só vinha da mineração ou de monstros.'
+        ''
+        '&eRedstone&r: no &emisturador&r, junte 1 netherrack, 1 sílex e um pouco de lava.'
+        ''
+        '&ePólvora&r: no &emisturador&r, 2 carvões e 1 pó de blaze viram 3 pólvoras.'
+        ''
+        '&eDiamante&r: na &eprensa&r sobre uma bacia aquecida, 9 blocos de carvão e um pouco de lava têm 30% de chance de virar 1 diamante.'
+        ''
+        'Para ver as outras, aperte &eU&r em uma máquina do Create, no JEI.'
+        ''
+        'Objetivo: fabricar um desses recursos na máquina e clicar em &aConcluir&r.'
+    ) }
 ) }

@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-60 capitulos, 1024 missoes. Mods: 182 ok, 0 abaixo da meta, 0 faltando, 134 sem necessidade de missao. Traducao: 1 mods abaixo de 100% em pt-BR.
+60 capitulos, 1025 missoes. Mods: 183 ok, 0 abaixo da meta, 0 faltando, 135 sem necessidade de missao. Traducao: 1 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -139,12 +139,14 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Create: addons | Create Ore Excavation (`create-ore-excavation`) | 14 | 6/3 | ok | 100% | Create: minério |
 | Create: addons | Create Railways Navigator (`create-railways-navigator`) | 11 | 3/3 | ok | 100% | Create: trens extras |
 | Create: addons | Create Slice & Dice (`slice-and-dice`) | 4 | 9/3 | ok | 100% | Cozinha e fazenda 2: receitas e armários, Create: addons, Create: encantamento |
+| Create: addons | Create: Aeronautics/Ultimate Factory Recipe Fix (`create-aeronautics-ultimatefactory-recipe-fix`) | 0 | 0/1 | nao precisa (ajuda no JEI) | - |  |
 | Create: addons | Create: Central Kitchen (`create-central-kitchen`) | 0 | 13/1 | ok | 100% | Cozinha e fazenda 1: o básico, Cozinha e fazenda 2: receitas e armários, Create: addons, Primeiros passos |
 | Create: addons | Create: Connected (`create-connected`) | 121 | 18/5 | ok | 100% | Create: Connected, Create: decoração, Create: Dreams and Desires |
 | Create: addons | Create: Copycats+ (`copycats`) | 48 | 3/2 | ok | 100% | Create: decoração |
 | Create: addons | Create: Dreams & Desires (`create-dreams-and-desires`) | 105 | 9/5 | ok | 100% | Create: Dreams and Desires |
 | Create: addons | Create: Enchantment Industry (`create-enchantment-industry`) | 34 | 5/5 | ok | 100% | Create: encantamento |
 | Create: addons | Create: Interiors (`interiors`) | 53 | 3/2 | ok | 100% | Construir, Create: decoração |
+| Create: addons | Create: Ultimate Factory (`create-ultimate-factory`) | 0 | 1/1 | ok | - | Create: addons |
 | Create: addons | CreateBetterFps (`createbetterfps`) | 0 | 0/1 | nao precisa (desempenho) | - |  |
 | Dimensões | Ad Astra (`ad-astra`) | 416 | 89/10 | ok | 100% | Dimensões, Espaço, Espaço: outros planetas, Estrela da Minezada, Mekanism 1: começo, Mekanism 2: processar minério, Mekanism 3: avançado, Mekanism 4: geradores, Mekanism 5: reatores |
 | Dimensões | Aether Villages (`aether-villages`) | 0 | 1/1 | ok | - | Aether |

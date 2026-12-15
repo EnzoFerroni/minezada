@@ -1537,6 +1537,9 @@
 	quest.577B50F4C3ED884A.title: "Cozinha automática"
 	quest.577B50F4C3ED884A.quest_subtitle: "Create Central Kitchen"
 	quest.577B50F4C3ED884A.quest_desc: ["Com o Central Kitchen, &ebicos&r, &ebraços&r e &edeployers&r cozinham as receitas da panela e da frigideira dos mods de comida.", "", "Objetivo: montar uma cozinha que prepare um prato e clicar em &aConcluir&r."]
+	quest.26B61BF733550689.title: "Recursos sem minerar"
+	quest.26B61BF733550689.quest_subtitle: "Ultimate Factory"
+	quest.26B61BF733550689.quest_desc: ["O &eUltimate Factory&r não tem bloco novo: ele dá mais receitas às máquinas do Create, para fabricar o que antes só vinha da mineração ou de monstros.", "", "&eRedstone&r: no &emisturador&r, junte 1 netherrack, 1 sílex e um pouco de lava.", "", "&ePólvora&r: no &emisturador&r, 2 carvões e 1 pó de blaze viram 3 pólvoras.", "", "&eDiamante&r: na &eprensa&r sobre uma bacia aquecida, 9 blocos de carvão e um pouco de lava têm 30% de chance de virar 1 diamante.", "", "Para ver as outras, aperte &eU&r em uma máquina do Create, no JEI.", "", "Objetivo: fabricar um desses recursos na máquina e clicar em &aConcluir&r."]
 	chapter.04C95C2C32D64E3D.title: "Create: Dreams and Desires"
 	chapter.04C95C2C32D64E3D.chapter_subtitle: ["Velas, máquinas e milk-shakes"]
 	quest.6BF5B515A5AC73B0.title: "Velas especiais"
