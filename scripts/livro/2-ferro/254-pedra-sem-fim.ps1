@@ -14,8 +14,6 @@
         'Separe tudo (ou use o esquema pronto ao lado) e clique em &aConcluir&r.'
     ) }
     @{ t = 'Esquema pronto'; depois = 'O projeto'; opcional = $true; item = 'create:empty_schematic'; d = @(
-        '{image:create:textures/item/schematic.png width:32 height:32 align:center}'
-        ''
         'O pack já traz o gerador pronto no arquivo &eminezada-pedra-sem-fim.nbt&r, com todas as peças no lugar certo.'
         ''
         'Grave ele em um &eesquema vazio&r usando a &emesa de esquemas&r (&aCreate 7: trajes&r) para seguir o holograma no chão ou montar com o canhão.'
@@ -84,7 +82,7 @@
         'Se passar o &ecascalho&r por elas de novo, cada um vira &e1 areia&r, com &e10%&r de chance de sílex e &e5%&r de argila.'
         ''
         'Objetivo: 16 areias.'
-    ); p = 'minecraft:clay_ball'; n = 8 }
+    ) }
     @{ t = 'Bloco de ferro'; depois = 'Separar o sílex'; marco = $true; sacola = 'epica'; sub = 'Meta medida'; item = 'minecraft:iron_block'; q = 1; d = @(
         'Hora de provar a farm pronta. Cada &e9 pepitas&r viram 1 lingote, e &e9 lingotes&r fecham &e1 bloco de ferro&r (81 pepitas).'
         ''

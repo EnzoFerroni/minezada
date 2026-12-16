@@ -59,7 +59,7 @@
 			rewards: [{ id: "113494FC8C8ECCF0", type: "xp", xp: 500 }, { id: "3EFE1F10BF2A10D8", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "7931540E63D78A8A", item: { count: 8, id: "create:fluid_pipe" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
-			tasks: [{ id: "50866BD93A800F38", item: { count: 4, id: "create:copper_casing" }, type: "item" }]
+			tasks: [{ id: "50866BD93A800F38", item: { count: 4, id: "create:fluid_tank" }, type: "item" }]
 			x: 8d
 			y: 4.5d
 		}

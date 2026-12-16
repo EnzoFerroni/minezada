@@ -7,7 +7,7 @@
         'As peças básicas estão em &aMochila e baús&r, &aCreate 2: fábrica&r e &aCreate 3: latão&r. Clique em &aConcluir&r.'
     ); p = 'minecraft:iron_ingot'; n = 8 }
     @{ t = 'Parede de gavetas'; depois = 'O projeto'; d = @(
-        'Comece pela parede de itens em volume: pedra, terra, carvão e madeira. O &eBarril de Ferro Limitado IV&r tem 4 casas, multiplicador base de &e16x&r e 2 espaços de módulo.'
+        'Comece pela parede de itens em volume: pedregulho, terra, carvão e tábuas. O &eBarril de Ferro Limitado IV&r tem 4 casas, multiplicador base de &e16x&r e 2 espaços de módulo.'
         ''
         'Monte 4 deles em fila na parede. O barril limitado básico está em &aMochila e baús&r; aperte &eR&r para ver a versão de ferro.'
         ''
@@ -42,16 +42,16 @@
         'Objetivo: 2 módulos de filtro.'
     ); item = 'sophisticatedstorage:filter_upgrade'; q = 2 }
     @{ t = 'Triagem com Create'; depois = 'Filtrar cada baú'; marco = $true; sub = 'Separar o que entra'; d = @(
-        'Passe uma &eesteira&r com &efunis de andesito&r (&aCreate 2: fábrica&r) saindo de um baú de despejo pela frente da parede. Só o item certo entra em cada gaveta travada ou baú filtrado.'
+        'Passe uma &eesteira&r com &efunis de andesito&r (&aCreate 2: fábrica&r) saindo de um baú de despejo pela frente da parede. Só o item certo entra em cada gaveta travada ou baú filtrado. Funil tirando em vez de pôr? Inverta com a &echave inglesa&r.'
         ''
-        'O &eFiltro de Lista&r guarda até &e18 itens&r (lista branca ou negra) para máquinas do Create e para &efunis&r e &etúneis de latão&r (&aCreate 3: latão&r).'
+        'Depois do Nether, o &eFiltro de Lista&r (até &e18 itens&r) faz o mesmo em &efunis&r e &etúneis de latão&r (&aCreate 3: latão&r).'
         ''
-        'Objetivo: 2 filtros de lista.'
-    ); item = 'create:filter'; q = 2; p = 'create:belt_connector'; n = 4 }
+        'Objetivo: 4 funis de andesito.'
+    ); item = 'create:andesite_funnel'; q = 4; p = 'create:belt_connector'; n = 4 }
     @{ t = 'Teste da triagem'; depois = 'Triagem com Create'; mod = @('create', 'sophisticated-storage'); d = @(
         'Hora de medir a triagem. Jogue no baú de despejo &e16 pedregulhos&r, &e16 tábuas&r e &e1 espada&r e não toque em mais nada.'
         ''
-        'Pedra e madeira devem entrar nas gavetas travadas, e a espada deve parar sozinha no baú de sobra. Algum item passou direto? Confira a trava ou a direção do funil.'
+        'Pedregulho e tábuas devem entrar nas gavetas travadas, e a espada deve parar sozinha no baú de sobra. Algum item passou direto? Confira a trava ou a direção do funil.'
         ''
         'Confira os baús e clique em &aConcluir&r.'
     ) }
@@ -72,7 +72,7 @@
     @{ t = 'Armazém pronto'; depois = 'Ordem de entrada'; marco = $true; sacola = 'epica'; sub = 'O fim do projeto'; d = @(
         'Encoste a &eInterface de Inventário&r no conector para ligar esteiras ou a saída de &aLinha de minério&r direto na rede inteira em um bloco só.'
         ''
-        'Teste final: com o &eTerminal de Armazenamento&r (&aMochila e baús&r, após o Nether), peça &e16 blocos&r e despeje de volta. Eles devem voltar para a gaveta certa.'
+        'Teste final: mande &e16 pedregulhos&r por um funil até a interface. Eles devem parar na gaveta certa. Após o Nether, peça de volta pelo &eTerminal de Armazenamento&r (&aMochila e baús&r).'
         ''
         'Objetivo: fazer a interface de inventário.'
     ); item = 'toms_storage:inventory_interface'; p = 'toms_storage:item_filter'; n = 2 }

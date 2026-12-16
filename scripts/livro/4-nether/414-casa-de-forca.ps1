@@ -1,13 +1,13 @@
 ﻿@{ t = 'Casa de força'; g = 'Era do Nether'; era = 4; icone = 'mekanism:advanced_energy_cube'; sub = 'Do alternador do Create aos geradores do Mekanism, guardar e distribuir'; m = @(
     @{ t = 'O projeto'; marco = $true; sub = 'Leia antes'; mod = @('createaddition', 'mekanism'); d = @(
-        'Aqui você monta &euma casa de força&r para a base inteira: gerar, guardar e distribuir &benergia&r em um só lugar.'
+        'Aqui você monta uma casa de força para a base inteira: gerar, guardar e distribuir &benergia&r em um só lugar.'
         ''
         'Geração em &bFE/t&r: alternador &e360&r, solar avançado &e120&r, eólico no alto &e192&r e etileno &e11.280&r contínuos por linha.'
         ''
         'Separe uma sala de uns 15 por 15 blocos perto de &bágua&r. Todos os mods usam &bFE&r, então o Create alimenta o Mekanism direto. Clique em &aConcluir&r.'
     ); p = 'minecraft:copper_ingot'; n = 16 }
     @{ t = 'Lista de material'; depois = 'O projeto'; mod = @('createaddition', 'mekanism'); d = @(
-        'Etapa 1: 1 alternador (&aCreate 5: energia&r), giro de &e16.384 SU&r a &e256 RPM&r (&aCreate 4: vapor&r), conectores, carretéis e cabos (&aMekanism 1: base&r).'
+        'Etapa 1: 1 alternador (&aCreate 5: energia&r), giro de &e16.384 SU&r a &e256 RPM&r (&aCreate 4: vapor&r), conectores e carretéis (&aCreate 5: energia&r) e cabos (&aMekanism 1: base&r).'
         ''
         'Etapas 2 e 3: cubo avançado, bomba e separador (&aMekanism 2: 5x&r), triturador, câmara de reação e gerador a gás (&aMekanism 4: fusão&r).'
         ''

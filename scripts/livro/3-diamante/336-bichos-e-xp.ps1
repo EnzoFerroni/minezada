@@ -23,7 +23,7 @@
     @{ t = 'Puxar para o baú'; depois = 'Fazendas nível 2'; d = @(
         'Cada fazenda começa com &e6 espaços&r de saída e pausa se encher. Ponha um baú (&aMochila e baús&r) embaixo de cada uma com o &eMódulo de Funil&r puxando de cima.'
         ''
-        'Na ala dos animais, passe a carne na frente de um &eVentilador&r com fogueira (&aCreate 2: fábrica&r) para assar sem carvão. Aperte &eR&r no item.'
+        'Na ala dos animais, tire a carne do baú por uma esteira, passe na frente de um &eVentilador&r com fogueira (&aCreate 2: fábrica&r) para assar sem carvão e termine em outro baú. Aperte &eR&r no item.'
         ''
         'Objetivo: 2 módulos de funil.'
     ); item = 'sophisticatedstorage:hopper_upgrade'; q = 2 }
@@ -33,7 +33,7 @@
         'Deixe a linha rodar sozinha até o baú juntar &e16 bifes assados&r, com o couro chegando junto sem travar a saída.'
         ''
         'Objetivo: 16 bifes assados.'
-    ); item = 'minecraft:cooked_beef'; q = 16; p = 'minecraft:leather'; n = 8 }
+    ); item = 'minecraft:cooked_beef'; q = 16 }
     @{ t = 'Ordenha automática'; depois = 'Teste dos animais'; opcional = $true; d = @(
         'O &eExtrator de Leite&r vai em um dos 4 espaços de melhoria da fazenda de vacas e não usa quartzo.'
         ''
@@ -58,14 +58,14 @@
     @{ t = 'Teste dos monstros'; depois = 'Jaula para monstros'; d = @(
         'Ponha um cartão de &ecreeper&r na &eFazenda de Caverna de Monstros da Planície&r nível 2 (&aBichos em bloco&r), sobre o segundo baú com &eMódulo de Funil&r.'
         ''
-        'Espere juntar &e16 pólvoras&r: ela prova a ala e alimenta o enxofre em &aLinha de minério&r. Os 6 frascos de prêmio abrem o banco de &bXP líquido&r.'
+        'Espere juntar &e16 pólvoras&r: elas provam a ala e alimentam o enxofre em &aLinha de minério&r. Os 6 frascos de prêmio abrem o banco de &bXP líquido&r.'
         ''
         'Objetivo: 16 pólvoras.'
     ); item = 'minecraft:gunpowder'; q = 16; p = 'minecraft:experience_bottle'; n = 6 }
     @{ t = 'Tanque de XP líquido'; depois = 'Teste dos monstros'; marco = $true; sub = 'Banco de XP'; d = @(
-        'Empilhe 2 &eTanques de Fluido&r (&e8.000 mB&r por bloco) ligados por cano e bomba a um &eRalo&r (&aCreate 4: vapor&r). Encaixe a &eEscotilha de Fluido&r na lateral.'
+        'Empilhe 2 &eTanques de Fluido&r (&b8.000 mB&r por bloco) ligados por cano e bomba a um &eRalo&r (&aCreate 4: vapor&r). Encaixe a &eEscotilha de Fluido&r na lateral.'
         ''
-        'Drene 3 frascos de XP (&e10 mB&r cada) no ralo, ou desencante arcos da farm no &eEsmeril Mecânico&r sobre o ralo. Aperte &eR&r no item.'
+        'Drene 3 frascos de XP (&b10 mB&r cada) no ralo, ou desencante arcos de esqueleto no &eEsmeril Mecânico&r sobre o ralo. Aperte &eR&r no item.'
         ''
         'Objetivo: fazer a Escotilha de Fluido.'
     ); item = 'create_dragons_plus:fluid_hatch'; p = 'create:copper_casing'; n = 2 }
@@ -77,7 +77,7 @@
         'Objetivo: fazer 1 Bloco de Experiência.'
     ); item = 'create:experience_block' }
     @{ t = 'Lanterna de XP'; depois = 'Bloco de experiência'; opcional = $true; d = @(
-        'Também abate monstros na mão ou em um gerador de masmorra? A &eLanterna de Experiência&r puxa orbes de XP em um raio de &e10 blocos&r e guarda até &e1.000 mB&r.'
+        'Também abate monstros na mão ou em um gerador de masmorra? A &eLanterna de Experiência&r puxa orbes de XP em um raio de &e10 blocos&r e guarda até &b1.000 mB&r.'
         ''
         'Ligue a lanterna por cano e bomba ao tanque principal. Pede esponja de monumento oceânico; aperte &eR&r no item.'
         ''
@@ -91,7 +91,7 @@
         'Objetivo: ter a Escotilha de Experiência.'
     ); item = 'create_enchantment_industry:experience_hatch' }
     @{ t = 'Teste do XP'; depois = 'Escotilha de XP'; marco = $true; sacola = 'epica'; sub = 'Fim do projeto'; d = @(
-        'Ligue um &eBico&r (&aCreate 4: vapor&r) saindo do tanque sobre um depósito com &eGarrafas de Vidro&r. Cada &e10 mB&r de &bXP líquido&r enche 1 frasco (&e160 mB&r para 16).'
+        'Ligue um &eBico&r (&aCreate 4: vapor&r) saindo do tanque sobre um depósito com &eGarrafas de Vidro&r. Cada &b10 mB&r de &bXP líquido&r enche 1 frasco (&b160 mB&r para 16).'
         ''
         'Deposite seu XP pela escotilha e engarrafe &e16 frascos&r. No Nether, o &eAprimoramento de Experiência&r (&aBichos em bloco&r) gera frascos na farm (chance 1 em 5).'
         ''

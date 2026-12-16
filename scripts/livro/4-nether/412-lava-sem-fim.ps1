@@ -39,8 +39,8 @@
         ''
         'A bomba alcança até &e16 blocos&r de cano de cada lado. Como montar canos e tanques está em &aCreate 4: vapor&r.'
         ''
-        'Objetivo: 4 revestimentos de cobre.'
-    ); item = 'create:copper_casing'; q = 4; p = 'create:fluid_pipe'; n = 8 }
+        'Objetivo: 4 tanques de fluido.'
+    ); item = 'create:fluid_tank'; q = 4; p = 'create:fluid_pipe'; n = 8 }
     @{ t = 'Vigiar o tanque'; depois = 'Coleta e reserva'; opcional = $true; d = @(
         'Encoste o &einterruptor de limites&r no tanque de reserva de &blava&r para acender um sinal de redstone se o estoque baixar demais.'
         ''
@@ -58,7 +58,7 @@
     @{ t = 'Base de queimadores'; depois = 'Coleta e reserva'; marco = $true; sub = 'Etapa 3: calor contínuo'; d = @(
         'Capture &e9 blazes&r no &aNether&r (veja &aCreate 3: latão&r) e coloque os queimadores em um quadrado &e3 por 3&r embaixo de onde vai ficar a caldeira.'
         ''
-        'Cada queimador aceso dá 1 nível de calor. Se preferir, comece com 4 (2 por 2) e amplie depois.'
+        'Cada queimador aceso dá 1 nível de calor. Se preferir, comece com 4 (2 por 2). Para sustentar os 9, amplie a farm para 18 pingentes e 18 caldeirões.'
         ''
         'Objetivo: 9 queimadores de blaze vazios.'
     ); item = 'create:empty_blaze_burner'; q = 9; p = 'create:fluid_tank'; n = 4 }

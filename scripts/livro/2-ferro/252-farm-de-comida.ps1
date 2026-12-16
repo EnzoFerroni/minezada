@@ -16,7 +16,7 @@
     @{ t = 'Força da farm'; depois = 'O projeto'; marco = $true; sub = 'Giro para tudo'; d = @(
         'A &eroda d''água grande&r funciona com &bágua&r corrente como a comum (&aCreate 1: giro&r), mas gira na metade da velocidade e aguenta muito mais esforço.'
         ''
-        'Esconda a roda ao lado da área e leve um &eeixo&r por baixo até o centro da lavoura.'
+        'Esconda a roda ao lado da área e leve um &eeixo&r por baixo até o centro da lavoura. Ali, uma &ecaixa de engrenagens&r vira o giro para cima.'
         ''
         'Aperte &eW&r no item para ver no Ponder. Objetivo: fazer uma roda d''água grande.'
     ); item = 'create:large_water_wheel'; p = 'create:shaft'; n = 8 }
@@ -30,7 +30,7 @@
     @{ t = 'Descarregar girando'; depois = 'Braço giratório'; d = @(
         'Sem parar o braço, a &einterface de armazenamento portátil&r esvazia o &ebarril&r que gira com a farm.'
         ''
-        'Cole uma interface na ponta do braço e ponha a segunda parada de frente, com 1 ou 2 blocos de espaço. Puxe os itens dela com &efunil de andesito&r (&aCreate 2: fábrica&r).'
+        'Cole uma interface na ponta do braço e ponha a segunda parada de frente, com 1 ou 2 blocos de espaço. Puxe os itens dela com &efunil de andesito&r sobre uma &eesteira&r (&aCreate 2: fábrica&r) que termina em um baú.'
         ''
         'Objetivo: 2 interfaces de armazenamento portáteis.'
     ); item = 'create:portable_storage_interface'; q = 2; p = 'minecraft:barrel'; n = 2 }
@@ -65,7 +65,7 @@
     @{ t = 'Solo rico'; depois = 'Padaria pronta'; d = @(
         'Coloque o &ecomposto orgânico&r (&aCozinha básica&r) no chão perto de &bágua&r, sol ou cogumelos até virar &esolo rico&r.'
         ''
-        'Troque parte da terra da farm por solo rico e are: as plantas crescem mais rápido e não secam se você pisar. Plante cenoura, batata, beterraba e repolho.'
+        'Troque parte da terra da farm por solo rico e are: as plantas crescem mais rápido e a terra não desmancha se você pisar. Plante cenoura, batata, beterraba e repolho.'
         ''
         'Objetivo: 8 blocos de solo rico.'
     ); item = 'farmersdelight:rich_soil'; q = 8 }

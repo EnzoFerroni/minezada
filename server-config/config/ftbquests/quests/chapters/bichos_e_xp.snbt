@@ -49,7 +49,7 @@
 		{
 			dependencies: ["40C183A6FEAD5DC6"]
 			id: "09B541BC57BD58D2"
-			rewards: [{ id: "5552EE4AE51F2993", type: "xp", xp: 60 }, { id: "36DA03548ECBFACB", item: { count: 8, id: "minecraft:leather" }, type: "item" }]
+			rewards: [{ id: "5552EE4AE51F2993", type: "xp", xp: 60 }]
 			tasks: [{ id: "5FE4FA8346D83E85", item: { count: 16, id: "minecraft:cooked_beef" }, type: "item" }]
 			x: 8d
 			y: 0.75d

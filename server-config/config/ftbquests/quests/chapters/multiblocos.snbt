@@ -23,6 +23,7 @@
 			id: "224D8710ADB31EB5"
 			rewards: [{ id: "69E208661D54249A", type: "xp", xp: 100 }]
 			shape: "circle"
+			min_width: 220
 			optional: true
 			tasks: [{ id: "686802CACA3C7B0A", item: { count: 16, id: "mekanism:structural_glass" }, type: "item" }]
 			x: 2d
@@ -159,6 +160,7 @@
 			rewards: [{ id: "7D086A648DB7891E", type: "xp", xp: 500 }, { id: "4B64D886EEBDF4FD", item: { components: { "ftbquests:loot_crate": "minezada_aventura_epica_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "75C3D40FEBBBD172", item: { count: 8, id: "mekanism:advanced_pressurized_tube" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "3FE44D86C8376E61", item: { count: 4, id: "mekanism:radioactive_waste_barrel" }, type: "item" }]
 			x: 22d
 			y: 6d

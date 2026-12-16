@@ -13,7 +13,9 @@
         ''
         'Ele deixa você conferir a &bágua&r, o rotor girando e as células por dentro. No reator, use vidro próprio depois.'
         ''
-        'Aperte &eR&r no item para ver a receita. Objetivo: 16 vidros estruturais.'
+        'Aperte &eR&r no item para ver a receita.'
+        ''
+        'Objetivo: 16 vidros estruturais.'
     ); item = 'mekanism:structural_glass'; q = 16 }
     @{ t = 'Tanque dinâmico'; depois = 'O projeto'; marco = $true; sub = 'Reserva de água'; d = @(
         '{image:mekanism:textures/block/dynamic_tank.png width:32 height:32 align:center}'
@@ -41,7 +43,7 @@
         'Objetivo: fazer 1 elemento de superaquecimento.'
     ); item = 'mekanism:superheating_element'; p = 'mekanism:pressure_disperser'; n = 1 }
     @{ t = 'Calor elétrico'; depois = 'Núcleo da caldeira'; opcional = $true; d = @(
-        'Para testar a caldeira antes do reator, ligue um &eaquecedor resistivo&r com &econdutor termodinâmico&r na válvula de &eEntrada&r.'
+        'Para testar a caldeira antes do reator, ligue um &eaquecedor resistivo&r com &econdutor termodinâmico&r em uma terceira válvula, no lugar de um vidro.'
         ''
         'Ajuste o consumo de &benergia&r na tela do aquecedor até a caldeira ferver e encher a barra de &bvapor&r.'
         ''
@@ -50,7 +52,7 @@
     @{ t = 'Turbina industrial'; depois = 'Núcleo da caldeira'; marco = $true; sub = 'Base ímpar, 5x5x5'; d = @(
         '{image:mekanismgenerators:textures/block/turbine_casing.png width:32 height:32 align:center}'
         ''
-        'A &eturbina&r usa base quadrada &eímpar&r, de &e5x5x5 até 17x18x17&r. Para 5x5x5: &e44 carcaças&r nas arestas, &e2 válvulas&r, &e8 ventiladores&r, &e1 rotor&r, &e2 pás&r, &e1 complexo&r, &e8 dispersores&r e &e1 bobina&r.'
+        'A &eturbina&r usa base quadrada &eímpar&r, de &e5x5x5 até 17x18x17&r. Para 5x5x5: &e44 carcaças&r nas arestas, &e44 carcaças ou vidros&r nas faces, &e2 válvulas&r, &e8 ventiladores&r, &e1 rotor&r, &e2 pás&r, &e1 complexo&r, &e8 dispersores&r e &e1 bobina&r.'
         ''
         'Ponha o &erotor&r no centro do chão interno e dê clique direito com &e2 pás&r (ver &aMekanism 4: fusão&r). Cada rotor leva até 2 pás.'
         ''
@@ -119,8 +121,10 @@
     @{ t = 'Resíduo e partida'; depois = 'Hastes de controle'; marco = $true; sacola = 'epica'; sub = 'Fim do projeto'; d = @(
         'Ligue a saída de resíduo em &ebarris de resíduos radioativos&r: cada barril guarda &b512.000 mB&r e dissipa &b1 mB por segundo&r.'
         ''
-        'Encha o reator de &bágua&r do tanque (20.000 mB/t por 1 mB/t de queima), ligue o vapor na turbina e dê partida na taxa padrão de &e0,1 mB/t&r.'
+        'Encha o reator de &bágua&r do tanque (20.000 mB/t por 1 mB/t de queima), ponha o &bcombustível físsil&r na segunda porta de &eEntrada&r, ligue o vapor na turbina e dê partida na taxa padrão de &e0,1 mB/t&r.'
         ''
-        'Meta medida: temperatura firme abaixo de &e1.200 K&r e dano em &a0%&r. Objetivo: 4 barris de resíduos radioativos.'
+        'Meta medida: temperatura firme abaixo de &e1.200 K&r e dano em &a0%&r.'
+        ''
+        'Objetivo: 4 barris de resíduos radioativos.'
     ); item = 'mekanism:radioactive_waste_barrel'; q = 4; p = 'mekanism:advanced_pressurized_tube'; n = 8 }
 ) }

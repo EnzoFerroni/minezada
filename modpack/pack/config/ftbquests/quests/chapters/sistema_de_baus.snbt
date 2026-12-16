@@ -67,7 +67,7 @@
 			rewards: [{ id: "1CD31907FC05E5BA", type: "xp", xp: 300 }, { id: "2C745B8CF60135A3", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "6BD56442E0B6FEB6", item: { count: 4, id: "create:belt_connector" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
-			tasks: [{ id: "399EFFBC986BFE17", item: { count: 2, id: "create:filter" }, type: "item" }]
+			tasks: [{ id: "399EFFBC986BFE17", item: { count: 4, id: "create:andesite_funnel" }, type: "item" }]
 			x: 12d
 			y: 5.25d
 		}
