@@ -1,0 +1,107 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create_cozinha"
+	group: "56FE4A3E1541BCA4"
+	icon: { id: "create:spout" }
+	id: "58EF595CFC5E1C12"
+	order_index: 27
+	quest_links: [ ]
+	quests: [
+		{
+			id: "758EBB8B17F7AFBE"
+			rewards: [{ id: "27DA77C9262990CA", type: "xp", xp: 60 }]
+			tasks: [{ id: "7247318A93203DF3", item: { count: 4, id: "create:bar_of_chocolate" }, type: "item" }]
+			x: 0d
+			y: 0.0d
+		}
+		{
+			id: "41ACC6F31407787B"
+			rewards: [{ id: "38AC9555DFE1BA64", type: "xp", xp: 300 }, { id: "56D3C13200A9EAAD", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "0982744F6771A528", item: { count: 2, id: "create:copper_sheet" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "7BB20A9C7AC1228F", item: { count: 1, id: "sliceanddice:slicer" }, type: "item" }]
+			x: 0d
+			y: 2.75d
+		}
+		{
+			dependencies: ["41ACC6F31407787B"]
+			id: "551CAD9B6542F3AD"
+			rewards: [{ id: "13E0DAAA2E6E50CC", type: "xp", xp: 60 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "53D238D48A6CC6DF", item: { count: 1, id: "sliceanddice:sprinkler" }, type: "item" }]
+			x: 2d
+			y: 2.0d
+		}
+		{
+			dependencies: ["758EBB8B17F7AFBE"]
+			id: "7E028F2BACAF2AF6"
+			rewards: [{ id: "5FFD1C10DD2A325C", type: "xp", xp: 300 }, { id: "4BAC432F1FB6F43F", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "083D7104EF287DC9", item: { count: 8, id: "minecraft:cocoa_beans" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "07ECA5A0F710E105", item: { count: 1, id: "create_confectionery:cocoa_powder" }, type: "item" }]
+			x: 2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7E028F2BACAF2AF6"]
+			id: "1E30D33C23725DEB"
+			rewards: [{ id: "7FBF5DA9DFC6ACFD", type: "xp", xp: 60 }]
+			tasks: [{ id: "7E60600319737C48", item: { count: 1, id: "create_confectionery:cocoa_butter" }, type: "item" }]
+			x: 4d
+			y: 0.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["7E028F2BACAF2AF6"]
+			id: "5ABE1E8BC4C84B82"
+			rewards: [{ id: "594871B21440F9CF", type: "xp", xp: 60 }]
+			tasks: [{ id: "1E2691BB4E804B65", item: { count: 1, id: "create_confectionery:full_chocolate_bar" }, type: "item" }]
+			x: 5.5d
+			y: 0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["7E028F2BACAF2AF6"]
+			id: "642678A29669230F"
+			rewards: [{ id: "53551436394A87A6", type: "xp", xp: 60 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "5CC410DCCFBFD00A", item: { count: 1, id: "create_confectionery:marshmallow" }, type: "item" }]
+			x: 7d
+			y: 0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["7E028F2BACAF2AF6"]
+			id: "060E1C6F2D2D774F"
+			rewards: [{ id: "20F1EA156A4299DA", type: "xp", xp: 60 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "2C618CEC79F97FAA", item: { count: 1, id: "create_confectionery:gingerbread" }, type: "item" }]
+			x: 8.5d
+			y: 0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "0A058744BB36E323"
+			rewards: [{ id: "4A924BF924BF7235", type: "xp", xp: 300 }, { id: "130A416C6E370C5A", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "505A8E87E5E64DB2", item: { count: 1, id: "minecraft:milk_bucket" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "69C23778C3ECA845", item: { count: 1, id: "dndesires:vanilla_milkshake" }, type: "item" }]
+			x: 0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["41ACC6F31407787B"]
+			id: "577B50F4C3ED884A"
+			rewards: [{ id: "1EA6483FBAABB52C", type: "xp", xp: 300 }, { id: "199E74A24FCB8282", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "1D7DAA08AF7F1184", item: { count: 8, id: "minecraft:golden_carrot" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "78ECE4BE4F469AAA", type: "checkmark" }]
+			x: 2d
+			y: 3.5d
+		}
+	]
+}

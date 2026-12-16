@@ -1,0 +1,159 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "twilight_2"
+	group: "7CC142C1A4DD18F1"
+	icon: { id: "twilightforest:knightmetal_ingot" }
+	id: "2903A057174190C0"
+	order_index: 44
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7E10844F4191E8D9"
+			rewards: [{ id: "1B8C5D4F39A8099E", type: "xp", xp: 500 }, { id: "20C8FC2F5BE9A848", item: { components: { "ftbquests:loot_crate": "minezada_twilight_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "41C784668898E7A1", type: "checkmark" }]
+			x: 0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["7E10844F4191E8D9"]
+			id: "00B87525292CA9C4"
+			rewards: [{ id: "5A88546FA59FFA3D", type: "xp", xp: 100 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "1DD9B4C527D17D08", structure: "twilightforest:knight_stronghold", type: "structure" }]
+			x: 2d
+			y: 0.75d
+		}
+		{
+			dependencies: ["00B87525292CA9C4"]
+			id: "1C944F787BC213F0"
+			rewards: [{ id: "1EEDB6DA1C3C7F80", type: "xp", xp: 100 }, { id: "013475695FCD7EF1", item: { components: { "ftbquests:loot_crate": "minezada_twilight_rara_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "diamond"
+			tasks: [{ advancement: "twilightforest:progress_knights", criterion: "", id: "121F6504135094BD", type: "advancement" }]
+			x: 4d
+			y: 0.75d
+		}
+		{
+			dependencies: ["1C944F787BC213F0"]
+			id: "03D0269880C29FC4"
+			rewards: [{ id: "626D0EE772AFCF1D", type: "xp", xp: 100 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "72C5D25C565F2E99", item: { count: 1, id: "twilightforest:knightmetal_ingot" }, type: "item" }]
+			x: 6d
+			y: 0d
+		}
+		{
+			dependencies: ["1C944F787BC213F0"]
+			id: "512EB99E0CC8BBD3"
+			rewards: [{ id: "3137C42E30EDADFE", type: "xp", xp: 100 }]
+			tasks: [{ id: "311F95945C0B52BE", structure: "twilightforest:dark_tower", type: "structure" }]
+			x: 6d
+			y: 1.5d
+		}
+		{
+			dependencies: ["512EB99E0CC8BBD3"]
+			id: "42AE3B81215AE1EA"
+			rewards: [{ id: "71A6B2947DE9DE7A", type: "xp", xp: 500 }, { id: "707FC9D2708B909A", item: { components: { "ftbquests:loot_crate": "minezada_twilight_rara_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{ entity: "twilightforest:ur_ghast", id: "332F5A9975293F0C", type: "kill", value: 1L }]
+			x: 8d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7E10844F4191E8D9"]
+			id: "185EE658644746A5"
+			rewards: [{ id: "126A42C1581BE3F7", type: "xp", xp: 100 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "3ACEA58F5869B669", structure: "twilightforest:yeti_cave", type: "structure" }]
+			x: 2d
+			y: 3.75d
+		}
+		{
+			dependencies: ["185EE658644746A5"]
+			id: "65AB7E321EDAE3FC"
+			rewards: [{ id: "6BA352B0FC8B15AF", type: "xp", xp: 100 }, { id: "0F1BC4867D0E567E", item: { components: { "ftbquests:loot_crate": "minezada_twilight_rara_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "diamond"
+			tasks: [{ entity: "twilightforest:alpha_yeti", id: "1D775CE2B4EF529B", type: "kill", value: 1L }]
+			x: 4d
+			y: 3.75d
+		}
+		{
+			dependencies: ["65AB7E321EDAE3FC"]
+			id: "38B47F8627445AE6"
+			rewards: [{ id: "00514C396B601C4E", type: "xp", xp: 100 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "72BCBECF363BC05E", item: { count: 1, id: "twilightforest:arctic_chestplate" }, type: "item" }]
+			x: 6d
+			y: 3d
+		}
+		{
+			dependencies: ["65AB7E321EDAE3FC"]
+			id: "4C26E28F3B465788"
+			rewards: [{ id: "45FEC034C3F26C87", type: "xp", xp: 100 }]
+			tasks: [{ id: "4A921998A2B585CB", structure: "twilightforest:aurora_palace", type: "structure" }]
+			x: 6d
+			y: 4.5d
+		}
+		{
+			dependencies: ["4C26E28F3B465788"]
+			id: "573A4CAC00A17F61"
+			rewards: [{ id: "6F617D6D4143C4AC", type: "xp", xp: 500 }, { id: "505F31BAEAF0AAC7", item: { components: { "ftbquests:loot_crate": "minezada_twilight_rara_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{ entity: "twilightforest:snow_queen", id: "1BA6499038957E89", type: "kill", value: 1L }]
+			x: 8d
+			y: 4.5d
+		}
+		{
+			dependencies: ["573A4CAC00A17F61"]
+			id: "0E73A5C1864DD703"
+			rewards: [{ id: "7EFF8AFCF3A8CBBB", type: "xp", xp: 500 }, { id: "2DF5900B316D2D9F", item: { components: { "ftbquests:loot_crate": "minezada_twilight_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ advancement: "twilightforest:progress_merge", criterion: "", id: "2371497612FA5146", type: "advancement" }]
+			x: 10d
+			y: 4.5d
+		}
+		{
+			dependencies: ["0E73A5C1864DD703"]
+			id: "11B69C65D97E4BE0"
+			rewards: [{ id: "69519A41B5243DDC", type: "xp", xp: 100 }]
+			tasks: [{ id: "64FD70A5F725639F", structure: "twilightforest:troll_cave", type: "structure" }]
+			x: 12d
+			y: 4.5d
+		}
+		{
+			dependencies: ["11B69C65D97E4BE0"]
+			id: "499C47962114DE93"
+			rewards: [{ id: "717FBD0C153CE742", type: "xp", xp: 100 }]
+			tasks: [{ advancement: "twilightforest:beanstalk", criterion: "", id: "4D826ADC94D3D6EB", type: "advancement" }]
+			x: 14d
+			y: 4.5d
+		}
+		{
+			dependencies: ["499C47962114DE93"]
+			id: "0657CB30CAA9B637"
+			rewards: [{ id: "4C3EF7DC19653428", type: "xp", xp: 100 }]
+			tasks: [{ entity: "twilightforest:giant_miner", id: "36F1AAD4C8E08D9E", type: "kill", value: 1L }]
+			x: 16d
+			y: 4.5d
+		}
+		{
+			dependencies: ["0657CB30CAA9B637"]
+			id: "1AB4E62A606DB581"
+			rewards: [{ id: "06DB9A617F08ABB5", type: "xp", xp: 500 }, { id: "5475900729B277C5", item: { components: { "ftbquests:loot_crate": "minezada_twilight_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ advancement: "twilightforest:progress_troll", criterion: "", id: "40E7A8AA32CEBFC4", type: "advancement" }]
+			x: 18d
+			y: 4.5d
+		}
+	]
+}

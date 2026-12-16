@@ -1,0 +1,100 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mekanism_2_5x"
+	group: "56FE4A3E1541BCA4"
+	icon: { id: "mekanism:enrichment_chamber" }
+	id: "4CD4B32D8298859B"
+	order_index: 32
+	quest_links: [ ]
+	quests: [
+		{
+			id: "398096F2C4654F15"
+			rewards: [{ id: "7D440E3A02D23F1F", type: "xp", xp: 300 }, { id: "19627E7FC2E06C69", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "592C43DE675ECA60", item: { count: 8, id: "minecraft:redstone" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "1E07F455BD29771F", type: "checkmark" }]
+			x: 0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["398096F2C4654F15"]
+			id: "40D58A3138AF2C53"
+			rewards: [{ id: "771E0E1D55F073DA", type: "xp", xp: 300 }, { id: "3E1A6EA08C6F617A", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "0F32668D3AFEFD42", item: { count: 8, id: "mekanism:basic_universal_cable" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			min_width: 220
+			tasks: [{ id: "1A3213E05B0B602E", item: { count: 1, id: "mekanism:enrichment_chamber" }, type: "item" }]
+			x: 2d
+			y: 0.75d
+		}
+		{
+			dependencies: ["40D58A3138AF2C53"]
+			id: "608558A2D00C24C6"
+			rewards: [{ id: "1A6E1802B8756B18", type: "xp", xp: 60 }]
+			tasks: [{ id: "307BE5B767F45FB9", item: { count: 1, id: "mekanism:electric_pump" }, type: "item" }]
+			x: 4d
+			y: 0.75d
+		}
+		{
+			dependencies: ["608558A2D00C24C6"]
+			id: "529B838AFEE25ED9"
+			rewards: [{ id: "63280061D2303228", type: "xp", xp: 60 }, { id: "760E1FF8289CA4FE", item: { count: 16, id: "mekanism:basic_pressurized_tube" }, type: "item" }]
+			tasks: [{ id: "7442E8E8BEE6332F", item: { count: 1, id: "mekanism:electrolytic_separator" }, type: "item" }]
+			x: 6d
+			y: 0.75d
+		}
+		{
+			dependencies: ["529B838AFEE25ED9"]
+			id: "0DBBD8DCA47CD8D1"
+			rewards: [{ id: "71892F242D0855AB", type: "xp", xp: 300 }, { id: "63FD59D6BE46748C", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "6AA59F92FCBBF453", item: { count: 8, id: "minecraft:raw_iron" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			min_width: 220
+			tasks: [{ id: "1ABE190A58A581A6", item: { count: 1, id: "mekanism:purification_chamber" }, type: "item" }]
+			x: 8d
+			y: 0.75d
+		}
+		{
+			dependencies: ["0DBBD8DCA47CD8D1"]
+			id: "525A9AA96E94DF43"
+			rewards: [{ id: "1F1C01BBCE6D5339", type: "xp", xp: 60 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "541B4187A2F86412", item: { count: 16, id: "mekanism:basic_logistical_transporter" }, type: "item" }]
+			x: 10d
+			y: 0d
+		}
+		{
+			dependencies: ["0DBBD8DCA47CD8D1"]
+			id: "7382E9D1E7AE9DE1"
+			rewards: [{ id: "0C80536E64962994", type: "xp", xp: 60 }]
+			tasks: [{ id: "755B9D1E5EC9115F", item: { count: 1, id: "mekanism:chemical_infuser" }, type: "item" }]
+			x: 10d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7382E9D1E7AE9DE1"]
+			id: "1782A4D3DD51DD51"
+			rewards: [{ id: "5E801DADB1CAD532", type: "xp", xp: 300 }, { id: "436780C2D1F09BC1", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "72FF0308C55BB6AE", item: { count: 8, id: "minecraft:raw_iron" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			min_width: 220
+			tasks: [{ id: "7805E1A5AC5778A8", item: { count: 1, id: "mekanism:chemical_injection_chamber" }, type: "item" }]
+			x: 12d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1782A4D3DD51DD51"]
+			id: "6C798E84B1C7EAB5"
+			rewards: [{ id: "49D6FE7F24F0C7A7", type: "xp", xp: 300 }, { id: "1BAE6C04D8F7E88D", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "5F6F0D1B5E425370", item: { count: 8, id: "minecraft:raw_iron" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			min_width: 220
+			optional: true
+			tasks: [{ id: "3B1E814B374F7F04", item: { count: 1, id: "mekanism:chemical_crystallizer" }, type: "item" }]
+			x: 14d
+			y: 1.5d
+		}
+	]
+}

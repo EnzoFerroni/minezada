@@ -1,6 +1,6 @@
 # Guia de estilo do livro de missões
 
-O livro sai de `scripts/missoes.ps1`, com um arquivo por capítulo em `scripts/livro/<grupo>/`: o número no começo do nome é a ordem no livro (deixe intervalo de 10 para encaixar capítulo novo). Este guia diz como escrever cada capítulo para quem nunca jogou Minecraft. Modelo pronto: capítulo "Nunca joguei Minecraft". Pesquisa que deu origem: issue #150.
+O livro sai de `scripts/missoes.ps1`, com um arquivo por capítulo em `scripts/livro/<grupo>/`: o número no começo do nome é a ordem no livro (deixe intervalo de 10 para encaixar capítulo novo). Este guia diz como escrever cada capítulo para quem nunca jogou Minecraft. Modelo pronto: capítulo "Comece aqui". Pesquisa que deu origem: issue #150.
 
 ## Capítulo
 

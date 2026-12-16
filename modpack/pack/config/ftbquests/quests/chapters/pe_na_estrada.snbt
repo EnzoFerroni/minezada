@@ -1,0 +1,172 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "pe_na_estrada"
+	group: "44FE8BB87A84984A"
+	icon: { id: "minecraft:compass" }
+	id: "024074A82E0CA872"
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			id: "21C5B7064481CEC8"
+			rewards: [{ id: "1F240B676E77B600", type: "xp", xp: 75 }, { id: "4ECBEF36795CAC9E", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "2FEAD4366420F5B3", type: "checkmark" }]
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["21C5B7064481CEC8"]
+			id: "22CC8B3A2D25E984"
+			rewards: [{ id: "3465D5949210A261", type: "xp", xp: 75 }, { id: "79F387F08D2737E5", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "1C430A5B6E65503C", item: { count: 1, id: "comforts:sleeping_bag_white" }, type: "item" }]
+			x: 2d
+			y: 0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["22CC8B3A2D25E984"]
+			id: "0FA3ED4C02DAED99"
+			rewards: [{ id: "7ABDF5DCB5101EE2", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "25FDD7ADE3ABC271", item: { count: 1, id: "comforts:hammock_white" }, type: "item" }]
+			x: 4d
+			y: 0d
+		}
+		{
+			dependencies: ["21C5B7064481CEC8"]
+			id: "0FD4E7D03AD04BBB"
+			rewards: [{ id: "53E931824366E54D", type: "xp", xp: 75 }, { id: "404E44060B9EE1AC", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "1E923011039AD72E", item: { count: 1, id: "camping:tent_white" }, type: "item" }]
+			x: 2d
+			y: 3.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0FD4E7D03AD04BBB"]
+			id: "6DFE71A9DE3F6AD8"
+			rewards: [{ id: "6C2120AC641881F3", type: "xp", xp: 15 }]
+			tasks: [{ id: "73A50FE52ABD2FB9", item: { count: 1, id: "camping:large_backpack" }, type: "item" }]
+			x: 4d
+			y: 2d
+		}
+		{
+			dependencies: ["0FD4E7D03AD04BBB"]
+			id: "143DB82EF358383A"
+			rewards: [{ id: "55613D2AD492329D", type: "xp", xp: 15 }]
+			tasks: [{ id: "4C4C708015A24CE6", item: { count: 1, id: "camping:grill" }, type: "item" }]
+			x: 4d
+			y: 5d
+		}
+		{
+			dependencies: ["143DB82EF358383A"]
+			id: "6F241118CAB08E0D"
+			rewards: [{ id: "32A473AEA2E9FE55", type: "xp", xp: 15 }]
+			shape: "heart"
+			optional: true
+			tasks: [{ id: "35E2CF61DFA6ACC3", item: { count: 1, id: "camping:roasted_marshmallow" }, type: "item" }]
+			x: 6d
+			y: 5d
+		}
+		{
+			dependencies: ["0FD4E7D03AD04BBB"]
+			id: "178B75253596F1FE"
+			rewards: [{ id: "66B97F3784A1D239", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "49C12F3B564B24C3", item: { count: 1, id: "camping:mosquito_repellent" }, type: "item" }]
+			x: 4d
+			y: 3.5d
+		}
+		{
+			dependencies: ["21C5B7064481CEC8"]
+			id: "076BEA6CFE9209A1"
+			rewards: [{ id: "792D1269EB56B841", type: "xp", xp: 15 }]
+			tasks: [{ id: "1CA2EA610578DF67", item: { count: 1, id: "naturescompass:naturescompass" }, type: "item" }]
+			x: 2d
+			y: 7.75d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["076BEA6CFE9209A1"]
+			id: "0F2CA8646830B374"
+			rewards: [{ id: "4AF4CA5A05C23B97", type: "xp", xp: 15 }]
+			tasks: [{ biome: "minecraft:mushroom_fields", id: "10837A3131D48BCA", type: "biome" }]
+			x: 4d
+			y: 7d
+		}
+		{
+			dependencies: ["076BEA6CFE9209A1"]
+			id: "3062EA0B7042C34D"
+			rewards: [{ id: "69D89FCDA80F9D6E", type: "xp", xp: 15 }]
+			tasks: [{ id: "508E13BD258E98B8", item: { count: 1, id: "explorerscompass:explorerscompass" }, type: "item" }]
+			x: 4d
+			y: 8.5d
+		}
+		{
+			dependencies: ["3062EA0B7042C34D"]
+			id: "0605C375A867947E"
+			rewards: [{ id: "70A45AEA69D5BD2A", type: "xp", xp: 15 }]
+			tasks: [{ id: "3BD946A666BC3834", type: "checkmark" }]
+			x: 6d
+			y: 8.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["3062EA0B7042C34D"]
+			id: "333B894B34D3932D"
+			rewards: [{ id: "2EC54BEB7C6DA1D2", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "380B469D7D30E15C", item: { count: 1, id: "map_atlases:atlas" }, type: "item" }]
+			x: 7.5d
+			y: 8.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["21C5B7064481CEC8"]
+			id: "3D16CF125CA71F15"
+			rewards: [{ id: "3D4BE6036E25281F", type: "xp", xp: 75 }, { id: "3D427A4DE44E8093", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "4E447A67B4179457", item: { count: 1, id: "waystones:waystone" }, type: "item" }]
+			x: 2d
+			y: 10.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["3D16CF125CA71F15"]
+			id: "45B29C1183D9355C"
+			rewards: [{ id: "5B7B9A1F3862C093", type: "xp", xp: 15 }]
+			tasks: [{ id: "673D336AA7E97866", item: { count: 1, id: "waystones:warp_stone" }, type: "item" }]
+			x: 4d
+			y: 10.5d
+		}
+		{
+			dependencies: ["45B29C1183D9355C"]
+			id: "6CF18EE2919C3934"
+			rewards: [{ id: "09FB5F0A786BE7B1", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "6A391655197ABBF6", item: { count: 1, id: "waystones:warp_plate" }, type: "item" }]
+			x: 6d
+			y: 10.5d
+		}
+		{
+			dependencies: ["3062EA0B7042C34D"]
+			id: "7D9C14117A40C07E"
+			rewards: [{ id: "454A4F0E5745D9D3", type: "xp", xp: 15 }]
+			tasks: [{ id: "3EF6C8CB1D3F8280", structure: "minecraft:mansion", type: "structure" }]
+			x: 9d
+			y: 8.5d
+			hide_dependency_lines: true
+		}
+	]
+}

@@ -1,0 +1,165 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chefes_e_abismo"
+	group: "7CC142C1A4DD18F1"
+	icon: { id: "minecraft:wither_skeleton_skull" }
+	id: "708BF2CA459D6FDD"
+	order_index: 45
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4A95AE35C356C0E0"
+			rewards: [{ id: "7F857FC1D3D7C393", type: "xp", xp: 500 }, { id: "4C3DFB040D4DF63C", item: { components: { "ftbquests:loot_crate": "minezada_profundezas_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "39ACF0D4FCB45C41", type: "checkmark" }]
+			x: 0d
+			y: 3.75d
+		}
+		{
+			dependencies: ["4A95AE35C356C0E0"]
+			id: "2BF59C25B1CFA6A9"
+			rewards: [{ id: "274702795DD3D50D", type: "xp", xp: 100 }]
+			tasks: [{ advancement: "nova_structures:adventure/kill_all_minibosses", criterion: "", id: "0310A37D53C46C62", type: "advancement" }]
+			x: 2d
+			y: 0d
+		}
+		{
+			dependencies: ["4A95AE35C356C0E0"]
+			id: "1CC03AE1679F7062"
+			rewards: [{ id: "0A6C494C15ED9836", type: "xp", xp: 100 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "38BCDD62037E031B", structure: "minecraft:trial_chambers", type: "structure" }]
+			x: 2d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4A95AE35C356C0E0"]
+			id: "6EAA7D65C829EAEC"
+			rewards: [{ id: "22370E8455A50DEA", type: "xp", xp: 500 }, { id: "09B9032D7A2D0139", item: { components: { "ftbquests:loot_crate": "minezada_profundezas_rara_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{ entity: "mowziesmobs:ferrous_wroughtnaut", id: "1C7B0A0A3870B179", type: "kill", value: 1L }]
+			x: 2d
+			y: 3d
+		}
+		{
+			dependencies: ["4A95AE35C356C0E0"]
+			id: "54E18E87E8CA9A57"
+			rewards: [{ id: "39620976E33AB3E0", type: "xp", xp: 100 }]
+			tasks: [{ advancement: "aquamirae:adventure/find_ice_maze", criterion: "", id: "39F9585952ACEECB", type: "advancement" }]
+			x: 2d
+			y: 4.5d
+		}
+		{
+			dependencies: ["54E18E87E8CA9A57"]
+			id: "767101F83A4A266F"
+			rewards: [{ id: "25EC3E68B06A52FC", type: "xp", xp: 100 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ advancement: "aquamirae:adventure/obtain_shell_horn", criterion: "", id: "31BD6CD4CD9C23D2", type: "advancement" }]
+			x: 4d
+			y: 4.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["54E18E87E8CA9A57"]
+			id: "45CC4711659789CE"
+			rewards: [{ id: "044DF61600027AD4", type: "xp", xp: 100 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ advancement: "aquamirae:adventure/tame_shellback", criterion: "", id: "41ED8D5A5221C445", type: "advancement" }]
+			x: 5.5d
+			y: 4.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["4A95AE35C356C0E0"]
+			id: "542C1529514AFB08"
+			rewards: [{ id: "4B0380E37C51D1A9", type: "xp", xp: 100 }, { id: "4ECC31FA42AA9B08", item: { components: { "ftbquests:loot_crate": "minezada_profundezas_rara_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "51D87FA02B82B072", item: { count: 4, id: "minecraft:soul_sand" }, type: "item" }]
+			shape: "diamond"
+			tasks: [{ entity: "minecraft:elder_guardian", id: "6DC8D495F32202E5", type: "kill", value: 1L }]
+			x: 2d
+			y: 6.75d
+		}
+		{
+			dependencies: ["6EAA7D65C829EAEC"]
+			id: "0D06AEA7DF8858A2"
+			rewards: [{ id: "4F47BA2168E5A4E1", type: "xp", xp: 100 }, { id: "4B5402BF23E85402", item: { components: { "ftbquests:loot_crate": "minezada_profundezas_rara_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "diamond"
+			tasks: [{ entity: "mowziesmobs:frostmaw", id: "6319E0B98FFEF714", type: "kill", value: 1L }]
+			x: 4d
+			y: 3d
+		}
+		{
+			dependencies: ["54E18E87E8CA9A57"]
+			id: "0E303137846E5107"
+			rewards: [{ id: "3F791E1C5A842336", type: "xp", xp: 500 }, { id: "2196B6466C65CB0E", item: { components: { "ftbquests:loot_crate": "minezada_profundezas_rara_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{ entity: "aquamirae:captain_cornelia", id: "78BDE3620FF1B0A7", type: "kill", value: 1L }]
+			x: 7d
+			y: 4.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0D06AEA7DF8858A2"]
+			id: "308D71C4D5520C9A"
+			rewards: [{ id: "07E96C5AE6B76548", type: "xp", xp: 100 }, { id: "102E04F37FE3194F", item: { components: { "ftbquests:loot_crate": "minezada_profundezas_rara_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "diamond"
+			tasks: [{ entity: "mowziesmobs:umvuthi", id: "0022A39B5686BD74", type: "kill", value: 1L }]
+			x: 6d
+			y: 3d
+		}
+		{
+			dependencies: ["308D71C4D5520C9A"]
+			id: "36E81DAF9E4A2C77"
+			rewards: [{ id: "6D74F1BE62321D50", type: "xp", xp: 100 }, { id: "7FB370F2E0A05E83", item: { components: { "ftbquests:loot_crate": "minezada_profundezas_rara_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "diamond"
+			optional: true
+			tasks: [{ advancement: "mowziesmobs:sculptor_challenge", criterion: "", id: "136B03C048273A76", type: "advancement" }]
+			x: 8d
+			y: 3d
+		}
+		{
+			dependencies: ["542C1529514AFB08"]
+			id: "62726123703DF347"
+			rewards: [{ id: "670FC966927B63D1", type: "xp", xp: 500 }, { id: "49C347AB620B9835", item: { components: { "ftbquests:loot_crate": "minezada_profundezas_rara_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "66132747E96FD806", item: { count: 8, id: "minecraft:diamond" }, type: "item" }]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{ entity: "minecraft:wither", id: "48D0049DD50E05D2", type: "kill", value: 1L }]
+			x: 4d
+			y: 6.75d
+		}
+		{
+			dependencies: ["62726123703DF347"]
+			id: "15713B24620EFAFA"
+			rewards: [{ id: "7FE6292DC50063B6", type: "xp", xp: 100 }]
+			tasks: [{ id: "387A9DA2287E6870", structure: "minecraft:ancient_city", type: "structure" }]
+			x: 6d
+			y: 6.75d
+		}
+		{
+			dependencies: ["15713B24620EFAFA"]
+			id: "3B675ADFEB3DC4A5"
+			rewards: [{ id: "090FBFFFE3E5E1D3", type: "xp", xp: 100 }, { id: "24FE93A474A332E0", item: { components: { "ftbquests:loot_crate": "minezada_profundezas_rara_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "3C500F7EE55EE5A7", item: { count: 8, id: "minecraft:diamond" }, type: "item" }]
+			shape: "diamond"
+			optional: true
+			tasks: [{ entity: "minecraft:warden", id: "0D2E17092912829F", type: "kill", value: 1L }]
+			x: 8d
+			y: 6d
+		}
+		{
+			dependencies: ["15713B24620EFAFA"]
+			id: "68A85FD88CE64FBF"
+			rewards: [{ id: "5779A9B4A8DCCCB4", type: "xp", xp: 500 }, { id: "0A31004303360998", item: { components: { "ftbquests:loot_crate": "minezada_profundezas_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ dimension: "deeperdarker:otherside", id: "3AECDD69DF154D58", type: "dimension" }]
+			x: 8d
+			y: 7.5d
+		}
+	]
+}

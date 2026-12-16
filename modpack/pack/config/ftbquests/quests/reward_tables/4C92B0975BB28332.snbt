@@ -2,7 +2,7 @@
 	id: "4C92B0975BB28332"
 	loot_crate: { color: 14211288, drops: { boss: 0, monster: 0, passive: 0 }, glow: false, item_name: "Sacola comum: Aether", string_id: "minezada_aether_comum_4" }
 	loot_size: 2
-	order_index: 1
+	order_index: 0
 	rewards: [
 		{ count: 8, id: "439A5B3082917CF5", item: { count: 1, id: "aether:ambrosium_shard" }, weight: 10.0f }
 		{ count: 16, id: "49AF1BCF28AF3D85", item: { count: 1, id: "aether:skyroot_log" }, weight: 10.0f }

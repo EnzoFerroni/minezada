@@ -1,0 +1,154 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "desafios_finais"
+	group: "43BD739692EE157C"
+	icon: { id: "minecraft:target" }
+	id: "02ADCAE161D8DFD5"
+	order_index: 52
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1D6864C2EF09DA59"
+			rewards: [{ id: "29D58D55F4B0D266", type: "xp", xp: 150 }]
+			tasks: [{ id: "12C04B0960828D8D", type: "checkmark" }]
+			x: 0d
+			y: 3.75d
+		}
+		{
+			dependencies: ["1D6864C2EF09DA59"]
+			id: "58601FA0388A1EA1"
+			rewards: [{ id: "73EC9336057D10DE", type: "xp", xp: 750 }, { id: "478C4D95D3EE2F8C", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_5" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "3CD9255524B20E70", item: { count: 2, id: "minecraft:golden_apple" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "30DA347FB116ACF5", type: "checkmark" }]
+			x: 2d
+			y: 2.25d
+		}
+		{
+			dependencies: ["58601FA0388A1EA1"]
+			id: "7A42585F4AF7197D"
+			rewards: [{ id: "0F4240B748E847CB", type: "xp", xp: 150 }, { id: "7203EEC5DFE6398E", item: { components: { "ftbquests:loot_crate": "minezada_aventura_lendaria_5" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "hexagon"
+			tasks: [{ advancement: "minecraft:adventure/sniper_duel", criterion: "", id: "21CC4B0EDDC90499", type: "advancement" }]
+			x: 4d
+			y: 3d
+		}
+		{
+			dependencies: ["58601FA0388A1EA1"]
+			id: "436330D8E0315AAE"
+			rewards: [{ id: "582B31A9AF3A1446", type: "xp", xp: 150 }, { id: "542D937E99E96DB9", item: { components: { "ftbquests:loot_crate": "minezada_aventura_lendaria_5" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "hexagon"
+			tasks: [{ advancement: "minecraft:husbandry/bred_all_animals", criterion: "", id: "7885E904D5DEE5B6", type: "advancement" }]
+			x: 4d
+			y: 4.5d
+		}
+		{
+			dependencies: ["436330D8E0315AAE"]
+			id: "4E05536216CE0D3C"
+			rewards: [{ id: "791D392C105B8767", type: "xp", xp: 150 }, { id: "0EDD4FDBC7140486", item: { components: { "ftbquests:loot_crate": "minezada_aventura_lendaria_5" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "hexagon"
+			tasks: [{ advancement: "minecraft:husbandry/balanced_diet", criterion: "", id: "2BE76D3239876929", type: "advancement" }]
+			x: 6d
+			y: 4.5d
+		}
+		{
+			dependencies: ["1D6864C2EF09DA59"]
+			id: "7D39318A46A4A28E"
+			rewards: [{ id: "07F534798537817F", type: "xp", xp: 750 }, { id: "22D5964A059BEAD3", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_5" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "09748917084AEB02", item: { count: 1, id: "minecraft:totem_of_undying" }, type: "item" }]
+			x: 2d
+			y: 6.75d
+		}
+		{
+			dependencies: ["7D39318A46A4A28E"]
+			id: "7A5E4996923A7CA6"
+			rewards: [{ id: "29698A48CBD38911", type: "xp", xp: 150 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "1E3C14AF5B54450A", item: { count: 1, id: "minecraft:trident" }, type: "item" }]
+			x: 4d
+			y: 6d
+		}
+		{
+			dependencies: ["7A5E4996923A7CA6"]
+			id: "2E2F0B64C34BD002"
+			rewards: [{ id: "1E4CB7ACF01A0CD4", type: "xp", xp: 150 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "7D91CA2794C1947E", item: { count: 1, id: "minecraft:dragon_head" }, type: "item" }]
+			x: 6d
+			y: 6d
+		}
+		{
+			dependencies: ["58601FA0388A1EA1"]
+			id: "6C14C60CADA1395F"
+			rewards: [{ id: "359C82CF4E3A8544", type: "xp", xp: 150 }, { id: "021B9081861B7D63", item: { components: { "ftbquests:loot_crate": "minezada_aventura_lendaria_5" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "hexagon"
+			optional: true
+			tasks: [{ advancement: "minecraft:adventure/adventuring_time", criterion: "", id: "53D43B7CCE599A9F", type: "advancement" }]
+			x: 4d
+			y: 0d
+		}
+		{
+			dependencies: ["7A42585F4AF7197D"]
+			id: "6FE9284676AE7DB6"
+			rewards: [{ id: "34F982B20F55D494", type: "xp", xp: 150 }, { id: "7A72542C5B5203A4", item: { components: { "ftbquests:loot_crate": "minezada_aventura_lendaria_5" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "hexagon"
+			tasks: [{ advancement: "minecraft:adventure/kill_all_mobs", criterion: "", id: "78D0625F7FCEDD06", type: "advancement" }]
+			x: 6d
+			y: 3d
+		}
+		{
+			dependencies: ["6FE9284676AE7DB6"]
+			id: "317C47EA20B2DB66"
+			rewards: [{ id: "4D8ACAA675C79B0C", type: "xp", xp: 150 }, { id: "23D64BAA543CF8F2", item: { components: { "ftbquests:loot_crate": "minezada_aventura_lendaria_5" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "hexagon"
+			optional: true
+			tasks: [{ advancement: "minecraft:nether/uneasy_alliance", criterion: "", id: "7EC1B7EBF9152855", type: "advancement" }]
+			x: 8d
+			y: 3d
+		}
+		{
+			dependencies: ["7D39318A46A4A28E"]
+			id: "33C97891F98C6AEA"
+			rewards: [{ id: "382FF8E3371854AD", type: "xp", xp: 750 }, { id: "5F5FF2AA8ED18E91", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_5" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "41D4A18EF074F55E", item: { count: 1, id: "minecraft:beacon" }, type: "item" }]
+			x: 4d
+			y: 7.5d
+		}
+		{
+			dependencies: ["33C97891F98C6AEA"]
+			id: "44C0AB2FE16FEEE7"
+			rewards: [{ id: "741B5898423DB75B", type: "xp", xp: 150 }, { id: "22176AA9781CDA7E", item: { components: { "ftbquests:loot_crate": "minezada_aventura_lendaria_5" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "hexagon"
+			tasks: [{ advancement: "minecraft:nether/create_full_beacon", criterion: "", id: "34F920870682E794", type: "advancement" }]
+			x: 6d
+			y: 7.5d
+		}
+		{
+			dependencies: ["58601FA0388A1EA1"]
+			id: "16BEF048B367C870"
+			rewards: [{ id: "772C84E1A8F7945F", type: "xp", xp: 150 }, { id: "5931C3F61A0E85C9", item: { components: { "ftbquests:loot_crate": "minezada_aventura_lendaria_5" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "hexagon"
+			optional: true
+			tasks: [{ id: "29A92DD61C1EE50A", item: { count: 64, id: "create:precision_mechanism" }, type: "item" }]
+			x: 4d
+			y: 1.5d
+		}
+		{
+			dependencies: ["44C0AB2FE16FEEE7"]
+			id: "583A36E73CF8DE32"
+			rewards: [{ id: "109C23F62EA239C6", type: "xp", xp: 750 }, { id: "5BC162CFAC846816", item: { components: { "ftbquests:loot_crate": "minezada_aventura_lendaria_5" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ advancement: "minecraft:nether/all_effects", criterion: "", id: "13B851D426908F84", type: "advancement" }]
+			x: 8d
+			y: 7.5d
+		}
+	]
+}

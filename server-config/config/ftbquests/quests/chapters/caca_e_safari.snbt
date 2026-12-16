@@ -1,0 +1,121 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "caca_e_safari"
+	group: "2BD55006ADEF2968"
+	icon: { id: "minecraft:crossbow" }
+	id: "48CC8A9341B78D52"
+	order_index: 17
+	quest_links: [ ]
+	quests: [
+		{
+			id: "061A17F495C56EAC"
+			rewards: [{ id: "25BD0E7F76D5B293", type: "xp", xp: 150 }, { id: "197315C3F71AAD8A", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "1E6DF03493A801D5", item: { count: 1, id: "minecraft:bow" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "3D0C0C7318ABA30F", item: { count: 1, id: "wildernature:bounty_board" }, type: "item" }]
+			x: 0d
+			y: 3d
+		}
+		{
+			dependencies: ["061A17F495C56EAC"]
+			id: "12843FAB97AE19B0"
+			rewards: [{ id: "48BD8A38DC08C109", type: "xp", xp: 30 }]
+			tasks: [{ id: "0B2469C2D4C75A98", item: { count: 1, id: "wildernature:venison" }, type: "item" }]
+			x: 2d
+			y: 2.25d
+		}
+		{
+			dependencies: ["061A17F495C56EAC"]
+			id: "51C07D0701B1003D"
+			rewards: [{ id: "4B7DD7C0898C57A0", type: "xp", xp: 30 }]
+			tasks: [{ id: "1D5CC92F6AF7A54B", item: { count: 1, id: "trophymanager:trophy" }, type: "item" }]
+			x: 2d
+			y: 0d
+		}
+		{
+			dependencies: ["12843FAB97AE19B0"]
+			id: "7FFB36EC4E5A15E2"
+			rewards: [{ id: "07BC65AC6566500C", type: "xp", xp: 30 }]
+			tasks: [{ id: "3ADE55370A127908", item: { count: 1, id: "wildernature:blunderbuss" }, type: "item" }]
+			x: 4d
+			y: 3d
+		}
+		{
+			dependencies: ["7FFB36EC4E5A15E2"]
+			id: "6E43998609131B73"
+			rewards: [{ id: "55A53FAE0836160D", type: "xp", xp: 150 }, { id: "2DB23046F7AA1FBF", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "6A70EB550443BDBA", item: { count: 1, id: "wildernature:fur_cloak" }, type: "item" }]
+			x: 6d
+			y: 3d
+		}
+		{
+			dependencies: ["061A17F495C56EAC"]
+			id: "37B64CFBC5A3E7B9"
+			rewards: [{ id: "7D491FA43B9B9D1C", type: "xp", xp: 30 }]
+			tasks: [{ advancement: "alexsmobs:alexsmobs/tame_mantis_shrimp", criterion: "", id: "78C0642203B8F5C1", type: "advancement" }]
+			x: 2d
+			y: 4.5d
+		}
+		{
+			dependencies: ["37B64CFBC5A3E7B9"]
+			id: "43295E55DA6965A3"
+			rewards: [{ id: "6490F2EE06AC3C75", type: "xp", xp: 30 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ advancement: "alexsmobs:alexsmobs/crocodile_chestplate", criterion: "", id: "03572357620097D0", type: "advancement" }]
+			x: 4d
+			y: 4.5d
+		}
+		{
+			dependencies: ["061A17F495C56EAC"]
+			id: "0EC0DAF679D03C91"
+			rewards: [{ id: "6576491BAB8737B6", type: "xp", xp: 150 }, { id: "2DBFB2CD66EFA130", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "1E824F3BB8D76C27", item: { count: 1, id: "ec_ad:guidebook" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ advancement: "ec_ad:spot_therimoss", criterion: "", id: "1ACFBBC43018ED16", type: "advancement" }]
+			x: 2d
+			y: 6d
+		}
+		{
+			dependencies: ["0EC0DAF679D03C91"]
+			id: "29FACC2E6DA5A95D"
+			rewards: [{ id: "1294CCCEF9E9F429", type: "xp", xp: 30 }]
+			tasks: [{ advancement: "ec_ad:tame_lushsaur", criterion: "", id: "552B4469B35B13D2", type: "advancement" }]
+			x: 4d
+			y: 6d
+		}
+		{
+			dependencies: ["12843FAB97AE19B0"]
+			id: "78FAE471475BB2C4"
+			rewards: [{ id: "5F92384B013622CF", type: "xp", xp: 30 }, { id: "2F2792B7B3416734", item: { components: { "ftbquests:loot_crate": "minezada_aventura_epica_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "hexagon"
+			optional: true
+			tasks: [{ id: "586CB946C6876E59", item: { count: 1, id: "wildernature:deer_trophy" }, type: "item" }]
+			x: 4d
+			y: 1.5d
+		}
+		{
+			dependencies: ["29FACC2E6DA5A95D"]
+			id: "33F333A9982ABB11"
+			rewards: [{ id: "4441E416ADBFE000", type: "xp", xp: 150 }, { id: "12705EA502D83DC2", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ advancement: "ec_ad:spot_obsidiceratops", criterion: "", id: "56B7CF9E93E122EB", type: "advancement" }]
+			x: 6d
+			y: 6d
+		}
+		{
+			dependencies: ["33F333A9982ABB11"]
+			id: "22C452F0A83CCDEA"
+			rewards: [{ id: "5B118B49382989DD", type: "xp", xp: 30 }, { id: "466B9191685F932C", item: { components: { "ftbquests:loot_crate": "minezada_aventura_epica_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "hexagon"
+			optional: true
+			tasks: [{ advancement: "ec_ad:kill_sculkraptor", criterion: "", id: "242096F095ED8EEC", type: "advancement" }]
+			x: 8d
+			y: 6d
+		}
+	]
+}

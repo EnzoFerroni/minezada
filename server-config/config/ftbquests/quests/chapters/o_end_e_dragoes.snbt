@@ -1,0 +1,151 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "o_end_e_dragoes"
+	group: "43BD739692EE157C"
+	icon: { id: "minecraft:dragon_egg" }
+	id: "46932124ED971A35"
+	order_index: 50
+	quest_links: [ ]
+	quests: [
+		{
+			id: "52F3A9761D2B902E"
+			rewards: [{ id: "07EB79648680323D", type: "xp", xp: 150 }]
+			tasks: [{ id: "01C831ED60FE33B2", item: { count: 12, id: "minecraft:ender_eye" }, type: "item" }]
+			x: 0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["52F3A9761D2B902E"]
+			id: "1EF5CDD29801F9B9"
+			rewards: [{ id: "548747BD0D8A5CC7", type: "xp", xp: 150 }]
+			tasks: [{ advancement: "minecraft:story/follow_ender_eye", criterion: "", id: "6785B8F0A5B53334", type: "advancement" }]
+			x: 2d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1EF5CDD29801F9B9"]
+			id: "798EC7C28013C3FC"
+			rewards: [{ id: "3FEB3F109D422207", type: "xp", xp: 150 }]
+			tasks: [{ id: "7081228B2B998A6B", structure: "betterstrongholds:stronghold", type: "structure" }]
+			x: 4d
+			y: 1.5d
+		}
+		{
+			dependencies: ["798EC7C28013C3FC"]
+			id: "78BEFEA816B93AB6"
+			rewards: [{ id: "10DCDE46FAE283B0", type: "xp", xp: 750 }, { id: "1226F7D98099E69D", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_5" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ dimension: "minecraft:the_end", id: "0A665287FE2C907B", type: "dimension" }]
+			x: 6d
+			y: 1.5d
+		}
+		{
+			dependencies: ["78BEFEA816B93AB6"]
+			id: "7EAA212A72F20F59"
+			rewards: [{ id: "12F411A005DD5101", type: "xp", xp: 150 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "5D76A8787C1E0299", type: "checkmark" }]
+			x: 8d
+			y: 0d
+		}
+		{
+			dependencies: ["78BEFEA816B93AB6"]
+			id: "03708FB3F9B5A6A3"
+			rewards: [{ id: "38F8898B114B38CE", type: "xp", xp: 750 }, { id: "2164B2AD6EB99619", item: { components: { "ftbquests:loot_crate": "minezada_aventura_rara_5" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "5C9E7FCE0224581C", item: { count: 4, id: "minecraft:ender_pearl" }, type: "item" }]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{ entity: "minecraft:ender_dragon", id: "02192D57D18A479F", type: "kill", value: 1L }]
+			x: 8d
+			y: 2.25d
+		}
+		{
+			dependencies: ["03708FB3F9B5A6A3"]
+			id: "5F71455E1E5953AA"
+			rewards: [{ id: "79E425C9205B4854", type: "xp", xp: 150 }]
+			tasks: [{ id: "243F6B97C09F829E", structure: "minecraft:end_city", type: "structure" }]
+			x: 10d
+			y: 3d
+		}
+		{
+			dependencies: ["5F71455E1E5953AA"]
+			id: "750817A51867C739"
+			rewards: [{ id: "617B8D220F3C8B1F", type: "xp", xp: 750 }, { id: "44E1DA62E66519E0", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_5" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "24A46CBB177D0DEC", item: { count: 1, id: "minecraft:elytra" }, type: "item" }]
+			x: 12d
+			y: 3d
+		}
+		{
+			dependencies: ["03708FB3F9B5A6A3"]
+			id: "5C4C78112A7C5B76"
+			rewards: [{ id: "55F0BEA2991723A6", type: "xp", xp: 150 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ advancement: "nova_structures:end/find_end_castle", criterion: "", id: "741EC11C270841C4", type: "advancement" }]
+			x: 10d
+			y: 1.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["03708FB3F9B5A6A3"]
+			id: "37C0D38C1566D566"
+			rewards: [{ id: "00300F55CE3BE732", type: "xp", xp: 150 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "3641547ED0FA7034", structure: "mes:mega_ship", type: "structure" }]
+			x: 11.5d
+			y: 1.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["03708FB3F9B5A6A3"]
+			id: "103B7D10CE1B5BF8"
+			rewards: [{ id: "690C7C35DD86C668", type: "xp", xp: 150 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "1548F545AA65089D", structure: "nullscape:dragon_skeleton", type: "structure" }]
+			x: 13d
+			y: 1.5d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1A17A240C903B661"
+			rewards: [{ id: "76D4FE119A610EDC", type: "xp", xp: 150 }, { id: "404D8659223EF6DF", item: { count: 8, id: "minecraft:cod" }, type: "item" }]
+			tasks: [{ advancement: "dmr:find_egg", criterion: "", id: "1D0121859BE8D9FE", type: "advancement" }]
+			x: 0d
+			y: 5.75d
+		}
+		{
+			dependencies: ["1A17A240C903B661"]
+			id: "305C7BD83B1F7E76"
+			rewards: [{ id: "4E23621DA244FEE9", type: "xp", xp: 150 }, { id: "78B49E9EDDC675B2", item: { count: 8, id: "minecraft:cod" }, type: "item" }]
+			tasks: [{ advancement: "dmr:hatch_1_dragon_egg", criterion: "", id: "5951117BBC7ED161", type: "advancement" }]
+			x: 2d
+			y: 5.75d
+		}
+		{
+			dependencies: ["305C7BD83B1F7E76"]
+			id: "72ED106D1CF93B4F"
+			rewards: [{ id: "30509A5ACBC70FE7", type: "xp", xp: 750 }, { id: "240F8ABF18D5A0C6", item: { components: { "ftbquests:loot_crate": "minezada_aventura_epica_5" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ advancement: "dmr:tame_dragon", criterion: "", id: "1928DA00DFE011CA", type: "advancement" }]
+			x: 4d
+			y: 5d
+		}
+		{
+			dependencies: ["305C7BD83B1F7E76"]
+			id: "0A0E6E53C41A658D"
+			rewards: [{ id: "215338013220E391", type: "xp", xp: 150 }, { id: "47CB6710110AC51B", item: { components: { "ftbquests:loot_crate": "minezada_aventura_epica_5" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "hexagon"
+			optional: true
+			tasks: [{ advancement: "dmr:hatch_5_dragon_eggs", criterion: "", id: "020B0E7C924B069D", type: "advancement" }]
+			x: 4d
+			y: 6.5d
+		}
+	]
+}

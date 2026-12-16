@@ -1,0 +1,102 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "minerar_e_magia"
+	group: "2BD55006ADEF2968"
+	icon: { id: "minecraft:iron_pickaxe" }
+	id: "374C18FBAE816900"
+	order_index: 13
+	quest_links: [ ]
+	quests: [
+		{
+			id: "722272C94722AFAA"
+			rewards: [{ id: "368DC7571B470CCC", type: "xp", xp: 150 }, { id: "339D3E91F425F3E4", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "0C7A6F04D197903E", item: { count: 8, id: "minecraft:iron_ingot" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "735F67D993217F60", type: "checkmark" }]
+			x: 0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["722272C94722AFAA"]
+			id: "44105CAAA94EC834"
+			rewards: [{ id: "54167C3AA2C4FE5F", type: "xp", xp: 30 }]
+			tasks: [{ id: "12A5A0CF85C97526", type: "checkmark" }]
+			x: 2d
+			y: 0d
+		}
+		{
+			dependencies: ["722272C94722AFAA"]
+			id: "099B8BCABBD120A7"
+			rewards: [{ id: "641E0D6D8EBAEE44", type: "xp", xp: 150 }, { id: "791794BB454F5553", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "097F8C65290BE931", item: { count: 8, id: "minecraft:lapis_lazuli" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "3FCAF7953BC0BD44", type: "checkmark" }]
+			x: 2d
+			y: 2.25d
+		}
+		{
+			dependencies: ["099B8BCABBD120A7"]
+			id: "21729E55399BF513"
+			rewards: [{ id: "5F8D11117D9E57B5", type: "xp", xp: 30 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "5395EA3EC42A65FB", type: "checkmark" }]
+			x: 4d
+			y: 1.5d
+		}
+		{
+			dependencies: ["099B8BCABBD120A7"]
+			id: "1DDA765ED69053FE"
+			rewards: [{ id: "3BB2827B296DB3EE", type: "xp", xp: 30 }]
+			tasks: [{ id: "4A9E1BFFE2AEAA29", type: "checkmark" }]
+			x: 4d
+			y: 3d
+		}
+		{
+			dependencies: ["1DDA765ED69053FE"]
+			id: "2460C724CC2E986A"
+			rewards: [{ id: "2D9FA4DC86061B0C", type: "xp", xp: 30 }]
+			tasks: [{ id: "3A8776983A773040", type: "checkmark" }]
+			x: 6d
+			y: 3d
+		}
+		{
+			dependencies: ["2460C724CC2E986A"]
+			id: "6CD7F4AE0D65948F"
+			rewards: [{ id: "15220E18F9663FF1", type: "xp", xp: 30 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "4A519EF25335EC3E", type: "checkmark" }]
+			x: 8d
+			y: 3d
+		}
+		{
+			id: "06909E9BE559946B"
+			rewards: [{ id: "1DA159A4D1E92747", type: "xp", xp: 150 }, { id: "6E53CCC962449F84", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "6169E4B38C346322", item: { count: 8, id: "minecraft:redstone" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "2CC1A6CB6385218E", item: { count: 1, id: "buildinggadgets2:gadget_building" }, type: "item" }]
+			x: 0d
+			y: 5.75d
+		}
+		{
+			dependencies: ["06909E9BE559946B"]
+			id: "64A39B816D12A19B"
+			rewards: [{ id: "05F7017D949E0684", type: "xp", xp: 30 }]
+			tasks: [{ id: "71CC755D5E112365", item: { count: 1, id: "buildinggadgets2:gadget_copy_paste" }, type: "item" }]
+			x: 2d
+			y: 5d
+		}
+		{
+			dependencies: ["06909E9BE559946B"]
+			id: "28D0C7E1182F1CC8"
+			rewards: [{ id: "2C979B11CB8E9F30", type: "xp", xp: 30 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "5DA1405C3A729B6B", item: { count: 1, id: "buildinggadgets2:gadget_destruction" }, type: "item" }]
+			x: 2d
+			y: 6.5d
+		}
+	]
+}

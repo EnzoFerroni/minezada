@@ -1,0 +1,163 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "casa_por_fora"
+	group: "44FE8BB87A84984A"
+	icon: { id: "minecraft:oak_door" }
+	id: "44E4C302649D7280"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "798AFB73C3E7025F"
+			rewards: [{ id: "40BFEAE1B07C5148", type: "xp", xp: 15 }]
+			tasks: [{ id: "5F5DCAD3B76F7F60", item: { count: 8, id: "mcwpaths:oak_planks_path" }, type: "item" }]
+			x: 0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["798AFB73C3E7025F"]
+			id: "20E1D56756C23546"
+			rewards: [{ id: "150BA264FD209EDE", type: "xp", xp: 75 }, { id: "2D8F38A63C7D108F", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "0A3FC832D79CF7AD", item: { count: 16, id: "minecraft:oak_planks" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			min_width: 220
+			tasks: [{ id: "60D9C561985D6040", item: { count: 1, id: "mcwdoors:oak_cottage_door" }, type: "item" }]
+			x: 2d
+			y: 3d
+		}
+		{
+			dependencies: ["20E1D56756C23546"]
+			id: "40B8D0164C9FCED0"
+			rewards: [{ id: "23519753603C96A7", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "6EDFCD2629ACDFB3", item: { count: 1, id: "mcwdoors:oak_barn_door" }, type: "item" }]
+			x: 4d
+			y: 0d
+		}
+		{
+			dependencies: ["20E1D56756C23546"]
+			id: "6DFDCDB02ECD50E9"
+			rewards: [{ id: "3431CFFA1DB281E9", type: "xp", xp: 15 }]
+			tasks: [{ id: "0CC8ED6BC64601B9", item: { count: 1, id: "mcwtrpdoors:oak_glass_trapdoor" }, type: "item" }]
+			x: 4d
+			y: 3.75d
+		}
+		{
+			dependencies: ["6DFDCDB02ECD50E9"]
+			id: "1D43CAC887FA70FE"
+			rewards: [{ id: "5D024643523F1DA1", type: "xp", xp: 15 }]
+			tasks: [{ id: "16F678120B2AECC3", item: { count: 8, id: "connectedglass:borderless_glass" }, type: "item" }]
+			x: 6d
+			y: 4.5d
+		}
+		{
+			dependencies: ["1D43CAC887FA70FE"]
+			id: "01A8DA32C39D71C3"
+			rewards: [{ id: "7F7DBF9B9F3971E8", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "577BEA439AB66B90", item: { count: 8, id: "connectedglass:clear_glass" }, type: "item" }]
+			x: 8d
+			y: 3d
+		}
+		{
+			dependencies: ["1D43CAC887FA70FE"]
+			id: "6B0036453CCC487C"
+			rewards: [{ id: "2D6BB39DA9BB324B", type: "xp", xp: 75 }, { id: "62A1685C2BEA6082", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "75A7EAEABC409BAA", item: { count: 8, id: "minecraft:glass_pane" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			min_width: 220
+			tasks: [{ id: "4B8D4507CE9FC14A", item: { count: 4, id: "mcwwindows:oak_window" }, type: "item" }]
+			x: 8d
+			y: 5.25d
+		}
+		{
+			dependencies: ["6B0036453CCC487C"]
+			id: "6819E38A5E21E0EA"
+			rewards: [{ id: "0651A2D53C3279DF", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "6C315D320303CF22", item: { count: 1, id: "mcwwindows:oak_blinds" }, type: "item" }]
+			x: 10d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6DFDCDB02ECD50E9"]
+			id: "0AC44D80B8412189"
+			rewards: [{ id: "660BF0FF9CD99E7E", type: "xp", xp: 15 }, { id: "4FD0A4663F0FC6C0", item: { count: 8, id: "minecraft:stick" }, type: "item" }]
+			tasks: [{ id: "19574A1D18383E59", item: { count: 1, id: "mcwstairs:oak_compact_stairs" }, type: "item" }]
+			x: 6d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6B0036453CCC487C"]
+			id: "04EB0D0B409672D4"
+			rewards: [{ id: "5722DE4D13D1B40B", type: "xp", xp: 75 }, { id: "4BCEC5C123D866C8", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "3E870F779C3816F4", item: { count: 16, id: "minecraft:oak_planks" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "4EE9380F8E1B9E93", item: { count: 8, id: "mcwroofs:oak_roof" }, type: "item" }]
+			x: 10d
+			y: 6d
+		}
+		{
+			dependencies: ["04EB0D0B409672D4"]
+			id: "3B0ABB13CA0361AC"
+			rewards: [{ id: "6C4A3F5F8DA73D9A", type: "xp", xp: 15 }]
+			tasks: [{ id: "1079ACDA3DBF5F8E", item: { count: 1, id: "mcwroofs:oak_attic_roof" }, type: "item" }]
+			x: 12d
+			y: 6d
+		}
+		{
+			dependencies: ["798AFB73C3E7025F"]
+			id: "189B55507FA50B8A"
+			rewards: [{ id: "3C5A52F068AFC563", type: "xp", xp: 15 }, { id: "7A500221352DFF5E", item: { count: 4, id: "minecraft:iron_bars" }, type: "item" }]
+			min_width: 220
+			tasks: [{ id: "779F890DC94284B0", item: { count: 8, id: "mcwfences:oak_picket_fence" }, type: "item" }]
+			x: 2d
+			y: 9d
+		}
+		{
+			dependencies: ["189B55507FA50B8A"]
+			id: "3133694B2F9038FB"
+			rewards: [{ id: "29B0965BFB79173D", type: "xp", xp: 15 }]
+			shape: "circle"
+			min_width: 220
+			optional: true
+			tasks: [{ id: "3DB2B3D5D1B6D9B0", item: { count: 8, id: "mcwbridges:rope_oak_bridge" }, type: "item" }]
+			x: 4d
+			y: 7.5d
+		}
+		{
+			dependencies: ["189B55507FA50B8A"]
+			id: "2CE01E50F5A5E304"
+			rewards: [{ id: "730A866AC76F377D", type: "xp", xp: 75 }, { id: "605E178E19074DCB", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "7AA41E2986DC0A4B", item: { count: 4, id: "minecraft:glowstone_dust" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			min_width: 220
+			tasks: [{ id: "46767B946E4E2B13", item: { count: 1, id: "mcwlights:classic_street_lamp" }, type: "item" }]
+			x: 4d
+			y: 9.75d
+		}
+		{
+			dependencies: ["2CE01E50F5A5E304"]
+			id: "7E4BB0F471BEC8A2"
+			rewards: [{ id: "3F072E837C1D8573", type: "xp", xp: 15 }]
+			tasks: [{ id: "21E7EAF10B1803A8", item: { count: 1, id: "mcwlights:oak_ceiling_fan_light" }, type: "item" }]
+			x: 6d
+			y: 9d
+		}
+		{
+			dependencies: ["2CE01E50F5A5E304"]
+			id: "1AE5033718FD7E81"
+			rewards: [{ id: "041C69F1EA8FB22F", type: "xp", xp: 15 }]
+			shape: "circle"
+			min_width: 220
+			optional: true
+			tasks: [{ id: "25A3F9BF19A56E2C", item: { count: 1, id: "mcwholidays:christmas_tree_base" }, type: "item" }]
+			x: 6d
+			y: 10.5d
+		}
+	]
+}
