@@ -99,7 +99,7 @@
 	quest.664F6D458BB6D586.quest_desc: ["Muitos mods usam teclas próprias. Em &eOpções > Controles > Teclas&r você pode buscar ações pelo nome ou pela própria tecla.", "", "O pack já tirou os conflitos: a ação mais usada fica na tecla sozinha e as outras usam &eAlt&r ou &eShift&r.", "", "Clique em &aConcluir&r."]
 	quest.5C6CE0818FCB2627.title: "Informações na tela"
 	quest.5C6CE0818FCB2627.quest_subtitle: "BoccHUD"
-	quest.5C6CE0818FCB2627.quest_desc: ["O &eBoccHUD&r mostra no canto da tela coordenadas, direção, bioma, hora e outras informações.", "", "Aperte &eH&r para ligar ou desligar. Segure &eH&r e aperte &eC&r para escolher o que aparece na tela.", "", "Clique em &aConcluir&r."]
+	quest.5C6CE0818FCB2627.quest_desc: ["O &eBoccHUD&r mostra no canto da tela coordenadas, direção, bioma, hora e outras informações.", "", "Aperte &eF6&r para ligar ou desligar e &eF8&r para escolher o que aparece na tela.", "", "Clique em &aConcluir&r."]
 	quest.6A77CD4E9A116D45.title: "Câmera no ombro"
 	quest.6A77CD4E9A116D45.quest_subtitle: "Shoulder Surfing"
 	quest.6A77CD4E9A116D45.quest_desc: ["Aperte &eF5&r para usar a câmera em terceira pessoa por cima do ombro, útil para construir e lutar.", "", "Para trocar de ombro ou ajustar a distância, busque &eShoulder Surfing&r em &eOpções > Controles&r.", "", "Clique em &aConcluir&r."]

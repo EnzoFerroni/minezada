@@ -47,7 +47,7 @@ visual-blueprint-materials | Lista visual dos materiais que faltam para um esque
 create-bright-ponders | Deixa as animações Ponder do Create sempre claras, fáceis de ver.
 more-overlays-updated | Por tecla, marca no chão onde monstros podem nascer (lugar escuro) e mostra as bordas dos chunks.
 betterf3 | Tela do F3 organizada e colorida, mais fácil de ler.
-bocchud | Mostra na tela coordenadas, direção, bioma, velocidade e outras informações que você escolher (versão do MiniHUD). Aperte H para ligar e H+C para escolher o que aparece.
+bocchud | Mostra na tela coordenadas, direção, bioma, velocidade e outras informações que você escolher (versão do MiniHUD). Aperte F6 para ligar e F8 para escolher o que aparece.
 searchables | Busca nas telas de controles e de configurações dos mods.
 trashslot | Lixeira no inventário para jogar itens fora.
 netherportalfix | Portal do Nether volta sempre para o portal de onde você saiu, mesmo com vários jogadores.

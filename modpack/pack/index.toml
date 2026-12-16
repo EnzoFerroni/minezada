@@ -2297,11 +2297,11 @@ hash = "40cb38f1c2de90f472336b09a86505c35737cc95a2c14540a32e82bcdb9ce136"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "904a25dd608f8e94d2723fe80739aa931fe9d7e4cfba35177c5f347828f9a839"
+hash = "8bb74992fc3cd1d250135a71ac6ab7e3c15a8c26eb49a9e7f2a75d8c3e92bfd0"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "904a25dd608f8e94d2723fe80739aa931fe9d7e4cfba35177c5f347828f9a839"
+hash = "8bb74992fc3cd1d250135a71ac6ab7e3c15a8c26eb49a9e7f2a75d8c3e92bfd0"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/02136ECDD8AA56BD.snbt"
@@ -2501,11 +2501,11 @@ preserve = true
 
 [[files]]
 file = "minezada.ps1"
-hash = "6b747b4616d710376f175fbe6a4caf7e5390e167441b62253ca2c988592cf9b0"
+hash = "4846b0a9c7d56d8e8bd513e8a198f064b5b6cfa5e390cf651eef1fd167c25d66"
 
 [[files]]
 file = "minezada.sh"
-hash = "2575387517ba956e6b3c6878f52d9578a933df7eab0f6fc42b7d85bdea5400fb"
+hash = "dc8f84d844bf8e50bb81b5b2e3f076c16f7eb07e2cb9ec4a4d84f689d1044cb4"
 
 [[files]]
 file = "modflared/forced_tunnels.json"

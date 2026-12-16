@@ -102,6 +102,17 @@ primeira() { # memoria em MB, log de partida antiga (s/n)
 }
 confere "8 GB comeca no Minimo" '[ "$(primeira 8192 n)" = "renderDistance:4 " ]'
 confere "12 GB comeca no Leve" '[ "$(primeira 12288 n)" = "renderDistance:6 " ]'
+# BoccHUD: teclas de fabrica mudam uma vez; a que o jogador escolheu fica; sem config, nasce com as novas.
+hud() { # nome, config inicial
+  n="$tmp/hud-$1/.minecraft"; mkdir -p "$n/config"; cp "$raiz/modpack/arquivos/minezada.sh" "$n/"; echo 'lang:pt_br' > "$n/options.txt"
+  [ -z "$2" ] || printf '%s\n' "$2" > "$n/config/minihud.json"
+  (cd "$n" && MINEZADA_SEM_PACKWIZ=1 INST_JAVA=/nada /bin/bash minezada.sh) > /dev/null
+  grep -o '"keys": *"[^"]*"' "$n/config/minihud.json" | cut -d'"' -f4 | tr '\n' ' '
+}
+fab='{ "Generic": { "mainRenderingToggle": { "enabled": false, "hotkey": { "keys": "H" } }, "openConfigGui": { "keys": "H,C" } } }'
+confere "BoccHUD: tecla de fabrica muda" '[ "$(hud fabrica "$fab")" = "F6 F8 " ]'
+confere "BoccHUD: tecla escolhida fica" '[ "$(hud escolhida "$(printf %s "$fab" | sed s/\"H\"/\"J\"/)")" = "J F8 " ]'
+confere "BoccHUD: sem config nasce com as novas" '[ "$(hud nova "")" = "F6 F8 " ]'
 confere "16 GB fica como vem no pack" '[ "$(primeira 16384 n)" = "renderDistance:10 " ]'
 confere "quem ja jogou fica com o que escolheu" '[ "$(primeira 8192 s)" = "renderDistance:10 " ]'
 

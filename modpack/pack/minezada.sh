@@ -290,6 +290,16 @@ if [ "$(uname -s)" = "Darwin" ]; then
   perl -pi -e 's/("mods\/distanthorizons\.pw\.toml":\{.*?"optionValue":)true/${1}false/' packwiz.json
   rm -f mods/DistantHorizons-*.jar
 fi
+# Uma vez por jogador: BoccHUD em F6 e F8. O H de fabrica tambem abre os acessorios, e o C e o zoom.
+if [ ! -f .minezada-hud-1 ]; then
+  if [ -f config/minihud.json ]; then
+    perl -0pi -e 's/("mainRenderingToggle":\s*\{[^}]*?"keys":\s*)"H"/${1}"F6"/; s/("openConfigGui":\s*\{\s*"keys":\s*)"H,C"/${1}"F8"/' config/minihud.json
+  else
+    mkdir -p config
+    printf '%s\n' '{"Generic":{"mainRenderingToggle":{"enabled":true,"hotkey":{"keys":"F6"}},"openConfigGui":{"keys":"F8"}},"config_version":1}' > config/minihud.json
+  fi
+  : > .minezada-hud-1
+fi
 # Shader atualizado muda o nome do zip: o iris.properties atual e o dos perfis (preserve) passam para o zip novo.
 for f in config/iris.properties options-profiles/*/iris.properties; do
   [ -f "$f" ] || continue

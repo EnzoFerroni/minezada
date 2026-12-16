@@ -322,6 +322,18 @@ if (-not (Test-Path .minezada-radar-2)) {
     }
     New-Item -ItemType File .minezada-radar-2 | Out-Null
 }
+# Uma vez por jogador: BoccHUD em F6 e F8. O H de fabrica tambem abre os acessorios, e o C e o zoom.
+if (-not (Test-Path .minezada-hud-1)) {
+    $f = "$PWD\config\minihud.json"
+    if (Test-Path $f) {
+        $j = [IO.File]::ReadAllText($f) -replace '("mainRenderingToggle":\s*\{[^}]*?"keys":\s*)"H"', '${1}"F6"' -replace '("openConfigGui":\s*\{\s*"keys":\s*)"H,C"', '${1}"F8"'
+    } else {
+        New-Item -ItemType Directory -Force config | Out-Null
+        $j = '{"Generic":{"mainRenderingToggle":{"enabled":true,"hotkey":{"keys":"F6"}},"openConfigGui":{"keys":"F8"}},"config_version":1}'
+    }
+    [IO.File]::WriteAllText($f, $j)
+    New-Item -ItemType File .minezada-hud-1 | Out-Null
+}
 # Shader atualizado muda o nome do zip: o iris.properties atual e o dos perfis (preserve) passam para o zip novo.
 foreach ($f in @(Get-ChildItem config/iris.properties, options-profiles/*/iris.properties -ErrorAction SilentlyContinue)) {
     $t = [IO.File]::ReadAllText($f.FullName)

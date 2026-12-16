@@ -83,6 +83,19 @@ try {
     }
     Remove-Item Env:MINEZADA_RAM_MB
 
+    # BoccHUD: teclas de fabrica mudam uma vez; a que o jogador escolheu fica; sem config, nasce com as novas.
+    $fab = '{ "Generic": { "mainRenderingToggle": { "enabled": false, "hotkey": { "keys": "H" } }, "openConfigGui": { "keys": "H,C" } } }'
+    foreach ($c in @('fabrica', $fab, 'F6', 'F8'), @('escolhida', $fab.Replace('"H"', '"J"'), 'J', 'F8'), @('nova', '', 'F6', 'F8')) {
+        $n = "$d\hud-$($c[0])"; New-Item -ItemType Directory -Force "$n\config" | Out-Null
+        [IO.File]::WriteAllText("$n\options.txt", "lang:pt_br`n", $utf8)
+        if ($c[1]) { [IO.File]::WriteAllText("$n\config\minihud.json", $c[1], $utf8) }
+        Push-Location $n
+        & powershell -NoProfile -ExecutionPolicy Bypass -File $script | Out-Null
+        $g = (Get-Content config/minihud.json -Raw | ConvertFrom-Json).Generic
+        Conferir "teclas do BoccHUD: $($c[0])" ($g.mainRenderingToggle.hotkey.keys -eq $c[2] -and $g.openConfigGui.keys -eq $c[3])
+        Pop-Location
+    }
+
     # Pecas do computador: envio em segundo plano para o worker.js de verdade, com o KV na memoria.
     $b = "$d\bot"
     New-Item -ItemType Directory $b | Out-Null
