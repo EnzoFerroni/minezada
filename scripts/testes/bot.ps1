@@ -46,6 +46,12 @@ try {
     $script:codigo = '530'; Confere 'caiu: resgata' '-Resgatar' "$(Opcao-Troca 'resgatar')"
     $script:codigo = '101'; Confere 'host antigo voltou: nao abre' '' "$(Opcao-Troca 'resgatar')"
     $script:codigo = '000'; Confere 'sem internet: nao abre' '' "$(Opcao-Troca 'resgatar')"
+
+    # Login do Windows: o bot abre antes de o Drive montar a unidade.
+    [IO.File]::WriteAllText((Join-Path $tmp 'config.env'), 'SYNC_DIR="Q:\Nao existe\minezada"')
+    $abriu = try { . (Join-Path $tmp 'scripts/bot.ps1'); 'sim' } catch { "nao: $_" }
+    Confere 'sem a unidade do Drive o bot abre' 'sim' $abriu
+    Confere 'sem a unidade do Drive nao ha recusados' '' (Ler-Recusado $logTeste)
 } finally {
     Remove-Item Env:BOT_TESTE -ErrorAction SilentlyContinue
     Remove-Item -Recurse -Force $tmp -ErrorAction SilentlyContinue
