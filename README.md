@@ -91,6 +91,8 @@ Mapa do mundo, ranking com medalhas, progresso no livro e coleções de cada jog
   <a href="https://enzoferroni.github.io/minezada/"><img src="docs/imagens/pagina.png" alt="Página com o quadro de medalhas e o ranking (nomes de exemplo)" width="640"></a>
 </p>
 
+Ao abrir, o jogo envia ao dono do servidor as peças do computador (processador, memória, vídeo, espaço livre, sistema, tela), o perfil de gráfico, a memória do jogo, a versão do pack e se a última partida travou, com um número aleatório e sem nick, nome ou pastas. Para desligar, crie um arquivo vazio chamado `sem-envio.txt` na pasta `.minecraft` da instância.
+
 ## Deu problema?
 
 | O que aconteceu | O que fazer |

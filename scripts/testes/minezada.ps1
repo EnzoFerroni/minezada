@@ -67,9 +67,56 @@ try {
     Conferir 'opcoes apontam para a pasta, sem repetir' (($o -match '(?m)^resourcePacks:\["file/p",') -and ($o -notmatch 'file/p\.zip') -and ($o -match '(?m)^incompatibleResourcePacks:\["file/p",'))
     Conferir 'pasta do jogador mantida' ((Test-Path 'resourcepacks\meu') -and -not (Test-Path 'resourcepacks\meu\.minezada-zip'))
     Conferir 'pasta de zip que saiu apagada' (-not (Test-Path 'resourcepacks\velho'))
+
+    # Pecas do computador: envio em segundo plano para o worker.js de verdade, com o KV na memoria.
+    $b = "$d\bot"
+    New-Item -ItemType Directory $b | Out-Null
+    $no = Start-Process node -ArgumentList "`"$PSScriptRoot\bot-pecas.mjs`" `"$b`"" -PassThru -WindowStyle Hidden
+    function Espera([scriptblock]$ok) { foreach ($i in 1..150) { if (& $ok) { return $true }; Start-Sleep -Milliseconds 200 }; $false }
+    function Tem($arquivo, $re) { (Test-Path $arquivo) -and (Get-Content $arquivo -Raw) -match $re }
+    function Abre($url) { $env:MINEZADA_BOT = $url; & powershell -NoProfile -ExecutionPolicy Bypass -File $script | Out-Null; $LASTEXITCODE -eq 0 }
+    Conferir 'bot falso abriu' (Espera { Tem "$b\porta" '\d' })
+    $base = "http://127.0.0.1:$((Get-Content "$b\porta" -Raw).Trim())"
+    Conferir 'sem MINEZADA_BOT o teste nao envia' (-not (Test-Path .minezada-id))
+    Gravar 'sem-envio.txt' ''
+    Abre "$base/computador" | Out-Null; Start-Sleep 4
+    Conferir 'sem-envio.txt desliga' (-not (Test-Path "$b\pedidos") -and -not (Test-Path .minezada-id))
+    Remove-Item sem-envio.txt
+    Conferir 'internet desligada: abre igual' (Abre 'http://127.0.0.1:1/computador')
+    Abre "$base/portal" | Out-Null
+    Conferir 'portal recebeu o pedido' (Espera { Tem "$b\pedidos" 'portal' }); Start-Sleep 1
+    Conferir 'resposta que nao e do bot nao conta como enviado' (-not (Test-Path .minezada-enviado))
+    New-Item -ItemType Directory -Force logs, 'options-profiles\2 - Leve' | Out-Null
+    Gravar 'options-profiles\2 - Leve\options.txt' "renderDistance:6`r`nao:true`r`n"
+    Gravar 'options-profiles\2 - Leve\iris.properties' "enableShaders=false`nshaderPack=`n"
+    Gravar 'config\iris.properties' "enableShaders=false`nshaderPack=ComplementaryReimagined_r5.10.zip`n"
+    Gravar 'options.txt' ((Get-Content options.txt -Raw) + "renderDistance:6`nao:true`n")
+    Gravar 'logs\latest.log' "Can't keep up! 1`nCan't keep up! 2`n"
+    Gravar 'config\bcc-common.toml' "modpackVersion = `"2026.1.2.3`"`n"
+    Abre "$base/computador" | Out-Null
+    Conferir 'pecas aceitas pelo bot' (Espera { Tem .minezada-enviado 'atrasos' })
+    Conferir 'perfil, pack, erro e atrasos' (Tem .minezada-enviado '"perfil":"2 - Leve","pack":"2026\.1\.2\.3","erro":true,"atrasos":2}')
+    Conferir 'processador, nucleos e memoria lidos' (Tem .minezada-enviado '"processador":"[^"]+","nucleos":[1-9]\d*,"ram_mb":[1-9]')
+    Conferir 'sem nome do usuario nem do computador' (-not (Tem .minezada-enviado "(?i)\b($([regex]::Escape($env:USERNAME))|$([regex]::Escape($env:COMPUTERNAME)))\b"))
+    $antes = @(Select-String "$b\pedidos" -Pattern computador).Count
+    Abre "$base/computador" | Out-Null; Start-Sleep 5
+    Conferir 'igual nao envia de novo' (@(Select-String "$b\pedidos" -Pattern computador).Count -eq $antes)
+    Gravar 'logs\latest.log' 'Stopping!'
+    Abre "$base/computador" | Out-Null
+    Conferir 'mudou: envia de novo' (Espera { Tem .minezada-enviado '"erro":false,"atrasos":0' })
+    Conferir 'mesmo id' (@(Get-Content "$b\gravado" | ForEach-Object { $_.Split(' ')[0] } | Sort-Object -Unique).Count -eq 1)
+    Get-Content .minezada-enviado
+    $t0 = Get-Date
+    Gravar 'logs\latest.log' "Can't keep up!"
+    Abre "$base/preso" | Out-Null
+    Conferir 'bot preso nao segura o jogo' (((Get-Date) - $t0).TotalSeconds -lt 8)
+    # O envio preso desiste em 8 s; sem esperar, a pasta nao apaga.
+    Start-Sleep 12
 }
 finally {
     Pop-Location
+    if ($no) { Stop-Process -Id $no.Id -Force -ErrorAction SilentlyContinue }
+    Remove-Item Env:MINEZADA_BOT -ErrorAction SilentlyContinue
     Remove-Item Env:MINEZADA_SEM_PACKWIZ -ErrorAction SilentlyContinue
     Remove-Item -Recurse -Force $d
 }
