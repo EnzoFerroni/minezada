@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-54 capitulos, 1002 missoes. Mods: 143 ok, 38 abaixo da meta, 0 faltando, 156 sem necessidade de missao. Traducao: 0 mods abaixo de 100% em pt-BR.
+54 capitulos, 1022 missoes. Mods: 143 ok, 38 abaixo da meta, 0 faltando, 156 sem necessidade de missao. Traducao: 0 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -60,7 +60,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | More Overlays Updated (`more-overlays-updated`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | NetherPortalFix (`netherportalfix`) | 0 | 0/1 | nao precisa (ajuda no JEI) | - |  |
 | Aprender e guias | Searchables (`searchables`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
-| Aprender e guias | Sophisticated JEI Index (`sophisticated-jei-index`) | 1 | 15/3 | ok | 100% | Mochila e baús, Sistema de baús |
+| Aprender e guias | Sophisticated JEI Index (`sophisticated-jei-index`) | 1 | 28/3 | ok | 100% | Mochila e baús, Sistema de baús |
 | Aprender e guias | Tips (`tips`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | TrashSlot (`trashslot`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Universal Enchantment Info (JEI/REI/EMI/RRV) (`uei`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
@@ -72,8 +72,8 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aventura e chefes | Lootr (`lootr`) | 9 | 1/3 | pouco | 100% | Masmorras e saque |
 | Aventura e chefes | When Dungeons Arise (`when-dungeons-arise`) | 0 | 12/1 | ok | 100% | Estruturas raras |
 | Baús e armazenamento | Iron Chests (`cf:228756`) | 21 | 1/3 | pouco | 100% | Mochila e baús |
-| Baús e armazenamento | Sophisticated Backpacks (`sophisticated-backpacks`) | 80 | 7/5 | ok | 100% | Mochila e baús |
-| Baús e armazenamento | Sophisticated Storage (`sophisticated-storage`) | 146 | 22/6 | ok | 100% | Farm de bichos, Mochila e baús, Sistema de baús |
+| Baús e armazenamento | Sophisticated Backpacks (`sophisticated-backpacks`) | 80 | 20/5 | ok | 100% | Mochila e baús |
+| Baús e armazenamento | Sophisticated Storage (`sophisticated-storage`) | 146 | 35/6 | ok | 100% | Farm de bichos, Mochila e baús, Sistema de baús |
 | Baús e armazenamento | Tom's Simple Storage Mod (`toms-storage`) | 22 | 21/3 | ok | 100% | Farm de bichos, Mochila e baús, Sistema de baús |
 | Biomas, terreno e cavernas | Biomes O' Plenty (`biomes-o-plenty`) | 460 | 6/6 | ok | 100% | Biomas e cavernas, Cozinha básica |
 | Biomas, terreno e cavernas | Galosphere (`galosphere`) | 171 | 6/6 | ok | 100% | Biomas e cavernas |
@@ -117,7 +117,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Construção e decoração | Bubblellaneous (`bubblellaneous`) | 0 | 0/1 | nao precisa (decoracao: o livro nao pede para decorar) | - |  |
 | Construção e decoração | Building Gadgets (`cf:298187`) | 9 | 3/3 | ok | 100% | Construção |
 | Construção e decoração | Connected Glass (`connected-glass`) | 119 | 0/5 | nao precisa (decoracao: o livro nao pede para decorar) | 100% |  |
-| Construção e decoração | Construction Sticks (`construction-sticks`) | 10 | 3/3 | ok | 100% | Construção |
+| Construção e decoração | Construction Sticks (`construction-sticks`) | 10 | 6/3 | ok | 100% | Construção |
 | Construção e decoração | Every Compat (Wood Good) (`every-compat`) | 0 | 1/1 | ok | 100% | Chefes e abismo |
 | Construção e decoração | Handcrafted (`handcrafted`) | 301 | 0/4 | nao precisa (decoracao: o livro nao pede para decorar) | 100% |  |
 | Construção e decoração | Macaw's Biomes O' Plenty (`macaws-biomes-o-plenty`) | 2035 | 5/2 | ok | 100% | Biomas e cavernas |
@@ -162,7 +162,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Create: addons | Create: Ultimate Factory (`create-ultimate-factory`) | 0 | 1/1 | ok | - | Create 3: latão |
 | Create: addons | CreateBetterFps (`createbetterfps`) | 0 | 0/1 | nao precisa (desempenho) | - |  |
 | Create: addons | Rechiseled: Create (`rechiseled-create`) | 57 | 0/2 | nao precisa (decoracao: o livro nao pede para decorar) | 100% |  |
-| Create: addons | Sophisticated Backpacks Create Integration (`sophisticated-backpacks-create-integration`) | 0 | 7/1 | ok | - | Mochila e baús |
+| Create: addons | Sophisticated Backpacks Create Integration (`sophisticated-backpacks-create-integration`) | 0 | 20/1 | ok | - | Mochila e baús |
 | Create: addons | Sophisticated Storage Create Integration (`sophisticated-storage-create-integration`) | 0 | 12/1 | ok | - | Farm de bichos, Mochila e baús, Sistema de baús |
 | Create: addons | Waystones: Sable (Create Aeronautics Addon) (`waystones-sable`) | 0 | 3/1 | ok | 100% | Pé na estrada |
 | Dimensões | Ad Astra (`ad-astra`) | 416 | 97/10 | ok | 100% | Casa de força, Espaço 1: Lua, Espaço 2: cosmos, Farm de minério, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão, Multiblocos |
@@ -278,7 +278,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Servidor e login | Skin Restorer (`skinrestorer`) | 0 | 0/1 | nao precisa (servidor, login ou skin) | 100% |  |
 | Servidor e login | Yeetus Experimentus (`yeetus-experimentus`) | 0 | 0/1 | nao precisa (desempenho) | - |  |
 | Tecnologia | Create (`create`) | 742 | 107/10 | ok | 100% | Cozinha avançada, Create 1: giro, Create 2: fábrica, Create 3: latão, Create 4: vapor, Create 6: viagens, Create 7: trajes, Create 8: estoque, Desafios finais, Farm de bichos, Farm de comida, Farm de lava, Farm de minério, Farm de pedra, Sistema de baús |
-| Tecnologia | Iron Furnaces (`iron-furnaces`) | 44 | 10/5 | ok | 100% | Fornalhas |
+| Tecnologia | Iron Furnaces (`iron-furnaces`) | 44 | 14/5 | ok | 100% | Fornalhas |
 | Tecnologia | Mekanism (`cf:268560`) | 368 | 68/10 | ok | 100% | Casa de força, Farm de minério, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão, Multiblocos |
 | Tecnologia | Mekanism Generators (`cf:268566`) | 35 | 89/5 | ok | 100% | Casa de força, Farm de minério, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão, Multiblocos |
 | Tecnologia | Mekanism Tools (`cf:268567`) | 72 | 69/5 | ok | 100% | Casa de força, Farm de minério, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão, Multiblocos |

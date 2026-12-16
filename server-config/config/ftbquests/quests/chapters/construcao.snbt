@@ -3,7 +3,7 @@
 	default_quest_shape: ""
 	filename: "construcao"
 	group: "4373F9EADA2BDC66"
-	icon: { id: "minecraft:red_bed" }
+	icon: { id: "constructionstick:diamond_stick" }
 	id: "4B61318F0A475F94"
 	order_index: 9
 	quest_links: [ ]
@@ -15,7 +15,7 @@
 			size: 1.5d
 			tasks: [{ id: "619193594B7B9D2A", item: { count: 1, id: "constructionstick:wooden_stick" }, type: "item" }]
 			x: 0d
-			y: 1.5d
+			y: 3d
 		}
 		{
 			dependencies: ["24EE59817D3CC496"]
@@ -25,7 +25,7 @@
 			optional: true
 			tasks: [{ id: "04240AE88D56FA25", item: { count: 1, id: "constructionstick:diamond_stick" }, type: "item" }]
 			x: 2d
-			y: 0d
+			y: 0.75d
 		}
 		{
 			dependencies: ["76F957EED4BF88A9"]
@@ -45,7 +45,7 @@
 			size: 1.5d
 			tasks: [{ id: "2CC1A6CB6385218E", item: { count: 1, id: "buildinggadgets2:gadget_building" }, type: "item" }]
 			x: 2d
-			y: 2.25d
+			y: 3.75d
 		}
 		{
 			dependencies: ["06909E9BE559946B"]
@@ -53,7 +53,7 @@
 			rewards: [{ id: "05F7017D949E0684", type: "xp", xp: 15 }]
 			tasks: [{ id: "71CC755D5E112365", item: { count: 1, id: "buildinggadgets2:gadget_copy_paste" }, type: "item" }]
 			x: 4d
-			y: 1.5d
+			y: 3d
 		}
 		{
 			dependencies: ["06909E9BE559946B"]
@@ -63,7 +63,33 @@
 			optional: true
 			tasks: [{ id: "5DA1405C3A729B6B", item: { count: 1, id: "buildinggadgets2:gadget_destruction" }, type: "item" }]
 			x: 4d
-			y: 3d
+			y: 4.5d
+		}
+		{
+			dependencies: ["24EE59817D3CC496"]
+			id: "741F90CAAA54EB54"
+			rewards: [{ id: "74E90A9F3BF96066", type: "xp", xp: 15 }]
+			tasks: [{ id: "055080D98C6B4EAC", item: { count: 1, id: "constructionstick:copper_stick" }, type: "item" }]
+			x: 2d
+			y: 6d
+		}
+		{
+			dependencies: ["741F90CAAA54EB54"]
+			id: "43A7170D1D9A10E3"
+			rewards: [{ id: "0FD6E8EA568A3191", type: "xp", xp: 15 }]
+			tasks: [{ id: "12997113E60D283F", item: { count: 1, id: "constructionstick:iron_stick" }, type: "item" }]
+			x: 4d
+			y: 6d
+		}
+		{
+			dependencies: ["76F957EED4BF88A9"]
+			id: "6342AACB94053244"
+			rewards: [{ id: "266840C93592BC12", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "628ACDB23C03D385", item: { count: 1, id: "constructionstick:netherite_stick" }, type: "item" }]
+			x: 4d
+			y: 1.5d
 		}
 	]
 }

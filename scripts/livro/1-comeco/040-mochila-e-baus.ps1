@@ -76,4 +76,95 @@
         ''
         'Objetivo: 1 fita de empacotar.'
     ) }
+    @{ t = 'Mochila de cobre'; item = 'sophisticatedbackpacks:copper_backpack'; depois = 'Mochila'; d = @(
+        'A &eMochila de Cobre&r é o primeiro passo para aumentar o espaço da &eMochila&r básica sem perder os itens guardados.'
+        ''
+        'Ela também libera mais casas para encaixar módulos. Aperte &eR&r no item para ver a receita.'
+        ''
+        'Objetivo: 1 Mochila de Cobre.'
+    ) }
+    @{ t = 'Mochila de ouro'; item = 'sophisticatedbackpacks:gold_backpack'; depois = 'Mochila maior'; d = @(
+        'A &eMochila de Ouro&r evolui a mochila de ferro, oferecendo mais espaço para guardar itens e mais casas de módulo.'
+        ''
+        'Os itens de dentro continuam salvos ao melhorar. Aperte &eR&r no item para ver a receita.'
+        ''
+        'Objetivo: 1 Mochila de Ouro.'
+    ) }
+    @{ t = 'Mochila de diamante'; item = 'sophisticatedbackpacks:diamond_backpack'; depois = 'Mochila de ouro'; d = @(
+        'A &eMochila de Diamante&r amplia ainda mais o inventário portátil e as casas de módulo disponíveis.'
+        ''
+        'Ela é feita a partir da de ouro. Aperte &eR&r no item para ver a receita.'
+        ''
+        'Objetivo: 1 Mochila de Diamante.'
+    ) }
+    @{ t = 'Mochila de netherita'; opcional = $true; item = 'sophisticatedbackpacks:netherite_backpack'; depois = 'Mochila de diamante'; d = @(
+        'A &eMochila de Netherita&r é o nível máximo da mochila, com ainda mais espaço interno e casas de módulo.'
+        ''
+        'É um projeto opcional para quando você já tiver recursos avançados. Aperte &eR&r no item para ver a receita.'
+        ''
+        'Objetivo: 1 Mochila de Netherita.'
+    ) }
+    @{ t = 'Ímã na mochila'; item = 'sophisticatedbackpacks:magnet_upgrade'; depois = 'Coletar sozinho'; d = @(
+        'O &eMódulo de Ímã&r puxa itens caídos por perto direto para dentro da mochila.'
+        ''
+        'Sua evolução, o &eMódulo de Ímã Avançado&r, puxa de mais longe e tem mais opções de filtro. Aperte &eR&r nos itens para ver as receitas.'
+        ''
+        'Objetivo: 1 Módulo de Ímã.'
+    ) }
+    @{ t = 'Repor e guardar'; item = 'sophisticatedbackpacks:deposit_upgrade'; depois = 'Ímã na mochila'; d = @(
+        'O &eMódulo de Depósito&r passa itens da mochila para o baú e o &eMódulo de Reabastecimento&r faz o contrário: agache (&eShift&r) e clique com o botão direito no baú. O &eMódulo de Reposição&r completa as pilhas do seu inventário.'
+        ''
+        'Cada um tem uma versão &eAvançado&r. Aperte &eR&r para ver as receitas.'
+        ''
+        'Objetivo: 1 Módulo de Depósito.'
+    ) }
+    @{ t = 'Filtro na mochila'; item = 'sophisticatedbackpacks:filter_upgrade'; depois = 'Repor e guardar'; d = @(
+        'O &eMódulo de Filtro&r define quais itens podem entrar ou sair da mochila.'
+        ''
+        'Tanto ele quanto o &eMódulo de Descarte&r possuem versão &eAvançado&r com mais opções de filtro. Aperte &eR&r para ver as receitas.'
+        ''
+        'Objetivo: 1 Módulo de Filtro.'
+    ) }
+    @{ t = 'Empilhar mais itens'; item = 'sophisticatedbackpacks:stack_upgrade_tier_1'; depois = 'Mochila maior'; d = @(
+        'O &eMódulo de Empilhamento - Básico&r aumenta a quantidade de itens que cabe em cada pilha dentro da mochila.'
+        ''
+        'Ele evolui do &eTier Inicial&r até o &eTier Ômega&r, e o &eMódulo de Desempilhamento&r faz o oposto. Aperte &eR&r para ver as receitas.'
+        ''
+        'Objetivo: 1 Módulo de Empilhamento - Básico.'
+    ) }
+    @{ t = 'Trocar ferramenta'; item = 'sophisticatedbackpacks:tool_swapper_upgrade'; depois = 'Base de melhoria'; d = @(
+        'O &eMódulo de Troca de Ferramenta&r troca sua ferramenta na mão pela mais adequada da mochila quando você bate em um bloco ou bicho.'
+        ''
+        'A versão &eAvançado&r também deixa filtrar. Aperte &eR&r nos itens para ver as receitas.'
+        ''
+        'Objetivo: 1 Módulo de Troca de Ferramenta.'
+    ) }
+    @{ t = 'Fornalhas na mochila'; item = 'sophisticatedbackpacks:smelting_upgrade'; depois = 'Trocar ferramenta'; d = @(
+        'O &eMódulo de Fornalha&r, o &eMódulo de Alto-forno&r e o &eMódulo de Defumador&r permitem cozinhar e derreter itens direto na mochila.'
+        ''
+        'As versões automáticas puxam e devolvem os itens sozinhas. Aperte &eR&r nos itens para ver as receitas.'
+        ''
+        'Objetivo: 1 Módulo de Fornalha.'
+    ) }
+    @{ t = 'Tanque, bomba e bateria'; item = 'sophisticatedbackpacks:tank_upgrade'; depois = 'Fornalhas na mochila'; d = @(
+        'O &eMódulo de Tanque&r guarda &bfluidos&r no lugar de parte dos espaços da mochila. O &eMódulo de Bomba&r move o líquido entre esse tanque e os blocos ao lado.'
+        ''
+        'O &eMódulo de Bomba de Experiência&r guarda e devolve seu &aXP&r, e o &eMódulo de Bateria&r guarda &benergia&r. Aperte &eR&r para ver as receitas.'
+        ''
+        'Objetivo: 1 Módulo de Tanque.'
+    ) }
+    @{ t = 'Bancadas e descanso'; opcional = $true; item = 'sophisticatedbackpacks:stonecutter_upgrade'; depois = 'Mesa na mochila'; d = @(
+        'Além da bancada comum, existem o &eMódulo de Cortador de Pedras&r, o &eMódulo de Bigorna&r, o &eMódulo de Ferraria&r e o &eMódulo de Mesa de Alquimia&r (com versão &eAvançado&r).'
+        ''
+        'Para descansar e ouvir música, há a &eMelhoria de dormir&r e o &eMódulo de Toca-discos&r (básico e &eAvançado&r). Aperte &eR&r para ver as receitas.'
+        ''
+        'Objetivo: 1 Módulo de Cortador de Pedras.'
+    ) }
+    @{ t = 'Módulos raros'; opcional = $true; item = 'sophisticatedbackpacks:everlasting_upgrade'; depois = 'Compactar e descartar'; d = @(
+        'O &eMódulo Perpétuo&r deixa a mochila indestrutível: ela não some nem cai no vazio. O &eMódulo de Profundidade&r permite guardar mochilas dentro de outras mochilas.'
+        ''
+        'O &eMódulo de Captura de Criaturas&r guarda bichos mansos; a versão &eAvançado&r guarda monstros também. Aperte &eR&r nos itens para ver as receitas.'
+        ''
+        'Objetivo: 1 Módulo Perpétuo.'
+    ) }
 ) }

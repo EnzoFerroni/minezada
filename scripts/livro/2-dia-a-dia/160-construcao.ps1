@@ -1,4 +1,4 @@
-﻿@{ t = 'Construção'; id = 'Casa e móveis'; g = 'Dia a dia'; era = 1; icone = 'minecraft:red_bed'; sub = 'Varinhas e gadgets para construir rápido'; m = @(
+﻿@{ t = 'Construção'; id = 'Casa e móveis'; g = 'Dia a dia'; era = 1; icone = 'constructionstick:diamond_stick'; sub = 'Varinhas e gadgets para construir rápido'; m = @(
     @{ t = 'Varinha de construção'; id = 'Construir > Varinha de construção'; marco = $true; item = 'constructionstick:wooden_stick'; depois = ''; sub = 'Construction Sticks'; d = @(
         'A &evarinha de construção&r coloca vários blocos de uma vez com o botão direito, usando blocos do inventário ou da outra mão.'
         ''
@@ -40,5 +40,26 @@
         'Abra as configurações com &eShift + Y&r para ajustar a área e clique com o botão direito em um bloco. Dá para desfazer.'
         ''
         'Objetivo: 1 gadget de destruição.'
+    ) }
+    @{ t = 'Varinha de cobre'; item = 'constructionstick:copper_stick'; depois = 'Varinha de construção'; d = @(
+        'A &eVara de Cobre&r coloca mais blocos de uma vez e dura mais do que a &eVara Pegajosa&r.'
+        ''
+        'Aperte &eR&r no item para ver a receita.'
+        ''
+        'Objetivo: 1 Vara de Cobre.'
+    ) }
+    @{ t = 'Varinha de ferro'; item = 'constructionstick:iron_stick'; depois = 'Varinha de cobre'; d = @(
+        'A &eVara de Ferro&r coloca mais blocos de uma vez e dura mais do que a &eVara de Cobre&r.'
+        ''
+        'Depois dela vem a de diamante. Aperte &eR&r no item para ver a receita.'
+        ''
+        'Objetivo: 1 Vara de Ferro.'
+    ) }
+    @{ t = 'Varinha de netherita'; opcional = $true; item = 'constructionstick:netherite_stick'; depois = 'Varinhas melhores'; d = @(
+        'A &eVara de Netherita&r é a versão mais resistente e com maior capacidade entre as varinhas de construção.'
+        ''
+        'É um projeto opcional para grandes obras quando você já tiver netherita. Aperte &eR&r no item para ver a receita.'
+        ''
+        'Objetivo: 1 Vara de Netherita.'
     ) }
 ) }

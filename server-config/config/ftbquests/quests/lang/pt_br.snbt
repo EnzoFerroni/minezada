@@ -189,6 +189,32 @@
 	quest.7BC3A5BD3552D288.quest_desc: ["O &eBarril Limitado&r funciona como gaveta: mostra na frente o que há dentro e guarda poucos tipos de item.", "Aperte &eR&r no barril para ver a receita e &eU&r para ver as outras versões disponíveis.", "", "Objetivo: 1 barril limitado."]
 	quest.4DDF47459511DAEB.title: "Levar baú cheio"
 	quest.4DDF47459511DAEB.quest_desc: ["A &eFita de Empacotamento&r (1 bola de gosma e 1 papel) leva um baú ou barril com os itens dentro e tem usos limitados (passe o mouse para ver).", "Outra opção é o &eCarry On&r: mãos vazias, &eShift&r e &ebotão direito&r no baú.", "", "Objetivo: 1 fita de empacotar."]
+	quest.3CF6D0FE73B3780B.title: "Mochila de cobre"
+	quest.3CF6D0FE73B3780B.quest_desc: ["A &eMochila de Cobre&r é o primeiro passo para aumentar o espaço da &eMochila&r básica sem perder os itens guardados.", "", "Ela também libera mais casas para encaixar módulos. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 Mochila de Cobre."]
+	quest.1E45742950CA893A.title: "Mochila de ouro"
+	quest.1E45742950CA893A.quest_desc: ["A &eMochila de Ouro&r evolui a mochila de ferro, oferecendo mais espaço para guardar itens e mais casas de módulo.", "", "Os itens de dentro continuam salvos ao melhorar. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 Mochila de Ouro."]
+	quest.29DEC27A9BCA7414.title: "Mochila de diamante"
+	quest.29DEC27A9BCA7414.quest_desc: ["A &eMochila de Diamante&r amplia ainda mais o inventário portátil e as casas de módulo disponíveis.", "", "Ela é feita a partir da de ouro. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 Mochila de Diamante."]
+	quest.4702804D681EB675.title: "Mochila de netherita"
+	quest.4702804D681EB675.quest_desc: ["A &eMochila de Netherita&r é o nível máximo da mochila, com ainda mais espaço interno e casas de módulo.", "", "É um projeto opcional para quando você já tiver recursos avançados. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 Mochila de Netherita."]
+	quest.1A732575D9DB7704.title: "Ímã na mochila"
+	quest.1A732575D9DB7704.quest_desc: ["O &eMódulo de Ímã&r puxa itens caídos por perto direto para dentro da mochila.", "", "Sua evolução, o &eMódulo de Ímã Avançado&r, puxa de mais longe e tem mais opções de filtro. Aperte &eR&r nos itens para ver as receitas.", "", "Objetivo: 1 Módulo de Ímã."]
+	quest.05C26EECF41204C9.title: "Repor e guardar"
+	quest.05C26EECF41204C9.quest_desc: ["O &eMódulo de Depósito&r passa itens da mochila para o baú e o &eMódulo de Reabastecimento&r faz o contrário: agache (&eShift&r) e clique com o botão direito no baú. O &eMódulo de Reposição&r completa as pilhas do seu inventário.", "", "Cada um tem uma versão &eAvançado&r. Aperte &eR&r para ver as receitas.", "", "Objetivo: 1 Módulo de Depósito."]
+	quest.47FD1988DA91C459.title: "Filtro na mochila"
+	quest.47FD1988DA91C459.quest_desc: ["O &eMódulo de Filtro&r define quais itens podem entrar ou sair da mochila.", "", "Tanto ele quanto o &eMódulo de Descarte&r possuem versão &eAvançado&r com mais opções de filtro. Aperte &eR&r para ver as receitas.", "", "Objetivo: 1 Módulo de Filtro."]
+	quest.47852883AE15F29C.title: "Empilhar mais itens"
+	quest.47852883AE15F29C.quest_desc: ["O &eMódulo de Empilhamento - Básico&r aumenta a quantidade de itens que cabe em cada pilha dentro da mochila.", "", "Ele evolui do &eTier Inicial&r até o &eTier Ômega&r, e o &eMódulo de Desempilhamento&r faz o oposto. Aperte &eR&r para ver as receitas.", "", "Objetivo: 1 Módulo de Empilhamento - Básico."]
+	quest.116F0B931F0B9C05.title: "Trocar ferramenta"
+	quest.116F0B931F0B9C05.quest_desc: ["O &eMódulo de Troca de Ferramenta&r troca sua ferramenta na mão pela mais adequada da mochila quando você bate em um bloco ou bicho.", "", "A versão &eAvançado&r também deixa filtrar. Aperte &eR&r nos itens para ver as receitas.", "", "Objetivo: 1 Módulo de Troca de Ferramenta."]
+	quest.156C4CFFE6567086.title: "Fornalhas na mochila"
+	quest.156C4CFFE6567086.quest_desc: ["O &eMódulo de Fornalha&r, o &eMódulo de Alto-forno&r e o &eMódulo de Defumador&r permitem cozinhar e derreter itens direto na mochila.", "", "As versões automáticas puxam e devolvem os itens sozinhas. Aperte &eR&r nos itens para ver as receitas.", "", "Objetivo: 1 Módulo de Fornalha."]
+	quest.4F7775C692F1985E.title: "Tanque, bomba e bateria"
+	quest.4F7775C692F1985E.quest_desc: ["O &eMódulo de Tanque&r guarda &bfluidos&r no lugar de parte dos espaços da mochila. O &eMódulo de Bomba&r move o líquido entre esse tanque e os blocos ao lado.", "", "O &eMódulo de Bomba de Experiência&r guarda e devolve seu &aXP&r, e o &eMódulo de Bateria&r guarda &benergia&r. Aperte &eR&r para ver as receitas.", "", "Objetivo: 1 Módulo de Tanque."]
+	quest.3114A29724A12100.title: "Bancadas e descanso"
+	quest.3114A29724A12100.quest_desc: ["Além da bancada comum, existem o &eMódulo de Cortador de Pedras&r, o &eMódulo de Bigorna&r, o &eMódulo de Ferraria&r e o &eMódulo de Mesa de Alquimia&r (com versão &eAvançado&r).", "", "Para descansar e ouvir música, há a &eMelhoria de dormir&r e o &eMódulo de Toca-discos&r (básico e &eAvançado&r). Aperte &eR&r para ver as receitas.", "", "Objetivo: 1 Módulo de Cortador de Pedras."]
+	quest.01E32F0DAE979260.title: "Módulos raros"
+	quest.01E32F0DAE979260.quest_desc: ["O &eMódulo Perpétuo&r deixa a mochila indestrutível: ela não some nem cai no vazio. O &eMódulo de Profundidade&r permite guardar mochilas dentro de outras mochilas.", "", "O &eMódulo de Captura de Criaturas&r guarda bichos mansos; a versão &eAvançado&r guarda monstros também. Aperte &eR&r nos itens para ver as receitas.", "", "Objetivo: 1 Módulo Perpétuo."]
 	chapter.61083727F37B3F99.title: "Cozinha básica"
 	chapter.61083727F37B3F99.chapter_subtitle: ["Da primeira faca à cozinha montada", "Comece quando quiser"]
 	quest.0A565C2269B9F7C8.title: "Variedade dá vida"
@@ -438,13 +464,19 @@
 	quest.64A39B816D12A19B.quest_desc: ["Copia e cola construções usando itens do seu inventário. Faça com &e4 lingotes de ferro&r, &e2 esmeraldas&r, &e2 pós de redstone&r e &e1 lápis-lazúli&r.", "", "No modo &eCopiar&r, clique com o botão direito em um canto e &eShift + botão direito&r no oposto. No modo &eColar&r, confira a prévia e clique com o botão direito.", "", "Objetivo: 1 gadget de copiar e colar."]
 	quest.28D0C7E1182F1CC8.title: "Gadget de destruição"
 	quest.28D0C7E1182F1CC8.quest_desc: ["Apaga uma área de blocos de uma vez, &csem devolver os itens&r. Receita: &e4 lingotes de ferro&r, &e2 pérolas de Ender&r, &e2 pós de redstone&r e &e1 lápis-lazúli&r.", "", "Abra as configurações com &eShift + Y&r para ajustar a área e clique com o botão direito em um bloco. Dá para desfazer.", "", "Objetivo: 1 gadget de destruição."]
+	quest.741F90CAAA54EB54.title: "Varinha de cobre"
+	quest.741F90CAAA54EB54.quest_desc: ["A &eVara de Cobre&r coloca mais blocos de uma vez e dura mais do que a &eVara Pegajosa&r.", "", "Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 Vara de Cobre."]
+	quest.43A7170D1D9A10E3.title: "Varinha de ferro"
+	quest.43A7170D1D9A10E3.quest_desc: ["A &eVara de Ferro&r coloca mais blocos de uma vez e dura mais do que a &eVara de Cobre&r.", "", "Depois dela vem a de diamante. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 Vara de Ferro."]
+	quest.6342AACB94053244.title: "Varinha de netherita"
+	quest.6342AACB94053244.quest_desc: ["A &eVara de Netherita&r é a versão mais resistente e com maior capacidade entre as varinhas de construção.", "", "É um projeto opcional para grandes obras quando você já tiver netherita. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 Vara de Netherita."]
 	chapter.64FBC3AE633D0A83.title: "Fornalhas"
 	chapter.64FBC3AE633D0A83.chapter_subtitle: ["Fornalhas rápidas, melhorias e aumentos", "Comece quando tiver ferro"]
 	quest.7A313F079B7BFBE4.title: "Fornalha de ferro"
 	quest.7A313F079B7BFBE4.quest_subtitle: "Iron Furnaces"
 	quest.7A313F079B7BFBE4.quest_desc: ["As fornalhas do &eIron Furnaces&r cozinham e derretem mais rápido que a comum e sobem de nível: ferro, ouro, diamante e mais.", "", "A primeira é feita na bancada a partir de uma &efornalha comum&r. Aperte &eR&r no item para ver como fazer.", "", "Objetivo: fazer a fornalha de ferro."]
 	quest.7E7C87AB3D5FE39B.title: "Melhorar sem quebrar"
-	quest.7E7C87AB3D5FE39B.quest_desc: ["Em vez de fazer uma fornalha nova do zero, você pode melhorar a que já está no chão.", "", "Agache (segure &eShift&r e clique com o botão direito) com a &emelhoria&r na &efornalha de ferro&r colocada: ela sobe de nível sem perder o que está dentro.", "", "Objetivo: fazer a melhoria de ferro para ouro."]
+	quest.7E7C87AB3D5FE39B.quest_desc: ["Em vez de fazer uma fornalha nova do zero, você pode melhorar a que já está no chão.", "", "Agache (segure &eShift&r e clique com o botão direito) com a &emelhoria&r na &efornalha de ferro&r colocada: ela sobe de nível sem perder o que está dentro. Cada nível tem a sua melhoria.", "", "Objetivo: fazer a melhoria de ferro para ouro."]
 	quest.1797F477107C810E.title: "Fornalha de diamante"
 	quest.1797F477107C810E.quest_subtitle: "Alta velocidade"
 	quest.1797F477107C810E.quest_desc: ["A &efornalha de diamante&r cozinha e derrete ainda mais rápido do que os níveis anteriores de ferro e ouro.", "", "Vale a pena quando você já tem muito material para cozinhar. Aperte &eR&r no item para ver como fazer.", "", "Objetivo: fazer a fornalha de diamante."]
@@ -461,9 +493,17 @@
 	quest.75B2018A312275DF.quest_desc: ["O &eaumento de fábrica&r muda a fornalha para cozinhar e derreter vários itens ao mesmo tempo.", "", "Com esse aumento instalado, a fornalha deixa de usar combustível e passa a precisar de &benergia&r para funcionar. Aperte &eR&r no item para ver a receita.", "", "Objetivo: fazer o aumento de fábrica."]
 	quest.35D036201CA7771D.title: "Fornalha geradora"
 	quest.35D036201CA7771D.quest_desc: ["O &eaumento gerador&r faz a fornalha queimar combustível para gerar &benergia&r, mas ela para de cozinhar itens enquanto estiver usando ele.", "", "Na tela da fornalha, configure um dos lados como saída para puxar a &benergia&r gerada. Aperte &eR&r no item para ver a receita.", "", "Objetivo: fazer o aumento gerador."]
+	quest.7A838D4749A58114.title: "Fornalha de cobre"
+	quest.7A838D4749A58114.quest_desc: ["A &efornalha de cobre&r é uma alternativa inicial à &efornalha de ferro&r para derreter itens mais rápido do que a fornalha comum.", "", "Use quando tiver cobre sobrando e pouco ferro. Aperte &eR&r no item para ver a receita.", "", "Objetivo: fazer a fornalha de cobre."]
+	quest.57AB008B581380CE.title: "Fornalha de ouro"
+	quest.57AB008B581380CE.quest_desc: ["A &efornalha de ouro&r acelera ainda mais o cozimento em comparação à fornalha de ferro.", "", "Você pode produzi-la na bancada ou usar a melhoria direto na fornalha colocada. Aperte &eR&r no item para ver a receita.", "", "Objetivo: fazer a fornalha de ouro."]
+	quest.489C2646A93B2812.title: "Cristal e esmeralda"
+	quest.489C2646A93B2812.quest_desc: ["Depois da de diamante, você pode escolher entre a &efornalha de cristal&r e a &efornalha de esmeralda&r.", "", "As duas cozinham mais rápido e servem de passo para o próximo nível. Aperte &eR&r nos itens para ver as receitas.", "", "Objetivo: fazer a fornalha de cristal."]
+	quest.5AECC3560F242D59.title: "Fornalha de obsidiana"
+	quest.5AECC3560F242D59.quest_desc: ["A &efornalha de obsidiana&r evolui a partir da de cristal ou da de esmeralda e traz mais velocidade.", "", "Ela é a base necessária para chegar à &efornalha de netherita&r. Aperte &eR&r no item para ver a receita.", "", "Objetivo: fazer a fornalha de obsidiana."]
 	quest.795D4ECE49370EDC.title: "Fornalha de netherita"
 	quest.795D4ECE49370EDC.quest_subtitle: "A mais rápida"
-	quest.795D4ECE49370EDC.quest_desc: ["A &efornalha de netherita&r é a mais rápida de todas e fecha a evolução das fornalhas.", "", "É um projeto opcional para quando você já tiver &enetherita&r sobrando. Aperte &eR&r no item para ver como fazer.", "", "Objetivo: fazer a fornalha de netherita."]
+	quest.795D4ECE49370EDC.quest_desc: ["A &efornalha de netherita&r é a mais rápida de todas e fecha a evolução das fornalhas. Ela é feita a partir da de obsidiana.", "", "É um projeto opcional para quando você já tiver &enetherita&r sobrando. Aperte &eR&r no item para ver como fazer.", "", "Objetivo: fazer a fornalha de netherita."]
 	chapter.1FA51C830B7DAFDD.title: "Create 1: giro"
 	chapter.1FA51C830B7DAFDD.chapter_subtitle: ["Aprenda a gerar e levar rotação para suas primeiras máquinas.", "Comece quando tiver ferro"]
 	quest.743F2D5CC50C160E.title: "Introdução ao Create"

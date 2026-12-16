@@ -9,7 +9,7 @@
     @{ t = 'Melhorar sem quebrar'; item = 'ironfurnaces:upgrade_gold'; depois = 'Fornalha de ferro'; d = @(
         'Em vez de fazer uma fornalha nova do zero, você pode melhorar a que já está no chão.'
         ''
-        'Agache (segure &eShift&r e clique com o botão direito) com a &emelhoria&r na &efornalha de ferro&r colocada: ela sobe de nível sem perder o que está dentro.'
+        'Agache (segure &eShift&r e clique com o botão direito) com a &emelhoria&r na &efornalha de ferro&r colocada: ela sobe de nível sem perder o que está dentro. Cada nível tem a sua melhoria.'
         ''
         'Objetivo: fazer a melhoria de ferro para ouro.'
     ) }
@@ -62,8 +62,36 @@
         ''
         'Objetivo: fazer o aumento gerador.'
     ) }
-    @{ t = 'Fornalha de netherita'; marco = $true; opcional = $true; item = 'ironfurnaces:netherite_furnace'; sacola = 'epica'; depois = 'Fornalha de diamante'; sub = 'A mais rápida'; d = @(
-        'A &efornalha de netherita&r é a mais rápida de todas e fecha a evolução das fornalhas.'
+    @{ t = 'Fornalha de cobre'; item = 'ironfurnaces:copper_furnace'; depois = 'Fornalha de ferro'; d = @(
+        'A &efornalha de cobre&r é uma alternativa inicial à &efornalha de ferro&r para derreter itens mais rápido do que a fornalha comum.'
+        ''
+        'Use quando tiver cobre sobrando e pouco ferro. Aperte &eR&r no item para ver a receita.'
+        ''
+        'Objetivo: fazer a fornalha de cobre.'
+    ) }
+    @{ t = 'Fornalha de ouro'; item = 'ironfurnaces:gold_furnace'; depois = 'Melhorar sem quebrar'; d = @(
+        'A &efornalha de ouro&r acelera ainda mais o cozimento em comparação à fornalha de ferro.'
+        ''
+        'Você pode produzi-la na bancada ou usar a melhoria direto na fornalha colocada. Aperte &eR&r no item para ver a receita.'
+        ''
+        'Objetivo: fazer a fornalha de ouro.'
+    ) }
+    @{ t = 'Cristal e esmeralda'; opcional = $true; item = 'ironfurnaces:crystal_furnace'; depois = 'Fornalha de diamante'; d = @(
+        'Depois da de diamante, você pode escolher entre a &efornalha de cristal&r e a &efornalha de esmeralda&r.'
+        ''
+        'As duas cozinham mais rápido e servem de passo para o próximo nível. Aperte &eR&r nos itens para ver as receitas.'
+        ''
+        'Objetivo: fazer a fornalha de cristal.'
+    ) }
+    @{ t = 'Fornalha de obsidiana'; opcional = $true; item = 'ironfurnaces:obsidian_furnace'; depois = 'Cristal e esmeralda'; d = @(
+        'A &efornalha de obsidiana&r evolui a partir da de cristal ou da de esmeralda e traz mais velocidade.'
+        ''
+        'Ela é a base necessária para chegar à &efornalha de netherita&r. Aperte &eR&r no item para ver a receita.'
+        ''
+        'Objetivo: fazer a fornalha de obsidiana.'
+    ) }
+    @{ t = 'Fornalha de netherita'; marco = $true; opcional = $true; item = 'ironfurnaces:netherite_furnace'; sacola = 'epica'; depois = 'Fornalha de obsidiana'; sub = 'A mais rápida'; d = @(
+        'A &efornalha de netherita&r é a mais rápida de todas e fecha a evolução das fornalhas. Ela é feita a partir da de obsidiana.'
         ''
         'É um projeto opcional para quando você já tiver &enetherita&r sobrando. Aperte &eR&r no item para ver como fazer.'
         ''
