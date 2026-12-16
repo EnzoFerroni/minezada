@@ -1,0 +1,3 @@
+[progression]
+	#Sem progressao: o guia mostra tudo e nao aparece aviso de observacao perto de bicho (#251).
+	enableProgressionSystem = false

@@ -1,0 +1,4 @@
+#Sem construir esquema na hora no sobrevivencia: use o Schematicannon, que gasta os blocos.
+nbtMode = false
+canSurvivalPrint = false
+survivalPrintConsume = true
