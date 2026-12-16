@@ -247,6 +247,21 @@ async function conferirQueda(env) {
   if (ultimo?.jogadores !== 0) await oferecer(env, atual, 'resgatar')
 }
 
+// Prazos gratis que so aparecem no painel (docs/limites.md): confere ao meio-dia de Brasilia e avisa o dono no privado.
+// Dominio: registrado em 18/11/2026, vale 1 ano e so renova com menos de 180 dias. Renovou: mudar a data.
+const DOMINIO_RENOVAR = '2027-06-01'
+async function conferirPrazos(env, quando) {
+  const d = new Date(quando)
+  if (d.getUTCHours() !== 15 || d.getUTCMinutes() >= 5) return
+  if (d.getUTCDate() === 1 && d.toISOString().slice(0, 10) >= DOMINIO_RENOVAR) {
+    await avisarDono(env, '', 'Hora de renovar o dominio minezada.dpdns.org, de graca: https://dash.domain.digitalplat.org')
+  }
+  try { await tomada(env) } catch (e) {
+    // 28841002: o teste gratis da Tuya venceu.
+    if (e.message.includes('28841002')) await avisarDono(env, '', 'O teste gratis da Tuya venceu e o bot nao liga mais o PC. Peca mais prazo em https://platform.tuya.com (Cloud > IoT Core > Extend Trial Period).')
+  }
+}
+
 // Avisa no canal quando o servidor termina de abrir e quando fecha. KV "aberto" = host do ultimo aviso.
 // Uma chave so: o PC que volta de uma queda nao anuncia "fechado" com o servidor aberto no Mac.
 async function anunciar(env, nome, rodando, pronto, jogavam) {
@@ -389,7 +404,10 @@ async function responderFora(env, acao, nick) {
 }
 
 export default {
-  async scheduled(_evento, env) { await conferirQueda(env) },
+  async scheduled(evento, env) {
+    await conferirQueda(env)
+    await conferirPrazos(env, evento.scheduledTime)
+  },
   async fetch(req, env, ctx) {
     const u = new URL(req.url)
     if (u.pathname === '/host' && req.method === 'GET') return host(req, env, ctx)
