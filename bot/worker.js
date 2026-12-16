@@ -68,8 +68,8 @@ async function hosts(env) {
   return r
 }
 // Conferencia sem depender do bot do host: o tunel so aceita o WebSocket com o servidor aberto.
-async function abertoPeloTunel() {
-  const r = await fetch(SERVIDOR, { headers: { upgrade: 'websocket' }, signal: AbortSignal.timeout(8000) }).catch(() => null)
+async function abertoPeloTunel(limite = 8000) {
+  const r = await fetch(SERVIDOR, { headers: { upgrade: 'websocket' }, signal: AbortSignal.timeout(limite) }).catch(() => null)
   if (r?.webSocket) { r.webSocket.accept(); r.webSocket.close() }
   return r?.status === 101
 }
@@ -210,7 +210,8 @@ async function botao(env, i) {
   }
   if (partes[0] === 'assumir' || partes[0] === 'resgatar') {
     if (partes[1] !== 'pc' && partes[1] !== 'mac') return msg('Botao invalido.', true)
-    if (Object.values(await hosts(env)).some((h) => h.rodando)) return json({ type: 7, data: { content: 'O servidor ja esta aberto.', components: [] } })
+    // Botao antigo: outro host pode ter aberto sem o bot saber. 2 s: o Discord espera a resposta por 3.
+    if (Object.values(await hosts(env)).some((h) => h.rodando) || await abertoPeloTunel(2000)) return json({ type: 7, data: { content: 'O servidor ja esta aberto.', components: [] } })
     await pedir(env, partes[1], partes[0], quem)
     return json({ type: 7, data: { content: `Abrindo no ${partes[1].toUpperCase()}. Aviso no canal quando abrir; sem aviso em 20 minutos, veja a janela do servidor nele.`, components: [] } })
   }
@@ -351,8 +352,9 @@ async function contaOriginal(nick) {
     : r?.status === 404 ? 'Nao existe conta original com esse nick.' : 'Nao consegui ver se o nick tem conta original.'
 }
 async function perguntarFora(env, nicks) {
-  const fora = await lerFora(env)
   for (const nick of nicks) {
+    // Le de novo a cada nick: o dono pode ter respondido enquanto a pergunta anterior era enviada.
+    const fora = await lerFora(env)
     // PlayitProbe e o teste do tunel, nao uma pessoa.
     if (!NICK.test(nick) || nick === 'PlayitProbe' || Object.hasOwn(fora, nick.toLowerCase())) continue
     if (Object.values(fora).filter((f) => f.estado === 'perguntado').length >= FORA_MAX) return

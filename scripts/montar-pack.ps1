@@ -559,6 +559,6 @@ Write-Host 'Modo patinho: ok'
 # O pack copiou o livro la em cima, antes de o missoes.ps1 gerar o novo: se mudou, o jogo sozinho ficaria com o antigo.
 $velhos = @(Get-ChildItem $livro -Recurse -File | Where-Object {
         $d = Join-Path $pw ('config/ftbquests/quests/' + $_.FullName.Substring($livro.Length + 1))
-        -not (Test-Path $d) -or [IO.File]::ReadAllText($d) -ne [IO.File]::ReadAllText($_.FullName).Replace("`r`n", "`n") })
+        -not (Test-Path $d) -or [IO.File]::ReadAllText($d) -cne [IO.File]::ReadAllText($_.FullName).Replace("`r`n", "`n") })
 $sobra = @(Get-ChildItem (Join-Path $pw 'config/ftbquests/quests') -Recurse -File).Count -ne @(Get-ChildItem $livro -Recurse -File).Count  # capitulo que saiu
 if ($velhos -or $sobra) { Write-Host "O livro mudou nesta montagem ($($velhos.Count) arquivos): rode o montar-pack de novo." -ForegroundColor Red; exit 1 }
