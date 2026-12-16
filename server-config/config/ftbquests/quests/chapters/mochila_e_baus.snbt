@@ -80,6 +80,8 @@
 			dependencies: ["30E1A058E28935C6"]
 			id: "4CDCCCF2E465DD33"
 			rewards: [{ id: "41228EDCEF968CD3", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
 			tasks: [{ id: "27870C09A596861F", item: { count: 1, id: "sophisticatedbackpacks:feeding_upgrade" }, type: "item" }]
 			x: 10.5d
 			y: 3d
@@ -140,6 +142,7 @@
 			rewards: [{ id: "3D3C9FE832CEA5FA", type: "xp", xp: 75 }, { id: "28F0BA7AED4127B7", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "084CBA77524A1924", item: { count: 16, id: "toms_storage:inventory_cable" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
+			optional: true
 			tasks: [{ id: "4C88C1156E4B3069", item: { count: 1, id: "toms_storage:storage_terminal" }, type: "item" }]
 			x: 2d
 			y: 6.0d
@@ -148,6 +151,8 @@
 			dependencies: ["14C3543BF6E08B2D"]
 			id: "73EAAF58010A84F3"
 			rewards: [{ id: "775D82E491C8A26E", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
 			tasks: [{ id: "616C8962DA28051C", item: { count: 1, id: "toms_storage:inventory_connector" }, type: "item" }]
 			x: 4d
 			y: 6.0d
@@ -157,6 +162,8 @@
 			dependencies: ["14C3543BF6E08B2D"]
 			id: "28315E407FFFB7DB"
 			rewards: [{ id: "7C7537FA4127D8B6", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
 			tasks: [{ id: "0836501DD9A495C3", item: { count: 1, id: "toms_storage:crafting_terminal" }, type: "item" }]
 			x: 5.5d
 			y: 6.0d

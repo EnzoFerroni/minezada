@@ -63,7 +63,8 @@ $rpLigados = @('fast-better-grass', 'simple-grass-flowers', 'better-leaves',
 # Structory e Towers: as versoes 26.x vem marcadas para 1.21.1 no Modrinth, mas o jogo recusa o jar.
 # Sodium 0.8.13: a 0.8.15 declara incompatible com o veil 4.3.2 do Sable. Create Better FPS
 # e Sodium Extra presos nas versoes que aceitam a 0.8.13.
-$presas = @{ 'accessories' = 'Fb55Fgjz'; 'customskinloader' = '9B1Mb9IZ'; 'structory' = 'MXU49bpN'; 'structory-towers' = 'lefqbuOP'; 'sodium' = 'uMOpc5uV'; 'createbetterfps' = 'dxmPYimo'; 'sodium-extra' = 'T819dLGI'; 'easy-mob-farm' = 'kD2icdGb' }
+# Farmer's Delight 1.3.4: o mods/minezada-corte do pack (fonte em modpack/corte-rapido) so aceita esta; com outra, o jogo nao abre.
+$presas = @{ 'farmers-delight' = 'XTVZDOol'; 'accessories' = 'Fb55Fgjz'; 'customskinloader' = '9B1Mb9IZ'; 'structory' = 'MXU49bpN'; 'structory-towers' = 'lefqbuOP'; 'sodium' = 'uMOpc5uV'; 'createbetterfps' = 'dxmPYimo'; 'sodium-extra' = 'T819dLGI'; 'easy-mob-farm' = 'kD2icdGb' }
 # Dependencias que o jar exige mas a versao no Modrinth nao declara (ids de projeto do Modrinth).
 # Hamster 3.7.0: architectury, geckolib, fzzy-config, patchouli e accessories (ver acima).
 $depsExtras = @{ 'create-railways-navigator' = @('sbIsGaOV'); 'adorable-hamster-pets' = @('lhGA9TYQ', '8BmcQJ2H', 'hYykXjDp', 'nU0bVIaL', 'jtmvUHXj') ; 'emotecraft' = @('gedNE4y2'); 'lets-do-vinery' = @('fUmGbGfK') }  # playerAnimator: o Modrinth marca como embutido, o jar exige
@@ -249,7 +250,7 @@ if (Test-Path $soltos) {
         if ($rel -like 'config/ftbquests/*') { [IO.File]::WriteAllText($dest, [IO.File]::ReadAllText($dest).Replace("`r`n", "`n"), (New-Object Text.UTF8Encoding $false)) }
         # minezada.ps1/.sh (rodam antes de abrir), o texto do Ultimine (fora de baixo do minimapa), o Crash Assistant (pt-BR, sem dados para terceiros) e os pacotes de
         # recursos proprios (resourcepacks/) sempre atualizam: sem preserve.
-        $pres = if ($rel -like 'minezada.*' -or $rel -like 'moonlight-global-datapacks/minezada-*' -or $rel -eq 'config/ftbultimine-client.snbt' -or $rel -eq 'config/crash_assistant/config.toml' -or $rel -eq 'config/buildprint/config.pack.json' -or $rel -like 'resourcepacks/*' -or $rel -like 'config/ftbquests/*' -or $rel -eq 'mundo-id.txt') { '' } else { "preserve = true`n" }
+        $pres = if ($rel -like 'minezada.*' -or $rel -like 'moonlight-global-datapacks/minezada-*' -or $rel -eq 'config/ftbultimine-client.snbt' -or $rel -eq 'config/crash_assistant/config.toml' -or $rel -eq 'config/buildprint/config.pack.json' -or $rel -like 'resourcepacks/*' -or $rel -like 'mods/*' -or $rel -like 'config/ftbquests/*' -or $rel -eq 'mundo-id.txt') { '' } else { "preserve = true`n" }
         $idx += "`n[[files]]`nfile = $(Toml $rel)`nhash = `"$(Sha256 $dest)`"`n$pres"
     }
 }

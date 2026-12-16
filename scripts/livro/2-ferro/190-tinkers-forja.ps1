@@ -97,7 +97,7 @@
         ''
         'Objetivo: fazer a &eBigorna do Tinker&r.'
     ) }
-    @{ t = 'Nível netherita'; id = 'Tinkers 1: ferramentas > Nível netherita'; marco = $true; conquista = 'tconstruct:tools/netherite_tier'; depois = 'Controlador da Fundição'; d = @(
+    @{ t = 'Nível netherita'; id = 'Tinkers 1: ferramentas > Nível netherita'; marco = $true; opcional = $true; conquista = 'tconstruct:tools/netherite_tier'; depois = 'Controlador da Fundição'; d = @(
         'Materiais mais avançados permitem que suas ferramentas quebrem blocos mais duros. Algumas peças alcançam até o nível netherita de mineração.'
         ''
         'Passe o mouse sobre o material da cabeça da ferramenta para conferir o nível que ele oferece.'

@@ -155,6 +155,8 @@ config/DistantHorizons.toml|showLowMemoryWarningOnStartup|false
 config/DistantHorizons.toml|showPoolInsufficientMemoryWarning|false
 config/terralith.json|intro_message|false
 config/spark/config.json|backgroundProfiler|false
+config/jei/client/jei-client.ini|tooltipSearchMode|DISABLED
+config/jei/client/default/jei-client.ini|tooltipSearchMode|DISABLED
 config/minihud.json|hudAlignment|"top_right"
 config/bestinpack/bestinpack.json|keyConflictWarning|false
 config/bestinpack/bestinpack.json|welcomeMessage|false

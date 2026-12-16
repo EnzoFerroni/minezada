@@ -1,0 +1,16 @@
+modLoader = "lowcodefml"
+loaderVersion = "[1,)"
+license = "MIT"
+[[mods]]
+modId = "minezada_corte"
+version = "1.0.0"
+displayName = "Minezada: corte rapido"
+description = "Guarda a lista de ferramentas da tabua de corte, para o JEI nao travar a entrada no mundo."
+[[mixins]]
+config = "minezada_corte.mixins.json"
+[[dependencies.minezada_corte]]
+modId = "farmersdelight"
+type = "required"
+versionRange = "[1.3.4]"
+ordering = "AFTER"
+side = "BOTH"

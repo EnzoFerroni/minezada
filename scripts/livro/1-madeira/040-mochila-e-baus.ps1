@@ -44,7 +44,7 @@
         ''
         'Objetivo: 1 melhoria de compactar.'
     ) }
-    @{ t = 'Comer sozinho'; item = 'sophisticatedbackpacks:feeding_upgrade'; depois = 'Base de melhoria'; d = @(
+    @{ t = 'Comer sozinho'; opcional = $true; item = 'sophisticatedbackpacks:feeding_upgrade'; depois = 'Base de melhoria'; d = @(
         'O &eMódulo de Alimentação&r alimenta você com a comida guardada na mochila, usando uma das casas de módulo da &eesquerda&r.'
         'Receita: base do módulo, maçã dourada, cenoura dourada e pérola do Ender. Aperte &eR&r no item para ver o resto.'
         ''
@@ -82,19 +82,21 @@
         ''
         'Objetivo: 1 controlador.'
     ); p = 'minecraft:redstone'; n = 8 }
-    @{ t = 'Terminal de itens'; marco = $true; item = 'toms_storage:storage_terminal'; depois = 'Arrumar o inventário'; sub = 'Tom''s Simple Storage'; d = @(
+    @{ t = 'Terminal de itens'; marco = $true; opcional = $true; item = 'toms_storage:storage_terminal'; depois = 'Arrumar o inventário'; sub = 'Tom''s Simple Storage'; d = @(
         'O &eTerminal de Armazenamento&r mostra todos os itens dos baús ligados em uma tela só, com busca para retirar sem abrir um por um.'
         'Encoste um &eConector de Inventário&r nos baús e ligue por &eCabos de Inventário&r ao terminal. Aperte &eR&r para receitas.'
         ''
+        '&7Pede materiais do Nether: volte aqui depois dele.&r'
+        ''
         'Objetivo: 1 terminal de itens.'
     ); p = 'toms_storage:inventory_cable'; n = 16 }
-    @{ t = 'Conector de inventário'; item = 'toms_storage:inventory_connector'; depois = 'Terminal de itens'; d = @(
+    @{ t = 'Conector de inventário'; opcional = $true; item = 'toms_storage:inventory_connector'; depois = 'Terminal de itens'; d = @(
         'O &eConector de Inventário&r é o coração da rede: os baús ligados a ele ou aos cabos dele aparecem no terminal.'
         'Receita: 4 tábuas, 2 baús, 1 comparador, 1 diamante e 1 pérola do Ender (aperte &eR&r).'
         ''
         'Objetivo: 1 conector de inventário.'
     ) }
-    @{ t = 'Terminal com mesa'; item = 'toms_storage:crafting_terminal'; depois = 'Terminal de itens'; d = @(
+    @{ t = 'Terminal com mesa'; opcional = $true; item = 'toms_storage:crafting_terminal'; depois = 'Terminal de itens'; d = @(
         'O &eTerminal de Criação&r junta o terminal de armazenamento com uma mesa de trabalho.'
         'Receita: terminal de armazenamento, 4 diamantes e 4 mesas de trabalho (aperte &eR&r no item para ver a receita).'
         ''

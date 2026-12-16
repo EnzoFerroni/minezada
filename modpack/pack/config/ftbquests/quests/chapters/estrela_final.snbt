@@ -103,14 +103,14 @@
 			y: 7.5d
 		}
 		{
-			dependencies: ["24BB677EC9B4690E"]
+			dependencies: ["1185BC5B3C99459B", "0DAED73F09083492", "24BB677EC9B4690E"]
 			id: "5CBA709ACA38C9D1"
 			rewards: [{ id: "080D2FDF20ECA49C", type: "xp", xp: 1000 }, { id: "37D868B7EC30B8F2", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_5" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "660D83526A1486C6", item: { count: 1, id: "minecraft:nether_star" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "3766E3CEB6A64DBB", type: "checkmark" }]
 			x: 6d
-			y: 7.5d
+			y: 1.5d
 		}
 	]
 }

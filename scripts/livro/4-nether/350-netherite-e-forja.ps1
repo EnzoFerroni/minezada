@@ -12,13 +12,13 @@
         'Os degraus seguem uma ordem: netherita, ferro, ouro, esmeralda e diamante. Aperte &eR&r no lingote para ver a receita e &eU&r para ver o uso.'
         ''
         'Clique em &aConcluir&r.'
-    ); p = 'minecraft:netherite_ingot' }
+    ); p = 'minecraft:iron_ingot'; n = 4 }
     @{ t = 'Lingote com ferro'; id = 'Utilidades 1: mineração e ajudas > Lingote de netherita com ferro'; item = 'advancednetherite:netherite_iron_ingot'; depois = 'Netherite melhor'; d = @(
         'O primeiro degrau é feito sem forma na bancada de trabalho: junte 1 &elingote de netherita&r e 4 &elingotes de ferro&r. Aperte &eR&r no lingote para conferir.'
         ''
         'Os próximos degraus (ouro, esmeralda e diamante) seguem a mesma lógica, usando o lingote anterior com 4 itens do novo material.'
         ''
-        'Objetivo: fazer 4 &eLingotes de Netherita-Ferro&r.'
+        'Objetivo: fazer 1 &eLingote de Netherita-Ferro&r.'
     ); p = 'minecraft:diamond'; n = 4 }
     @{ t = 'Fundição fantástica'; id = 'Tinkers 2: Nether e slime > Fundição fantástica'; marco = $true; conquista = 'tconstruct:foundry/fantastic_foundry'; depois = ''; sub = 'Comece por aqui'; d = @(
         'A &eFundição do Nether&r usa &etijolos chamuscados&r e dobra o metal obtido de cada minério derretido.'

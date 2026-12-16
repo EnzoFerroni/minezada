@@ -103,6 +103,7 @@
 			rewards: [{ id: "4441E416ADBFE000", type: "xp", xp: 150 }, { id: "12705EA502D83DC2", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
+			optional: true
 			tasks: [{ advancement: "ec_ad:spot_obsidiceratops", criterion: "", id: "56B7CF9E93E122EB", type: "advancement" }]
 			x: 6d
 			y: 6d

@@ -65,7 +65,7 @@
         ''
         'Objetivo: ter 1 Troféu de Cervo.'
     ) }
-    @{ t = 'Obsidiceratops'; id = 'Bichos do mundo 1: domar e caçar > Obsidiceratops'; marco = $true; conquista = 'ec_ad:spot_obsidiceratops'; depois = 'Lushsaur domado'; d = @(
+    @{ t = 'Obsidiceratops'; id = 'Bichos do mundo 1: domar e caçar > Obsidiceratops'; marco = $true; opcional = $true; conquista = 'ec_ad:spot_obsidiceratops'; depois = 'Lushsaur domado'; d = @(
         'O &eObsidiceratops&r vive na &eFloresta carmesim&r do Nether.'
         ''
         '&cLeve armadura e poção de resistência ao fogo: o Nether é perigoso.&r'

@@ -165,6 +165,10 @@ $ajustes = @(
     @('config/terralith.json', 'intro_message', 'false'),
     # Medidor do spark em segundo plano: em mundo sozinho derruba o Java no Mac (SIGSEGV no async-profiler).
     @('config/spark/config.json', 'backgroundProfiler', 'false'),
+    # JEI sem indexar o texto das dicas: de uns 9 s para 1 s ao entrar no mundo. A busca por nome continua.
+    # shortcut: o arquivo so existe depois da primeira entrada; vale a partir da segunda abertura.
+    @('config/jei/client/jei-client.ini', 'tooltipSearchMode', 'DISABLED'),
+    @('config/jei/client/default/jei-client.ini', 'tooltipSearchMode', 'DISABLED'),
     @('config/minihud.json', 'hudAlignment', '"top_right"'),
     @('config/bestinpack/bestinpack.json', 'keyConflictWarning', 'false'),
     @('config/bestinpack/bestinpack.json', 'welcomeMessage', 'false'),
