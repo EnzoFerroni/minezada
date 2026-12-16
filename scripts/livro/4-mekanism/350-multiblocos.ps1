@@ -127,4 +127,11 @@
         ''
         'Objetivo: 4 barris de resíduos radioativos.'
     ); item = 'mekanism:radioactive_waste_barrel'; q = 4; p = 'mekanism:advanced_pressurized_tube'; n = 8 }
+    @{ t = 'Prévia no JEI'; mod = @('just-enough-mekanism-multiblocks'); depois = 'O projeto'; d = @(
+        'O &eJust Enough Mekanism Multiblocks&r mostra no &eJEI&r o formato dos multiblocos antes de você construir.'
+        ''
+        'Passe o mouse sobre a carcaça ou o bloco da estrutura no &eJEI&r (tanque, caldeira, turbina, matriz ou reator) e aperte &eR&r para abrir a prévia.'
+        ''
+        'Confira o desenho antes de posicionar as peças deste capítulo. Clique em &aConcluir&r.'
+    ) }
 ) }

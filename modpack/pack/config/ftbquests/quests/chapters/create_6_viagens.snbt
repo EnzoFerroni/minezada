@@ -2,10 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "create_6_viagens"
-	group: "7CC142C1A4DD18F1"
+	group: "0F3B64399E5502DB"
 	icon: { id: "create:track_station" }
 	id: "687CBEE7D127295C"
-	order_index: 43
+	order_index: 17
 	quest_links: [ ]
 	quests: [
 		{
@@ -15,7 +15,7 @@
 			size: 1.5d
 			tasks: [{ id: "1559293A43C2662C", type: "checkmark" }]
 			x: 0d
-			y: 2.25d
+			y: 3d
 		}
 		{
 			dependencies: ["73BA4C8267ED7E21"]
@@ -23,7 +23,7 @@
 			rewards: [{ id: "283F354488A20F89", type: "xp", xp: 100 }, { id: "0A0A129370538A49", item: { count: 32, id: "create:track" }, type: "item" }]
 			tasks: [{ id: "70D56EDC62616F19", item: { count: 32, id: "create:track" }, type: "item" }]
 			x: 2d
-			y: 2.25d
+			y: 3d
 		}
 		{
 			dependencies: ["1105C4A2A5247B4C"]
@@ -31,7 +31,7 @@
 			rewards: [{ id: "5DC6B42B0C7ABDA2", type: "xp", xp: 100 }]
 			tasks: [{ id: "5CF33358D0B05C13", item: { count: 4, id: "create:railway_casing" }, type: "item" }]
 			x: 4d
-			y: 2.25d
+			y: 3d
 		}
 		{
 			dependencies: ["10B7A297094D9CEF"]
@@ -39,7 +39,7 @@
 			rewards: [{ id: "3CDBF882A8A604D1", type: "xp", xp: 100 }, { id: "3661E90D4BEFCC87", item: { count: 2, id: "create:railway_casing" }, type: "item" }]
 			tasks: [{ id: "25C8708ED534D405", item: { count: 1, id: "create:track_station" }, type: "item" }]
 			x: 6d
-			y: 2.25d
+			y: 3d
 		}
 		{
 			dependencies: ["4CB7357FE91F7DAB"]
@@ -47,7 +47,7 @@
 			rewards: [{ id: "22EF9D74B6912AE8", type: "xp", xp: 100 }]
 			tasks: [{ id: "46660F7D38F62EC5", item: { count: 1, id: "create:controls" }, type: "item" }]
 			x: 8d
-			y: 2.25d
+			y: 3d
 		}
 		{
 			dependencies: ["37FFAEDF18523630"]
@@ -57,7 +57,7 @@
 			size: 1.5d
 			tasks: [{ id: "18EE597FF22DDE9F", type: "checkmark" }]
 			x: 10d
-			y: 2.25d
+			y: 3d
 		}
 		{
 			dependencies: ["5D0F1F80F49C538F"]
@@ -67,7 +67,7 @@
 			size: 1.5d
 			tasks: [{ id: "2C826D922137810A", item: { count: 1, id: "create:schedule" }, type: "item" }]
 			x: 12d
-			y: 3d
+			y: 3.75d
 		}
 		{
 			dependencies: ["5D0F1F80F49C538F"]
@@ -132,7 +132,7 @@
 			size: 1.5d
 			tasks: [{ id: "483AE04976B06EAE", item: { count: 1, id: "create_hypertube:hypertube" }, type: "item" }]
 			x: 0d
-			y: 6.5d
+			y: 8d
 		}
 		{
 			dependencies: ["456FC8E376555BC7"]
@@ -140,7 +140,7 @@
 			rewards: [{ id: "67F2A8BA506745AE", type: "xp", xp: 100 }]
 			tasks: [{ id: "3AAFA65ABAAF80E8", item: { count: 1, id: "create_hypertube:hypertube_entrance" }, type: "item" }]
 			x: 2d
-			y: 6.5d
+			y: 8d
 		}
 		{
 			dependencies: ["4EAC4D7D23EDE238"]
@@ -150,7 +150,7 @@
 			optional: true
 			tasks: [{ id: "7968BFC682F8C051", item: { count: 1, id: "create_hypertube:hypertube_accelerator" }, type: "item" }]
 			x: 4d
-			y: 6.5d
+			y: 8d
 		}
 		{
 			id: "547F60397016055A"
@@ -159,7 +159,7 @@
 			size: 1.5d
 			tasks: [{ id: "67B6737ACC269D8B", type: "checkmark" }]
 			x: 0d
-			y: 8.5d
+			y: 10d
 		}
 		{
 			dependencies: ["547F60397016055A"]
@@ -167,7 +167,33 @@
 			rewards: [{ id: "3725A0B1F9905147", type: "xp", xp: 100 }]
 			tasks: [{ id: "1BD1DD2E14E1FE90", type: "checkmark" }]
 			x: 2d
-			y: 8.5d
+			y: 10d
+		}
+		{
+			dependencies: ["44E30799EB06CA68"]
+			id: "5385A589173C3915"
+			rewards: [{ id: "7189EC000A172D6A", type: "xp", xp: 100 }]
+			tasks: [{ id: "26A8C08C4D4232C6", type: "checkmark" }]
+			x: 14d
+			y: 6d
+		}
+		{
+			dependencies: ["5385A589173C3915"]
+			id: "1CB3A3623534E336"
+			rewards: [{ id: "781396484D042884", type: "xp", xp: 100 }]
+			tasks: [{ id: "77E9B7046B43FDD3", type: "checkmark" }]
+			x: 16d
+			y: 6d
+		}
+		{
+			dependencies: ["1CB3A3623534E336"]
+			id: "28165EBBABBD7AEB"
+			rewards: [{ id: "70A7051994F9E486", type: "xp", xp: 500 }, { id: "3F439D311DE11489", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "7AFBCA995F963195", item: { count: 16, id: "create:track" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "1C9CB481E434DE24", item: { count: 2, id: "create:track_station" }, type: "item" }]
+			x: 18d
+			y: 6d
 		}
 	]
 }

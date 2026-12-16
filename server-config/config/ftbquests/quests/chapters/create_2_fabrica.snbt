@@ -15,7 +15,7 @@
 			size: 1.5d
 			tasks: [{ id: "7A7E17D0ED1C2A8D", type: "checkmark" }]
 			x: 0d
-			y: 6d
+			y: 6.75d
 		}
 		{
 			dependencies: ["7C462A98B72B51B6"]
@@ -23,7 +23,7 @@
 			rewards: [{ id: "28DE1E7AF9BD8047", type: "xp", xp: 30 }]
 			tasks: [{ id: "6931839BE204E086", item: { count: 1, id: "create:depot" }, type: "item" }]
 			x: 2d
-			y: 5.25d
+			y: 6d
 		}
 		{
 			dependencies: ["0E9234D0A775C532"]
@@ -33,7 +33,7 @@
 			size: 1.5d
 			tasks: [{ id: "463F5966456D68E9", item: { count: 1, id: "create:mechanical_press" }, type: "item" }]
 			x: 4d
-			y: 3.75d
+			y: 4.5d
 		}
 		{
 			dependencies: ["24D45AE531CC8DD4"]
@@ -51,7 +51,7 @@
 			size: 1.5d
 			tasks: [{ id: "0E641DE24165110B", item: { count: 4, id: "create:belt_connector" }, type: "item" }]
 			x: 4d
-			y: 9.75d
+			y: 11.25d
 		}
 		{
 			dependencies: ["08A9F0D3CB4E4ADF"]
@@ -59,7 +59,7 @@
 			rewards: [{ id: "574DBB74CC37B51B", type: "xp", xp: 30 }]
 			tasks: [{ id: "491F6EDB05C97B43", item: { count: 2, id: "create:andesite_funnel" }, type: "item" }]
 			x: 6d
-			y: 10.5d
+			y: 12d
 		}
 		{
 			dependencies: ["75F1FA0C80801AB8"]
@@ -69,7 +69,7 @@
 			optional: true
 			tasks: [{ id: "26ADA14A64B3BEDA", item: { count: 4, id: "create:chute" }, type: "item" }]
 			x: 8d
-			y: 10.5d
+			y: 12d
 		}
 		{
 			dependencies: ["24D45AE531CC8DD4"]
@@ -77,7 +77,7 @@
 			rewards: [{ id: "6240BB9BF258DF5F", type: "xp", xp: 30 }]
 			tasks: [{ id: "0CE420144D833386", item: { count: 1, id: "create:millstone" }, type: "item" }]
 			x: 6d
-			y: 3d
+			y: 3.75d
 		}
 		{
 			dependencies: ["77552730F917B3A2"]
@@ -97,7 +97,7 @@
 			optional: true
 			tasks: [{ id: "2E19E7A157A355D4", item: { count: 1, id: "create:mechanical_saw" }, type: "item" }]
 			x: 6d
-			y: 9d
+			y: 10.5d
 		}
 		{
 			dependencies: ["24D45AE531CC8DD4"]
@@ -117,7 +117,7 @@
 			size: 1.5d
 			tasks: [{ id: "17A0C2061CDB8E1D", item: { count: 1, id: "create:windmill_bearing" }, type: "item" }]
 			x: 6d
-			y: 6d
+			y: 7.5d
 		}
 		{
 			dependencies: ["59A226648CAE99CA"]
@@ -125,7 +125,7 @@
 			rewards: [{ id: "66EDC52C6F1CFAA3", type: "xp", xp: 30 }]
 			tasks: [{ id: "0DA0E7A6382846B5", item: { count: 1, id: "create:super_glue" }, type: "item" }]
 			x: 8d
-			y: 6d
+			y: 7.5d
 		}
 		{
 			dependencies: ["2B88F26A795CAB85"]
@@ -135,7 +135,7 @@
 			optional: true
 			tasks: [{ id: "0387E999AE2D1339", item: { count: 1, id: "create:mechanical_piston" }, type: "item" }]
 			x: 10d
-			y: 4.5d
+			y: 6d
 		}
 		{
 			dependencies: ["2B88F26A795CAB85"]
@@ -143,7 +143,7 @@
 			rewards: [{ id: "459BC9231ED54E11", type: "xp", xp: 30 }]
 			tasks: [{ id: "2CBC11067EFCC3E0", item: { count: 1, id: "create:mechanical_bearing" }, type: "item" }]
 			x: 10d
-			y: 7.5d
+			y: 9d
 		}
 		{
 			dependencies: ["6E18F7126D48DC9D"]
@@ -151,7 +151,7 @@
 			rewards: [{ id: "170E2D67281E15B0", type: "xp", xp: 30 }]
 			tasks: [{ id: "0ECF1D4869B9698A", item: { count: 1, id: "create:mechanical_harvester" }, type: "item" }]
 			x: 12d
-			y: 7.5d
+			y: 9d
 		}
 		{
 			dependencies: ["2B88F26A795CAB85"]
@@ -161,7 +161,7 @@
 			optional: true
 			tasks: [{ id: "76CC30770E5269F7", item: { count: 1, id: "create:rope_pulley" }, type: "item" }]
 			x: 10d
-			y: 6d
+			y: 7.5d
 		}
 		{
 			dependencies: ["7C462A98B72B51B6"]
@@ -170,7 +170,7 @@
 			min_width: 220
 			tasks: [{ id: "5051AA12B009389B", item: { count: 1, id: "create:schematic_table" }, type: "item" }]
 			x: 2d
-			y: 12d
+			y: 13.5d
 		}
 		{
 			dependencies: ["7D151FDC19987794"]
@@ -180,7 +180,33 @@
 			size: 1.5d
 			tasks: [{ id: "5730EE1674392C4E", item: { count: 1, id: "create:schematicannon" }, type: "item" }]
 			x: 4d
-			y: 12d
+			y: 13.5d
+		}
+		{
+			dependencies: ["77552730F917B3A2"]
+			id: "7E78049B597D0BAC"
+			rewards: [{ id: "06A254A0F91BDEB5", type: "xp", xp: 30 }]
+			tasks: [{ id: "128D6827FA434E88", type: "checkmark" }]
+			x: 8d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7E78049B597D0BAC"]
+			id: "3325F3B221DD9947"
+			rewards: [{ id: "403DC73A5C97593F", type: "xp", xp: 30 }]
+			tasks: [{ id: "33A18E59C919B5A5", type: "checkmark" }]
+			x: 10d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3325F3B221DD9947"]
+			id: "7185B7C51B6832F1"
+			rewards: [{ id: "6A53069BF164651C", type: "xp", xp: 150 }, { id: "5ED0B8C7173CDBD8", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "6A44A4043674AA0D", item: { count: 2, id: "create:andesite_funnel" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "21F5CD800470A1B3", item: { count: 8, id: "create:wheat_flour" }, type: "item" }]
+			x: 12d
+			y: 4.5d
 		}
 	]
 }

@@ -2,10 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "create_8_estoque"
-	group: "7CC142C1A4DD18F1"
+	group: "0F3B64399E5502DB"
 	icon: { id: "create:packager" }
 	id: "09C78E68AF9B87C0"
-	order_index: 45
+	order_index: 19
 	quest_links: [ ]
 	quests: [
 		{
@@ -15,7 +15,7 @@
 			size: 1.5d
 			tasks: [{ id: "34FA2B28B3963504", type: "checkmark" }]
 			x: 0d
-			y: 2.25d
+			y: 3d
 		}
 		{
 			dependencies: ["1BBD0EA7BF194810"]
@@ -23,7 +23,7 @@
 			rewards: [{ id: "10F100F907C279B4", type: "xp", xp: 100 }, { id: "347CCF12B36F06AF", item: { count: 8, id: "create:cardboard" }, type: "item" }]
 			tasks: [{ id: "71EAEEA600A2F5C3", item: { count: 2, id: "create:redstone_link" }, type: "item" }]
 			x: 2d
-			y: 2.25d
+			y: 3d
 		}
 		{
 			dependencies: ["59BFFC947AD5A0F2"]
@@ -44,7 +44,7 @@
 			min_width: 220
 			tasks: [{ id: "1DF1807742F85E78", item: { count: 1, id: "create:packager" }, type: "item" }]
 			x: 4d
-			y: 3d
+			y: 3.75d
 		}
 		{
 			dependencies: ["6BC401F628D4F294"]
@@ -78,7 +78,7 @@
 			rewards: [{ id: "569E763C761B8D72", type: "xp", xp: 100 }]
 			tasks: [{ id: "247ECBCD019ABEC7", item: { count: 2, id: "create:stock_link" }, type: "item" }]
 			x: 6d
-			y: 4.5d
+			y: 5.25d
 		}
 		{
 			dependencies: ["43EF528EEF1DD9DA"]
@@ -89,7 +89,7 @@
 			min_width: 220
 			tasks: [{ id: "0E5A9FC8297254D3", item: { count: 1, id: "create:stock_ticker" }, type: "item" }]
 			x: 8d
-			y: 4.5d
+			y: 5.25d
 		}
 		{
 			dependencies: ["5DC3ABDE25A74521"]
@@ -108,7 +108,7 @@
 			size: 1.5d
 			tasks: [{ id: "210C146EE9A5A033", item: { count: 1, id: "create_connected:kinetic_battery" }, type: "item" }]
 			x: 0d
-			y: 8d
+			y: 9.5d
 		}
 		{
 			dependencies: ["6A6630ACF27A679D"]
@@ -116,7 +116,7 @@
 			rewards: [{ id: "7228DF29A1677B94", type: "xp", xp: 100 }]
 			tasks: [{ id: "072A9C9356DDCB2D", item: { count: 1, id: "create_connected:overstress_clutch" }, type: "item" }]
 			x: 2d
-			y: 6.5d
+			y: 8d
 		}
 		{
 			dependencies: ["6A6630ACF27A679D"]
@@ -126,7 +126,7 @@
 			optional: true
 			tasks: [{ id: "57CE4B86573FCCDF", item: { count: 1, id: "create_connected:six_way_gearbox" }, type: "item" }]
 			x: 2d
-			y: 8d
+			y: 9.5d
 		}
 		{
 			dependencies: ["6A6630ACF27A679D"]
@@ -136,7 +136,7 @@
 			size: 1.5d
 			tasks: [{ id: "6A9CB360085D7A43", item: { count: 1, id: "create_connected:item_silo" }, type: "item" }]
 			x: 2d
-			y: 9.5d
+			y: 11d
 		}
 		{
 			dependencies: ["5DEA5F9EAAAE52E1"]
@@ -144,7 +144,33 @@
 			rewards: [{ id: "2E62AED533B3F1B7", type: "xp", xp: 100 }, { id: "1974EA6EA480D5B9", item: { count: 1, id: "create:transmitter" }, type: "item" }]
 			tasks: [{ id: "216F7B6DD3306054", type: "checkmark" }]
 			x: 4d
-			y: 9.5d
+			y: 11d
+		}
+		{
+			dependencies: ["5DC3ABDE25A74521"]
+			id: "6DD3564B3E70EF0F"
+			rewards: [{ id: "08790B9E0DDD1A9F", type: "xp", xp: 100 }]
+			tasks: [{ id: "4965744BDE13AA7D", item: { count: 2, id: "create:package_frogport" }, type: "item" }]
+			x: 10d
+			y: 6d
+		}
+		{
+			dependencies: ["6DD3564B3E70EF0F"]
+			id: "5995BF02112027DD"
+			rewards: [{ id: "7ADB1431DB67B938", type: "xp", xp: 100 }]
+			tasks: [{ id: "469A70A43683615E", type: "checkmark" }]
+			x: 12d
+			y: 6d
+		}
+		{
+			dependencies: ["5995BF02112027DD"]
+			id: "5E245043E1AAB0AB"
+			rewards: [{ id: "425DE7A628F34418", type: "xp", xp: 500 }, { id: "65A204C317A32DBE", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "3D462FE16B5C28EE", item: { count: 8, id: "create:cardboard" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "56D482FF532709DC", type: "checkmark" }]
+			x: 14d
+			y: 6d
 		}
 	]
 }

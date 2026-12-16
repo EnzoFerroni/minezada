@@ -2,10 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "estruturas_raras"
-	group: "56FE4A3E1541BCA4"
+	group: "309DB6A33634EBC1"
 	icon: { id: "minecraft:netherite_sword" }
 	id: "4B88C71ACFD7D55E"
-	order_index: 28
+	order_index: 39
 	quest_links: [ ]
 	quests: [
 		{
@@ -132,6 +132,52 @@
 			tasks: [{ id: "07C9C15BC4775D61", structure: "dungeons_arise:plague_asylum", type: "structure" }]
 			x: 8d
 			y: 7d
+		}
+		{
+			dependencies: ["33993A261AD763B4"]
+			id: "1041FBAAE9A485C3"
+			rewards: [{ id: "7FC1956ECE794C68", type: "xp", xp: 60 }]
+			tasks: [{ id: "7F9B8A37DEAE3B89", type: "checkmark" }]
+			x: 2d
+			y: 11d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["1041FBAAE9A485C3"]
+			id: "16D83DBA586E7DF3"
+			rewards: [{ id: "4061C2AFAACF8FCB", type: "xp", xp: 60 }]
+			tasks: [{ id: "5AA518FE2C1477EA", structure: "formationsnether:blackstone_castle", type: "structure" }]
+			x: 4d
+			y: 11d
+		}
+		{
+			dependencies: ["33993A261AD763B4"]
+			id: "2E103DA74704E977"
+			rewards: [{ id: "4E57CDA1A685B5AE", type: "xp", xp: 60 }]
+			tasks: [{ id: "0B7CCE61B219E252", structure: "incendium:forbidden_castle", type: "structure" }]
+			x: 2d
+			y: 13.75d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["2E103DA74704E977"]
+			id: "7DB1CCA26CFDACA3"
+			rewards: [{ id: "7893F1B457216465", type: "xp", xp: 60 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "7602A346A4DABCFD", structure: "incendium:piglin_village", type: "structure" }]
+			x: 4d
+			y: 13d
+		}
+		{
+			dependencies: ["2E103DA74704E977"]
+			id: "0E437A9918A685BE"
+			rewards: [{ id: "214E09FC45E00669", type: "xp", xp: 60 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ advancement: "nova_structures:nether/find_donjon", criterion: "", id: "47FB3CBF4706EBC5", type: "advancement" }]
+			x: 4d
+			y: 14.5d
 		}
 	]
 }

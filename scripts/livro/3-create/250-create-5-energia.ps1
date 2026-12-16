@@ -125,4 +125,25 @@
         ''
         'Objetivo: fazer a perfuratriz.'
     ); p = 'create:shaft'; n = 4 }
+    @{ t = 'Montar o gerador'; depois = 'Acumulador'; item = 'createaddition:copper_spool'; q = 1; d = @(
+        'Ligue um &eeixo&r (&eW&r no item) de sua fonte de giro até o &ealternador&r.'
+        ''
+        'Coloque um &econector&r no alternador e outro em uma &efornalha elétrica&r (&aMekanism 1: base&r) a até 16 blocos de distância, e faça 1 &ecarretel de cobre&r (aperte &eR&r no item).'
+        ''
+        'Objetivo: 1 carretel de cobre.'
+    ) }
+    @{ t = 'Ligar no Mekanism'; depois = 'Montar o gerador'; d = @(
+        'Clique nos dois &econectores&r com o &ecarretel de cobre&r para ligar o fio, que leva até &e1.000 FE/t&r por até &e16 blocos&r.'
+        ''
+        'Ligue o giro no &ealternador&r (a 256 RPM gera &e360 FE/t&r) e veja a barra de &benergia&r subir na máquina do Mekanism.'
+        ''
+        'Clique em &aConcluir&r.'
+    ) }
+    @{ t = 'Testar a energia'; depois = 'Ligar no Mekanism'; marco = $true; sub = 'Create no Mekanism'; item = 'minecraft:iron_ingot'; q = 8; d = @(
+        'Coloque 8 &eferros brutos&r na &efornalha elétrica&r ligada ao &ealternador&r, sem carvão na máquina.'
+        ''
+        'Retire os lingotes assados apenas com a &benergia&r vinda do Create para confirmar a ponte funcionando.'
+        ''
+        'Objetivo: 8 lingotes de ferro.'
+    ); p = 'createaddition:large_connector'; n = 2 }
 ) }

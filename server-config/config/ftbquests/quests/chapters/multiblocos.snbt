@@ -16,7 +16,7 @@
 			min_width: 220
 			tasks: [{ id: "498C8B34CA329926", type: "checkmark" }]
 			x: 0d
-			y: 3d
+			y: 3.75d
 		}
 		{
 			dependencies: ["3B8BB4D6F953D147"]
@@ -38,7 +38,7 @@
 			min_width: 220
 			tasks: [{ id: "5C1A697FB169A159", item: { count: 2, id: "mekanism:dynamic_valve" }, type: "item" }]
 			x: 2d
-			y: 3.75d
+			y: 5.25d
 		}
 		{
 			dependencies: ["5A77309C9D3AFA3E"]
@@ -49,7 +49,7 @@
 			min_width: 220
 			tasks: [{ id: "3AF7571436A0481A", item: { count: 2, id: "mekanism:boiler_valve" }, type: "item" }]
 			x: 4d
-			y: 3.75d
+			y: 5.25d
 		}
 		{
 			dependencies: ["22ADAA5B390B756B"]
@@ -57,7 +57,7 @@
 			rewards: [{ id: "0F1E1FE449D0C2C8", type: "xp", xp: 100 }, { id: "318C8BFC9B4EDC6F", item: { count: 1, id: "mekanism:pressure_disperser" }, type: "item" }]
 			tasks: [{ id: "568FFF4412EB4EBC", item: { count: 1, id: "mekanism:superheating_element" }, type: "item" }]
 			x: 6d
-			y: 3.75d
+			y: 5.25d
 		}
 		{
 			dependencies: ["5A1EC64B43558051"]
@@ -67,7 +67,7 @@
 			optional: true
 			tasks: [{ id: "3212BA17D4D97708", item: { count: 1, id: "mekanism:resistive_heater" }, type: "item" }]
 			x: 8d
-			y: 1.5d
+			y: 3d
 		}
 		{
 			dependencies: ["5A1EC64B43558051"]
@@ -78,7 +78,7 @@
 			min_width: 220
 			tasks: [{ id: "68C0CF963973055F", item: { count: 1, id: "mekanismgenerators:turbine_rotor" }, type: "item" }]
 			x: 8d
-			y: 4.5d
+			y: 6d
 		}
 		{
 			dependencies: ["6650C018631AF305"]
@@ -86,7 +86,7 @@
 			rewards: [{ id: "450101835906599B", type: "xp", xp: 100 }, { id: "1614D684038083B2", item: { count: 2, id: "mekanismgenerators:turbine_valve" }, type: "item" }]
 			tasks: [{ id: "491AA9ADFDE2B75D", item: { count: 1, id: "mekanismgenerators:rotational_complex" }, type: "item" }]
 			x: 10d
-			y: 4.5d
+			y: 6d
 		}
 		{
 			dependencies: ["7EB35CFEFB3A52D3"]
@@ -94,7 +94,7 @@
 			rewards: [{ id: "51D2C859D38DEC58", type: "xp", xp: 100 }]
 			tasks: [{ id: "766A8CCE6BE79339", item: { count: 8, id: "mekanismgenerators:turbine_vent" }, type: "item" }]
 			x: 12d
-			y: 4.5d
+			y: 6d
 		}
 		{
 			dependencies: ["50F16AAD0D6ED465"]
@@ -105,7 +105,7 @@
 			min_width: 220
 			tasks: [{ id: "16F9E8479D1BBB90", item: { count: 2, id: "mekanism:induction_port" }, type: "item" }]
 			x: 14d
-			y: 4.5d
+			y: 6d
 		}
 		{
 			dependencies: ["5AB571FAE9D36514"]
@@ -113,7 +113,7 @@
 			rewards: [{ id: "4FC7F3EED6C739DA", type: "xp", xp: 100 }]
 			tasks: [{ id: "6C243BAF6B9B5169", item: { count: 1, id: "mekanism:basic_induction_provider" }, type: "item" }]
 			x: 16d
-			y: 4.5d
+			y: 6d
 		}
 		{
 			dependencies: ["5214DEF359B22DB7"]
@@ -124,7 +124,7 @@
 			min_width: 220
 			tasks: [{ id: "36E95E000C425EA7", item: { count: 4, id: "mekanismgenerators:fission_reactor_port" }, type: "item" }]
 			x: 18d
-			y: 4.5d
+			y: 6d
 		}
 		{
 			dependencies: ["117111D32489D32E"]
@@ -134,7 +134,7 @@
 			optional: true
 			tasks: [{ id: "30C08EBFD5181870", item: { count: 8, id: "mekanismgenerators:reactor_glass" }, type: "item" }]
 			x: 20d
-			y: 3d
+			y: 4.5d
 		}
 		{
 			dependencies: ["117111D32489D32E"]
@@ -142,7 +142,7 @@
 			rewards: [{ id: "62A974F5CCBB4A58", type: "xp", xp: 100 }]
 			tasks: [{ id: "6AC63F5976C3BE08", item: { count: 1, id: "mekanismgenerators:control_rod_assembly" }, type: "item" }]
 			x: 20d
-			y: 5.25d
+			y: 6.75d
 		}
 		{
 			dependencies: ["7E2AA2C3047390E3"]
@@ -152,7 +152,7 @@
 			optional: true
 			tasks: [{ id: "5237186530F21F53", item: { count: 1, id: "mekanism:geiger_counter" }, type: "item" }]
 			x: 22d
-			y: 4.5d
+			y: 6d
 		}
 		{
 			dependencies: ["7E2AA2C3047390E3"]
@@ -163,7 +163,15 @@
 			min_width: 220
 			tasks: [{ id: "3FE44D86C8376E61", item: { count: 4, id: "mekanism:radioactive_waste_barrel" }, type: "item" }]
 			x: 22d
-			y: 6d
+			y: 7.5d
+		}
+		{
+			dependencies: ["3B8BB4D6F953D147"]
+			id: "1EB27C4C2B4D01BD"
+			rewards: [{ id: "6AD5BACFA7CB0F17", type: "xp", xp: 100 }]
+			tasks: [{ id: "4220EBD3CFB6238D", type: "checkmark" }]
+			x: 2d
+			y: 1.5d
 		}
 	]
 }

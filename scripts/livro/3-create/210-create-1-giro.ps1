@@ -106,4 +106,27 @@
         ''
         'Objetivo: fazer uma embreagem.'
     ) }
+    @{ t = 'Montar a força'; depois = 'Stress'; item = 'create:large_cogwheel'; q = 2; d = @(
+        'Coloque a &eroda d''água&r (&eW&r no item) em água corrente e estenda o giro com um &eeixo&r (&eW&r no item).'
+        ''
+        'Para dobrar a velocidade, encaixe uma &eengrenagem grande&r (&eW&r no item) na diagonal de uma &eengrenagem&r pequena, passando da grande para a pequena.'
+        ''
+        'Aperte &eR&r na engrenagem grande para ver a receita.'
+        ''
+        'Objetivo: 2 engrenagens grandes.'
+    ) }
+    @{ t = 'Ligar a transmissão'; depois = 'Montar a força'; d = @(
+        'Use uma &ecaixa de engrenagens&r (&eW&r no item) para fazer curva de 90 graus até a bancada da oficina e conecte o &emedidor de stress&r (&eW&r no item) na linha.'
+        ''
+        'Confirme que a água gira a roda e todas as engrenagens giram juntas sem parar.'
+        ''
+        'Clique em &aConcluir&r.'
+    ) }
+    @{ t = 'Testar a oficina'; depois = 'Ligar a transmissão'; marco = $true; sub = 'Projeto da oficina'; item = 'create:speedometer'; q = 1; d = @(
+        'Coloque o &evelocímetro&r (&eW&r no item; aperte &eR&r para ver a receita) depois da troca de engrenagens.'
+        ''
+        'Com os &eóculos de engenheiro&r, olhe os dois medidores para confirmar que o giro dobrou em RPM e que o esforço está abaixo do limite.'
+        ''
+        'Objetivo: fazer 1 velocímetro.'
+    ); p = 'create:shaft'; n = 8 }
 ) }

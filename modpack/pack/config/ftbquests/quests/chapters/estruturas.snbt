@@ -1,11 +1,11 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "vilas_e_ruinas"
-	group: "2BD55006ADEF2968"
+	filename: "estruturas"
+	group: "309DB6A33634EBC1"
 	icon: { id: "minecraft:bell" }
 	id: "421A02C2DFE727B7"
-	order_index: 19
+	order_index: 38
 	quest_links: [ ]
 	quests: [
 		{
@@ -16,7 +16,7 @@
 			min_width: 220
 			tasks: [{ id: "3C6F872C128B95F2", type: "checkmark" }]
 			x: 0d
-			y: 3d
+			y: 2.25d
 		}
 		{
 			dependencies: ["6D5E864441F67FE3"]
@@ -67,7 +67,7 @@
 			size: 1.5d
 			tasks: [{ id: "26B54BE8B7121308", structure: "structory_towers:wizard_tower", type: "structure" }]
 			x: 2d
-			y: 4.5d
+			y: 3.75d
 		}
 		{
 			dependencies: ["2BEDE7C4AEFC5ABF"]
@@ -75,7 +75,7 @@
 			rewards: [{ id: "2DF7B8D4C5BAAA47", type: "xp", xp: 30 }]
 			tasks: [{ id: "35917D14936DFDD4", structure: "explorify:campsite", type: "structure" }]
 			x: 4d
-			y: 3.75d
+			y: 3.0d
 		}
 		{
 			dependencies: ["2BEDE7C4AEFC5ABF"]
@@ -83,7 +83,7 @@
 			rewards: [{ id: "2E13B6C59C0CCE76", type: "xp", xp: 30 }]
 			tasks: [{ id: "6722481BCAA2CA2C", structure: "structory:old_manor", type: "structure" }]
 			x: 4d
-			y: 6d
+			y: 4.5d
 		}
 		{
 			dependencies: ["26E7AC659E8C7E0E"]
@@ -93,7 +93,7 @@
 			optional: true
 			tasks: [{ id: "0A65753F279E1FFC", structure: "structory:graveyard", type: "structure" }]
 			x: 6d
-			y: 6d
+			y: 4.5d
 		}
 		{
 			dependencies: ["394247738FB30054"]
@@ -103,15 +103,7 @@
 			optional: true
 			tasks: [{ id: "14FF951C1F66AFB6", structure: "explorify:mausoleum", type: "structure" }]
 			x: 6d
-			y: 3d
-		}
-		{
-			dependencies: ["394247738FB30054"]
-			id: "2CFD320264430E6D"
-			rewards: [{ id: "4006512EC5B65910", type: "xp", xp: 30 }]
-			tasks: [{ advancement: "galosphere:adventure/find_forgotten_ruins", criterion: "", id: "27487081839E8A0C", type: "advancement" }]
-			x: 6d
-			y: 4.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["6D5E864441F67FE3"]
@@ -121,7 +113,37 @@
 			size: 1.5d
 			tasks: [{ id: "3C119A25C41A764D", structure: "betteroceanmonuments:ocean_monument", type: "structure" }]
 			x: 2d
+			y: 0.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["6D5E864441F67FE3"]
+			id: "0605C375A867947E"
+			rewards: [{ id: "70A45AEA69D5BD2A", type: "xp", xp: 30 }]
+			tasks: [{ id: "3BD946A666BC3834", type: "checkmark" }]
+			x: 3.5d
 			y: 0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["6D5E864441F67FE3"]
+			id: "7D9C14117A40C07E"
+			rewards: [{ id: "454A4F0E5745D9D3", type: "xp", xp: 30 }]
+			tasks: [{ id: "3EF6C8CB1D3F8280", structure: "minecraft:mansion", type: "structure" }]
+			x: 5d
+			y: 0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["6D5E864441F67FE3"]
+			id: "7E43CEFFCC4BB081"
+			rewards: [{ id: "625887AACDD664AC", type: "xp", xp: 30 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "397D0CFEF9E4549C", structure: "ribbits:ribbit_village", type: "structure" }]
+			x: 6.5d
+			y: 0d
+			hide_dependency_lines: true
 		}
 	]
 }

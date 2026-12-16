@@ -610,6 +610,13 @@
 	quest.4C24B4F488A34F95.quest_desc: ["A &ecaixa de correia&r leva o giro para os lados sem engrenagem. Coloque duas ou mais encostadas em linha para passar a rotação.", "", "Use a &echave inglesa&r para girar uma delas em 90 graus. A versão ajustável muda a velocidade com redstone.", "", "Objetivo: 2 caixas de correia."]
 	quest.3B3A6C9AB74DB911.title: "Embreagem e câmbio"
 	quest.3B3A6C9AB74DB911.quest_desc: ["A &eembreagem&r corta o giro ao receber sinal de redstone, servindo para ligar e desligar uma parte da rede.", "", "Já o &ecâmbio&r inverte o sentido do giro com redstone, útil para portas e elevadores que sobem e descem.", "", "Objetivo: fazer uma embreagem."]
+	quest.7E0407D29C7C106D.title: "Montar a força"
+	quest.7E0407D29C7C106D.quest_desc: ["Coloque a &eroda d'água&r (&eW&r no item) em água corrente e estenda o giro com um &eeixo&r (&eW&r no item).", "", "Para dobrar a velocidade, encaixe uma &eengrenagem grande&r (&eW&r no item) na diagonal de uma &eengrenagem&r pequena, passando da grande para a pequena.", "", "Aperte &eR&r na engrenagem grande para ver a receita.", "", "Objetivo: 2 engrenagens grandes."]
+	quest.755B72DD960B325A.title: "Ligar a transmissão"
+	quest.755B72DD960B325A.quest_desc: ["Use uma &ecaixa de engrenagens&r (&eW&r no item) para fazer curva de 90 graus até a bancada da oficina e conecte o &emedidor de stress&r (&eW&r no item) na linha.", "", "Confirme que a água gira a roda e todas as engrenagens giram juntas sem parar.", "", "Clique em &aConcluir&r."]
+	quest.1404478A3FC34667.title: "Testar a oficina"
+	quest.1404478A3FC34667.quest_subtitle: "Projeto da oficina"
+	quest.1404478A3FC34667.quest_desc: ["Coloque o &evelocímetro&r (&eW&r no item; aperte &eR&r para ver a receita) depois da troca de engrenagens.", "", "Com os &eóculos de engenheiro&r, olhe os dois medidores para confirmar que o giro dobrou em RPM e que o esforço está abaixo do limite.", "", "Objetivo: fazer 1 velocímetro."]
 	chapter.5857663DCAC25A7E.title: "Create 2: fábrica"
 	chapter.5857663DCAC25A7E.chapter_subtitle: ["Máquinas para processar, mover itens e automatizar", "Comece quando tiver ferro"]
 	quest.7C462A98B72B51B6.title: "Primeiras máquinas"
@@ -656,6 +663,13 @@
 	quest.5F9C011E549AB5C9.title: "Canhão de esquemas"
 	quest.5F9C011E549AB5C9.quest_subtitle: "Construir sozinho"
 	quest.5F9C011E549AB5C9.quest_desc: ["O &ecanhão de esquemas&r constrói o esquema inteiro sozinho, usando os blocos guardados em um baú colocado ao lado dele.", "", "Coloque o esquema já posicionado dentro do canhão, abasteça com &epólvora&r e inicie a construção.", "", "Objetivo: fazer um canhão de esquemas."]
+	quest.7E78049B597D0BAC.title: "Montar a moagem"
+	quest.7E78049B597D0BAC.quest_desc: ["Coloque o &emoedor&r (&eW&r no item) e estenda uma &eesteira&r (&eW&r no item) entre dois &eeixos&r (&eW&r no item) encostada ao lado dele.", "", "Ponha um &efunil&r (&eW&r no item) na lateral do moedor virado para a esteira para puxar o que for moído.", "", "Clique em &aConcluir&r."]
+	quest.3325F3B221DD9947.title: "Ligar a moagem"
+	quest.3325F3B221DD9947.quest_desc: ["Ligue o giro em uma &eengrenagem&r na lateral do &emoedor&r e em um dos &eeixos&r da &eesteira&r.", "", "Confira se a esteira puxa para fora do funil: ela extrai conforme o sentido em que gira.", "", "Clique em &aConcluir&r."]
+	quest.7185B7C51B6832F1.title: "Testar a farinha"
+	quest.7185B7C51B6832F1.quest_subtitle: "Projeto de moagem"
+	quest.7185B7C51B6832F1.quest_desc: ["Jogue &etrigo&r por cima do &emoedor&r ligado e acompanhe o pó saindo pelo &efunil&r até o fim da &eesteira&r.", "", "Pegue a &efarinha de trigo&r da esteira com a mão vazia para concluir o teste.", "", "Objetivo: 8 farinhas de trigo."]
 	chapter.3F6243A6BBBFEB48.title: "Create 3: latão"
 	chapter.3F6243A6BBBFEB48.chapter_subtitle: ["Ligas aquecidas e automação avançada", "Comece depois de ir ao Nether"]
 	quest.0892D669EF6B9A9B.title: "Latão e precisão"
@@ -701,6 +715,13 @@
 	quest.26B61BF733550689.title: "Recursos sem minerar"
 	quest.26B61BF733550689.quest_subtitle: "Ultimate Factory"
 	quest.26B61BF733550689.quest_desc: ["O &eUltimate Factory&r adiciona receitas às máquinas do Create: no &emisturador&r, 1 netherrack, 1 sílex e lava fazem &eRedstone&r; 2 carvões e 1 pó de blaze viram 3 &ePólvoras&r.", "", "Na &eprensa&r sobre bacia aquecida, 9 blocos de carvão e lava têm 30% de chance de virar 1 &eDiamante&r. Aperte &eU&r em uma máquina no JEI para ver outras.", "", "Clique em &aConcluir&r."]
+	quest.41F10CD8AA98733D.title: "Montar a fundição"
+	quest.41F10CD8AA98733D.quest_desc: ["Ponha o &equeimador de blaze&r (&eW&r no item) no chão, a &ebacia&r (&eW&r no item) em cima dele e o &emisturador&r (&eW&r no item) dois blocos acima da bacia.", "", "Ao lado e um bloco abaixo da bacia, coloque um &edepósito&r (&eW&r no item) ou baú para receber a saída automática.", "", "Clique em &aConcluir&r."]
+	quest.3D5CA2A44167E304.title: "Ligar o braço"
+	quest.3D5CA2A44167E304.quest_desc: ["Com o &ebraço mecânico&r (&eW&r no item) na mão, clique em um baú de combustível para entrada azul e no &equeimador de blaze&r para saída laranja antes de colocar o braço no chão.", "", "Ligue o giro no braço e no &emisturador&r.", "", "Clique em &aConcluir&r."]
+	quest.629CA1B873B29073.title: "Testar a liga"
+	quest.629CA1B873B29073.quest_subtitle: "Projeto de latão"
+	quest.629CA1B873B29073.quest_desc: ["Ponha carvão no baú de entrada para o braço alimentar o &equeimador de blaze&r e coloque cobre e zinco na &ebacia&r.", "", "Aperte &eR&r no lingote para conferir a proporção e recolha o &elatão&r na saída.", "", "Objetivo: 8 lingotes de latão."]
 	chapter.02BBF7D0EFCFECA3.title: "Create 4: vapor"
 	chapter.02BBF7D0EFCFECA3.chapter_subtitle: ["Fluidos, vapor, velas especiais e encantamento com XP", "Comece depois de ir ao Nether"]
 	quest.16DD7A9FEEB83380.title: "Líquidos e vapor"
@@ -742,6 +763,13 @@
 	quest.6B458A724FAA83E6.quest_desc: ["A &eforja de blaze&r junta encantamentos em itens e também faz receitas especiais usando &bXP líquido&r.", "", "Para conferir as combinações possíveis, procure no JEI apertando &eR&r em cima do item.", "", "Objetivo: fazer a forja de blaze."]
 	quest.4FDEF835250CDDCE.title: "Impressora"
 	quest.4FDEF835250CDDCE.quest_desc: ["A &eimpressora&r permite copiar livros encantados e livros escritos consumindo &bXP líquido&r no processo.", "", "Ela é opcional, mas facilita muito quando você precisa duplicar bons encantamentos.", "", "Objetivo: fazer a impressora."]
+	quest.5341CB8B55350C3D.title: "Montar a caldeira"
+	quest.5341CB8B55350C3D.quest_desc: ["Junte pelo menos 4 &etanques&r (&eW&r no item) em cima de &equeimadores de blaze&r (&eW&r no item).", "", "Prenda o &emotor a vapor&r (&eW&r no item) na lateral do tanque e clique nele com um &eeixo&r (&eW&r no item) para criar a saída de giro.", "", "Clique em &aConcluir&r."]
+	quest.6A973D6D9474F01A.title: "Ligar a água"
+	quest.6A973D6D9474F01A.quest_desc: ["Ligue &ecanos&r (&eW&r no item) com uma &ebomba&r (&eW&r no item) de uma fonte de &bágua&r até o &etanque&r, com a seta apontando para dentro.", "", "Alimente os queimadores e dê giro na bomba para a &bágua&r entrar na caldeira.", "", "Clique em &aConcluir&r."]
+	quest.043402CEA5EFE673.title: "Testar o vapor"
+	quest.043402CEA5EFE673.quest_subtitle: "Projeto a vapor"
+	quest.043402CEA5EFE673.quest_desc: ["Faça 1 &eapito a vapor&r (&eW&r no item; aperte &eR&r para ver a receita) e coloque no &etanque&r.", "", "Olhe o nível da caldeira com os &eóculos de engenheiro&r, mande redstone no apito para ele tocar e confira o eixo do motor girando.", "", "Objetivo: 1 apito a vapor."]
 	chapter.1583A81749C7918F.title: "Create 5: energia"
 	chapter.1583A81749C7918F.chapter_subtitle: ["Energia elétrica, motores a diesel e minério infinito", "Comece depois de ir ao Nether"]
 	quest.047025B1EE2634F3.title: "Giro vira energia"
@@ -785,6 +813,13 @@
 	quest.39D969140E03999C.title: "Perfuratriz"
 	quest.39D969140E03999C.quest_subtitle: "Tirar minério"
 	quest.39D969140E03999C.quest_desc: ["A &eperfuratriz&r fica em cima de um veio e exige crafters mecânicos e peças dos capítulos &aCreate 3: latão&r e &aCreate 4: vapor&r.", "", "Coloque uma broca nela, ligue o giro e extraia os minérios pela saída. Veja no Ponder (&eW&r no item) como montar.", "", "Objetivo: fazer a perfuratriz."]
+	quest.1249BFE3762FFB68.title: "Montar o gerador"
+	quest.1249BFE3762FFB68.quest_desc: ["Ligue um &eeixo&r (&eW&r no item) de sua fonte de giro até o &ealternador&r.", "", "Coloque um &econector&r no alternador e outro em uma &efornalha elétrica&r (&aMekanism 1: base&r) a até 16 blocos de distância, e faça 1 &ecarretel de cobre&r (aperte &eR&r no item).", "", "Objetivo: 1 carretel de cobre."]
+	quest.77EDCB8916D40CFB.title: "Ligar no Mekanism"
+	quest.77EDCB8916D40CFB.quest_desc: ["Clique nos dois &econectores&r com o &ecarretel de cobre&r para ligar o fio, que leva até &e1.000 FE/t&r por até &e16 blocos&r.", "", "Ligue o giro no &ealternador&r (a 256 RPM gera &e360 FE/t&r) e veja a barra de &benergia&r subir na máquina do Mekanism.", "", "Clique em &aConcluir&r."]
+	quest.7A9510615872BAF7.title: "Testar a energia"
+	quest.7A9510615872BAF7.quest_subtitle: "Create no Mekanism"
+	quest.7A9510615872BAF7.quest_desc: ["Coloque 8 &eferros brutos&r na &efornalha elétrica&r ligada ao &ealternador&r, sem carvão na máquina.", "", "Retire os lingotes assados apenas com a &benergia&r vinda do Create para confirmar a ponte funcionando.", "", "Objetivo: 8 lingotes de ferro."]
 	chapter.687CBEE7D127295C.title: "Create 6: viagens"
 	chapter.687CBEE7D127295C.chapter_subtitle: ["Trens, tubos rápidos e veículos que voam com o Create", "Comece depois de ir ao Nether"]
 	quest.73BA4C8267ED7E21.title: "Linhas de trem"
@@ -828,6 +863,13 @@
 	quest.547F60397016055A.quest_desc: ["Com o &eAeronautics&r, as construções feitas no Create podem voar como dirigíveis, aviões, barcos e carros.", "", "Você monta o veículo com blocos comuns do mod e ele passa a andar sozinho do jeito do Create.", "", "Clique em &aConcluir&r."]
 	quest.11A59F8FC0E00C85.title: "Primeiro veículo"
 	quest.11A59F8FC0E00C85.quest_desc: ["Monte um veículo pequeno seguindo o &ePonder&r para testar como tudo funciona na prática.", "", "Depois de montar o primeiro veículo, faça o teste em campo aberto, bem longe de construções.", "", "Clique em &aConcluir&r."]
+	quest.5385A589173C3915.title: "Montar a ferrovia"
+	quest.5385A589173C3915.quest_desc: ["Estenda &etrilhos&r (&eW&r no item) ligando dois pontos da base sem curvas fechadas demais.", "", "Coloque uma &eestação&r (&eW&r no item) perto do trilho em cada ponta, com nomes diferentes e observando a seta de direção de entrada.", "", "Clique em &aConcluir&r."]
+	quest.1CB3A3623534E336.title: "Ligar o trem"
+	quest.1CB3A3623534E336.quest_desc: ["Em uma &eestação&r, entre no modo de montagem, aplique &erevestimento de trem&r no trilho, cole os blocos com &esuper cola&r (&eW&r no item) e coloque os &econtroles&r (&eW&r no item).", "", "Ponha um bicho sentado ou queimador de blaze na frente dos controles e confirme a montagem.", "", "Clique em &aConcluir&r."]
+	quest.28165EBBABBD7AEB.title: "Testar a linha"
+	quest.28165EBBABBD7AEB.quest_subtitle: "Projeto ferroviário"
+	quest.28165EBBABBD7AEB.quest_desc: ["Configure o &ehorário&r (&eW&r no item) com as duas estações e entregue ao maquinista nos &econtroles&r.", "", "Acompanhe o trem viajando sozinho entre os dois pontos para confirmar as &e2 estações&r ativas na linha.", "", "Objetivo: 2 estações de trem."]
 	chapter.5271541F48637450.title: "Create 7: trajes"
 	chapter.5271541F48637450.chapter_subtitle: ["Equipamentos, trajes e esquemas do Create", "Comece depois de ir ao Nether"]
 	quest.078FCB844339FE00.title: "Trajes e ferramentas"
@@ -866,6 +908,13 @@
 	quest.07F95DF54233143C.quest_desc: ["&cA receita pede um Elytra, do End.&r O &ejetpack&r é feito a partir do tanque de ar de cobre, usa ar comprimido para voar e enche como o tanque normal. Aperte &eR&r no JEI para ver a receita.", "", "Com o jetpack cheio no peito, segure &eEspaço&r no ar para subir e veja em &eControles&r a tecla do modo pairar.", "", "Objetivo: fazer o jetpack."]
 	quest.06090F838D84D3BD.title: "Jetpack de netherita"
 	quest.06090F838D84D3BD.quest_desc: ["O &ejetpack de netherita&r é uma melhoria que aguenta mais ar comprimido e protege como o peitoral de netherita.", "", "Objetivo: fazer o jetpack de netherita."]
+	quest.04F3BB41A22C01A9.title: "Montar a estação"
+	quest.04F3BB41A22C01A9.quest_desc: ["Puxe um &eeixo&r (&eW&r no item) de uma fonte de giro até um canto acessível da base.", "", "Coloque o &etanque de ar&r no chão encostado nesse eixo para preparar a recarga.", "", "Clique em &aConcluir&r."]
+	quest.46EF2443D52BF521.title: "Ligar o enchimento"
+	quest.46EF2443D52BF521.quest_desc: ["Deixe o &eeixo&r girar até encher o &etanque de ar&r colocado no chão.", "", "Retire o tanque cheio, vista ele no peitoral e equipe o &ecapacete de mergulho&r na cabeça.", "", "Clique em &aConcluir&r."]
+	quest.49E317A5DDB8905F.title: "Testar o mergulho"
+	quest.49E317A5DDB8905F.quest_subtitle: "Projeto de mergulho"
+	quest.49E317A5DDB8905F.quest_desc: ["Faça as &ebotas de mergulho&r (aperte &eR&r no item) para completar o traje e calce nos pés.", "", "Mergulhe em água funda para confirmar que você respira embaixo d'água e caminha no fundo sem boiar.", "", "Objetivo: 1 par de botas de mergulho de cobre."]
 	chapter.09C78E68AF9B87C0.title: "Create 8: estoque"
 	chapter.09C78E68AF9B87C0.chapter_subtitle: ["Logística com pacotes, estoque à vista e peças extras", "Comece depois de ir ao Nether"]
 	quest.1BBD0EA7BF194810.title: "Logística"
@@ -903,6 +952,13 @@
 	quest.5DEA5F9EAAAE52E1.quest_desc: ["O &esilo&r guarda muitos itens empilhando na vertical. Já o &evaso de fluido&r guarda líquidos em grande quantidade na horizontal.", "", "Aperte &eR&r no item para ver a receita.", "", "Objetivo: fazer o silo de itens."]
 	quest.490988080582CFB7.title: "Controle sem fio"
 	quest.490988080582CFB7.quest_desc: ["Para ter uma &ealavanca ligada&r sem fio, faça o &etransmissor ligado&r, aperte &eR&r nele no JEI e clique com o botão direito em uma alavanca ou botão no mundo.", "", "Coloque dois itens nos encaixes para combinar a frequência com a &eligação de redstone&r.", "", "Clique em &aConcluir&r."]
+	quest.6DD3564B3E70EF0F.title: "Montar os pontos"
+	quest.6DD3564B3E70EF0F.quest_desc: ["Prenda o &eempacotador&r (&eW&r no item) e o &elink de estoque&r (&eW&r no item) em um baú com itens.", "", "Ligue duas &ecorrentes transportadoras&r (&eW&r no item) com uma corrente de ferro e ponha 2 &esapos-porto&r (&eW&r no item): um sobre o empacotador e outro sobre um baú vazio de destino.", "", "Objetivo: 2 sapos-porto."]
+	quest.5995BF02112027DD.title: "Ligar os endereços"
+	quest.5995BF02112027DD.quest_desc: ["Dê um nome diferente em cada &esapo-porto&r e gire uma &ecorrente transportadora&r com seu eixo.", "", "Ligue o &epainel de estoque&r (&eW&r no item) ao &elink de estoque&r com um &equeimador de blaze&r (&eW&r no item) ou bicho sentado na frente.", "", "Clique em &aConcluir&r."]
+	quest.5E245043E1AAB0AB.title: "Testar a entrega"
+	quest.5E245043E1AAB0AB.quest_subtitle: "Projeto de entregas"
+	quest.5E245043E1AAB0AB.quest_desc: ["Peça um item pelo &epainel de estoque&r escrevendo o endereço do &esapo-porto&r de destino.", "", "Veja o pacote atravessar a corrente e pegue ele fechado no baú de destino (sem empacotador embaixo) para comprovar a entrega.", "", "Clique em &aConcluir&r."]
 	chapter.4C61EA718945886A.title: "Mekanism 1: base"
 	chapter.4C61EA718945886A.chapter_subtitle: ["Primeiras máquinas, cabos e geradores de energia", "Comece quando tiver diamante"]
 	quest.0AC3BC569A4CB669.title: "Sobre o Mekanism"
@@ -1086,6 +1142,8 @@
 	quest.6BEE828AD39214ED.title: "Resíduo e partida"
 	quest.6BEE828AD39214ED.quest_subtitle: "Fim do projeto"
 	quest.6BEE828AD39214ED.quest_desc: ["Ligue a saída de resíduo em &ebarris de resíduos radioativos&r: cada barril guarda &b512.000 mB&r e dissipa &b1 mB por segundo&r.", "", "Encha o reator de &bágua&r do tanque (20.000 mB/t por 1 mB/t de queima), ponha o &bcombustível físsil&r na segunda porta de &eEntrada&r, ligue o vapor na turbina e dê partida na taxa padrão de &e0,1 mB/t&r.", "", "Meta medida: temperatura firme abaixo de &e1.200 K&r e dano em &a0%&r.", "", "Objetivo: 4 barris de resíduos radioativos."]
+	quest.1EB27C4C2B4D01BD.title: "Prévia no JEI"
+	quest.1EB27C4C2B4D01BD.quest_desc: ["O &eJust Enough Mekanism Multiblocks&r mostra no &eJEI&r o formato dos multiblocos antes de você construir.", "", "Passe o mouse sobre a carcaça ou o bloco da estrutura no &eJEI&r (tanque, caldeira, turbina, matriz ou reator) e aperte &eR&r para abrir a prévia.", "", "Confira o desenho antes de posicionar as peças deste capítulo. Clique em &aConcluir&r."]
 	chapter.3542CE6AE7A5D064.title: "Tinkers 1: forja"
 	chapter.3542CE6AE7A5D064.chapter_subtitle: ["Monte ferramentas por partes e derreta metais na fundição", "Comece quando tiver ferro"]
 	quest.7331C590B886BEF5.title: "Introdução ao Tinkers"

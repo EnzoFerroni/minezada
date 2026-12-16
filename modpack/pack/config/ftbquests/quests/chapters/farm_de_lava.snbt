@@ -1,18 +1,18 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "lava_sem_fim"
-	group: "7CC142C1A4DD18F1"
+	filename: "farm_de_lava"
+	group: "5579EA1D94B1285C"
 	icon: { id: "minecraft:lava_bucket" }
 	id: "7E5189C4E84DB947"
-	order_index: 46
+	order_index: 34
 	quest_links: [
-		{ id: "7131D9F814D17621", linked_quest: "531AFD0568A9BECA", x: 20d, y: 7.5d }
+		{ id: "6CFCE1FE05BB67FD", linked_quest: "531AFD0568A9BECA", x: 20d, y: 7.5d }
 	]
 	quests: [
 		{
 			id: "2532BACF891BAFE7"
-			rewards: [{ id: "1DD90C5EE917E2F6", type: "xp", xp: 500 }, { id: "6703C651514DB9E7", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "1B56C81CC69CCD55", item: { count: 2, id: "minecraft:cauldron" }, type: "item" }]
+			rewards: [{ id: "1DD90C5EE917E2F6", type: "xp", xp: 500 }, { id: "6703C651514DB9E7", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "1B56C81CC69CCD55", item: { count: 2, id: "minecraft:cauldron" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "47D2D6DD51556AB9", type: "checkmark" }]
@@ -30,7 +30,7 @@
 		{
 			dependencies: ["2532BACF891BAFE7"]
 			id: "57844E5C7C36F8C0"
-			rewards: [{ id: "332CFAF1175C8483", type: "xp", xp: 500 }, { id: "26D67BB970E7CD11", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "75FE8C79038518ED", item: { count: 8, id: "minecraft:dripstone_block" }, type: "item" }]
+			rewards: [{ id: "332CFAF1175C8483", type: "xp", xp: 500 }, { id: "26D67BB970E7CD11", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "75FE8C79038518ED", item: { count: 8, id: "minecraft:dripstone_block" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "354A51B634C62595", item: { count: 16, id: "minecraft:pointed_dripstone" }, type: "item" }]
@@ -56,7 +56,7 @@
 		{
 			dependencies: ["579C1D3476B0B6CA"]
 			id: "10357056F60D1616"
-			rewards: [{ id: "113494FC8C8ECCF0", type: "xp", xp: 500 }, { id: "3EFE1F10BF2A10D8", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "7931540E63D78A8A", item: { count: 8, id: "create:fluid_pipe" }, type: "item" }]
+			rewards: [{ id: "113494FC8C8ECCF0", type: "xp", xp: 500 }, { id: "3EFE1F10BF2A10D8", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "7931540E63D78A8A", item: { count: 8, id: "create:fluid_pipe" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "50866BD93A800F38", item: { count: 4, id: "create:fluid_tank" }, type: "item" }]
@@ -86,7 +86,7 @@
 		{
 			dependencies: ["10357056F60D1616"]
 			id: "048D0E865FDC3705"
-			rewards: [{ id: "230D7419A85C97AD", type: "xp", xp: 500 }, { id: "01C0C19E0ED8DD3B", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "1D946ADB5253F2CA", item: { count: 4, id: "create:fluid_tank" }, type: "item" }]
+			rewards: [{ id: "230D7419A85C97AD", type: "xp", xp: 500 }, { id: "01C0C19E0ED8DD3B", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "1D946ADB5253F2CA", item: { count: 4, id: "create:fluid_tank" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "7F58A38249057174", item: { count: 9, id: "create:empty_blaze_burner" }, type: "item" }]
@@ -112,7 +112,7 @@
 		{
 			dependencies: ["7DB1C700A40A49DE"]
 			id: "42A07AD2840CD8C9"
-			rewards: [{ id: "188CDEE081659BB6", type: "xp", xp: 500 }, { id: "79C6EEDE214E4236", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "22D4F29E40EC257F", item: { count: 2, id: "create:mechanical_pump" }, type: "item" }]
+			rewards: [{ id: "188CDEE081659BB6", type: "xp", xp: 500 }, { id: "79C6EEDE214E4236", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "22D4F29E40EC257F", item: { count: 2, id: "create:mechanical_pump" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "444FC29B2C8F4B9D", item: { count: 2, id: "create:large_water_wheel" }, type: "item" }]
@@ -132,7 +132,7 @@
 		{
 			dependencies: ["42A07AD2840CD8C9"]
 			id: "18EDDEB57CF239B8"
-			rewards: [{ id: "038280EDEF968B70", type: "xp", xp: 500 }, { id: "3D3F840AA7AAC537", item: { components: { "ftbquests:loot_crate": "minezada_aventura_epica_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "30DED1D6693447E1", item: { count: 8, id: "create:brass_ingot" }, type: "item" }]
+			rewards: [{ id: "038280EDEF968B70", type: "xp", xp: 500 }, { id: "3D3F840AA7AAC537", item: { components: { "ftbquests:loot_crate": "minezada_create_epica_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "30DED1D6693447E1", item: { count: 8, id: "create:brass_ingot" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ advancement: "create:steam_engine", criterion: "", id: "6DE2020860056BFC", type: "advancement" }]

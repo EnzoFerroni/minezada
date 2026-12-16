@@ -1,18 +1,18 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "casa_de_forca"
-	group: "7CC142C1A4DD18F1"
+	filename: "guardar_energia"
+	group: "5579EA1D94B1285C"
 	icon: { id: "mekanism:advanced_energy_cube" }
 	id: "1D4982CA0214F941"
-	order_index: 47
+	order_index: 35
 	quest_links: [
-		{ id: "45670417F3BBB834", linked_quest: "5AB571FAE9D36514", x: 21d, y: 4.5d }
+		{ id: "1761341EC7A06AD3", linked_quest: "5AB571FAE9D36514", x: 21d, y: 4.5d }
 	]
 	quests: [
 		{
 			id: "1EED5FE09040F111"
-			rewards: [{ id: "2BD173202C94D063", type: "xp", xp: 500 }, { id: "199C133493B89478", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "0A018068BFD043D2", item: { count: 16, id: "minecraft:copper_ingot" }, type: "item" }]
+			rewards: [{ id: "2BD173202C94D063", type: "xp", xp: 500 }, { id: "199C133493B89478", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "0A018068BFD043D2", item: { count: 16, id: "minecraft:copper_ingot" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "7BA3B79D5086E063", type: "checkmark" }]
@@ -30,7 +30,7 @@
 		{
 			dependencies: ["77F46BF86957714C"]
 			id: "3590E4405940D34D"
-			rewards: [{ id: "7DBD99718B0ED103", type: "xp", xp: 500 }, { id: "1EF482CC0D22A798", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "04590EBE09A47EE5", item: { count: 8, id: "mekanism:basic_universal_cable" }, type: "item" }]
+			rewards: [{ id: "7DBD99718B0ED103", type: "xp", xp: 500 }, { id: "1EF482CC0D22A798", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "04590EBE09A47EE5", item: { count: 8, id: "mekanism:basic_universal_cable" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "704580112644CDFD", item: { count: 4, id: "createaddition:copper_spool" }, type: "item" }]
@@ -68,7 +68,7 @@
 		{
 			dependencies: ["2F83BB2364FB3B9D"]
 			id: "4820DF2AE0270C55"
-			rewards: [{ id: "2C36882210D25AB8", type: "xp", xp: 500 }, { id: "76EA77D631193922", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "4FE3CDB8B739EA4D", item: { count: 8, id: "mekanism:advanced_universal_cable" }, type: "item" }]
+			rewards: [{ id: "2C36882210D25AB8", type: "xp", xp: 500 }, { id: "76EA77D631193922", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "4FE3CDB8B739EA4D", item: { count: 8, id: "mekanism:advanced_universal_cable" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "623B7AD6F5DB8164", item: { count: 1, id: "mekanism:advanced_energy_cube" }, type: "item" }]
@@ -88,7 +88,7 @@
 		{
 			dependencies: ["4820DF2AE0270C55"]
 			id: "76460C09C571F261"
-			rewards: [{ id: "3A824DF96F3D738F", type: "xp", xp: 500 }, { id: "1BC915054867B106", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "35F17F2122ADC77F", item: { count: 8, id: "mekanism:basic_mechanical_pipe" }, type: "item" }]
+			rewards: [{ id: "3A824DF96F3D738F", type: "xp", xp: 500 }, { id: "1BC915054867B106", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "35F17F2122ADC77F", item: { count: 8, id: "mekanism:basic_mechanical_pipe" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "37ABD1FA6155DEEA", item: { count: 16, id: "mekanism:bio_fuel" }, type: "item" }]
@@ -114,7 +114,7 @@
 		{
 			dependencies: ["75568DF06546F5C4"]
 			id: "0F44C10AD4291BC2"
-			rewards: [{ id: "77F89F233DCD00D5", type: "xp", xp: 500 }, { id: "0C6C2B7C9B948EB1", item: { components: { "ftbquests:loot_crate": "minezada_construcao_epica_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "316AD1BA693EE165", item: { count: 4, id: "mekanism:alloy_infused" }, type: "item" }]
+			rewards: [{ id: "77F89F233DCD00D5", type: "xp", xp: 500 }, { id: "0C6C2B7C9B948EB1", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_epica_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "316AD1BA693EE165", item: { count: 4, id: "mekanism:alloy_infused" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "11B4BB9C7FBE4EE6", item: { count: 16, id: "mekanism:advanced_universal_cable" }, type: "item" }]

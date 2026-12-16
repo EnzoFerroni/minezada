@@ -125,4 +125,25 @@
         ''
         'Clique em &aConcluir&r.'
     ) }
+    @{ t = 'Montar a ferrovia'; depois = 'Horário'; d = @(
+        'Estenda &etrilhos&r (&eW&r no item) ligando dois pontos da base sem curvas fechadas demais.'
+        ''
+        'Coloque uma &eestação&r (&eW&r no item) perto do trilho em cada ponta, com nomes diferentes e observando a seta de direção de entrada.'
+        ''
+        'Clique em &aConcluir&r.'
+    ) }
+    @{ t = 'Ligar o trem'; depois = 'Montar a ferrovia'; d = @(
+        'Em uma &eestação&r, entre no modo de montagem, aplique &erevestimento de trem&r no trilho, cole os blocos com &esuper cola&r (&eW&r no item) e coloque os &econtroles&r (&eW&r no item).'
+        ''
+        'Ponha um bicho sentado ou queimador de blaze na frente dos controles e confirme a montagem.'
+        ''
+        'Clique em &aConcluir&r.'
+    ) }
+    @{ t = 'Testar a linha'; depois = 'Ligar o trem'; marco = $true; sub = 'Projeto ferroviário'; item = 'create:track_station'; q = 2; d = @(
+        'Configure o &ehorário&r (&eW&r no item) com as duas estações e entregue ao maquinista nos &econtroles&r.'
+        ''
+        'Acompanhe o trem viajando sozinho entre os dois pontos para confirmar as &e2 estações&r ativas na linha.'
+        ''
+        'Objetivo: 2 estações de trem.'
+    ); p = 'create:track'; n = 16 }
 ) }

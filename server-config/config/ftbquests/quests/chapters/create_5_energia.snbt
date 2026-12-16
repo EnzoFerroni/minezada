@@ -15,7 +15,7 @@
 			size: 1.5d
 			tasks: [{ id: "468B036B889EADB8", type: "checkmark" }]
 			x: 0d
-			y: 1.5d
+			y: 2.25d
 		}
 		{
 			dependencies: ["047025B1EE2634F3"]
@@ -23,7 +23,7 @@
 			rewards: [{ id: "7F388FC4A69315F4", type: "xp", xp: 100 }]
 			tasks: [{ id: "66E400B0AC8BC9D7", item: { count: 1, id: "createaddition:rolling_mill" }, type: "item" }]
 			x: 2d
-			y: 1.5d
+			y: 2.25d
 		}
 		{
 			dependencies: ["0DB3694569E089A1"]
@@ -31,7 +31,7 @@
 			rewards: [{ id: "1B173BE58A5BE6A8", type: "xp", xp: 100 }]
 			tasks: [{ id: "0D9FAEFACDB7F18C", item: { count: 8, id: "createaddition:copper_wire" }, type: "item" }]
 			x: 4d
-			y: 1.5d
+			y: 2.25d
 		}
 		{
 			dependencies: ["05547B220C858625"]
@@ -41,7 +41,7 @@
 			size: 1.5d
 			tasks: [{ id: "04F5A9DB08AD78C5", item: { count: 1, id: "createaddition:alternator" }, type: "item" }]
 			x: 6d
-			y: 1.5d
+			y: 2.25d
 		}
 		{
 			dependencies: ["531AFD0568A9BECA"]
@@ -49,7 +49,7 @@
 			rewards: [{ id: "3F5538505CB542DF", type: "xp", xp: 100 }]
 			tasks: [{ id: "1905D54264DFF9FF", item: { count: 2, id: "createaddition:connector" }, type: "item" }]
 			x: 8d
-			y: 1.5d
+			y: 2.25d
 		}
 		{
 			dependencies: ["36F7808BC93DAC16"]
@@ -59,7 +59,7 @@
 			size: 1.5d
 			tasks: [{ id: "28375931C350D770", item: { count: 1, id: "createaddition:electric_motor" }, type: "item" }]
 			x: 10d
-			y: 2.25d
+			y: 3d
 		}
 		{
 			dependencies: ["36F7808BC93DAC16"]
@@ -77,7 +77,7 @@
 			rewards: [{ id: "171A640ACB89DE40", type: "xp", xp: 100 }, { id: "1A2A3C67A7A68AE2", item: { count: 4, id: "create:brass_ingot" }, type: "item" }]
 			tasks: [{ id: "045EACC006EEB799", item: { count: 4, id: "createaddition:electrum_ingot" }, type: "item" }]
 			x: 12d
-			y: 2.25d
+			y: 3d
 		}
 		{
 			dependencies: ["1DCC81B43BD3F3DF"]
@@ -85,7 +85,7 @@
 			rewards: [{ id: "69802612F2328AB6", type: "xp", xp: 100 }, { id: "55E96B68A9466FB4", item: { count: 4, id: "create:brass_ingot" }, type: "item" }]
 			tasks: [{ id: "18653D96AECD3AF6", item: { count: 1, id: "createaddition:modular_accumulator" }, type: "item" }]
 			x: 14d
-			y: 3d
+			y: 3.75d
 		}
 		{
 			dependencies: ["1DCC81B43BD3F3DF"]
@@ -114,7 +114,7 @@
 			size: 1.5d
 			tasks: [{ id: "509C7BBE383F1193", item: { count: 1, id: "createdieselgenerators:diesel_engine" }, type: "item" }]
 			x: 0d
-			y: 5.75d
+			y: 7.25d
 		}
 		{
 			dependencies: ["1B679C1F900CC7B1"]
@@ -122,7 +122,7 @@
 			rewards: [{ id: "04499FC40AD5FF1F", type: "xp", xp: 100 }]
 			tasks: [{ id: "6B967D3511571564", item: { count: 1, id: "createdieselgenerators:basin_lid" }, type: "item" }]
 			x: 2d
-			y: 5d
+			y: 6.5d
 		}
 		{
 			dependencies: ["1B679C1F900CC7B1"]
@@ -132,14 +132,14 @@
 			optional: true
 			tasks: [{ id: "21C56C1B685E4BAB", item: { count: 1, id: "createdieselgenerators:large_diesel_engine" }, type: "item" }]
 			x: 2d
-			y: 6.5d
+			y: 8d
 		}
 		{
 			id: "66369D36609BD5F8"
 			rewards: [{ id: "592FABCE9E1041BB", type: "xp", xp: 100 }, { id: "4365A47874E07919", item: { count: 1, id: "minecraft:diamond" }, type: "item" }]
 			tasks: [{ id: "6B43AC8CCBCE8FBE", item: { count: 1, id: "createoreexcavation:vein_finder" }, type: "item" }]
 			x: 0d
-			y: 9.25d
+			y: 10.75d
 		}
 		{
 			dependencies: ["66369D36609BD5F8"]
@@ -149,7 +149,7 @@
 			optional: true
 			tasks: [{ id: "2AE4D56AEE88516D", item: { count: 1, id: "createoreexcavation:vein_atlas" }, type: "item" }]
 			x: 2d
-			y: 8.5d
+			y: 10d
 		}
 		{
 			dependencies: ["66369D36609BD5F8"]
@@ -157,7 +157,7 @@
 			rewards: [{ id: "3EB9E95F4E35666F", type: "xp", xp: 100 }]
 			tasks: [{ id: "3FD0DF61E56A73D2", item: { count: 1, id: "createoreexcavation:drill" }, type: "item" }]
 			x: 2d
-			y: 10d
+			y: 11.5d
 		}
 		{
 			dependencies: ["00181F0B0866AD70"]
@@ -167,7 +167,33 @@
 			size: 1.5d
 			tasks: [{ id: "02F211916A66EA4D", item: { count: 1, id: "createoreexcavation:drilling_machine" }, type: "item" }]
 			x: 4d
-			y: 10d
+			y: 11.5d
+		}
+		{
+			dependencies: ["452D1ED958B227A4"]
+			id: "1249BFE3762FFB68"
+			rewards: [{ id: "03C21E349374ABFD", type: "xp", xp: 100 }]
+			tasks: [{ id: "63AC5678F4CCE050", item: { count: 1, id: "createaddition:copper_spool" }, type: "item" }]
+			x: 16d
+			y: 4.5d
+		}
+		{
+			dependencies: ["1249BFE3762FFB68"]
+			id: "77EDCB8916D40CFB"
+			rewards: [{ id: "33268618142A3451", type: "xp", xp: 100 }]
+			tasks: [{ id: "181590CDD79CDAB2", type: "checkmark" }]
+			x: 18d
+			y: 4.5d
+		}
+		{
+			dependencies: ["77EDCB8916D40CFB"]
+			id: "7A9510615872BAF7"
+			rewards: [{ id: "6390C36F4690535B", type: "xp", xp: 500 }, { id: "72811FE55C30AFC9", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "7300D69CF82C2AD1", item: { count: 2, id: "createaddition:large_connector" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "62552B55C609FCBA", item: { count: 8, id: "minecraft:iron_ingot" }, type: "item" }]
+			x: 20d
+			y: 4.5d
 		}
 	]
 }

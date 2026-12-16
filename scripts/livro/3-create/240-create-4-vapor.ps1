@@ -118,4 +118,25 @@
         ''
         'Objetivo: fazer a impressora.'
     ) }
+    @{ t = 'Montar a caldeira'; depois = 'Motor a vapor'; d = @(
+        'Junte pelo menos 4 &etanques&r (&eW&r no item) em cima de &equeimadores de blaze&r (&eW&r no item).'
+        ''
+        'Prenda o &emotor a vapor&r (&eW&r no item) na lateral do tanque e clique nele com um &eeixo&r (&eW&r no item) para criar a saída de giro.'
+        ''
+        'Clique em &aConcluir&r.'
+    ) }
+    @{ t = 'Ligar a água'; depois = 'Montar a caldeira'; d = @(
+        'Ligue &ecanos&r (&eW&r no item) com uma &ebomba&r (&eW&r no item) de uma fonte de &bágua&r até o &etanque&r, com a seta apontando para dentro.'
+        ''
+        'Alimente os queimadores e dê giro na bomba para a &bágua&r entrar na caldeira.'
+        ''
+        'Clique em &aConcluir&r.'
+    ) }
+    @{ t = 'Testar o vapor'; depois = 'Ligar a água'; marco = $true; sub = 'Projeto a vapor'; item = 'create:steam_whistle'; q = 1; d = @(
+        'Faça 1 &eapito a vapor&r (&eW&r no item; aperte &eR&r para ver a receita) e coloque no &etanque&r.'
+        ''
+        'Olhe o nível da caldeira com os &eóculos de engenheiro&r, mande redstone no apito para ele tocar e confira o eixo do motor girando.'
+        ''
+        'Objetivo: 1 apito a vapor.'
+    ); p = 'create:fluid_tank'; n = 4 }
 ) }

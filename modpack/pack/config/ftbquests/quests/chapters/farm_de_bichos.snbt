@@ -1,24 +1,24 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "bichos_e_xp"
-	group: "56FE4A3E1541BCA4"
+	filename: "farm_de_bichos"
+	group: "5579EA1D94B1285C"
 	icon: { id: "create_enchantment_industry:experience_hatch" }
 	id: "59B16EFED3B88CFD"
-	order_index: 36
+	order_index: 32
 	quest_links: [
-		{ id: "631A65D3DD920AF9", linked_quest: "4580884D2DDA4206", x: 14d, y: 7.5d }
-		{ id: "7A6A1D7742D311AF", linked_quest: "02C2379554148B6C", x: 8d, y: 3d }
+		{ id: "2A82BA90FCAB75FD", linked_quest: "4580884D2DDA4206", x: 14d, y: 10.5d }
+		{ id: "006722636A05637D", linked_quest: "02C2379554148B6C", x: 8d, y: 6d }
 	]
 	quests: [
 		{
 			id: "2DC270F15618991A"
-			rewards: [{ id: "177F520CDDB94EE5", type: "xp", xp: 300 }, { id: "3AE862408D417D01", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "43FF66CD56E4F4A7", item: { count: 4, id: "minecraft:hopper" }, type: "item" }]
+			rewards: [{ id: "177F520CDDB94EE5", type: "xp", xp: 300 }, { id: "3AE862408D417D01", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "43FF66CD56E4F4A7", item: { count: 4, id: "minecraft:hopper" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "78CE8120B2348C1C", type: "checkmark" }]
 			x: 0d
-			y: 3.75d
+			y: 5.25d
 		}
 		{
 			dependencies: ["2DC270F15618991A"]
@@ -26,33 +26,69 @@
 			rewards: [{ id: "21109C5F821FB776", type: "xp", xp: 60 }]
 			tasks: [{ id: "3A02C73BB5AB0388", type: "checkmark" }]
 			x: 2d
-			y: 3.75d
+			y: 5.25d
 		}
 		{
 			dependencies: ["6236C8ABBDBFAAF6"]
+			id: "4DAA4A66F9CCA59B"
+			rewards: [{ id: "74745C331CEE1CB7", type: "xp", xp: 60 }]
+			tasks: [{ id: "2833B5D4E94EA745", item: { count: 1, id: "easy_mob_farm:enduring_capture_net" }, type: "item" }]
+			x: 4d
+			y: 2.25d
+		}
+		{
+			dependencies: ["4DAA4A66F9CCA59B"]
+			id: "77693C5EABE4B5C0"
+			rewards: [{ id: "0D1B6D9797034D54", type: "xp", xp: 300 }, { id: "1F22A59AD8CAA2BF", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "585527D56F0F8A95", item: { count: 8, id: "minecraft:experience_bottle" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "7DE6739F67443AE8", item: { count: 1, components: {"easy_mob_farm:mob_farm_data":{"tierLevel":"tier_0"},"minecraft:custom_model_data":0}, id: "easy_mob_farm:animal_plains_farm" }, match_components: "none", type: "item" }]
+			x: 6d
+			y: 2.25d
+		}
+		{
+			dependencies: ["77693C5EABE4B5C0"]
+			id: "5B4BEAE764529F66"
+			rewards: [{ id: "10AB7BD79A4073CD", type: "xp", xp: 60 }]
+			tasks: [{ id: "0EA58C0FDC3D96E1", item: { count: 1, components: {"easy_mob_farm:mob_farm_data":{"tierLevel":"tier_0"},"minecraft:custom_model_data":0}, id: "easy_mob_farm:monster_plains_cave_farm" }, match_components: "none", type: "item" }]
+			x: 8d
+			y: 0d
+		}
+		{
+			dependencies: ["77693C5EABE4B5C0"]
+			id: "26D706CA18886782"
+			rewards: [{ id: "3995A217E817F089", type: "xp", xp: 60 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "2F14FA680F2BF04A", item: { count: 1, id: "easy_mob_farm:experience_enhancement" }, type: "item" }]
+			x: 8d
+			y: 1.5d
+		}
+		{
+			dependencies: ["77693C5EABE4B5C0"]
 			id: "30FBDF6639ED570E"
-			rewards: [{ id: "12AD0A7A3AAC4041", type: "xp", xp: 300 }, { id: "63FAAAEDCDF1FD68", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "3E21612D1E897116", item: { count: 8, id: "minecraft:gold_ingot" }, type: "item" }]
+			rewards: [{ id: "12AD0A7A3AAC4041", type: "xp", xp: 300 }, { id: "63FAAAEDCDF1FD68", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "3E21612D1E897116", item: { count: 8, id: "minecraft:gold_ingot" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "4EA79A209138AE08", item: { count: 2, id: "easy_mob_farm:tier2_mob_farm_template" }, type: "item" }]
-			x: 4d
-			y: 0.75d
+			x: 8d
+			y: 3.75d
 		}
 		{
 			dependencies: ["30FBDF6639ED570E"]
 			id: "40C183A6FEAD5DC6"
 			rewards: [{ id: "4744BD2F35D825E1", type: "xp", xp: 60 }]
 			tasks: [{ id: "5A3960C34D0916AB", item: { count: 2, id: "sophisticatedstorage:hopper_upgrade" }, type: "item" }]
-			x: 6d
-			y: 0.75d
+			x: 10d
+			y: 3.75d
 		}
 		{
 			dependencies: ["40C183A6FEAD5DC6"]
 			id: "09B541BC57BD58D2"
 			rewards: [{ id: "5552EE4AE51F2993", type: "xp", xp: 60 }]
 			tasks: [{ id: "5FE4FA8346D83E85", item: { count: 16, id: "minecraft:cooked_beef" }, type: "item" }]
-			x: 8d
-			y: 0.75d
+			x: 12d
+			y: 3.75d
 		}
 		{
 			dependencies: ["09B541BC57BD58D2"]
@@ -61,8 +97,8 @@
 			shape: "circle"
 			optional: true
 			tasks: [{ id: "51BBD7BEB21D8B22", item: { count: 1, id: "easy_mob_farm:milk_extractor_enhancement" }, type: "item" }]
-			x: 10d
-			y: 0d
+			x: 14d
+			y: 3d
 		}
 		{
 			dependencies: ["09B541BC57BD58D2"]
@@ -71,18 +107,18 @@
 			shape: "circle"
 			optional: true
 			tasks: [{ id: "3CD1EA4C04864B1A", item: { count: 1, components: {"easy_mob_farm:mob_farm_data":{"tierLevel":"tier_0"},"minecraft:custom_model_data":0}, id: "easy_mob_farm:bee_hive_farm" }, match_components: "none", type: "item" }]
-			x: 10d
-			y: 1.5d
+			x: 14d
+			y: 4.5d
 		}
 		{
 			dependencies: ["6236C8ABBDBFAAF6"]
 			id: "3699306EE72E68A2"
-			rewards: [{ id: "191035BCD878FA70", type: "xp", xp: 300 }, { id: "40820457F0ABFE14", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "597F21CE10FBA6D2", item: { count: 8, id: "minecraft:iron_ingot" }, type: "item" }]
+			rewards: [{ id: "191035BCD878FA70", type: "xp", xp: 300 }, { id: "40820457F0ABFE14", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "597F21CE10FBA6D2", item: { count: 8, id: "minecraft:iron_ingot" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "1706B2D356FD3533", item: { count: 1, id: "easy_mob_farm:ironbound_containment_cage" }, type: "item" }]
 			x: 4d
-			y: 5.25d
+			y: 8.25d
 		}
 		{
 			dependencies: ["3699306EE72E68A2"]
@@ -90,17 +126,17 @@
 			rewards: [{ id: "7605F46160E5C39A", type: "xp", xp: 60 }, { id: "6E87F8D60ED79EB1", item: { count: 6, id: "minecraft:experience_bottle" }, type: "item" }]
 			tasks: [{ id: "0AA53130CA299E0A", item: { count: 16, id: "minecraft:gunpowder" }, type: "item" }]
 			x: 6d
-			y: 5.25d
+			y: 8.25d
 		}
 		{
 			dependencies: ["6518633CC547F895"]
 			id: "0088A1877D9DDF3D"
-			rewards: [{ id: "5346FA55A494A6A0", type: "xp", xp: 300 }, { id: "37479BCB73DEE013", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "091AA23B69F05B2D", item: { count: 2, id: "create:copper_casing" }, type: "item" }]
+			rewards: [{ id: "5346FA55A494A6A0", type: "xp", xp: 300 }, { id: "37479BCB73DEE013", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "091AA23B69F05B2D", item: { count: 2, id: "create:copper_casing" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "36C5F7930B96AA06", item: { count: 1, id: "create_dragons_plus:fluid_hatch" }, type: "item" }]
 			x: 8d
-			y: 6d
+			y: 9d
 		}
 		{
 			dependencies: ["0088A1877D9DDF3D"]
@@ -108,7 +144,7 @@
 			rewards: [{ id: "506A2BA3A4AABB9E", type: "xp", xp: 60 }]
 			tasks: [{ id: "39F27DA7811E1F22", item: { count: 1, id: "create:experience_block" }, type: "item" }]
 			x: 10d
-			y: 6d
+			y: 9d
 		}
 		{
 			dependencies: ["1418B1A0A7C9A64C"]
@@ -118,7 +154,7 @@
 			optional: true
 			tasks: [{ id: "79C6BC09EF809AAD", item: { count: 1, id: "create_enchantment_industry:experience_lantern" }, type: "item" }]
 			x: 12d
-			y: 4.5d
+			y: 7.5d
 		}
 		{
 			dependencies: ["1418B1A0A7C9A64C"]
@@ -126,17 +162,17 @@
 			rewards: [{ id: "4331363B0DB8AD30", type: "xp", xp: 60 }]
 			tasks: [{ id: "6F2911BB9B861980", item: { count: 1, id: "create_enchantment_industry:experience_hatch" }, type: "item" }]
 			x: 12d
-			y: 6.75d
+			y: 9.75d
 		}
 		{
 			dependencies: ["7DFEB4C948CB18ED"]
 			id: "1BCC7534F2271CC1"
-			rewards: [{ id: "6D81DE7E65E4E7A0", type: "xp", xp: 300 }, { id: "1DDC99AED6198D38", item: { components: { "ftbquests:loot_crate": "minezada_aventura_epica_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "69D5071C9F692D2D", item: { count: 16, id: "minecraft:lapis_lazuli" }, type: "item" }]
+			rewards: [{ id: "6D81DE7E65E4E7A0", type: "xp", xp: 300 }, { id: "1DDC99AED6198D38", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_epica_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "69D5071C9F692D2D", item: { count: 16, id: "minecraft:lapis_lazuli" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "42232626AEEB93F2", item: { count: 16, id: "minecraft:experience_bottle" }, type: "item" }]
 			x: 14d
-			y: 6d
+			y: 9d
 		}
 	]
 }

@@ -125,4 +125,25 @@
         ''
         'Clique em &aConcluir&r.'
     ); p = 'minecraft:netherrack'; n = 16 }
+    @{ t = 'Montar a fundição'; depois = 'Braço mecânico'; d = @(
+        'Ponha o &equeimador de blaze&r (&eW&r no item) no chão, a &ebacia&r (&eW&r no item) em cima dele e o &emisturador&r (&eW&r no item) dois blocos acima da bacia.'
+        ''
+        'Ao lado e um bloco abaixo da bacia, coloque um &edepósito&r (&eW&r no item) ou baú para receber a saída automática.'
+        ''
+        'Clique em &aConcluir&r.'
+    ) }
+    @{ t = 'Ligar o braço'; depois = 'Montar a fundição'; d = @(
+        'Com o &ebraço mecânico&r (&eW&r no item) na mão, clique em um baú de combustível para entrada azul e no &equeimador de blaze&r para saída laranja antes de colocar o braço no chão.'
+        ''
+        'Ligue o giro no braço e no &emisturador&r.'
+        ''
+        'Clique em &aConcluir&r.'
+    ) }
+    @{ t = 'Testar a liga'; depois = 'Ligar o braço'; marco = $true; sub = 'Projeto de latão'; item = 'create:brass_ingot'; q = 8; d = @(
+        'Ponha carvão no baú de entrada para o braço alimentar o &equeimador de blaze&r e coloque cobre e zinco na &ebacia&r.'
+        ''
+        'Aperte &eR&r no lingote para conferir a proporção e recolha o &elatão&r na saída.'
+        ''
+        'Objetivo: 8 lingotes de latão.'
+    ); p = 'create:brass_ingot'; n = 4 }
 ) }

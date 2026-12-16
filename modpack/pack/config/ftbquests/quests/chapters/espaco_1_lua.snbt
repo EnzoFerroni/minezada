@@ -2,10 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "espaco_1_lua"
-	group: "7CC142C1A4DD18F1"
+	group: "0B7482EA7957301C"
 	icon: { id: "ad_astra:tier_1_rocket" }
 	id: "71EC9155AADDD277"
-	order_index: 56
+	order_index: 46
 	quest_links: [ ]
 	quests: [
 		{

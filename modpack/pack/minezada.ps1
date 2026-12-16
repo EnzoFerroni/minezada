@@ -329,7 +329,7 @@ if (-not (Test-Path .minezada-hud-1)) {
         $j = [IO.File]::ReadAllText($f) -replace '("mainRenderingToggle":\s*\{[^}]*?"keys":\s*)"H"', '${1}"F6"' -replace '("openConfigGui":\s*\{\s*"keys":\s*)"H,C"', '${1}"F8"'
     } else {
         New-Item -ItemType Directory -Force config | Out-Null
-        $j = '{"Generic":{"mainRenderingToggle":{"enabled":true,"hotkey":{"keys":"F6"}},"openConfigGui":{"keys":"F8"}},"config_version":1}'
+        $j = '{"Generic":{"mainRenderingToggle":{"enabled":true,"hotkey":{"keys":"F6"}},"openConfigGui":{"keys":"F8"},"hudAlignment":"top_right"},"config_version":1}'
     }
     [IO.File]::WriteAllText($f, $j)
     New-Item -ItemType File .minezada-hud-1 | Out-Null

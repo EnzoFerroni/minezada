@@ -109,4 +109,25 @@
         ''
         'Objetivo: fazer o jetpack de netherita.'
     ) }
+    @{ t = 'Montar a estação'; depois = 'Capacete de mergulho'; d = @(
+        'Puxe um &eeixo&r (&eW&r no item) de uma fonte de giro até um canto acessível da base.'
+        ''
+        'Coloque o &etanque de ar&r no chão encostado nesse eixo para preparar a recarga.'
+        ''
+        'Clique em &aConcluir&r.'
+    ) }
+    @{ t = 'Ligar o enchimento'; depois = 'Montar a estação'; d = @(
+        'Deixe o &eeixo&r girar até encher o &etanque de ar&r colocado no chão.'
+        ''
+        'Retire o tanque cheio, vista ele no peitoral e equipe o &ecapacete de mergulho&r na cabeça.'
+        ''
+        'Clique em &aConcluir&r.'
+    ) }
+    @{ t = 'Testar o mergulho'; depois = 'Ligar o enchimento'; marco = $true; sub = 'Projeto de mergulho'; item = 'create:copper_diving_boots'; q = 1; d = @(
+        'Faça as &ebotas de mergulho&r (aperte &eR&r no item) para completar o traje e calce nos pés.'
+        ''
+        'Mergulhe em água funda para confirmar que você respira embaixo d''água e caminha no fundo sem boiar.'
+        ''
+        'Objetivo: 1 par de botas de mergulho de cobre.'
+    ); p = 'minecraft:copper_ingot'; n = 8 }
 ) }

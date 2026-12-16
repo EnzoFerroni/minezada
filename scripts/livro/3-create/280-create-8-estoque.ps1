@@ -100,4 +100,25 @@
         ''
         'Clique em &aConcluir&r.'
     ); p = 'create:transmitter'; n = 1 }
+    @{ t = 'Montar os pontos'; depois = 'Painel de estoque'; item = 'create:package_frogport'; q = 2; d = @(
+        'Prenda o &eempacotador&r (&eW&r no item) e o &elink de estoque&r (&eW&r no item) em um baú com itens.'
+        ''
+        'Ligue duas &ecorrentes transportadoras&r (&eW&r no item) com uma corrente de ferro e ponha 2 &esapos-porto&r (&eW&r no item): um sobre o empacotador e outro sobre um baú vazio de destino.'
+        ''
+        'Objetivo: 2 sapos-porto.'
+    ) }
+    @{ t = 'Ligar os endereços'; depois = 'Montar os pontos'; d = @(
+        'Dê um nome diferente em cada &esapo-porto&r e gire uma &ecorrente transportadora&r com seu eixo.'
+        ''
+        'Ligue o &epainel de estoque&r (&eW&r no item) ao &elink de estoque&r com um &equeimador de blaze&r (&eW&r no item) ou bicho sentado na frente.'
+        ''
+        'Clique em &aConcluir&r.'
+    ) }
+    @{ t = 'Testar a entrega'; depois = 'Ligar os endereços'; marco = $true; sub = 'Projeto de entregas'; d = @(
+        'Peça um item pelo &epainel de estoque&r escrevendo o endereço do &esapo-porto&r de destino.'
+        ''
+        'Veja o pacote atravessar a corrente e pegue ele fechado no baú de destino (sem empacotador embaixo) para comprovar a entrega.'
+        ''
+        'Clique em &aConcluir&r.'
+    ); p = 'create:cardboard'; n = 8 }
 ) }

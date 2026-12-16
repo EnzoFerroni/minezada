@@ -117,4 +117,25 @@
         ''
         'Objetivo: fazer um canhão de esquemas.'
     ); p = 'minecraft:gunpowder'; n = 8 }
+    @{ t = 'Montar a moagem'; depois = 'Moedor'; d = @(
+        'Coloque o &emoedor&r (&eW&r no item) e estenda uma &eesteira&r (&eW&r no item) entre dois &eeixos&r (&eW&r no item) encostada ao lado dele.'
+        ''
+        'Ponha um &efunil&r (&eW&r no item) na lateral do moedor virado para a esteira para puxar o que for moído.'
+        ''
+        'Clique em &aConcluir&r.'
+    ) }
+    @{ t = 'Ligar a moagem'; depois = 'Montar a moagem'; d = @(
+        'Ligue o giro em uma &eengrenagem&r na lateral do &emoedor&r e em um dos &eeixos&r da &eesteira&r.'
+        ''
+        'Confira se a esteira puxa para fora do funil: ela extrai conforme o sentido em que gira.'
+        ''
+        'Clique em &aConcluir&r.'
+    ) }
+    @{ t = 'Testar a farinha'; depois = 'Ligar a moagem'; marco = $true; sub = 'Projeto de moagem'; item = 'create:wheat_flour'; q = 8; d = @(
+        'Jogue &etrigo&r por cima do &emoedor&r ligado e acompanhe o pó saindo pelo &efunil&r até o fim da &eesteira&r.'
+        ''
+        'Pegue a &efarinha de trigo&r da esteira com a mão vazia para concluir o teste.'
+        ''
+        'Objetivo: 8 farinhas de trigo.'
+    ); p = 'create:andesite_funnel'; n = 2 }
 ) }
