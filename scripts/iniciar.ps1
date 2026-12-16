@@ -232,6 +232,22 @@ function Outro-Remoto($rc, $remoto, $eu, $visto) {
 
 function Dono-Visto { "$(Get-Content (Join-Path $server '.dono-visto') -ErrorAction SilentlyContinue | Select-Object -First 1)".Trim() }
 
+# A pasta do app tem um mundo mais novo que o do rclone? Igual ao pasta_mais_nova do iniciar.sh.
+function Pasta-MaisNova($rc, $lista, $listaRc) {
+    if (-not $lista -or $lista.LastWriteTimeUtc -le $listaRc.LastWriteTimeUtc) { return $false }
+    $sessao = "$(Get-Content (Join-Path $sync 'mundo.dono') -ErrorAction SilentlyContinue | Select-Object -First 1)".Trim()
+    if ($sessao -in '', '?') { return $true }
+    if ($sessao -eq ("$(Ler-Dono $rc (Remoto-Mundo))".Trim() -replace '^(\S+) .* (\S+)$', '$1 $2')) { return $true }
+    # Outro host assumiu depois: vale o remoto, e o da pasta, que tambem tem jogo novo, fica guardado.
+    $de = $sessao -replace ' \S+$', ''
+    $guardado = Join-Path $sync "backups\conflito-$(Get-Date -Format yyyyMMdd-HHmmss)"
+    New-Item -ItemType Directory -Force $guardado | Out-Null
+    Move-Item (Join-Path $sync 'mundo'), (Join-Path $sync 'mundo.lista') $guardado -ErrorAction Stop
+    Remove-Item (Join-Path $sync 'mundo.dono'), (Join-Path $sync 'mundo.sha256') -ErrorAction SilentlyContinue
+    Write-Warning "'$de' jogou sem o Drive e outro host assumiu depois. Vale o mundo do Drive; o de '$de' ficou em $guardado"
+    $false
+}
+
 # Gravar-Dono aberto | fechado. O id muda a cada abertura. Sem BOM e com LF: o iniciar.sh le o mesmo arquivo.
 function Gravar-Dono($rc, $estado) {
     if (-not $rc) { return $false }
@@ -459,9 +475,10 @@ if (-not $Rodar) {
             # Espelho (mundo.lista) ganha do mundo.tar.gz de antes dele, se for mais novo.
             $lista = Get-Item (Join-Path $sync 'mundo.lista') -ErrorAction SilentlyContinue
             $tarItem = Get-Item $estado -ErrorAction SilentlyContinue
-            # Espelho do rclone (ja baixado para server/.espelho) ganha de tudo que esta na pasta do app.
+            # Espelho do rclone (ja baixado para server/.espelho) ganha do que esta na pasta do app. So perde para uma
+            # mundo.lista mais nova la: o ultimo stop foi sem internet para o rclone e o mundo seguiu pela pasta.
             $listaRc = if ($rc) { Get-Item (Join-Path $server '.espelho/mundo.lista') -ErrorAction SilentlyContinue }
-            if ($listaRc) { $origem = $listaRc }
+            if ($listaRc -and -not (Pasta-MaisNova $rc $lista $listaRc)) { $origem = $listaRc }
             elseif ($lista -and (-not $tarItem -or $lista.LastWriteTimeUtc -gt $tarItem.LastWriteTimeUtc)) { $origem = $lista }
             elseif (Test-Path $estado) {
                 $origem = Get-Item $estado
@@ -800,7 +817,7 @@ finally {
             if ($subiu) {
                 $ok = $true
                 # O espelho antigo do app do Drive sai: a copia certa agora e a minezada-mundo.
-                Remove-Item -Recurse -Force (Join-Path $sync 'mundo'), (Join-Path $sync 'mundo.lista'), (Join-Path $sync 'mundo.sha256') -ErrorAction SilentlyContinue
+                Remove-Item -Recurse -Force (Join-Path $sync 'mundo'), (Join-Path $sync 'mundo.lista'), (Join-Path $sync 'mundo.sha256'), (Join-Path $sync 'mundo.dono') -ErrorAction SilentlyContinue
             }
             else {
                 $outro = Trava-Alheia
@@ -815,6 +832,8 @@ finally {
             if (-not $falhou) {
                 $ok = $true
                 Set-Content (Join-Path $sync 'mundo.sha256') (Get-FileHash (Join-Path $sync 'mundo.lista')).Hash
+                # Nome e id da sessao que gravou na pasta do app (Pasta-MaisNova). Sem BOM: o iniciar.sh le o mesmo arquivo.
+                [IO.File]::WriteAllText((Join-Path $sync 'mundo.dono'), ((Dono-Visto) -replace '^(\S+) .* (\S+)$', '$1 $2') + "`n")
             }
         }
         if ($outro) { }
