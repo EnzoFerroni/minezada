@@ -233,7 +233,7 @@ function Outro-Remoto($rc, $remoto, $eu, $visto) {
 function Dono-Visto { "$(Get-Content (Join-Path $server '.dono-visto') -ErrorAction SilentlyContinue | Select-Object -First 1)".Trim() }
 
 # A pasta do app tem um mundo mais novo que o do rclone? Igual ao pasta_mais_nova do iniciar.sh.
-function Pasta-MaisNova($rc, $lista, $listaRc) {
+function Testar-Pasta($rc, $lista, $listaRc) {
     if (-not $lista -or $lista.LastWriteTimeUtc -le $listaRc.LastWriteTimeUtc) { return $false }
     $sessao = "$(Get-Content (Join-Path $sync 'mundo.dono') -ErrorAction SilentlyContinue | Select-Object -First 1)".Trim()
     if ($sessao -in '', '?') { return $true }
@@ -478,7 +478,7 @@ if (-not $Rodar) {
             # Espelho do rclone (ja baixado para server/.espelho) ganha do que esta na pasta do app. So perde para uma
             # mundo.lista mais nova la: o ultimo stop foi sem internet para o rclone e o mundo seguiu pela pasta.
             $listaRc = if ($rc) { Get-Item (Join-Path $server '.espelho/mundo.lista') -ErrorAction SilentlyContinue }
-            if ($listaRc -and -not (Pasta-MaisNova $rc $lista $listaRc)) { $origem = $listaRc }
+            if ($listaRc -and -not (Testar-Pasta $rc $lista $listaRc)) { $origem = $listaRc }
             elseif ($lista -and (-not $tarItem -or $lista.LastWriteTimeUtc -gt $tarItem.LastWriteTimeUtc)) { $origem = $lista }
             elseif (Test-Path $estado) {
                 $origem = Get-Item $estado
@@ -832,7 +832,7 @@ finally {
             if (-not $falhou) {
                 $ok = $true
                 Set-Content (Join-Path $sync 'mundo.sha256') (Get-FileHash (Join-Path $sync 'mundo.lista')).Hash
-                # Nome e id da sessao que gravou na pasta do app (Pasta-MaisNova). Sem BOM: o iniciar.sh le o mesmo arquivo.
+                # Nome e id da sessao que gravou na pasta do app (Testar-Pasta). Sem BOM: o iniciar.sh le o mesmo arquivo.
                 [IO.File]::WriteAllText((Join-Path $sync 'mundo.dono'), ((Dono-Visto) -replace '^(\S+) .* (\S+)$', '$1 $2') + "`n")
             }
         }

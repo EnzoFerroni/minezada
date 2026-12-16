@@ -95,7 +95,7 @@ public class Falso {
 }
 # Abertura: o dono lido do host.lock, corrigido pelo remoto.
 $ast = [Management.Automation.Language.Parser]::ParseFile((Join-Path $repo 'scripts/iniciar.ps1'), [ref]$null, [ref]$null)
-foreach ($f in $ast.FindAll({ param($n) $n -is [Management.Automation.Language.FunctionDefinitionAst] -and $n.Name -in 'Ler-Dono', 'Outro-Remoto', 'Dono-Visto', 'Conferir-Dono', 'Remoto-Mundo', 'Pasta-MaisNova' }, $true)) { . ([scriptblock]::Create($f.Extent.Text)) }
+foreach ($f in $ast.FindAll({ param($n) $n -is [Management.Automation.Language.FunctionDefinitionAst] -and $n.Name -in 'Ler-Dono', 'Outro-Remoto', 'Dono-Visto', 'Conferir-Dono', 'Remoto-Mundo', 'Testar-Pasta' }, $true)) { . ([scriptblock]::Create($f.Extent.Text)) }
 $t = Join-Path ([IO.Path]::GetTempPath()) "minezada-dono-$PID"; $server = $t; $eu = 'EU'; $env:MUNDO_REMOTO = "$t/mundo"
 New-Item -ItemType Directory -Force $t | Out-Null
 $exe = Join-Path $rclone 'rclone.exe'
@@ -116,12 +116,12 @@ $sync = Join-Path $t 'drive'; New-Item -ItemType Directory -Force "$sync/mundo" 
 Set-Content "$sync/mundo/obj" 'jogo daqui'; Set-Content "$sync/mundo.lista" 'x'; Set-Content "$sync/mundo.dono" 'EU 1'; Set-Content "$t/velha.lista" 'x'
 (Get-Item "$t/velha.lista").LastWriteTimeUtc = [datetime]'2026-01-01'
 $nova = Get-Item "$sync/mundo.lista"; $velha = Get-Item "$t/velha.lista"
-Conferir 'abertura: remoto mais novo vence a pasta' (-not (Pasta-MaisNova $rc $velha $nova))
+Conferir 'abertura: remoto mais novo vence a pasta' (-not (Testar-Pasta $rc $velha $nova))
 Set-Content "$t/mundo-dono.txt" 'EU aberto 1'
-Conferir 'abertura: remoto fora no stop, vence a pasta' (Pasta-MaisNova $rc $nova $velha)
+Conferir 'abertura: remoto fora no stop, vence a pasta' (Testar-Pasta $rc $nova $velha)
 Set-Content "$t/mundo-dono.txt" 'OUTRO fechado 2'
 $WarningPreference = 'Continue'
-$r = @(Pasta-MaisNova $rc $nova $velha 3>&1)
+$r = @(Testar-Pasta $rc $nova $velha 3>&1)
 Conferir 'abertura: outro foi dono depois, vence o remoto' ($r[-1] -eq $false)
 Conferir 'abertura: avisou da copia guardada' ("$($r[0])" -match "'EU' jogou sem o Drive")
 Conferir 'abertura: copia da pasta guardada' ("$(Get-Content "$sync/backups/conflito-*/mundo/obj")" -eq 'jogo daqui')
