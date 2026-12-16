@@ -92,7 +92,7 @@ try {
         Push-Location $n
         & powershell -NoProfile -ExecutionPolicy Bypass -File $script | Out-Null
         $g = (Get-Content config/minihud.json -Raw | ConvertFrom-Json).Generic
-        Conferir "teclas do BoccHUD: $($c[0])" ($g.mainRenderingToggle.hotkey.keys -eq $c[2] -and $g.openConfigGui.keys -eq $c[3])
+        Conferir "teclas do BoccHUD: $($c[0])" ($g.mainRenderingToggle.hotkey.keys -eq $c[2] -and $g.openConfigGui.keys -eq $c[3] -and ($c[1] -or $g.hudAlignment -eq 'top_right'))
         Pop-Location
     }
 

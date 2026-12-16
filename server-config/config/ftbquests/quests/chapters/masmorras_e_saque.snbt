@@ -5,7 +5,7 @@
 	group: "309DB6A33634EBC1"
 	icon: { id: "minecraft:chest" }
 	id: "163A6632DD75D2F1"
-	order_index: 39
+	order_index: 40
 	quest_links: [ ]
 	quests: [
 		{

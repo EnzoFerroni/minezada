@@ -5,7 +5,7 @@
 	group: "694A51B9FC42FD86"
 	icon: { id: "minecraft:lead" }
 	id: "5907BF64BF87173C"
-	order_index: 49
+	order_index: 50
 	quest_links: [ ]
 	quests: [
 		{

@@ -5,7 +5,7 @@
 	group: "309DB6A33634EBC1"
 	icon: { id: "minecraft:netherite_sword" }
 	id: "4B88C71ACFD7D55E"
-	order_index: 38
+	order_index: 39
 	quest_links: [ ]
 	quests: [
 		{

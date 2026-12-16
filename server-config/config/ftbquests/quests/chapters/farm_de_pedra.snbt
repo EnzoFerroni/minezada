@@ -5,7 +5,7 @@
 	group: "5579EA1D94B1285C"
 	icon: { id: "create:mechanical_drill" }
 	id: "01EAD152BF3E4879"
-	order_index: 30
+	order_index: 31
 	quest_links: [
 		{ id: "4C32A48963FED9F9", linked_quest: "23F4045B66346133", x: 16d, y: 6d }
 		{ id: "32B6DED5150EC1BE", linked_quest: "2FC4AD3221B3F4A6", x: 12d, y: 3d }

@@ -5,7 +5,7 @@
 	group: "5579EA1D94B1285C"
 	icon: { id: "farmersdelight:vegetable_soup" }
 	id: "54884EFED6FA01AE"
-	order_index: 29
+	order_index: 30
 	quest_links: [
 		{ id: "51C25BD90EB37487", linked_quest: "5D8954105C424FBC", x: 10d, y: 7.5d }
 	]

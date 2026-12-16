@@ -5,7 +5,7 @@
 	group: "7316E6155E5FAF99"
 	icon: { id: "minecraft:wither_skeleton_skull" }
 	id: "708BF2CA459D6FDD"
-	order_index: 47
+	order_index: 48
 	quest_links: [ ]
 	quests: [
 		{

@@ -5,7 +5,7 @@
 	group: "0B7482EA7957301C"
 	icon: { id: "minecraft:blaze_rod" }
 	id: "668FEB750E511442"
-	order_index: 40
+	order_index: 41
 	quest_links: [ ]
 	quests: [
 		{

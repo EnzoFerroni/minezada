@@ -5,7 +5,7 @@
 	group: "5579EA1D94B1285C"
 	icon: { id: "mekanism:crystal_iron" }
 	id: "7FE8FC9F5533563E"
-	order_index: 32
+	order_index: 33
 	quest_links: [
 		{ id: "1F15B082CCC018C3", linked_quest: "39D969140E03999C", x: 4d, y: 3d }
 	]

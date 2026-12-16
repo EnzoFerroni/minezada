@@ -5,7 +5,7 @@
 	group: "309DB6A33634EBC1"
 	icon: { id: "minecraft:compass" }
 	id: "024074A82E0CA872"
-	order_index: 35
+	order_index: 36
 	quest_links: [ ]
 	quests: [
 		{

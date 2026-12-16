@@ -2,7 +2,7 @@
     @{ t = 'O projeto'; id = 'Bichos e XP > O projeto'; marco = $true; sub = 'Leia antes'; mod = @('easy-mob-farm', 'create-enchantment-industry'); d = @(
         'Aqui você monta &eum galpão com duas alas&r: a dos animais (carne assada, couro e leite) e a dos monstros (pólvora e &bXP líquido&r).'
         ''
-        'Separe uns 16 por 10 blocos perto de giro (&aCreate 2: fábrica&r). O básico está em &aMochila e baús&r e &aCreate 4: vapor&r.'
+        'Separe uns 16 por 10 blocos perto de giro (&aCreate 2: fábrica&r). O básico está em &aBaús&r e &aCreate 4: vapor&r.'
         ''
         'Tudo obrigatório funciona sem ir ao Nether. Clique em &aConcluir&r.'
     ); p = 'minecraft:hopper'; n = 4 }
@@ -49,7 +49,7 @@
         'Objetivo: 2 modelos de fazenda de mobs (nível 2).'
     ); item = 'easy_mob_farm:tier2_mob_farm_template'; q = 2; p = 'minecraft:gold_ingot'; n = 8 }
     @{ t = 'Puxar para o baú'; id = 'Bichos e XP > Puxar para o baú'; depois = 'Fazendas nível 2'; d = @(
-        'Cada fazenda começa com &e6 espaços&r de saída e pausa se encher. Ponha um baú (&aMochila e baús&r) embaixo de cada uma com o &eMódulo de Funil&r puxando de cima.'
+        'Cada fazenda começa com &e6 espaços&r de saída e pausa se encher. Ponha um baú (&aBaús&r) embaixo de cada uma com o &eMódulo de Funil&r puxando de cima.'
         ''
         'Na ala dos animais, tire a carne do baú por uma esteira, passe na frente de um &eVentilador&r com fogueira (&aCreate 2: fábrica&r) para assar sem carvão e termine em outro baú. Aperte &eR&r no item.'
         ''

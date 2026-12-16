@@ -5,7 +5,7 @@
 	group: "5579EA1D94B1285C"
 	icon: { id: "create_enchantment_industry:experience_hatch" }
 	id: "59B16EFED3B88CFD"
-	order_index: 31
+	order_index: 32
 	quest_links: [
 		{ id: "2A82BA90FCAB75FD", linked_quest: "4580884D2DDA4206", x: 14d, y: 10.5d }
 		{ id: "006722636A05637D", linked_quest: "02C2379554148B6C", x: 8d, y: 6d }

@@ -5,7 +5,7 @@
 	group: "257C6965F4E4EC57"
 	icon: { id: "tconstruct:manyullyn_ingot" }
 	id: "3902F91067561CF1"
-	order_index: 25
+	order_index: 26
 	quest_links: [ ]
 	quests: [
 		{
@@ -15,7 +15,7 @@
 			size: 1.5d
 			tasks: [{ advancement: "tconstruct:foundry/fantastic_foundry", criterion: "", id: "5984AD3AECFF8248", type: "advancement" }]
 			x: 0d
-			y: 3d
+			y: 6d
 		}
 		{
 			dependencies: ["71F63497279EA2E3"]
@@ -25,7 +25,7 @@
 			size: 1.5d
 			tasks: [{ advancement: "tconstruct:world/tinkers_gadgetry", criterion: "", id: "44EB63F94D66B32E", type: "advancement" }]
 			x: 2d
-			y: 1.5d
+			y: 0d
 		}
 		{
 			dependencies: ["1C41929E8746DA73"]
@@ -33,7 +33,7 @@
 			rewards: [{ id: "24BB059526F4671E", type: "xp", xp: 100 }]
 			tasks: [{ advancement: "tconstruct:world/sky_island", criterion: "", id: "6BF237F94EAB1095", type: "advancement" }]
 			x: 4d
-			y: 1.5d
+			y: 0d
 		}
 		{
 			dependencies: ["71F63497279EA2E3"]
@@ -41,7 +41,7 @@
 			rewards: [{ id: "46ED89367B9B0BDF", type: "xp", xp: 100 }]
 			tasks: [{ advancement: "tconstruct:foundry/alloyer", criterion: "", id: "497A8B3979A2A90C", type: "advancement" }]
 			x: 2d
-			y: 0d
+			y: 2.25d
 		}
 		{
 			dependencies: ["71F63497279EA2E3"]
@@ -51,7 +51,7 @@
 			size: 1.5d
 			tasks: [{ advancement: "tconstruct:foundry/structure", criterion: "", id: "3868A99C5C146EC9", type: "advancement" }]
 			x: 2d
-			y: 4.5d
+			y: 8.25d
 		}
 		{
 			dependencies: ["2B1B43C66DFC5D09"]
@@ -59,7 +59,7 @@
 			rewards: [{ id: "010DEF240135464B", type: "xp", xp: 100 }]
 			tasks: [{ advancement: "tconstruct:foundry/blaze", criterion: "", id: "4896CE1CE9E0AF96", type: "advancement" }]
 			x: 4d
-			y: 3d
+			y: 6.75d
 		}
 		{
 			dependencies: ["2B1B43C66DFC5D09"]
@@ -67,7 +67,7 @@
 			rewards: [{ id: "051715B61D360435", type: "xp", xp: 100 }]
 			tasks: [{ id: "29F923C67C9C9449", item: { count: 1, id: "tconstruct:manyullyn_ingot" }, type: "item" }]
 			x: 4d
-			y: 6d
+			y: 9d
 		}
 		{
 			dependencies: ["1E30BB6B6336E6E0"]
@@ -77,7 +77,7 @@
 			optional: true
 			tasks: [{ advancement: "tconstruct:world/slimesuit", criterion: "", id: "76A2A1282EBFB4BD", type: "advancement" }]
 			x: 6d
-			y: 1.5d
+			y: 0d
 		}
 		{
 			dependencies: ["2B1B43C66DFC5D09"]
@@ -95,7 +95,125 @@
 			optional: true
 			tasks: [{ advancement: "tconstruct:tools/one_shot", criterion: "", id: "5D29C3FFD845F3EB", type: "advancement" }]
 			x: 6d
+			y: 9d
+		}
+		{
+			dependencies: ["71DE1CE9803DD47F"]
+			id: "3C52992632975CE3"
+			rewards: [{ id: "5F35C16661057EE2", type: "xp", xp: 500 }, { id: "5F8A7305065FD4C2", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "327C2049B53AF58E", item: { count: 4, id: "tconstruct:sky_slime_ball" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "7C5D8CA0664BE0AE", item: { count: 1, id: "tconstruct:rose_gold_ingot" }, type: "item" }]
+			x: 4d
+			y: 2.25d
+		}
+		{
+			dependencies: ["3C52992632975CE3"]
+			id: "23EA7EEDE6EE95BB"
+			rewards: [{ id: "04F2391C47BB410A", type: "xp", xp: 100 }]
+			tasks: [{ id: "25A46CE90938D79A", item: { count: 1, id: "tconstruct:slimesteel_ingot" }, type: "item" }]
+			x: 6d
+			y: 3d
+		}
+		{
+			dependencies: ["23EA7EEDE6EE95BB"]
+			id: "1B049F9B2D6CD654"
+			rewards: [{ id: "08F5BA78F870889E", type: "xp", xp: 100 }]
+			tasks: [{ id: "3ABB5E1C5DF97FBC", item: { count: 1, id: "tconstruct:amethyst_bronze_ingot" }, type: "item" }]
+			x: 8d
+			y: 3d
+		}
+		{
+			dependencies: ["1B049F9B2D6CD654"]
+			id: "66D3CFC34CE5010F"
+			rewards: [{ id: "31EF1FC72A0BF621", type: "xp", xp: 100 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "402744445D86ACF4", item: { count: 1, id: "tconstruct:pig_iron_ingot" }, type: "item" }]
+			x: 10d
+			y: 3d
+		}
+		{
+			dependencies: ["3C52992632975CE3"]
+			id: "00E406D8088FB5B0"
+			rewards: [{ id: "3050F679D27CD54F", type: "xp", xp: 100 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "1A5F7B3CECFB7231", type: "checkmark" }]
+			x: 6d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2DE99E0470A78C24"]
+			id: "3217F23FB430D41D"
+			rewards: [{ id: "338BE489FF73EDA8", type: "xp", xp: 500 }, { id: "657C5A0A053B5F38", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "2438CB4EE2A99313", item: { count: 9, id: "tconstruct:cobalt_nugget" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "2044B51A818119BA", type: "checkmark" }]
+			x: 6d
+			y: 6.75d
+		}
+		{
+			dependencies: ["3217F23FB430D41D"]
+			id: "3741BC8548729CF9"
+			rewards: [{ id: "6B34BF02D791901C", type: "xp", xp: 100 }]
+			tasks: [{ id: "31AFE42B328E40A2", item: { count: 1, id: "tconstruct:cinderslime_ingot" }, type: "item" }]
+			x: 8d
+			y: 6.75d
+		}
+		{
+			dependencies: ["3741BC8548729CF9"]
+			id: "4CE08E569178F32C"
+			rewards: [{ id: "4C6EBFF9276F624F", type: "xp", xp: 100 }]
+			tasks: [{ id: "705C9F98D1F5C955", item: { count: 1, id: "tconstruct:queens_slime_ingot" }, type: "item" }]
+			x: 10d
+			y: 6.75d
+		}
+		{
+			dependencies: ["4CE08E569178F32C"]
+			id: "104A7DD27E429B02"
+			rewards: [{ id: "5126E470B8BBF4A3", type: "xp", xp: 100 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "1DA5B896781C9C1D", item: { count: 1, id: "tconstruct:knightslime_ingot" }, type: "item" }]
+			x: 12d
 			y: 6d
+		}
+		{
+			dependencies: ["4CE08E569178F32C"]
+			id: "678AC99A3B1F8476"
+			rewards: [{ id: "68D5F1F70567C61C", type: "xp", xp: 100 }]
+			tasks: [{ id: "6AAF117965E4687A", item: { count: 1, id: "tconstruct:hepatizon_ingot" }, type: "item" }]
+			x: 12d
+			y: 7.5d
+		}
+		{
+			dependencies: ["2B1B43C66DFC5D09"]
+			id: "7D187A10CD407597"
+			rewards: [{ id: "6CD80FFF29E8CDA2", type: "xp", xp: 500 }, { id: "1F78DDD3702FA90B", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "1C587936161C0346", item: { count: 5, id: "tconstruct:silky_cloth" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "6DE87B168FEB5400", type: "checkmark" }]
+			x: 4d
+			y: 11.25d
+		}
+		{
+			dependencies: ["7D187A10CD407597"]
+			id: "4A846DB9C274864C"
+			rewards: [{ id: "558C3D1B71C28CEF", type: "xp", xp: 100 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "321E9DE12545FDE8", type: "checkmark" }]
+			x: 6d
+			y: 10.5d
+		}
+		{
+			dependencies: ["7D187A10CD407597"]
+			id: "44F3B878485278E3"
+			rewards: [{ id: "7AB5E5CE50E6398C", type: "xp", xp: 100 }]
+			tasks: [{ id: "6472A381F4A3E39F", type: "checkmark" }]
+			x: 6d
+			y: 12d
 		}
 	]
 }

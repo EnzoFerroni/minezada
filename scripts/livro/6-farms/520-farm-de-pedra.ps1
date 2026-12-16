@@ -65,7 +65,7 @@
     @{ t = 'Separar o sílex'; id = 'Pedra sem fim > Separar o sílex'; depois = 'Lavar o cascalho'; item = 'minecraft:flint'; q = 8; d = @(
         'O &esílex&r sai com o dobro da chance das pepitas e pode encher o baú rápido se ficar misturado.'
         ''
-        'No começo, use um baú grande ou módulo de descarte (&aMochila e baús&r). Com latão, filtre direto no &efunil de latão&r (&aCreate 3: latão&r).'
+        'No começo, use um baú grande ou módulo de descarte (&aBaús&r). Com latão, filtre direto no &efunil de latão&r (&aCreate 3: latão&r).'
         ''
         'Objetivo: 8 sílex.'
     ) }

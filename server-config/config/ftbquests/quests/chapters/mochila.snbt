@@ -1,7 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "mochila_e_baus"
+	filename: "mochila"
 	group: "2A64FDD2182C23F1"
 	icon: { id: "sophisticatedbackpacks:backpack" }
 	id: "25D41E448E070155"
@@ -15,17 +15,7 @@
 			size: 1.5d
 			tasks: [{ id: "25061777982C8672", type: "checkmark" }]
 			x: 0d
-			y: 7.5d
-		}
-		{
-			dependencies: ["585BC78BCC23604E"]
-			id: "4DD8BD036B5EA3BE"
-			rewards: [{ id: "4C3B96D5E86B3C91", type: "xp", xp: 75 }, { id: "2B74820EA6C1C83D", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "717C55304EF89AF5", item: { count: 4, id: "minecraft:gold_ingot" }, type: "item" }]
-			shape: "gear"
-			size: 1.5d
-			tasks: [{ id: "0AE358CED0498334", item: { count: 1, id: "ironchest:iron_chest" }, type: "item" }]
-			x: 2d
-			y: 0d
+			y: 5.25d
 		}
 		{
 			dependencies: ["585BC78BCC23604E"]
@@ -35,7 +25,7 @@
 			size: 1.5d
 			tasks: [{ id: "0574A729CDC43D3D", item: { count: 1, id: "sophisticatedbackpacks:backpack" }, type: "item" }]
 			x: 2d
-			y: 6.75d
+			y: 5.25d
 		}
 		{
 			dependencies: ["31630AB2FE4C2B11"]
@@ -43,7 +33,7 @@
 			rewards: [{ id: "2BF334916175E634", type: "xp", xp: 15 }]
 			tasks: [{ id: "3C98606DEFF08870", item: { count: 2, id: "sophisticatedbackpacks:upgrade_base" }, type: "item" }]
 			x: 4d
-			y: 6d
+			y: 4.5d
 		}
 		{
 			dependencies: ["30E1A058E28935C6"]
@@ -53,7 +43,7 @@
 			optional: true
 			tasks: [{ id: "3A57728B9ADFCF1C", item: { count: 1, id: "sophisticatedbackpacks:crafting_upgrade" }, type: "item" }]
 			x: 6d
-			y: 4.5d
+			y: 3d
 		}
 		{
 			dependencies: ["30E1A058E28935C6"]
@@ -61,7 +51,7 @@
 			rewards: [{ id: "289A2B85DD347327", type: "xp", xp: 15 }]
 			tasks: [{ id: "00D208EBD25BB201", item: { count: 1, id: "sophisticatedbackpacks:pickup_upgrade" }, type: "item" }]
 			x: 6d
-			y: 6d
+			y: 4.5d
 		}
 		{
 			dependencies: ["30E1A058E28935C6"]
@@ -71,7 +61,7 @@
 			optional: true
 			tasks: [{ id: "64D2EDAD1A0E9A66", item: { count: 1, id: "sophisticatedbackpacks:compacting_upgrade" }, type: "item" }]
 			x: 6d
-			y: 7.5d
+			y: 6d
 		}
 		{
 			dependencies: ["30E1A058E28935C6"]
@@ -81,7 +71,7 @@
 			optional: true
 			tasks: [{ id: "27870C09A596861F", item: { count: 1, id: "sophisticatedbackpacks:feeding_upgrade" }, type: "item" }]
 			x: 6d
-			y: 3d
+			y: 1.5d
 		}
 		{
 			dependencies: ["31630AB2FE4C2B11"]
@@ -89,37 +79,7 @@
 			rewards: [{ id: "69448C1306E6DF8F", type: "xp", xp: 15 }, { id: "6312A4B8849E15B3", item: { count: 4, id: "minecraft:gold_ingot" }, type: "item" }]
 			tasks: [{ id: "24A1DE4B173AFFE7", item: { count: 1, id: "sophisticatedbackpacks:iron_backpack" }, type: "item" }]
 			x: 4d
-			y: 11.25d
-		}
-		{
-			dependencies: ["585BC78BCC23604E"]
-			id: "6D93AAA52D2FC80F"
-			rewards: [{ id: "32AF6CCF04A0B694", type: "xp", xp: 75 }, { id: "3EB2C7961809E9B1", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "2F8E1B1F99973F2A", item: { count: 1, id: "sophisticatedstorage:basic_to_iron_tier_upgrade" }, type: "item" }]
-			shape: "gear"
-			size: 1.5d
-			tasks: [{ id: "7B948442127C39BD", item: { count: 1, components: {"sophisticatedstorage:wood_type":"oak"}, id: "sophisticatedstorage:chest" }, match_components: "none", type: "item" }]
-			x: 2d
-			y: 14.25d
-		}
-		{
-			dependencies: ["6D93AAA52D2FC80F"]
-			id: "7BC3A5BD3552D288"
-			rewards: [{ id: "54490258F3573AA2", type: "xp", xp: 15 }]
-			shape: "circle"
-			optional: true
-			tasks: [{ id: "46E0D22A8401FD42", item: { count: 1, components: {"sophisticatedstorage:wood_type":"spruce"}, id: "sophisticatedstorage:limited_barrel_1" }, match_components: "none", type: "item" }]
-			x: 4d
-			y: 13.5d
-		}
-		{
-			dependencies: ["6D93AAA52D2FC80F"]
-			id: "4DDF47459511DAEB"
-			rewards: [{ id: "774C16BF52B97BE2", type: "xp", xp: 15 }]
-			shape: "circle"
-			optional: true
-			tasks: [{ id: "631B1D146CCD3174", item: { count: 1, id: "sophisticatedstorage:packing_tape" }, type: "item" }]
-			x: 4d
-			y: 15d
+			y: 9.75d
 		}
 		{
 			dependencies: ["31630AB2FE4C2B11"]
@@ -127,7 +87,7 @@
 			rewards: [{ id: "240B1F8A160BF503", type: "xp", xp: 15 }]
 			tasks: [{ id: "036C218C1E9128D8", item: { count: 1, id: "sophisticatedbackpacks:copper_backpack" }, type: "item" }]
 			x: 4d
-			y: 1.5d
+			y: 0d
 		}
 		{
 			dependencies: ["7D754D469A6B4CB2"]
@@ -135,7 +95,7 @@
 			rewards: [{ id: "3291841C0BEE3B0D", type: "xp", xp: 15 }]
 			tasks: [{ id: "53C761C0A5FA5936", item: { count: 1, id: "sophisticatedbackpacks:gold_backpack" }, type: "item" }]
 			x: 6d
-			y: 12d
+			y: 10.5d
 		}
 		{
 			dependencies: ["1E45742950CA893A"]
@@ -143,7 +103,7 @@
 			rewards: [{ id: "003B8ABF67FD58B6", type: "xp", xp: 15 }]
 			tasks: [{ id: "3776C8285BFBB028", item: { count: 1, id: "sophisticatedbackpacks:diamond_backpack" }, type: "item" }]
 			x: 8d
-			y: 12d
+			y: 10.5d
 		}
 		{
 			dependencies: ["29DEC27A9BCA7414"]
@@ -153,7 +113,7 @@
 			optional: true
 			tasks: [{ id: "062BFC8846FD2375", item: { count: 1, id: "sophisticatedbackpacks:netherite_backpack" }, type: "item" }]
 			x: 10d
-			y: 12d
+			y: 10.5d
 		}
 		{
 			dependencies: ["0DECF1890C3ABC0D"]
@@ -161,7 +121,7 @@
 			rewards: [{ id: "6BBF05FA2B1104E4", type: "xp", xp: 15 }]
 			tasks: [{ id: "24C3B4D5E89A27AE", item: { count: 1, id: "sophisticatedbackpacks:magnet_upgrade" }, type: "item" }]
 			x: 8d
-			y: 6d
+			y: 4.5d
 		}
 		{
 			dependencies: ["1A732575D9DB7704"]
@@ -169,7 +129,7 @@
 			rewards: [{ id: "43525552EF6A12B2", type: "xp", xp: 15 }]
 			tasks: [{ id: "7D9DDBC016A0A5DB", item: { count: 1, id: "sophisticatedbackpacks:deposit_upgrade" }, type: "item" }]
 			x: 10d
-			y: 6d
+			y: 4.5d
 		}
 		{
 			dependencies: ["05C26EECF41204C9"]
@@ -177,7 +137,7 @@
 			rewards: [{ id: "199466162E5A0AFF", type: "xp", xp: 15 }]
 			tasks: [{ id: "4F141BABE69E70B6", item: { count: 1, id: "sophisticatedbackpacks:filter_upgrade" }, type: "item" }]
 			x: 12d
-			y: 6d
+			y: 4.5d
 		}
 		{
 			dependencies: ["7D754D469A6B4CB2"]
@@ -185,7 +145,7 @@
 			rewards: [{ id: "5F8FB2269307A4F0", type: "xp", xp: 15 }]
 			tasks: [{ id: "5D7C8720284C7EFB", item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_1" }, type: "item" }]
 			x: 6d
-			y: 10.5d
+			y: 9d
 		}
 		{
 			dependencies: ["30E1A058E28935C6"]
@@ -193,7 +153,7 @@
 			rewards: [{ id: "439594335EDD00D0", type: "xp", xp: 15 }]
 			tasks: [{ id: "441439A9916A8FCE", item: { count: 1, id: "sophisticatedbackpacks:tool_swapper_upgrade" }, type: "item" }]
 			x: 6d
-			y: 9d
+			y: 7.5d
 		}
 		{
 			dependencies: ["116F0B931F0B9C05"]
@@ -201,7 +161,7 @@
 			rewards: [{ id: "1A9F08496815126D", type: "xp", xp: 15 }]
 			tasks: [{ id: "7F765B95A4E5DEF9", item: { count: 1, id: "sophisticatedbackpacks:smelting_upgrade" }, type: "item" }]
 			x: 8d
-			y: 9d
+			y: 7.5d
 		}
 		{
 			dependencies: ["156C4CFFE6567086"]
@@ -209,7 +169,7 @@
 			rewards: [{ id: "2A70920175005A17", type: "xp", xp: 15 }]
 			tasks: [{ id: "6B49BAF91AFDA625", item: { count: 1, id: "sophisticatedbackpacks:tank_upgrade" }, type: "item" }]
 			x: 10d
-			y: 9d
+			y: 7.5d
 		}
 		{
 			dependencies: ["56D39669BB9D7774"]
@@ -219,7 +179,7 @@
 			optional: true
 			tasks: [{ id: "0799BF31F6A42E96", item: { count: 1, id: "sophisticatedbackpacks:stonecutter_upgrade" }, type: "item" }]
 			x: 8d
-			y: 4.5d
+			y: 3d
 		}
 		{
 			dependencies: ["69D979A64EB526B8"]
@@ -229,7 +189,7 @@
 			optional: true
 			tasks: [{ id: "4FE1B86694BC8580", item: { count: 1, id: "sophisticatedbackpacks:everlasting_upgrade" }, type: "item" }]
 			x: 8d
-			y: 7.5d
+			y: 6d
 		}
 	]
 }

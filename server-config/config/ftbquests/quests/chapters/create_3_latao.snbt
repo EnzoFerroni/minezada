@@ -5,7 +5,7 @@
 	group: "0F3B64399E5502DB"
 	icon: { id: "create:brass_ingot" }
 	id: "3F6243A6BBBFEB48"
-	order_index: 13
+	order_index: 14
 	quest_links: [ ]
 	quests: [
 		{

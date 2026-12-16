@@ -5,7 +5,7 @@
 	group: "257C6965F4E4EC57"
 	icon: { id: "mysticalagradditions:insanium_essence" }
 	id: "193C01CF2B81EF8E"
-	order_index: 28
+	order_index: 29
 	quest_links: [ ]
 	quests: [
 		{
@@ -15,7 +15,7 @@
 			size: 1.5d
 			tasks: [{ id: "42DB81AD0EFF302F", type: "checkmark" }]
 			x: 0d
-			y: 3d
+			y: 0d
 		}
 		{
 			dependencies: ["1596320769463733"]
@@ -25,7 +25,8 @@
 			size: 1.5d
 			tasks: [{ id: "44F8F5A5203830EF", type: "checkmark" }]
 			x: 2d
-			y: 1.5d
+			y: 0.75d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["297C7628AC184CD5"]
@@ -33,7 +34,7 @@
 			rewards: [{ id: "27319468CC6EF97C", type: "xp", xp: 100 }]
 			tasks: [{ id: "6F073D3203231D97", type: "checkmark" }]
 			x: 4d
-			y: 1.5d
+			y: 0d
 		}
 		{
 			dependencies: ["1596320769463733"]
@@ -43,7 +44,8 @@
 			optional: true
 			tasks: [{ id: "62FFFB62FA77D852", item: { count: 1, id: "mysticalagradditions:inferium_paxel" }, type: "item" }]
 			x: 2d
-			y: 0d
+			y: 3.5d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["1596320769463733"]
@@ -51,7 +53,8 @@
 			rewards: [{ id: "2408D95BA564A583", type: "xp", xp: 100 }, { id: "5C1309528D387A97", item: { count: 1, id: "farmersdelight:pie_crust" }, type: "item" }]
 			tasks: [{ id: "4382435161B00BE1", item: { count: 1, id: "mysticaldelight:inferium_knife" }, type: "item" }]
 			x: 2d
-			y: 3d
+			y: 5.5d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["67572E5C5FBB82ED"]
@@ -61,7 +64,7 @@
 			optional: true
 			tasks: [{ id: "0BB861E026018F42", item: { count: 1, id: "mysticaldelight:crop_agglomeratio" }, type: "item" }]
 			x: 4d
-			y: 3d
+			y: 5.5d
 		}
 		{
 			dependencies: ["1596320769463733"]
@@ -71,7 +74,8 @@
 			size: 1.5d
 			tasks: [{ id: "70C17BEF7D74E41C", item: { count: 1, id: "matc:prudentium_crystal" }, type: "item" }]
 			x: 2d
-			y: 5.25d
+			y: 10.5d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["0B7F5A0DFC24936B"]
@@ -79,7 +83,7 @@
 			rewards: [{ id: "04BEFCC6C88D29B1", type: "xp", xp: 100 }]
 			tasks: [{ id: "2851747B5E451A0A", item: { count: 1, id: "matc:supremium_crystal" }, type: "item" }]
 			x: 4d
-			y: 5.25d
+			y: 9.75d
 		}
 		{
 			dependencies: ["7CA54DE098F561E7"]
@@ -89,7 +93,7 @@
 			size: 1.5d
 			tasks: [{ id: "0AE62F495F3EA165", item: { count: 1, id: "mysticalagradditions:insanium_essence" }, type: "item" }]
 			x: 6d
-			y: 5.25d
+			y: 8.25d
 		}
 		{
 			dependencies: ["711259CAD7887B2E"]
@@ -98,7 +102,7 @@
 			shape: "hexagon"
 			tasks: [{ id: "5F051EFAB56D399C", item: { count: 1, id: "mysticalagriculture:master_infusion_crystal" }, type: "item" }]
 			x: 8d
-			y: 4.5d
+			y: 7.5d
 		}
 		{
 			dependencies: ["711259CAD7887B2E"]
@@ -106,7 +110,7 @@
 			rewards: [{ id: "1F09DDAEBD80D7D8", type: "xp", xp: 100 }]
 			tasks: [{ id: "168217C006FA8861", item: { count: 1, id: "mysticalagradditions:insanium_farmland" }, type: "item" }]
 			x: 8d
-			y: 6d
+			y: 9d
 		}
 		{
 			dependencies: ["48A57D974E62E656"]
@@ -116,7 +120,128 @@
 			optional: true
 			tasks: [{ id: "7E8C666273261B6E", item: { count: 1, id: "mysticalagradditions:nether_star_crux" }, type: "item" }]
 			x: 10d
-			y: 6d
+			y: 9d
+		}
+		{
+			dependencies: ["0B7F5A0DFC24936B"]
+			id: "02862C403B43E5AF"
+			rewards: [{ id: "6C613CA06BA94B6F", type: "xp", xp: 500 }, { id: "3D1DA9B24CC7CDDD", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "41D7A71F68E48F02", item: { count: 4, id: "mysticalagriculture:supremium_essence" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "2B8DE5F8F8E33401", item: { count: 1, id: "mysticalagriculture:osmium_seeds" }, type: "item" }]
+			x: 4d
+			y: 13.5d
+		}
+		{
+			dependencies: ["02862C403B43E5AF"]
+			id: "278704B26570763F"
+			rewards: [{ id: "4BD80810FD84C6D8", type: "xp", xp: 100 }, { id: "40E7448D9F5B74B8", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_epica_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "hexagon"
+			tasks: [{ id: "0DF724CB2D327576", item: { count: 1, id: "mysticalagriculture:netherite_seeds" }, type: "item" }]
+			x: 6d
+			y: 13.5d
+		}
+		{
+			dependencies: ["297C7628AC184CD5"]
+			id: "248D8718DB069B5D"
+			rewards: [{ id: "1DD3D73F02D7713A", type: "xp", xp: 500 }, { id: "7B0AB55F9F59D46F", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "0D02673DB6D1CEEA", item: { count: 4, id: "mysticalagriculture:prudentium_essence" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "58D3DB4FD41ABA40", item: { count: 1, id: "mysticalagriculture:inferium_upgrade" }, type: "item" }]
+			x: 4d
+			y: 1.5d
+		}
+		{
+			dependencies: ["248D8718DB069B5D"]
+			id: "75E870C2E6A6A5E5"
+			rewards: [{ id: "222F461A4C6A816E", type: "xp", xp: 100 }]
+			tasks: [{ id: "203DE253E6630EBE", item: { count: 1, id: "mysticalagriculture:prudentium_upgrade" }, type: "item" }]
+			x: 6d
+			y: 1.5d
+		}
+		{
+			dependencies: ["75E870C2E6A6A5E5"]
+			id: "734728D8B10C7A85"
+			rewards: [{ id: "0FB592479D92B8B5", type: "xp", xp: 100 }]
+			tasks: [{ id: "0C3E733FF7B9E0DE", item: { count: 1, id: "mysticalagriculture:tertium_upgrade" }, type: "item" }]
+			x: 8d
+			y: 1.5d
+		}
+		{
+			dependencies: ["734728D8B10C7A85"]
+			id: "6A5BC8138E782E16"
+			rewards: [{ id: "06E051662D5B3EEF", type: "xp", xp: 100 }]
+			tasks: [{ id: "7F27998C83615CC1", item: { count: 1, id: "mysticalagriculture:imperium_upgrade" }, type: "item" }]
+			x: 10d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6A5BC8138E782E16"]
+			id: "5D63D1845ACB5C1D"
+			rewards: [{ id: "3D153B2E8B610549", type: "xp", xp: 100 }]
+			tasks: [{ id: "25061419D96DED38", item: { count: 1, id: "mysticalagriculture:supremium_upgrade" }, type: "item" }]
+			x: 12d
+			y: 1.5d
+		}
+		{
+			dependencies: ["47915F3DB52AA9A0"]
+			id: "7018288EAA361946"
+			rewards: [{ id: "44828D5A42580E98", type: "xp", xp: 100 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "05E20E5A626F3383", item: { count: 1, id: "mysticalagriculture:unattuned_augment" }, type: "item" }]
+			x: 4d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3BFCEC578D56343D"]
+			id: "6AB97BF3ACC94DB9"
+			rewards: [{ id: "079DE386C60C8E48", type: "xp", xp: 100 }]
+			min_width: 220
+			tasks: [{ id: "6D3441C8807DEE24", type: "checkmark" }]
+			x: 6d
+			y: 0d
+		}
+		{
+			dependencies: ["7CA54DE098F561E7"]
+			id: "7FD2F8C4B4AD87CC"
+			rewards: [{ id: "2D81B49353954E12", type: "xp", xp: 500 }, { id: "0D72E1D0EF8B5B86", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "381ED537BDF31476", item: { count: 2, id: "mysticalagriculture:soulium_ingot" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "590052995A03ADD6", item: { count: 1, id: "mysticalagriculture:soul_extractor" }, type: "item" }]
+			x: 6d
+			y: 10.5d
+		}
+		{
+			dependencies: ["7FD2F8C4B4AD87CC"]
+			id: "020B4924B6281D21"
+			rewards: [{ id: "1D69E829F0E97912", type: "xp", xp: 100 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "08BEAF97DDBBA8C8", item: { count: 1, id: "mysticalagriculture:soulium_spawner" }, type: "item" }]
+			x: 8d
+			y: 10.5d
+		}
+		{
+			dependencies: ["7CA54DE098F561E7"]
+			id: "4E1A5BC4C2C764F2"
+			rewards: [{ id: "537D2E8408113CF3", type: "xp", xp: 500 }, { id: "4A95884F01E43FA7", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "677182B1C1916223", item: { count: 4, id: "mysticalagriculture:essence_vessel" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			optional: true
+			tasks: [{ id: "6EBEB2F2EDFE3420", item: { count: 1, id: "mysticalagriculture:awakening_altar" }, type: "item" }]
+			x: 6d
+			y: 12d
+		}
+		{
+			dependencies: ["4E1A5BC4C2C764F2"]
+			id: "0F9CF7E49DB6C444"
+			rewards: [{ id: "71EDC96358B64EFF", type: "xp", xp: 100 }, { id: "3C49B58455AA3D20", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_epica_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "hexagon"
+			optional: true
+			tasks: [{ id: "72C1D326066EE5E4", item: { count: 1, id: "mysticalagriculture:awakened_supremium_upgrade" }, type: "item" }]
+			x: 8d
+			y: 12d
 		}
 	]
 }

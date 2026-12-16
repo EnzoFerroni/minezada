@@ -5,7 +5,7 @@
 	group: "48A9BF446C608E6B"
 	icon: { id: "mekanism:dynamic_valve" }
 	id: "1C24292D365C6CD5"
-	order_index: 23
+	order_index: 24
 	quest_links: [ ]
 	quests: [
 		{

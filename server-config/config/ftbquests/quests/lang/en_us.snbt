@@ -157,14 +157,11 @@
 	quest.5441376D6D4E0E30.title: "Desmaiado, não morto"
 	quest.5441376D6D4E0E30.quest_subtitle: "Hardcore Revival"
 	quest.5441376D6D4E0E30.quest_desc: ["Quando a vida acaba, você fica &enocauteado&r em vez de morrer na hora. A tela mostra os segundos para ser resgatado.", "", "Um amigo pode chegar perto e segurar o clique para salvar você. Sozinho, a tela mostra qual tecla aperta para morrer.", "", "Clique em &aConcluir&r."]
-	chapter.25D41E448E070155.title: "Mochila e baús"
-	chapter.25D41E448E070155.chapter_subtitle: ["Organize itens com mochilas e baús que crescem", "Comece quando quiser"]
+	chapter.25D41E448E070155.title: "Mochila"
+	chapter.25D41E448E070155.chapter_subtitle: ["Inventário arrumado e uma mochila que cresce", "Comece quando quiser"]
 	quest.585BC78BCC23604E.title: "Arrumar o inventário"
 	quest.585BC78BCC23604E.quest_subtitle: "Mouse Tweaks e Inventory Essentials"
 	quest.585BC78BCC23604E.quest_desc: ["Atalhos do mouse para organizar itens mais rápido:", "&eRoda do mouse&r passa um item entre baú e inventário; &esegurar botão direito e arrastar&r espalha por várias casas; &eShift + arrastar com botão esquerdo&r move vários de uma vez.", "Em &eControles&r, na categoria &eInventory Essentials&r, escolha teclas para ordenar, repor e despejar no baú.", "", "Clique em &aConcluir&r."]
-	quest.4DD8BD036B5EA3BE.title: "Baú de ferro"
-	quest.4DD8BD036B5EA3BE.quest_subtitle: "Iron Chests"
-	quest.4DD8BD036B5EA3BE.quest_desc: ["O &eIron Chests&r tem baús maiores: cobre, ferro, ouro, diamante, cristal e obsidiana.", "Cobre: 8 barras de cobre em volta do baú de madeira. Ferro: 4 barras de ferro e 4 vidros no de cobre.", "Melhorias (madeira para ferro: 8 barras de ferro e 1 tábua) evoluem um baú colocado sem esvaziar. Aperte &eR&r para ver receitas.", "", "Objetivo: 1 baú de ferro."]
 	quest.31630AB2FE4C2B11.title: "Mochila"
 	quest.31630AB2FE4C2B11.quest_subtitle: "Sophisticated Backpacks"
 	quest.31630AB2FE4C2B11.quest_desc: ["A &emochila&r é um baú portátil. Receita: 1 baú, 4 couros e 4 fios na mesa de trabalho.", "Equipe no espaço &eCostas&r (Curios) e abra pela tecla &eAbrir Mochila&r (em Controles) ou com o botão direito na mão.", "&eShift + botão direito&r no chão coloca como bloco; quebre para pegar com os itens dentro.", "", "Objetivo: 1 mochila."]
@@ -181,14 +178,6 @@
 	quest.4CDCCCF2E465DD33.quest_desc: ["O &eMódulo de Alimentação&r alimenta você com a comida guardada na mochila, usando uma das casas de módulo da &eesquerda&r.", "Receita: base do módulo, maçã dourada, cenoura dourada e pérola do Ender. Aperte &eR&r no item para ver o resto.", "", "Objetivo: 1 melhoria de alimentação."]
 	quest.7D754D469A6B4CB2.title: "Mochila maior"
 	quest.7D754D469A6B4CB2.quest_desc: ["A mochila evolui (cobre, ferro, ouro, diamante e netherite) ganhando espaço e casas de módulo, sem perder os itens dentro.", "Use 8 barras ou diamantes em volta da anterior (ferro, ouro, diamante) e mesa de ferraria para netherite.", "Dica: o &eMódulo de Empilhamento&r guarda mais por pilha (base do módulo e 8 blocos de ferro).", "", "Objetivo: 1 mochila de ferro."]
-	quest.6D93AAA52D2FC80F.title: "Baú que cresce"
-	quest.6D93AAA52D2FC80F.quest_subtitle: "Sophisticated Storage"
-	quest.6D93AAA52D2FC80F.quest_desc: ["Os &ebaús e barris&r do Sophisticated Storage aceitam módulos como a mochila e sobem de nível: cobre, ferro, ouro, diamante e netherita.", "Clique com a &eAtualização de Nível Básico para Ferro&r (8 barras de ferro e 1 alavanca) no baú colocado para evoluir sem tirar itens.", "Um barril comum vira base com uma alavanca. Aperte &eR&r para ver receitas.", "", "Objetivo: 1 baú do Sophisticated Storage."]
-	quest.7BC3A5BD3552D288.title: "Barril limitado"
-	quest.7BC3A5BD3552D288.quest_subtitle: "Gaveta"
-	quest.7BC3A5BD3552D288.quest_desc: ["O &eBarril Limitado&r funciona como gaveta: mostra na frente o que há dentro e guarda poucos tipos de item.", "Aperte &eR&r no barril para ver a receita e &eU&r para ver as outras versões disponíveis.", "", "Objetivo: 1 barril limitado."]
-	quest.4DDF47459511DAEB.title: "Levar baú cheio"
-	quest.4DDF47459511DAEB.quest_desc: ["A &eFita de Empacotamento&r (1 bola de gosma e 1 papel) leva um baú ou barril com os itens dentro e tem usos limitados (passe o mouse para ver).", "Outra opção é o &eCarry On&r: mãos vazias, &eShift&r e &ebotão direito&r no baú.", "", "Objetivo: 1 fita de empacotar."]
 	quest.3CF6D0FE73B3780B.title: "Mochila de cobre"
 	quest.3CF6D0FE73B3780B.quest_desc: ["A &eMochila de Cobre&r é o primeiro passo para aumentar o espaço da &eMochila&r básica sem perder os itens guardados.", "", "Ela também libera mais casas para encaixar módulos. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 Mochila de Cobre."]
 	quest.1E45742950CA893A.title: "Mochila de ouro"
@@ -215,6 +204,51 @@
 	quest.3114A29724A12100.quest_desc: ["Além da bancada comum, existem o &eMódulo de Cortador de Pedras&r, o &eMódulo de Bigorna&r, o &eMódulo de Ferraria&r e o &eMódulo de Mesa de Alquimia&r (com versão &eAvançado&r).", "", "Para descansar e ouvir música, há a &eMelhoria de dormir&r e o &eMódulo de Toca-discos&r (básico e &eAvançado&r). Aperte &eR&r para ver as receitas.", "", "Objetivo: 1 Módulo de Cortador de Pedras."]
 	quest.01E32F0DAE979260.title: "Módulos raros"
 	quest.01E32F0DAE979260.quest_desc: ["O &eMódulo Perpétuo&r deixa a mochila indestrutível: ela não some nem cai no vazio. O &eMódulo de Profundidade&r permite guardar mochilas dentro de outras mochilas.", "", "O &eMódulo de Captura de Criaturas&r guarda bichos mansos; a versão &eAvançado&r guarda monstros também. Aperte &eR&r nos itens para ver as receitas.", "", "Objetivo: 1 Módulo Perpétuo."]
+	chapter.3182A11AFFBFAF93.title: "Baús"
+	chapter.3182A11AFFBFAF93.chapter_subtitle: ["Baús maiores, cada nível, cada melhoria e cada módulo", "Comece quando quiser"]
+	quest.4DD8BD036B5EA3BE.title: "Baú de ferro"
+	quest.4DD8BD036B5EA3BE.quest_subtitle: "Iron Chests"
+	quest.4DD8BD036B5EA3BE.quest_desc: ["O &eIron Chests&r tem baús maiores: cobre, ferro, ouro, diamante, cristal e obsidiana.", "Cobre: 8 barras de cobre em volta do baú de madeira. Ferro: 4 barras de ferro e 4 vidros no de cobre.", "Melhorias (madeira para ferro: 8 barras de ferro e 1 tábua) evoluem um baú colocado sem esvaziar. Aperte &eR&r para ver receitas.", "", "Objetivo: 1 baú de ferro."]
+	quest.1CECFA968B433D2B.title: "Baú de cobre"
+	quest.1CECFA968B433D2B.quest_desc: ["O &eBaú de Cobre&r é a opção inicial do &eIron Chests&r antes do &eBaú de Ferro&r.", "", "Também existe a versão &eBaú de Cobre com Armadilha&r. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 Baú de Cobre."]
+	quest.0FA7BF0D23604734.title: "Baú de ouro"
+	quest.0FA7BF0D23604734.quest_desc: ["O &eBaú de Ouro&r é o próximo passo depois do &eBaú de Ferro&r para guardar mais itens.", "", "Ele também tem versão com armadilha. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 Baú de Ouro."]
+	quest.1D0EB3E9DEC69443.title: "Baú de diamante"
+	quest.1D0EB3E9DEC69443.quest_desc: ["O &eBaú de Diamante&r evolui o &eBaú de Ouro&r e oferece ainda mais espaço.", "", "Aperte &eR&r no item para ver a receita e também a versão com armadilha.", "", "Objetivo: 1 Baú de Diamante."]
+	quest.64E1F8AE330EFC22.title: "Cristal e obsidiana"
+	quest.64E1F8AE330EFC22.quest_desc: ["A partir do &eBaú de Diamante&r, você pode fazer o &eBaú de Cristal&r ou o &eBaú de Obsidiana&r.", "", "Ambos também têm versão com armadilha. Aperte &eR&r nos itens para ver as receitas.", "", "Objetivo: 1 Baú de Cristal."]
+	quest.473440BACC297969.title: "Baú de terra"
+	quest.473440BACC297969.quest_desc: ["O &eBaúDeTerra 9000!&r é um baú especial do &eIron Chests&r feito a partir do baú comum.", "", "Ele também possui a versão com armadilha. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 BaúDeTerra 9000!"]
+	quest.5968D9D5379F78E9.title: "Melhorias de baú"
+	quest.5968D9D5379F78E9.quest_desc: ["As melhorias do &eIron Chests&r evoluem um baú já colocado no mundo sem precisar esvaziar.", "", "Há opções de madeira para cobre ou ferro, cobre para ferro, ferro para ouro, ouro para diamante e diamante para cristal ou obsidiana. Aperte &eR&r para ver as receitas.", "", "Objetivo: 1 Melhoria de Baú de Ferro para Ouro."]
+	quest.6D93AAA52D2FC80F.title: "Baú que cresce"
+	quest.6D93AAA52D2FC80F.quest_subtitle: "Sophisticated Storage"
+	quest.6D93AAA52D2FC80F.quest_desc: ["Os &ebaús e barris&r do Sophisticated Storage aceitam módulos como a mochila e sobem de nível: cobre, ferro, ouro, diamante e netherita.", "Clique com a &eAtualização de Nível Básico para Ferro&r (8 barras de ferro e 1 alavanca) no baú colocado para evoluir sem tirar itens.", "Um barril comum vira base com uma alavanca. Aperte &eR&r para ver receitas.", "", "Objetivo: 1 baú do Sophisticated Storage."]
+	quest.7BC3A5BD3552D288.title: "Barril limitado"
+	quest.7BC3A5BD3552D288.quest_subtitle: "Gaveta"
+	quest.7BC3A5BD3552D288.quest_desc: ["O &eBarril Limitado&r funciona como gaveta: mostra na frente o que há dentro e guarda poucos tipos de item.", "Aperte &eR&r no barril para ver a receita e &eU&r para ver as outras versões disponíveis.", "", "Objetivo: 1 barril limitado."]
+	quest.4DDF47459511DAEB.title: "Levar baú cheio"
+	quest.4DDF47459511DAEB.quest_desc: ["A &eFita de Empacotamento&r (1 bola de gosma e 1 papel) leva um baú ou barril com os itens dentro e tem usos limitados (passe o mouse para ver).", "Outra opção é o &eCarry On&r: mãos vazias, &eShift&r e &ebotão direito&r no baú.", "", "Objetivo: 1 fita de empacotar."]
+	quest.4DDA90E8204EA425.title: "Nível cobre e ferro"
+	quest.4DDA90E8204EA425.quest_desc: ["A &eAtualização de Nível Básico para Cobre&r e a &eAtualização de Nível Cobre para Ferro&r evoluem o baú colocado sem tirar os itens.", "", "A &eAtualização de Nível Básico&r transforma um baú comum. Aperte &eR&r nos itens para ver as receitas e outras combinações.", "", "Objetivo: 1 Atualização de Nível Básico para Cobre."]
+	quest.41A1464920A0B5B4.title: "Nível ouro e diamante"
+	quest.41A1464920A0B5B4.quest_desc: ["Continue evoluindo seu baú colocado sem esvaziar usando a &eAtualização de Nível Ferro para Ouro&r e a &eAtualização de Nível Ouro para Diamante&r.", "", "Também existem atualizações que pulam níveis direto. Aperte &eR&r nos itens para ver as receitas.", "", "Objetivo: 1 Atualização de Nível Ferro para Ouro."]
+	quest.71DA6A44A518405D.title: "Nível netherita"
+	quest.71DA6A44A518405D.quest_desc: ["A &eAtualização de Nível Diamante para Netherita&r leva o baú ou barril ao nível máximo.", "", "É um projeto opcional para quando você já tiver recursos avançados. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 Atualização de Nível Diamante para Netherita."]
+	quest.5174A1CF92C8E30B.title: "Coleta no baú"
+	quest.5174A1CF92C8E30B.quest_desc: ["O &eMódulo de Coleta&r faz o baú ou barril pegar itens caídos por perto.", "", "A versão &eMódulo de Coleta Avançada&r traz mais opções de filtro. Aperte &eR&r nos itens para ver as receitas.", "", "Objetivo: 1 Módulo de Coleta."]
+	quest.0E891395A80A2467.title: "Ímã no baú"
+	quest.0E891395A80A2467.quest_desc: ["O &eMódulo de Ímã&r puxa itens caídos à distância direto para dentro do baú.", "", "Sua evolução, o &eMódulo de Ímã Avançada&r, puxa de mais longe e tem mais opções de filtro. Aperte &eR&r nos itens para ver as receitas.", "", "Objetivo: 1 Módulo de Ímã."]
+	quest.04FC67485BA010C4.title: "Funil no baú"
+	quest.04FC67485BA010C4.quest_desc: ["O &eMódulo de Funil&r puxa itens do bloco de cima e empurra para o bloco de baixo.", "", "O &eMódulo de Funil Avançada&r é mais rápido e deixa configurar entrada e saída por qualquer lado. Aperte &eR&r nos itens para ver as receitas.", "", "Objetivo: 1 Módulo de Funil."]
+	quest.5DA8D58F6F17AF54.title: "Fornalhas no baú"
+	quest.5DA8D58F6F17AF54.quest_desc: ["Os módulos de &eFornalha&r, &eAlto-forno&r e &eDefumador&r permitem assar itens, minérios e comidas direto em uma aba do baú.", "", "As versões automáticas puxam e devolvem os itens automaticamente. Aperte &eR&r nos itens para ver as receitas.", "", "Objetivo: 1 Módulo de Fornalha."]
+	quest.3946D5703300ADCA.title: "Alimentação e alquimia"
+	quest.3946D5703300ADCA.quest_desc: ["O &eMódulo de Alimentação&r alimenta você com a comida do baú, e o &eAvançada&r dá mais controle de quando comer.", "", "O &eMódulo de Mesa de Alquimia&r (e o &eAvançada&r) usa poções, comidas com efeito ou baldes de leite automaticamente. Aperte &eR&r para ver as receitas.", "", "Objetivo: 1 Módulo de Alimentação."]
+	quest.747E27C6109B9FE4.title: "Bancada, cortador e discos"
+	quest.747E27C6109B9FE4.quest_desc: ["O &eMódulo de Bancada de Trabalho&r e o &eMódulo de Cortador de Pedras&r abrem essas estações em uma aba do baú.", "", "Para ouvir música, há o &eMódulo de Toca-discos&r e o &eAvançado&r (com mais discos e opções). Aperte &eR&r para ver as receitas.", "", "Objetivo: 1 Módulo de Bancada de Trabalho."]
+	quest.2D482DFB4472988B.title: "Bomba e módulos raros"
+	quest.2D482DFB4472988B.quest_desc: ["O &eMódulo de Bomba&r (e o &eAvançada&r) move &bfluidos&r entre um tanque e blocos ao lado, enquanto o &eMódulo de Bomba de Experiência&r move &aXP&r.", "", "Também existem o &eMódulo de Compressão&r e o &eMódulo de Desempilhamento&r (divide pilhas por &e8&r, &e16&r ou &e32&r). Aperte &eR&r para ver as receitas.", "", "Objetivo: 1 Módulo de Bomba."]
 	chapter.61083727F37B3F99.title: "Cozinha básica"
 	chapter.61083727F37B3F99.chapter_subtitle: ["Da primeira faca à cozinha montada", "Comece quando quiser"]
 	quest.0A565C2269B9F7C8.title: "Variedade dá vida"
@@ -1087,6 +1121,28 @@
 	quest.7695E219FBE79729.quest_desc: ["Com a fundição grande funcionando, você libera acesso a ferramentas maiores. A &eBigorna do Tinker&r serve para montar peças grandes, como o martelo e o cutelo.", "", "Para fazer essa bancada, você vai precisar de uma liga preparada na própria fundição.", "", "Objetivo: fazer a &eBigorna do Tinker&r."]
 	quest.1D9852998E57726F.title: "Nível netherita"
 	quest.1D9852998E57726F.quest_desc: ["Materiais mais avançados permitem que suas ferramentas quebrem blocos mais duros. Algumas peças alcançam até o nível netherita de mineração.", "", "Passe o mouse sobre o material da cabeça da ferramenta para conferir o nível que ele oferece.", "", "Objetivo: fazer uma ferramenta com nível de mineração netherita."]
+	quest.4537A5B0CB8533E8.title: "Números da cabeça"
+	quest.4537A5B0CB8533E8.quest_subtitle: "Materiais iniciais"
+	quest.4537A5B0CB8533E8.quest_desc: ["Passe o mouse sobre um material na bancada para ver os quatro números da cabeça: durabilidade, velocidade, nível de mineração e dano.", "", "Cada material também dá efeitos extras conforme a parte onde entra na ferramenta, como cabeça, cabo ou amarração.", "", "Quando terminar de ler, clique em &aConcluir&r."]
+	quest.49C8984AEFA249E5.title: "Madeira, pedra e osso"
+	quest.49C8984AEFA249E5.quest_desc: ["Na bancada você faz cabeças de &eMadeira&r (durabilidade 60, efeito &eCultivado 1&r: rende mais material ao reparar) e &eRocha&r (130, &eLigado à Pedra 1&r: minera mais rápido ao desgastar, com menos dano).", "", "&eSílex&r (85, &eDentado 1&r) ganha dano e perde velocidade ao gastar, e &eOsso&r (100, &ePerfuração 1&r) fura parte da armadura.", "", "Objetivo: fazer 1 &eCabeça de Picareta&r."]
+	quest.4345749EE8E7CFEF.title: "Cobre e ferro"
+	quest.4345749EE8E7CFEF.quest_desc: ["&eCobre&r pode ser feito na bancada e alcança nível ferro (durabilidade 210, velocidade 5.0). Seu efeito &eAnão 1&r acelera a mineração quanto mais fundo você cava.", "", "&eFerro&r precisa ser derretido para virar peça (durabilidade 250, velocidade 6.0, dano 2.0) e traz &eMagnético 1&r, que atrai itens próximos ao acertar alvos.", "", "Clique em &aConcluir&r."]
+	quest.257F620F47C81FAD.title: "Cabo e amarração"
+	quest.257F620F47C81FAD.quest_desc: ["Alguns materiais não servem de cabeça, mas servem de amarração. &eCorda&r dá &eFibroso 1&r: a ferramenta pode ser consertada com corda.", "", "&eCouro&r dá &eCurtido 1&r, que evita o dano dobrado de certas ações. &eTrepadeira&r dá &eEnergia Solar 1&r, e a ferramenta gasta menos sob a luz do sol.", "", "Objetivo: fazer 1 &eLigamento de Ferramenta&r."]
+	quest.4C52B40EC5756898.title: "Kit de reparo"
+	quest.4C52B40EC5756898.quest_desc: ["Você pode moldar um &eKit de Reparo&r com o mesmo material da cabeça no &eMontador de Peças&r ou na mesa de fundição.", "", "Junte o kit à ferramenta na grade de fabricação ou na &eEstação do Tinker&r. Ferramentas com &eMadeira&r (&eCultivado 1&r) rendem mais material ao reparar.", "", "Clique em &aConcluir&r."]
+	quest.2BAD5882C62E347E.title: "Espaços de melhoria"
+	quest.2BAD5882C62E347E.quest_subtitle: "Modificadores iniciais"
+	quest.2BAD5882C62E347E.quest_desc: ["Cada modificador consome um tipo de espaço: melhoria, habilidade ou defesa. Alguns especiais não gastam espaço algum.", "", "Segure &eShift&r sobre a ferramenta para ver quantos espaços livres ainda restam. Guarde os &eReforços de Esmeralda&r deste prêmio para proteger sua ferramenta.", "", "Clique em &aConcluir&r."]
+	quest.34ABD14B88F4ABA7.title: "Velocidade e pressa"
+	quest.34ABD14B88F4ABA7.quest_desc: ["Para minerar mais rápido, aplique &ePressa&r usando &epó de redstone&r ou bloco de redstone (até nível 5, gasta 1 melhoria).", "", "Em armas corpo a corpo, &eGolpe Rápido&r usa ametista (até nível 5) para tornar a arma mais leve e fácil de manejar. Aperte &eR&r no item.", "", "Clique em &aConcluir&r."]
+	quest.713134A92B63DCAE.title: "Afiação e combate"
+	quest.713134A92B63DCAE.quest_desc: ["Para aumentar o dano corpo a corpo, aplique &eAfiação&r com &equartzo&r ou bloco de quartzo (até nível 5, gasta 1 melhoria).", "", "Há bônus específicos contra monstros: &eGolpeada&r usa fatia de melancia reluzente contra mortos-vivos, e &eRuína dos Sssss&r usa olho de aranha fermentado contra aranhas e creepers. Aperte &eR&r no item.", "", "Clique em &aConcluir&r."]
+	quest.27F0279C836882B1.title: "Reforço e durabilidade"
+	quest.27F0279C836882B1.quest_desc: ["&eReforçado&r usa &eReforço de Esmeralda&r (até nível 5, 1 melhoria) para reduzir a chance de a ferramenta perder durabilidade.", "", "&eDiamante&r e &eEsmeralda&r (nível 1, 1 melhoria cada) aumentam a durabilidade; o diamante melhora atributos, e a esmeralda reforça bônus condicionais. Aperte &eR&r no item.", "", "Clique em &aConcluir&r."]
+	quest.5BB8EE77DABB9240.title: "Sorte e utilidades"
+	quest.5BB8EE77DABB9240.quest_desc: ["&eSorte&r aumenta os itens obtidos ao minerar ou matar monstros. O nível 1 gasta 1 espaço de habilidade e pede cobre, flor azul e bloco de lápis-lazúli. Os níveis 2 e 3 não gastam espaço e pedem outros itens.", "", "&eMagnético&r (bússola, até nível 5) atrai itens próximos e &eExperiente&r (frasco de experiência, até nível 5) dá XP bônus. Aperte &eR&r no item.", "", "Clique em &aConcluir&r."]
 	chapter.3902F91067561CF1.title: "Tinkers 2: ligas"
 	chapter.3902F91067561CF1.chapter_subtitle: ["Fundição grande, ligas e equipamentos avançados", "Comece depois de ir ao Nether"]
 	quest.71F63497279EA2E3.title: "Fundição fantástica"
@@ -1111,18 +1167,47 @@
 	quest.373EF47560C6FD96.quest_desc: ["A &earmadura de placa&r é a armadura mais forte do Tinkers e pode ser personalizada com modificadores.", "", "Prepare todas as peças para montar o conjunto inteiro.", "", "Objetivo: fazer o conjunto completo de &earmadura de placa&r."]
 	quest.76EBC0823B5B7332.title: "Arma de um golpe"
 	quest.76EBC0823B5B7332.quest_desc: ["Para testar o poder das suas ferramentas na prática, o desafio aqui é montar uma arma muito forte.", "", "Ela precisa derrotar um monstro comum em um único ataque, sem depender de acerto crítico.", "", "Objetivo: fazer a &earma de um golpe&r."]
+	quest.3C52992632975CE3.title: "Ouro Rosé"
+	quest.3C52992632975CE3.quest_subtitle: "Ligas da fundição"
+	quest.3C52992632975CE3.quest_desc: ["O &eLingote de Ouro Rosé&r nasce da mistura de &eCobre Derretido&r com &eOuro Derretido&r. Aperte &eR&r no lingote para ver a receita.", "", "Na ferramenta, ele aplica &eAprimorado 1&r, concedendo uma melhoria bônus. Use as bolas de slime do prêmio na próxima liga.", "", "Objetivo: ter 1 &eLingote de Ouro Rosé&r."]
+	quest.23EA7EEDE6EE95BB.title: "Aço de Slime"
+	quest.23EA7EEDE6EE95BB.quest_desc: ["O &eLingote de Aço-de-Slime&r combina &eFerro Derretido&r, &eSlime-do-Céu&r e &ePedra Carbonizada&r. Aperte &eR&r no lingote.", "", "Ele dá nível diamante (durabilidade 1040) com &eNublado 1&r e &eSlimebilidade 1&r, que gasta slimebilidade antes da durabilidade.", "", "Objetivo: ter 1 &eLingote de Aço-de-Slime&r."]
+	quest.1B049F9B2D6CD654.title: "Bronze de Ametista"
+	quest.1B049F9B2D6CD654.quest_desc: ["O &eLingote de Bronze de Ametista&r mistura &eCobre Derretido&r e &eAmetista Derretida&r. Aperte &eR&r no lingote.", "", "Em ferramentas de combate e coleta dá &eDesmoronante 1&r (minera mais rápido blocos que não pedem ferramenta). Em arcos dá &eLigado ao Cristal 1&r.", "", "Objetivo: ter 1 &eLingote de Bronze de Ametista&r."]
+	quest.66D3CFC34CE5010F.title: "Ferro-Porco"
+	quest.66D3CFC34CE5010F.quest_desc: ["O &eLingote de Ferro-Porco&r junta &eFerro Derretido&r, &eSopa de Carne&r e &eMel&r. Aperte &eR&r no lingote.", "", "Em ferramentas de nível diamante (durabilidade 580), concede &eSaboroso 1&r: cheira tão bem que você dá algumas mordidas na própria ferramenta.", "", "Objetivo: ter 1 &eLingote de Ferro-Porco&r."]
+	quest.00E406D8088FB5B0.title: "Bronze, Peltre e Obsidiana"
+	quest.00E406D8088FB5B0.quest_desc: ["&eBronze&r mistura &eCobre Derretido&r e &eEstanho Derretido&r. Ele dá &eMantido 1&r: minera mais rápido enquanto a durabilidade está alta.", "", "&ePeltre&r mistura &eEstanho Derretido&r e &eChumbo Derretido&r e dá &eFurioso 1&r: mais dano com a vida baixa. &eObsidiana Derretida&r sai de água com &clava&r e dá &eProteção contra Explosões 1&r em armaduras.", "", "Clique em &aConcluir&r."]
+	quest.3217F23FB430D41D.title: "Materiais de nível 4"
+	quest.3217F23FB430D41D.quest_subtitle: "Nível netherita"
+	quest.3217F23FB430D41D.quest_desc: ["&eNicrosil&r (estanho, esmeralda e quartzo derretidos) dá &eInsaciável 1&r: o dano sobe a cada golpe. &eMetal de Cavaleiro&r dá &eValente 1&r, contra armaduras, e &eÍgneo&r dá &eAuto-Fundição 1&r.", "", "&eOsso de Blaze&r multiplica o dano quando você está em chamas, mas só minera no nível ferro. As ligas deste ramo pedem &esangue de blaze&r, mais quente que a &clava&r. Use o cobalto do prêmio nelas.", "", "Clique em &aConcluir&r."]
+	quest.3741BC8548729CF9.title: "Slime de Brasa"
+	quest.3741BC8548729CF9.quest_desc: ["O &eLingote de Slime-de-Brasa&r junta &eOuro Derretido&r, &eIcor&r e &ePedra Chamuscada&r. A &clava&r não esquenta o bastante: use &esangue de blaze&r. Aperte &eR&r no lingote.", "", "Com nível netherita (durabilidade 1221), dá &eSlimebilidade 1&r e &eSuperqueima 1&r, convertendo combustível líquido em slimebilidade.", "", "Objetivo: ter 1 &eLingote de Slime-de-Brasa&r."]
+	quest.4CE08E569178F32C.title: "Slime da Rainha"
+	quest.4CE08E569178F32C.quest_desc: ["O &eLingote de Slime da Rainha&r mistura &eCobalto Derretido&r, &eOuro Derretido&r e &eMagma&r, com &esangue de blaze&r de combustível. Aperte &eR&r no lingote.", "", "Com durabilidade 1650 e nível netherita, traz &eSlimebilidade 1&r e &eSoberano 1&r, tomando parte da durabilidade como novos súditos de slimebilidade.", "", "Objetivo: ter 1 &eLingote de Slime da Rainha&r."]
+	quest.104A7DD27E429B02.title: "Slime-Cavaleiro"
+	quest.104A7DD27E429B02.quest_desc: ["O &eLingote de Slime-Cavaleiro&r combina &eCobalto Derretido&r, &eSlime-do-Ender&r e &eObsidiana Derretida&r, com &esangue de blaze&r de combustível. Aperte &eR&r no lingote.", "", "Tem nível netherita (durabilidade 1047) e aplica &eSlimebilidade 1&r junto com &eSobrepunho 1&r, que gasta slimebilidade para acelerar mineração, ataque, tensão e projétil.", "", "Objetivo: ter 1 &eLingote de Slime-Cavaleiro&r."]
+	quest.678AC99A3B1F8476.title: "Hepatizão"
+	quest.678AC99A3B1F8476.quest_desc: ["O &eLingote de Hepatizão&r mistura &eCobre Derretido&r, &eCobalto Derretido&r e &eQuartzo Derretido&r, com &esangue de blaze&r de combustível. Aperte &eR&r no lingote.", "", "Alcança nível netherita (durabilidade 975, velocidade 8.0) com &eImpulso 1&r: minerar blocos e disparar flechas aumenta a velocidade enquanto você continua.", "", "Objetivo: ter 1 &eLingote de Hepatizão&r."]
+	quest.7D187A10CD407597.title: "Modificadores de habilidade"
+	quest.7D187A10CD407597.quest_subtitle: "Habilidades e espaços"
+	quest.7D187A10CD407597.quest_desc: ["Modificadores de habilidade gastam espaço de habilidade, como &eSedoso&r (&ePano de Seda&r, dropa blocos inteiros) e &eAuto-Fundição&r (funde drops automaticamente).", "", "Outros exemplos: &eExpansor&r (aumenta área de efeito, usa bronze de ametista e icor) e &eInquebrável&r (evita desgaste normal, usa netherita e casco de shulker). Aperte &eR&r nos itens.", "", "Clique em &aConcluir&r."]
+	quest.4A846DB9C274864C.title: "Decepar cabeças"
+	quest.4A846DB9C274864C.quest_desc: ["O modificador &eDecapitação&r (até nível 3, gasta 1 melhoria) pode arrancar cabeças ou outras partes de alvos em ataques corpo a corpo.", "", "Ele usa &eOsso Necrótico&r, para-raios e dinamite; aperte &eR&r nos ingredientes. As cabeças obtidas servem até para liberar espaços extras de melhoria.", "", "Clique em &aConcluir&r."]
+	quest.44F3B878485278E3.title: "Ganhar mais espaços"
+	quest.44F3B878485278E3.quest_desc: ["Estes modificadores não gastam espaço e dão 1 melhoria extra cada: &eEscrevível&r (livro e pena), &eHarmonioso&r (disco de música), &eRecapitado&r (cabeça de monstro) e &ePrevisão&r (minério de diamante, esmeralda ou cobalto).", "", "&eDourado&r troca 1 habilidade por 2 melhorias usando pedra-negra dourada, e &eDracônico&r usa cabeça de dragão para liberar um segundo espaço de habilidade. Aperte &eR&r.", "", "Clique em &aConcluir&r."]
 	chapter.681BDE0851A9BDC0.title: "Sistema de baús"
 	chapter.681BDE0851A9BDC0.chapter_subtitle: ["Separar, guardar e pedir itens em um armazém só", "Comece quando tiver diamante"]
 	quest.6A1241A89AD173B2.title: "O projeto"
 	quest.6A1241A89AD173B2.quest_subtitle: "Leia antes"
-	quest.6A1241A89AD173B2.quest_desc: ["Aqui você monta &eum armazém completo&r: os itens entram por uma esteira, se separam sozinhos em gavetas e baús grandes e ficam prontos para pedir em uma tela só.", "", "Separe uma parede de 7 por 4 blocos. Material: madeira, ferro, ouro, diamante, redstone, lã, algas secas e pérolas do Ender.", "", "As peças básicas estão em &aMochila e baús&r, &aCreate 2: fábrica&r e &aCreate 3: latão&r. Clique em &aConcluir&r."]
+	quest.6A1241A89AD173B2.quest_desc: ["Aqui você monta &eum armazém completo&r: os itens entram por uma esteira, se separam sozinhos em gavetas e baús grandes e ficam prontos para pedir em uma tela só.", "", "Separe uma parede de 7 por 4 blocos. Material: madeira, ferro, ouro, diamante, redstone, lã, algas secas e pérolas do Ender.", "", "As peças básicas estão em &aBaús&r, &aCreate 2: fábrica&r e &aCreate 3: latão&r. Clique em &aConcluir&r."]
 	quest.437CF93EB62D89EE.title: "Parede de gavetas"
-	quest.437CF93EB62D89EE.quest_desc: ["Comece pela parede de itens em volume: pedregulho, terra, carvão e tábuas. O &eBarril de Ferro Limitado IV&r tem 4 casas, multiplicador base de &e16x&r e 2 espaços de módulo.", "", "Monte 4 deles em fila na parede. O barril limitado básico está em &aMochila e baús&r; aperte &eR&r para ver a versão de ferro.", "", "Objetivo: 4 barris de ferro limitados IV."]
+	quest.437CF93EB62D89EE.quest_desc: ["Comece pela parede de itens em volume: pedregulho, terra, carvão e tábuas. O &eBarril de Ferro Limitado IV&r tem 4 casas, multiplicador base de &e16x&r e 2 espaços de módulo.", "", "Monte 4 deles em fila na parede. O barril limitado básico está em &aBaús&r; aperte &eR&r para ver a versão de ferro.", "", "Objetivo: 4 barris de ferro limitados IV."]
 	quest.064A08B33AEB55DC.title: "Travar cada gaveta"
 	quest.064A08B33AEB55DC.quest_desc: ["Com a &eFerramenta de Armazenamento&r na mão, use &eShift + roda do mouse&r até o modo de travar. Ponha 1 item em cada casa do barril e clique nele.", "", "Travada, a gaveta só aceita aquele item mesmo quando esvazia. Ela também liga grupos separados ao &eControlador&r.", "", "Objetivo: fazer a ferramenta de armazenamento."]
 	quest.3BE3D944C59EBE3F.title: "Baús de sobra"
 	quest.3BE3D944C59EBE3F.quest_subtitle: "Espaço para itens variados"
-	quest.3BE3D944C59EBE3F.quest_desc: ["Nem todo item precisa de gaveta própria. Cada &eBaú de Diamante&r oferece &e108 espaços&r e &e4 casas de módulo&r em um bloco só.", "", "Coloque 2 no fim da parede para ferramentas, livros e sobras. Como evoluir o baú sem esvaziar está em &aMochila e baús&r.", "", "Objetivo: 2 baús de diamante."]
+	quest.3BE3D944C59EBE3F.quest_desc: ["Nem todo item precisa de gaveta própria. Cada &eBaú de Diamante&r oferece &e108 espaços&r e &e4 casas de módulo&r em um bloco só.", "", "Coloque 2 no fim da parede para ferramentas, livros e sobras. Como evoluir o baú sem esvaziar está em &aBaús&r.", "", "Objetivo: 2 baús de diamante."]
 	quest.246E8F398C8F503E.title: "Multiplicar pilhas"
 	quest.246E8F398C8F503E.quest_desc: ["As gavetas de pedra e minério lotam rápido. O &eMódulo de Empilhamento - Intermediário&r multiplica cada pilha por &e4x&r (o Básico faz 2x e os níveis seguintes vão a 8x, 16x e 32x).", "", "Encaixe nos barris mais cheios. Dois módulos no mesmo barril multiplicam um pelo outro. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 2 módulos de empilhamento intermediários."]
 	quest.09F5D5B0EFA79BA8.title: "Filtrar cada baú"
@@ -1203,6 +1288,23 @@
 	quest.65C46D5EE9D2F700.title: "Suprêmio desperto"
 	quest.65C46D5EE9D2F700.quest_subtitle: "O fim do mod"
 	quest.65C46D5EE9D2F700.quest_desc: ["O &eSuprêmio Desperto&r sai do &eAltar de Despertar&r com 4 Pedestais de Despertar e 4 Recipientes de Essência.", "", "Infunde um &eBloco de Suprêmio&r com 4 &ePó Cognitivo&r (do Wither e Dragão do Ender com arma de essência e Iluminação Mística) e 10 essências de cada elemento.", "", "Desfazer o bloco dá 9 essências; aperte &eR&r no JEI.", "", "Objetivo: fazer 1 Essência de Suprêmio Desperto."]
+	quest.24D3F1CA0E440E74.title: "Sementes de Madeira"
+	quest.24D3F1CA0E440E74.quest_subtitle: "Sementes úteis"
+	quest.24D3F1CA0E440E74.quest_desc: ["No nível 1, plante &eSementes de Madeira&r logo após a semente de Infério, usando troncos no &eAltar de Infusão&r.", "", "A essência vira 16 troncos de vários tipos. Junto com &eEssência da Natureza&r vira 8 mudas. Aperte &eU&r na essência, no JEI, para ver os desenhos.", "", "Objetivo: fazer Sementes de Madeira."]
+	quest.733F8A8A6DD63F85.title: "Sementes de Carvão"
+	quest.733F8A8A6DD63F85.quest_desc: ["As &eSementes de Carvão&r são de nível 2 e usam carvão como material no &eAltar de Infusão&r.", "", "A essência vira 12 carvões. Misturada com essência de madeira vira 12 carvões vegetais, e com essência de pedra vira 20 pedras. Aperte &eU&r na essência para conferir.", "", "Objetivo: fazer Sementes de Carvão."]
+	quest.270D487E1994F794.title: "Sementes de Ferro"
+	quest.270D487E1994F794.quest_desc: ["No nível 3, &eSementes de Ferro&r garantem metal constante sem depender de mineração.", "", "A essência vira 6 lingotes de ferro ou 16 crimsitas do &eCreate&r quando combinada com essência de pedra. Aperte &eR&r e &eU&r no JEI.", "", "Objetivo: fazer Sementes de Ferro."]
+	quest.1FCCE85322293CF9.title: "Essência de Tértio"
+	quest.1FCCE85322293CF9.quest_desc: ["A &eEssência de Tértio&r é o terceiro nível e libera sementes de nível 3, como ferro, cobre e redstone.", "", "Combine &eEssência de Prudênio&r com o &eCristal de Prudênio&r, que fica em &aEssência avançada&r. Aperte &eR&r no item para ver.", "", "Objetivo: 8 Essências de Tértio."]
+	quest.352AA33D211CBAEA.title: "Essência de Imperita"
+	quest.352AA33D211CBAEA.quest_desc: ["A &eEssência de Imperita&r é o quarto nível e abre caminho para sementes de nível 4 e para a &eEssência de Suprêmio&r.", "", "Ela usa &eEssência de Tértio&r e o &eCristal de Tértio&r, também de &aEssência avançada&r. Aperte &eR&r no JEI.", "", "Objetivo: 8 Essências de Imperita."]
+	quest.5DD989FB41E8E539.title: "Terra Arada de Tértio"
+	quest.5DD989FB41E8E539.quest_desc: ["Cada nível de essência tem sua terra arada: Prudênio, Tértio, Imperita e Suprêmio.", "", "Faça a &eTerra Arada de Tértio&r usando &eEssência de Tértio&r em uma terra arada ou na mesa de trabalho. Aperte &eR&r no item.", "", "Objetivo: fazer 1 Terra Arada de Tértio."]
+	quest.09272A4A12993B6E.title: "Terra Arada de Suprêmio"
+	quest.09272A4A12993B6E.quest_desc: ["A &eTerra Arada de Suprêmio&r é o maior solo deste capítulo, acima dela só a &eTerra Arada de Insânio&r em &aEssência avançada&r.", "", "Clique com &eEssência de Suprêmio&r na terra arada ou crie direto na mesa de trabalho.", "", "Objetivo: fazer 1 Terra Arada de Suprêmio."]
+	quest.52AFF62758FC09A3.title: "Acelerador de Suprêmio"
+	quest.52AFF62758FC09A3.quest_desc: ["Os aceleradores sobem por Prudênio, Tértio, Imperita e Suprêmio, chegando até o de Suprêmio Desperto.", "", "O &eAcelerador de Crescimento de Suprêmio&r usa &eEssência de Suprêmio&r, &eGema de Suprêmio&r e pedra, rendendo 3 por receita. Aperte &eR&r no item.", "", "Objetivo: fazer 1 Acelerador de Crescimento de Suprêmio."]
 	chapter.193C01CF2B81EF8E.title: "Essência avançada"
 	chapter.193C01CF2B81EF8E.chapter_subtitle: ["Vasos, máquinas, cozinha e nível 6", "Comece depois de ir ao Nether"]
 	quest.1596320769463733.title: "Agricultura conectada"
@@ -1235,6 +1337,36 @@
 	quest.48A57D974E62E656.quest_desc: ["A &eTerra Arada de Insânio&r é o solo próprio para o nível 6.", "", "Para criá-la, clique com uma Essência de Insânio em uma terra arada no mundo ou monte direto na mesa de trabalho.", "", "Objetivo: ter 1 Terra Arada de Insânio."]
 	quest.10B73BC1465CD6B1.title: "Catalisador do Nether"
 	quest.10B73BC1465CD6B1.quest_desc: ["Sementes de nível 6 só crescem com um &eCatalisador&r embaixo da terra arada. O &eCatalisador de Estrela do Nether&r serve para a semente de Estrela do Nether.", "", "Ele pede Estrelas do Nether, Almas do &cWither&r (obtidas ao derrotar o &cWither&r) e um bloco de diamante. Aperte &eR&r no item, no JEI.", "", "Objetivo: fazer 1 Catalisador de Estrela do Nether."]
+	quest.02862C403B43E5AF.title: "Sementes de Ósmio"
+	quest.02862C403B43E5AF.quest_subtitle: "Sementes avançadas"
+	quest.02862C403B43E5AF.quest_desc: ["No nível 4, você pode cultivar metais avançados, como as &eSementes de Ósmio&r para o &eMekanism&r, além de ouro e lápis-lazúli.", "", "A essência vira 4 lingotes de ósmio sem precisar minerar. Aperte &eR&r na semente para ver a receita no altar.", "", "Objetivo: fazer Sementes de Ósmio."]
+	quest.278704B26570763F.title: "Sementes de Netherita"
+	quest.278704B26570763F.quest_desc: ["No nível 5 ficam os recursos mais raros, como diamante, esmeralda e &eSementes de Netherita&r.", "", "Uma receita com essências de netherita vira 1 lingote. Aperte &eR&r na semente e &eU&r na essência, no JEI.", "", "Objetivo: fazer Sementes de Netherita."]
+	quest.248D8718DB069B5D.title: "Melhoria de Infério"
+	quest.248D8718DB069B5D.quest_subtitle: "Melhorias de máquina"
+	quest.248D8718DB069B5D.quest_desc: ["As melhorias servem na &eColheitadeira&r, no &eReprocessador de Semente&r, na &eFornalha&r, no &eExtrator de Almas&r e no &eGerador de Almalio&r. Cada nível deixa a máquina mais rápida e com mais espaço para combustível, mas ela gasta mais.", "", "Comece pela &eBase de Melhoria de Máquina&r e transforme na &eMelhoria de Máquina de Infério&r com essência e &eLingote de Infério&r. Aperte &eR&r no JEI.", "", "Objetivo: fazer 1 Melhoria de Máquina de Infério."]
+	quest.75E870C2E6A6A5E5.title: "Melhoria de Prudênio"
+	quest.75E870C2E6A6A5E5.quest_desc: ["A &eMelhoria de Máquina de Prudênio&r aumenta em 2 o alcance da &eColheitadeira&r. Nesse nível, a máquina trabalha mais rápido que com a de Infério.", "", "Ela pede a melhoria de Infério cercada por &eEssência de Prudênio&r e &eLingote de Prudênio&r. Aperte &eR&r no item para conferir.", "", "Objetivo: fazer 1 Melhoria de Máquina de Prudênio."]
+	quest.734728D8B10C7A85.title: "Melhoria de Tértio"
+	quest.734728D8B10C7A85.quest_desc: ["A &eMelhoria de Máquina de Tértio&r aumenta em 3 o alcance da &eColheitadeira&r. Nesse nível, o gasto de combustível sobe junto com a velocidade.", "", "Combine a melhoria de Prudênio com &eEssência de Tértio&r e &eLingote de Tértio&r na bancada. Aperte &eR&r no item para ver.", "", "Objetivo: fazer 1 Melhoria de Máquina de Tértio."]
+	quest.6A5BC8138E782E16.title: "Melhoria de Imperita"
+	quest.6A5BC8138E782E16.quest_desc: ["A &eMelhoria de Máquina de Imperita&r aumenta em 4 o alcance da &eColheitadeira&r. Nesse nível, deixe um baú de combustível ligado na máquina.", "", "Ela evolui a melhoria de Tértio usando &eEssência de Imperita&r e &eLingote de Imperita&r. Aperte &eR&r no JEI para conferir.", "", "Objetivo: fazer 1 Melhoria de Máquina de Imperita."]
+	quest.5D63D1845ACB5C1D.title: "Melhoria de Suprêmio"
+	quest.5D63D1845ACB5C1D.quest_desc: ["A &eMelhoria de Máquina de Suprêmio&r aumenta em 5 o alcance da &eColheitadeira&r. Nesse nível, é o último nível feito na mesa de trabalho.", "", "Ela usa &eEssência de Suprêmio&r e &eLingote de Suprêmio&r, sendo o último nível antes do despertar. Aperte &eR&r no item.", "", "Objetivo: fazer 1 Melhoria de Máquina de Suprêmio."]
+	quest.7018288EAA361946.title: "Aprimoramentos úteis"
+	quest.7018288EAA361946.quest_desc: ["Use o &eAprimoramento Não Sintonizado&r no &eAltar de Infusão&r e equipe na &eMesa de Ajustes&r.", "", "Em ferramentas, destaque para mineração ou ataque em área, pressa, sorte e força. Em armaduras, busque voo, velocidade, visão noturna, vida extra e resistência a queda, fogo e Wither.", "", "Objetivo: fazer 1 Aprimoramento Não Sintonizado."]
+	quest.6AB97BF3ACC94DB9.title: "Farm automática"
+	quest.6AB97BF3ACC94DB9.quest_desc: ["Monte sua farm em etapas. Primeiro, prepare &eTerra Arada&r de essência com &eAceleradores de Crescimento&r embaixo e posicione a &eColheitadeira&r.", "", "Depois, abasteça a &eColheitadeira&r com combustível sólido e ligue funis nela para puxar a colheita. As melhorias aumentam a velocidade e o alcance.", "", "Por fim, mande as sementes que sobrarem para o &eReprocessador de Semente&r. Elas viram mais essência.", "", "Clique em &aConcluir&r."]
+	quest.7FD2F8C4B4AD87CC.title: "Extrator de Almas"
+	quest.7FD2F8C4B4AD87CC.quest_subtitle: "Almas e geradores"
+	quest.7FD2F8C4B4AD87CC.quest_desc: ["O &eExtrator de Almas&r retira almas direto de itens de criaturas, sem precisar sair caçando.", "", "Ele aceita ossos, pólvora, pérola do end, vara de blaze e crânios para extrair almas. Pede &eEstrutura de Máquina&r, &eAdaga de Almalio&r e &eLingote de Almalio&r. Aperte &eR&r no item.", "", "Objetivo: fazer 1 Extrator de Almas."]
+	quest.020B4924B6281D21.title: "Gerador de Almalio"
+	quest.020B4924B6281D21.quest_desc: ["O &eGerador de Almalio&r cria criaturas usando essências de bichos, como zumbi, esqueleto, creeper, blaze, enderman e esqueleto wither.", "", "Ele usa &eEstrutura de Máquina&r, &eLingote de Almalio&r, ferro e crânio de esqueleto wither. Aperte &eR&r para ver a receita e &eU&r para essências aceitas.", "", "Objetivo: fazer 1 Gerador de Almalio."]
+	quest.4E1A5BC4C2C764F2.title: "Altar de Despertar"
+	quest.4E1A5BC4C2C764F2.quest_subtitle: "Despertar"
+	quest.4E1A5BC4C2C764F2.quest_desc: ["O &eAltar de Despertar&r transforma itens de Suprêmio na versão desperta com ajuda de &ePedestal de Despertar&r e &eRecipiente de Essência&r.", "", "Ele fabrica &eBloco de Suprêmio Desperto&r, a melhoria desperta e ferramentas e armaduras despertas. Aperte &eR&r no altar e &eU&r para ver as receitas.", "", "Objetivo: fazer 1 Altar de Despertar."]
+	quest.0F9CF7E49DB6C444.title: "Melhoria Desperta"
+	quest.0F9CF7E49DB6C444.quest_desc: ["A &eMelhoria de Máquina de Suprêmio Desperto&r é o último nível possível de upgrade.", "", "Diferente das anteriores, ela nasce no &eAltar de Despertar&r usando a melhoria de Suprêmio e &eLingote de Suprêmio Desperto&r. Aperte &eR&r no JEI.", "", "Objetivo: fazer 1 Melhoria de Máquina de Suprêmio Desperto."]
 	chapter.54884EFED6FA01AE.title: "Farm de comida"
 	chapter.54884EFED6FA01AE.chapter_subtitle: ["Lavoura, madeira e cozinha automática no Create", "Comece quando tiver ferro"]
 	quest.617017491185D9BF.title: "O projeto"
@@ -1298,7 +1430,7 @@
 	quest.2788F5AE7978B788.quest_subtitle: "Ferro sem minerar"
 	quest.2788F5AE7978B788.quest_desc: ["Ponha um &eventilador&r (&aCreate 2: fábrica&r) soprando através de &bágua&r sobre um &edepósito&r ou esteira devagar com cascalho.", "", "Cada cascalho lavado tem &e12,5%&r de chance de dar &epepita de ferro&r e &e25%&r de dar &esílex&r. Espere sair o suficiente para 1 lingote.", "", "Objetivo: 9 pepitas de ferro."]
 	quest.606AF56D7A849490.title: "Separar o sílex"
-	quest.606AF56D7A849490.quest_desc: ["O &esílex&r sai com o dobro da chance das pepitas e pode encher o baú rápido se ficar misturado.", "", "No começo, use um baú grande ou módulo de descarte (&aMochila e baús&r). Com latão, filtre direto no &efunil de latão&r (&aCreate 3: latão&r).", "", "Objetivo: 8 sílex."]
+	quest.606AF56D7A849490.quest_desc: ["O &esílex&r sai com o dobro da chance das pepitas e pode encher o baú rápido se ficar misturado.", "", "No começo, use um baú grande ou módulo de descarte (&aBaús&r). Com latão, filtre direto no &efunil de latão&r (&aCreate 3: latão&r).", "", "Objetivo: 8 sílex."]
 	quest.5B29537A88BCFD2C.title: "Pedra na linha"
 	quest.5B29537A88BCFD2C.quest_desc: ["Quer &epedra&r para construir sem gastar carvão? Desvie parte do pedregulho para um &eventilador&r soprando através de &clava&r (&aCreate 2: fábrica&r).", "", "O vento quente transforma pedregulho em &epedra&r de graça, em grandes quantidades. Passando de novo, vira pedra lisa.", "", "Objetivo: 16 pedras."]
 	quest.787C40BEA04C4134.title: "Rodas moedoras"
@@ -1310,7 +1442,7 @@
 	chapter.59B16EFED3B88CFD.chapter_subtitle: ["Animais, monstros e XP líquido em uma fábrica só", "Comece quando tiver diamante"]
 	quest.2DC270F15618991A.title: "O projeto"
 	quest.2DC270F15618991A.quest_subtitle: "Leia antes"
-	quest.2DC270F15618991A.quest_desc: ["Aqui você monta &eum galpão com duas alas&r: a dos animais (carne assada, couro e leite) e a dos monstros (pólvora e &bXP líquido&r).", "", "Separe uns 16 por 10 blocos perto de giro (&aCreate 2: fábrica&r). O básico está em &aMochila e baús&r e &aCreate 4: vapor&r.", "", "Tudo obrigatório funciona sem ir ao Nether. Clique em &aConcluir&r."]
+	quest.2DC270F15618991A.quest_desc: ["Aqui você monta &eum galpão com duas alas&r: a dos animais (carne assada, couro e leite) e a dos monstros (pólvora e &bXP líquido&r).", "", "Separe uns 16 por 10 blocos perto de giro (&aCreate 2: fábrica&r). O básico está em &aBaús&r e &aCreate 4: vapor&r.", "", "Tudo obrigatório funciona sem ir ao Nether. Clique em &aConcluir&r."]
 	quest.6236C8ABBDBFAAF6.title: "Lista de materiais"
 	quest.6236C8ABBDBFAAF6.quest_desc: ["Ala dos animais: 1 modelo nível 2, 1 &eFazenda de Animais de Planície&r, 1 baú do Sophisticated Storage com &eMódulo de Funil&r e 1 &eVentilador&r com fogueira.", "", "Ala dos monstros e XP: 1 &eJaula de Contenção de Ferro&r, 1 fazenda de caverna nível 2, 1 baú com funil, 2 &eTanques de Fluido&r, 1 &eRalo&r, 1 &eBico&r, 1 &eBomba&r, canos, &eBacia&r e &ePrensa&r.", "", "Clique em &aConcluir&r."]
 	quest.4DAA4A66F9CCA59B.title: "Rede de captura"
@@ -1327,7 +1459,7 @@
 	quest.30FBDF6639ED570E.quest_subtitle: "Ala dos animais"
 	quest.30FBDF6639ED570E.quest_desc: ["O nível 0 leva &e300 s&r (5 minutos) por ciclo; o nível 1 cai para &e272,7 s&r; o nível 2 baixa para &e250 s&r (24 ticks/s), sem nada do Nether.", "", "Use um modelo na fazenda de animais e outro na de monstros. Aperte &eR&r no item.", "", "Objetivo: 2 modelos de fazenda de mobs (nível 2)."]
 	quest.40C183A6FEAD5DC6.title: "Puxar para o baú"
-	quest.40C183A6FEAD5DC6.quest_desc: ["Cada fazenda começa com &e6 espaços&r de saída e pausa se encher. Ponha um baú (&aMochila e baús&r) embaixo de cada uma com o &eMódulo de Funil&r puxando de cima.", "", "Na ala dos animais, tire a carne do baú por uma esteira, passe na frente de um &eVentilador&r com fogueira (&aCreate 2: fábrica&r) para assar sem carvão e termine em outro baú. Aperte &eR&r no item.", "", "Objetivo: 2 módulos de funil."]
+	quest.40C183A6FEAD5DC6.quest_desc: ["Cada fazenda começa com &e6 espaços&r de saída e pausa se encher. Ponha um baú (&aBaús&r) embaixo de cada uma com o &eMódulo de Funil&r puxando de cima.", "", "Na ala dos animais, tire a carne do baú por uma esteira, passe na frente de um &eVentilador&r com fogueira (&aCreate 2: fábrica&r) para assar sem carvão e termine em outro baú. Aperte &eR&r no item.", "", "Objetivo: 2 módulos de funil."]
 	quest.09B541BC57BD58D2.title: "Teste dos animais"
 	quest.09B541BC57BD58D2.quest_desc: ["Capture uma vaca com a &eRede de Captura&r e coloque o cartão na &eFazenda de Animais de Planície&r nível 2.", "", "Deixe a linha rodar sozinha até o baú juntar &e16 bifes assados&r, com o couro chegando junto sem travar a saída.", "", "Objetivo: 16 bifes assados."]
 	quest.4780032E3FB53FA8.title: "Ordenha automática"
@@ -1435,7 +1567,7 @@
 	quest.18EDDEB57CF239B8.quest_desc: ["Empilhe &e36 tanques&r (3 por 3 com 4 de altura) sobre os 9 queimadores, ligue a água e encaixe &e9 motores a vapor&r (&aCreate 4: vapor&r).", "", "Meta nos &eóculos&r: nível 9 em tamanho, calor e água, gerando &b147.456 SU&r (16.384 SU por nível; sem combustível só gera 2.048 SU).", "", "Objetivo: ligar um motor a vapor na caldeira."]
 	quest.344DD93D5853D624.title: "Apito a vapor"
 	quest.344DD93D5853D624.quest_desc: ["Encaixe o &eapito a vapor&r na lateral do tanque e ligue com redstone para confirmar a pressão e dar som à usina.", "", "Aperte &eW&r no item para ver como empilhar extensões e mudar a nota.", "", "Objetivo: fazer o apito a vapor."]
-	chapter.1D4982CA0214F941.title: "Casa de força"
+	chapter.1D4982CA0214F941.title: "Guardar energia"
 	chapter.1D4982CA0214F941.chapter_subtitle: ["Do alternador do Create aos geradores do Mekanism, guardar e distribuir", "Comece depois de ir ao Nether"]
 	quest.1EED5FE09040F111.title: "O projeto"
 	quest.1EED5FE09040F111.quest_subtitle: "Leia antes"

@@ -5,7 +5,7 @@
 	group: "0F3B64399E5502DB"
 	icon: { id: "create:cogwheel" }
 	id: "1FA51C830B7DAFDD"
-	order_index: 11
+	order_index: 12
 	quest_links: [ ]
 	quests: [
 		{

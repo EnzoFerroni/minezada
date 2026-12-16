@@ -5,7 +5,7 @@
 	group: "48A9BF446C608E6B"
 	icon: { id: "mekanism:enrichment_chamber" }
 	id: "4CD4B32D8298859B"
-	order_index: 20
+	order_index: 21
 	quest_links: [ ]
 	quests: [
 		{

@@ -1,13 +1,13 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "casa_de_forca"
+	filename: "guardar_energia"
 	group: "5579EA1D94B1285C"
 	icon: { id: "mekanism:advanced_energy_cube" }
 	id: "1D4982CA0214F941"
-	order_index: 34
+	order_index: 35
 	quest_links: [
-		{ id: "45670417F3BBB834", linked_quest: "5AB571FAE9D36514", x: 21d, y: 4.5d }
+		{ id: "1761341EC7A06AD3", linked_quest: "5AB571FAE9D36514", x: 21d, y: 4.5d }
 	]
 	quests: [
 		{

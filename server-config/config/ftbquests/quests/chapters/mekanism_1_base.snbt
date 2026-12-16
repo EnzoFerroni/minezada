@@ -5,7 +5,7 @@
 	group: "48A9BF446C608E6B"
 	icon: { id: "mekanism:metallurgic_infuser" }
 	id: "4C61EA718945886A"
-	order_index: 19
+	order_index: 20
 	quest_links: [ ]
 	quests: [
 		{

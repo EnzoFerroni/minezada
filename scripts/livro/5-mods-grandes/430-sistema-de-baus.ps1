@@ -4,12 +4,12 @@
         ''
         'Separe uma parede de 7 por 4 blocos. Material: madeira, ferro, ouro, diamante, redstone, lã, algas secas e pérolas do Ender.'
         ''
-        'As peças básicas estão em &aMochila e baús&r, &aCreate 2: fábrica&r e &aCreate 3: latão&r. Clique em &aConcluir&r.'
+        'As peças básicas estão em &aBaús&r, &aCreate 2: fábrica&r e &aCreate 3: latão&r. Clique em &aConcluir&r.'
     ); p = 'minecraft:iron_ingot'; n = 8 }
     @{ t = 'Parede de gavetas'; depois = 'O projeto'; d = @(
         'Comece pela parede de itens em volume: pedregulho, terra, carvão e tábuas. O &eBarril de Ferro Limitado IV&r tem 4 casas, multiplicador base de &e16x&r e 2 espaços de módulo.'
         ''
-        'Monte 4 deles em fila na parede. O barril limitado básico está em &aMochila e baús&r; aperte &eR&r para ver a versão de ferro.'
+        'Monte 4 deles em fila na parede. O barril limitado básico está em &aBaús&r; aperte &eR&r para ver a versão de ferro.'
         ''
         'Objetivo: 4 barris de ferro limitados IV.'
     ); item = 'sophisticatedstorage:limited_iron_barrel_4'; q = 4 }
@@ -23,7 +23,7 @@
     @{ t = 'Baús de sobra'; depois = 'Travar cada gaveta'; marco = $true; sub = 'Espaço para itens variados'; d = @(
         'Nem todo item precisa de gaveta própria. Cada &eBaú de Diamante&r oferece &e108 espaços&r e &e4 casas de módulo&r em um bloco só.'
         ''
-        'Coloque 2 no fim da parede para ferramentas, livros e sobras. Como evoluir o baú sem esvaziar está em &aMochila e baús&r.'
+        'Coloque 2 no fim da parede para ferramentas, livros e sobras. Como evoluir o baú sem esvaziar está em &aBaús&r.'
         ''
         'Objetivo: 2 baús de diamante.'
     ); item = 'sophisticatedstorage:diamond_chest'; q = 2; p = 'sophisticatedstorage:upgrade_base'; n = 4 }

@@ -5,7 +5,7 @@
 	group: "0F3B64399E5502DB"
 	icon: { id: "create:mechanical_press" }
 	id: "5857663DCAC25A7E"
-	order_index: 12
+	order_index: 13
 	quest_links: [ ]
 	quests: [
 		{

@@ -124,4 +124,60 @@
         ''
         'Objetivo: fazer 1 Essência de Suprêmio Desperto.'
     ) }
+    @{ t = 'Sementes de Madeira'; marco = $true; item = 'mysticalagriculture:wood_seeds'; depois = 'Primeira semente'; sub = 'Sementes úteis'; d = @(
+        'No nível 1, plante &eSementes de Madeira&r logo após a semente de Infério, usando troncos no &eAltar de Infusão&r.'
+        ''
+        'A essência vira 16 troncos de vários tipos. Junto com &eEssência da Natureza&r vira 8 mudas. Aperte &eU&r na essência, no JEI, para ver os desenhos.'
+        ''
+        'Objetivo: fazer Sementes de Madeira.'
+    ); p = 'mysticalagriculture:prudentium_essence'; n = 4 }
+    @{ t = 'Sementes de Carvão'; item = 'mysticalagriculture:coal_seeds'; depois = 'Sementes de Madeira'; d = @(
+        'As &eSementes de Carvão&r são de nível 2 e usam carvão como material no &eAltar de Infusão&r.'
+        ''
+        'A essência vira 12 carvões. Misturada com essência de madeira vira 12 carvões vegetais, e com essência de pedra vira 20 pedras. Aperte &eU&r na essência para conferir.'
+        ''
+        'Objetivo: fazer Sementes de Carvão.'
+    ) }
+    @{ t = 'Sementes de Ferro'; item = 'mysticalagriculture:iron_seeds'; depois = 'Sementes de Carvão'; d = @(
+        'No nível 3, &eSementes de Ferro&r garantem metal constante sem depender de mineração.'
+        ''
+        'A essência vira 6 lingotes de ferro ou 16 crimsitas do &eCreate&r quando combinada com essência de pedra. Aperte &eR&r e &eU&r no JEI.'
+        ''
+        'Objetivo: fazer Sementes de Ferro.'
+    ) }
+    @{ t = 'Essência de Tértio'; item = 'mysticalagriculture:tertium_essence'; q = 8; depois = 'Essências superiores'; d = @(
+        'A &eEssência de Tértio&r é o terceiro nível e libera sementes de nível 3, como ferro, cobre e redstone.'
+        ''
+        'Combine &eEssência de Prudênio&r com o &eCristal de Prudênio&r, que fica em &aEssência avançada&r. Aperte &eR&r no item para ver.'
+        ''
+        'Objetivo: 8 Essências de Tértio.'
+    ) }
+    @{ t = 'Essência de Imperita'; item = 'mysticalagriculture:imperium_essence'; q = 8; depois = 'Essência de Tértio'; d = @(
+        'A &eEssência de Imperita&r é o quarto nível e abre caminho para sementes de nível 4 e para a &eEssência de Suprêmio&r.'
+        ''
+        'Ela usa &eEssência de Tértio&r e o &eCristal de Tértio&r, também de &aEssência avançada&r. Aperte &eR&r no JEI.'
+        ''
+        'Objetivo: 8 Essências de Imperita.'
+    ) }
+    @{ t = 'Terra Arada de Tértio'; item = 'mysticalagriculture:tertium_farmland'; depois = 'Terra mística'; d = @(
+        'Cada nível de essência tem sua terra arada: Prudênio, Tértio, Imperita e Suprêmio.'
+        ''
+        'Faça a &eTerra Arada de Tértio&r usando &eEssência de Tértio&r em uma terra arada ou na mesa de trabalho. Aperte &eR&r no item.'
+        ''
+        'Objetivo: fazer 1 Terra Arada de Tértio.'
+    ) }
+    @{ t = 'Terra Arada de Suprêmio'; opcional = $true; item = 'mysticalagriculture:supremium_farmland'; depois = 'Terra Arada de Tértio'; d = @(
+        'A &eTerra Arada de Suprêmio&r é o maior solo deste capítulo, acima dela só a &eTerra Arada de Insânio&r em &aEssência avançada&r.'
+        ''
+        'Clique com &eEssência de Suprêmio&r na terra arada ou crie direto na mesa de trabalho.'
+        ''
+        'Objetivo: fazer 1 Terra Arada de Suprêmio.'
+    ) }
+    @{ t = 'Acelerador de Suprêmio'; opcional = $true; item = 'mysticalagriculture:supremium_growth_accelerator'; depois = 'Acelerador de crescimento'; d = @(
+        'Os aceleradores sobem por Prudênio, Tértio, Imperita e Suprêmio, chegando até o de Suprêmio Desperto.'
+        ''
+        'O &eAcelerador de Crescimento de Suprêmio&r usa &eEssência de Suprêmio&r, &eGema de Suprêmio&r e pedra, rendendo 3 por receita. Aperte &eR&r no item.'
+        ''
+        'Objetivo: fazer 1 Acelerador de Crescimento de Suprêmio.'
+    ) }
 ) }

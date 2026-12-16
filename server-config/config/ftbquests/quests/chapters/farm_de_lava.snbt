@@ -5,7 +5,7 @@
 	group: "5579EA1D94B1285C"
 	icon: { id: "minecraft:lava_bucket" }
 	id: "7E5189C4E84DB947"
-	order_index: 33
+	order_index: 34
 	quest_links: [
 		{ id: "6CFCE1FE05BB67FD", linked_quest: "531AFD0568A9BECA", x: 20d, y: 7.5d }
 	]

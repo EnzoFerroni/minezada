@@ -5,7 +5,7 @@
 	group: "4373F9EADA2BDC66"
 	icon: { id: "constructionstick:diamond_stick" }
 	id: "4B61318F0A475F94"
-	order_index: 9
+	order_index: 10
 	quest_links: [ ]
 	quests: [
 		{

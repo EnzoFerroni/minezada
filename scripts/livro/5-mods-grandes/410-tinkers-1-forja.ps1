@@ -104,4 +104,74 @@
         ''
         'Objetivo: fazer uma ferramenta com nível de mineração netherita.'
     ) }
+    @{ t = 'Números da cabeça'; marco = $true; depois = 'Primeira peça'; sub = 'Materiais iniciais'; d = @(
+        'Passe o mouse sobre um material na bancada para ver os quatro números da cabeça: durabilidade, velocidade, nível de mineração e dano.'
+        ''
+        'Cada material também dá efeitos extras conforme a parte onde entra na ferramenta, como cabeça, cabo ou amarração.'
+        ''
+        'Quando terminar de ler, clique em &aConcluir&r.'
+    ); p = 'tconstruct:part_chest' }
+    @{ t = 'Madeira, pedra e osso'; item = 'tconstruct:pick_head'; depois = 'Números da cabeça'; d = @(
+        'Na bancada você faz cabeças de &eMadeira&r (durabilidade 60, efeito &eCultivado 1&r: rende mais material ao reparar) e &eRocha&r (130, &eLigado à Pedra 1&r: minera mais rápido ao desgastar, com menos dano).'
+        ''
+        '&eSílex&r (85, &eDentado 1&r) ganha dano e perde velocidade ao gastar, e &eOsso&r (100, &ePerfuração 1&r) fura parte da armadura.'
+        ''
+        'Objetivo: fazer 1 &eCabeça de Picareta&r.'
+    ) }
+    @{ t = 'Cobre e ferro'; depois = 'Madeira, pedra e osso'; d = @(
+        '&eCobre&r pode ser feito na bancada e alcança nível ferro (durabilidade 210, velocidade 5.0). Seu efeito &eAnão 1&r acelera a mineração quanto mais fundo você cava.'
+        ''
+        '&eFerro&r precisa ser derretido para virar peça (durabilidade 250, velocidade 6.0, dano 2.0) e traz &eMagnético 1&r, que atrai itens próximos ao acertar alvos.'
+        ''
+        'Clique em &aConcluir&r.'
+    ) }
+    @{ t = 'Cabo e amarração'; item = 'tconstruct:tool_binding'; depois = 'Madeira, pedra e osso'; d = @(
+        'Alguns materiais não servem de cabeça, mas servem de amarração. &eCorda&r dá &eFibroso 1&r: a ferramenta pode ser consertada com corda.'
+        ''
+        '&eCouro&r dá &eCurtido 1&r, que evita o dano dobrado de certas ações. &eTrepadeira&r dá &eEnergia Solar 1&r, e a ferramenta gasta menos sob a luz do sol.'
+        ''
+        'Objetivo: fazer 1 &eLigamento de Ferramenta&r.'
+    ) }
+    @{ t = 'Kit de reparo'; opcional = $true; depois = 'Cabo e amarração'; d = @(
+        'Você pode moldar um &eKit de Reparo&r com o mesmo material da cabeça no &eMontador de Peças&r ou na mesa de fundição.'
+        ''
+        'Junte o kit à ferramenta na grade de fabricação ou na &eEstação do Tinker&r. Ferramentas com &eMadeira&r (&eCultivado 1&r) rendem mais material ao reparar.'
+        ''
+        'Clique em &aConcluir&r.'
+    ) }
+    @{ t = 'Espaços de melhoria'; marco = $true; depois = 'Primeira ferramenta'; sub = 'Modificadores iniciais'; d = @(
+        'Cada modificador consome um tipo de espaço: melhoria, habilidade ou defesa. Alguns especiais não gastam espaço algum.'
+        ''
+        'Segure &eShift&r sobre a ferramenta para ver quantos espaços livres ainda restam. Guarde os &eReforços de Esmeralda&r deste prêmio para proteger sua ferramenta.'
+        ''
+        'Clique em &aConcluir&r.'
+    ); p = 'tconstruct:emerald_reinforcement'; n = 4 }
+    @{ t = 'Velocidade e pressa'; depois = 'Espaços de melhoria'; d = @(
+        'Para minerar mais rápido, aplique &ePressa&r usando &epó de redstone&r ou bloco de redstone (até nível 5, gasta 1 melhoria).'
+        ''
+        'Em armas corpo a corpo, &eGolpe Rápido&r usa ametista (até nível 5) para tornar a arma mais leve e fácil de manejar. Aperte &eR&r no item.'
+        ''
+        'Clique em &aConcluir&r.'
+    ) }
+    @{ t = 'Afiação e combate'; depois = 'Velocidade e pressa'; d = @(
+        'Para aumentar o dano corpo a corpo, aplique &eAfiação&r com &equartzo&r ou bloco de quartzo (até nível 5, gasta 1 melhoria).'
+        ''
+        'Há bônus específicos contra monstros: &eGolpeada&r usa fatia de melancia reluzente contra mortos-vivos, e &eRuína dos Sssss&r usa olho de aranha fermentado contra aranhas e creepers. Aperte &eR&r no item.'
+        ''
+        'Clique em &aConcluir&r.'
+    ) }
+    @{ t = 'Reforço e durabilidade'; opcional = $true; depois = 'Espaços de melhoria'; d = @(
+        '&eReforçado&r usa &eReforço de Esmeralda&r (até nível 5, 1 melhoria) para reduzir a chance de a ferramenta perder durabilidade.'
+        ''
+        '&eDiamante&r e &eEsmeralda&r (nível 1, 1 melhoria cada) aumentam a durabilidade; o diamante melhora atributos, e a esmeralda reforça bônus condicionais. Aperte &eR&r no item.'
+        ''
+        'Clique em &aConcluir&r.'
+    ) }
+    @{ t = 'Sorte e utilidades'; opcional = $true; depois = 'Afiação e combate'; d = @(
+        '&eSorte&r aumenta os itens obtidos ao minerar ou matar monstros. O nível 1 gasta 1 espaço de habilidade e pede cobre, flor azul e bloco de lápis-lazúli. Os níveis 2 e 3 não gastam espaço e pedem outros itens.'
+        ''
+        '&eMagnético&r (bússola, até nível 5) atrai itens próximos e &eExperiente&r (frasco de experiência, até nível 5) dá XP bônus. Aperte &eR&r no item.'
+        ''
+        'Clique em &aConcluir&r.'
+    ) }
 ) }

@@ -5,7 +5,7 @@
 	group: "4373F9EADA2BDC66"
 	icon: { id: "minecraft:bone" }
 	id: "3E6C9637ED070B82"
-	order_index: 7
+	order_index: 8
 	quest_links: [ ]
 	quests: [
 		{

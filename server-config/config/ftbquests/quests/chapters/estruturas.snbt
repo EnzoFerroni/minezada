@@ -5,7 +5,7 @@
 	group: "309DB6A33634EBC1"
 	icon: { id: "minecraft:bell" }
 	id: "421A02C2DFE727B7"
-	order_index: 37
+	order_index: 38
 	quest_links: [ ]
 	quests: [
 		{

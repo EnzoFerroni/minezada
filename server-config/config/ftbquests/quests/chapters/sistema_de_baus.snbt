@@ -5,7 +5,7 @@
 	group: "257C6965F4E4EC57"
 	icon: { id: "sophisticatedstorage:diamond_chest" }
 	id: "681BDE0851A9BDC0"
-	order_index: 26
+	order_index: 27
 	quest_links: [
 		{ id: "218ED534FC99F19C", linked_quest: "5DC3ABDE25A74521", x: 14d, y: 6d }
 	]

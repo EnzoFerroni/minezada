@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-54 capitulos, 1038 missoes. Mods: 143 ok, 38 abaixo da meta, 0 faltando, 156 sem necessidade de missao. Traducao: 0 mods abaixo de 100% em pt-BR.
+55 capitulos, 1098 missoes. Mods: 144 ok, 37 abaixo da meta, 0 faltando, 156 sem necessidade de missao. Traducao: 0 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -40,7 +40,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | Item Descriptions (`item-descriptions`) | 1 | 1/1 | ok | 100% | Guias do pack |
 | Aprender e guias | Jade Addons (Neo/Forge) (`jade-addons-forge`) | 0 | 1/1 | ok | 100% | Guias do pack |
 | Aprender e guias | Jade 🔍 (`jade`) | 0 | 1/1 | ok | 100% | Guias do pack |
-| Aprender e guias | JEI / REI / EMI WorldGen (`jei-worldgen`) | 0 | 68/1 | ok | 100% | Casa de força, Farm de minério, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão, Multiblocos |
+| Aprender e guias | JEI / REI / EMI WorldGen (`jei-worldgen`) | 0 | 68/1 | ok | 100% | Farm de minério, Guardar energia, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão, Multiblocos |
 | Aprender e guias | JEI Crafting Tree (`jei-crafting-tree`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | JEI Integration: Reborn (`jei-integration-reborn`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | JEI Trim Hider (`jei-trim-hider`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
@@ -52,15 +52,15 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | Just Enough Effect Descriptions (JEED) (`just-enough-effect-descriptions-jeed`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Freaky Additions (JEFA) (`jefa`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Items (JEI) (`jei`) | 0 | 1/1 | ok | 100% | Guias do pack |
-| Aprender e guias | Just Enough Mekanism Multiblocks (`just-enough-mekanism-multiblocks`) | 0 | 68/1 | ok | 100% | Casa de força, Farm de minério, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão, Multiblocos |
+| Aprender e guias | Just Enough Mekanism Multiblocks (`just-enough-mekanism-multiblocks`) | 0 | 68/1 | ok | 100% | Farm de minério, Guardar energia, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão, Multiblocos |
 | Aprender e guias | Just Enough Professions (JEP) (`just-enough-professions-jep`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Repair Materials (JERM) (`jerm`) | 0 | 0/1 | nao precisa (ajuda no JEI) | - |  |
 | Aprender e guias | Just Enough Resources (JER) (`just-enough-resources-jer`) | 0 | 1/1 | ok | 100% | Guias do pack |
-| Aprender e guias | Mekanism: Ponders (`mekanism-ponders`) | 0 | 89/1 | ok | 100% | Casa de força, Farm de minério, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão, Multiblocos |
+| Aprender e guias | Mekanism: Ponders (`mekanism-ponders`) | 0 | 89/1 | ok | 100% | Farm de minério, Guardar energia, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão, Multiblocos |
 | Aprender e guias | More Overlays Updated (`more-overlays-updated`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | NetherPortalFix (`netherportalfix`) | 0 | 0/1 | nao precisa (ajuda no JEI) | - |  |
 | Aprender e guias | Searchables (`searchables`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
-| Aprender e guias | Sophisticated JEI Index (`sophisticated-jei-index`) | 1 | 28/3 | ok | 100% | Mochila e baús, Sistema de baús |
+| Aprender e guias | Sophisticated JEI Index (`sophisticated-jei-index`) | 1 | 28/3 | ok | 100% | Mochila, Sistema de baús |
 | Aprender e guias | Tips (`tips`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | TrashSlot (`trashslot`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Universal Enchantment Info (JEI/REI/EMI/RRV) (`uei`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
@@ -71,10 +71,10 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aventura e chefes | Jonn's Trophies (`jonns-trophies`) | 1 | 1/3 | pouco | 100% | Bichos e pets |
 | Aventura e chefes | Lootr (`lootr`) | 9 | 1/3 | pouco | 100% | Masmorras e saque |
 | Aventura e chefes | When Dungeons Arise (`when-dungeons-arise`) | 0 | 12/1 | ok | 100% | Estruturas raras |
-| Baús e armazenamento | Iron Chests (`cf:228756`) | 21 | 1/3 | pouco | 100% | Mochila e baús |
-| Baús e armazenamento | Sophisticated Backpacks (`sophisticated-backpacks`) | 80 | 20/5 | ok | 100% | Mochila e baús |
-| Baús e armazenamento | Sophisticated Storage (`sophisticated-storage`) | 146 | 35/6 | ok | 100% | Farm de bichos, Mochila e baús, Sistema de baús |
-| Baús e armazenamento | Tom's Simple Storage Mod (`toms-storage`) | 22 | 21/3 | ok | 100% | Farm de bichos, Mochila e baús, Sistema de baús |
+| Baús e armazenamento | Iron Chests (`cf:228756`) | 21 | 7/3 | ok | 100% | Baús |
+| Baús e armazenamento | Sophisticated Backpacks (`sophisticated-backpacks`) | 80 | 20/5 | ok | 100% | Mochila |
+| Baús e armazenamento | Sophisticated Storage (`sophisticated-storage`) | 146 | 45/6 | ok | 100% | Baús, Farm de bichos, Mochila, Sistema de baús |
+| Baús e armazenamento | Tom's Simple Storage Mod (`toms-storage`) | 22 | 31/3 | ok | 100% | Baús, Farm de bichos, Sistema de baús |
 | Biomas, terreno e cavernas | Biomes O' Plenty (`biomes-o-plenty`) | 460 | 6/6 | ok | 100% | Biomas e cavernas, Cozinha básica |
 | Biomas, terreno e cavernas | Galosphere (`galosphere`) | 171 | 6/6 | ok | 100% | Biomas e cavernas |
 | Biomas, terreno e cavernas | Serene Seasons (`serene-seasons`) | 3 | 1/3 | pouco | 100% | Cozinha básica |
@@ -91,20 +91,20 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Comida e fazenda | Botany Pots - Mystical Agriculture Compat (`botany-pots-mystical-agriculture-compat`) | 0 | 3/1 | ok | - | Cozinha básica, Essência avançada |
 | Comida e fazenda | Brewin' And Chewin' (`brewin-and-chewin`) | 47 | 11/5 | ok | 100% | Cozinha avançada, Cozinha básica, Farm de comida |
 | Comida e fazenda | Cooking for Blockheads (`cf:231484`) | 146 | 2/5 | pouco | 100% | Cozinha básica |
-| Comida e fazenda | Create: Mystical Agriculture Processing (`cf:1809837`) | 0 | 17/1 | ok | - | Essência avançada, Plantar minérios |
+| Comida e fazenda | Create: Mystical Agriculture Processing (`cf:1809837`) | 0 | 37/1 | ok | - | Essência avançada, Plantar minérios |
 | Comida e fazenda | Croptopia (`cf:415438`) | 537 | 3/8 | pouco | 100% | Cozinha básica |
 | Comida e fazenda | Cultural Delights (`cultural-delights`) | 179 | 16/10 | ok | 100% | Bichos e pets, Cozinha avançada, Cozinha básica, Farm de comida, Pé na estrada |
 | Comida e fazenda | Display Delight (`display-delight`) | 399 | 8/10 | pouco | 100% | Cozinha básica, Farm de comida |
 | Comida e fazenda | End's Delight (`ends-delight`) | 63 | 8/5 | ok | 100% | Cozinha básica, Farm de comida |
 | Comida e fazenda | EpheroLib (`cf:885449`) | 0 | 0/1 | nao precisa (biblioteca) | - |  |
 | Comida e fazenda | Farmer's (Delight) Croptopia (`cf:1132546`) | 0 | 18/1 | ok | - | Cozinha avançada, Cozinha básica, Farm de comida, Nether |
-| Comida e fazenda | Farmer's Delight (`farmers-delight`) | 227 | 48/10 | ok | 100% | Casa de força, Cozinha básica, Create 5: energia, Farm de comida, Tinkers 1: forja, Tinkers 2: ligas |
+| Comida e fazenda | Farmer's Delight (`farmers-delight`) | 227 | 58/10 | ok | 100% | Cozinha básica, Create 5: energia, Farm de comida, Guardar energia, Tinkers 1: forja, Tinkers 2: ligas |
 | Comida e fazenda | Farming for Blockheads (`farming-for-blockheads`) | 11 | 52/3 | ok | 100% | Bichos e pets, Biomas e cavernas, Cozinha básica, Farm de comida, Nether, Pé na estrada, Twilight Forest |
 | Comida e fazenda | My Nether's Delight (`my-nethers-delight`) | 116 | 13/5 | ok | 100% | Cozinha avançada, Cozinha básica, Farm de comida, Nether |
-| Comida e fazenda | Mystical Agradditions (`mystical-agradditions`) | 59 | 20/5 | ok | 100% | Essência avançada, Plantar minérios |
-| Comida e fazenda | Mystical Agriculture (`mystical-agriculture`) | 248 | 17/10 | ok | 100% | Essência avançada, Plantar minérios |
-| Comida e fazenda | Mystical Agriculture Tiered Crystals (`mystical-agriculture-tiered-crystals`) | 5 | 23/3 | ok | 100% | Essência avançada, Plantar minérios |
-| Comida e fazenda | Mystical Delight (`cf:1342057`) | 26 | 26/3 | ok | 100% | Cozinha básica, Essência avançada, Farm de comida, Plantar minérios |
+| Comida e fazenda | Mystical Agradditions (`mystical-agradditions`) | 59 | 40/5 | ok | 100% | Essência avançada, Plantar minérios |
+| Comida e fazenda | Mystical Agriculture (`mystical-agriculture`) | 248 | 37/10 | ok | 100% | Essência avançada, Plantar minérios |
+| Comida e fazenda | Mystical Agriculture Tiered Crystals (`mystical-agriculture-tiered-crystals`) | 5 | 43/3 | ok | 100% | Essência avançada, Plantar minérios |
+| Comida e fazenda | Mystical Delight (`cf:1342057`) | 26 | 46/3 | ok | 100% | Cozinha básica, Essência avançada, Farm de comida, Plantar minérios |
 | Comida e fazenda | Ocean's Delight (`oceans-delight`) | 25 | 9/3 | ok | 100% | Cozinha básica, Farm de comida |
 | Comida e fazenda | Smarter Farmers (farmers replant) (`smarter-farmers-farmers-replant`) | 0 | 1/1 | ok | - | Cozinha básica |
 | Comida e fazenda | Spice of Life: Carrot Edition (`cf:277616`) | 1 | 2/3 | pouco | 100% | Cozinha básica |
@@ -141,7 +141,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Create: addons | Create Aeronautics (`create-aeronautics`) | 0 | 2/1 | ok | - | Create 6: viagens |
 | Create: addons | Create Confectionery (`create-confectionery`) | 86 | 5/5 | ok | 100% | Cozinha avançada |
 | Create: addons | Create Contraption Terminals (`create-contraption-terminals`) | 0 | 9/1 | ok | 100% | Create 6: viagens, Sistema de baús |
-| Create: addons | Create Crafts & Additions (`createaddition`) | 56 | 24/5 | ok | 100% | Casa de força, Cozinha básica, Create 5: energia, Farm de comida |
+| Create: addons | Create Crafts & Additions (`createaddition`) | 56 | 24/5 | ok | 100% | Cozinha básica, Create 5: energia, Farm de comida, Guardar energia |
 | Create: addons | Create Deco (`create-deco`) | 409 | 0/3 | nao precisa (decoracao: o livro nao pede para decorar) | 100% |  |
 | Create: addons | Create Goggles (`create-goggles`) | 27 | 2/3 | pouco | 100% | Create 7: trajes |
 | Create: addons | Create Jetpack (`create-jetpack`) | 6 | 2/3 | pouco | 100% | Create 7: trajes |
@@ -162,19 +162,19 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Create: addons | Create: Ultimate Factory (`create-ultimate-factory`) | 0 | 1/1 | ok | - | Create 3: latão |
 | Create: addons | CreateBetterFps (`createbetterfps`) | 0 | 0/1 | nao precisa (desempenho) | - |  |
 | Create: addons | Rechiseled: Create (`rechiseled-create`) | 57 | 0/2 | nao precisa (decoracao: o livro nao pede para decorar) | 100% |  |
-| Create: addons | Sophisticated Backpacks Create Integration (`sophisticated-backpacks-create-integration`) | 0 | 20/1 | ok | - | Mochila e baús |
-| Create: addons | Sophisticated Storage Create Integration (`sophisticated-storage-create-integration`) | 0 | 12/1 | ok | - | Farm de bichos, Mochila e baús, Sistema de baús |
+| Create: addons | Sophisticated Backpacks Create Integration (`sophisticated-backpacks-create-integration`) | 0 | 20/1 | ok | - | Mochila |
+| Create: addons | Sophisticated Storage Create Integration (`sophisticated-storage-create-integration`) | 0 | 22/1 | ok | - | Baús, Farm de bichos, Sistema de baús |
 | Create: addons | Waystones: Sable (Create Aeronautics Addon) (`waystones-sable`) | 0 | 3/1 | ok | 100% | Pé na estrada |
-| Dimensões | Ad Astra (`ad-astra`) | 416 | 97/10 | ok | 100% | Casa de força, Espaço 1: Lua, Espaço 2: cosmos, Farm de minério, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão, Multiblocos |
+| Dimensões | Ad Astra (`ad-astra`) | 416 | 97/10 | ok | 100% | Espaço 1: Lua, Espaço 2: cosmos, Farm de minério, Guardar energia, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão, Multiblocos |
 | Dimensões | Ad-Astra: Giselle Addon (`ad-astra-giselle-addon`) | 12 | 31/3 | ok | 100% | Espaço 1: Lua, Espaço 2: cosmos |
 | Dimensões | Aether Addon: Protect Your Moa (`aether-protect-your-moa`) | 6 | 16/3 | ok | 100% | Aether |
 | Dimensões | Aether Villages (`aether-villages`) | 0 | 1/1 | ok | - | Aether |
 | Dimensões | Deep Aether (`deep-aether`) | 448 | 24/10 | ok | 100% | Aether |
-| Dimensões | Deeper and Darker (`deeperdarker`) | 231 | 57/10 | ok | 100% | Bichos e pets, Casa de força, Chefes e abismo, Cozinha básica, Create 5: energia, Espaço 1: Lua, Espaço 2: cosmos, Farm de comida, Pé na estrada |
+| Dimensões | Deeper and Darker (`deeperdarker`) | 231 | 57/10 | ok | 100% | Bichos e pets, Chefes e abismo, Cozinha básica, Create 5: energia, Espaço 1: Lua, Espaço 2: cosmos, Farm de comida, Guardar energia, Pé na estrada |
 | Dimensões | Incendium Legacy (`incendium`) | 0 | 4/1 | ok | - | Biomas e cavernas, Estruturas raras |
 | Dimensões | Nullscape (`nullscape`) | 0 | 1/1 | ok | - | O End e dragões |
 | Dimensões | The Aether (`aether`) | 287 | 19/10 | ok | 100% | Aether, Bichos e pets, Pé na estrada |
-| Dimensões | The Twilight Forest (`cf:227639`) | 765 | 70/10 | ok | 100% | Aether, Casa de força, Cozinha básica, Create 5: energia, Farm de comida, Masmorras e saque, Twilight Forest |
+| Dimensões | The Twilight Forest (`cf:227639`) | 765 | 70/10 | ok | 100% | Aether, Cozinha básica, Create 5: energia, Farm de comida, Guardar energia, Masmorras e saque, Twilight Forest |
 | Dimensões | The Undergarden (`the-undergarden`) | 350 | 16/10 | ok | 100% | Undergarden |
 | Dimensões | Umbral Skies (`cf:855821`) | 18 | 46/3 | ok | 100% | Aether, Twilight Forest |
 | Estruturas | Dungeons and Taverns (`dungeons-and-taverns`) | 26 | 5/3 | ok | 100% | Chefes e abismo, Estruturas, Estruturas raras, Masmorras e saque, O End e dragões |
@@ -204,13 +204,13 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Ferramentas | Aperture Innovations - Portal Gun (`aperture-innovations`) | 21 | 2/3 | pouco | 100% | Pé na estrada |
 | Ferramentas | FTB Ultimine (NeoForge) (`cf:386134`) | 1 | 1/2 | pouco | 100% | Comece aqui |
 | Ferramentas | Neo Mantle (`cf:1809664`) | 0 | 0/1 | nao precisa (biblioteca) | - |  |
-| Ferramentas | Neo Tinkers' (`cf:1809650`) | 762 | 55/10 | ok | 100% | Tinkers 1: forja, Tinkers 2: ligas, Twilight Forest |
+| Ferramentas | Neo Tinkers' (`cf:1809650`) | 762 | 65/10 | ok | 100% | Tinkers 1: forja, Tinkers 2: ligas, Twilight Forest |
 | Interface e controles | Chat Heads (`chat-heads`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
 | Interface e controles | Controlling (`controlling`) | 0 | 1/1 | ok | 100% | Ajustes e amigos |
 | Interface e controles | Cubes Without Borders (`cubes-without-borders`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
-| Interface e controles | Inventory Essentials (`inventory-essentials`) | 0 | 1/1 | ok | 100% | Mochila e baús |
+| Interface e controles | Inventory Essentials (`inventory-essentials`) | 0 | 1/1 | ok | 100% | Mochila |
 | Interface e controles | MacOS Input Fixes (Neoforged) (`mac-input-fixes-neoforged`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
-| Interface e controles | Mouse Tweaks (`mouse-tweaks`) | 0 | 1/1 | ok | - | Mochila e baús |
+| Interface e controles | Mouse Tweaks (`mouse-tweaks`) | 0 | 1/1 | ok | - | Mochila |
 | Interface e controles | Ok Zoomer - It's Zoom! (`ok-zoomer`) | 0 | 1/1 | ok | 100% | Guias do pack |
 | Interface e controles | Pick Up Notifier (`pick-up-notifier`) | 0 | 0/1 | nao precisa (visual ou som) | - |  |
 | Interface e controles | Polymorph (`polymorph`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
@@ -279,9 +279,9 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Servidor e login | Yeetus Experimentus (`yeetus-experimentus`) | 0 | 0/1 | nao precisa (desempenho) | - |  |
 | Tecnologia | Create (`create`) | 742 | 107/10 | ok | 100% | Cozinha avançada, Create 1: giro, Create 2: fábrica, Create 3: latão, Create 4: vapor, Create 6: viagens, Create 7: trajes, Create 8: estoque, Desafios finais, Farm de bichos, Farm de comida, Farm de lava, Farm de minério, Farm de pedra, Sistema de baús |
 | Tecnologia | Iron Furnaces (`iron-furnaces`) | 44 | 14/5 | ok | 100% | Fornalhas |
-| Tecnologia | Mekanism (`cf:268560`) | 368 | 68/10 | ok | 100% | Casa de força, Farm de minério, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão, Multiblocos |
-| Tecnologia | Mekanism Generators (`cf:268566`) | 35 | 89/5 | ok | 100% | Casa de força, Farm de minério, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão, Multiblocos |
-| Tecnologia | Mekanism Tools (`cf:268567`) | 72 | 69/5 | ok | 100% | Casa de força, Farm de minério, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão, Multiblocos |
+| Tecnologia | Mekanism (`cf:268560`) | 368 | 68/10 | ok | 100% | Farm de minério, Guardar energia, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão, Multiblocos |
+| Tecnologia | Mekanism Generators (`cf:268566`) | 35 | 89/5 | ok | 100% | Farm de minério, Guardar energia, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão, Multiblocos |
+| Tecnologia | Mekanism Tools (`cf:268567`) | 72 | 69/5 | ok | 100% | Farm de minério, Guardar energia, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão, Multiblocos |
 | Visual e ambiente | 3D Skin Layers (`3dskinlayers`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
 | Visual e ambiente | [EMF] Entity Model Features (`entity-model-features`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
 | Visual e ambiente | Fresh Animations (`fresh-animations`) | 0 | 1/1 | ok | - | Ajustes e amigos |
