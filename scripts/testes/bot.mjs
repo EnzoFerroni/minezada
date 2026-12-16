@@ -74,7 +74,7 @@ assert.ok(cheio.length <= 2000 && /\ne mais \d+\.$/.test(cheio))
 const dms = []
 let contaMojang = 404
 globalThis.fetch = async (url, o) => {
-  if (url.includes('api.mojang.com')) return new Response('{}', { status: contaMojang })
+  if (new URL(url).hostname === 'api.mojang.com') return new Response('{}', { status: contaMojang })
   if (url.endsWith('/users/@me/channels')) { assert.equal(JSON.parse(o.body).recipient_id, '10'); return new Response('{"id":"dm"}') }
   assert.ok(url.endsWith('/channels/dm/messages'), url)
   dms.push(JSON.parse(o.body))
