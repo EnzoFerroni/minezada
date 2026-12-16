@@ -473,13 +473,13 @@ if (-not $Rodar) {
             if ($Resgatar -and -not (Test-Path (Join-Path $server '.espelho/mundo.lista'))) { throw 'A copia do mundo no Drive nao esta inteira. Nao abri.' }
             $bk = Join-Path $sync 'backups'
             # Espelho (mundo.lista) ganha do mundo.tar.gz de antes dele, se for mais novo.
-            $lista = Get-Item (Join-Path $sync 'mundo.lista') -ErrorAction SilentlyContinue
+            $listaApp = Get-Item (Join-Path $sync 'mundo.lista') -ErrorAction SilentlyContinue
             $tarItem = Get-Item $estado -ErrorAction SilentlyContinue
             # Espelho do rclone (ja baixado para server/.espelho) ganha do que esta na pasta do app. So perde para uma
             # mundo.lista mais nova la: o ultimo stop foi sem internet para o rclone e o mundo seguiu pela pasta.
             $listaRc = if ($rc) { Get-Item (Join-Path $server '.espelho/mundo.lista') -ErrorAction SilentlyContinue }
-            if ($listaRc -and -not (Testar-Pasta $rc $lista $listaRc)) { $origem = $listaRc }
-            elseif ($lista -and (-not $tarItem -or $lista.LastWriteTimeUtc -gt $tarItem.LastWriteTimeUtc)) { $origem = $lista }
+            if ($listaRc -and -not (Testar-Pasta $rc $listaApp $listaRc)) { $origem = $listaRc }
+            elseif ($listaApp -and (-not $tarItem -or $listaApp.LastWriteTimeUtc -gt $tarItem.LastWriteTimeUtc)) { $origem = $listaApp }
             elseif (Test-Path $estado) {
                 $origem = Get-Item $estado
                 # Copia da sessao (a cada 30 min) mais nova que o mundo.tar.gz = o ultimo host caiu antes do stop.
