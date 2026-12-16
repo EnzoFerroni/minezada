@@ -57,6 +57,8 @@ jobs:
         run: /bin/bash scripts/testes/minezada.sh
       - name: De onde vem o mundo (iniciar.sh)
         run: /bin/bash scripts/testes/escolher-mundo.sh
+      - name: Trava do mundo no remoto (iniciar.sh, rclone falso)
+        run: /bin/bash scripts/testes/trava-remota.sh
       - name: resetar.sh (repo, servidor e Drive falsos)
         run: /bin/bash scripts/testes/resetar.sh
       - name: Java 25 do jogar.sh (baixa, liga e volta ao do Prism se falhar)
