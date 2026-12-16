@@ -2,7 +2,7 @@
     @{ t = 'Por que processar minério'; id = 'Mekanism 2: processar minério > Por que processar minério'; marco = $true; mod = 'mekanism'; depois = ''; sub = 'Leia antes'; d = @(
         'Na fornalha, &eum minério vira um lingote&r. Com as máquinas do Mekanism, o mesmo minério rende &e2, 3, 4 e até 5 lingotes&r.'
         ''
-        'Cada nível usa uma máquina nova ligada na anterior, sem jogar nada fora. Guarde os blocos de minério em vez de derreter.'
+        'Cada nível usa uma máquina nova ligada na anterior, sem jogar nada fora. Com &eFortuna III&r, processe o minério bruto, que rende mais. Sem Fortuna, guarde o bloco com &eToque Suave&r.'
         ''
         'Clique em &aConcluir&r.'
     ); p = 'minecraft:redstone'; n = 8 }

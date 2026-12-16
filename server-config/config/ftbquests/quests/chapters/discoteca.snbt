@@ -5,7 +5,7 @@
 	group: "694A51B9FC42FD86"
 	icon: { id: "minecraft:jukebox" }
 	id: "14BA9C3827CD73B1"
-	order_index: 57
+	order_index: 58
 	quest_links: [ ]
 	quests: [
 		{

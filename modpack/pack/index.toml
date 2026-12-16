@@ -3286,6 +3286,11 @@ file = "resourcepacks/modo-patinho/pack.mcmeta"
 hash = "6b9c69bb31b28df2f9fda29f5bc8f00053eff4cf3387f168d9f0386a3775a579"
 
 [[files]]
+file = "schematics/minezada-pedra-sem-fim.nbt"
+hash = "960c3412a3b72f5631a968b91bdc9e5f2d0eccdf935391940743a5895597337b"
+preserve = true
+
+[[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10.zip.txt"
 hash = "09b30665396edd77f48c8b4ba53d68dd3a1e99d2323d76c51d5b351fb10193b4"
 preserve = true

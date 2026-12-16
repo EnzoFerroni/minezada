@@ -5,7 +5,7 @@
 	group: "7CC142C1A4DD18F1"
 	icon: { id: "create:copper_backtank" }
 	id: "5271541F48637450"
-	order_index: 39
+	order_index: 40
 	quest_links: [ ]
 	quests: [
 		{

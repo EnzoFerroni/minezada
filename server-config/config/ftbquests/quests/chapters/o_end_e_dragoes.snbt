@@ -5,7 +5,7 @@
 	group: "43BD739692EE157C"
 	icon: { id: "minecraft:dragon_egg" }
 	id: "46932124ED971A35"
-	order_index: 49
+	order_index: 50
 	quest_links: [ ]
 	quests: [
 		{

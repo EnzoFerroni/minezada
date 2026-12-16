@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-58 capitulos, 968 missoes. Mods: 160 ok, 51 abaixo da meta, 0 faltando, 126 sem necessidade de missao. Traducao: 0 mods abaixo de 100% em pt-BR.
+59 capitulos, 988 missoes. Mods: 160 ok, 51 abaixo da meta, 0 faltando, 126 sem necessidade de missao. Traducao: 0 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -40,7 +40,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | Item Descriptions (`item-descriptions`) | 1 | 1/1 | ok | 100% | Guias do pack |
 | Aprender e guias | Jade Addons (Neo/Forge) (`jade-addons-forge`) | 0 | 1/1 | ok | 100% | Guias do pack |
 | Aprender e guias | Jade 🔍 (`jade`) | 0 | 1/1 | ok | 100% | Guias do pack |
-| Aprender e guias | JEI / REI / EMI WorldGen (`jei-worldgen`) | 0 | 39/1 | ok | 100% | Estrela final, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão |
+| Aprender e guias | JEI / REI / EMI WorldGen (`jei-worldgen`) | 0 | 52/1 | ok | 100% | Estrela final, Linha de minério, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão |
 | Aprender e guias | JEI Crafting Tree (`jei-crafting-tree`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | JEI Integration: Reborn (`jei-integration-reborn`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | JEI Trim Hider (`jei-trim-hider`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
@@ -52,11 +52,11 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | Just Enough Effect Descriptions (JEED) (`just-enough-effect-descriptions-jeed`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Freaky Additions (JEFA) (`jefa`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Items (JEI) (`jei`) | 0 | 1/1 | ok | 100% | Guias do pack |
-| Aprender e guias | Just Enough Mekanism Multiblocks (`just-enough-mekanism-multiblocks`) | 0 | 39/1 | ok | 100% | Estrela final, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão |
+| Aprender e guias | Just Enough Mekanism Multiblocks (`just-enough-mekanism-multiblocks`) | 0 | 52/1 | ok | 100% | Estrela final, Linha de minério, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão |
 | Aprender e guias | Just Enough Professions (JEP) (`just-enough-professions-jep`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | Just Enough Repair Materials (JERM) (`jerm`) | 0 | 0/1 | nao precisa (ajuda no JEI) | - |  |
 | Aprender e guias | Just Enough Resources (JER) (`just-enough-resources-jer`) | 0 | 1/1 | ok | 100% | Minerar e magia |
-| Aprender e guias | Mekanism: Ponders (`mekanism-ponders`) | 0 | 53/1 | ok | 100% | Estrela final, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão |
+| Aprender e guias | Mekanism: Ponders (`mekanism-ponders`) | 0 | 66/1 | ok | 100% | Estrela final, Linha de minério, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão |
 | Aprender e guias | More Overlays Updated (`more-overlays-updated`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
 | Aprender e guias | NetherPortalFix (`netherportalfix`) | 0 | 0/1 | nao precisa (ajuda no JEI) | - |  |
 | Aprender e guias | Searchables (`searchables`) | 0 | 0/1 | nao precisa (ajuda no JEI) | 100% |  |
@@ -165,7 +165,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Create: addons | Sophisticated Backpacks Create Integration (`sophisticated-backpacks-create-integration`) | 0 | 7/1 | ok | - | Mochila e baús |
 | Create: addons | Sophisticated Storage Create Integration (`sophisticated-storage-create-integration`) | 0 | 4/1 | ok | - | Mochila e baús |
 | Create: addons | Waystones: Sable (Create Aeronautics Addon) (`waystones-sable`) | 0 | 3/1 | ok | 100% | Pé na estrada |
-| Dimensões | Ad Astra (`ad-astra`) | 416 | 69/10 | ok | 100% | Espaço 1: Lua, Espaço 2: cosmos, Estrela final, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão |
+| Dimensões | Ad Astra (`ad-astra`) | 416 | 82/10 | ok | 100% | Espaço 1: Lua, Espaço 2: cosmos, Estrela final, Linha de minério, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão |
 | Dimensões | Ad-Astra: Giselle Addon (`ad-astra-giselle-addon`) | 12 | 32/3 | ok | 100% | Espaço 1: Lua, Espaço 2: cosmos, Estrela final |
 | Dimensões | Aether Addon: Protect Your Moa (`aether-protect-your-moa`) | 6 | 17/3 | ok | 100% | Aether, Estrela final |
 | Dimensões | Aether Villages (`aether-villages`) | 0 | 1/1 | ok | - | Aether |
@@ -277,11 +277,11 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Servidor e login | Open Parties and Claims (`open-parties-and-claims`) | 0 | 2/1 | ok | 100% | Ajustes e amigos |
 | Servidor e login | Skin Restorer (`skinrestorer`) | 0 | 0/1 | nao precisa (servidor, login ou skin) | 100% |  |
 | Servidor e login | Yeetus Experimentus (`yeetus-experimentus`) | 0 | 0/1 | nao precisa (desempenho) | - |  |
-| Tecnologia | Create (`create`) | 742 | 80/10 | ok | 100% | Create 1: giro, Create 2: fábrica, Create 3: latão, Create 4: vapor, Create 6: viagens, Create 7: trajes, Create 8: estoque, Create: cozinha, Desafios finais, Estrela final |
+| Tecnologia | Create (`create`) | 742 | 82/10 | ok | 100% | Create 1: giro, Create 2: fábrica, Create 3: latão, Create 4: vapor, Create 6: viagens, Create 7: trajes, Create 8: estoque, Create: cozinha, Desafios finais, Estrela final, Linha de minério |
 | Tecnologia | Iron Furnaces (`iron-furnaces`) | 44 | 10/5 | ok | 100% | Fornalhas |
-| Tecnologia | Mekanism (`cf:268560`) | 368 | 39/10 | ok | 100% | Estrela final, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão |
-| Tecnologia | Mekanism Generators (`cf:268566`) | 35 | 53/5 | ok | 100% | Estrela final, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão |
-| Tecnologia | Mekanism Tools (`cf:268567`) | 72 | 40/5 | ok | 100% | Estrela final, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão |
+| Tecnologia | Mekanism (`cf:268560`) | 368 | 52/10 | ok | 100% | Estrela final, Linha de minério, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão |
+| Tecnologia | Mekanism Generators (`cf:268566`) | 35 | 66/5 | ok | 100% | Estrela final, Linha de minério, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão |
+| Tecnologia | Mekanism Tools (`cf:268567`) | 72 | 53/5 | ok | 100% | Estrela final, Linha de minério, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão |
 | Visual e ambiente | 3D Skin Layers (`3dskinlayers`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
 | Visual e ambiente | [EMF] Entity Model Features (`entity-model-features`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
 | Visual e ambiente | Fresh Animations (`fresh-animations`) | 0 | 1/1 | ok | - | Ajustes e amigos |
