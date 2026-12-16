@@ -23,6 +23,7 @@ $destino = Join-Path $root 'server-config/config/ftbquests/quests'
 # Grupos da lateral do livro, nesta ordem.
 $grupos = @(
     @{ t = 'Era da Madeira'; icone = 'minecraft:oak_log' }
+    @{ t = 'Era do Ferro'; icone = 'minecraft:iron_ingot' }
     @{ t = 'Começo'; icone = 'minecraft:oak_sapling' }
     @{ t = 'Tecnologia'; icone = 'create:cogwheel' }
     @{ t = 'Dimensões'; icone = 'minecraft:ender_eye' }
@@ -36,13 +37,13 @@ $eraXp = @{ 1 = 15; 2 = 30; 3 = 60; 4 = 100; 5 = 150 }
 . (Join-Path $PSScriptRoot 'livro-premios.ps1')
 $eraNome = @{ 1 = 'Era da madeira'; 2 = 'Era do ferro'; 3 = 'Era do diamante'; 4 = 'Era do Nether'; 5 = 'Era do End' }
 $eraDe = @{
-    'Decorar 3: portas, pontes e gadgets' = 1; 'Animais' = 1; 'Bichos do mundo 1: domar e caçar' = 1; 'Bichos do mundo 2: monstros e perigos' = 1; 'Utilidades 1: mineração e ajudas' = 2; 'Utilidades 2: trocas, vilas e música' = 2; 'Explorar' = 1
-    'Create 1: o básico' = 2; 'Create 2: primeiras máquinas' = 2; 'Create 3: era do latão' = 3; 'Create 4: fluidos e vapor' = 3
+    'Animais' = 1; 'Bichos do mundo 1: domar e caçar' = 1; 'Bichos do mundo 2: monstros e perigos' = 1; 'Utilidades 1: mineração e ajudas' = 2; 'Utilidades 2: trocas, vilas e música' = 2; 'Explorar' = 1
+    'Create 3: era do latão' = 3; 'Create 4: fluidos e vapor' = 3
     'Create 5: trens' = 3; 'Create 6: logística' = 4; 'Create: ferramentas' = 3; 'Create: energia' = 3; 'Create: addons' = 3; 'Create: viagem e motores' = 3
-    'Mekanism 1: começo' = 3; 'Mekanism 2: processar minério' = 3; 'Mekanism 3: avançado' = 4; 'Mekanism 4: geradores' = 4; 'Mekanism 5: reatores' = 4; 'Tinkers 1: ferramentas' = 2; 'Tinkers 2: Nether e slime' = 4; 'Create: encantamento' = 3; 'Create: minério' = 3; 'Create: Connected' = 3; 'Create: Dreams and Desires' = 3; 'Create: decoração' = 2; 'Create: trens extras' = 3; 'Create: Aeronautics' = 4
-    'Agricultura mística' = 3; 'Agricultura mística 2: addons' = 4; 'Cozinha e fazenda 4: queijo, Nether e bebidas' = 2; 'Bichos em um bloco' = 2; 'Fornalhas' = 2
+    'Mekanism 1: começo' = 3; 'Mekanism 2: processar minério' = 3; 'Mekanism 3: avançado' = 4; 'Mekanism 4: geradores' = 4; 'Mekanism 5: reatores' = 4; 'Tinkers 2: Nether e slime' = 4; 'Create: encantamento' = 3; 'Create: minério' = 3; 'Create: Connected' = 3; 'Create: Dreams and Desires' = 3; 'Create: trens extras' = 3; 'Create: Aeronautics' = 4
+    'Agricultura mística' = 3; 'Agricultura mística 2: addons' = 4; 'Cozinha e fazenda 4: queijo, Nether e bebidas' = 2; 
     'Dimensões' = 3; 'Aether' = 3; 'Twilight Forest' = 3; 'Undergarden' = 3; 'Espaço' = 4; 'Espaço: outros planetas' = 5; 'Deep Aether' = 4; 'Twilight Forest 2: torres e gelo' = 4
-    'Masmorras e tesouros' = 2; 'Pelo mundo' = 2; 'Grandes estruturas' = 3; 'Nether e End' = 4; 'Caçador de chefes' = 4
+    'Pelo mundo' = 2; 'Grandes estruturas' = 3; 'Nether e End' = 4; 'Caçador de chefes' = 4
     'Volta ao mundo' = 3; 'Desafios' = 4; 'Colecionador' = 4; 'Estrela da Minezada' = 5
 }
 

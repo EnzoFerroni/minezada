@@ -4,7 +4,7 @@
         ''
         'Objetivo: fazer o livro Fundição Fantástica.'
     ); conquista = 'tconstruct:foundry/fantastic_foundry' }
-    @{ t = '> Tinkers 1'; link = 'Tinkers 1: ferramentas > Controlador da Fundição'; depois = 'Fundição fantástica' }
+    @{ t = '> Tinkers 1'; link = 'Tinkers: forja > Controlador da Fundição'; depois = 'Fundição fantástica' }
     @{ t = 'Fundidor de liga'; depois = 'Fundição fantástica'; d = @(
         'O fundidor de liga mistura metais derretidos sem precisar da fundição grande. Ele usa um tanque de combustível e tanques com os metais.'
         ''

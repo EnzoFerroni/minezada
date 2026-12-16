@@ -1,11 +1,4 @@
 ﻿@{ t = 'Animais'; g = 'Começo'; icone = 'alexsmobs:banana'; sub = 'Bichos novos, pets e dragões'; m = @(
-    @{ t = 'Troféu de caça'; depois = 'Animais e pets > Dicionário animal'; opcional = $true; sacola = 'epica'; sub = 'Let''s Do Wilder Nature'; d = @(
-        'O &eTroféu de Cervo&r é um bloco de enfeite. Ele sai de prêmio de um contrato do &eMural de Recompensas&r.'
-        ''
-        'O contrato de nível 3 chamado Mestre Arqueiro pede para caçar 50 cervos com arco. É um desafio longo.'
-        ''
-        'Objetivo: ter 1 Troféu de Cervo.'
-    ); item = 'wildernature:deer_trophy' }
     @{ t = 'Ovo de dragão'; depois = 'Animais e pets > Dicionário animal'; marco = $true; sub = 'Dragon Mounts'; d = @(
         'O Dragon Mounts Remaster tem dragões de tipos como fogo, gelo, água e Nether.'
         ''

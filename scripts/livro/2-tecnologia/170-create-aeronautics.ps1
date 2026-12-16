@@ -6,7 +6,7 @@
         ''
         'Quando terminar de ler, clique em &aConcluir&r.'
     ); p = 'create:white_sail'; n = 4 }
-    @{ t = '> Create 1'; link = 'Create 1: o básico > O que é o Create'; depois = 'Dirigíveis' }
+    @{ t = '> Create 1'; link = 'Create 1: giro > Introdução ao Create'; depois = 'Dirigíveis' }
     @{ t = 'Blocos novos'; depois = 'Dirigíveis'; mod = @('create-aeronautics'); d = @(
         'Procure os blocos do Aeronautics no JEI (&eR&r no item) e veja o Ponder (&eW&r) de cada um.'
         ''

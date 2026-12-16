@@ -6,7 +6,7 @@
         ''
         'Quando terminar de ler, clique em &aConcluir&r.'
     ); p = 'create:andesite_alloy'; n = 8 }
-    @{ t = '> Create 1'; link = 'Create 1: o básico > O que é o Create'; depois = 'Giro vira energia' }
+    @{ t = '> Create 1'; link = 'Create 1: giro > Introdução ao Create'; depois = 'Giro vira energia' }
     @{ t = 'Laminador'; depois = 'Giro vira energia'; d = @(
         'O &elaminador&r gira e transforma lingotes em &ehastes&r e chapas em &efios&r. Ele precisa de força de giro.'
         ''

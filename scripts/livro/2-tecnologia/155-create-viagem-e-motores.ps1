@@ -1,12 +1,5 @@
 ﻿@{ t = 'Create: viagem e motores'; g = 'Tecnologia'; icone = 'create_hypertube:hypertube'; sub = 'Tubos, motores, equipamentos e chocolate'; m = @(
-    @{ t = 'Mais Create'; marco = $true; mod = @('hypertube'); sub = 'Comece por aqui'; d = @(
-        'Este capítulo junta addons que usam as mesmas engrenagens do Create: &etubos de viagem&r, &emotores a combustível&r, &eequipamentos&r e uma &efábrica de chocolate&r.'
-        ''
-        'Escolha um ramo e siga por ele. Eles não dependem um do outro.'
-        ''
-        'Quando terminar de ler, clique em &aConcluir&r.'
-    ); p = 'create:andesite_alloy'; n = 8 }
-    @{ t = 'Hypertube'; depois = 'Mais Create'; marco = $true; sub = 'Create: Hypertubes'; d = @(
+    @{ t = 'Hypertube'; depois = ''; marco = $true; sub = 'Create: Hypertubes'; d = @(
         'O &ehypertube&r é um tubo que leva jogadores em alta velocidade.'
         ''
         'Coloque um tubo, clique nele com o botão direito segurando outro tubo e coloque o segundo. Os dois se ligam.'
@@ -25,7 +18,7 @@
         ''
         'Objetivo: fazer 1 acelerador de hypertube.'
     ); item = 'create_hypertube:hypertube_accelerator' }
-    @{ t = 'Motor a diesel'; depois = 'Mais Create'; marco = $true; sub = 'Create: Diesel Generators'; d = @(
+    @{ t = 'Motor a diesel'; depois = ''; marco = $true; sub = 'Create: Diesel Generators'; d = @(
         'O &emotor a diesel&r queima combustível líquido e gera força de rotação para as suas máquinas.'
         ''
         'Aperte &eW&r no item para ver como ligar.'
@@ -46,7 +39,7 @@
         ''
         'Objetivo: fazer 1 motor a diesel grande.'
     ); item = 'createdieselgenerators:large_diesel_engine' }
-    @{ t = 'Exoesqueleto'; depois = 'Mais Create'; marco = $true; sub = 'Create Stuff ''N Additions'; d = @(
+    @{ t = 'Exoesqueleto'; depois = ''; marco = $true; sub = 'Create Stuff ''N Additions'; d = @(
         'O &eexoesqueleto de andesito&r é um peitoral que acelera a mineração gastando combustível.'
         ''
         'Segure &eShift&r no item para ler o resumo e &eCtrl&r para ver os controles. Recarregue levando um tanque de combustível ou segurando o exoesqueleto na mão secundária ao dropar carvão.'
@@ -72,14 +65,7 @@
         ''
         'Objetivo: fazer 1 gancho.'
     ); item = 'create_sa:grapplin_whisk' }
-    @{ t = 'Ímã de cobre'; depois = 'Exoesqueleto'; d = @(
-        'O &eímã de cobre&r atrai itens em um raio de 4 blocos.'
-        ''
-        'Segure &eShift&r no item para ler o resumo, &eCtrl&r para ver os controles e aperte &eR&r para ver a receita, que pede barra de netherita.'
-        ''
-        'Objetivo: fazer 1 ímã de cobre.'
-    ); item = 'create_sa:copper_magnet' }
-    @{ t = 'Cacau em pó'; depois = 'Mais Create'; marco = $true; sub = 'Create Confectionery'; d = @(
+    @{ t = 'Cacau em pó'; depois = ''; marco = $true; sub = 'Create Confectionery'; d = @(
         'Aqui começa a &efábrica de chocolate&r. As máquinas do Create transformam cacau em &epó&r e &emanteiga&r.'
         ''
         'Aperte &eR&r no item, no JEI, para ver a receita.'
@@ -112,9 +98,4 @@
         ''
         'Objetivo: fazer 1 biscoito de gengibre.'
     ); item = 'create_confectionery:gingerbread' }
-    @{ t = 'Cinzel mecânico'; depois = 'Mais Create'; sub = 'Rechiseled: Create'; d = @(
-        'O &ecinzel mecânico&r troca o desenho dos blocos sozinho, em uma linha de produção.'
-        ''
-        'Objetivo: fazer 1 cinzel mecânico.'
-    ); item = 'rechiseledcreate:mechanical_chisel' }
 ) }
