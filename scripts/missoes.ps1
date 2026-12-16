@@ -229,8 +229,9 @@ function Tarefa($t, $tid) {
         elseif ($t['estrutura']) { "{ id: `"$tid`", structure: `"$($t['estrutura'])`", type: `"structure`" }" }
         elseif ($t['bioma']) { "{ biome: `"$($t['bioma'])`", id: `"$tid`", type: `"biome`" }" }
         elseif ($t['conquista']) { "{ advancement: `"$($t['conquista'])`", criterion: `"`", id: `"$tid`", type: `"advancement`" }" }
-        elseif ($t['observa']) { "{ id: `"$tid`", observe_type: 0, timer: 20L, to_observe: `"$($t['observa'])`", type: `"observation`" }" }
-        elseif ($t['olhaBicho']) { "{ id: `"$tid`", observe_type: 5, timer: 20L, to_observe: `"$($t['olhaBicho'])`", type: `"observation`" }" }
+        # 1 tick: conta na hora. Com 20, o FTB Quests mostra uma barra na tela a cada bicho novo (#251).
+        elseif ($t['observa']) { "{ id: `"$tid`", observe_type: 0, timer: 1L, to_observe: `"$($t['observa'])`", type: `"observation`" }" }
+        elseif ($t['olhaBicho']) { "{ id: `"$tid`", observe_type: 5, timer: 1L, to_observe: `"$($t['olhaBicho'])`", type: `"observation`" }" }
         elseif ($t['dim']) { "{ dimension: `"$($t['dim'])`", id: `"$tid`", type: `"dimension`" }" }
         else { "{ id: `"$tid`", type: `"checkmark`" }" }
 }

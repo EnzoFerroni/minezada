@@ -217,6 +217,19 @@ if ! grep -q '^[[:space:]]*mixin\.perf\.dynamic_resources' config/modernfix-mixi
   [ -s "$f" ] && [ -n "$(tail -c1 "$f")" ] && echo >> "$f"
   echo 'mixin.perf.dynamic_resources=true' >> "$f"
 fi
+# Primeira abertura em computador com pouca memoria: comeca no perfil que cabe nele. Mesmos limites do jogar.sh.
+# Quem ja abriu o jogo fica com o que escolheu.
+if [ ! -e .minezada-perfil-1 ]; then
+  mb="${MINEZADA_RAM_MB:-$(($(sysctl -n hw.memsize 2>/dev/null || echo 0) / 1048576))}"
+  [ "$mb" -gt 0 ] || mb="$(awk '/^MemTotal:/ { print int($2 / 1024) }' /proc/meminfo 2>/dev/null || echo 0)"
+  p=''
+  if [ "${mb:-0}" -gt 0 ] && [ "$mb" -lt 11264 ]; then p='1 - Minimo'; elif [ "${mb:-0}" -gt 0 ] && [ "$mb" -lt 15360 ]; then p='2 - Leve'; fi
+  if [ -n "$p" ] && [ ! -e logs/latest.log ] && [ ! -e config/iris.properties ] && [ -f "options-profiles/$p/options.txt" ]; then
+    { tr -d '\r' < "options-profiles/$p/options.txt"; echo; tr -d '\r' < options.txt; } | awk -F: 'NF && !($1 in visto) { visto[$1] = 1; print }' > options.novo \
+      && mv -f options.novo options.txt
+  fi
+  : > .minezada-perfil-1
+fi
 # Na primeira abertura (instancia sem Java escolhido) o Prism passa a pasta de dados dele em INST_JAVA: usa o Java
 # que ele baixou la dentro.
 java="${INST_JAVA:-}"
@@ -276,6 +289,16 @@ done
 if [ "$(uname -s)" = "Darwin" ]; then
   perl -pi -e 's/("mods\/distanthorizons\.pw\.toml":\{.*?"optionValue":)true/${1}false/' packwiz.json
   rm -f mods/DistantHorizons-*.jar
+fi
+# Uma vez por jogador: BoccHUD em F6 e F8. O H de fabrica tambem abre os acessorios, e o C e o zoom.
+if [ ! -f .minezada-hud-1 ]; then
+  if [ -f config/minihud.json ]; then
+    perl -0pi -e 's/("mainRenderingToggle":\s*\{[^}]*?"keys":\s*)"H"/${1}"F6"/; s/("openConfigGui":\s*\{\s*"keys":\s*)"H,C"/${1}"F8"/' config/minihud.json
+  else
+    mkdir -p config
+    printf '%s\n' '{"Generic":{"mainRenderingToggle":{"enabled":true,"hotkey":{"keys":"F6"}},"openConfigGui":{"keys":"F8"}},"config_version":1}' > config/minihud.json
+  fi
+  : > .minezada-hud-1
 fi
 # Shader atualizado muda o nome do zip: o iris.properties atual e o dos perfis (preserve) passam para o zip novo.
 for f in config/iris.properties options-profiles/*/iris.properties; do

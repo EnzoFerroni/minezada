@@ -157,3 +157,21 @@ assert.equal(canal.length, 1); assert.match(canal[0].content, /parou de responde
 assert.equal(privado.length, 1); assert.deepEqual(botoes(privado[0]), ['resgatar:mac'])
 limpa(); await sinal('mac', 0, -1); await sinal('pc', 1, 0); passou('pc'); await worker.scheduled({}, env); assert.equal(privado.length, 0)
 console.log('ok: troca de host')
+
+// Prazos: dominio no dia 1, so na primeira passada do meio-dia, e Tuya vencida.
+const fetchAntes = globalThis.fetch
+let tuyaErro = null
+globalThis.fetch = async (url, o) => {
+  if (!String(url).includes('tuyaus')) return fetchAntes(url, o)
+  if (tuyaErro) return new Response(JSON.stringify({ success: false, code: tuyaErro, msg: 'x' }))
+  return new Response(JSON.stringify({ success: true, result: String(url).includes('/status') ? [] : { access_token: 't' } }))
+}
+Object.assign(env, { TUYA_ID: 'a', TUYA_SECRET: 'b', TUYA_DEVICE: 'c' })
+const passada = async (q) => { limpa(); await worker.scheduled({ scheduledTime: Date.parse(q) }, env); return privado.map((m) => m.content) }
+assert.equal((await passada('2027-05-01T15:00:00Z')).length, 0)
+assert.equal((await passada('2027-06-01T15:05:00Z')).length, 0)
+assert.match((await passada('2027-06-01T15:00:00Z'))[0], /dominio/)
+tuyaErro = 1106; assert.equal((await passada('2027-01-02T15:00:00Z')).length, 0)
+tuyaErro = 28841002; assert.match((await passada('2027-01-02T15:00:00Z'))[0], /Tuya/)
+assert.equal((await passada('2027-01-02T16:00:00Z')).length, 0)
+console.log('ok: prazos')

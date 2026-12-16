@@ -16,7 +16,7 @@
     @{ t = 'Informações na tela'; id = 'Configurar o jogo > Informações na tela'; mod = @('bocchud'); depois = 'Do seu jeito'; sub = 'BoccHUD'; d = @(
         'O &eBoccHUD&r mostra no canto da tela coordenadas, direção, bioma, hora e outras informações.'
         ''
-        'Aperte &eH&r para ligar ou desligar. Segure &eH&r e aperte &eC&r para escolher o que aparece na tela.'
+        'Aperte &eF6&r para ligar ou desligar e &eF8&r para escolher o que aparece na tela.'
         ''
         'Clique em &aConcluir&r.'
     ) }

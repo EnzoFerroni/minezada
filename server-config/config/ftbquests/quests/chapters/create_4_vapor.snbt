@@ -5,7 +5,7 @@
 	group: "7CC142C1A4DD18F1"
 	icon: { id: "create:steam_engine" }
 	id: "02BBF7D0EFCFECA3"
-	order_index: 37
+	order_index: 41
 	quest_links: [ ]
 	quests: [
 		{

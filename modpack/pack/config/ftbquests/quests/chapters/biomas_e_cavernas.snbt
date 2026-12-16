@@ -5,7 +5,7 @@
 	group: "56FE4A3E1541BCA4"
 	icon: { id: "minecraft:spore_blossom" }
 	id: "294150E1ACE7C93E"
-	order_index: 25
+	order_index: 27
 	quest_links: [ ]
 	quests: [
 		{

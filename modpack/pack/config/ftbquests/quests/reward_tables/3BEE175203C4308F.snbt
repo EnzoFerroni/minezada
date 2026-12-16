@@ -2,7 +2,7 @@
 	id: "3BEE175203C4308F"
 	loot_crate: { color: 14211288, drops: { boss: 0, monster: 0, passive: 0 }, glow: false, item_name: "Sacola comum: Profundezas", string_id: "minezada_profundezas_comum_4" }
 	loot_size: 2
-	order_index: 30
+	order_index: 35
 	rewards: [
 		{ count: 6, id: "7A6B1A2AA9F1B08B", item: { count: 1, id: "undergarden:cloggrum_ingot" }, weight: 10.0f }
 		{ count: 32, id: "4711EFA2CFB01CE4", item: { count: 1, id: "undergarden:depthrock" }, weight: 10.0f }

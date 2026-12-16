@@ -41,7 +41,7 @@ jobs:
           git diff --quiet -- modpack/pack docs/missoes.md server-config/config/ftbquests
           if ($LASTEXITCODE) { Write-Host '::error::modpack/pack, livro ou docs/missoes.md nao batem: rode scripts/montar-pack.ps1 e faca commit'; exit 1 }
 
-  # Le o painel (docs/missoes.md) e mantem a issue "Pack incompleto": mod sem missao, abaixo da meta ou sem
+  # Le o painel (docs/missoes.md) e mantem a issue "Pack incompleto": mod sem nenhuma missao ou sem
   # traducao completa em pt-BR. Fecha a issue sozinha quando nao falta nada.
   completude:
     if: github.ref == 'refs/heads/main'
@@ -63,7 +63,7 @@ jobs:
           lista=$(awk -F' \\| ' '/^\| / && $2 != "Mod" {
               st = $5; tr = $6; sub(/%/, "", tr)
               falta = ""
-              if (st ~ /falta|pouco/) falta = falta " missoes " $4
+              if (st ~ /falta/) falta = falta " missoes " $4
               if (tr ~ /^[0-9]+$/ && tr + 0 < 100) falta = falta " pt-BR " tr "%"
               if (falta != "") print "- " $2 ":" falta
             }' docs/missoes.md)

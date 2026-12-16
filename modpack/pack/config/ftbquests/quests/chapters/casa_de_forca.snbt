@@ -1,0 +1,147 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "casa_de_forca"
+	group: "7CC142C1A4DD18F1"
+	icon: { id: "mekanism:advanced_energy_cube" }
+	id: "1D4982CA0214F941"
+	order_index: 47
+	quest_links: [
+		{ id: "45670417F3BBB834", linked_quest: "5AB571FAE9D36514", x: 21d, y: 4.5d }
+	]
+	quests: [
+		{
+			id: "1EED5FE09040F111"
+			rewards: [{ id: "2BD173202C94D063", type: "xp", xp: 500 }, { id: "199C133493B89478", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "0A018068BFD043D2", item: { count: 16, id: "minecraft:copper_ingot" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "7BA3B79D5086E063", type: "checkmark" }]
+			x: 0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["1EED5FE09040F111"]
+			id: "77F46BF86957714C"
+			rewards: [{ id: "196DB219E0A74112", type: "xp", xp: 100 }]
+			tasks: [{ id: "6553AF2A406A7429", type: "checkmark" }]
+			x: 2d
+			y: 2.25d
+		}
+		{
+			dependencies: ["77F46BF86957714C"]
+			id: "3590E4405940D34D"
+			rewards: [{ id: "7DBD99718B0ED103", type: "xp", xp: 500 }, { id: "1EF482CC0D22A798", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "04590EBE09A47EE5", item: { count: 8, id: "mekanism:basic_universal_cable" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "704580112644CDFD", item: { count: 4, id: "createaddition:copper_spool" }, type: "item" }]
+			x: 4d
+			y: 2.25d
+		}
+		{
+			dependencies: ["3590E4405940D34D"]
+			id: "53A64F3362F68DF2"
+			rewards: [{ id: "18AA3785B15B782F", type: "xp", xp: 100 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "24B454C2B42D71D6", item: { count: 4, id: "createaddition:large_connector" }, type: "item" }]
+			x: 6d
+			y: 0d
+		}
+		{
+			dependencies: ["3590E4405940D34D"]
+			id: "63C0D2CC767C8D85"
+			rewards: [{ id: "3E53D5DD65B662B2", type: "xp", xp: 100 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "1915D9D1EDDC7C25", item: { count: 1, id: "createaddition:redstone_relay" }, type: "item" }]
+			x: 6d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3590E4405940D34D"]
+			id: "2F83BB2364FB3B9D"
+			rewards: [{ id: "3BC3EDA673687F41", type: "xp", xp: 100 }, { id: "4C010773B1D79A9F", item: { count: 1, id: "mekanism:energy_tablet" }, type: "item" }]
+			tasks: [{ id: "27816AD52F330FD4", item: { count: 1, id: "mekanism:network_reader" }, type: "item" }]
+			x: 6d
+			y: 3.75d
+		}
+		{
+			dependencies: ["2F83BB2364FB3B9D"]
+			id: "4820DF2AE0270C55"
+			rewards: [{ id: "2C36882210D25AB8", type: "xp", xp: 500 }, { id: "76EA77D631193922", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "4FE3CDB8B739EA4D", item: { count: 8, id: "mekanism:advanced_universal_cable" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "623B7AD6F5DB8164", item: { count: 1, id: "mekanism:advanced_energy_cube" }, type: "item" }]
+			x: 8d
+			y: 3.75d
+		}
+		{
+			dependencies: ["4820DF2AE0270C55"]
+			id: "0394E19F443F9C96"
+			rewards: [{ id: "48FB1A38629A9BC2", type: "xp", xp: 100 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "37FBEA261C4C9837", item: { count: 2, id: "mekanismgenerators:advanced_solar_generator" }, type: "item" }]
+			x: 10d
+			y: 3d
+		}
+		{
+			dependencies: ["4820DF2AE0270C55"]
+			id: "76460C09C571F261"
+			rewards: [{ id: "3A824DF96F3D738F", type: "xp", xp: 500 }, { id: "1BC915054867B106", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "35F17F2122ADC77F", item: { count: 8, id: "mekanism:basic_mechanical_pipe" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "37ABD1FA6155DEEA", item: { count: 16, id: "mekanism:bio_fuel" }, type: "item" }]
+			x: 10d
+			y: 4.5d
+		}
+		{
+			dependencies: ["76460C09C571F261"]
+			id: "6FA419256CFC941A"
+			rewards: [{ id: "00CEA543BE2F57F6", type: "xp", xp: 100 }, { id: "518726E82D49B3FB", item: { count: 8, id: "mekanism:basic_pressurized_tube" }, type: "item" }]
+			tasks: [{ id: "6799FA02F878F23E", item: { count: 1, id: "mekanism:pressurized_reaction_chamber" }, type: "item" }]
+			x: 12d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6FA419256CFC941A"]
+			id: "75568DF06546F5C4"
+			rewards: [{ id: "1C0C87D9B1F55B6E", type: "xp", xp: 100 }, { id: "0EF6EEDEB361D882", item: { count: 2, id: "mekanism:upgrade_energy" }, type: "item" }]
+			tasks: [{ id: "02EEFDA1A4C05F23", item: { count: 8, id: "mekanism:substrate" }, type: "item" }]
+			x: 14d
+			y: 4.5d
+		}
+		{
+			dependencies: ["75568DF06546F5C4"]
+			id: "0F44C10AD4291BC2"
+			rewards: [{ id: "77F89F233DCD00D5", type: "xp", xp: 500 }, { id: "0C6C2B7C9B948EB1", item: { components: { "ftbquests:loot_crate": "minezada_construcao_epica_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "316AD1BA693EE165", item: { count: 4, id: "mekanism:alloy_infused" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "11B4BB9C7FBE4EE6", item: { count: 16, id: "mekanism:advanced_universal_cable" }, type: "item" }]
+			x: 16d
+			y: 4.5d
+		}
+		{
+			dependencies: ["0F44C10AD4291BC2"]
+			id: "0CEA5804E06D6DD8"
+			rewards: [{ id: "66995E018E85808A", type: "xp", xp: 100 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "147B12400A731370", item: { count: 1, id: "mekanism:chargepad" }, type: "item" }]
+			x: 18d
+			y: 4.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0F44C10AD4291BC2"]
+			id: "39D86E555D135F86"
+			rewards: [{ id: "3BFA07DC59F2E64E", type: "xp", xp: 100 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "7AC942B635F67598", item: { count: 1, id: "mekanism:quantum_entangloporter" }, type: "item" }]
+			x: 19.5d
+			y: 4.5d
+			hide_dependency_lines: true
+		}
+	]
+}
