@@ -94,4 +94,39 @@
         ''
         'Objetivo: fazer o Comerciante Automático.'
     ) }
+    @{ t = 'Profissão e nível'; depois = 'Trocar ofertas do aldeão'; d = @(
+        'Um aldeão desempregado pega uma profissão quando encontra uma estação de trabalho livre por perto.'
+        ''
+        'Depois da primeira troca, a profissão e as ofertas ficam fixas. Continue trocando para o aldeão ganhar experiência, subir de nível e liberar novas ofertas.'
+        ''
+        'Clique em &aConcluir&r.'
+    ) }
+    @{ t = 'Mesa de alquimista'; item = 'villagersplus:alchemist_table'; depois = 'Novas profissões'; sub = 'Villagers Plus'; d = @(
+        'A &eMesa de alquimista&r é a estação de trabalho do aldeão alquimista.'
+        ''
+        'Coloque perto de um aldeão desempregado para ele assumir a profissão. Aperte &eR&r no item para ver a receita.'
+        ''
+        'Objetivo: fazer 1 Mesa de alquimista.'
+    ) }
+    @{ t = 'Triturador de minério'; item = 'villagersplus:ore_grinder'; depois = 'Novas profissões'; sub = 'Villagers Plus'; d = @(
+        'O &eTriturador de minério&r é a estação de trabalho de mais uma profissão nova do &eVillagers Plus&r.'
+        ''
+        'Aperte &eR&r em cima do &eTriturador de minério&r no JEI para conferir a receita.'
+        ''
+        'Objetivo: fazer 1 Triturador de minério.'
+    ) }
+    @{ t = 'Incubadora'; opcional = $true; item = 'easy_villagers:incubator'; depois = 'Mais aldeões'; d = @(
+        'A &eIncubadora&r recebe o &eBebê Aldeão&r gerado pelo &eCriador&r e faz ele crescer até virar adulto.'
+        ''
+        'Aperte &eR&r na &eIncubadora&r para conferir a receita na bancada.'
+        ''
+        'Objetivo: fazer 1 Incubadora.'
+    ) }
+    @{ t = 'Conversor'; opcional = $true; item = 'easy_villagers:converter'; depois = 'Aldeão no bolso'; d = @(
+        'O &eConversor&r do &eEasy Villagers&r trabalha com o aldeão guardado como item, em um bloco só.'
+        ''
+        'Aperte &eR&r no &eConversor&r para ver a receita e &eU&r para ver os usos.'
+        ''
+        'Objetivo: fazer 1 Conversor.'
+    ) }
 ) }

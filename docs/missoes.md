@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-54 capitulos, 1022 missoes. Mods: 143 ok, 38 abaixo da meta, 0 faltando, 156 sem necessidade de missao. Traducao: 0 mods abaixo de 100% em pt-BR.
+54 capitulos, 1038 missoes. Mods: 143 ok, 38 abaixo da meta, 0 faltando, 156 sem necessidade de missao. Traducao: 0 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -225,14 +225,14 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Mobs e animais | [Let's Do] WilderNature (`lets-do-wildernature`) | 53 | 5/5 | ok | 100% | Bichos e pets |
 | Mobs e animais | Adorable Hamster Pets (`adorable-hamster-pets`) | 54 | 11/5 | ok | 100% | Bichos e pets, Cozinha básica, Pé na estrada |
 | Mobs e animais | Alex's Mobs Continued (`alexs-mobs-continued`) | 294 | 2/10 | pouco | 100% | Bichos e pets |
-| Mobs e animais | Aquaculture 2 (`aquaculture`) | 129 | 16/5 | ok | 100% | Pesca |
+| Mobs e animais | Aquaculture 2 (`aquaculture`) | 129 | 23/5 | ok | 100% | Pesca |
 | Mobs e animais | Aquamirae (`aquamirae`) | 80 | 4/5 | pouco | 100% | Chefes e abismo |
 | Mobs e animais | Archie's Dinosaurs (`archies-dinosaurs`) | 78 | 0/5 | nao precisa (bicho: fica no Zoologico) | 100% |  |
 | Mobs e animais | Creeper Overhaul (`creeper-overhaul`) | 18 | 0/3 | nao precisa (bicho: fica no Zoologico) | 100% |  |
 | Mobs e animais | Critters and Companions (`critters-and-companions`) | 39 | 1/5 | pouco | 100% | Bichos e pets |
 | Mobs e animais | Dragon Mounts Remastered (`dmr`) | 2 | 4/3 | ok | 100% | O End e dragões |
 | Mobs e animais | Easy Mob Farm (`easy-mob-farm`) | 67 | 11/4 | ok | 100% | Farm de bichos, Vilas e aldeões |
-| Mobs e animais | Easy Villagers (`easy-villagers`) | 10 | 7/3 | ok | 100% | Vilas e aldeões |
+| Mobs e animais | Easy Villagers (`easy-villagers`) | 10 | 9/3 | ok | 100% | Vilas e aldeões |
 | Mobs e animais | Friends&Foes (Forge/NeoForge) (`cf:602059`) | 83 | 3/5 | pouco | 100% | Bichos e pets, Chefes e abismo, Nether |
 | Mobs e animais | Guard Villagers (`guard-villagers`) | 4 | 2/3 | pouco | 100% | Vilas e aldeões |
 | Mobs e animais | Mob Capturing Tool (`cf:630272`) | 1 | 1/1 | ok | 100% | Bichos e pets |
@@ -242,12 +242,12 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Mobs e animais | Ribbits (`ribbits`) | 20 | 3/3 | ok | 100% | Bichos e pets, Estruturas |
 | Mobs e animais | Vanilla Backport (`vanillabackport`) | 310 | 1/10 | pouco | 100% | Nether |
 | Mobs e animais | Variants&Ventures (`variants-and-ventures`) | 4 | 0/3 | nao precisa (bicho: fica no Zoologico) | 100% |  |
-| Mobs e animais | VillagersPlus (`villagersplus`) | 18 | 3/3 | ok | 100% | Vilas e aldeões |
+| Mobs e animais | VillagersPlus (`villagersplus`) | 18 | 5/3 | ok | 100% | Vilas e aldeões |
 | Qualidade de vida | Bartering Station (`bartering-station`) | 1 | 1/3 | pouco | 100% | Nether |
 | Qualidade de vida | Better Beds (`better-beds`) | 0 | 1/1 | ok | - | Guias do pack |
 | Qualidade de vida | Better Statistics Screen (`better-stats`) | 0 | 1/1 | ok | 100% | Ajustes e amigos |
 | Qualidade de vida | Boat Break Fix (`boat-break-fix`) | 0 | 1/1 | ok | - | Guias do pack |
-| Qualidade de vida | Carry On (`carry-on`) | 0 | 1/1 | ok | 100% | Guias do pack |
+| Qualidade de vida | Carry On (`carry-on`) | 0 | 2/1 | ok | 100% | Bichos e pets, Guias do pack |
 | Qualidade de vida | Clumps (`clumps`) | 0 | 0/1 | nao precisa (desempenho) | - |  |
 | Qualidade de vida | Comforts (`comforts`) | 34 | 2/5 | pouco | 100% | Pé na estrada |
 | Qualidade de vida | Corpse (`corpse`) | 0 | 1/1 | ok | 100% | Guias do pack |

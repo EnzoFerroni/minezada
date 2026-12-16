@@ -103,4 +103,18 @@
         ''
         'Objetivo: fazer a Mob Capturing Tool.'
     ); p = 'minecraft:ender_pearl'; n = 1 }
+    @{ t = 'Carregar bicho no colo'; mod = @('carry-on'); depois = 'Dicionário animal'; sub = 'Carry On'; d = @(
+        'Com o mod &eCarry On&r, você pode pegar animais no colo sem usar item nenhum.'
+        ''
+        'Deixe as duas mãos vazias, segure a tecla &eCarry&r em &eOpções > Controles > Carry On&r e clique com o botão direito no bicho. Clique de novo para soltar.'
+        ''
+        'Clique em &aConcluir&r.'
+    ) }
+    @{ t = 'Qual item guarda bicho'; opcional = $true; depois = 'Ferramenta de captura'; d = @(
+        'A &eRede de captura&r pega bichos pequenos como borboletas, o &ePote&r guarda bichos pequenos com um clique, e a &eMob Capturing Tool&r guarda quase qualquer bicho.'
+        ''
+        'Para conhecer todos os bichos do pack, separados por mod, abra o capítulo &aZoológico&r no &aMuseu&r.'
+        ''
+        'Clique em &aConcluir&r.'
+    ) }
 ) }

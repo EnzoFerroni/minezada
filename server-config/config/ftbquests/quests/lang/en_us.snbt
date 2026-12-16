@@ -268,6 +268,9 @@
 	quest.127A94F295A5E774.title: "Colheita automática"
 	quest.127A94F295A5E774.quest_subtitle: "Botany Pots"
 	quest.127A94F295A5E774.quest_desc: ["O &eVaso de Botânica com Funil&r envia a colheita direto para um baú colocado embaixo ou ao lado.", "", "Junte 1 Vaso de Botânica e 1 funil na mesa de trabalho. Dez vasos em cima de baús já formam uma fazenda automática.", "", "Objetivo: fazer 1 Vaso de Botânica com Funil."]
+	quest.3FBB0514EB79F662.title: "Rumo ao Gourmet"
+	quest.3FBB0514EB79F662.quest_subtitle: "Spice of Life"
+	quest.3FBB0514EB79F662.quest_desc: ["Cada comida nova que você prova conta para ganhar &acorações extras&r, e o &eFood Book&r mostra quantas ainda faltam para o próximo.", "", "Quando sua cozinha estiver pronta, abra o capítulo &aGourmet&r do &aMuseu&r para ver os pratos separados por mod e descobrir novas receitas.", "", "Clique em &aConcluir&r."]
 	chapter.1E7DF0FAC8B0B21A.title: "Cozinha avançada"
 	chapter.1E7DF0FAC8B0B21A.chapter_subtitle: ["Novos sabores, bebidas e a cozinha do Create", "Comece quando tiver ferro"]
 	quest.576080C5CFED18AC.title: "Uva de vinhedo"
@@ -371,6 +374,22 @@
 	quest.581DFA961811873D.title: "Armadura de Netuno"
 	quest.581DFA961811873D.quest_subtitle: "Fim do mod"
 	quest.581DFA961811873D.quest_desc: ["A armadura de &enetúnio&r foi feita para o mar: &ecapacete&r melhora a visão na água, &epeitoral&r deixa respirar, &ecalças&r ficam leves e &ebotas&r nadam mais rápido.", "", "Receita do peitoral: 8 &eBarras de Netúnio&r no formato de peitoral (aperte &eR&r).", "", "Objetivo: fazer 1 Peitoral de Netúnio."]
+	quest.5FDC4E5DE198308E.title: "Vara de ouro"
+	quest.5FDC4E5DE198308E.quest_desc: ["A &eVara de Pesca Dourada&r é outra opção de vara do mod, feita com ouro em vez de ferro.", "", "Aperte &eR&r na &eVara de Pesca Dourada&r para conferir a receita na mesa de trabalho.", "", "Objetivo: fazer 1 Vara de Pesca Dourada."]
+	quest.0D157C6EFDCCF43B.title: "Bóia de pesca"
+	quest.0D157C6EFDCCF43B.quest_desc: ["A &eBóia de Pesca&r é outra peça para montar na sua vara, junto da linha, do anzol e da isca.", "", "Aperte &eR&r em cima da &eBóia de Pesca&r para ver os itens necessários.", "", "Objetivo: fazer 1 Bóia de Pesca."]
+	quest.0670EF30B89DAD3A.title: "Equipar na caixa"
+	quest.0670EF30B89DAD3A.quest_desc: ["Coloque a &eCaixa de apetrechos de pesca&r no chão e clique com o botão direito para abrir.", "", "Nela você equipa &eLinha de Pesca&r, &eBóia de Pesca&r, um &eAnzol&r e iscas como a &eMinhoca&r direto na sua vara.", "", "Clique em &aConcluir&r."]
+	quest.2844209493A91181.title: "Anzol de ouro"
+	quest.2844209493A91181.quest_desc: ["O &eAnzol de Ouro&r aumenta a sorte na pescaria.", "", "Aperte &eR&r no &eAnzol de Ouro&r para ver a receita.", "", "Objetivo: fazer 1 Anzol de Ouro."]
+	quest.1AD3F98BDE0C2119.title: "Anzol leve e pesado"
+	quest.1AD3F98BDE0C2119.quest_desc: ["O &eAnzol Leve&r lança a linha mais longe na água. Já o &eAnzol Pesado&r lança mais perto, para pescar em pontos curtos.", "", "Aperte &eR&r em qualquer um deles no JEI para ver como fazer.", "", "Objetivo: fazer 1 Anzol Leve."]
+	quest.747613C1DDC37BC7.title: "Anzol duplo e musical"
+	quest.747613C1DDC37BC7.quest_desc: ["O &eAnzol Duplo&r dá chance de pescar duas coisas de uma vez, e o &eAnzol Musical&r toca um aviso quando um peixe se aproxima.", "", "Aperte &eR&r no &eAnzol Duplo&r para ver a receita.", "", "Objetivo: fazer 1 Anzol Duplo."]
+	quest.74E4524865FB7975.title: "Tesouros pescados"
+	quest.74E4524865FB7975.quest_desc: ["O &eBaú do Tesouro&r é o achado mais raro da pescaria. Use um anzol que dá sorte, como o de ouro, para ajudar.", "", "Abra o &eBaú do Tesouro&r para pegar os prêmios, que incluem ferro, ouro, &ediamante&r e &eesmeralda&r.", "", "Objetivo: pescar 1 Baú do Tesouro."]
+	quest.25E22069F6D13FAF.title: "Outras peças de netúnio"
+	quest.25E22069F6D13FAF.quest_desc: ["Com barras de netúnio você também faz &eArco de Netúnio&r, &eEspada de Netúnio&r, &eMachado de Netúnio&r, &ePá de Netúnio&r, &eEnxada de Netúnio&r e &eFaca de Corte de Netúnio&r.", "", "O arco atira bem debaixo d'água, e as &eBotas de Netúnio&r fazem você nadar mais rápido. Aperte &eR&r na peça que quiser fazer.", "", "Objetivo: fazer 1 Arco de Netúnio."]
 	chapter.3E6C9637ED070B82.title: "Bichos e pets"
 	chapter.3E6C9637ED070B82.chapter_subtitle: ["Pets, caça e os itens que guardam bicho", "Comece quando quiser"]
 	quest.709A1A630889A48A.title: "Dicionário animal"
@@ -412,6 +431,11 @@
 	quest.087EBF8973E9E5DB.title: "Ferramenta de captura"
 	quest.087EBF8973E9E5DB.quest_subtitle: "Mob Capturing Tool"
 	quest.087EBF8973E9E5DB.quest_desc: ["Clique em um bicho com a &eMob Capturing Tool&r para guardar ele dentro. Para soltar, clique em um bloco.", "", "Alguns tipos de bicho não podem ser capturados. Quando for o caso, a dica do item avisa.", "", "Receita: 6 couros, 2 vidros e 1 diamante. Aperte &eR&r no item para ver.", "", "Objetivo: fazer a Mob Capturing Tool."]
+	quest.3A747C5DF6466FC9.title: "Carregar bicho no colo"
+	quest.3A747C5DF6466FC9.quest_subtitle: "Carry On"
+	quest.3A747C5DF6466FC9.quest_desc: ["Com o mod &eCarry On&r, você pode pegar animais no colo sem usar item nenhum.", "", "Deixe as duas mãos vazias, segure a tecla &eCarry&r em &eOpções > Controles > Carry On&r e clique com o botão direito no bicho. Clique de novo para soltar.", "", "Clique em &aConcluir&r."]
+	quest.16A5EC8A26F4A113.title: "Qual item guarda bicho"
+	quest.16A5EC8A26F4A113.quest_desc: ["A &eRede de captura&r pega bichos pequenos como borboletas, o &ePote&r guarda bichos pequenos com um clique, e a &eMob Capturing Tool&r guarda quase qualquer bicho.", "", "Para conhecer todos os bichos do pack, separados por mod, abra o capítulo &aZoológico&r no &aMuseu&r.", "", "Clique em &aConcluir&r."]
 	chapter.4056908385114479.title: "Vilas e aldeões"
 	chapter.4056908385114479.chapter_subtitle: ["Profissões, trocas, guardas e aldeões em um bloco", "Comece quando tiver ferro"]
 	quest.6769BB8BDB9FB348.title: "Trocar ofertas do aldeão"
@@ -446,6 +470,18 @@
 	quest.237EE5A970D34D1B.quest_desc: ["A &eFazenda de Ferro&r é um bloco que faz o trabalho de uma fazenda de golem de ferro: ela solta os mesmos drops do golem.", "", "Receita: painéis de vidro, ferro, pedra e um balde de lava. Ponha um funil e um baú embaixo para juntar o ferro.", "", "Objetivo: fazer a Fazenda de Ferro."]
 	quest.02B76E4A9AF2D879.title: "Troca automática"
 	quest.02B76E4A9AF2D879.quest_desc: ["O &eComerciante Automático&r faz a troca sozinho. Ele tem uma tela com &eItens de Entrada&r e &eItens de Saída&r.", "", "A receita leva 1 lingote de netherite, além de painéis de vidro, ferro e redstone. Aperte &eR&r no item para ver.", "", "Objetivo: fazer o Comerciante Automático."]
+	quest.6AA27547BBEBCB5E.title: "Profissão e nível"
+	quest.6AA27547BBEBCB5E.quest_desc: ["Um aldeão desempregado pega uma profissão quando encontra uma estação de trabalho livre por perto.", "", "Depois da primeira troca, a profissão e as ofertas ficam fixas. Continue trocando para o aldeão ganhar experiência, subir de nível e liberar novas ofertas.", "", "Clique em &aConcluir&r."]
+	quest.001814FC9493497B.title: "Mesa de alquimista"
+	quest.001814FC9493497B.quest_subtitle: "Villagers Plus"
+	quest.001814FC9493497B.quest_desc: ["A &eMesa de alquimista&r é a estação de trabalho do aldeão alquimista.", "", "Coloque perto de um aldeão desempregado para ele assumir a profissão. Aperte &eR&r no item para ver a receita.", "", "Objetivo: fazer 1 Mesa de alquimista."]
+	quest.2E937E425896A8F7.title: "Triturador de minério"
+	quest.2E937E425896A8F7.quest_subtitle: "Villagers Plus"
+	quest.2E937E425896A8F7.quest_desc: ["O &eTriturador de minério&r é a estação de trabalho de mais uma profissão nova do &eVillagers Plus&r.", "", "Aperte &eR&r em cima do &eTriturador de minério&r no JEI para conferir a receita.", "", "Objetivo: fazer 1 Triturador de minério."]
+	quest.630466AE4885A41E.title: "Incubadora"
+	quest.630466AE4885A41E.quest_desc: ["A &eIncubadora&r recebe o &eBebê Aldeão&r gerado pelo &eCriador&r e faz ele crescer até virar adulto.", "", "Aperte &eR&r na &eIncubadora&r para conferir a receita na bancada.", "", "Objetivo: fazer 1 Incubadora."]
+	quest.243207CC2F431523.title: "Conversor"
+	quest.243207CC2F431523.quest_desc: ["O &eConversor&r do &eEasy Villagers&r trabalha com o aldeão guardado como item, em um bloco só.", "", "Aperte &eR&r no &eConversor&r para ver a receita e &eU&r para ver os usos.", "", "Objetivo: fazer 1 Conversor."]
 	chapter.4B61318F0A475F94.title: "Construção"
 	chapter.4B61318F0A475F94.chapter_subtitle: ["Varinhas e gadgets para construir rápido", "Comece quando quiser"]
 	quest.24EE59817D3CC496.title: "Varinha de construção"

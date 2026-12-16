@@ -127,4 +127,11 @@
         ''
         'Objetivo: fazer 1 Vaso de Botânica com Funil.'
     ); p = 'minecraft:hopper'; n = 2 }
+    @{ t = 'Rumo ao Gourmet'; opcional = $true; forma = 'heart'; depois = 'Diário de comidas'; sub = 'Spice of Life'; d = @(
+        'Cada comida nova que você prova conta para ganhar &acorações extras&r, e o &eFood Book&r mostra quantas ainda faltam para o próximo.'
+        ''
+        'Quando sua cozinha estiver pronta, abra o capítulo &aGourmet&r do &aMuseu&r para ver os pratos separados por mod e descobrir novas receitas.'
+        ''
+        'Clique em &aConcluir&r.'
+    ) }
 ) }

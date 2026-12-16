@@ -111,4 +111,60 @@
         ''
         'Objetivo: fazer 1 Peitoral de Netúnio.'
     ) }
+    @{ t = 'Vara de ouro'; item = 'aquaculture:gold_fishing_rod'; depois = 'Vara de ferro'; d = @(
+        'A &eVara de Pesca Dourada&r é outra opção de vara do mod, feita com ouro em vez de ferro.'
+        ''
+        'Aperte &eR&r na &eVara de Pesca Dourada&r para conferir a receita na mesa de trabalho.'
+        ''
+        'Objetivo: fazer 1 Vara de Pesca Dourada.'
+    ) }
+    @{ t = 'Bóia de pesca'; item = 'aquaculture:bobber'; depois = 'Linha e boia'; d = @(
+        'A &eBóia de Pesca&r é outra peça para montar na sua vara, junto da linha, do anzol e da isca.'
+        ''
+        'Aperte &eR&r em cima da &eBóia de Pesca&r para ver os itens necessários.'
+        ''
+        'Objetivo: fazer 1 Bóia de Pesca.'
+    ) }
+    @{ t = 'Equipar na caixa'; opcional = $true; depois = 'Caixa de pesca'; d = @(
+        'Coloque a &eCaixa de apetrechos de pesca&r no chão e clique com o botão direito para abrir.'
+        ''
+        'Nela você equipa &eLinha de Pesca&r, &eBóia de Pesca&r, um &eAnzol&r e iscas como a &eMinhoca&r direto na sua vara.'
+        ''
+        'Clique em &aConcluir&r.'
+    ) }
+    @{ t = 'Anzol de ouro'; item = 'aquaculture:gold_hook'; depois = 'Anzol de ferro'; d = @(
+        'O &eAnzol de Ouro&r aumenta a sorte na pescaria.'
+        ''
+        'Aperte &eR&r no &eAnzol de Ouro&r para ver a receita.'
+        ''
+        'Objetivo: fazer 1 Anzol de Ouro.'
+    ) }
+    @{ t = 'Anzol leve e pesado'; item = 'aquaculture:light_hook'; depois = 'Anzol de ferro'; d = @(
+        'O &eAnzol Leve&r lança a linha mais longe na água. Já o &eAnzol Pesado&r lança mais perto, para pescar em pontos curtos.'
+        ''
+        'Aperte &eR&r em qualquer um deles no JEI para ver como fazer.'
+        ''
+        'Objetivo: fazer 1 Anzol Leve.'
+    ) }
+    @{ t = 'Anzol duplo e musical'; item = 'aquaculture:double_hook'; depois = 'Anzol de ferro'; d = @(
+        'O &eAnzol Duplo&r dá chance de pescar duas coisas de uma vez, e o &eAnzol Musical&r toca um aviso quando um peixe se aproxima.'
+        ''
+        'Aperte &eR&r no &eAnzol Duplo&r para ver a receita.'
+        ''
+        'Objetivo: fazer 1 Anzol Duplo.'
+    ) }
+    @{ t = 'Tesouros pescados'; opcional = $true; item = 'aquaculture:treasure_chest'; depois = 'Caixa e cofre'; d = @(
+        'O &eBaú do Tesouro&r é o achado mais raro da pescaria. Use um anzol que dá sorte, como o de ouro, para ajudar.'
+        ''
+        'Abra o &eBaú do Tesouro&r para pegar os prêmios, que incluem ferro, ouro, &ediamante&r e &eesmeralda&r.'
+        ''
+        'Objetivo: pescar 1 Baú do Tesouro.'
+    ) }
+    @{ t = 'Outras peças de netúnio'; opcional = $true; item = 'aquaculture:neptunium_bow'; depois = 'Ferramentas de netúnio'; d = @(
+        'Com barras de netúnio você também faz &eArco de Netúnio&r, &eEspada de Netúnio&r, &eMachado de Netúnio&r, &ePá de Netúnio&r, &eEnxada de Netúnio&r e &eFaca de Corte de Netúnio&r.'
+        ''
+        'O arco atira bem debaixo d''água, e as &eBotas de Netúnio&r fazem você nadar mais rápido. Aperte &eR&r na peça que quiser fazer.'
+        ''
+        'Objetivo: fazer 1 Arco de Netúnio.'
+    ) }
 ) }

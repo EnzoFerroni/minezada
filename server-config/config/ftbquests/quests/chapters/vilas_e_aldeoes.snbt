@@ -13,7 +13,7 @@
 			rewards: [{ id: "0A38110691395328", type: "xp", xp: 30 }]
 			tasks: [{ id: "2AD093491C51FC55", type: "checkmark" }]
 			x: 0d
-			y: 1.5d
+			y: 3d
 		}
 		{
 			dependencies: ["6769BB8BDB9FB348"]
@@ -23,7 +23,7 @@
 			size: 1.5d
 			tasks: [{ id: "0E4F9A0B2C85219E", type: "checkmark" }]
 			x: 2d
-			y: 0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["13666A7B942A18A7"]
@@ -31,7 +31,7 @@
 			rewards: [{ id: "2A0BEC48A856D1B8", type: "xp", xp: 30 }]
 			tasks: [{ id: "731A51CB2F8A2867", item: { count: 1, id: "minecraft:iron_sword" }, type: "item" }]
 			x: 4d
-			y: 0d
+			y: 1.5d
 		}
 		{
 			id: "61FE8977BFD63E24"
@@ -40,7 +40,7 @@
 			size: 1.5d
 			tasks: [{ id: "3B23FEEC9BE0ED69", item: { count: 1, id: "villagersplus:occultist_table" }, type: "item" }]
 			x: 0d
-			y: 5d
+			y: 9.5d
 		}
 		{
 			dependencies: ["61FE8977BFD63E24"]
@@ -48,7 +48,7 @@
 			rewards: [{ id: "08104889E39840D3", type: "xp", xp: 30 }]
 			tasks: [{ id: "5E257E3A8DAADAF1", item: { count: 1, id: "villagersplus:oceanographer_table" }, type: "item" }]
 			x: 2d
-			y: 5d
+			y: 11d
 		}
 		{
 			dependencies: ["73BFEDEBDA7A66A6"]
@@ -58,7 +58,7 @@
 			optional: true
 			tasks: [{ id: "1DFDB842D1B5D175", item: { count: 1, id: "villagersplus:oak_horticulturist_table" }, type: "item" }]
 			x: 4d
-			y: 5d
+			y: 11d
 		}
 		{
 			dependencies: ["6769BB8BDB9FB348"]
@@ -69,7 +69,7 @@
 			min_width: 220
 			tasks: [{ id: "266989EF8405F826", type: "checkmark" }]
 			x: 2d
-			y: 2.25d
+			y: 4.5d
 		}
 		{
 			dependencies: ["57D6F9512FCCBCB1"]
@@ -80,7 +80,7 @@
 			min_width: 220
 			tasks: [{ id: "0ECC0C35B19BC9B2", item: { count: 1, id: "easy_villagers:villager" }, type: "item" }]
 			x: 4d
-			y: 2.25d
+			y: 4.5d
 		}
 		{
 			dependencies: ["445AEC5920F30E30"]
@@ -88,7 +88,7 @@
 			rewards: [{ id: "74CA4658C21184B4", type: "xp", xp: 30 }]
 			tasks: [{ id: "64BBC4D2F4B96931", item: { count: 1, id: "easy_villagers:trader" }, type: "item" }]
 			x: 6d
-			y: 3d
+			y: 4.5d
 		}
 		{
 			dependencies: ["445AEC5920F30E30"]
@@ -98,7 +98,7 @@
 			optional: true
 			tasks: [{ id: "636D8F7028B5AC3D", item: { count: 1, id: "easy_villagers:farmer" }, type: "item" }]
 			x: 6d
-			y: 1.5d
+			y: 3.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -108,9 +108,8 @@
 			shape: "circle"
 			optional: true
 			tasks: [{ id: "028A316199DFD4D4", item: { count: 1, id: "easy_villagers:breeder" }, type: "item" }]
-			x: 7.5d
-			y: 1.5d
-			hide_dependency_lines: true
+			x: 6d
+			y: 6d
 		}
 		{
 			dependencies: ["445AEC5920F30E30"]
@@ -119,8 +118,8 @@
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "6CA76863F0AED8AE", item: { count: 1, id: "easy_villagers:iron_farm" }, type: "item" }]
-			x: 9d
-			y: 1.5d
+			x: 7.5d
+			y: 3d
 			hide_dependency_lines: true
 		}
 		{
@@ -131,7 +130,52 @@
 			optional: true
 			tasks: [{ id: "6EA7CCDC6BCC15B2", item: { count: 1, id: "easy_villagers:auto_trader" }, type: "item" }]
 			x: 8d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6769BB8BDB9FB348"]
+			id: "6AA27547BBEBCB5E"
+			rewards: [{ id: "1C9B0F11B00C9508", type: "xp", xp: 30 }]
+			tasks: [{ id: "67E07DFEAA436ECC", type: "checkmark" }]
+			x: 2d
+			y: 0d
+		}
+		{
+			dependencies: ["61FE8977BFD63E24"]
+			id: "001814FC9493497B"
+			rewards: [{ id: "7F9369DF404668A2", type: "xp", xp: 30 }]
+			tasks: [{ id: "18436C837016AE35", item: { count: 1, id: "villagersplus:alchemist_table" }, type: "item" }]
+			x: 2d
+			y: 8d
+		}
+		{
+			dependencies: ["61FE8977BFD63E24"]
+			id: "2E937E425896A8F7"
+			rewards: [{ id: "1A35BE102167055D", type: "xp", xp: 30 }]
+			tasks: [{ id: "663379EC8D124F0B", item: { count: 1, id: "villagersplus:ore_grinder" }, type: "item" }]
+			x: 2d
+			y: 9.5d
+		}
+		{
+			dependencies: ["7683E87C1DCD2894"]
+			id: "630466AE4885A41E"
+			rewards: [{ id: "253CB7D4739F7F21", type: "xp", xp: 30 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "2596C28A852DB267", item: { count: 1, id: "easy_villagers:incubator" }, type: "item" }]
+			x: 8d
+			y: 6d
+		}
+		{
+			dependencies: ["445AEC5920F30E30"]
+			id: "243207CC2F431523"
+			rewards: [{ id: "0B33A6987250A19E", type: "xp", xp: 30 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "2E6CC36CE6DDB763", item: { count: 1, id: "easy_villagers:converter" }, type: "item" }]
+			x: 9d
 			y: 3d
+			hide_dependency_lines: true
 		}
 	]
 }

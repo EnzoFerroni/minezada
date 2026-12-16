@@ -15,7 +15,7 @@
 			size: 1.5d
 			tasks: [{ id: "15C2D2BC9DEB8974", item: { count: 1, id: "alexsmobs:animal_dictionary" }, type: "item" }]
 			x: 0d
-			y: 4.5d
+			y: 5.25d
 		}
 		{
 			dependencies: ["709A1A630889A48A"]
@@ -153,8 +153,26 @@
 			optional: true
 			tasks: [{ id: "69B277D3F0109A66", item: { count: 1, id: "mobcapturingtool:mob_capturing_tool" }, type: "item" }]
 			x: 2d
+			y: 10.5d
+		}
+		{
+			dependencies: ["709A1A630889A48A"]
+			id: "3A747C5DF6466FC9"
+			rewards: [{ id: "159693EA1CCB6D1D", type: "xp", xp: 15 }]
+			tasks: [{ id: "6328EEAF35317F17", type: "checkmark" }]
+			x: 2d
 			y: 1.5d
 			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["087EBF8973E9E5DB"]
+			id: "16A5EC8A26F4A113"
+			rewards: [{ id: "6432FC8055ED3964", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "64C193BD09973395", type: "checkmark" }]
+			x: 4d
+			y: 10.5d
 		}
 	]
 }
