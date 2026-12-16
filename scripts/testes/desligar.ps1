@@ -96,3 +96,4 @@ Conferir 'abertura: sem internet nao muda nada' ((Conferir-Dono @($exe, '--confi
 Remove-Item -Recurse -Force $t, $rclone
 if ($falhas) { throw "$falhas falha(s)" }
 Write-Host 'Tudo certo.'
+exit 0  # o ultimo caso deixa o codigo de erro do rclone
