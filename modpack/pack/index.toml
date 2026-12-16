@@ -2269,11 +2269,11 @@ hash = "40cb38f1c2de90f472336b09a86505c35737cc95a2c14540a32e82bcdb9ce136"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "38cd7a691553b7c1964c0cb829a6d7b59e101334f06e7aebc1e0367fb87d4fd2"
+hash = "794af48443301c1fdaac9122c0ca99a3edf5955c6384b047dd828f28912c350b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "38cd7a691553b7c1964c0cb829a6d7b59e101334f06e7aebc1e0367fb87d4fd2"
+hash = "794af48443301c1fdaac9122c0ca99a3edf5955c6384b047dd828f28912c350b"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/02136ECDD8AA56BD.snbt"
