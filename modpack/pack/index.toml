@@ -2162,7 +2162,7 @@ hash = "4a45bb7231b841b41a763c66380aaa7eef8e161c88dc69f99e31495930a91d33"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/gourmet.snbt"
-hash = "db3f7e749c5045d3378144806d79d1fc4426143cf97a565141732ba1cb03abde"
+hash = "7f62a896252395a1aab02e42e8b12af1a27d386dd787be2282f918a3cfaef7cb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guardar_energia.snbt"
@@ -2258,11 +2258,11 @@ hash = "40cb38f1c2de90f472336b09a86505c35737cc95a2c14540a32e82bcdb9ce136"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "8f84194918d062e11ed90c34c1da3f1849afe36b40727e7874ae4f73a30de946"
+hash = "51003c573d1f44f7bf2a0a89d5e8865ac2a0049c8ce95c9d91e844b1e2a9c9a4"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "8f84194918d062e11ed90c34c1da3f1849afe36b40727e7874ae4f73a30de946"
+hash = "51003c573d1f44f7bf2a0a89d5e8865ac2a0049c8ce95c9d91e844b1e2a9c9a4"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/02136ECDD8AA56BD.snbt"

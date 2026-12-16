@@ -2434,7 +2434,11 @@
 	quest.26A0D6AF14B3F74F.title: "Brewin' And Chewin' 1"
 	quest.26A0D6AF14B3F74F.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
 	quest.624D9BDF1A804C45.title: "Brewin' And Chewin' 2"
-	quest.624D9BDF1A804C45.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (7)."]
+	quest.624D9BDF1A804C45.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.0BC5C672485E1368.title: "Brewin' And Chewin' 3"
+	quest.0BC5C672485E1368.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.41CECA25046F39FA.title: "Brewin' And Chewin' 4"
+	quest.41CECA25046F39FA.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (2)."]
 	quest.1D4432606B5AE7E4.title: "Create"
 	quest.1D4432606B5AE7E4.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (6)."]
 	quest.462A3DA3D6231983.title: "Create Crafts and Additions"
@@ -2466,19 +2470,61 @@
 	quest.4AA10D207CC75B5F.title: "Croptopia 13"
 	quest.4AA10D207CC75B5F.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
 	quest.3289EA721B93E38B.title: "Croptopia 14"
-	quest.3289EA721B93E38B.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (3)."]
+	quest.3289EA721B93E38B.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.5925DCC34DAA8507.title: "Croptopia 15"
+	quest.5925DCC34DAA8507.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.01C7EA937573B721.title: "Croptopia 16"
+	quest.01C7EA937573B721.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.39F2D7C90B1B5A3B.title: "Croptopia 17"
+	quest.39F2D7C90B1B5A3B.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.601485E014BEA67C.title: "Croptopia 18"
+	quest.601485E014BEA67C.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.342197130C0AAAF2.title: "Croptopia 19"
+	quest.342197130C0AAAF2.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.2371C8E96BC52B2B.title: "Croptopia 20"
+	quest.2371C8E96BC52B2B.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.50E62C8ECC0978D2.title: "Croptopia 21"
+	quest.50E62C8ECC0978D2.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.2B40E2722F54AC24.title: "Croptopia 22"
+	quest.2B40E2722F54AC24.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.2D231B9A61BA8C77.title: "Croptopia 23"
+	quest.2D231B9A61BA8C77.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.306B8A9D07368F80.title: "Croptopia 24"
+	quest.306B8A9D07368F80.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.409C0FC7FBC1C5E0.title: "Croptopia 25"
+	quest.409C0FC7FBC1C5E0.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
 	quest.24DCECD208E1BF94.title: "Cultural Delights 1"
 	quest.24DCECD208E1BF94.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
 	quest.153539944B9770E8.title: "Cultural Delights 2"
-	quest.153539944B9770E8.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (10)."]
+	quest.153539944B9770E8.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.1C2CE2AE180E2DF6.title: "Cultural Delights 3"
+	quest.1C2CE2AE180E2DF6.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.616C2D02630FDC51.title: "Cultural Delights 4"
+	quest.616C2D02630FDC51.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.39A9473E508533B1.title: "Cultural Delights 5"
+	quest.39A9473E508533B1.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.7AEEFB4BD9DDF3A6.title: "Cultural Delights 6"
+	quest.7AEEFB4BD9DDF3A6.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.67F74A0601C2C952.title: "Cultural Delights 7"
+	quest.67F74A0601C2C952.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.5109C132774A085D.title: "Cultural Delights 8"
+	quest.5109C132774A085D.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.3D6FEC91624924CD.title: "Cultural Delights 9"
+	quest.3D6FEC91624924CD.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (4)."]
 	quest.08639E84EF962B65.title: "Deep Aether"
-	quest.08639E84EF962B65.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (9)."]
+	quest.08639E84EF962B65.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (11)."]
 	quest.6BA3297AA8B1465C.title: "Deeper and Darker"
-	quest.6BA3297AA8B1465C.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (2)."]
+	quest.6BA3297AA8B1465C.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (3)."]
 	quest.1471711384CB98D9.title: "Archies Dinosaurs"
 	quest.1471711384CB98D9.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (1)."]
-	quest.35BDF373382053F7.title: "End's Delight"
-	quest.35BDF373382053F7.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (9)."]
+	quest.35BDF373382053F7.title: "End's Delight 1"
+	quest.35BDF373382053F7.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.6E4DFB67DE741737.title: "End's Delight 2"
+	quest.6E4DFB67DE741737.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.48ACC985BE41AE27.title: "End's Delight 3"
+	quest.48ACC985BE41AE27.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.718C04BE7882E272.title: "End's Delight 4"
+	quest.718C04BE7882E272.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (11)."]
 	quest.2FE4E8ECB5F3B52D.title: "Farmer's Delight 1"
 	quest.2FE4E8ECB5F3B52D.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
 	quest.343627FAB1A4AC37.title: "Farmer's Delight 2"
@@ -2486,7 +2532,13 @@
 	quest.6EEB44E631CB6FDC.title: "Farmer's Delight 3"
 	quest.6EEB44E631CB6FDC.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
 	quest.4DC49101DE5420B9.title: "Farmer's Delight 4"
-	quest.4DC49101DE5420B9.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (7)."]
+	quest.4DC49101DE5420B9.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.67900F87CE389AFF.title: "Farmer's Delight 5"
+	quest.67900F87CE389AFF.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.746A5A331FA8B22C.title: "Farmer's Delight 6"
+	quest.746A5A331FA8B22C.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.55ED7AC171A69005.title: "Farmer's Delight 7"
+	quest.55ED7AC171A69005.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (8)."]
 	quest.187CB51482852C21.title: "Galosphere"
 	quest.187CB51482852C21.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (4)."]
 	quest.30B70CEFF8F416BF.title: "Minecraft 1"
@@ -2494,11 +2546,21 @@
 	quest.4CDC9F7DDC00353C.title: "Minecraft 2"
 	quest.4CDC9F7DDC00353C.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
 	quest.7EFA8976AA96BC83.title: "Minecraft 3"
-	quest.7EFA8976AA96BC83.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (11)."]
+	quest.7EFA8976AA96BC83.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.65F12413EC82EB19.title: "Minecraft 4"
+	quest.65F12413EC82EB19.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (5)."]
 	quest.262DDB71C76D667C.title: "My Nether's Delight 1"
 	quest.262DDB71C76D667C.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
 	quest.14F75F24030E7CC4.title: "My Nether's Delight 2"
-	quest.14F75F24030E7CC4.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (8)."]
+	quest.14F75F24030E7CC4.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.0A2BCDEE67DA201D.title: "My Nether's Delight 3"
+	quest.0A2BCDEE67DA201D.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.649EB31E5E4973B8.title: "My Nether's Delight 4"
+	quest.649EB31E5E4973B8.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.5BEB0C29E1E90CF3.title: "My Nether's Delight 5"
+	quest.5BEB0C29E1E90CF3.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.71EEC0D02A3A4CFC.title: "My Nether's Delight 6"
+	quest.71EEC0D02A3A4CFC.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (3)."]
 	quest.13FA86FA5F4E5E39.title: "Naturalist 1"
 	quest.13FA86FA5F4E5E39.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
 	quest.2EACB5DEFDCADDB1.title: "Naturalist 2"
@@ -2506,19 +2568,117 @@
 	quest.6FBDDD8B27FE86FF.title: "Naturalist 3"
 	quest.6FBDDD8B27FE86FF.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (4)."]
 	quest.6285EF1A50A088B2.title: "MrCrayfish's Furniture Mod: Refurbished"
-	quest.6285EF1A50A088B2.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (2)."]
+	quest.6285EF1A50A088B2.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (9)."]
 	quest.3B24E9A07ED2883A.title: "Supplementaries"
-	quest.3B24E9A07ED2883A.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (2)."]
+	quest.3B24E9A07ED2883A.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (4)."]
 	quest.12EB2D4EEF478BD0.title: "The Twilight Forest 1"
 	quest.12EB2D4EEF478BD0.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
 	quest.24A78AE78FB41566.title: "The Twilight Forest 2"
 	quest.24A78AE78FB41566.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
 	quest.3E5CF37BA3F11F8B.title: "The Twilight Forest 3"
 	quest.3E5CF37BA3F11F8B.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.0D1B2ED2EE100B56.title: "The Twilight Forest 4"
+	quest.0D1B2ED2EE100B56.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (1)."]
 	quest.78CD2F92C83D191F.title: "The Undergarden 1"
 	quest.78CD2F92C83D191F.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
 	quest.54706D65D777E400.title: "The Undergarden 2"
-	quest.54706D65D777E400.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (7)."]
+	quest.54706D65D777E400.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (10)."]
+	quest.7292FAC992359BD6.title: "ad_astra"
+	quest.7292FAC992359BD6.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (1)."]
+	quest.2FC7E1D058AAEBAB.title: "Adorable Hamster Pets"
+	quest.2FC7E1D058AAEBAB.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (6)."]
+	quest.53B15AEBCDE72BD9.title: "Alex's Mobs Continued Delight 1"
+	quest.53B15AEBCDE72BD9.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.7DD51F6D4065C929.title: "Alex's Mobs Continued Delight 2"
+	quest.7DD51F6D4065C929.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (8)."]
+	quest.7EB5B3321015532A.title: "amcdelight 1"
+	quest.7EB5B3321015532A.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.3F593951F615EB31.title: "amcdelight 2"
+	quest.3F593951F615EB31.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.2AF638CFD394D30E.title: "amcdelight 3"
+	quest.2AF638CFD394D30E.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.3FD94019071620F7.title: "amcdelight 4"
+	quest.3FD94019071620F7.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.5B347A29CF89EBFF.title: "amcdelight 5"
+	quest.5B347A29CF89EBFF.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (3)."]
+	quest.19F1829FB84C0049.title: "Aquamirae"
+	quest.19F1829FB84C0049.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.1DB8AEC8BA7B74AB.title: "Artifacts"
+	quest.1DB8AEC8BA7B74AB.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (3)."]
+	quest.28952A77C7A0ECDC.title: "[Let's Do] Camping"
+	quest.28952A77C7A0ECDC.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (2)."]
+	quest.53ED294D4A5FF6F2.title: "Create Confectionery 1"
+	quest.53ED294D4A5FF6F2.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.20B43D71354113AC.title: "Create Confectionery 2"
+	quest.20B43D71354113AC.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.5C90AE3DB214133D.title: "Create Confectionery 3"
+	quest.5C90AE3DB214133D.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.3223C29178F4D2F1.title: "Create Confectionery 4"
+	quest.3223C29178F4D2F1.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (10)."]
+	quest.3623D7D957ECC04C.title: "Critters and Companions"
+	quest.3623D7D957ECC04C.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (2)."]
+	quest.55990079D0F37EFA.title: "Create: Dreams n' Desires"
+	quest.55990079D0F37EFA.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (5)."]
+	quest.6F7E8E36ADDCAB7A.title: "[Let's Do] HerbalBrews 1"
+	quest.6F7E8E36ADDCAB7A.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.69D6704CC95259A2.title: "[Let's Do] HerbalBrews 2"
+	quest.69D6704CC95259A2.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (4)."]
+	quest.4CFC9BE95E4C4135.title: "Macaw's Holidays"
+	quest.4CFC9BE95E4C4135.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (1)."]
+	quest.2AC1B834CB05123E.title: "[Let's Do] Meadow 1"
+	quest.2AC1B834CB05123E.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.511ED7E30F22F764.title: "[Let's Do] Meadow 2"
+	quest.511ED7E30F22F764.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (3)."]
+	quest.17C32A5E89D0DC51.title: "Mowzie's Mobs"
+	quest.17C32A5E89D0DC51.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (1)."]
+	quest.6D2799A788ABB8E4.title: "Mystical Agradditions"
+	quest.6D2799A788ABB8E4.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (6)."]
+	quest.08F06FB5E77FAFAC.title: "Mystical Delight"
+	quest.08F06FB5E77FAFAC.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (11)."]
+	quest.26848C051A89004D.title: "Ocean's Delight 1"
+	quest.26848C051A89004D.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.41C7D0A0106744D0.title: "Ocean's Delight 2"
+	quest.41C7D0A0106744D0.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (11)."]
+	quest.716BFE68E1EBE07F.title: "Sushi Go Crafting 1"
+	quest.716BFE68E1EBE07F.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.752983BA2A25F996.title: "Sushi Go Crafting 2"
+	quest.752983BA2A25F996.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.2314777754A50FFA.title: "Sushi Go Crafting 3"
+	quest.2314777754A50FFA.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.2DB8433EA06CAE22.title: "Sushi Go Crafting 4"
+	quest.2DB8433EA06CAE22.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (2)."]
+	quest.4E6E2756CD4F0C13.title: "Neo Tinkers'"
+	quest.4E6E2756CD4F0C13.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (10)."]
+	quest.3351B7CF4491B621.title: "Twilight Flavors and Delight 1"
+	quest.3351B7CF4491B621.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.037282F69730D589.title: "Twilight Flavors and Delight 2"
+	quest.037282F69730D589.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.43E2241EF543F33F.title: "Twilight Flavors and Delight 3"
+	quest.43E2241EF543F33F.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.3295446588C39FB9.title: "Twilight Flavors and Delight 4"
+	quest.3295446588C39FB9.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.51017DDBC607369F.title: "Twilight Flavors and Delight 5"
+	quest.51017DDBC607369F.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.1C152A8101FE226D.title: "Twilight Flavors and Delight 6"
+	quest.1C152A8101FE226D.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.697C9C552439F56C.title: "Twilight Flavors and Delight 7"
+	quest.697C9C552439F56C.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.3F128475F8D2F8C0.title: "Twilight Flavors and Delight 8"
+	quest.3F128475F8D2F8C0.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.127C85C34E8057D0.title: "Twilight Flavors and Delight 9"
+	quest.127C85C34E8057D0.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.27061D5874B4B30E.title: "Twilight Flavors and Delight 10"
+	quest.27061D5874B4B30E.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (9)."]
+	quest.32A4FCE4C0C6837D.title: "[Let's Do] Vinery 1"
+	quest.32A4FCE4C0C6837D.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.627CB3C243982837.title: "[Let's Do] Vinery 2"
+	quest.627CB3C243982837.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.560C093CA6AE345B.title: "[Let's Do] Vinery 3"
+	quest.560C093CA6AE345B.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (12)."]
+	quest.0AE6527E8887F7B4.title: "[Let's Do] Wilder Nature"
+	quest.0AE6527E8887F7B4.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (11)."]
+	quest.1A061BCE81E4DC7A.title: "YUNG's Cave Biomes"
+	quest.1A061BCE81E4DC7A.quest_desc: ["Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).", "", "Objetivo: ter uma de cada comida da lista (1)."]
 	chapter.633E6EA6BF996BA7.title: "Cartógrafo"
 	chapter.633E6EA6BF996BA7.chapter_subtitle: ["Todas as estruturas"]
 	quest.1B916D88A6AFD4AA.title: "Como funciona"
