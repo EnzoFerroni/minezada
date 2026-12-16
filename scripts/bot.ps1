@@ -35,8 +35,8 @@ function Liberar-Aprovado($aprovados) {
     }
 }
 # 101 = servidor aberto em algum lugar; 5xx = tunel sem servidor; outro = sem internet aqui.
-function Codigo-Tunel {
-    & curl.exe -s -o NUL -m 8 --http1.1 -w '%{http_code}' -H 'Connection: Upgrade' -H 'Upgrade: websocket' -H 'Sec-WebSocket-Version: 13' -H "Sec-WebSocket-Key: $([Convert]::ToBase64String([guid]::NewGuid().ToByteArray()))" $Tunel
+function Codigo-Tunel($url) {
+    & curl.exe -s -o NUL -m 8 --http1.1 -w '%{http_code}' -H 'Connection: Upgrade' -H 'Upgrade: websocket' -H 'Sec-WebSocket-Version: 13' -H "Sec-WebSocket-Key: $([Convert]::ToBase64String([guid]::NewGuid().ToByteArray()))" $url
 }
 
 function Memoria-Livre { [int]((Get-CimInstance Win32_OperatingSystem).FreePhysicalMemory / 1KB) }  # em MB
@@ -52,7 +52,7 @@ function Pode-Assumir($cfg) {
 # o host antigo pode ter voltado depois da pergunta.
 function Opcao-Troca($acao) {
     if ($acao -eq 'assumir') { '-Esperar' }
-    elseif ($acao -eq 'resgatar' -and "$(Codigo-Tunel)" -match '^5\d\d$') { '-Resgatar' }
+    elseif ($acao -eq 'resgatar' -and "$(Codigo-Tunel $Tunel)" -match '^5\d\d$') { '-Resgatar' }
 }
 if ($env:BOT_TESTE) { return }
 
@@ -86,7 +86,7 @@ while ($true) {
             if ($trava -ne $env:COMPUTERNAME -or $rodando -or $abrindo) { $conferiuQueda = $true }
             else {
                 # 101 = servidor aberto em algum lugar; 5xx = tunel sem servidor; outro (sem internet): tenta na proxima volta.
-                $codigo = Codigo-Tunel
+                $codigo = Codigo-Tunel $Tunel
                 if ($codigo -match '^(101|5\d\d)$') { $conferiuQueda = $true }
                 if ($codigo -match '^5\d\d$') {
                     Add-Content $log "$(Get-Date -Format s) a sessao caiu sem stop: reabrindo o servidor"
