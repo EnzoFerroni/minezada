@@ -129,6 +129,10 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
+      - name: Desligar (trava e mundo em pastas falsas)
+        if: runner.os == 'Windows'
+        shell: powershell
+        run: scripts/testes/desligar.ps1
       - name: Resetar (repo, servidor e Drive falsos)
         shell: powershell
         run: scripts/testes/resetar.ps1
