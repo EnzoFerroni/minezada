@@ -144,6 +144,10 @@ if ($museu) {
         if ($tipo -in 'olhaBicho', 'estrutura', 'bioma') { return $existe.Contains($id) }
         $(if ($comNome.Contains($id.Split(':')[0])) { $nomes.Contains($id) } else { $true }) -and $existe.Contains($id)
     }
+    # Comidas: muitos mods nao usam a tag c:foods. scripts/livro-comidas.txt e a lista tirada do jogo aberto (item com o
+    # componente FOOD). As da tag vem primeiro, na ordem de sempre: a tarefa e numerada e trocar a ordem trocaria o progresso.
+    $comidaTag = @{}; foreach ($k in $museu.comida.Keys) { $comidaTag[$k] = 1 }
+    foreach ($l in [IO.File]::ReadAllLines((Join-Path $PSScriptRoot 'livro-comidas.txt'))) { if ($l.Trim()) { $museu.comida[$l.Trim()] = 1 } }
     $colecoes = @(
         @{ t = 'Zoológico'; lista = 'ovo'; tipo = 'olhaBicho'; icone = 'minecraft:lead'; p = 'minecraft:spyglass'; sub = 'Todos os bichos do pack, até os perigosos'
             d = 'Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.'; o = 'olhar para cada bicho da lista' }
@@ -156,14 +160,18 @@ if ($museu) {
         @{ t = 'Discoteca'; lista = 'disco'; tipo = 'item'; icone = 'minecraft:jukebox'; p = 'minecraft:jukebox'; sub = 'Todos os discos'
             d = 'Cada missão tem os discos de um mod. Alguns caem quando um esqueleto mata um creeper; outros vêm de baús de estruturas.'; o = 'ter cada disco da lista' }
     )
+    $semFonte = @()
     foreach ($col in $colecoes) {
         $intro = "Como funciona"
         $ms = @(@{ t = $intro; marco = $true; sub = 'Coleção'; p = $col.p; d = @($col.sub + '. Todas as missões deste capítulo são opcionais e cada uma dá uma sacola.', '', 'Passe o mouse nas tarefas para ver o nome de cada coisa.', '', 'Clique em &aConcluir&r.') })
         $porMod = [ordered]@{}; $vistas = New-Object Collections.Generic.HashSet[string]
         # Ordem por codigo da letra: a da cultura muda entre Windows e Linux, e o CI via um livro diferente.
         $chaves = [string[]]@($museu[$col.lista].Keys); [Array]::Sort($chaves, [StringComparer]::Ordinal)
+        if ($col.lista -eq 'comida') { $chaves = @($chaves | Where-Object { $comidaTag[$_] }) + @($chaves | Where-Object { -not $comidaTag[$_] }) }
         foreach ($id in $chaves) {
-            if (-not (Valido $id $col.tipo)) { continue }
+            # Comida da lista do jogo existe com certeza; so sai a que nenhuma receita, loot ou tag cita (nao da para conseguir).
+            if ($col.lista -eq 'comida' -and -not $comidaTag[$id]) { if ($id -notlike 'minecraft:*' -and -not $usados.Contains($id)) { $semFonte += $id; continue } }
+            elseif (-not (Valido $id $col.tipo)) { continue }
             $ns = $id.Split(':')[0]; if (-not $porMod.Contains($ns)) { $porMod[$ns] = @() }
             if ($col.tipo -eq 'estrutura') {
                 # Variantes (tavern_mangrove, spruce_well) contam como uma; no maximo 8 por mod: tarefa de estrutura pesa no servidor.
@@ -178,13 +186,17 @@ if ($museu) {
             for ($i = 0; $i -lt $ids.Count; $i += 12) {
                 $parte = @($ids[$i..([math]::Min($i + 11, $ids.Count - 1))])
                 $tit = if ($ids.Count -gt 12) { "$nome $([math]::Floor($i / 12) + 1)" } else { $nome }
-                $ms += @{ t = $tit; depois = $intro; opcional = $true; sacola = 'comum'; d = @($col.d, '', "Objetivo: $($col.o) ($($parte.Count)).")
+                # Mod que tinha ate 12 comidas ganhou numero no titulo: a primeira parte fica com o id do nome sem numero.
+                $antes = if ($col.lista -eq 'comida' -and $i -eq 0 -and $ids.Count -gt 12 -and @($ids | Where-Object { $comidaTag[$_] }).Count -in 1..12) { "$($col.t) > $nome" }
+                $ms += @{ t = $tit; id = $antes; depois = $intro; opcional = $true; sacola = 'comum'; d = @($col.d, '', "Objetivo: $($col.o) ($($parte.Count)).")
                     tarefas = @($parte | ForEach-Object { @{ $col.tipo = $_ } }) }
             }
         }
         if ($ms.Count -gt 1) { $capitulos += @{ t = $col.t; g = 'Museu'; icone = $col.icone; sub = $col.sub; m = $ms }; $eraDe[$col.t] = 3 }
     }
 }
+
+if ($semFonte) { Write-Host "Gourmet: $($semFonte.Count) comidas sem fonte, de fora: $($semFonte -join ', ')" }
 
 # Id fixo pelo nome (16 hex), para o progresso dos jogadores nao se perder quando o livro for gerado de novo.
 # O nome entra sem acento: acentuar um titulo antigo nao muda o id.
