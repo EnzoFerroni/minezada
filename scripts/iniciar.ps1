@@ -28,7 +28,9 @@ if (-not $Rodar -and (Test-Path (Join-Path $root '.git')) -and (Get-Command git 
     # O PowerShell ja leu o script antigo: com versao nova, recomeca por ela (uma vez so).
     if ((git -C $root rev-parse HEAD) -ne $antes -and -not $env:MINEZADA_REEXEC) {
         $env:MINEZADA_REEXEC = '1'
-        & powershell -NoProfile -ExecutionPolicy Bypass -File $PSCommandPath @PSBoundParameters
+        # So o nome: com @PSBoundParameters vira "-Auto:True", que o -File do PS 5.1 recusa.
+        $opcoes = @($PSBoundParameters.Keys | Where-Object { $PSBoundParameters[$_] } | ForEach-Object { "-$_" })
+        & powershell -NoProfile -ExecutionPolicy Bypass -File $PSCommandPath @opcoes
         exit $LASTEXITCODE
     }
 }
