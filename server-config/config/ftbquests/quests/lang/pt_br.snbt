@@ -172,7 +172,7 @@
 	quest.7C9F822A0A6B37E5.quest_desc: ["O &eControlador de Armazenamento&r gerencia baús e barris conectados em sequência, encostados ou ligados com &eStorage Connector&r.", "Coloque itens nele para guardá-los automaticamente onde houver espaço. Aperte &eR&r no item para ver a receita.", "", "Objetivo: 1 controlador."]
 	quest.14C3543BF6E08B2D.title: "Terminal de itens"
 	quest.14C3543BF6E08B2D.quest_subtitle: "Tom's Simple Storage"
-	quest.14C3543BF6E08B2D.quest_desc: ["O &eTerminal de Armazenamento&r mostra todos os itens dos baús ligados em uma tela só, com busca para retirar sem abrir um por um.", "Encoste um &eConector de Inventário&r nos baús e ligue por &eCabos de Inventário&r ao terminal. Aperte &eR&r para receitas.", "", "Objetivo: 1 terminal de itens."]
+	quest.14C3543BF6E08B2D.quest_desc: ["O &eTerminal de Armazenamento&r mostra todos os itens dos baús ligados em uma tela só, com busca para retirar sem abrir um por um.", "Encoste um &eConector de Inventário&r nos baús e ligue por &eCabos de Inventário&r ao terminal. Aperte &eR&r para receitas.", "", "&7Pede materiais do Nether: volte aqui depois dele.&r", "", "Objetivo: 1 terminal de itens."]
 	quest.73EAAF58010A84F3.title: "Conector de inventário"
 	quest.73EAAF58010A84F3.quest_desc: ["O &eConector de Inventário&r é o coração da rede: os baús ligados a ele ou aos cabos dele aparecem no terminal.", "Receita: 4 tábuas, 2 baús, 1 comparador, 1 diamante e 1 pérola do Ender (aperte &eR&r).", "", "Objetivo: 1 conector de inventário."]
 	quest.28315E407FFFB7DB.title: "Terminal com mesa"
@@ -921,7 +921,7 @@
 	quest.0828579C3C00C6B8.quest_subtitle: "Create Deco"
 	quest.0828579C3C00C6B8.quest_desc: ["O Create Deco adiciona &epassarelas&r, &egrades&r, &ejanelas&r e &echapas&r no estilo do Create para montar estruturas e áreas de fábrica.", "", "Você pode conferir todos os blocos e receitas do mod diretamente pelo &eJEI&r.", "", "Objetivo: 8 passarelas de andesito."]
 	quest.7A3CC8AD8B7B660B.title: "Grades e janelas"
-	quest.7A3CC8AD8B7B660B.quest_desc: ["As &egrades de andesito&r e as &ejanelas de latão&r do Create Deco deixam a sua fábrica mais bonita e bem acabada.", "", "Você pode conferir todas as variações e receitas disponíveis no &eJEI&r.", "", "Objetivo: 4 janelas de latão."]
+	quest.7A3CC8AD8B7B660B.quest_desc: ["As &egrades de andesito&r e as &ejanelas de latão&r do Create Deco deixam a sua fábrica mais bonita e bem acabada.", "", "Você pode conferir todas as variações e receitas disponíveis no &eJEI&r.", "", "O latão só vem depois do Nether. Objetivo: 4 janelas de latão."]
 	quest.4D5446FAF532E05D.title: "Barras"
 	quest.4D5446FAF532E05D.quest_desc: ["O Create Deco traz &ebarras de metal&r em vários materiais no estilo industrial, úteis para montar jaulas e cercas.", "", "Veja as opções disponíveis no &eJEI&r e faça a versão de andesito para este desafio.", "", "Objetivo: 8 barras de andesito."]
 	quest.18A0A9885101788C.title: "Cinzel mecânico"
@@ -1239,7 +1239,7 @@
 	quest.005FC4D326BBFB7F.quest_desc: ["O bloco inteiro (&eToque Suave&r) rende mais que &eum&r minério bruto. Mas com &eFortuna III&r cada bloco solta em média 2,2 brutos.", "", "A conta por bloco, com Fortuna III: &e2,9&r lingotes no 2x, &e4,4&r no 3x, &e5,9&r no 4x e &e7,3&r no 5x.", "", "Com Fortuna III, quebre e processe o bruto. Sem Fortuna, guarde o bloco com Toque Suave. Clique em &aConcluir&r."]
 	quest.315CC08082410FCC.title: "Rodas moedoras"
 	quest.315CC08082410FCC.quest_subtitle: "Etapa Create"
-	quest.315CC08082410FCC.quest_desc: ["Ponha duas &erodas moedoras&r lado a lado, com um bloco de espaço no meio, girando &euma contra a outra&r. O minério cai por cima e sai esmagado por baixo.", "", "Cada minério de ferro vira 1 ferro esmagado e tem 75% de chance de mais um. O de ardósia abissal rende 2, e 25% de chance de mais um.", "", "Aperte &eW&r no item para ver a montagem. Objetivo: 2 rodas moedoras."]
+	quest.315CC08082410FCC.quest_desc: ["Ponha duas &erodas moedoras&r lado a lado, com um bloco de espaço no meio, girando &euma contra a outra&r. O minério cai por cima e sai esmagado por baixo.", "", "Cada minério de ferro vira 1 ferro esmagado e tem 75% de chance de mais um. O de ardósia abissal rende 2, e 25% de chance de mais um.", "", "Elas pedem latão, do Nether. Sem ele, siga direto para a &eEnergia da linha&r.", "", "Aperte &eW&r no item para ver a montagem. Objetivo: 2 rodas moedoras."]
 	quest.1BCE0681629F4CB0.title: "Lavar o esmagado"
 	quest.1BCE0681629F4CB0.quest_desc: ["Um &eventilador revestido&r soprando através da &bágua&r lava o que passa na frente dele.", "", "Cada ferro esmagado vira &e9 pepitas&r (1 lingote) e tem 75% de chance de soltar &eredstone&r, que você vai usar nos circuitos do Mekanism.", "", "Objetivo: fazer o ventilador revestido."]
 	quest.466A0CDDA8F4FF5E.title: "Energia da linha"
@@ -1329,7 +1329,7 @@
 	quest.56AC9DA7D76CB4FD.quest_subtitle: "Advanced Netherite"
 	quest.56AC9DA7D76CB4FD.quest_desc: ["O &eAdvanced Netherite&r traz lingotes de netherita melhorados, cada um com ferramentas e armaduras próprias.", "", "Os degraus seguem uma ordem: netherita, ferro, ouro, esmeralda e diamante. Aperte &eR&r no lingote para ver a receita e &eU&r para ver o uso.", "", "Clique em &aConcluir&r."]
 	quest.1053DFC9464F68F9.title: "Lingote com ferro"
-	quest.1053DFC9464F68F9.quest_desc: ["O primeiro degrau é feito sem forma na bancada de trabalho: junte 1 &elingote de netherita&r e 4 &elingotes de ferro&r. Aperte &eR&r no lingote para conferir.", "", "Os próximos degraus (ouro, esmeralda e diamante) seguem a mesma lógica, usando o lingote anterior com 4 itens do novo material.", "", "Objetivo: fazer 4 &eLingotes de Netherita-Ferro&r."]
+	quest.1053DFC9464F68F9.quest_desc: ["O primeiro degrau é feito sem forma na bancada de trabalho: junte 1 &elingote de netherita&r e 4 &elingotes de ferro&r. Aperte &eR&r no lingote para conferir.", "", "Os próximos degraus (ouro, esmeralda e diamante) seguem a mesma lógica, usando o lingote anterior com 4 itens do novo material.", "", "Objetivo: fazer 1 &eLingote de Netherita-Ferro&r."]
 	quest.71F63497279EA2E3.title: "Fundição fantástica"
 	quest.71F63497279EA2E3.quest_subtitle: "Comece por aqui"
 	quest.71F63497279EA2E3.quest_desc: ["A &eFundição do Nether&r usa &etijolos chamuscados&r e dobra o metal obtido de cada minério derretido.", "", "O livro &eFundição Fantástica&r explica como montar e usar essa estrutura no jogo.", "", "Objetivo: fazer o livro &eFundição Fantástica&r."]
@@ -1571,7 +1571,7 @@
 	quest.7BCAAFADFAF9B2E2.quest_desc: ["Os tanques de ar de ferro, ouro e diamante protegem como peitoral enquanto guardam ar comprimido.", "", "Entre essas versões, o &etanque de ar de diamante&r é o mais forte.", "", "Objetivo: fazer o tanque de ar de diamante."]
 	quest.07F95DF54233143C.title: "Jetpack"
 	quest.07F95DF54233143C.quest_subtitle: "Voo com ar"
-	quest.07F95DF54233143C.quest_desc: ["O &ejetpack&r é feito a partir do tanque de ar de cobre, usa ar comprimido para voar e enche como o tanque normal. Aperte &eR&r no JEI para ver a receita.", "", "Com o jetpack cheio no peito, segure &eEspaço&r no ar para subir e veja em &eControles&r a tecla do modo pairar.", "", "Objetivo: fazer o jetpack."]
+	quest.07F95DF54233143C.quest_desc: ["&cA receita pede um Elytra, do End.&r O &ejetpack&r é feito a partir do tanque de ar de cobre, usa ar comprimido para voar e enche como o tanque normal. Aperte &eR&r no JEI para ver a receita.", "", "Com o jetpack cheio no peito, segure &eEspaço&r no ar para subir e veja em &eControles&r a tecla do modo pairar.", "", "Objetivo: fazer o jetpack."]
 	quest.06090F838D84D3BD.title: "Jetpack de netherita"
 	quest.06090F838D84D3BD.quest_desc: ["O &ejetpack de netherita&r é uma melhoria que aguenta mais ar comprimido e protege como o peitoral de netherita.", "", "Objetivo: fazer o jetpack de netherita."]
 	chapter.09C78E68AF9B87C0.title: "Create 8: estoque"

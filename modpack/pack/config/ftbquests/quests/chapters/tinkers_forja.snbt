@@ -143,6 +143,7 @@
 			rewards: [{ id: "3A3AD36A8A7DEBD4", type: "xp", xp: 150 }, { id: "49E94979CD3BC3DB", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
+			optional: true
 			tasks: [{ advancement: "tconstruct:tools/netherite_tier", criterion: "", id: "5FC55FE254280967", type: "advancement" }]
 			x: 18d
 			y: 6d

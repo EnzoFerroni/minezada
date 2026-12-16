@@ -20,7 +20,7 @@
 		{
 			dependencies: ["370E650A8D2869D1"]
 			id: "56AC9DA7D76CB4FD"
-			rewards: [{ id: "0496E2DD82CB4C8F", type: "xp", xp: 500 }, { id: "7F12F59D66AF36EF", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "422D7D653118226B", item: { count: 1, id: "minecraft:netherite_ingot" }, type: "item" }]
+			rewards: [{ id: "0496E2DD82CB4C8F", type: "xp", xp: 500 }, { id: "7F12F59D66AF36EF", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "422D7D653118226B", item: { count: 4, id: "minecraft:iron_ingot" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "5E56065D7D6CE519", type: "checkmark" }]

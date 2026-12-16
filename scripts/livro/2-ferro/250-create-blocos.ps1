@@ -40,15 +40,15 @@
         'Você pode conferir todos os blocos e receitas do mod diretamente pelo &eJEI&r.'
         ''
         'Objetivo: 8 passarelas de andesito.'
-    ); p = 'create:brass_ingot'; n = 4 }
-    @{ t = 'Grades e janelas'; id = 'Create: decoração > Grades e janelas'; item = 'createdeco:brass_window'; q = 4; depois = 'Decoração industrial'; d = @(
+    ); p = 'create:andesite_alloy'; n = 8 }
+    @{ t = 'Grades e janelas'; id = 'Create: decoração > Grades e janelas'; opcional = $true; item = 'createdeco:brass_window'; q = 4; depois = 'Decoração industrial'; d = @(
         'As &egrades de andesito&r e as &ejanelas de latão&r do Create Deco deixam a sua fábrica mais bonita e bem acabada.'
         ''
         'Você pode conferir todas as variações e receitas disponíveis no &eJEI&r.'
         ''
-        'Objetivo: 4 janelas de latão.'
+        'O latão só vem depois do Nether. Objetivo: 4 janelas de latão.'
     ) }
-    @{ t = 'Barras'; id = 'Create: decoração > Barras'; opcional = $true; item = 'createdeco:andesite_bars'; q = 8; depois = 'Grades e janelas'; d = @(
+    @{ t = 'Barras'; id = 'Create: decoração > Barras'; opcional = $true; item = 'createdeco:andesite_bars'; q = 8; depois = 'Decoração industrial'; d = @(
         'O Create Deco traz &ebarras de metal&r em vários materiais no estilo industrial, úteis para montar jaulas e cercas.'
         ''
         'Veja as opções disponíveis no &eJEI&r e faça a versão de andesito para este desafio.'

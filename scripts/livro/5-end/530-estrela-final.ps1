@@ -71,7 +71,7 @@
         ''
         'Objetivo: 1 &eTraje espacial&r.'
     ) }
-    @{ t = 'Estrela da Minezada'; id = 'Estrela da Minezada > Estrela da Minezada'; marco = $true; xp = 1000; depois = 'Traje espacial'; sub = 'Você zerou o Minezada'; d = @(
+    @{ t = 'Estrela da Minezada'; id = 'Estrela da Minezada > Estrela da Minezada'; marco = $true; xp = 1000; depois = @('Câmara de injeção', 'Infusor do Undergarden', 'Traje espacial'); sub = 'Você zerou o Minezada'; d = @(
         'Parabéns! Você passou por todas as trilhas do modpack e reuniu os itens de tecnologia, dimensões e aventura.'
         ''
         'Ao concluir esta missão final, você recebe a &eEstrela da Minezada&r como recompensa por completar a jornada.'

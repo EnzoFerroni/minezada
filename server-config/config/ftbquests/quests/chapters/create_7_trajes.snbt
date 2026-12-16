@@ -162,6 +162,7 @@
 			rewards: [{ id: "324B9208D1B9A969", type: "xp", xp: 500 }, { id: "1F3E5571C122BBE2", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "18BB8603DEEA9DE9", item: { count: 4, id: "create:brass_ingot" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
+			optional: true
 			tasks: [{ id: "53CA3A6BF5CE0020", item: { count: 1, id: "create_jetpack:jetpack" }, type: "item" }]
 			x: 4d
 			y: 6d

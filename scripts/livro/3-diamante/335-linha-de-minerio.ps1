@@ -20,16 +20,18 @@
         ''
         'Cada minério de ferro vira 1 ferro esmagado e tem 75% de chance de mais um. O de ardósia abissal rende 2, e 25% de chance de mais um.'
         ''
+        'Elas pedem latão, do Nether. Sem ele, siga direto para a &eEnergia da linha&r.'
+        ''
         'Aperte &eW&r no item para ver a montagem. Objetivo: 2 rodas moedoras.'
-    ); item = 'create:crushing_wheel'; q = 2; p = 'create:belt_connector'; n = 4 }
+    ); opcional = $true; item = 'create:crushing_wheel'; q = 2; p = 'create:belt_connector'; n = 4 }
     @{ t = 'Lavar o esmagado'; depois = 'Rodas moedoras'; d = @(
         'Um &eventilador revestido&r soprando através da &bágua&r lava o que passa na frente dele.'
         ''
         'Cada ferro esmagado vira &e9 pepitas&r (1 lingote) e tem 75% de chance de soltar &eredstone&r, que você vai usar nos circuitos do Mekanism.'
         ''
         'Objetivo: fazer o ventilador revestido.'
-    ); item = 'create:encased_fan'; p = 'minecraft:redstone'; n = 8 }
-    @{ t = 'Energia da linha'; depois = 'Lavar o esmagado'; d = @(
+    ); opcional = $true; item = 'create:encased_fan'; p = 'minecraft:redstone'; n = 8 }
+    @{ t = 'Energia da linha'; depois = 'O projeto'; d = @(
         'Daqui em diante tudo usa &benergia&r. Ponha um &ecubo de energia&r entre o gerador e a linha: ele guarda energia quando as máquinas param e segura os picos.'
         ''
         'Como gerar está em &aMekanism 1: base&r.'

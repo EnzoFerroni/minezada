@@ -31,6 +31,7 @@
 			rewards: [{ id: "040805B9F69D97D8", type: "xp", xp: 150 }, { id: "755C691A50B197DF", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "78A7D7D1024CDE6B", item: { count: 8, id: "minecraft:emerald" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
+			optional: true
 			tasks: [{ id: "409554ADAE60D4AC", item: { count: 1, id: "ironfurnaces:diamond_furnace" }, type: "item" }]
 			x: 4d
 			y: 0d
@@ -92,7 +93,7 @@
 		{
 			dependencies: ["1797F477107C810E"]
 			id: "795D4ECE49370EDC"
-			rewards: [{ id: "0FB67781D8097B18", type: "xp", xp: 150 }, { id: "7F273FCB37301FA2", item: { components: { "ftbquests:loot_crate": "minezada_create_epica_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "2D7237E93C9CBF1E", item: { count: 4, id: "minecraft:blaze_rod" }, type: "item" }]
+			rewards: [{ id: "0FB67781D8097B18", type: "xp", xp: 150 }, { id: "7F273FCB37301FA2", item: { components: { "ftbquests:loot_crate": "minezada_create_epica_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "2D7237E93C9CBF1E", item: { count: 4, id: "minecraft:coal_block" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			optional: true

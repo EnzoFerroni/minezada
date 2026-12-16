@@ -54,16 +54,19 @@
 			dependencies: ["3B339BEABDA23130"]
 			id: "65D18989D4DEFAB0"
 			rewards: [{ id: "3FD1D6769FAF7B80", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
 			tasks: [{ id: "10EF9CAA103F805F", item: { count: 1, id: "aquaculture:diamond_fishing_rod" }, type: "item" }]
-			x: 2d
-			y: 2.25d
+			x: 6.5d
+			y: 0d
+			hide_dependency_lines: true
 		}
 		{
-			dependencies: ["65D18989D4DEFAB0"]
+			dependencies: ["3B339BEABDA23130"]
 			id: "402A6014925AFB10"
 			rewards: [{ id: "7B4B06702C40F763", type: "xp", xp: 15 }, { id: "5997E9B19F996679", item: { count: 4, id: "minecraft:iron_nugget" }, type: "item" }]
 			tasks: [{ id: "7A99AE4AF1A66115", item: { count: 1, id: "aquaculture:fishing_line" }, type: "item" }]
-			x: 4d
+			x: 2d
 			y: 2.25d
 		}
 		{
@@ -73,7 +76,7 @@
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "109A884959961FCF", item: { count: 1, id: "aquaculture:iron_hook" }, type: "item" }]
-			x: 6d
+			x: 4d
 			y: 2.25d
 		}
 		{
@@ -81,16 +84,18 @@
 			id: "4E521097104274F0"
 			rewards: [{ id: "560FACF62AD95E00", type: "xp", xp: 15 }]
 			tasks: [{ id: "4197195A03AC156D", item: { count: 1, id: "aquaculture:redstone_hook" }, type: "item" }]
-			x: 8d
+			x: 6d
 			y: 1.5d
 		}
 		{
 			dependencies: ["4FB71E8B8969A1B0"]
 			id: "0833BF2700954638"
 			rewards: [{ id: "7ADB322EBC1CE055", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
 			tasks: [{ id: "3D652868B2CB08AE", item: { count: 1, id: "aquaculture:diamond_hook" }, type: "item" }]
-			x: 8d
-			y: 3d
+			x: 6d
+			y: 3.0d
 		}
 		{
 			dependencies: ["4E521097104274F0"]
@@ -99,7 +104,7 @@
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "11421FAD2436E6E0", item: { count: 1, id: "aquaculture:tuna" }, type: "item" }]
-			x: 10d
+			x: 8d
 			y: 1.5d
 		}
 		{
@@ -107,7 +112,7 @@
 			id: "212C1AE104018C0A"
 			rewards: [{ id: "103F3C6E0533DD71", type: "xp", xp: 15 }]
 			tasks: [{ id: "15BAD5AAE0FC125A", item: { count: 1, id: "aquaculture:lockbox" }, type: "item" }]
-			x: 12d
+			x: 10d
 			y: 1.5d
 		}
 		{
@@ -115,7 +120,7 @@
 			id: "64035E039CA04DC6"
 			rewards: [{ id: "125D0D18E9AE3997", type: "xp", xp: 15 }]
 			tasks: [{ id: "3CF2F07EFF9CF646", item: { count: 1, id: "aquaculture:neptunes_bounty" }, type: "item" }]
-			x: 14d
+			x: 12d
 			y: 1.5d
 		}
 		{
@@ -123,7 +128,7 @@
 			id: "62BC15C207165535"
 			rewards: [{ id: "280A85B0D7F9046C", type: "xp", xp: 15 }]
 			tasks: [{ id: "3DBDDA26EC69457B", item: { count: 1, id: "aquaculture:neptunium_fishing_rod" }, type: "item" }]
-			x: 16d
+			x: 14d
 			y: 1.5d
 		}
 		{
@@ -131,7 +136,7 @@
 			id: "67C75F1C8984C7E0"
 			rewards: [{ id: "63B47DCD9372A5A5", type: "xp", xp: 15 }]
 			tasks: [{ id: "71F3B27A8F8E22C7", item: { count: 1, id: "aquaculture:neptunium_pickaxe" }, type: "item" }]
-			x: 18d
+			x: 16d
 			y: 1.5d
 		}
 		{
@@ -141,8 +146,8 @@
 			shape: "hexagon"
 			optional: true
 			tasks: [{ id: "5C87B4096D8A18B9", item: { count: 1, id: "aquaculture:nether_star_hook" }, type: "item" }]
-			x: 10d
-			y: 3d
+			x: 8d
+			y: 3.0d
 		}
 		{
 			dependencies: ["67C75F1C8984C7E0"]
@@ -151,7 +156,7 @@
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "7BD9572FCB62E9B5", item: { count: 1, id: "aquaculture:neptunium_chestplate" }, type: "item" }]
-			x: 20d
+			x: 18d
 			y: 1.5d
 		}
 	]

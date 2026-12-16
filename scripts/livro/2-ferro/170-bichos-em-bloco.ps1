@@ -52,7 +52,7 @@
         ''
         'Objetivo: fazer a Rede de Captura Duradoura.'
     ) }
-    @{ t = 'Ferramenta de captura'; id = 'Bichos em um bloco > Ferramenta de captura'; marco = $true; item = 'mobcapturingtool:mob_capturing_tool'; depois = 'Fazenda sem bagunça'; sub = 'Mob Capturing Tool'; d = @(
+    @{ t = 'Ferramenta de captura'; id = 'Bichos em um bloco > Ferramenta de captura'; marco = $true; opcional = $true; item = 'mobcapturingtool:mob_capturing_tool'; depois = 'Fazenda sem bagunça'; sub = 'Mob Capturing Tool'; d = @(
         'Clique em um bicho com a &eMob Capturing Tool&r para guardar ele dentro. Para soltar, clique em um bloco.'
         ''
         'Alguns tipos de bicho não podem ser capturados. Quando for o caso, a dica do item avisa.'

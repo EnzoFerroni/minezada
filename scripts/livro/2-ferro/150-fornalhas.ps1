@@ -13,7 +13,7 @@
         ''
         'Objetivo: fazer a melhoria de ferro para ouro.'
     ) }
-    @{ t = 'Fornalha de diamante'; marco = $true; item = 'ironfurnaces:diamond_furnace'; depois = 'Melhorar sem quebrar'; sub = 'Alta velocidade'; d = @(
+    @{ t = 'Fornalha de diamante'; marco = $true; opcional = $true; item = 'ironfurnaces:diamond_furnace'; depois = 'Melhorar sem quebrar'; sub = 'Alta velocidade'; d = @(
         'A &efornalha de diamante&r cozinha e derrete ainda mais rápido do que os níveis anteriores de ferro e ouro.'
         ''
         'Vale a pena quando você já tem muito material para cozinhar. Aperte &eR&r no item para ver como fazer.'
@@ -68,5 +68,5 @@
         'É um projeto opcional para quando você já tiver &enetherita&r sobrando. Aperte &eR&r no item para ver como fazer.'
         ''
         'Objetivo: fazer a fornalha de netherita.'
-    ); p = 'minecraft:blaze_rod'; n = 4 }
+    ); p = 'minecraft:coal_block'; n = 4 }
 ) }

@@ -27,14 +27,14 @@
         ''
         'Objetivo: 4 Filés de Peixe Cru.'
     ) }
-    @{ t = 'Vara de diamante'; id = 'Pesca 2: anzóis e tesouros > Vara de diamante'; item = 'aquaculture:diamond_fishing_rod'; depois = 'Vara de ferro'; d = @(
+    @{ t = 'Vara de diamante'; id = 'Pesca 2: anzóis e tesouros > Vara de diamante'; opcional = $true; item = 'aquaculture:diamond_fishing_rod'; depois = 'Vara de ferro'; d = @(
         'A &eVara de Pesca Dourada&r e a &eVara de Pesca de Diamante&r usam o mesmo desenho da vara de ferro, mudando só o material.'
         ''
         'Receita da &eVara de Pesca de Diamante&r: 2 diamantes, 1 graveto e 2 linhas (aperte &eR&r no item). A dourada troca os diamantes por lingotes de ouro.'
         ''
         'Objetivo: fazer 1 Vara de Pesca de Diamante.'
     ) }
-    @{ t = 'Linha e boia'; id = 'Pesca 2: anzóis e tesouros > Linha e boia'; item = 'aquaculture:fishing_line'; depois = 'Vara de diamante'; d = @(
+    @{ t = 'Linha e boia'; id = 'Pesca 2: anzóis e tesouros > Linha e boia'; item = 'aquaculture:fishing_line'; depois = 'Vara de ferro'; d = @(
         'A &eLinha de Pesca&r e a &eBóia de Pesca&r são peças da vara com receitas próprias.'
         ''
         '&eLinha de Pesca&r: 4 linhas de aranha em cruz em volta de 1 lingote de ferro. &eBóia de Pesca&r: 2 bolas de argila e 1 concha de náutilo em coluna (aperte &eR&r para ver).'
@@ -55,7 +55,7 @@
         ''
         'Objetivo: fazer 1 Anzol de Redstone.'
     ) }
-    @{ t = 'Anzol de diamante'; id = 'Pesca 2: anzóis e tesouros > Anzol de diamante'; item = 'aquaculture:diamond_hook'; depois = 'Anzol de ferro'; d = @(
+    @{ t = 'Anzol de diamante'; id = 'Pesca 2: anzóis e tesouros > Anzol de diamante'; opcional = $true; item = 'aquaculture:diamond_hook'; depois = 'Anzol de ferro'; d = @(
         'O &eAnzol de Diamante&r dura muito mais que o de ferro, pois tem &e50%&r de chance de não gastar durabilidade.'
         ''
         'Receita: 1 &eAnzol de Ferro&r no meio e 4 diamantes em volta.'

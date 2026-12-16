@@ -113,8 +113,8 @@
         ''
         'Objetivo: fazer o tanque de ar de diamante.'
     ) }
-    @{ t = 'Jetpack'; id = 'Create: addons > Jetpack'; marco = $true; item = 'create_jetpack:jetpack'; depois = 'Tanque de ar'; sub = 'Voo com ar'; d = @(
-        'O &ejetpack&r é feito a partir do tanque de ar de cobre, usa ar comprimido para voar e enche como o tanque normal. Aperte &eR&r no JEI para ver a receita.'
+    @{ t = 'Jetpack'; id = 'Create: addons > Jetpack'; marco = $true; opcional = $true; item = 'create_jetpack:jetpack'; depois = 'Tanque de ar'; sub = 'Voo com ar'; d = @(
+        '&cA receita pede um Elytra, do End.&r O &ejetpack&r é feito a partir do tanque de ar de cobre, usa ar comprimido para voar e enche como o tanque normal. Aperte &eR&r no JEI para ver a receita.'
         ''
         'Com o jetpack cheio no peito, segure &eEspaço&r no ar para subir e veja em &eControles&r a tecla do modo pairar.'
         ''
