@@ -215,6 +215,8 @@ pré-gerar o mundo).
 - Máquina caiu sem `stop`? Rode de novo nela: o mundo local é conferido, reparado se preciso e enviado no próximo `stop`.
 - Só use `iniciar.bat -Forcar` / `iniciar.command --forcar` em outra máquina se a original não tiver
   volta (perde o que mudou desde a última cópia que subiu: uns 10 minutos com o rclone, 30 sem ele).
+- A original voltou depois disso, ainda com o servidor aberto? Ao fechar, ela vê que a trava é de outra máquina, não envia o
+  mundo e guarda o dela em `server/world.conflito-<data>`.
 
 ## Segurança
 
