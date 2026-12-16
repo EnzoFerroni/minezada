@@ -498,12 +498,15 @@ function Avisar-Selo($motivo) {
 # da sessao atualizou ha poucos minutos: nao pausa a gravacao. So para o GitHub: copias no Drive enchiam a lixeira dele.
 # Se o PC cair, o proximo host baixa de la. Sem segredos/github.txt, nada.
 # Outro host assumiu (-Forcar) enquanto esta maquina estava sem internet: o mundo bom agora e o dele, e o daqui nao pode
-# ir por cima. Devolve o nome do outro; vazio se a trava e nossa ou sumiu.
-# shortcut: se o outro ja fechou, a trava sumiu e isto nao percebe; resolver com numero de sessao no bot (#242).
+# ir por cima. Se ele ja fechou, a trava sumiu, mas o ultimo-host.txt continua com o nome dele. Devolve o nome do
+# outro; vazio se ninguem assumiu.
 function Trava-Alheia {
     if (-not $sync) { return '' }
-    $d = "$(Get-Content (Join-Path $sync 'host.lock') -Raw -ErrorAction SilentlyContinue)".Trim()
-    if ($d -ne $eu) { $d } else { '' }
+    foreach ($f in 'host.lock', 'ultimo-host.txt') {
+        $d = "$(Get-Content (Join-Path $sync $f) -Raw -ErrorAction SilentlyContinue)".Trim()
+        if ($d -and $d -ne $eu) { return $d }
+    }
+    ''
 }
 
 function Foto-Github {
@@ -589,6 +592,9 @@ function Conferir-Pedido {
     try { $proc.StandardInput.WriteLine('stop') } catch { }
 }
 
+# Fica no Drive depois de fechar: quem abriu antes e volta sem internet ve que outro ja jogou (Trava-Alheia). Antes do
+# try: o finally ja le este arquivo.
+if ($sync) { Set-Content (Join-Path $sync 'ultimo-host.txt') $eu }
 Push-Location $server
 try {
     # 6. Rede: tuneis da Cloudflare e do playit. Quem esta nesta maquina entra por localhost; o resto, pelo tunel.

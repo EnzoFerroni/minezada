@@ -8,14 +8,14 @@ aqui="$(cd "$(dirname "$0")" && pwd)"
 raiz="$(cd "$aqui/../.." && pwd)"
 falhas=0
 
-# caso NOME: stop | ctrlc | janela | whitelist | foto | vazio | cheio | pedido | outro
+# caso NOME: stop | ctrlc | janela | whitelist | foto | vazio | cheio | pedido | outro | outro-fechou
 caso() {
   local nome="$1" t spid erro=""
   t="$(mktemp -d)"
   mkdir -p "$t/server/world" "$t/sync"
   echo mundo > "$t/server/world/level.dat"
   cp "$aqui/Servidor.java" "$t/server/"
-  echo teste > "$t/sync/host.lock"
+  echo teste > "$t/sync/host.lock"; echo teste > "$t/sync/ultimo-host.txt"
   mkdir -p "$t/bin"
   printf '#!/bin/sh\ncase "$*" in *sessao-atual*) sleep 3 ;; esac\nexec /bin/cp "$@"\n' > "$t/bin/cp"; chmod +x "$t/bin/cp"
   # Java que pula so o envio ao GitHub (o MundoDrive roda de verdade).
@@ -64,6 +64,8 @@ EOF
         printf 'stop\n' >> "$t/entrada" ;;
       # Outro host assumiu com --forcar: o mundo daqui nao vai por cima do dele, e a trava dele fica.
       outro) echo outro > "$t/sync/host.lock"; printf 'stop\n' >> "$t/entrada" ;;
+      # O outro assumiu e ja fechou: a trava sumiu e so o ultimo-host.txt conta.
+      outro-fechou) rm "$t/sync/host.lock"; echo outro > "$t/sync/ultimo-host.txt"; printf 'stop\n' >> "$t/entrada" ;;
       pedido) sleep 1.2; echo reiniciar > "$t/sync/pedido.txt" ;;
       vazio) ;;  # ninguem digita nada: o script desliga sozinho
       cheio) sleep 12; [ ! -f "$t/server/salvo" ] || touch "$t/desligou-cheio"; printf 'stop\n' >> "$t/entrada" ;;
@@ -77,8 +79,8 @@ EOF
     elif [ -f "$t/desligou-cheio" ]; then erro="desligou com alguem jogando"
     elif kill -0 "$(cat "$t/server/pid")" 2>/dev/null; then erro="o java continua rodando"
     elif [ ! -f "$t/fim" ]; then erro="o script nao terminou"
-    elif [ "$nome" = outro ]; then
-      if [ "$(cat "$t/sync/host.lock" 2>/dev/null)" != outro ]; then erro="soltou a trava do outro host"
+    elif [ "$nome" = outro ] || [ "$nome" = outro-fechou ]; then
+      if [ "$nome" = outro ] && [ "$(cat "$t/sync/host.lock" 2>/dev/null)" != outro ]; then erro="soltou a trava do outro host"
       elif [ -e "$t/sync/mundo.lista" ]; then erro="enviou o mundo por cima do outro host"
       elif ! [ -f "$(echo "$t"/server/world.conflito-*)/level.dat" ]; then erro="nao guardou o mundo daqui"
       fi
@@ -116,4 +118,5 @@ caso vazio
 caso cheio
 caso pedido
 caso outro
+caso outro-fechou
 [ $falhas -eq 0 ] || { echo "$falhas caso(s) falharam."; exit 1; }

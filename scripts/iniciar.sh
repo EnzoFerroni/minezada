@@ -186,6 +186,8 @@ main() {
   [ -n "$cf_pid$tunel_pid" ] || echo "AVISO: nenhum tunel conectou: so esta maquina consegue entrar (localhost)." >&2
   trap 'kill $tunel_pid $cf_pid 2>/dev/null || true' EXIT
 
+# Fica no Drive depois de fechar: quem abriu antes e volta sem internet ve que outro ja jogou (trava_alheia).
+[ -z "$SYNC_DIR" ] || echo "$eu" > "$SYNC_DIR/ultimo-host.txt"
 echo "Iniciando servidor com $RAM de RAM. Para desligar e salvar: digite 'stop', aperte Ctrl+C ou feche esta janela."
   # Flags do Aikar: coleta de lixo G1 ajustada para servidor de Minecraft (menos travadas).
   flags="-XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:+AlwaysPreTouch -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M -XX:G1ReservePercent=20 -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:InitiatingHeapOccupancyPercent=15 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1"
@@ -338,14 +340,18 @@ pausar_gravacao() {
 }
 
 # Outro host assumiu (--forcar) enquanto esta maquina estava sem internet: o mundo bom agora e o dele, e o daqui nao pode
-# ir por cima. Deixa o nome do outro em $outro; falha se a trava e nossa ou sumiu. Sem echo nem $(): no bash 3.2 do
+# ir por cima. Se ele ja fechou, a trava sumiu, mas o ultimo-host.txt continua com o nome dele. Deixa o nome em $outro;
+# falha se ninguem assumiu. Sem echo nem $(): no bash 3.2 do
 # macOS, um echo que falhou no console (servidor ja fechado) sai dentro do $() seguinte e estraga o nome.
-# shortcut: se o outro ja fechou, a trava sumiu e isto nao percebe; resolver com numero de sessao no bot (#242).
 trava_alheia() {
-  outro=""
-  { read -r outro < "${SYNC_DIR:-/nada}/host.lock"; } 2>/dev/null || true
-  outro="${outro//[[:space:]]/}"
-  [ -n "$outro" ] && [ "$outro" != "$eu" ]
+  local f
+  for f in host.lock ultimo-host.txt; do
+    outro=""
+    { read -r outro < "${SYNC_DIR:-/nada}/$f"; } 2>/dev/null || true
+    outro="${outro//[[:space:]]/}"
+    [ -z "$outro" ] || [ "$outro" = "$eu" ] || return 0
+  done
+  return 1
 }
 
 # Copia da sessao em server/.espelho: so o que mudou. Com rclone, sobe para o Drive a no maximo 2 MB/s, para nao tomar
