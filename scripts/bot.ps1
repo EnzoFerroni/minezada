@@ -12,6 +12,30 @@ if (-not $sync) { throw 'config.env sem SYNC_DIR.' }
 $log = Join-Path $root 'server\logs\bot.log'
 New-Item -ItemType Directory -Force (Split-Path $log) | Out-Null
 
+$lista = Join-Path $sync 'jogadores.txt'
+function Na-Lista($nick) { [bool](Select-String -Quiet -Pattern "^[^A-Za-z0-9_#]*$nick(\s|#|$)" -LiteralPath $lista) }
+# Nicks recusados pela whitelist nesta sessao do servidor e que nao estao no jogadores.txt (os 5 ultimos, com virgula).
+function Ler-Recusados($arquivo) {
+    if (-not (Test-Path -LiteralPath $lista)) { return '' }
+    $nicks = @(Select-String -LiteralPath $arquivo -ErrorAction SilentlyContinue -Pattern '^\[[^\]]*\] \[[^\]]*\] \[[^\]]*ServerLoginPacketListenerImpl[^\]]*\]: Disconnecting (\w{3,16}) \(.*\): You are not white-listed on this server!' |
+        ForEach-Object { $_.Matches[0].Groups[1].Value })
+    [array]::Reverse($nicks)
+    $vistos = @{}
+    (@($nicks | Where-Object { -not $vistos[$_] -and ($vistos[$_] = $true) -and -not (Na-Lista $_) }) | Select-Object -First 5) -join ','
+}
+# Grava no jogadores.txt quem o dono aprovou no Discord ("Nick" ou "Nick sem-original"). Nick que ja esta la nao muda.
+function Liberar-Aprovados($aprovados) {
+    if (-not $aprovados -or -not (Test-Path -LiteralPath $lista)) { return }
+    foreach ($linha in ($aprovados -split ',' | Where-Object { $_ -match '^[A-Za-z0-9_]{3,16}( sem-original)?$' })) {
+        if (Na-Lista ($linha -split ' ')[0]) { continue }
+        # Arquivo sem quebra no fim: o nick novo grudaria no ultimo. ASCII puro, entao o BOM e os acentos de antes ficam como estao.
+        $atual = [IO.File]::ReadAllText($lista)
+        [IO.File]::AppendAllText($lista, $(if ($atual -and -not $atual.EndsWith("`n")) { "`r`n" }) + "$linha`r`n")
+        Add-Content $log "$(Get-Date -Format s) aprovado no Discord: $linha"
+    }
+}
+if ($env:BOT_TESTE) { return }
+
 # PC voltou de uma queda com a trava ainda em nome dele: a sessao caiu sem stop, entao reabre o servidor (uma vez so).
 # Espera 3 min para o Drive sincronizar a trava e so abre se o tunel disser que nao ha servidor em outra maquina.
 $ligado = Get-Date
@@ -25,7 +49,9 @@ while ($true) {
         $jogadores = -1
         # Pronto = o servidor terminou de abrir (a porta abre antes do mundo carregar).
         $pronto = $false
+        $fora = ''
         if ($rodando) {
+            $fora = Ler-Recusados (Join-Path $root 'server\logs\latest.log')
             $pronto = [bool](Select-String -Quiet -Pattern '\]: Done \(' (Join-Path $root 'server\logs\latest.log') -ErrorAction SilentlyContinue)
             $ult = Select-String -Pattern '\]: There are (\d+) of a max' (Join-Path $root 'server\logs\latest.log') -ErrorAction SilentlyContinue | Select-Object -Last 1
             # So vale resposta de ate 200 s (o list vem a cada 2 min; sem ele a contagem velha nao serve). Hora do log = hora local.
@@ -48,7 +74,8 @@ while ($true) {
                 }
             }
         }
-        $r = Invoke-RestMethod "$($seg.URL)/host?nome=pc&rodando=$([int]$rodando)&pronto=$([int]$pronto)&jogadores=$jogadores" -Headers @{ Authorization = "Bearer $($seg.HOST_TOKEN)" } -TimeoutSec 20
+        $r = Invoke-RestMethod "$($seg.URL)/host?nome=pc&rodando=$([int]$rodando)&pronto=$([int]$pronto)&jogadores=$jogadores&fora=$fora" -Headers @{ Authorization = "Bearer $($seg.HOST_TOKEN)" } -TimeoutSec 20
+        Liberar-Aprovados $r.liberar
         if ($r.acao) { Add-Content $log "$(Get-Date -Format s) $($r.acao) pedido por $($r.quem)" }
         if ($r.acao -eq 'ligar' -and -not $rodando) {
             Start-Process powershell -ArgumentList '-ExecutionPolicy', 'Bypass', '-File', (Join-Path $root 'scripts\iniciar.ps1'), '-Auto'
