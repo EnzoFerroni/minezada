@@ -498,6 +498,22 @@ esperar_entrega() {
   die "O mundo nao chegou a tempo. Veja se o outro host desligou e se os dois Drives estao sincronizando (e com espaco)."
 }
 
+# A pasta do app tem um mundo mais novo que o do rclone? So depois de um stop em que o rclone falhou. mundo.dono diz de
+# qual sessao ele e: se o dono no remoto ja e outra, alguem assumiu depois e vale o remoto. O da pasta tambem tem jogo
+# novo, entao fica guardado em backups.
+pasta_mais_nova() {
+  local sessao="" guardado
+  [ "$SYNC_DIR/mundo.lista" -nt "$server/.espelho/mundo.lista" ] || return 1
+  { read -r sessao < "$SYNC_DIR/mundo.dono"; } 2>/dev/null || true
+  case "$sessao" in "" | "?") return 0 ;; esac
+  [ "$sessao" != "${dono_remoto%% *} ${dono_remoto##* }" ] || return 0
+  guardado="$SYNC_DIR/backups/conflito-$(date +%Y%m%d-%H%M%S)"
+  mkdir -p "$guardado" && mv "$SYNC_DIR/mundo" "$SYNC_DIR/mundo.lista" "$guardado/" && rm -f "$SYNC_DIR/mundo.dono" "$SYNC_DIR/mundo.sha256" \
+    || die "Nao consegui guardar o mundo de '${sessao% *}' em $guardado. Nao abri, para nao apagar."
+  echo "AVISO: '${sessao% *}' jogou sem o Drive e outro host assumiu depois. Vale o mundo do Drive; o de '${sessao% *}' ficou em $guardado" >&2
+  return 1
+}
+
 # Escolhe de onde vem o mundo (preenche origem; vazio = nenhum): mundo.tar.gz, ou a copia da sessao se for mais
 # nova (o ultimo host caiu antes do stop); sem mundo.tar.gz, o backup mais novo. A reserva no GitHub ganha se for
 # mais nova: pega o caso do host com Drive cheio, cujo envio nunca chega aqui.
@@ -505,8 +521,9 @@ escolher_mundo() {
   local estado="$SYNC_DIR/mundo.tar.gz" sessao="$SYNC_DIR/backups/sessao-atual.tar.gz" gh="$server/.mundo-github"
   local depois=0 id reset f
   origem=""
-  # Espelho do rclone (ja baixado para server/.espelho) ganha de tudo que esta na pasta do app.
-  if [ ${#rc[@]} -gt 0 ] && [ -f "$server/.espelho/mundo.lista" ]; then
+  # Espelho do rclone (ja baixado para server/.espelho) ganha do que esta na pasta do app. So perde para uma mundo.lista
+  # mais nova la: o ultimo stop foi sem internet para o rclone e o mundo seguiu pela pasta.
+  if [ ${#rc[@]} -gt 0 ] && [ -f "$server/.espelho/mundo.lista" ] && ! pasta_mais_nova; then
     origem="$server/.espelho/mundo.lista"
   # Espelho (mundo.lista) ganha do mundo.tar.gz de antes dele, se for mais novo.
   elif [ -f "$SYNC_DIR/mundo.lista" ] && { [ ! -f "$estado" ] || [ "$SYNC_DIR/mundo.lista" -nt "$estado" ]; }; then
@@ -611,7 +628,7 @@ enviar_mundo() {
     if medir "copia para o espelho" "${JAVA:-java}" "$drive" enviar "$server" "$server/.espelho" && medir "envio ao Drive" enviar_rclone; then
       ok=1
       # O espelho antigo do app do Drive sai: a copia certa agora e a minezada-mundo.
-      rm -rf "$SYNC_DIR/mundo" "$SYNC_DIR/mundo.lista" "$SYNC_DIR/mundo.sha256"
+      rm -rf "$SYNC_DIR/mundo" "$SYNC_DIR/mundo.lista" "$SYNC_DIR/mundo.sha256" "$SYNC_DIR/mundo.dono"
     else
       if trava_alheia; then guardar_conflito; return 0; fi
       echo "AVISO: o rclone falhou; enviando pela pasta do app do Drive." >&2
@@ -620,6 +637,8 @@ enviar_mundo() {
   [ $ok -eq 1 ] || echo "Enviando mundo para a pasta sincronizada..."
   if [ $ok -eq 1 ] || { medir "copia para a pasta do Drive" "${JAVA:-java}" "$drive" enviar "$server" "$SYNC_DIR" \
       && sha256 "$SYNC_DIR/mundo.lista" > "$SYNC_DIR/mundo.sha256"; }; then
+    # Nome e id da sessao que gravou na pasta do app (pasta_mais_nova).
+    [ $ok -eq 1 ] || awk '{print $1 (NF > 1 ? " " $NF : "")}' "$server/.dono-visto" > "$SYNC_DIR/mundo.dono" 2>/dev/null || true
     # O mundo.tar.gz de antes do espelho vira backup (o Drive so renomeia); sessao-atual e de versoes antigas.
     mkdir -p "$SYNC_DIR/backups"
     [ ! -f "$SYNC_DIR/mundo.tar.gz" ] \
@@ -730,6 +749,7 @@ iniciar_tunel() {
 }
 
 # Link da pasta minezada no Drive: quem nao tem acesso ve o botao "Solicitar acesso".
+dono_remoto=""  # dono do mundo no remoto (ler_dono)
 drive_url="https://drive.google.com/drive/folders/1Kw45U0B-b906dnDsUH8bLy9nDg7HfWzh"
 rc=()  # comando do rclone (preparar_rclone); vazio = mundo pelo app do Drive
 
