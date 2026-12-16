@@ -26,11 +26,11 @@ try {
     ))
     $env:BOT_TESTE = '1'
     . (Join-Path $tmp 'scripts/bot.ps1')
-    Confere 'recusados: sem repetir, sem quem esta na lista, sem chat' 'Novo_1,Novo_2' (Ler-Recusados $logTeste)
-    Liberar-Aprovados 'Novo_1,Novo_2 sem-original,dono sem-original,Mau op,$(x),ab'
+    Confere 'recusados: sem repetir, sem quem esta na lista, sem chat' 'Novo_1,Novo_2' (Ler-Recusado $logTeste)
+    Liberar-Aprovado 'Novo_1,Novo_2 sem-original,dono sem-original,Mau op,$(x),ab'
     Confere 'aprovados no fim, lista de antes igual' "$antes`r`nNovo_1`r`nNovo_2 sem-original`r`n" ([IO.File]::ReadAllText($arquivo))
-    Confere 'aprovado sai dos recusados' '' (Ler-Recusados $logTeste)
-    Liberar-Aprovados ''
+    Confere 'aprovado sai dos recusados' '' (Ler-Recusado $logTeste)
+    Liberar-Aprovado ''
     Confere 'resposta vazia nao muda a lista' 6 (@(Get-Content $arquivo).Count)
 } finally {
     Remove-Item Env:BOT_TESTE -ErrorAction SilentlyContinue

@@ -15,7 +15,7 @@ New-Item -ItemType Directory -Force (Split-Path $log) | Out-Null
 $lista = Join-Path $sync 'jogadores.txt'
 function Na-Lista($nick) { [bool](Select-String -Quiet -Pattern "^[^A-Za-z0-9_#]*$nick(\s|#|$)" -LiteralPath $lista) }
 # Nicks recusados pela whitelist nesta sessao do servidor e que nao estao no jogadores.txt (os 5 ultimos, com virgula).
-function Ler-Recusados($arquivo) {
+function Ler-Recusado($arquivo) {
     if (-not (Test-Path -LiteralPath $lista)) { return '' }
     $nicks = @(Select-String -LiteralPath $arquivo -ErrorAction SilentlyContinue -Pattern '^\[[^\]]*\] \[[^\]]*\] \[[^\]]*ServerLoginPacketListenerImpl[^\]]*\]: Disconnecting (\w{3,16}) \(.*\): You are not white-listed on this server!' |
         ForEach-Object { $_.Matches[0].Groups[1].Value })
@@ -24,7 +24,7 @@ function Ler-Recusados($arquivo) {
     (@($nicks | Where-Object { -not $vistos[$_] -and ($vistos[$_] = $true) -and -not (Na-Lista $_) }) | Select-Object -First 5) -join ','
 }
 # Grava no jogadores.txt quem o dono aprovou no Discord ("Nick" ou "Nick sem-original"). Nick que ja esta la nao muda.
-function Liberar-Aprovados($aprovados) {
+function Liberar-Aprovado($aprovados) {
     if (-not $aprovados -or -not (Test-Path -LiteralPath $lista)) { return }
     foreach ($linha in ($aprovados -split ',' | Where-Object { $_ -match '^[A-Za-z0-9_]{3,16}( sem-original)?$' })) {
         if (Na-Lista ($linha -split ' ')[0]) { continue }
@@ -51,7 +51,7 @@ while ($true) {
         $pronto = $false
         $fora = ''
         if ($rodando) {
-            $fora = Ler-Recusados (Join-Path $root 'server\logs\latest.log')
+            $fora = Ler-Recusado (Join-Path $root 'server\logs\latest.log')
             $pronto = [bool](Select-String -Quiet -Pattern '\]: Done \(' (Join-Path $root 'server\logs\latest.log') -ErrorAction SilentlyContinue)
             $ult = Select-String -Pattern '\]: There are (\d+) of a max' (Join-Path $root 'server\logs\latest.log') -ErrorAction SilentlyContinue | Select-Object -Last 1
             # So vale resposta de ate 200 s (o list vem a cada 2 min; sem ele a contagem velha nao serve). Hora do log = hora local.
@@ -75,7 +75,7 @@ while ($true) {
             }
         }
         $r = Invoke-RestMethod "$($seg.URL)/host?nome=pc&rodando=$([int]$rodando)&pronto=$([int]$pronto)&jogadores=$jogadores&fora=$fora" -Headers @{ Authorization = "Bearer $($seg.HOST_TOKEN)" } -TimeoutSec 20
-        Liberar-Aprovados $r.liberar
+        Liberar-Aprovado $r.liberar
         if ($r.acao) { Add-Content $log "$(Get-Date -Format s) $($r.acao) pedido por $($r.quem)" }
         if ($r.acao -eq 'ligar' -and -not $rodando) {
             Start-Process powershell -ArgumentList '-ExecutionPolicy', 'Bypass', '-File', (Join-Path $root 'scripts\iniciar.ps1'), '-Auto'
