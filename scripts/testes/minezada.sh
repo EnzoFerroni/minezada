@@ -109,6 +109,7 @@ hud() { # nome, config inicial
   (cd "$n" && MINEZADA_SEM_PACKWIZ=1 INST_JAVA=/nada /bin/bash minezada.sh) > /dev/null
   grep -o '"keys": *"[^"]*"' "$n/config/minihud.json" | cut -d'"' -f4 | tr '\n' ' '
 }
+# shellcheck disable=SC2034  # usada dentro do confere
 fab='{ "Generic": { "mainRenderingToggle": { "enabled": false, "hotkey": { "keys": "H" } }, "openConfigGui": { "keys": "H,C" } } }'
 confere "BoccHUD: tecla de fabrica muda" '[ "$(hud fabrica "$fab")" = "F6 F8 " ]'
 confere "BoccHUD: tecla escolhida fica" '[ "$(hud escolhida "$(printf %s "$fab" | sed s/\"H\"/\"J\"/)")" = "J F8 " ]'
