@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "tconstruct:manyullyn_ingot" }
 	id: "3DA0A5246288DA62"
-	order_index: 50
+	order_index: 48
 	quest_links: [
 		{ id: "5EB9F9391DC58261", linked_quest: "14BB48FACB3E222F", x: 2d, y: 0d }
 	]

@@ -6,37 +6,6 @@
         ''
         'Quando terminar de ler, clique em &aConcluir&r.'
     ); p = 'minecraft:bucket'; n = 1 }
-    @{ t = 'Carpa no balde'; marco = $true; depois = 'Safári'; sub = 'Critters and Companions'; d = @(
-        'O &eCritters and Companions&r traz bichos pequenos: carpas, lontras, joaninhas, caracóis e pandas-vermelhos.'
-        ''
-        'A &eCarpa Koi&r vive na água. Com um &eBalde&r de água na mão, clique com o botão direito nela.'
-        ''
-        'Objetivo: 1 Balde com Carpa Koi.'
-    ); item = 'crittersandcompanions:koi_fish_bucket'; p = 'minecraft:bucket'; n = 1 }
-    @{ t = 'Coelho-do-mar'; depois = 'Carpa no balde'; d = @(
-        'A &eLebre-do-mar&r é um bichinho aquático. Com um &eBalde&r de água na mão, clique com o botão direito nela.'
-        ''
-        'Objetivo: 1 Balde com Lebre-do-mar.'
-    ); item = 'crittersandcompanions:sea_bunny_bucket' }
-    @{ t = 'Pérola'; depois = 'Coelho-do-mar'; d = @(
-        'A &ePérola&r é um item do Critters and Companions. Ela serve para fazer colares de pérolas.'
-        ''
-        'Não achou? Aperte &eU&r na pérola, no JEI, para ver de onde ela vem.'
-        ''
-        'Objetivo: 1 Pérola.'
-    ); item = 'crittersandcompanions:pearl' }
-    @{ t = 'Guia de seda'; depois = 'Pérola'; d = @(
-        'A &eGuia de Seda&r leva um bicho domesticado pela coleira, como uma guia comum.'
-        ''
-        'Aperte &eR&r no item para ver a receita.'
-        ''
-        'Objetivo: 1 Guia de Seda.'
-    ); item = 'crittersandcompanions:silk_lead' }
-    @{ t = 'Chapéu de bolota'; depois = 'Guia de seda'; opcional = $true; d = @(
-        'O &eChapéu de Bolota&r só enfeita a cabeça. Aperte &eR&r no item para ver a receita.'
-        ''
-        'Objetivo: 1 Chapéu de Bolota.'
-    ); item = 'crittersandcompanions:acorn_hat' }
     @{ t = 'Quadro de recompensas'; marco = $true; depois = 'Safári'; sub = 'Let''s Do Wilder Nature'; d = @(
         'O &eWilder Nature&r traz bisões, cervos, corujas, guaxinins, pinguins e mais.'
         ''
@@ -67,13 +36,6 @@
         ''
         'Objetivo: 1 Capa de Pele.'
     ); item = 'wildernature:fur_cloak' }
-    @{ t = 'Trufa'; depois = 'Quadro de recompensas'; opcional = $true; d = @(
-        'A &eTrufa&r tem relação com os &eJavalis&r: o contrato Caçador de Trufas pede para caçar 6 javalis.'
-        ''
-        'Aperte &eU&r na trufa, no JEI, para ver de onde ela vem.'
-        ''
-        'Objetivo: 1 Trufa.'
-    ); item = 'wildernature:truffle' }
     @{ t = 'Dinossauros'; marco = $true; depois = 'Safári'; sub = 'Archie''s Dinosaurs'; d = @(
         'Os dinossauros do &eArchie''s Dinosaurs&r vivem em biomas certos. O &eTherimoss&r aparece na &eSelva&r.'
         ''
@@ -105,12 +67,7 @@
         ''
         'Objetivo: derrotar um Sculkraptor.'
     ); conquista = 'ec_ad:kill_sculkraptor' }
-    @{ t = 'Beija-flor'; marco = $true; depois = 'Safári'; sub = 'Alex''s Mobs'; d = @(
-        'Dois &eBeija-Flores&r procriam quando você dá flores para os dois.'
-        ''
-        'Objetivo: criar um filhote de beija-flor.'
-    ); conquista = 'alexsmobs:alexsmobs/breed_hummingbird'; p = 'minecraft:tropical_fish'; n = 8 }
-    @{ t = 'Camarão-louva-a-deus'; depois = 'Beija-flor'; d = @(
+    @{ t = 'Camarão-louva-a-deus'; depois = 'Animais e pets > Beija-flor'; d = @(
         'O &eCamarão-Louva-a-Deus&r é domado com &ePeixes Tropicais&r, em várias alimentações.'
         ''
         'Objetivo: domar um Camarão-Louva-a-Deus.'

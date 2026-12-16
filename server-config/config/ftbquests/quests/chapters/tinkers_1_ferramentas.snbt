@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "tconstruct:pickaxe" }
 	id: "3B4791ECC714DD92"
-	order_index: 49
+	order_index: 47
 	quest_links: [ ]
 	quests: [
 		{

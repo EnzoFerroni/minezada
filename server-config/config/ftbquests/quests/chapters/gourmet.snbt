@@ -5,7 +5,7 @@
 	group: "694A51B9FC42FD86"
 	icon: { id: "minecraft:cake" }
 	id: "111A41E1ACDC4A89"
-	order_index: 69
+	order_index: 67
 	quest_links: [ ]
 	quests: [
 		{

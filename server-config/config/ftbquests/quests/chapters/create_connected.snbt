@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "create_connected:kinetic_battery" }
 	id: "33853DA4A52C53AD"
-	order_index: 38
+	order_index: 36
 	quest_links: [
 		{ id: "1E1A7ABFEF9C4ECA", linked_quest: "59BFFC947AD5A0F2", x: 6d, y: 3d }
 	]

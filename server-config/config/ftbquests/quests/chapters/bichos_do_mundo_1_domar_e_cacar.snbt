@@ -5,7 +5,7 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "crittersandcompanions:koi_fish" }
 	id: "52E20992E3F1267A"
-	order_index: 19
+	order_index: 20
 	quest_links: [ ]
 	quests: [
 		{
@@ -15,52 +15,7 @@
 			size: 1.5d
 			tasks: [{ id: "403E894FC2C3CF9B", type: "checkmark" }]
 			x: 0d
-			y: 0d
-		}
-		{
-			dependencies: ["11717F7E6DBA17ED"]
-			id: "59FE0C61F3CCDDD0"
-			rewards: [{ id: "2B65FE924619DE38", type: "xp", xp: 75 }, { id: "290A5D478D9B3493", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "3EC22A901730A9BD", item: { count: 1, id: "minecraft:bucket" }, type: "item" }]
-			shape: "gear"
-			size: 1.5d
-			tasks: [{ id: "66FB6DDEFA24D0C3", item: { count: 1, id: "crittersandcompanions:koi_fish_bucket" }, type: "item" }]
-			x: 2d
-			y: 0d
-			hide_dependency_lines: true
-		}
-		{
-			dependencies: ["59FE0C61F3CCDDD0"]
-			id: "5C55071B1E50454F"
-			rewards: [{ id: "228495DEC5ED828B", type: "xp", xp: 15 }]
-			tasks: [{ id: "3DC78732B6BE9AF2", item: { count: 1, id: "crittersandcompanions:sea_bunny_bucket" }, type: "item" }]
-			x: 4d
-			y: 0d
-		}
-		{
-			dependencies: ["5C55071B1E50454F"]
-			id: "27BE60D46F513F67"
-			rewards: [{ id: "72E27BB5C61E509E", type: "xp", xp: 15 }]
-			tasks: [{ id: "7D83FCE31C9DDA99", item: { count: 1, id: "crittersandcompanions:pearl" }, type: "item" }]
-			x: 6d
-			y: 0d
-		}
-		{
-			dependencies: ["27BE60D46F513F67"]
-			id: "12A22F5FD487C0A6"
-			rewards: [{ id: "6AFB02C453E963DA", type: "xp", xp: 15 }]
-			tasks: [{ id: "3185CCAF288EE599", item: { count: 1, id: "crittersandcompanions:silk_lead" }, type: "item" }]
-			x: 8d
-			y: 0d
-		}
-		{
-			dependencies: ["12A22F5FD487C0A6"]
-			id: "79ACD34CDB42EC61"
-			rewards: [{ id: "08AFA5EB2F27A3F6", type: "xp", xp: 15 }]
-			shape: "circle"
-			optional: true
-			tasks: [{ id: "7333BD9045F3FE3A", item: { count: 1, id: "crittersandcompanions:acorn_hat" }, type: "item" }]
-			x: 10d
-			y: 0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["11717F7E6DBA17ED"]
@@ -71,8 +26,7 @@
 			min_width: 220
 			tasks: [{ id: "3D0C0C7318ABA30F", item: { count: 1, id: "wildernature:bounty_board" }, type: "item" }]
 			x: 2d
-			y: 2.75d
-			hide_dependency_lines: true
+			y: 0d
 		}
 		{
 			dependencies: ["061A17F495C56EAC"]
@@ -80,7 +34,7 @@
 			rewards: [{ id: "48BD8A38DC08C109", type: "xp", xp: 15 }]
 			tasks: [{ id: "0B2469C2D4C75A98", item: { count: 1, id: "wildernature:venison" }, type: "item" }]
 			x: 4d
-			y: 3.5d
+			y: 0d
 		}
 		{
 			dependencies: ["12843FAB97AE19B0"]
@@ -88,7 +42,7 @@
 			rewards: [{ id: "07BC65AC6566500C", type: "xp", xp: 15 }]
 			tasks: [{ id: "3ADE55370A127908", item: { count: 1, id: "wildernature:blunderbuss" }, type: "item" }]
 			x: 6d
-			y: 3.5d
+			y: 0d
 		}
 		{
 			dependencies: ["7FFB36EC4E5A15E2"]
@@ -96,17 +50,7 @@
 			rewards: [{ id: "55A53FAE0836160D", type: "xp", xp: 15 }]
 			tasks: [{ id: "6A70EB550443BDBA", item: { count: 1, id: "wildernature:fur_cloak" }, type: "item" }]
 			x: 8d
-			y: 3.5d
-		}
-		{
-			dependencies: ["061A17F495C56EAC"]
-			id: "46AEE289C78AB285"
-			rewards: [{ id: "6CBA39952D7FB1DA", type: "xp", xp: 15 }]
-			shape: "circle"
-			optional: true
-			tasks: [{ id: "406CEC4FBD1A4E9F", item: { count: 1, id: "wildernature:truffle" }, type: "item" }]
-			x: 4d
-			y: 2d
+			y: 0d
 		}
 		{
 			dependencies: ["11717F7E6DBA17ED"]
@@ -116,8 +60,7 @@
 			size: 1.5d
 			tasks: [{ advancement: "ec_ad:spot_therimoss", criterion: "", id: "1ACFBBC43018ED16", type: "advancement" }]
 			x: 2d
-			y: 5.5d
-			hide_dependency_lines: true
+			y: 1.5d
 		}
 		{
 			dependencies: ["0EC0DAF679D03C91"]
@@ -125,7 +68,7 @@
 			rewards: [{ id: "1294CCCEF9E9F429", type: "xp", xp: 15 }]
 			tasks: [{ advancement: "ec_ad:tame_lushsaur", criterion: "", id: "552B4469B35B13D2", type: "advancement" }]
 			x: 4d
-			y: 5.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["29FACC2E6DA5A95D"]
@@ -133,7 +76,7 @@
 			rewards: [{ id: "002717D93E7A33F9", type: "xp", xp: 15 }]
 			tasks: [{ advancement: "ec_ad:spot_coralosaur", criterion: "", id: "1D461DAA947F0D1E", type: "advancement" }]
 			x: 6d
-			y: 5.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["17102C76A11A184F"]
@@ -141,7 +84,7 @@
 			rewards: [{ id: "4441E416ADBFE000", type: "xp", xp: 15 }]
 			tasks: [{ advancement: "ec_ad:spot_obsidiceratops", criterion: "", id: "56B7CF9E93E122EB", type: "advancement" }]
 			x: 8d
-			y: 5.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["33F333A9982ABB11"]
@@ -151,34 +94,22 @@
 			optional: true
 			tasks: [{ advancement: "ec_ad:kill_sculkraptor", criterion: "", id: "242096F095ED8EEC", type: "advancement" }]
 			x: 10d
-			y: 5.5d
+			y: 1.5d
 		}
 		{
-			dependencies: ["11717F7E6DBA17ED"]
-			id: "43FC286F6B2E036D"
-			rewards: [{ id: "4ED4CF0D19BFCCC0", type: "xp", xp: 75 }, { id: "43ECE45A09FF5ABE", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "0D5F57887CBEA239", item: { count: 8, id: "minecraft:tropical_fish" }, type: "item" }]
-			shape: "gear"
-			size: 1.5d
-			tasks: [{ advancement: "alexsmobs:alexsmobs/breed_hummingbird", criterion: "", id: "7BE5A2A744FB697A", type: "advancement" }]
-			x: 2d
-			y: 7.5d
-			hide_dependency_lines: true
-		}
-		{
-			dependencies: ["43FC286F6B2E036D"]
 			id: "37B64CFBC5A3E7B9"
 			rewards: [{ id: "7D491FA43B9B9D1C", type: "xp", xp: 15 }]
 			tasks: [{ advancement: "alexsmobs:alexsmobs/tame_mantis_shrimp", criterion: "", id: "78C0642203B8F5C1", type: "advancement" }]
-			x: 4d
-			y: 7.5d
+			x: 0d
+			y: 5d
 		}
 		{
 			dependencies: ["37B64CFBC5A3E7B9"]
 			id: "7E70444407EFCE7A"
 			rewards: [{ id: "496841C3D3B1F1C7", type: "xp", xp: 15 }]
 			tasks: [{ advancement: "alexsmobs:alexsmobs/tame_warped_toad", criterion: "", id: "04572EB18E6ECB5A", type: "advancement" }]
-			x: 6d
-			y: 7.5d
+			x: 2d
+			y: 5d
 		}
 		{
 			dependencies: ["7E70444407EFCE7A"]
@@ -187,8 +118,8 @@
 			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "alexsmobs:alexsmobs/crocodile_chestplate", criterion: "", id: "03572357620097D0", type: "advancement" }]
-			x: 8d
-			y: 7.5d
+			x: 4d
+			y: 5d
 		}
 		{
 			dependencies: ["11717F7E6DBA17ED"]
@@ -198,8 +129,7 @@
 			size: 1.5d
 			tasks: [{ advancement: "dmr:find_egg", criterion: "", id: "1D0121859BE8D9FE", type: "advancement" }]
 			x: 2d
-			y: 9.5d
-			hide_dependency_lines: true
+			y: 3d
 		}
 		{
 			dependencies: ["1A17A240C903B661"]
@@ -209,7 +139,7 @@
 			optional: true
 			tasks: [{ advancement: "dmr:hatch_5_dragon_eggs", criterion: "", id: "020B0E7C924B069D", type: "advancement" }]
 			x: 4d
-			y: 9.5d
+			y: 3d
 		}
 	]
 }

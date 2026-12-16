@@ -15,13 +15,6 @@
         ''
         'Clique em &aConcluir&r.'
     ) }
-    @{ t = 'Fornalha rápida'; depois = 'Minerar em bloco'; sub = 'Iron Furnaces'; d = @(
-        'A &eFornalha de Ferro&r é uma fornalha mais rápida que a comum. Ela leva lingotes de ferro e uma fornalha comum: aperte &eR&r no item para ver a receita.'
-        ''
-        'Dá para subir de nível: existem fornalhas de ouro, diamante, esmeralda, obsidiana, cristal e netherita. Cada subida usa um &eAprimoramento&r (por exemplo &eAprimoramento de Fornalha de Pedra para Ferro&r): segure o item e clique com o botão direito &eagachado&r na fornalha.'
-        ''
-        'Objetivo: fazer a Fornalha de Ferro.'
-    ); item = 'ironfurnaces:iron_furnace' }
     @{ t = 'Altura dos minérios'; depois = 'Minerar em bloco'; mod = @('just-enough-resources-jer'); sub = 'Just Enough Resources'; d = @(
         'No JEI, aperte &eU&r em cima de um minério: aparecem as abas do &eJust Enough Resources&r. A aba de geração do mundo mostra &aem que altura o minério aparece&r.'
         ''
@@ -62,32 +55,6 @@
         ''
         'Clique em &aConcluir&r.'
     ) }
-    @{ t = 'Saco de dormir'; depois = 'Minerar em bloco'; sub = 'Comforts'; d = @(
-        'O &esaco de dormir&r serve para dormir fora de casa. Receita: 3 lãs brancas em coluna na mesa de trabalho. Dá para tingir com corante.'
-        ''
-        'O mod também tem a &erede de dormir&r (&ePano de Rede&r). Aperte &eU&r nos itens para ver o uso.'
-        ''
-        'Objetivo: fazer o saco de dormir.'
-    ); item = 'comforts:sleeping_bag_white' }
-    @{ t = 'Zoom'; depois = 'Minerar em bloco'; mod = @('ok-zoomer'); sub = 'Ok Zoomer'; d = @(
-        'O &eOk Zoomer&r dá zoom. Procure a tecla na categoria &eZoom&r em &eOpções > Controles&r. Neste pack ela costuma ser &eC&r.'
-        ''
-        'Segure a tecla para aproximar e role o mouse para ajustar.'
-        ''
-        'Clique em &aConcluir&r.'
-    ) }
-    @{ t = 'Tocha na mão'; depois = 'Minerar em bloco'; sub = 'Sodium Dynamic Lights'; d = @(
-        'O &eSodium Dynamic Lights&r faz itens que brilham iluminarem o ambiente enquanto estão na sua mão: segure uma &etocha&r e o lugar fica claro. Bom para explorar caverna sem pôr tocha em todo lugar.'
-        ''
-        'Objetivo: 16 tochas.'
-    ); item = 'minecraft:torch'; q = 16 }
-    @{ t = 'Baús de saque'; depois = 'Minerar em bloco'; sub = 'Lootr'; d = @(
-        'Os baús de saque de estruturas (masmorras, templos, vilas) são do &eLootr&r: cada jogador tem o &aseu próprio saque&r. Todo mundo pode abrir o mesmo baú e ganhar itens.'
-        ''
-        'Esses baús não quebram (o jogo avisa na tela). Os que você ainda não abriu soltam partículas.'
-        ''
-        'Clique em &aConcluir&r.'
-    ) }
     @{ t = 'Trocar ofertas do aldeão'; depois = 'Minerar em bloco'; mod = @('trade-cycling'); opcional = $true; sub = 'Trade Cycling'; d = @(
         'Aldeão com ofertas ruins? Na tela de troca tem o botão &eAlterar Trocas&r, que sorteia ofertas novas. Também existe uma tecla com o mesmo nome em &eOpções > Controles&r.'
         ''
@@ -121,45 +88,4 @@
         ''
         'Objetivo: fazer a Picareta de Netherita-Diamante.'
     ); item = 'advancednetherite:netherite_diamond_pickaxe' }
-    @{ t = 'Construção gigante'; depois = 'Minerar em bloco'; opcional = $true; sub = 'Building Gadgets'; d = @(
-        'O &eDispositivo de Construção&r coloca vários blocos de uma vez, e o gadget de cópia copia e cola construções (botões &eCopiar&r e &eColar&r).'
-        ''
-        'Eles gastam energia (FE): sem energia, o jogo avisa &eDispositivo sem energia!&r. A tecla &eAlternar Modos&r muda o modo.'
-        ''
-        'Receita: ferro, lápis-lazúli, redstone e diamante. Aperte &eR&r para ver.'
-        ''
-        'Objetivo: fazer o Dispositivo de Construção.'
-    ); item = 'buildinggadgets2:gadget_building' }
-    @{ t = 'Bancada que mostra'; depois = 'Minerar em bloco'; mod = @('visual-workbench'); sub = 'Visual Workbench'; d = @(
-        'No &eVisual Workbench&r, os itens que você coloca na &emesa de trabalho&r ficam guardados dentro dela e aparecem em cima.'
-        ''
-        'Objetivo: fazer uma mesa de trabalho.'
-    ); item = 'minecraft:crafting_table' }
-    @{ t = 'Atravessar a grama'; depois = 'Minerar em bloco'; mod = @('cut-through'); sub = 'Cut Through'; d = @(
-        'O &eCut Through&r deixa você &eatacar bichos atrás de blocos transparentes&r, como grama alta, sem quebrar o bloco.'
-        ''
-        'Clique em &aConcluir&r.'
-    ) }
-    @{ t = 'Folhas somem'; depois = 'Minerar em bloco'; mod = @('leaves-be-gone'); sub = 'Leaves Be Gone'; d = @(
-        'Corte o tronco de uma árvore: as &efolhas&r somem rápido, sem esperar elas apodrecerem.'
-        ''
-        'Corte uma árvore inteira e clique em &aConcluir&r.'
-    ) }
-    @{ t = 'Clique através da grama'; depois = 'Minerar em bloco'; mod = @('reach-behind'); sub = 'Reach Behind'; d = @(
-        'O &eReach Behind&r faz o clique &aatravessar&r decorações (como placas e itens colocados) e acertar o bloco de trás.'
-        ''
-        'Teste em uma placa ou moldura e clique em &aConcluir&r.'
-    ) }
-    @{ t = 'Onde eu morri'; depois = 'Minerar em bloco'; mod = @('death-finder'); sub = 'Death Finder'; d = @(
-        'A mensagem de morte no chat mostra as &ecoordenadas&r do lugar onde você morreu (&eDeath Finder&r). Anote ou copie.'
-        ''
-        'Seus itens ficam no chão e somem depois de 5 minutos: volte rápido.'
-        ''
-        'Clique em &aConcluir&r.'
-    ) }
-    @{ t = 'Barco e cama'; depois = 'Minerar em bloco'; mod = @('boat-break-fix', 'better-beds'); opcional = $true; sub = 'Correções pequenas'; d = @(
-        'O &ebarco&r não quebra mais ao cair de certas alturas (&eBoat Break Fix&r), e as &ecamas&r ficam desenhadas como blocos, sem custo de desempenho (&eBetter Beds&r).'
-        ''
-        'Nada para fazer: só saber. Clique em &aConcluir&r.'
-    ) }
 ) }

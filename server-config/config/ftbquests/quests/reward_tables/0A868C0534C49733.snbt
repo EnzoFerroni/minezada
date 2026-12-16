@@ -2,7 +2,7 @@
 	id: "0A868C0534C49733"
 	loot_crate: { color: 16755200, drops: { boss: 0, monster: 0, passive: 0 }, glow: true, item_name: "Sacola lendária: Aventura", string_id: "minezada_aventura_lendaria_4" }
 	loot_size: 1
-	order_index: 8
+	order_index: 7
 	rewards: [
 		{ count: 1, id: "272D3385503CAC5C", item: { count: 1, id: "minecraft:netherite_ingot" }, weight: 10.0f }
 		{ count: 2, id: "2025B14D1C658DB5", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, weight: 10.0f }

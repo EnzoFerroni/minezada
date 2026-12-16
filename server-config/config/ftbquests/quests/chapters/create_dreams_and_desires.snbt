@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "dndesires:freezing_sail" }
 	id: "04C95C2C32D64E3D"
-	order_index: 42
+	order_index: 40
 	quest_links: [ ]
 	quests: [
 		{

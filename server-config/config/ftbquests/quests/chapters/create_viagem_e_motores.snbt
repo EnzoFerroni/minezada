@@ -5,7 +5,7 @@
 	group: "75C4FBF5BDDE1148"
 	icon: { id: "create_hypertube:hypertube" }
 	id: "61EF0E66FA2FC31A"
-	order_index: 41
+	order_index: 39
 	quest_links: [ ]
 	quests: [
 		{

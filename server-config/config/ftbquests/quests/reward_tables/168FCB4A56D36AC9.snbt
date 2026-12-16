@@ -2,7 +2,7 @@
 	id: "168FCB4A56D36AC9"
 	loot_crate: { color: 14211288, drops: { boss: 0, monster: 0, passive: 0 }, glow: false, item_name: "Sacola comum: Começo", string_id: "minezada_comeco_comum_2" }
 	loot_size: 2
-	order_index: 11
+	order_index: 10
 	rewards: [
 		{ count: 16, id: "4DCA7272DBA38342", item: { count: 1, id: "minecraft:torch" }, weight: 10.0f }
 		{ count: 8, id: "2285A3AD1FA912BA", item: { count: 1, id: "minecraft:bread" }, weight: 10.0f }

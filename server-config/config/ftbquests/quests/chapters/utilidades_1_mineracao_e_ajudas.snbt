@@ -5,7 +5,7 @@
 	group: "2A64FDD2182C23F1"
 	icon: { id: "ironfurnaces:iron_furnace" }
 	id: "6DE8CFFE1B0FFFF7"
-	order_index: 7
+	order_index: 14
 	quest_links: [ ]
 	quests: [
 		{
@@ -16,7 +16,7 @@
 			min_width: 220
 			tasks: [{ id: "735F67D993217F60", type: "checkmark" }]
 			x: 0d
-			y: 4.5d
+			y: 2.25d
 		}
 		{
 			dependencies: ["722272C94722AFAA"]
@@ -29,19 +29,10 @@
 		}
 		{
 			dependencies: ["722272C94722AFAA"]
-			id: "12740543A98D8EE8"
-			rewards: [{ id: "1CC7EE21D3670670", type: "xp", xp: 30 }]
-			tasks: [{ id: "3B33E2FF5F5F300E", item: { count: 1, id: "ironfurnaces:iron_furnace" }, type: "item" }]
-			x: 3.5d
-			y: 0d
-			hide_dependency_lines: true
-		}
-		{
-			dependencies: ["722272C94722AFAA"]
 			id: "44105CAAA94EC834"
 			rewards: [{ id: "54167C3AA2C4FE5F", type: "xp", xp: 30 }]
 			tasks: [{ id: "12A5A0CF85C97526", type: "checkmark" }]
-			x: 5d
+			x: 3.5d
 			y: 0d
 			hide_dependency_lines: true
 		}
@@ -53,7 +44,7 @@
 			size: 1.5d
 			tasks: [{ id: "3FCAF7953BC0BD44", type: "checkmark" }]
 			x: 2d
-			y: 6.75d
+			y: 2.25d
 		}
 		{
 			dependencies: ["099B8BCABBD120A7"]
@@ -61,7 +52,7 @@
 			rewards: [{ id: "5F8D11117D9E57B5", type: "xp", xp: 30 }]
 			tasks: [{ id: "5395EA3EC42A65FB", type: "checkmark" }]
 			x: 4d
-			y: 6d
+			y: 1.5d
 		}
 		{
 			dependencies: ["099B8BCABBD120A7"]
@@ -70,7 +61,7 @@
 			min_width: 220
 			tasks: [{ id: "4A9E1BFFE2AEAA29", type: "checkmark" }]
 			x: 4d
-			y: 7.5d
+			y: 3d
 		}
 		{
 			dependencies: ["1DDA765ED69053FE"]
@@ -78,7 +69,7 @@
 			rewards: [{ id: "2D9FA4DC86061B0C", type: "xp", xp: 30 }]
 			tasks: [{ id: "3A8776983A773040", type: "checkmark" }]
 			x: 6d
-			y: 7.5d
+			y: 3d
 		}
 		{
 			dependencies: ["2460C724CC2E986A"]
@@ -88,43 +79,7 @@
 			optional: true
 			tasks: [{ id: "4A519EF25335EC3E", type: "checkmark" }]
 			x: 8d
-			y: 7.5d
-		}
-		{
-			dependencies: ["722272C94722AFAA"]
-			id: "179ABB21BEE64DDF"
-			rewards: [{ id: "615714C6BAB4991A", type: "xp", xp: 30 }]
-			tasks: [{ id: "767F9B66B0E0EA21", item: { count: 1, id: "comforts:sleeping_bag_white" }, type: "item" }]
-			x: 6.5d
-			y: 0d
-			hide_dependency_lines: true
-		}
-		{
-			dependencies: ["722272C94722AFAA"]
-			id: "65610FCC9936E817"
-			rewards: [{ id: "78F496E0015224FD", type: "xp", xp: 30 }]
-			tasks: [{ id: "64139732AAA288F1", type: "checkmark" }]
-			x: 2d
-			y: 1.5d
-			hide_dependency_lines: true
-		}
-		{
-			dependencies: ["722272C94722AFAA"]
-			id: "453B655BFBC84E32"
-			rewards: [{ id: "215C86C0A2578C72", type: "xp", xp: 30 }]
-			tasks: [{ id: "40CD0B3D91325614", item: { count: 16, id: "minecraft:torch" }, type: "item" }]
-			x: 3.5d
-			y: 1.5d
-			hide_dependency_lines: true
-		}
-		{
-			dependencies: ["722272C94722AFAA"]
-			id: "1138F5B7796AFF1E"
-			rewards: [{ id: "073F1E29A178F7E6", type: "xp", xp: 30 }]
-			tasks: [{ id: "392DF3E39EB8DC12", type: "checkmark" }]
-			x: 5d
-			y: 1.5d
-			hide_dependency_lines: true
+			y: 3d
 		}
 		{
 			dependencies: ["722272C94722AFAA"]
@@ -133,8 +88,8 @@
 			shape: "circle"
 			optional: true
 			tasks: [{ id: "2AD093491C51FC55", type: "checkmark" }]
-			x: 6.5d
-			y: 1.5d
+			x: 5d
+			y: 0d
 			hide_dependency_lines: true
 		}
 		{
@@ -145,7 +100,7 @@
 			size: 1.5d
 			tasks: [{ id: "5E56065D7D6CE519", type: "checkmark" }]
 			x: 2d
-			y: 9d
+			y: 4.5d
 		}
 		{
 			dependencies: ["56AC9DA7D76CB4FD"]
@@ -153,7 +108,7 @@
 			rewards: [{ id: "7B2FFE2FA97ACEA3", type: "xp", xp: 30 }, { id: "26C9AAC9B1ECA96F", item: { count: 4, id: "minecraft:diamond" }, type: "item" }]
 			tasks: [{ id: "6138B19551ED21C3", item: { count: 1, id: "advancednetherite:netherite_iron_ingot" }, type: "item" }]
 			x: 4d
-			y: 9d
+			y: 4.5d
 		}
 		{
 			dependencies: ["1053DFC9464F68F9"]
@@ -163,7 +118,7 @@
 			optional: true
 			tasks: [{ id: "26EA918A01C0C82B", item: { count: 1, id: "advancednetherite:netherite_diamond_ingot" }, type: "item" }]
 			x: 6d
-			y: 9d
+			y: 4.5d
 		}
 		{
 			dependencies: ["4E25D3987557CE6E"]
@@ -173,75 +128,7 @@
 			optional: true
 			tasks: [{ id: "0AEFAE50CF4B753E", item: { count: 1, id: "advancednetherite:netherite_diamond_pickaxe" }, type: "item" }]
 			x: 8d
-			y: 9d
-		}
-		{
-			dependencies: ["722272C94722AFAA"]
-			id: "12F3C2799BB6561D"
-			rewards: [{ id: "1583C31F69AF7A51", type: "xp", xp: 30 }]
-			shape: "circle"
-			min_width: 220
-			optional: true
-			tasks: [{ id: "41B81D0CC5A53A68", item: { count: 1, id: "buildinggadgets2:gadget_building" }, type: "item" }]
-			x: 2d
-			y: 3.0d
-			hide_dependency_lines: true
-		}
-		{
-			dependencies: ["722272C94722AFAA"]
-			id: "56750E78612A049B"
-			rewards: [{ id: "7F186577B2C6608D", type: "xp", xp: 30 }]
-			tasks: [{ id: "3DC1B8F72A6052A2", item: { count: 1, id: "minecraft:crafting_table" }, type: "item" }]
-			x: 3.5d
-			y: 3d
-			hide_dependency_lines: true
-		}
-		{
-			dependencies: ["722272C94722AFAA"]
-			id: "71280177F5EB8B5B"
-			rewards: [{ id: "7D71EAE4FFF1E88E", type: "xp", xp: 30 }]
-			tasks: [{ id: "34A2AF5779423125", type: "checkmark" }]
-			x: 5d
-			y: 3d
-			hide_dependency_lines: true
-		}
-		{
-			dependencies: ["722272C94722AFAA"]
-			id: "6FD7B78E88727E4D"
-			rewards: [{ id: "62FFC897F8BEDC65", type: "xp", xp: 30 }]
-			tasks: [{ id: "6748188E866714C6", type: "checkmark" }]
-			x: 6.5d
-			y: 3d
-			hide_dependency_lines: true
-		}
-		{
-			dependencies: ["722272C94722AFAA"]
-			id: "2507C323E98DA536"
-			rewards: [{ id: "465DE0874637B941", type: "xp", xp: 30 }]
-			tasks: [{ id: "564F34D08FB893A2", type: "checkmark" }]
-			x: 2d
 			y: 4.5d
-			hide_dependency_lines: true
-		}
-		{
-			dependencies: ["722272C94722AFAA"]
-			id: "309DE8242174BCDC"
-			rewards: [{ id: "3F6B7EB8440C264D", type: "xp", xp: 30 }]
-			tasks: [{ id: "4F63EC3B38AFE9F6", type: "checkmark" }]
-			x: 3.5d
-			y: 4.5d
-			hide_dependency_lines: true
-		}
-		{
-			dependencies: ["722272C94722AFAA"]
-			id: "6174656E875E4EBA"
-			rewards: [{ id: "4568C8F029CC7EAE", type: "xp", xp: 30 }]
-			shape: "circle"
-			optional: true
-			tasks: [{ id: "7F6D0EF57CE0B89A", type: "checkmark" }]
-			x: 5d
-			y: 4.5d
-			hide_dependency_lines: true
 		}
 	]
 }

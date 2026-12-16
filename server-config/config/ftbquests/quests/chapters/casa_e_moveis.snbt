@@ -1,0 +1,144 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "casa_e_moveis"
+	group: "44FE8BB87A84984A"
+	icon: { id: "minecraft:red_bed" }
+	id: "4B61318F0A475F94"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "46E70C32234E4245"
+			rewards: [{ id: "4F6CB2550C65501F", type: "xp", xp: 75 }, { id: "1F099ACC312FF64D", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "507D011FBF742876", item: { count: 16, id: "minecraft:oak_planks" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "1F08A266BC1460B2", type: "checkmark" }]
+			x: 0d
+			y: 2.25d
+		}
+		{
+			id: "24EE59817D3CC496"
+			rewards: [{ id: "7221C1842952EBD7", type: "xp", xp: 75 }, { id: "0F13F10B26439DD4", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "124CBDC01F76D8BA", item: { count: 2, id: "minecraft:iron_ingot" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "619193594B7B9D2A", item: { count: 1, id: "constructionstick:wooden_stick" }, type: "item" }]
+			x: 0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["24EE59817D3CC496"]
+			id: "76F957EED4BF88A9"
+			rewards: [{ id: "30F5CE1570D26070", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "04240AE88D56FA25", item: { count: 1, id: "constructionstick:diamond_stick" }, type: "item" }]
+			x: 2d
+			y: 6.5d
+		}
+		{
+			dependencies: ["76F957EED4BF88A9"]
+			id: "2F1F3B4D5D9BA85C"
+			rewards: [{ id: "5C4C1D1C9AC15F18", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "433BC7498B728F03", item: { count: 1, id: "constructionstick:template_angel" }, type: "item" }]
+			x: 4d
+			y: 6.5d
+		}
+		{
+			dependencies: ["46E70C32234E4245"]
+			id: "240592376ED76A1E"
+			rewards: [{ id: "03C34633A31C9E19", type: "xp", xp: 75 }, { id: "1A973DA039B3D594", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "151B6D73FDCBA066", item: { count: 16, id: "minecraft:oak_planks" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "248CC770F1984BEA", item: { count: 1, id: "mcwfurnitures:oak_wardrobe" }, type: "item" }]
+			x: 2d
+			y: 0.75d
+		}
+		{
+			dependencies: ["240592376ED76A1E"]
+			id: "619C186D2CBC336A"
+			rewards: [{ id: "44348EA6D24E7F31", type: "xp", xp: 15 }]
+			tasks: [{ id: "5321DD04458E887D", item: { count: 1, id: "mcwfurnitures:oak_table" }, type: "item" }]
+			x: 4d
+			y: 0d
+		}
+		{
+			dependencies: ["240592376ED76A1E"]
+			id: "1740D76C9DC5F2A9"
+			rewards: [{ id: "6EF1D6BCF806666E", type: "xp", xp: 15 }]
+			tasks: [{ id: "40A4F60E5F69AC2B", item: { count: 4, id: "mcwfurnitures:oak_counter" }, type: "item" }]
+			x: 4d
+			y: 1.5d
+		}
+		{
+			dependencies: ["46E70C32234E4245"]
+			id: "17F5EB0F8B13EBC5"
+			rewards: [{ id: "47E635B7FAA21221", type: "xp", xp: 75 }, { id: "0D70E5872FDD567D", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "7CBCE84AC228BCC2", item: { count: 4, id: "minecraft:white_wool" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "591456DAEB44A23C", item: { count: 1, id: "handcrafted:oak_couch" }, type: "item" }]
+			x: 2d
+			y: 3.0d
+		}
+		{
+			dependencies: ["17F5EB0F8B13EBC5"]
+			id: "704DBAD6EC0CF89B"
+			rewards: [{ id: "6F0C198B77904B0D", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "5CC2A17B788123A1", item: { count: 1, id: "handcrafted:fox_trophy" }, type: "item" }]
+			x: 4d
+			y: 3.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["17F5EB0F8B13EBC5"]
+			id: "20227248151DD44A"
+			rewards: [{ id: "6C57725A13626476", type: "xp", xp: 15 }]
+			tasks: [{ id: "5DC368B0519341B6", item: { count: 1, id: "handcrafted:oak_shelf" }, type: "item" }]
+			x: 5.5d
+			y: 3d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["17F5EB0F8B13EBC5"]
+			id: "392D6EB286D5B1F2"
+			rewards: [{ id: "26AF66320510B61C", type: "xp", xp: 15 }]
+			tasks: [{ id: "385486D702DA95D0", item: { count: 1, id: "handcrafted:oak_fancy_bed" }, type: "item" }]
+			x: 7d
+			y: 3d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["17F5EB0F8B13EBC5"]
+			id: "7459064FCE35FEAD"
+			rewards: [{ id: "1288249CB73D5A75", type: "xp", xp: 15 }]
+			tasks: [{ id: "197F69A8B722E61F", item: { count: 1, id: "handcrafted:kitchen_hood" }, type: "item" }]
+			x: 8.5d
+			y: 3d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["46E70C32234E4245"]
+			id: "02065EF22CBA3472"
+			rewards: [{ id: "29DCE1D714701641", type: "xp", xp: 75 }, { id: "6C8F4418C75FBF1C", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "1B218C8D08888C71", item: { count: 4, id: "minecraft:iron_ingot" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "2343BF8997B02A28", item: { count: 1, id: "refurbished_furniture:light_fridge" }, type: "item" }]
+			x: 2d
+			y: 4.5d
+		}
+		{
+			dependencies: ["02065EF22CBA3472"]
+			id: "49614AE1A15F40D4"
+			rewards: [{ id: "0115DD14C46089C9", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "40AC920B9F1F5652", item: { count: 1, id: "refurbished_furniture:oak_mail_box" }, type: "item" }]
+			x: 4d
+			y: 4.5d
+		}
+	]
+}
