@@ -69,4 +69,48 @@ for (let n = 1; n < 40; n++) assert.equal(await enviar({ ...pecas, ram_mb: 8192,
 assert.equal(await enviar({ ...pecas, id: 'b'.repeat(32) }), 429)
 const cheio = (await resumo('10')).content
 assert.ok(cheio.length <= 2000 && /\ne mais \d+\.$/.test(cheio))
+
+// Whitelist pelo Discord: pergunta uma vez por nick, so o dono responde, e o aprovado vai uma vez para o host aberto.
+const dms = []
+let contaMojang = 404
+globalThis.fetch = async (url, o) => {
+  if (url.includes('api.mojang.com')) return new Response('{}', { status: contaMojang })
+  if (url.endsWith('/users/@me/channels')) { assert.equal(JSON.parse(o.body).recipient_id, '10'); return new Response('{"id":"dm"}') }
+  assert.ok(url.endsWith('/channels/dm/messages'), url)
+  dms.push(JSON.parse(o.body))
+  return new Response('{}')
+}
+async function aberto(fora, rodando = 1) {
+  const fim = []
+  const req = new Request(`https://bot/host?nome=pc&rodando=${rodando}&pronto=0&jogadores=1&fora=${fora}`, { headers: { authorization: 'Bearer x' } })
+  const r = await (await worker.fetch(req, env, { waitUntil: (p) => fim.push(p) })).json()
+  await Promise.all(fim)
+  return r
+}
+async function clicar(custom_id, quem = '10') {
+  const body = JSON.stringify({ type: 3, user: { id: quem }, data: { custom_id } })
+  const sig = Buffer.from(await crypto.subtle.sign('Ed25519', par.privateKey, Buffer.from('1' + body))).toString('hex')
+  const r = await worker.fetch(new Request('https://bot/', { method: 'POST', body, headers: { 'x-signature-ed25519': sig, 'x-signature-timestamp': '1' } }), env, {})
+  return (await r.json()).data.content
+}
+await aberto('Amigo_1', 0); assert.equal(dms.length, 0)
+assert.equal((await aberto('Amigo_1,PlayitProbe,ab,<@1>')).liberar, ''); await aberto('amigo_1')
+assert.equal(dms.length, 1)
+assert.match(dms[0].content, /`Amigo_1`.*Nao existe conta original/)
+assert.deepEqual(dms[0].components[0].components.map((b) => b.custom_id), ['entrar:Amigo_1', 'entrar-sem:Amigo_1', 'barrar:Amigo_1'])
+assert.equal(await clicar('entrar:Amigo_1', '20'), 'So o dono responde isto.')
+assert.equal(await clicar('entrar:a b'), 'Botao invalido.')
+assert.equal(kv.has('liberar'), false)
+contaMojang = 200
+await aberto('Outro'); assert.match(dms[1].content, /Existe conta original/)
+assert.match(await clicar('entrar:Amigo_1'), /aprovado\./); assert.match(await clicar('entrar-sem:Outro'), /aprovado sem original/)
+assert.equal((await aberto('', 0)).liberar, '')
+assert.equal((await aberto('')).liberar, 'Amigo_1,Outro sem-original'); assert.equal((await aberto('')).liberar, '')
+await aberto('Chato'); assert.match(await clicar('barrar:Chato'), /recusado/); await aberto('Chato')
+assert.equal(dms.length, 3)
+// Aprovado que nao chegou ao host: depois de 15 min pergunta de novo. Muitos nicks: para em 20 perguntas abertas.
+const fora = JSON.parse(kv.get('fora')); fora.amigo_1.t -= 16 * 60000; kv.set('fora', JSON.stringify(fora))
+await aberto('Amigo_1'); assert.equal(dms.length, 4)
+for (let n = 0; n < 30; n++) await aberto(`falso${n}`)
+assert.equal(Object.values(JSON.parse(kv.get('fora'))).filter((f) => f.estado === 'perguntado').length, 20)
 console.log('ok')

@@ -74,6 +74,8 @@ jobs:
         run: /bin/bash scripts/testes/desligar.sh
       - name: Bot do Discord (avisos, Discord falso)
         run: node scripts/testes/bot.mjs
+      - name: Bot do host (recusados e aprovados da whitelist)
+        run: /bin/bash scripts/testes/bot.sh
       - name: Whitelist
         run: java scripts/testes/WhitelistTeste.java
       - name: Mundo no GitHub (GitHub falso, local)
@@ -134,6 +136,9 @@ jobs:
       - name: Resetar (repo, servidor e Drive falsos)
         shell: powershell
         run: scripts/testes/resetar.ps1
+      - name: Bot do host (recusados e aprovados da whitelist)
+        shell: powershell
+        run: scripts/testes/bot.ps1
       - name: Whitelist
         run: java scripts/testes/WhitelistTeste.java
       - name: Mundo no GitHub (GitHub falso, local)

@@ -14,6 +14,8 @@ Liga e fecha o servidor pelo Discord. Roda em um Cloudflare Worker gratis (`bot/
 | `/computadores` | dono | Peças dos computadores que abriram o jogo, do que tem menos memória para o que tem mais. Só o dono vê a resposta. |
 | `/adicionar`, `/remover` | dono | Poe ou tira alguem da lista do bot (escolhe a pessoa no Discord). |
 
+Quem tenta entrar sem estar liberado aparece no privado do dono, com o nick, se existe conta original com ele e os botoes Aprovar, Aprovar sem original e Recusar. Aprovado entra em uns 2 minutos; recusado nao pergunta de novo por 30 dias.
+
 Cada pessoa espera 2 minutos entre um comando e outro. O bot nunca corta a tomada com o PC ligado (acima de 20 W).
 
 O bot avisa no canal quando o servidor termina de abrir e quando fecha. O dono recebe no privado quem pediu para ligar ou fechar.
@@ -22,6 +24,7 @@ O bot avisa no canal quando o servidor termina de abrir e quando fecha. O dono r
 
 - O Worker confere a assinatura do Discord em cada comando, so aceita IDs da lista e do dono e so responde no canal `CANAL`.
 - O host roda `scripts/bot.ps1` (tarefa "Minezada bot" ao entrar no Windows). A cada 30 s ele pergunta ao Worker se ha pedido: `ligar` abre `iniciar.ps1 -Auto`; `desligar` grava `pedido.txt` no Drive.
+- Com o servidor aberto, o host tambem manda os nicks recusados pela whitelist (ate 5, lidos do `latest.log`) que nao estao no `jogadores.txt`. O Worker guarda no KV `fora` a quem ja perguntou (ate 20 perguntas abertas) e devolve os aprovados uma vez, pelo KV `liberar`. O host grava a linha no `jogadores.txt`, e o iniciar libera em ate 30 s. Nick que ja esta na lista nao muda, entao ninguem herda admin pelo botao.
 - Se o PC caiu com o servidor aberto (a trava do Drive ainda e dele), o `bot.ps1` reabre o servidor 3 min depois do login, so se o tunel mostrar que nao ha outro aberto.
 - No Mac, `scripts/bot.sh` roda por um LaunchAgent (`org.minezada.bot`). Ele abre um app pequeno feito com `osacompile`, porque o macOS nao deixa um processo do launchd ler a pasta do Google Drive.
 - Sem noticia do host em 10 min, o `/estado` e o `/ligar` conferem pelo tunel se o servidor esta aberto.

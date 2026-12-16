@@ -207,6 +207,7 @@ async function botao(env, i) {
     await pedir(env, partes[1], 'forcar', quem)
     return json({ type: 7, data: { content: 'Pedido enviado: o servidor salva e fecha em ate 1 minuto.', components: [] } })
   }
+  if (['entrar', 'entrar-sem', 'barrar'].includes(partes[0])) return responderFora(env, partes[0], partes[1])
   if (partes[0] === 'recusar') return json({ type: 7, data: { content: `O dono recusou o pedido de <@${partes[1]}>.`, components: [], allowed_mentions: { parse: [] } } })
   const [, host, pediu] = partes
   if (host !== 'pc' && host !== 'mac') return msg('Botao invalido.', true)
@@ -224,7 +225,8 @@ async function anunciar(env, nome, rodando, pronto) {
   await noCanal(env, novo ? `Servidor aberto (${nome}), podem entrar.` : 'Servidor fechado.')
 }
 
-// Host pergunta: ?nome=pc|mac&rodando=0|1&pronto=0|1&jogadores=N (-1 = nao sabe). Resposta: {"acao": "ligar" | "desligar" | "forcar" | null}.
+// Host pergunta: ?nome=pc|mac&rodando=0|1&pronto=0|1&jogadores=N (-1 = nao sabe)&fora=nicks recusados pela whitelist.
+// Resposta: {"acao": "ligar" | "desligar" | "forcar" | null, "liberar": "Nick,Outro sem-original"}.
 // "desligar" o host so cumpre com 0 jogadores; "forcar" (so o dono) fecha mesmo com gente.
 async function host(req, env, ctx) {
   const auth = req.headers.get('authorization') ?? ''
@@ -243,7 +245,12 @@ async function host(req, env, ctx) {
   ctx.waitUntil(anunciar(env, nome, rodando, u.searchParams.get('pronto') === '1').catch((e) => console.log(`aviso: ${e.message}`)))
   const p = await env.BOT.get(`pedido:${nome}`, 'json')
   if (p) await env.BOT.delete(`pedido:${nome}`)
-  return json({ acao: p?.acao ?? null, quem: p?.quem ?? null })
+  // Aprovados so vao para quem esta com o servidor aberto: e ele que le o jogadores.txt.
+  const liberar = rodando ? (await env.BOT.get('liberar', 'json')) ?? [] : []
+  if (liberar.length) await env.BOT.delete('liberar')
+  const fora = (u.searchParams.get('fora') ?? '').split(',').filter(Boolean).slice(0, 5)
+  if (rodando && fora.length) ctx.waitUntil(perguntarFora(env, fora).catch((e) => console.log(`fora: ${e.message}`)))
+  return json({ acao: p?.acao ?? null, quem: p?.quem ?? null, liberar: liberar.join(',') })
 }
 
 // Pecas do computador de cada jogador, mandadas pelo minezada.ps1 e minezada.sh. Sem login: so aceita o formato exato, e o
@@ -290,6 +297,57 @@ async function resumoComputadores(env) {
   let r = `${todos.length} computadores:`, n = 0
   for (const l of linhas) { if (r.length + l.length > 1900) break; r += `\n${l}`; n++ }
   return n < linhas.length ? `${r}\ne mais ${linhas.length - n}.` : r
+}
+
+// Quem tentou entrar sem estar na whitelist: o host manda o nick e so o dono aprova ou recusa, por botao no privado.
+// KV "fora" = { nick: { t, estado } }, uma chave so. Espera antes de perguntar de novo sobre o mesmo nick, em horas.
+const NICK = /^[A-Za-z0-9_]{3,16}$/
+const FORA_VALE = { perguntado: 24, aprovado: 0.25, recusado: 30 * 24 }
+const FORA_MAX = 20              // perguntas abertas ao mesmo tempo: nick inventado nao enche o privado nem o KV
+async function lerFora(env) {
+  const todos = Object.entries((await env.BOT.get('fora', 'json')) ?? {})
+  return Object.fromEntries(todos.filter(([, f]) => Date.now() - f.t < FORA_VALE[f.estado] * 3600000))
+}
+const gravarFora = (env, fora) => env.BOT.put('fora', JSON.stringify(fora))
+async function contaOriginal(nick) {
+  const r = await fetch(`https://api.mojang.com/users/profiles/minecraft/${nick}`, { signal: AbortSignal.timeout(5000) }).catch(() => null)
+  return r?.status === 200 ? 'Existe conta original com esse nick. Se a pessoa nao e a dona da conta, use "Aprovar sem original".'
+    : r?.status === 404 ? 'Nao existe conta original com esse nick.' : 'Nao consegui ver se o nick tem conta original.'
+}
+async function perguntarFora(env, nicks) {
+  const fora = await lerFora(env)
+  for (const nick of nicks) {
+    // PlayitProbe e o teste do tunel, nao uma pessoa.
+    if (!NICK.test(nick) || nick === 'PlayitProbe' || Object.hasOwn(fora, nick.toLowerCase())) continue
+    if (Object.values(fora).filter((f) => f.estado === 'perguntado').length >= FORA_MAX) return
+    // Grava antes de perguntar: com o KV sem cota, nao repete a mensagem a cada 30 s.
+    fora[nick.toLowerCase()] = { t: Date.now(), estado: 'perguntado' }
+    await gravarFora(env, fora)
+    const corpo = {
+      content: `\`${nick}\` tentou entrar no servidor e nao esta liberado. ${await contaOriginal(nick)}`,
+      allowed_mentions: { parse: [] },
+      components: [{ type: 1, components: [
+        { type: 2, style: 3, label: 'Aprovar', custom_id: `entrar:${nick}` },
+        { type: 2, style: 1, label: 'Aprovar sem original', custom_id: `entrar-sem:${nick}` },
+        { type: 2, style: 4, label: 'Recusar', custom_id: `barrar:${nick}` },
+      ] }],
+    }
+    const { id } = await discord(env, '/users/@me/channels', 'POST', { recipient_id: env.DONO })
+    await discord(env, `/channels/${id}/messages`, 'POST', corpo)
+  }
+}
+async function responderFora(env, acao, nick) {
+  if (!NICK.test(nick ?? '')) return msg('Botao invalido.', true)
+  const aprovado = acao !== 'barrar'
+  if (aprovado) {
+    const linha = acao === 'entrar-sem' ? `${nick} sem-original` : nick
+    const fila = (await env.BOT.get('liberar', 'json')) ?? []
+    await env.BOT.put('liberar', JSON.stringify([...fila.filter((l) => l.split(' ')[0] !== nick), linha]))
+  }
+  await gravarFora(env, { ...(await lerFora(env)), [nick.toLowerCase()]: { t: Date.now(), estado: aprovado ? 'aprovado' : 'recusado' } })
+  const content = !aprovado ? `\`${nick}\` recusado. Nao pergunto de novo por 30 dias.`
+    : `\`${nick}\` aprovado${acao === 'entrar-sem' ? ' sem original' : ''}. Pode entrar em uns 2 minutos, com o servidor aberto.`
+  return json({ type: 7, data: { content, components: [] } })
 }
 
 export default {
