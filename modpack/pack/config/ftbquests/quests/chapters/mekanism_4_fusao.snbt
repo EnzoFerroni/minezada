@@ -1,0 +1,132 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mekanism_4_fusao"
+	group: "7CC142C1A4DD18F1"
+	icon: { id: "mekanismgenerators:fission_reactor_casing" }
+	id: "0F5F46FB93FF3915"
+	order_index: 47
+	quest_links: [ ]
+	quests: [
+		{
+			id: "618F2BABEE0CBF21"
+			rewards: [{ id: "079179F27070D3E3", type: "xp", xp: 500 }, { id: "11FCE7F7083F20C5", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "0961F5132214B469", item: { count: 4, id: "mekanism:ingot_steel" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "08030B11178765DF", item: { count: 1, id: "mekanismgenerators:gas_burning_generator" }, type: "item" }]
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["618F2BABEE0CBF21"]
+			id: "4E5F46469EAFCFFA"
+			rewards: [{ id: "3FEEEE2CF5ED9187", type: "xp", xp: 100 }]
+			tasks: [{ id: "28A88B60DE264653", item: { count: 1, id: "mekanism:boiler_casing" }, type: "item" }]
+			x: 2d
+			y: 0d
+		}
+		{
+			dependencies: ["4E5F46469EAFCFFA"]
+			id: "3B4F04A8D0539D6C"
+			rewards: [{ id: "2C2BBF69CA6226CC", type: "xp", xp: 500 }, { id: "7C8090B87527F194", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "7F0EEA7CC40B27F3", item: { count: 4, id: "mekanism:ingot_steel" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			min_width: 220
+			tasks: [{ id: "3B62253FB9599EDB", item: { count: 1, id: "mekanismgenerators:turbine_casing" }, type: "item" }]
+			x: 4d
+			y: 0d
+		}
+		{
+			dependencies: ["3B4F04A8D0539D6C"]
+			id: "725710FBB0B48EE1"
+			rewards: [{ id: "62B92DBB6B1CB807", type: "xp", xp: 100 }]
+			tasks: [{ id: "40CBC4FADEBAF395", item: { count: 4, id: "mekanismgenerators:turbine_blade" }, type: "item" }]
+			x: 6d
+			y: 0d
+		}
+		{
+			dependencies: ["725710FBB0B48EE1"]
+			id: "76248CED38D398E3"
+			rewards: [{ id: "32006A22EF5C4FDF", type: "xp", xp: 100 }]
+			tasks: [{ id: "0510D8A64A1ACAED", item: { count: 4, id: "mekanismgenerators:electromagnetic_coil" }, type: "item" }]
+			x: 8d
+			y: 0d
+		}
+		{
+			dependencies: ["76248CED38D398E3"]
+			id: "7B102DB393263471"
+			rewards: [{ id: "566BC39BD575407E", type: "xp", xp: 100 }]
+			tasks: [{ id: "27465F509A827527", item: { count: 1, id: "mekanismgenerators:saturating_condenser" }, type: "item" }]
+			x: 10d
+			y: 0d
+		}
+		{
+			id: "745D7C2ACA5436BA"
+			rewards: [{ id: "1B2D93C1A9ECFA9C", type: "xp", xp: 500 }, { id: "2B8C31F512CD0B4D", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "7FB575C545801FD4", item: { count: 4, id: "mekanism:ingot_steel" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "1BDA34E54238E2FD", type: "checkmark" }]
+			x: 0d
+			y: 2d
+		}
+		{
+			dependencies: ["745D7C2ACA5436BA"]
+			id: "1D9546AA7FCDD72E"
+			rewards: [{ id: "3D007EB682B8559E", type: "xp", xp: 500 }, { id: "0AD80A9F38F2BDB5", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "34D8B0B29E8CE079", item: { count: 1, id: "mekanism:alloy_reinforced" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			min_width: 220
+			tasks: [{ id: "7044C271823BA5DE", item: { count: 1, id: "mekanismgenerators:fission_reactor_casing" }, type: "item" }]
+			x: 2d
+			y: 2d
+		}
+		{
+			dependencies: ["1D9546AA7FCDD72E"]
+			id: "3910E17CE5F97982"
+			rewards: [{ id: "410F53EC0D1D5889", type: "xp", xp: 100 }]
+			tasks: [{ id: "01403DA1C945574F", item: { count: 1, id: "mekanismgenerators:fission_reactor_logic_adapter" }, type: "item" }]
+			x: 4d
+			y: 2d
+		}
+		{
+			dependencies: ["3910E17CE5F97982"]
+			id: "680602A6D2C339B5"
+			rewards: [{ id: "373548E269B42F99", type: "xp", xp: 100 }]
+			tasks: [{ id: "6B439795BD2EFE62", item: { count: 1, id: "mekanismgenerators:fission_fuel_assembly" }, type: "item" }]
+			x: 6d
+			y: 2d
+		}
+		{
+			dependencies: ["680602A6D2C339B5"]
+			id: "334004D829A6214E"
+			rewards: [{ id: "4F78F9A48633A89E", type: "xp", xp: 500 }, { id: "473272B74BDD95DD", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_epica_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "256D91CEC176195B", item: { count: 2, id: "minecraft:redstone_block" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			min_width: 220
+			optional: true
+			tasks: [{ id: "28DFB636124E8FF5", item: { count: 1, id: "mekanismgenerators:fusion_reactor_controller" }, type: "item" }]
+			x: 8d
+			y: 2d
+		}
+		{
+			dependencies: ["334004D829A6214E"]
+			id: "697322DC4F141222"
+			rewards: [{ id: "7FBAB0516940585D", type: "xp", xp: 100 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "3A75864F13D84415", item: { count: 1, id: "mekanism:laser" }, type: "item" }]
+			x: 10d
+			y: 2d
+		}
+		{
+			dependencies: ["697322DC4F141222"]
+			id: "2327CD6DFFDE57E3"
+			rewards: [{ id: "74F07C5A84316ED1", type: "xp", xp: 100 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "2CE00BB033064A3C", item: { count: 1, id: "mekanismgenerators:hohlraum" }, type: "item" }]
+			x: 12d
+			y: 2d
+		}
+	]
+}

@@ -2,10 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "deep_aether"
-	group: "0B7482EA7957301C"
+	group: "7CC142C1A4DD18F1"
 	icon: { id: "deep_aether:skyjade" }
 	id: "0FE52597AAC5D12A"
-	order_index: 53
+	order_index: 42
 	quest_links: [ ]
 	quests: [
 		{
@@ -13,9 +13,10 @@
 			rewards: [{ id: "0F4C3BB311C15E3E", type: "xp", xp: 500 }, { id: "23BC087317B5E460", item: { components: { "ftbquests:loot_crate": "minezada_aether_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "208651236DBCA0D7", type: "checkmark" }]
 			x: 0d
-			y: 3d
+			y: 1.5d
 		}
 		{
 			dependencies: ["2831C726BF3D218F"]
@@ -23,24 +24,6 @@
 			rewards: [{ id: "3E230B0455C8DE6F", type: "xp", xp: 100 }]
 			tasks: [{ advancement: "deep_aether:explore_aether", criterion: "", id: "5C27630D94761F2C", type: "advancement" }]
 			x: 2d
-			y: 3d
-		}
-		{
-			dependencies: ["7F196CDEA0EFD4D5"]
-			id: "57D7ED8E6B610148"
-			rewards: [{ id: "0CB6484873B25B94", type: "xp", xp: 100 }]
-			shape: "circle"
-			optional: true
-			tasks: [{ biome: "deep_aether:aerglow_forest", id: "0406AE30D93A73B6", type: "biome" }]
-			x: 4d
-			y: 0d
-		}
-		{
-			dependencies: ["7F196CDEA0EFD4D5"]
-			id: "30A755191D2B2734"
-			rewards: [{ id: "56A46016A35CFBC8", type: "xp", xp: 100 }]
-			tasks: [{ id: "1A811D4A88BED342", observe_type: 5, timer: 20L, to_observe: "deep_aether:quail", type: "observation" }]
-			x: 4d
 			y: 1.5d
 		}
 		{
@@ -51,7 +34,7 @@
 			size: 1.5d
 			tasks: [{ id: "4FE6273D5096E982", item: { count: 4, id: "deep_aether:skyjade" }, type: "item" }]
 			x: 4d
-			y: 4.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["3DD8B31C11C50716"]
@@ -59,7 +42,7 @@
 			rewards: [{ id: "10E3BC88AC880FA7", type: "xp", xp: 100 }]
 			tasks: [{ id: "2F386756F836EFCE", item: { count: 1, id: "deep_aether:skyjade_pickaxe" }, type: "item" }]
 			x: 6d
-			y: 4.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["542A67A65B15B7CB"]
@@ -69,37 +52,27 @@
 			optional: true
 			tasks: [{ id: "0923FC1EB758009C", item: { count: 1, id: "deep_aether:skyjade_chestplate" }, type: "item" }]
 			x: 8d
-			y: 3d
+			y: 0d
 		}
 		{
 			dependencies: ["542A67A65B15B7CB"]
-			id: "5956B3C533CEE9A6"
-			rewards: [{ id: "5FC337F78411DB7D", type: "xp", xp: 500 }, { id: "51DBE6872BAD37E4", item: { components: { "ftbquests:loot_crate": "minezada_aether_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
-			shape: "gear"
-			size: 1.5d
-			tasks: [{ id: "3D8B995D35B7D9C5", structure: "deep_aether:brass_dungeon", type: "structure" }]
-			x: 8d
-			y: 5.25d
-		}
-		{
-			dependencies: ["5956B3C533CEE9A6"]
 			id: "674E72ACE183B902"
-			rewards: [{ id: "2FF3B0763A964CF7", type: "xp", xp: 100 }, { id: "42680396625BA146", item: { components: { "ftbquests:loot_crate": "minezada_aether_rara_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "2FF3B0763A964CF7", type: "xp", xp: 500 }, { id: "42680396625BA146", item: { components: { "ftbquests:loot_crate": "minezada_aether_rara_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "diamond"
+			size: 1.5d
 			tasks: [{ advancement: "deep_aether:brass_dungeon", criterion: "", id: "52E3398236EA41BE", type: "advancement" }]
-			x: 10d
-			y: 5.25d
+			x: 8d
+			y: 2.25d
 		}
 		{
 			dependencies: ["674E72ACE183B902"]
 			id: "096E9BF5B9C27E95"
 			rewards: [{ id: "5619148EDCD95AB4", type: "xp", xp: 100 }]
 			shape: "circle"
-			min_width: 220
 			optional: true
 			tasks: [{ id: "27ED38A76C265AF6", item: { count: 1, id: "deep_aether:stormforged_chestplate" }, type: "item" }]
-			x: 12d
-			y: 4.5d
+			x: 10d
+			y: 1.5d
 		}
 		{
 			dependencies: ["674E72ACE183B902"]
@@ -108,16 +81,16 @@
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "5D0DD29915C377D0", item: { count: 1, id: "deep_aether:stratus_ingot" }, type: "item" }]
-			x: 12d
-			y: 6d
+			x: 10d
+			y: 3d
 		}
 		{
 			dependencies: ["4B3694B4AC096C04"]
 			id: "09EF8A67F65FCE6C"
 			rewards: [{ id: "41D78896C12AB423", type: "xp", xp: 100 }]
 			tasks: [{ advancement: "deep_aether:stratus_armor", criterion: "", id: "2BE4276622F85508", type: "advancement" }]
-			x: 14d
-			y: 6d
+			x: 12d
+			y: 3d
 		}
 		{
 			dependencies: ["09EF8A67F65FCE6C"]
@@ -126,8 +99,8 @@
 			shape: "diamond"
 			size: 1.5d
 			tasks: [{ advancement: "deep_aether:aether_champion", criterion: "", id: "27C84D02D8872619", type: "advancement" }]
-			x: 16d
-			y: 6d
+			x: 14d
+			y: 3d
 		}
 	]
 }

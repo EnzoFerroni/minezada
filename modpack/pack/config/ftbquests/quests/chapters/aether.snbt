@@ -2,296 +2,180 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "aether"
-	group: "0B7482EA7957301C"
+	group: "7CC142C1A4DD18F1"
 	icon: { id: "aether:ambrosium_shard" }
 	id: "62BEA1E66A80BAE3"
-	order_index: 52
+	order_index: 41
 	quest_links: [ ]
 	quests: [
 		{
 			id: "2DAF4161918683F6"
-			rewards: [{ id: "21176A9EEE46ED05", type: "xp", xp: 300 }, { id: "5805AAC49EB47110", item: { components: { "ftbquests:loot_crate": "minezada_aether_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			rewards: [{ id: "21176A9EEE46ED05", type: "xp", xp: 500 }, { id: "5805AAC49EB47110", item: { components: { "ftbquests:loot_crate": "minezada_aether_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
+			min_width: 220
 			tasks: [{ id: "7E73ED65E19E39EA", type: "checkmark" }]
 			x: 0d
-			y: 7.5d
+			y: 3.75d
 		}
 		{
 			dependencies: ["2DAF4161918683F6"]
 			id: "6B1A452EC3CA1779"
-			rewards: [{ id: "24983C16DA13C501", type: "xp", xp: 60 }]
+			rewards: [{ id: "24983C16DA13C501", type: "xp", xp: 100 }]
 			tasks: [{ dimension: "aether:the_aether", id: "7AC37A600BEC78B5", type: "dimension" }]
 			x: 2d
-			y: 7.5d
-		}
-		{
-			dependencies: ["6B1A452EC3CA1779"]
-			id: "61E28437F8B8F444"
-			rewards: [{ id: "7F7D4E9458C022F4", type: "xp", xp: 60 }, { id: "4B68253F51146694", item: { count: 1, id: "aether:book_of_lore" }, type: "item" }]
-			shape: "circle"
-			optional: true
-			tasks: [{ id: "16B743E674652F80", type: "checkmark" }]
-			x: 4d
-			y: 0d
+			y: 3.75d
 		}
 		{
 			dependencies: ["6B1A452EC3CA1779"]
 			id: "787B744669ADA254"
-			rewards: [{ id: "7AA2C759F7636C29", type: "xp", xp: 60 }]
-			min_width: 220
+			rewards: [{ id: "7AA2C759F7636C29", type: "xp", xp: 100 }]
 			tasks: [{ id: "786C71C9CBC1B199", item: { count: 1, id: "aether:holystone_pickaxe" }, type: "item" }]
 			x: 4d
-			y: 8.25d
+			y: 3.75d
 		}
 		{
 			dependencies: ["787B744669ADA254"]
 			id: "0D2620E5B1473973"
-			rewards: [{ id: "3A9B26D3F091CBE6", type: "xp", xp: 60 }]
+			rewards: [{ id: "3A9B26D3F091CBE6", type: "xp", xp: 100 }]
+			min_width: 220
 			tasks: [{ id: "0DFC71E867B33A79", item: { count: 8, id: "aether:ambrosium_shard" }, type: "item" }]
 			x: 6d
-			y: 6.75d
+			y: 0d
 		}
 		{
 			dependencies: ["787B744669ADA254"]
 			id: "3B79E945D837AB5A"
-			rewards: [{ id: "785F0AAF5E721F3B", type: "xp", xp: 60 }]
+			rewards: [{ id: "785F0AAF5E721F3B", type: "xp", xp: 100 }]
 			tasks: [{ id: "5AD55A6F016A8567", item: { count: 3, id: "aether:zanite_gemstone" }, type: "item" }]
 			x: 6d
-			y: 1.5d
-		}
-		{
-			dependencies: ["0D2620E5B1473973", "3B79E945D837AB5A"]
-			id: "128C4DC11A13D64B"
-			rewards: [{ id: "08659CCF7C9F1B50", type: "xp", xp: 300 }, { id: "0698D18783DBCA5D", item: { components: { "ftbquests:loot_crate": "minezada_aether_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
-			shape: "gear"
-			size: 1.5d
-			tasks: [{ id: "7B00B061C9A72588", item: { count: 1, id: "aether:altar" }, type: "item" }]
-			x: 8d
-			y: 6.75d
-		}
-		{
-			dependencies: ["128C4DC11A13D64B"]
-			id: "45F2948DC467A190"
-			rewards: [{ id: "3FEE192595BCA161", type: "xp", xp: 60 }]
-			tasks: [{ id: "064EBCC06A73875F", item: { count: 1, id: "aether:enchanted_gravitite" }, type: "item" }]
-			x: 10d
-			y: 6.75d
-		}
-		{
-			dependencies: ["128C4DC11A13D64B"]
-			id: "3539EFE299C02384"
-			rewards: [{ id: "4D588BF7FF2ABDBB", type: "xp", xp: 60 }]
-			shape: "circle"
-			optional: true
-			tasks: [{ advancement: "aether:ice_accessory", criterion: "", id: "03C454D8F1AEE5F5", type: "advancement" }]
-			x: 10d
-			y: 3d
+			y: 3.75d
 		}
 		{
 			dependencies: ["787B744669ADA254"]
-			id: "29F3F379DDB5A907"
-			rewards: [{ id: "26C07F1D724B4D5A", type: "xp", xp: 300 }, { id: "3231C85F7A88BEB5", item: { components: { "ftbquests:loot_crate": "minezada_aether_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
-			shape: "gear"
-			size: 1.5d
-			tasks: [{ id: "5DA2A7F620B6C415", observe_type: 5, timer: 20L, to_observe: "aether:moa", type: "observation" }]
-			x: 6d
-			y: 13.5d
-		}
-		{
-			dependencies: ["29F3F379DDB5A907"]
 			id: "745C241BECCB4616"
-			rewards: [{ id: "2F3BA233DB37ABBA", type: "xp", xp: 60 }]
-			min_width: 220
+			rewards: [{ id: "2F3BA233DB37ABBA", type: "xp", xp: 100 }]
 			tasks: [{ advancement: "aether:incubate_moa", criterion: "", id: "1B4A81A4A3AFD9D1", type: "advancement" }]
-			x: 8d
-			y: 14.25d
+			x: 6d
+			y: 7.5d
 		}
 		{
 			dependencies: ["745C241BECCB4616"]
-			id: "2AC1A306495CC5C6"
-			rewards: [{ id: "35C88A2AD68178DA", type: "xp", xp: 60 }]
-			shape: "circle"
-			optional: true
-			tasks: [{ advancement: "aether:black_moa", criterion: "", id: "1ED6367A524A8149", type: "advancement" }]
-			x: 10d
-			y: 13.5d
-		}
-		{
-			dependencies: ["29F3F379DDB5A907"]
 			id: "4D3D7F2DF8702746"
-			rewards: [{ id: "34083B8A1DC50E8B", type: "xp", xp: 60 }]
+			rewards: [{ id: "34083B8A1DC50E8B", type: "xp", xp: 100 }]
 			shape: "circle"
 			optional: true
 			tasks: [{ advancement: "aether:mount_phyg", criterion: "", id: "19C1AE550C137A7C", type: "advancement" }]
 			x: 8d
-			y: 12.0d
+			y: 7.5d
 			hide_dependency_lines: true
 		}
 		{
-			dependencies: ["29F3F379DDB5A907"]
-			id: "38E839578952D8CA"
-			rewards: [{ id: "0F09DE2167D3E88B", type: "xp", xp: 60 }]
-			tasks: [{ id: "4EC6763F3EC8535D", observe_type: 5, timer: 20L, to_observe: "aether:cockatrice", type: "observation" }]
-			x: 9.5d
-			y: 12d
-			hide_dependency_lines: true
-		}
-		{
-			dependencies: ["29F3F379DDB5A907"]
-			id: "57C811566B034B09"
-			rewards: [{ id: "0BC72EBBEF389098", type: "xp", xp: 60 }]
-			shape: "circle"
-			optional: true
-			tasks: [{ id: "5761C613BCE4E5B4", observe_type: 0, timer: 20L, to_observe: "aether:blue_aercloud", type: "observation" }]
-			x: 11d
-			y: 12d
-			hide_dependency_lines: true
-		}
-		{
-			dependencies: ["29F3F379DDB5A907"]
+			dependencies: ["745C241BECCB4616"]
 			id: "621DB70B35FFD020"
-			rewards: [{ id: "6C721678599E2BDF", type: "xp", xp: 60 }]
+			rewards: [{ id: "6C721678599E2BDF", type: "xp", xp: 100 }]
 			shape: "circle"
 			optional: true
 			tasks: [{ id: "708A07E296DBF2C7", structure: "aether_villages:olympic_citadel", type: "structure" }]
-			x: 12.5d
-			y: 12d
+			x: 9.5d
+			y: 7.5d
 			hide_dependency_lines: true
 		}
 		{
-			dependencies: ["45F2948DC467A190"]
-			id: "5B24BEC0B570ADC2"
-			rewards: [{ id: "07370B00E4D3D548", type: "xp", xp: 300 }, { id: "0B315BAC430426F4", item: { components: { "ftbquests:loot_crate": "minezada_aether_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			dependencies: ["3B79E945D837AB5A"]
+			id: "128C4DC11A13D64B"
+			rewards: [{ id: "08659CCF7C9F1B50", type: "xp", xp: 500 }, { id: "0698D18783DBCA5D", item: { components: { "ftbquests:loot_crate": "minezada_aether_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
-			tasks: [{ id: "5E78B51807AEFF6A", structure: "aether:bronze_dungeon", type: "structure" }]
-			x: 12d
-			y: 6.75d
+			tasks: [{ id: "7B00B061C9A72588", item: { count: 1, id: "aether:altar" }, type: "item" }]
+			x: 8d
+			y: 3.75d
 		}
 		{
-			dependencies: ["5B24BEC0B570ADC2"]
-			id: "3B59C0915AC3B81C"
-			rewards: [{ id: "24FFBEAB37F0ED9C", type: "xp", xp: 60 }, { id: "2273DB589C53E6B6", item: { components: { "ftbquests:loot_crate": "minezada_aether_rara_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
-			shape: "diamond"
-			tasks: [{ entity: "aether:slider", id: "654A8AB362FA99EC", type: "kill", value: 1L }]
-			x: 14d
-			y: 6.75d
-		}
-		{
-			dependencies: ["3B59C0915AC3B81C"]
-			id: "242726B82D0C75B9"
-			rewards: [{ id: "2C19C10C88456A7A", type: "xp", xp: 60 }]
+			dependencies: ["128C4DC11A13D64B"]
+			id: "3539EFE299C02384"
+			rewards: [{ id: "4D588BF7FF2ABDBB", type: "xp", xp: 100 }]
 			shape: "circle"
 			optional: true
-			tasks: [{ id: "4C6F4214EF5E4C8F", item: { count: 1, id: "aether:hammer_of_kingbdogz" }, type: "item" }]
-			x: 16d
+			tasks: [{ advancement: "aether:ice_accessory", criterion: "", id: "03C454D8F1AEE5F5", type: "advancement" }]
+			x: 10d
+			y: 1.5d
+		}
+		{
+			dependencies: ["128C4DC11A13D64B"]
+			id: "45F2948DC467A190"
+			rewards: [{ id: "3FEE192595BCA161", type: "xp", xp: 100 }]
+			tasks: [{ id: "064EBCC06A73875F", item: { count: 1, id: "aether:enchanted_gravitite" }, type: "item" }]
+			x: 10d
 			y: 4.5d
-		}
-		{
-			dependencies: ["3B59C0915AC3B81C"]
-			id: "42E0EBD20C241D12"
-			rewards: [{ id: "5BD5A67B643B1F5A", type: "xp", xp: 300 }, { id: "01FA3840382749DD", item: { components: { "ftbquests:loot_crate": "minezada_aether_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
-			shape: "gear"
-			size: 1.5d
-			tasks: [{ id: "57270CF507BFF78E", structure: "aether:silver_dungeon", type: "structure" }]
-			x: 16d
-			y: 8.25d
-		}
-		{
-			dependencies: ["42E0EBD20C241D12"]
-			id: "4AF87777C727F2E1"
-			rewards: [{ id: "0AB637D3A4839E09", type: "xp", xp: 60 }, { id: "1887BF6253C179C4", item: { components: { "ftbquests:loot_crate": "minezada_aether_rara_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
-			shape: "diamond"
-			tasks: [{ entity: "aether:valkyrie_queen", id: "2FD1817A323AFC80", type: "kill", value: 1L }]
-			x: 18d
-			y: 8.25d
-		}
-		{
-			dependencies: ["4AF87777C727F2E1"]
-			id: "12F7B2FDB6EBBA4D"
-			rewards: [{ id: "792250EAA340CB57", type: "xp", xp: 300 }, { id: "0CBB3C8BD656E712", item: { components: { "ftbquests:loot_crate": "minezada_aether_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
-			shape: "gear"
-			size: 1.5d
-			tasks: [{ id: "070F4AE929E83EF6", structure: "aether:gold_dungeon", type: "structure" }]
-			x: 20d
-			y: 8.25d
-		}
-		{
-			dependencies: ["12F7B2FDB6EBBA4D"]
-			id: "2696EF3E0D6E89B7"
-			rewards: [{ id: "40A7E62E3D4A4A6B", type: "xp", xp: 60 }, { id: "36D5DB93592AC99A", item: { components: { "ftbquests:loot_crate": "minezada_aether_rara_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
-			shape: "diamond"
-			tasks: [{ entity: "aether:sun_spirit", id: "64450036483C1F2E", type: "kill", value: 1L }]
-			x: 22d
-			y: 8.25d
-		}
-		{
-			dependencies: ["2696EF3E0D6E89B7"]
-			id: "12837178E917598E"
-			rewards: [{ id: "5151641EBDA773CD", type: "xp", xp: 60 }]
-			tasks: [{ advancement: "aether:aether_sleep", criterion: "", id: "2270F5B54A571CB2", type: "advancement" }]
-			x: 24d
-			y: 7.5d
-		}
-		{
-			dependencies: ["2696EF3E0D6E89B7"]
-			id: "31D66D09635F63A8"
-			rewards: [{ id: "75869BD3F7091D2F", type: "xp", xp: 60 }]
-			shape: "circle"
-			optional: true
-			tasks: [{ advancement: "aether:phoenix_armor", criterion: "", id: "3E308E718C663D17", type: "advancement" }]
-			x: 24d
-			y: 9d
 		}
 		{
 			dependencies: ["745C241BECCB4616"]
 			id: "559ABC4DFFB484C5"
-			rewards: [{ id: "4B30E3B38E1A6904", type: "xp", xp: 60 }]
+			rewards: [{ id: "4B30E3B38E1A6904", type: "xp", xp: 100 }]
 			shape: "circle"
 			optional: true
 			tasks: [{ id: "765863405F96D4C0", item: { count: 1, id: "aether_protect_your_moa:iron_moa_armor" }, type: "item" }]
-			x: 10d
-			y: 15.0d
+			x: 11d
+			y: 7.5d
+			hide_dependency_lines: true
 		}
 		{
-			dependencies: ["559ABC4DFFB484C5"]
-			id: "50DB4FE414D079B8"
-			rewards: [{ id: "0A807C05D5F9B643", type: "xp", xp: 60 }]
-			shape: "circle"
-			optional: true
-			tasks: [{ id: "36859F8D94B493B5", item: { count: 1, id: "aether_protect_your_moa:gravitite_moa_armor" }, type: "item" }]
+			dependencies: ["45F2948DC467A190"]
+			id: "3B59C0915AC3B81C"
+			rewards: [{ id: "24FFBEAB37F0ED9C", type: "xp", xp: 500 }, { id: "2273DB589C53E6B6", item: { components: { "ftbquests:loot_crate": "minezada_aether_rara_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{ entity: "aether:slider", id: "654A8AB362FA99EC", type: "kill", value: 1L }]
 			x: 12d
-			y: 15.0d
-		}
-		{
-			dependencies: ["128C4DC11A13D64B"]
-			id: "65A01EDAAD56EC3F"
-			rewards: [{ id: "103642520684E795", type: "xp", xp: 60 }]
-			shape: "circle"
-			optional: true
-			tasks: [{ id: "34A662663E57D1B8", item: { count: 1, id: "umbral_skies:ironwood_gloves" }, type: "item" }]
-			x: 10d
-			y: 10.5d
-		}
-		{
-			dependencies: ["65A01EDAAD56EC3F"]
-			id: "56E2C750EA756959"
-			rewards: [{ id: "74DF8DCEBECF0050", type: "xp", xp: 60 }]
-			shape: "circle"
-			optional: true
-			tasks: [{ id: "4949AE4027100C3D", item: { count: 1, id: "umbral_skies:steeleaf_gloves" }, type: "item" }]
-			x: 12d
-			y: 10.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["3B59C0915AC3B81C"]
-			id: "47DE8CCDED40F036"
-			rewards: [{ id: "00E37945F69E52F2", type: "xp", xp: 60 }]
+			id: "242726B82D0C75B9"
+			rewards: [{ id: "2C19C10C88456A7A", type: "xp", xp: 100 }]
 			shape: "circle"
 			optional: true
-			tasks: [{ id: "6DE484685436EF19", item: { count: 1, id: "umbral_skies:slider_trophy" }, type: "item" }]
+			tasks: [{ id: "4C6F4214EF5E4C8F", item: { count: 1, id: "aether:hammer_of_kingbdogz" }, type: "item" }]
+			x: 14d
+			y: 3d
+		}
+		{
+			dependencies: ["3B59C0915AC3B81C"]
+			id: "4AF87777C727F2E1"
+			rewards: [{ id: "0AB637D3A4839E09", type: "xp", xp: 500 }, { id: "1887BF6253C179C4", item: { components: { "ftbquests:loot_crate": "minezada_aether_rara_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{ entity: "aether:valkyrie_queen", id: "2FD1817A323AFC80", type: "kill", value: 1L }]
+			x: 14d
+			y: 5.25d
+		}
+		{
+			dependencies: ["4AF87777C727F2E1"]
+			id: "2696EF3E0D6E89B7"
+			rewards: [{ id: "40A7E62E3D4A4A6B", type: "xp", xp: 500 }, { id: "36D5DB93592AC99A", item: { components: { "ftbquests:loot_crate": "minezada_aether_rara_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{ entity: "aether:sun_spirit", id: "64450036483C1F2E", type: "kill", value: 1L }]
 			x: 16d
+			y: 5.25d
+		}
+		{
+			dependencies: ["2696EF3E0D6E89B7"]
+			id: "12837178E917598E"
+			rewards: [{ id: "5151641EBDA773CD", type: "xp", xp: 100 }]
+			tasks: [{ advancement: "aether:aether_sleep", criterion: "", id: "2270F5B54A571CB2", type: "advancement" }]
+			x: 18d
+			y: 4.5d
+		}
+		{
+			dependencies: ["2696EF3E0D6E89B7"]
+			id: "31D66D09635F63A8"
+			rewards: [{ id: "75869BD3F7091D2F", type: "xp", xp: 100 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ advancement: "aether:phoenix_armor", criterion: "", id: "3E308E718C663D17", type: "advancement" }]
+			x: 18d
 			y: 6d
 		}
 	]
