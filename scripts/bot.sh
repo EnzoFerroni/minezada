@@ -33,6 +33,32 @@ liberar() {
     echo "$(date +%FT%T) aprovado no Discord: $linha" >> "$log"
   done
 }
+memoria_livre_mb() {
+  if [ -r /proc/meminfo ]; then awk '/^MemAvailable/ { print int($2 / 1024) }' /proc/meminfo; return; fi
+  vm_stat | awk '/page size of/ { p = $8 } /^Pages (free|inactive|speculative|purgeable)/ { gsub(/\./, "", $NF); n += $NF } END { print int(n * p / 1048576) }'
+}
+
+# Esta maquina pode receber o servidor de outro host: ASSUMIR=1 no config.env e memoria para o servidor mais 2 GB.
+pode_assumir() {
+  local mb="${RAM:-6G}"
+  case "$mb" in *[Gg]) mb=$((${mb%?} * 1024)) ;; *[Mm]) mb="${mb%?}" ;; esac
+  if [ "${ASSUMIR:-0}" = 1 ] && [ "$(memoria_livre_mb)" -ge $((mb + 2048)) ]; then echo 1; else echo 0; fi
+}
+
+# 101 = servidor aberto em algum lugar; 5xx = tunel sem servidor; outro = sem internet aqui.
+codigo_tunel() {
+  curl -s -o /dev/null -m 8 --http1.1 -w '%{http_code}' -H 'Connection: Upgrade' -H 'Upgrade: websocket' \
+    -H 'Sec-WebSocket-Version: 13' -H "Sec-WebSocket-Key: $(head -c 16 /dev/urandom | base64)" https://mc.minezada.dpdns.org
+}
+
+# Opcao do iniciar.sh para a troca de host pedida no Discord; vazio = nao abre. Na queda, so com o tunel sem servidor:
+# o host antigo pode ter voltado depois da pergunta.
+opcao_troca() {
+  case "$1" in
+    assumir) echo --esperar ;;
+    resgatar) case "$(codigo_tunel)" in 5??) echo --resgatar ;; esac ;;
+  esac
+}
 [ "${BOT_TESTE:-}" != 1 ] || return 0
 
 while true; do
@@ -58,13 +84,20 @@ while true; do
     fi
   fi
   # Token pelo stdin do curl (-H @-): nunca aparece no ps.
-  if r="$(printf 'Authorization: Bearer %s\n' "$token" | curl -fsS -m 20 -H @- "$url/host?nome=mac&rodando=$rodando&pronto=$pronto&jogadores=$jogadores&fora=$fora" 2>&1)"; then
+  if r="$(printf 'Authorization: Bearer %s\n' "$token" | curl -fsS -m 20 -H @- "$url/host?nome=mac&rodando=$rodando&pronto=$pronto&jogadores=$jogadores&fora=$fora&assumir=$(pode_assumir)" 2>&1)"; then
     acao="$(printf '%s' "$r" | sed -n 's/.*"acao"[[:space:]]*:[[:space:]]*"\([a-z]*\)".*/\1/p')"
     quem="$(printf '%s' "$r" | sed -n 's/.*"quem"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/p')"
     liberar "$(printf '%s' "$r" | sed -n 's/.*"liberar"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/p')"
     [ -z "$acao" ] || echo "$(date +%FT%T) $acao pedido por $quem" >> "$log"
     if [ "$acao" = ligar ] && [ "$rodando" -eq 0 ]; then
       osascript -e "tell application \"Terminal\" to do script quoted form of \"$root/scripts/iniciar.sh\" & \" --auto\"" > /dev/null
+    elif [ "$rodando" -eq 0 ] && { [ "$acao" = assumir ] || [ "$acao" = resgatar ]; }; then
+      opcao="$(opcao_troca "$acao")"
+      if [ -z "$opcao" ] || pgrep -f 'scripts/iniciar\.sh' > /dev/null; then
+        echo "$(date +%FT%T) $acao: nao abri (servidor ja aberto, abrindo ou sem internet)" >> "$log"
+      else
+        osascript -e "tell application \"Terminal\" to do script quoted form of \"$root/scripts/iniciar.sh\" & \" --auto $opcao\"" > /dev/null
+      fi
     elif [ "$rodando" -eq 1 ] && { [ "$acao" = forcar ] || { [ "$acao" = desligar ] && [ "$jogadores" = 0 ]; }; }; then
       echo desligar > "$SYNC_DIR/pedido.txt"
     fi

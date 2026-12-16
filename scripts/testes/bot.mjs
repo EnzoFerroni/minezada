@@ -114,3 +114,46 @@ await aberto('Amigo_1'); assert.equal(dms.length, 4)
 for (let n = 0; n < 30; n++) await aberto(`falso${n}`)
 assert.equal(Object.values(JSON.parse(kv.get('fora'))).filter((f) => f.estado === 'perguntado').length, 20)
 console.log('ok')
+
+// Troca de host: pergunta so ao dono e so com gente jogando; um toque manda o pedido ao host livre.
+const canal = [], privado = []
+let tunel = 530
+globalThis.fetch = async (url, o) => {
+  if (url.startsWith('https://mc.')) return { status: tunel }
+  if (url.endsWith('/users/@me/channels')) return new Response('{"id":"dm"}')
+  ;(url.endsWith('/channels/dm/messages') ? privado : canal).push(JSON.parse(o.body))
+  return new Response('{}')
+}
+async function sinal(nome, rodando, jogadores, assumir = 1) {
+  const fim = []
+  const req = new Request(`https://bot/host?nome=${nome}&rodando=${rodando}&pronto=${rodando}&jogadores=${jogadores}&assumir=${assumir}`, { headers: { authorization: 'Bearer x' } })
+  const r = await (await worker.fetch(req, env, { waitUntil: (p) => fim.push(p) })).json()
+  await Promise.all(fim)
+  return r.acao
+}
+const limpa = () => { kv.clear(); canal.length = privado.length = 0 }
+const botoes = (m) => m.components?.[0].components.map((b) => b.custom_id)
+const passou = (nome) => kv.set(`host:${nome}`, JSON.stringify({ ...JSON.parse(kv.get(`host:${nome}`)), t: Date.now() - 700000 }))
+
+limpa(); await sinal('mac', 0, -1); await sinal('pc', 1, 3); await sinal('pc', 0, -1); await sinal('pc', 0, -1)
+assert.equal(privado.length, 1); assert.deepEqual(botoes(privado[0]), ['assumir:mac'])
+assert.match(await clicar('assumir:mac', '20'), /So o dono/); assert.equal(await sinal('mac', 0, -1), null)
+assert.match(await clicar('assumir:mac'), /Abrindo no MAC/)
+assert.equal(await sinal('pc', 0, -1), null); assert.equal(await sinal('mac', 0, -1), 'assumir'); assert.equal(await sinal('mac', 0, -1), null)
+await sinal('mac', 1, 0); assert.match(await clicar('assumir:pc'), /ja esta aberto/)
+
+limpa(); await sinal('mac', 0, -1); await sinal('pc', 1, 0); await sinal('pc', 0, -1); assert.equal(privado.length, 0)
+limpa(); await sinal('mac', 0, -1); await sinal('pc', 1, 3); await clicar('forcar:pc'); await sinal('pc', 0, -1)
+assert.equal(privado.length, 0); assert.equal(kv.has('fechando'), false)
+limpa(); await sinal('mac', 0, -1, 0); await sinal('pc', 1, 3); await sinal('pc', 0, -1)
+assert.equal(botoes(privado[0]), undefined); assert.match(privado[0].content, /Nenhum outro/)
+
+limpa(); await worker.scheduled({}, env); assert.equal(canal.length, 0)
+await sinal('mac', 0, -1); await sinal('pc', 1, 3); canal.length = 0
+await worker.scheduled({}, env); assert.equal(canal.length, 0)
+passou('pc'); tunel = 101; await worker.scheduled({}, env); assert.equal(canal.length, 0)
+tunel = 530; await worker.scheduled({}, env); await worker.scheduled({}, env)
+assert.equal(canal.length, 1); assert.match(canal[0].content, /parou de responder/)
+assert.equal(privado.length, 1); assert.deepEqual(botoes(privado[0]), ['resgatar:mac'])
+limpa(); await sinal('mac', 0, -1); await sinal('pc', 1, 0); passou('pc'); await worker.scheduled({}, env); assert.equal(privado.length, 0)
+console.log('ok: troca de host')

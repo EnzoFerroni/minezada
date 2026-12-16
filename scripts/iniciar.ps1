@@ -1,9 +1,10 @@
 # Faz tudo para hospedar: atualiza o repo, instala Java, cria config.env, instala/atualiza o pack,
 # puxa o mundo da pasta sincronizada, liga os tuneis (Cloudflare e playit), roda e devolve o mundo.
-# Uso: iniciar.bat   (ou: powershell -ExecutionPolicy Bypass -File scripts\iniciar.ps1 [-Forcar] [-SemGithub] [-Assumir | -Esperar])
+# Uso: iniciar.bat   (ou: powershell -ExecutionPolicy Bypass -File scripts\iniciar.ps1 [-Forcar] [-SemGithub] [-Assumir | -Esperar | -Resgatar])
 # -Assumir: pede para o host atual desligar e assume quando o mundo chegar. -Esperar: assume quando ele desligar.
+# -Resgatar: o host atual caiu; assume so se a copia mais nova do mundo baixar inteira. Nunca usa o mundo daqui.
 # -SemGithub: usa so o Drive, para voltar a um mundo antigo de proposito.
-param([switch]$Forcar, [switch]$SemGithub, [switch]$Assumir, [switch]$Esperar, [switch]$Rodar, [switch]$Auto)  # -Rodar: etapa do servidor; -Auto: sem perguntas, para a tarefa que abre ao ligar o PC
+param([switch]$Forcar, [switch]$SemGithub, [switch]$Assumir, [switch]$Esperar, [switch]$Resgatar, [switch]$Rodar, [switch]$Auto)  # -Rodar: etapa do servidor; -Auto: sem perguntas, para a tarefa que abre ao ligar o PC
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
 [Net.ServicePointManager]::SecurityProtocol = 'Tls12'
@@ -363,7 +364,7 @@ if (-not $Rodar) {
         $estado = Join-Path $sync 'mundo.tar.gz'
         if ($Assumir -or $Esperar) { Esperar-Entrega $sync $Assumir }
         $dono = if (Test-Path $lock) { (Get-Content $lock -Raw).Trim() } else { '' }
-        if ($dono -and $dono -ne $eu -and -not $Forcar) {
+        if ($dono -and $dono -ne $eu -and -not ($Forcar -or $Resgatar)) {
             throw "Servidor ja esta ativo em '$dono'. Se tiver certeza que nao esta, rode com -Forcar."
         }
         # Espaco antes de pegar a trava: sem ele o stop nao grava o mundo, ou o Drive nao sobe. Cada stop cria o mundo
@@ -380,7 +381,12 @@ if (-not $Rodar) {
         $origem = $null
         $rc = Preparar-Rclone $sync
         if ($dono -ne $eu) {
-            if ($rc -and -not (Baixar-Rclone $rc)) { Write-Warning 'O rclone nao baixou o mundo; uso a pasta do app do Drive.'; $rc = $null }
+            if ($Resgatar -and -not $rc) { throw 'Sem o rclone nao sei qual e a copia mais nova do mundo. Nao abri.' }
+            if ($rc -and -not (Baixar-Rclone $rc)) {
+                if ($Resgatar) { throw 'O mundo mais novo nao baixou. Nao abri, para nao voltar a um mundo antigo.' }
+                Write-Warning 'O rclone nao baixou o mundo; uso a pasta do app do Drive.'; $rc = $null
+            }
+            if ($Resgatar -and -not (Test-Path (Join-Path $server '.espelho/mundo.lista'))) { throw 'A copia do mundo no Drive nao esta inteira. Nao abri.' }
             $bk = Join-Path $sync 'backups'
             # Espelho (mundo.lista) ganha do mundo.tar.gz de antes dele, se for mais novo.
             $lista = Get-Item (Join-Path $sync 'mundo.lista') -ErrorAction SilentlyContinue

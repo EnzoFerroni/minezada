@@ -32,6 +32,20 @@ try {
     Confere 'aprovado sai dos recusados' '' (Ler-Recusado $logTeste)
     Liberar-Aprovado ''
     Confere 'resposta vazia nao muda a lista' 6 (@(Get-Content $arquivo).Count)
+
+    # Troca de host: so com ASSUMIR=1 e memoria; na queda, so com o tunel sem servidor.
+    function Memoria-Livre { $script:livre }
+    function Codigo-Tunel { $script:codigo }
+    $script:livre = 8192
+    Confere 'sem ASSUMIR nao se oferece' '0' "$(Pode-Assumir @{ RAM = '6G' })"
+    Confere 'com memoria se oferece' '1' "$(Pode-Assumir @{ RAM = '6G'; ASSUMIR = '1' })"
+    $script:livre = 8191
+    Confere 'sem memoria nao se oferece' '0' "$(Pode-Assumir @{ RAM = '6G'; ASSUMIR = '1' })"
+    Confere 'RAM em MB' '1' "$(Pode-Assumir @{ RAM = '4096M'; ASSUMIR = '1' })"
+    Confere 'fechou: espera o mundo' '-Esperar' "$(Opcao-Troca 'assumir')"
+    $script:codigo = '530'; Confere 'caiu: resgata' '-Resgatar' "$(Opcao-Troca 'resgatar')"
+    $script:codigo = '101'; Confere 'host antigo voltou: nao abre' '' "$(Opcao-Troca 'resgatar')"
+    $script:codigo = '000'; Confere 'sem internet: nao abre' '' "$(Opcao-Troca 'resgatar')"
 } finally {
     Remove-Item Env:BOT_TESTE -ErrorAction SilentlyContinue
     Remove-Item -Recurse -Force $tmp -ErrorAction SilentlyContinue
