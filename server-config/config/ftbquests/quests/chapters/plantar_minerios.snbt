@@ -5,7 +5,7 @@
 	group: "56FE4A3E1541BCA4"
 	icon: { id: "mysticalagriculture:inferium_essence" }
 	id: "3E3DEEE047FC3DC9"
-	order_index: 28
+	order_index: 30
 	quest_links: [ ]
 	quests: [
 		{

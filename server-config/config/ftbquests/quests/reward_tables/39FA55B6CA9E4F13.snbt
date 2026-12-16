@@ -2,7 +2,7 @@
 	id: "39FA55B6CA9E4F13"
 	loot_crate: { color: 5614335, drops: { boss: 0, monster: 0, passive: 0 }, glow: false, item_name: "Sacola rara: Aventura", string_id: "minezada_aventura_rara_5" }
 	loot_size: 2
-	order_index: 8
+	order_index: 11
 	rewards: [
 		{ count: 6, id: "7B813DEAF21B3B53", item: { count: 1, id: "minecraft:ender_pearl" }, weight: 10.0f }
 		{ count: 2, id: "623808FBDAADA0B0", item: { count: 1, id: "minecraft:golden_apple" }, weight: 10.0f }

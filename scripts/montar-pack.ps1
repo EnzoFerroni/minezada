@@ -63,8 +63,9 @@ $rpLigados = @('fast-better-grass', 'simple-grass-flowers', 'better-leaves',
 # Structory e Towers: as versoes 26.x vem marcadas para 1.21.1 no Modrinth, mas o jogo recusa o jar.
 # Sodium 0.8.13: a 0.8.15 declara incompatible com o veil 4.3.2 do Sable. Create Better FPS
 # e Sodium Extra presos nas versoes que aceitam a 0.8.13.
-# Farmer's Delight 1.3.4: o mods/minezada-corte do pack (fonte em modpack/corte-rapido) so aceita esta; com outra, o jogo nao abre.
-$presas = @{ 'farmers-delight' = 'XTVZDOol'; 'accessories' = 'Fb55Fgjz'; 'customskinloader' = '9B1Mb9IZ'; 'structory' = 'MXU49bpN'; 'structory-towers' = 'lefqbuOP'; 'sodium' = 'uMOpc5uV'; 'createbetterfps' = 'dxmPYimo'; 'sodium-extra' = 'T819dLGI'; 'easy-mob-farm' = 'kD2icdGb' }
+# Farmer's Delight 1.3.4 e Mob Capturing Tool 4.1.0 (cf): o mods/minezada-corte do pack (fonte em modpack/corte-rapido) so aceita estas;
+# com outra, o jogo nao abre.
+$presas = @{ 'farmers-delight' = 'XTVZDOol'; 'cf:630272' = '6073136'; 'accessories' = 'Fb55Fgjz'; 'customskinloader' = '9B1Mb9IZ'; 'structory' = 'MXU49bpN'; 'structory-towers' = 'lefqbuOP'; 'sodium' = 'uMOpc5uV'; 'createbetterfps' = 'dxmPYimo'; 'sodium-extra' = 'T819dLGI'; 'easy-mob-farm' = 'kD2icdGb' }
 # Dependencias que o jar exige mas a versao no Modrinth nao declara (ids de projeto do Modrinth).
 # Hamster 3.7.0: architectury, geckolib, fzzy-config, patchouli e accessories (ver acima).
 $depsExtras = @{ 'create-railways-navigator' = @('sbIsGaOV'); 'adorable-hamster-pets' = @('lhGA9TYQ', '8BmcQJ2H', 'hYykXjDp', 'nU0bVIaL', 'jtmvUHXj') ; 'emotecraft' = @('gedNE4y2'); 'lets-do-vinery' = @('fUmGbGfK') }  # playerAnimator: o Modrinth marca como embutido, o jar exige
@@ -143,7 +144,8 @@ while ($cfFila.Count) {
     $m = Get-Cf "mods/$cid"
     if (@($projs.Values | Where-Object { $_.p.slug -eq $m.slug -and -not $_.p.chave })) { throw "$($m.name) (cf:$cid) ja vem pelo Modrinth: coloque em `$cfNoModrinth" }
     if (-not $m.allowModDistribution -and -not $cfPermitidos[$cid]) { throw "$($m.name) (cf:$cid): o autor nao libera download por outros programas; cada jogador teria que baixar na mao" }
-    $cf = if ($fixas[$chave] -and -not $Atualizar) { Get-Cf "mods/$cid/files/$($fixas[$chave])" }
+    $cf = if ($presas[$chave]) { Get-Cf "mods/$cid/files/$($presas[$chave])" }
+        elseif ($fixas[$chave] -and -not $Atualizar) { Get-Cf "mods/$cid/files/$($fixas[$chave])" }
         else {
             # Release primeiro; beta so quando o mod nao tem release (Framework do MrCrayfish).
             $arqs = @(Get-Cf "mods/$cid/files?gameVersion=$mc&modLoaderType=6&pageSize=50")
@@ -236,6 +238,14 @@ if (Test-Path $soltos) {
     # Arquivo ignorado no .gitignore nao vai: o CI nao tem ele e o packwiz falharia ao baixar.
     # Caminhos como argumento: pelo pipe o PS 5.1 poe BOM e o git nao reconhece nada.
     @(git -C $root check-ignore -- @($origem.Keys | ForEach-Object { "modpack/arquivos/$_" })) | ForEach-Object { $origem.Remove($_.Substring(17)) }
+    # Ajuste de shader: o Iris procura <nome do zip>.txt e o nome muda a cada versao. Em arquivos/ ele fica sem a versao.
+    foreach ($rel in @($origem.Keys | Where-Object { $_ -like 'shaderpacks/*.zip.txt' })) {
+        $base = $rel.Substring(12) -replace '\.zip\.txt$', ''
+        $zip = @($pwMods | Where-Object { $_.pasta -eq 'shaderpacks' -and $_.arquivo -like "$base`_*.zip" })
+        if ($zip.Count -ne 1) { throw "$rel`: esperava 1 shader com esse nome no pack, achei $($zip.Count)." }
+        $origem["shaderpacks/$($zip[0].arquivo).txt"] = $origem[$rel]
+        $origem.Remove($rel)
+    }
     # Livro de missoes tambem no jogo: no mundo sozinho o servidor integrado le config/ftbquests/quests da instancia.
     $livro = Join-Path $root 'server-config/config/ftbquests/quests'
     Get-ChildItem $livro -Recurse -File | ForEach-Object { $origem['config/ftbquests/quests/' + $_.FullName.Substring($livro.Length + 1).Replace('\', '/')] = $_.FullName }

@@ -5,7 +5,7 @@
 	group: "7CC142C1A4DD18F1"
 	icon: { id: "mekanism:digital_miner" }
 	id: "6F007D961FF996FE"
-	order_index: 47
+	order_index: 54
 	quest_links: [ ]
 	quests: [
 		{

@@ -5,7 +5,7 @@
 	group: "43BD739692EE157C"
 	icon: { id: "minecraft:nether_star" }
 	id: "5E81CFA24192E2F5"
-	order_index: 53
+	order_index: 60
 	quest_links: [ ]
 	quests: [
 		{

@@ -5,7 +5,7 @@
 	group: "43BD739692EE157C"
 	icon: { id: "ad_astra:tier_3_rocket" }
 	id: "2A85FDE9AA32F02B"
-	order_index: 51
+	order_index: 58
 	quest_links: [ ]
 	quests: [
 		{
