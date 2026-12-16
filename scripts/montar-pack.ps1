@@ -238,6 +238,14 @@ if (Test-Path $soltos) {
     # Arquivo ignorado no .gitignore nao vai: o CI nao tem ele e o packwiz falharia ao baixar.
     # Caminhos como argumento: pelo pipe o PS 5.1 poe BOM e o git nao reconhece nada.
     @(git -C $root check-ignore -- @($origem.Keys | ForEach-Object { "modpack/arquivos/$_" })) | ForEach-Object { $origem.Remove($_.Substring(17)) }
+    # Ajuste de shader: o Iris procura <nome do zip>.txt e o nome muda a cada versao. Em arquivos/ ele fica sem a versao.
+    foreach ($rel in @($origem.Keys | Where-Object { $_ -like 'shaderpacks/*.zip.txt' })) {
+        $base = $rel.Substring(12) -replace '\.zip\.txt$', ''
+        $zip = @($pwMods | Where-Object { $_.pasta -eq 'shaderpacks' -and $_.arquivo -like "$base`_*.zip" })
+        if ($zip.Count -ne 1) { throw "$rel`: esperava 1 shader com esse nome no pack, achei $($zip.Count)." }
+        $origem["shaderpacks/$($zip[0].arquivo).txt"] = $origem[$rel]
+        $origem.Remove($rel)
+    }
     # Livro de missoes tambem no jogo: no mundo sozinho o servidor integrado le config/ftbquests/quests da instancia.
     $livro = Join-Path $root 'server-config/config/ftbquests/quests'
     Get-ChildItem $livro -Recurse -File | ForEach-Object { $origem['config/ftbquests/quests/' + $_.FullName.Substring($livro.Length + 1).Replace('\', '/')] = $_.FullName }
