@@ -2453,7 +2453,7 @@ preserve = true
 
 [[files]]
 file = "minezada.ps1"
-hash = "1e31642626ea2e5a1364eb19959842ac0f0556d3de160c73e5985ffd6b92bbf1"
+hash = "9e25aba4492d462f694c0148fa345a421247f650a51e4efc69ececeef59eaba8"
 
 [[files]]
 file = "minezada.sh"
