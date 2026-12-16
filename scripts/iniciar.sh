@@ -337,13 +337,24 @@ pausar_gravacao() {
   return 1
 }
 
+# Outro host assumiu (--forcar) enquanto esta maquina estava sem internet: o mundo bom agora e o dele, e o daqui nao pode
+# ir por cima. Deixa o nome do outro em $outro; falha se a trava e nossa ou sumiu. Sem echo nem $(): no bash 3.2 do
+# macOS, um echo que falhou no console (servidor ja fechado) sai dentro do $() seguinte e estraga o nome.
+# shortcut: se o outro ja fechou, a trava sumiu e isto nao percebe; resolver com numero de sessao no bot (#242).
+trava_alheia() {
+  outro=""
+  { read -r outro < "${SYNC_DIR:-/nada}/host.lock"; } 2>/dev/null || true
+  outro="${outro//[[:space:]]/}"
+  [ -n "$outro" ] && [ "$outro" != "$eu" ]
+}
+
 # Copia da sessao em server/.espelho: so o que mudou. Com rclone, sobe para o Drive a no maximo 2 MB/s, para nao tomar
 # a internet de quem esta jogando. Se a maquina cair, o iniciar recupera daqui o que estragou.
 copia_da_sessao() {
   local ok=1
   pausar_gravacao && "${JAVA:-java}" "$(dirname "${BASH_SOURCE[0]}")/MundoDrive.java" enviar "$server" "$server/.espelho" > /dev/null && ok=0
   echo "save-on" >&4 2>/dev/null || true
-  [ $ok -eq 0 ] && [ ${#rc[@]} -gt 0 ] || return 0
+  [ $ok -eq 0 ] && [ ${#rc[@]} -gt 0 ] && ! trava_alheia || return 0
   enviar_rclone --bwlimit 2M > /dev/null 2>&1 || true
 }
 
@@ -351,7 +362,7 @@ copia_da_sessao() {
 # da sessao atualizou ha poucos minutos: nao pausa a gravacao. So para o GitHub: copias no Drive enchiam a lixeira dele.
 # Se a maquina cair, o proximo host baixa de la. Sem segredos/github.txt no Drive, nada.
 foto_do_mundo() {
-  [ -n "${SYNC_DIR:-}" ] && [ -f "$SYNC_DIR/segredos/github.txt" ] && [ -f "$server/.espelho/mundo.lista" ] || return 0
+  [ -n "${SYNC_DIR:-}" ] && [ -f "$SYNC_DIR/segredos/github.txt" ] && [ -f "$server/.espelho/mundo.lista" ] && ! trava_alheia || return 0
   "${JAVA:-java}" "$(dirname "${BASH_SOURCE[0]}")/MundoGithub.java" "$server/.espelho" "$SYNC_DIR" > /dev/null || true
 }
 
@@ -511,10 +522,16 @@ enviar_rclone() {
 # Envia o mundo para o espelho (so o que mudou; MundoDrive.java) e libera a trava. Com rclone, o espelho fica em
 # server/.espelho e sobe pela API; sem ele (ou se falhar), vai para a pasta do app do Drive como antes.
 enviar_mundo() {
-  local ok=0 drive
+  local ok=0 drive outro guardado
   drive="$(dirname "${BASH_SOURCE[0]}")/MundoDrive.java"
   mkdir -p "$server/logs"
   [ -z "${foto_pid:-}" ] || medir "espera da copia em andamento" wait "$foto_pid" 2>/dev/null || true
+  if trava_alheia; then
+    guardado="$server/world.conflito-$(date +%Y%m%d-%H%M%S)"
+    mv "$server/world" "$guardado"
+    echo "AVISO: '$outro' assumiu o servidor. O mundo daqui nao foi enviado, para nao apagar o dele. Guardei em $guardado" >&2
+    return 0
+  fi
   if [ ${#rc[@]} -gt 0 ]; then
     echo "Enviando mundo para o Drive (rclone)..."
     if medir "copia para o espelho" "${JAVA:-java}" "$drive" enviar "$server" "$server/.espelho" && medir "envio ao Drive" enviar_rclone; then

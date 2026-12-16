@@ -497,8 +497,17 @@ function Avisar-Selo($motivo) {
 # Copia do mundo com o servidor ligado, para a pagina (o do Drive so muda no stop). Sai do server/.espelho, que a copia
 # da sessao atualizou ha poucos minutos: nao pausa a gravacao. So para o GitHub: copias no Drive enchiam a lixeira dele.
 # Se o PC cair, o proximo host baixa de la. Sem segredos/github.txt, nada.
+# Outro host assumiu (-Forcar) enquanto esta maquina estava sem internet: o mundo bom agora e o dele, e o daqui nao pode
+# ir por cima. Devolve o nome do outro; vazio se a trava e nossa ou sumiu.
+# shortcut: se o outro ja fechou, a trava sumiu e isto nao percebe; resolver com numero de sessao no bot (#242).
+function Trava-Alheia {
+    if (-not $sync) { return '' }
+    $d = "$(Get-Content (Join-Path $sync 'host.lock') -Raw -ErrorAction SilentlyContinue)".Trim()
+    if ($d -ne $eu) { $d } else { '' }
+}
+
 function Foto-Github {
-    if (-not $sync -or -not (Test-Path (Join-Path $sync 'segredos/github.txt')) -or -not (Test-Path (Join-Path $server '.espelho\mundo.lista'))) { return }
+    if ((Trava-Alheia) -or -not $sync -or -not (Test-Path (Join-Path $sync 'segredos/github.txt')) -or -not (Test-Path (Join-Path $server '.espelho\mundo.lista'))) { return }
     Start-Process -WindowStyle Hidden -FilePath $cfg.JAVA -ArgumentList @("`"$(Join-Path $PSScriptRoot 'MundoGithub.java')`"", "`"$server\.espelho`"", "`"$sync`"")
 }
 
@@ -537,7 +546,7 @@ function Foto-Passo([switch]$Comecar) {
     $foto.Fase = ''
     if ($foto.Copia.ExitCode) { Write-Warning 'A copia da sessao falhou; tento de novo na proxima.'; return }
     $rc = Preparar-Rclone $sync
-    if (-not $rc) { return }
+    if (-not $rc -or (Trava-Alheia)) { return }
     if ($foto.Envio) { Remove-Job $foto.Envio -Force }
     # Limite de 2 MB/s: o envio nao toma a internet de quem esta jogando.
     $foto.Envio = Start-Job -ScriptBlock ${function:Enviar-Rclone} -ArgumentList $rc, (Join-Path $server '.espelho'), (Remoto-Mundo), @('--bwlimit', '2M')
@@ -683,7 +692,13 @@ finally {
     if ($foto.Copia -and -not $foto.Copia.HasExited) { [void]$foto.Copia.WaitForExit(120000) }
     if ($foto.Envio) { [void](Wait-Job $foto.Envio -Timeout 600); Remove-Job $foto.Envio -Force }
     Mostrar-Tempo 'espera da copia em andamento'
-    if ($sync) {
+    $outro = Trava-Alheia
+    if ($outro) {
+        $guardado = Join-Path $server "world.conflito-$(Get-Date -Format yyyyMMdd-HHmmss)"
+        Move-Item (Join-Path $server 'world') $guardado
+        Write-Warning "'$outro' assumiu o servidor. O mundo daqui nao foi enviado, para nao apagar o dele. Guardei em $guardado"
+    }
+    elseif ($sync) {
         # Espelho: so os arquivos que mudaram (MundoDrive.java); a versao antiga de cada um vai para backups/espelho-*.
         # Com rclone, o espelho fica em server/.espelho e sobe pela API; sem ele (ou se falhar), vai pela pasta do app.
         $ok = $false
