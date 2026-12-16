@@ -93,6 +93,18 @@ confere "opcoes apontam para a pasta, sem repetir" 'grep -q "^resourcePacks:\[\"
 confere "pasta do jogador mantida" '[ -d "$mc/resourcepacks/meu" ] && [ ! -e "$mc/resourcepacks/meu/.minezada-zip" ]'
 confere "pasta de zip que saiu apagada" '[ ! -e "$mc/resourcepacks/velho" ]'
 
+# Perfil pela memoria, so na primeira abertura.
+primeira() { # memoria em MB, log de partida antiga (s/n)
+  n="$tmp/novo-$1-$2/.minecraft"; mkdir -p "$n/logs"; cp -R "$raiz/modpack/arquivos/options-profiles" "$raiz/modpack/arquivos/minezada.sh" "$n/"
+  printf 'lang:pt_br\nrenderDistance:10\n' > "$n/options.txt"; [ "$2" = n ] || : > "$n/logs/latest.log"
+  (cd "$n" && MINEZADA_RAM_MB="$1" MINEZADA_SEM_PACKWIZ=1 INST_JAVA=/nada /bin/bash minezada.sh)
+  grep '^renderDistance:' "$n/options.txt" | tr '\n' ' '
+}
+confere "8 GB comeca no Minimo" '[ "$(primeira 8192 n)" = "renderDistance:4 " ]'
+confere "12 GB comeca no Leve" '[ "$(primeira 12288 n)" = "renderDistance:6 " ]'
+confere "16 GB fica como vem no pack" '[ "$(primeira 16384 n)" = "renderDistance:10 " ]'
+confere "quem ja jogou fica com o que escolheu" '[ "$(primeira 8192 s)" = "renderDistance:10 " ]'
+
 # Pecas do computador: envio em segundo plano para o worker.js de verdade, com o KV na memoria.
 node "$raiz/scripts/testes/bot-pecas.mjs" "$tmp" &
 no=$!

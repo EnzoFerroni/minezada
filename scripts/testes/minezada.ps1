@@ -68,6 +68,21 @@ try {
     Conferir 'pasta do jogador mantida' ((Test-Path 'resourcepacks\meu') -and -not (Test-Path 'resourcepacks\meu\.minezada-zip'))
     Conferir 'pasta de zip que saiu apagada' (-not (Test-Path 'resourcepacks\velho'))
 
+    # Perfil pela memoria, so na primeira abertura.
+    foreach ($c in @(8192, $false, 4), @(12288, $false, 6), @(16384, $false, 10), @(8192, $true, 10)) {
+        $n = "$d\novo-$($c[0])-$($c[1])"
+        New-Item -ItemType Directory -Force "$n\logs", "$n\config" | Out-Null
+        Copy-Item (Join-Path (Split-Path $script) 'options-profiles') $n -Recurse
+        [IO.File]::WriteAllText("$n\options.txt", "lang:pt_br`nrenderDistance:10`n", $utf8)
+        if ($c[1]) { [IO.File]::WriteAllText("$n\logs\latest.log", '', $utf8) }
+        $env:MINEZADA_RAM_MB = $c[0]
+        Push-Location $n
+        & powershell -NoProfile -ExecutionPolicy Bypass -File $script | Out-Null
+        Conferir "perfil com $($c[0]) MB, ja jogou: $($c[1])" ((@(Get-Content options.txt) -like 'renderDistance:*') -join ' ' -eq "renderDistance:$($c[2])")
+        Pop-Location
+    }
+    Remove-Item Env:MINEZADA_RAM_MB
+
     # Pecas do computador: envio em segundo plano para o worker.js de verdade, com o KV na memoria.
     $b = "$d\bot"
     New-Item -ItemType Directory $b | Out-Null
