@@ -65,7 +65,7 @@ Abra pelo atalho **Minezada** na Área de Trabalho (no Mac, na Mesa). Não preci
 | **Cozinha e fazenda** | Mais de 500 comidas. Cada comida nova conta para ganhar corações extras |
 | **Casa bonita** | Móveis, telhados, janelas e luzes para construir |
 
-Veja a [lista completa, com foto de cada mod](https://enzoferroni.github.io/minezada/mods.html).
+Veja a [lista completa, com foto de cada mod](https://enzoferroni.github.io/minezada/#mods).
 
 ## Primeiros minutos
 
