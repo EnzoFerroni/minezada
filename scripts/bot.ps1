@@ -90,20 +90,23 @@ while ($true) {
                 if ($codigo -match '^(101|5\d\d)$') { $conferiuQueda = $true }
                 if ($codigo -match '^5\d\d$') {
                     Add-Content $log "$(Get-Date -Format s) a sessao caiu sem stop: reabrindo o servidor"
-                    Start-Process powershell -ArgumentList '-ExecutionPolicy', 'Bypass', '-File', (Join-Path $root 'scripts\iniciar.ps1'), '-Auto'
+                    Start-Process powershell -ArgumentList '-ExecutionPolicy', 'Bypass', '-File', "`"$root\scripts\iniciar.ps1`"", '-Auto'
                 }
             }
         }
+        # Voltou de uma queda (trava ainda daqui): nos primeiros 10 min nao diz "fechado", senao o bot oferece a troca de host
+        # enquanto esta maquina reabre.
+        if (-not $rodando -and ((Get-Date) - $ligado).TotalMinutes -lt 10 -and "$(Get-Content (Join-Path $sync 'host.lock') -Raw -ErrorAction SilentlyContinue)".Trim() -eq $env:COMPUTERNAME) { Start-Sleep 30; continue }
         $r = Invoke-RestMethod "$($seg.URL)/host?nome=pc&rodando=$([int]$rodando)&pronto=$([int]$pronto)&jogadores=$jogadores&fora=$fora&assumir=$(Pode-Assumir $cfg)" -Headers @{ Authorization = "Bearer $($seg.HOST_TOKEN)" } -TimeoutSec 20
         Liberar-Aprovado $r.liberar
         if ($r.acao) { Add-Content $log "$(Get-Date -Format s) $($r.acao) pedido por $($r.quem)" }
         if ($r.acao -eq 'ligar' -and -not $rodando) {
-            Start-Process powershell -ArgumentList '-ExecutionPolicy', 'Bypass', '-File', (Join-Path $root 'scripts\iniciar.ps1'), '-Auto'
+            Start-Process powershell -ArgumentList '-ExecutionPolicy', 'Bypass', '-File', "`"$root\scripts\iniciar.ps1`"", '-Auto'
         } elseif (-not $rodando -and $r.acao -in 'assumir', 'resgatar') {
             $opcao = Opcao-Troca $r.acao
             $abrindo = Get-CimInstance Win32_Process -Filter "Name='powershell.exe'" | Where-Object { $_.CommandLine -match 'iniciar\.ps1' }
             if (-not $opcao -or $abrindo) { Add-Content $log "$(Get-Date -Format s) $($r.acao): nao abri (servidor ja aberto, abrindo ou sem internet)" }
-            else { Start-Process powershell -ArgumentList '-ExecutionPolicy', 'Bypass', '-File', (Join-Path $root 'scripts\iniciar.ps1'), '-Auto', $opcao }
+            else { Start-Process powershell -ArgumentList '-ExecutionPolicy', 'Bypass', '-File', "`"$root\scripts\iniciar.ps1`"", '-Auto', $opcao }
         } elseif ($rodando -and ($r.acao -eq 'forcar' -or ($r.acao -eq 'desligar' -and $jogadores -eq 0))) {
             Set-Content (Join-Path $sync 'pedido.txt') 'desligar'
         }
