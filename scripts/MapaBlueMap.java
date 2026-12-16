@@ -310,8 +310,9 @@ static final Pattern ESTRUTURA = Pattern.compile("\\{\"id\":\"([^\"]+)\",\"x\":(
             remove-caves-below-y: %s
             cave-detection-ocean-floor: -5
             cave-detection-uses-block-light: false
-            # So terreno onde alguem ja passou: com o pre-gerado o mapa tinha 1,05 GB e ficava fora da pagina.
-            min-inhabited-time: 1
+            # So terreno com alguem por perto por 20 s (400 ticks): a pe conta, passagem rapida de veiculo nao. Com 1 tick o
+            # mapa ia a 807 MB em 15/12/2026 e crescia 42 MB por hora de jogo. Mudou aqui: trocar a chave do cache na pagina.yml.
+            min-inhabited-time: 400
             %s
             render-edges: true
             edge-light-strength: 8
