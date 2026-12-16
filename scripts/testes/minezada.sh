@@ -80,9 +80,15 @@ printf '{}' > "$tmp/zipfonte/pack.mcmeta"
 (cd "$tmp/zipfonte" && { zip -q "$mc/resourcepacks/p.zip" pack.mcmeta 2> /dev/null || jar cfM "$mc/resourcepacks/p.zip" pack.mcmeta; })
 : > "$mc/resourcepacks/meu.zip"
 printf '1 1\n' > "$mc/resourcepacks/velho/.minezada-zip"
+# Pastas so leitura, como as de um zip do pack: a extraida antiga e atualizada e a que saiu e apagada.
+mkdir -p "$mc/resourcepacks/p/trava" "$mc/resourcepacks/velho/trava"
+printf '1 1\n' > "$mc/resourcepacks/p/.minezada-zip"
+touch "$mc/resourcepacks/p/trava/antigo" "$mc/resourcepacks/velho/trava/antigo"
+chmod 555 "$mc/resourcepacks/p/trava" "$mc/resourcepacks/velho/trava"
 perl -pi -e 's/^resourcePacks:\[/resourcePacks:["file\/p.zip","file\/p",/; s/^incompatibleResourcePacks:\[/incompatibleResourcePacks:["file\/p.zip",/' "$o"
 (cd "$mc" && MINEZADA_SEM_PACKWIZ=1 INST_JAVA=/nada /bin/bash minezada.sh)
 confere "zip extraido em pasta" '[ -f "$mc/resourcepacks/p/pack.mcmeta" ] && [ -f "$mc/resourcepacks/p/.minezada-zip" ]'
+confere "pasta so leitura trocada na atualizacao" '[ ! -e "$mc/resourcepacks/p/trava" ]'
 confere "opcoes apontam para a pasta, sem repetir" 'grep -q "^resourcePacks:\[\"file/p\"," "$o" && grep -q "^incompatibleResourcePacks:\[\"file/p\"," "$o" && ! grep -q "file/p.zip" "$o"'
 confere "pasta do jogador mantida" '[ -d "$mc/resourcepacks/meu" ] && [ ! -e "$mc/resourcepacks/meu/.minezada-zip" ]'
 confere "pasta de zip que saiu apagada" '[ ! -e "$mc/resourcepacks/velho" ]'

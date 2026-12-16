@@ -290,6 +290,8 @@ done
 # Pacote de recursos em zip: o jogo percorre o zip inteiro a cada busca de recurso (a abertura caiu de 129 s para 59 s
 # no PC com os pacotes em pasta). Extrai cada zip do pack em uma pasta ao lado (de novo so quando o zip muda) e liga a pasta.
 # Pasta de mesmo nome sem a marca .minezada-zip e do jogador: fica como esta. Sem unzip, fica o zip.
+# Ha zip com pastas so leitura, e o rm parava no meio: libera a escrita antes de apagar.
+apaga_pasta() { [ ! -e "$1" ] || chmod -R u+w "$1"; rm -rf "$1"; }
 if command -v unzip > /dev/null; then
   for z in resourcepacks/*.zip; do
     [ -f "$z" ] || continue
@@ -297,8 +299,8 @@ if command -v unzip > /dev/null; then
     marca="$(perl -e '@s = stat shift; print "$s[7] $s[9]"' "$z")"
     if [ -e "$d" ] && [ ! -f "$d/.minezada-zip" ]; then continue; fi
     if [ "$(cat "$d/.minezada-zip" 2>/dev/null)" != "$marca" ]; then
-      rm -rf "$d"
-      if unzip -q -o "$z" -d "$d" > /dev/null 2>&1; then printf '%s\n' "$marca" > "$d/.minezada-zip"; else rm -rf "$d"; continue; fi
+      apaga_pasta "$d"
+      if unzip -q -o "$z" -d "$d" > /dev/null 2>&1; then printf '%s\n' "$marca" > "$d/.minezada-zip"; else apaga_pasta "$d"; continue; fi
     fi
     # Troca "file/X.zip" por "file/X" nas duas listas e tira repetido.
     [ -f options.txt ] && Z="file/${z#resourcepacks/}" D="file/${d#resourcepacks/}" perl -pi -e '
@@ -308,7 +310,7 @@ if command -v unzip > /dev/null; then
   # Pasta extraida de um zip que saiu do pack.
   for d in resourcepacks/*/; do
     d="${d%/}"
-    if [ -f "$d/.minezada-zip" ] && [ ! -f "$d.zip" ]; then rm -rf "$d"; fi
+    if [ -f "$d/.minezada-zip" ] && [ ! -f "$d.zip" ]; then apaga_pasta "$d"; fi
   done
 fi
 # Pecas do computador para o bot (so o dono ve), para ajustar o pack a quem joga. Sem nick, nome do computador, pastas ou
