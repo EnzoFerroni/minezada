@@ -1,0 +1,151 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "sistema_de_baus"
+	group: "56FE4A3E1541BCA4"
+	icon: { id: "sophisticatedstorage:diamond_chest" }
+	id: "681BDE0851A9BDC0"
+	order_index: 37
+	quest_links: [
+		{ id: "218ED534FC99F19C", linked_quest: "5DC3ABDE25A74521", x: 14d, y: 4.5d }
+	]
+	quests: [
+		{
+			id: "6A1241A89AD173B2"
+			rewards: [{ id: "56F281CFB40DE5F5", type: "xp", xp: 300 }, { id: "6A00D869211119F2", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "6CD4F1021F64DFB0", item: { count: 8, id: "minecraft:iron_ingot" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "447F819257AF1636", type: "checkmark" }]
+			x: 0d
+			y: 3.75d
+		}
+		{
+			dependencies: ["6A1241A89AD173B2"]
+			id: "437CF93EB62D89EE"
+			rewards: [{ id: "7B285BCADD384A65", type: "xp", xp: 60 }]
+			tasks: [{ id: "0EACD89844E3E0E3", item: { count: 4, id: "sophisticatedstorage:limited_iron_barrel_4" }, type: "item" }]
+			x: 2d
+			y: 3.75d
+		}
+		{
+			dependencies: ["437CF93EB62D89EE"]
+			id: "064A08B33AEB55DC"
+			rewards: [{ id: "078D89C9EA1F2935", type: "xp", xp: 60 }]
+			tasks: [{ id: "77650D05A4497E42", item: { count: 1, id: "sophisticatedstorage:storage_tool" }, type: "item" }]
+			x: 4d
+			y: 3.75d
+		}
+		{
+			dependencies: ["064A08B33AEB55DC"]
+			id: "3BE3D944C59EBE3F"
+			rewards: [{ id: "29DF606394A66322", type: "xp", xp: 300 }, { id: "7E50ED2F2ABE001E", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "119C9F3802787166", item: { count: 4, id: "sophisticatedstorage:upgrade_base" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "120034AC920E8CD0", item: { count: 2, id: "sophisticatedstorage:diamond_chest" }, type: "item" }]
+			x: 6d
+			y: 3.75d
+		}
+		{
+			dependencies: ["3BE3D944C59EBE3F"]
+			id: "246E8F398C8F503E"
+			rewards: [{ id: "2A92BA71B6E23A20", type: "xp", xp: 60 }]
+			tasks: [{ id: "593FC7407AE020E0", item: { count: 2, id: "sophisticatedstorage:stack_upgrade_tier_2" }, type: "item" }]
+			x: 8d
+			y: 3.75d
+		}
+		{
+			dependencies: ["246E8F398C8F503E"]
+			id: "09F5D5B0EFA79BA8"
+			rewards: [{ id: "3F85E8739BAC39A1", type: "xp", xp: 60 }]
+			tasks: [{ id: "2148E59F8D6C4E7E", item: { count: 2, id: "sophisticatedstorage:filter_upgrade" }, type: "item" }]
+			x: 10d
+			y: 5.25d
+		}
+		{
+			dependencies: ["09F5D5B0EFA79BA8"]
+			id: "2D05FA0B6DCF077E"
+			rewards: [{ id: "1CD31907FC05E5BA", type: "xp", xp: 300 }, { id: "2C745B8CF60135A3", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "6BD56442E0B6FEB6", item: { count: 4, id: "create:belt_connector" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "399EFFBC986BFE17", item: { count: 2, id: "create:filter" }, type: "item" }]
+			x: 12d
+			y: 5.25d
+		}
+		{
+			dependencies: ["2D05FA0B6DCF077E"]
+			id: "30FCB42669F16312"
+			rewards: [{ id: "5BB25F97A664663D", type: "xp", xp: 60 }]
+			tasks: [{ id: "1BD17F40C981AC39", type: "checkmark" }]
+			x: 14d
+			y: 6.75d
+		}
+		{
+			dependencies: ["30FCB42669F16312"]
+			id: "2C8C90D78FA532E3"
+			rewards: [{ id: "396E8F04F05FC614", type: "xp", xp: 300 }, { id: "668169BA5DB0C9F6", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "35DD716AD5CC7AF7", item: { count: 6, id: "toms_storage:inventory_cable" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "20A697A200938FF8", item: { count: 4, id: "toms_storage:trim" }, type: "item" }]
+			x: 16d
+			y: 6.75d
+		}
+		{
+			dependencies: ["2C8C90D78FA532E3"]
+			id: "1E1038C78FA1D9E6"
+			rewards: [{ id: "38C9AC1F16DA12AB", type: "xp", xp: 60 }]
+			tasks: [{ id: "411491415027AB7B", item: { count: 1, id: "toms_storage:inventory_configurator" }, type: "item" }]
+			x: 18d
+			y: 7.5d
+		}
+		{
+			dependencies: ["1E1038C78FA1D9E6"]
+			id: "57A1FD7F60E5E091"
+			rewards: [{ id: "24B233187DF2055D", type: "xp", xp: 300 }, { id: "3F0BD9538F29BAF5", item: { components: { "ftbquests:loot_crate": "minezada_aventura_epica_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "64E26B6E74BD65D3", item: { count: 2, id: "toms_storage:item_filter" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "1BCE64825834250A", item: { count: 1, id: "toms_storage:inventory_interface" }, type: "item" }]
+			x: 20d
+			y: 7.5d
+		}
+		{
+			dependencies: ["246E8F398C8F503E"]
+			id: "4D0CA3C9270BE404"
+			rewards: [{ id: "475BCC7B7627A0FC", type: "xp", xp: 60 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "65D24AC324CFE5B4", item: { count: 1, id: "sophisticatedstorage:compacting_upgrade" }, type: "item" }]
+			x: 10d
+			y: 0d
+		}
+		{
+			dependencies: ["246E8F398C8F503E"]
+			id: "02C2379554148B6C"
+			rewards: [{ id: "24CC7F6EF4DD092F", type: "xp", xp: 60 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "22C46B20BA5B191D", item: { count: 1, id: "sophisticatedstorage:void_upgrade" }, type: "item" }]
+			x: 10d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2D05FA0B6DCF077E"]
+			id: "05A8D6C496136BDE"
+			rewards: [{ id: "4D241D3583D89745", type: "xp", xp: 60 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "2C98022839BEC68B", item: { count: 1, id: "create:attribute_filter" }, type: "item" }]
+			x: 14d
+			y: 3d
+		}
+		{
+			dependencies: ["2C8C90D78FA532E3"]
+			id: "6FDB1B1F0D915675"
+			rewards: [{ id: "285B8ECFDF40A00B", type: "xp", xp: 60 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "41455EAA9661EBAC", item: { count: 1, id: "toms_storage:inventory_cable_connector" }, type: "item" }]
+			x: 18d
+			y: 6d
+		}
+	]
+}

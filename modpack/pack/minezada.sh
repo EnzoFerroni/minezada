@@ -217,6 +217,19 @@ if ! grep -q '^[[:space:]]*mixin\.perf\.dynamic_resources' config/modernfix-mixi
   [ -s "$f" ] && [ -n "$(tail -c1 "$f")" ] && echo >> "$f"
   echo 'mixin.perf.dynamic_resources=true' >> "$f"
 fi
+# Primeira abertura em computador com pouca memoria: comeca no perfil que cabe nele. Mesmos limites do jogar.sh.
+# Quem ja abriu o jogo fica com o que escolheu.
+if [ ! -e .minezada-perfil-1 ]; then
+  mb="${MINEZADA_RAM_MB:-$(($(sysctl -n hw.memsize 2>/dev/null || echo 0) / 1048576))}"
+  [ "$mb" -gt 0 ] || mb="$(awk '/^MemTotal:/ { print int($2 / 1024) }' /proc/meminfo 2>/dev/null || echo 0)"
+  p=''
+  if [ "${mb:-0}" -gt 0 ] && [ "$mb" -lt 11264 ]; then p='1 - Minimo'; elif [ "${mb:-0}" -gt 0 ] && [ "$mb" -lt 15360 ]; then p='2 - Leve'; fi
+  if [ -n "$p" ] && [ ! -e logs/latest.log ] && [ ! -e config/iris.properties ] && [ -f "options-profiles/$p/options.txt" ]; then
+    { tr -d '\r' < "options-profiles/$p/options.txt"; echo; tr -d '\r' < options.txt; } | awk -F: 'NF && !($1 in visto) { visto[$1] = 1; print }' > options.novo \
+      && mv -f options.novo options.txt
+  fi
+  : > .minezada-perfil-1
+fi
 # Na primeira abertura (instancia sem Java escolhido) o Prism passa a pasta de dados dele em INST_JAVA: usa o Java
 # que ele baixou la dentro.
 java="${INST_JAVA:-}"

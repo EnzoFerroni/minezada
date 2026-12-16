@@ -1,0 +1,11 @@
+{
+	id: "2AA09D40B76A96BB"
+	loot_crate: { color: 12281599, drops: { boss: 0, monster: 0, passive: 0 }, glow: true, item_name: "Sacola épica: Construção", string_id: "minezada_construcao_epica_4" }
+	loot_size: 1
+	order_index: 15
+	rewards: [
+		{ count: 16, id: "67AD5C92866D75B9", item: { count: 1, id: "minecraft:amethyst_block" }, weight: 10.0f }
+		{ count: 32, id: "65114F9521CF2E2E", item: { count: 1, id: "minecraft:prismarine_bricks" }, weight: 10.0f }
+		{ count: 8, id: "4CEEFB26370D14BA", item: { count: 1, id: "minecraft:end_rod" }, weight: 10.0f }
+	]
+}

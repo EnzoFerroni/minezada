@@ -5,7 +5,7 @@
 	group: "7CC142C1A4DD18F1"
 	icon: { id: "aether:ambrosium_shard" }
 	id: "62BEA1E66A80BAE3"
-	order_index: 42
+	order_index: 49
 	quest_links: [ ]
 	quests: [
 		{

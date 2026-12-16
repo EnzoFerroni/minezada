@@ -5,7 +5,7 @@
 	group: "7CC142C1A4DD18F1"
 	icon: { id: "createaddition:electric_motor" }
 	id: "1583A81749C7918F"
-	order_index: 38
+	order_index: 42
 	quest_links: [ ]
 	quests: [
 		{

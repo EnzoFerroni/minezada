@@ -1,0 +1,13 @@
+{
+	id: "0B10978CC7459ED8"
+	loot_crate: { color: 14211288, drops: { boss: 0, monster: 0, passive: 0 }, glow: false, item_name: "Sacola comum: Construção", string_id: "minezada_construcao_comum_4" }
+	loot_size: 2
+	order_index: 14
+	rewards: [
+		{ count: 32, id: "1F8B2486D079B219", item: { count: 1, id: "minecraft:oak_log" }, weight: 10.0f }
+		{ count: 32, id: "76ADEDE73305D36F", item: { count: 1, id: "minecraft:stone_bricks" }, weight: 10.0f }
+		{ count: 16, id: "789306419958375A", item: { count: 1, id: "minecraft:glass" }, weight: 10.0f }
+		{ count: 8, id: "261D79606E776216", item: { count: 1, id: "minecraft:lantern" }, weight: 10.0f }
+		{ count: 16, id: "1CC47E242572528A", item: { count: 1, id: "minecraft:terracotta" }, weight: 10.0f }
+	]
+}
