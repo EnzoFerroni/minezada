@@ -5,7 +5,7 @@
 	group: "7CC142C1A4DD18F1"
 	icon: { id: "deep_aether:skyjade" }
 	id: "0FE52597AAC5D12A"
-	order_index: 42
+	order_index: 43
 	quest_links: [ ]
 	quests: [
 		{

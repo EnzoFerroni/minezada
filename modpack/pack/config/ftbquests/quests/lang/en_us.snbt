@@ -1209,7 +1209,7 @@
 	chapter.4CD4B32D8298859B.chapter_subtitle: ["Multiplique cada minério em até cinco lingotes"]
 	quest.398096F2C4654F15.title: "Por que processar minério"
 	quest.398096F2C4654F15.quest_subtitle: "Leia antes"
-	quest.398096F2C4654F15.quest_desc: ["Na fornalha, &eum minério vira um lingote&r. Com as máquinas do Mekanism, o mesmo minério rende &e2, 3, 4 e até 5 lingotes&r.", "", "Cada nível usa uma máquina nova ligada na anterior, sem jogar nada fora. Guarde os blocos de minério em vez de derreter.", "", "Clique em &aConcluir&r."]
+	quest.398096F2C4654F15.quest_desc: ["Na fornalha, &eum minério vira um lingote&r. Com as máquinas do Mekanism, o mesmo minério rende &e2, 3, 4 e até 5 lingotes&r.", "", "Cada nível usa uma máquina nova ligada na anterior, sem jogar nada fora. Com &eFortuna III&r, processe o minério bruto, que rende mais. Sem Fortuna, guarde o bloco com &eToque Suave&r.", "", "Clique em &aConcluir&r."]
 	quest.40D58A3138AF2C53.title: "Nível 1: dobrar"
 	quest.40D58A3138AF2C53.quest_subtitle: "2 lingotes por minério"
 	quest.40D58A3138AF2C53.quest_desc: ["{image:mekanism:textures/block/enrichment_chamber/front.png width:48 height:48 align:center}", "", "A &ecâmara de enriquecimento&r esmaga um &ebloco de minério&r em &e2 pós&r. Se usar &eferro bruto&r, coloque de &e3 em 3&r para virar 4 pós.", "", "Ponha o minério na esquerda e pegue o pó na direita. Na fornalha, cada pó vira um lingote.", "", "Objetivo: fazer a câmara de enriquecimento."]
@@ -1230,6 +1230,52 @@
 	quest.6C798E84B1C7EAB5.title: "Nível 4: quintuplicar"
 	quest.6C798E84B1C7EAB5.quest_subtitle: "5 lingotes por minério"
 	quest.6C798E84B1C7EAB5.quest_desc: ["{image:mekanism:textures/item/crystal_iron.png width:32 height:32 align:center}", "", "O último nível usa &bácido sulfúrico&r, muita &benergia&r, &ecâmara de dissolução química&r, &elavador químico&r e &ecristalizador químico&r: cinco cristais por minério.", "", "Cada cristal ainda passa por &ecâmara de injeção química&r, &ecâmara de purificação&r, &etriturador&r e &ecâmara de enriquecimento&r até a &efornalha&r. Veja a cadeia no JEI.", "", "Objetivo: fazer o cristalizador químico."]
+	chapter.7FE8FC9F5533563E.title: "Linha de minério"
+	chapter.7FE8FC9F5533563E.chapter_subtitle: ["Uma linha só, do Create ao 5x do Mekanism"]
+	quest.04127F2998912B26.title: "O projeto"
+	quest.04127F2998912B26.quest_subtitle: "Leia antes"
+	quest.04127F2998912B26.quest_desc: ["Aqui você monta &euma linha só&r e vai aumentando: cada etapa põe máquinas novas &eantes&r das antigas e nada é jogado fora.", "", "Lingotes por bloco de minério: fornalha &e1&r, Create &e1,75&r, Mekanism &e2, 3, 4 e 5&r.", "", "Separe um espaço de uns 20 por 10 blocos perto de &bágua&r. O que cada máquina faz está em &aMekanism 2: 5x&r.", "", "Clique em &aConcluir&r."]
+	quest.005FC4D326BBFB7F.title: "Bloco ou minério bruto"
+	quest.005FC4D326BBFB7F.quest_desc: ["O bloco inteiro (&eToque Suave&r) rende mais que &eum&r minério bruto. Mas com &eFortuna III&r cada bloco solta em média 2,2 brutos.", "", "A conta por bloco, com Fortuna III: &e2,9&r lingotes no 2x, &e4,4&r no 3x, &e5,9&r no 4x e &e7,3&r no 5x.", "", "Com Fortuna III, quebre e processe o bruto. Sem Fortuna, guarde o bloco com Toque Suave. Clique em &aConcluir&r."]
+	quest.315CC08082410FCC.title: "Rodas moedoras"
+	quest.315CC08082410FCC.quest_subtitle: "Etapa Create"
+	quest.315CC08082410FCC.quest_desc: ["Ponha duas &erodas moedoras&r lado a lado, com um bloco de espaço no meio, girando &euma contra a outra&r. O minério cai por cima e sai esmagado por baixo.", "", "Cada minério de ferro vira 1 ferro esmagado e tem 75% de chance de mais um. O de ardósia abissal rende 2, e 25% de chance de mais um.", "", "Aperte &eW&r no item para ver a montagem. Objetivo: 2 rodas moedoras."]
+	quest.1BCE0681629F4CB0.title: "Lavar o esmagado"
+	quest.1BCE0681629F4CB0.quest_desc: ["Um &eventilador revestido&r soprando através da &bágua&r lava o que passa na frente dele.", "", "Cada ferro esmagado vira &e9 pepitas&r (1 lingote) e tem 75% de chance de soltar &eredstone&r, que você vai usar nos circuitos do Mekanism.", "", "Objetivo: fazer o ventilador revestido."]
+	quest.466A0CDDA8F4FF5E.title: "Energia da linha"
+	quest.466A0CDDA8F4FF5E.quest_desc: ["Daqui em diante tudo usa &benergia&r. Ponha um &ecubo de energia&r entre o gerador e a linha: ele guarda energia quando as máquinas param e segura os picos.", "", "Como gerar está em &aMekanism 1: base&r.", "", "Objetivo: fazer o cubo de energia básico."]
+	quest.5A0FA976C920EE1F.title: "Linha 2x"
+	quest.5A0FA976C920EE1F.quest_subtitle: "O fim da linha vem primeiro"
+	quest.5A0FA976C920EE1F.quest_desc: ["Monte em fila: &ebaú&r, &ecâmara de enriquecimento&r, &efundição energizada&r, &ebaú&r. Essas duas máquinas são o fim da linha em todos os níveis.", "", "A câmara faz 2 pós por bloco, ou 4 pós a cada 3 brutos. A fundição faz 1 lingote por pó.", "", "Objetivo: fazer a fundição energizada."]
+	quest.3F767C81D34C447B.title: "Lados e ejeção"
+	quest.3F767C81D34C447B.quest_desc: ["Abra a máquina e clique na aba &eConfiguração das laterais&r. Escolha o lado da saída e ligue &eEjetar automaticamente&r: ela passa o item sozinha para a vizinha.", "", "O &econfigurador&r faz o mesmo clicando direto no bloco. Faça isso em toda máquina da linha.", "", "Objetivo: fazer o configurador."]
+	quest.3346904C68829AA6.title: "Teste do 2x"
+	quest.3346904C68829AA6.quest_desc: ["Hora de medir. Ponha &e8 blocos de minério de ferro&r no baú da entrada e não toque em mais nada.", "", "Devem sair &e16 lingotes&r no baú do fim. Saiu menos? Veja qual máquina ficou com item parado: é o lado dela que está errado.", "", "Objetivo: 16 lingotes de ferro."]
+	quest.10144CC0A361F1EF.title: "Oxigênio sem parar"
+	quest.10144CC0A361F1EF.quest_desc: ["O próximo nível usa &boxigênio&r o tempo todo. Um &etanque químico&r entre o separador eletrolítico e a linha guarda uma reserva.", "", "O separador faz 2 de &bhidrogênio&r para 1 de oxigênio. Não jogue o hidrogênio fora: ponha outro tanque nele, porque o 4x vai precisar.", "", "Objetivo: 2 tanques químicos básicos."]
+	quest.0D823C9BEEE0EAF6.title: "Linha 3x"
+	quest.0D823C9BEEE0EAF6.quest_subtitle: "Mais duas máquinas na frente"
+	quest.0D823C9BEEE0EAF6.quest_desc: ["Na frente da câmara de enriquecimento, ponha a &ecâmara de purificação&r e depois o &etriturador&r.", "", "O caminho do minério: purificação, triturador, enriquecimento, fundição. O baú da entrada agora alimenta a purificação, que também recebe o tubo de &boxigênio&r.", "", "Objetivo: fazer o triturador."]
+	quest.3D2BF51331B2240B.title: "Teste do 3x"
+	quest.3D2BF51331B2240B.quest_desc: ["Ponha &e5 blocos de minério&r na entrada. Cada um vira 3 pedaços, e cada pedaço vira 1 lingote no fim: devem sair &e15 lingotes&r.", "", "Se a purificação parar no meio, faltou &boxigênio&r: olhe o tanque.", "", "Confira o baú e clique em &aConcluir&r."]
+	quest.1AD8A35CE3B16D14.title: "Torre de salmoura"
+	quest.1AD8A35CE3B16D14.quest_desc: ["O 4x precisa de &bcloro&r, que vem da &bsalmoura&r. A &eplanta de evaporação térmica&r tem base de 4 por 4 e de 3 a 18 blocos de altura.", "", "Entra &bágua&r por uma válvula e sai salmoura por outra: 10 de água fazem 1 de salmoura. Quanto mais quente, mais rápido.", "", "Objetivo: fazer o controlador de evaporação térmica."]
+	quest.570E4EE7A4BE78E6.title: "Linha 4x"
+	quest.570E4EE7A4BE78E6.quest_subtitle: "Cloreto de hidrogênio"
+	quest.570E4EE7A4BE78E6.quest_desc: ["Um segundo &eseparador&r tira &bcloro&r da salmoura. O &einfusor químico&r junta ele com o hidrogênio que você guardou: sai &bcloreto de hidrogênio&r.", "", "Esse gás entra na &ecâmara de injeção química&r, que fica na frente da purificação e passa a receber o minério.", "", "Teste: 4 blocos de minério dão 16 lingotes. Objetivo: fazer a câmara de injeção química."]
+	quest.2CE0A4D72582A273.title: "Enxofre"
+	quest.2CE0A4D72582A273.quest_desc: ["O 5x usa &bácido sulfúrico&r, e ele começa no &epó de enxofre&r. A mesma câmara de injeção faz: &epólvora&r com &bcloreto de hidrogênio&r vira enxofre, um por um.", "", "Cada pó rende 100 mB de ácido no fim. Uma farm de creeper perto da linha resolve.", "", "Objetivo: 8 pós de enxofre."]
+	quest.08A00D6B39C666D3.title: "Ácido sulfúrico"
+	quest.08A00D6B39C666D3.quest_desc: ["São três passos. O &eoxidador químico&r transforma o enxofre em gás. Um &einfusor&r junta esse gás com &boxigênio&r. Outro infusor junta o resultado com &bvapor de água&r.", "", "O vapor de água sai do &econdensentrador rotativo&r, com água dentro. Cada gás novo aparece no JEI: aperte &eR&r nele.", "", "Objetivo: fazer o oxidador químico."]
+	quest.1E47C23E2DDB8A04.title: "Linha 5x"
+	quest.1E47C23E2DDB8A04.quest_subtitle: "O fim do projeto"
+	quest.1E47C23E2DDB8A04.quest_desc: ["Na frente de tudo entram três máquinas: &edissolução&r (minério e ácido), &elavadora&r (muita &bágua&r) e &ecristalizador&r. Os cristais entram na câmara de injeção e seguem a linha.", "", "Cada bloco gasta 5.000 mB (5 baldes) de água na lavadora e vira 5 cristais.", "", "Teste: 4 blocos dão 20 lingotes. Objetivo: fazer a lavadora química."]
+	quest.6D71BDB302F7E818.title: "Mais velocidade"
+	quest.6D71BDB302F7E818.quest_desc: ["A &emelhoria de velocidade&r entra na aba &eMelhorias&r da máquina. Cabem até 8 em cada uma.", "", "Comece pela máquina mais lenta, a que sempre tem item esperando. O gasto de &benergia&r sobe junto, então olhe o cubo de energia.", "", "Objetivo: fazer uma melhoria de velocidade."]
+	quest.70D00E2430F79D1C.title: "Fábrica de fundição"
+	quest.70D00E2430F79D1C.quest_desc: ["No 5x, uma fundição só não dá conta. A &efábrica&r é a mesma máquina com vários espaços trabalhando ao mesmo tempo.", "", "Use o &einstalador de nível&r na fundição que já está na linha: ela vira fábrica sem sair do lugar.", "", "Objetivo: fazer a fábrica de fundição básica."]
+	quest.46AF980F8FBB9673.title: "Separar por filtro"
+	quest.46AF980F8FBB9673.quest_desc: ["Quer jogar tudo da mina em um baú só? O &eseparador logístico&r encosta no baú e só puxa o que está no filtro, como os minérios.", "", "Pedra e terra ficam para trás e não entopem a linha.", "", "Objetivo: fazer o separador logístico."]
 	chapter.668FEB750E511442.title: "Nether"
 	chapter.668FEB750E511442.chapter_subtitle: ["Do portal aos perigos e estruturas do mundo de fogo"]
 	quest.6C16BE86ABE1EF4C.title: "Portal de obsidiana"
@@ -2423,6 +2469,7 @@
 	reward_table.1E30A499BC6B775C.title: "Sacola comum: Espaço"
 	reward_table.60B11806DED6A0D2.title: "Sacola comum: Mekanism"
 	reward_table.7672256DB378CA30.title: "Sacola comum: Mekanism"
+	reward_table.22BBE9A1A3D6363F.title: "Sacola épica: Mekanism"
 	reward_table.7B62A061B5F9804F.title: "Sacola épica: Mekanism"
 	reward_table.5A73FCBB507C03A5.title: "Sacola comum: Profundezas"
 	reward_table.3BEE175203C4308F.title: "Sacola comum: Profundezas"

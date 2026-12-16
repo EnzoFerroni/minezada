@@ -5,7 +5,7 @@
 	group: "43BD739692EE157C"
 	icon: { id: "minecraft:target" }
 	id: "02ADCAE161D8DFD5"
-	order_index: 51
+	order_index: 52
 	quest_links: [ ]
 	quests: [
 		{

@@ -1654,7 +1654,7 @@
 	quest.2696EF3E0D6E89B7.quest_subtitle: "Masmorra de ouro"
 	quest.2696EF3E0D6E89B7.quest_desc: ["A &eMasmorra de Ouro&r é a última e mais difícil. &cCuidado:&r leve armadura boa, comida e poções.", "", "O &eEspírito do Sol&r atira cristais de fogo e gelo e só leva dano congelado (o jogo avisa). Solta a &eChave de Ouro&r e o &eAltar do Sol&r.", "", "Objetivo: derrotar o Espírito do Sol."]
 	quest.12837178E917598E.title: "Dormir no céu"
-	quest.12837178E917598E.quest_desc: ["Com o &eEspírito do Sol&r vivo, o Aether fica em dia eterno; depois da luta, a noite volta.", "", "A &eCama de Skyroot&r (lã e tábuas de skyroot; aperte &eR&r no JEI) marca o ponto de volta de dia e pula a noite. Não funciona perto de monstros.", "", "Objetivo: dormir no Aether."]
+	quest.12837178E917598E.quest_desc: ["Antes da luta com o &eEspírito do Sol&r, o Aether fica em dia eterno. Depois que você vence, a noite volta.", "", "A &eCama de Skyroot&r (lã e tábuas de skyroot; aperte &eR&r no JEI) marca o ponto de volta de dia e pula a noite. Não funciona perto de monstros.", "", "Objetivo: dormir no Aether."]
 	quest.31D66D09635F63A8.title: "Armadura de fênix"
 	quest.31D66D09635F63A8.quest_desc: ["A &eArmadura de Fênix&r vem da &eMasmorra de Ouro&r. Com o conjunto completo, você ganha resistência ao fogo e consegue nadar na lava.", "", "&cCuidado:&r ficar na água por tempo suficiente transforma a armadura em obsidiana.", "", "Objetivo: conseguir a armadura de fênix."]
 	chapter.0FE52597AAC5D12A.title: "Deep Aether"
@@ -2022,7 +2022,7 @@
 	quest.6FE9284676AE7DB6.title: "Monstros caçados"
 	quest.6FE9284676AE7DB6.quest_desc: ["Derrote pelo menos um exemplar de cada tipo de monstro existente no Minecraft.", "", "Para ver quem falta, abra os &eProgressos&r com a tecla &eL&r e procure a conquista Sem piedade.", "", "Objetivo: ganhar a conquista Sem piedade."]
 	quest.317C47EA20B2DB66.title: "Aliança incômoda"
-	quest.317C47EA20B2DB66.quest_desc: ["Leve um &eGhast&r vivo do Nether até o mundo normal e só o derrote depois de chegar lá.", "", "Você pode prendê-lo com um &elaço&r ou colocar em um &ebarco&r para atravessar o portal.", "", "Objetivo: ganhar a conquista Falsa aliança."]
+	quest.317C47EA20B2DB66.quest_desc: ["Traga um &eGhast&r do Nether para o mundo normal e só o derrote depois de chegar lá.", "", "Você pode prendê-lo com um &elaço&r ou colocar em um &ebarco&r para atravessar o portal.", "", "Objetivo: ganhar a conquista Falsa aliança."]
 	quest.33C97891F98C6AEA.title: "Sinalizador"
 	quest.33C97891F98C6AEA.quest_subtitle: "Efeitos para todos"
 	quest.33C97891F98C6AEA.quest_desc: ["Para fazer o &esinalizador&r, você precisa de vidro, obsidiana e uma &eestrela do Nether&r, que cai do &eWither&r ao morrer (veja o capítulo &aChefes e abismo&r).", "", "Aperte &eR&r no item para ver a receita. Colocado em uma pirâmide de blocos de ferro, ouro, esmeralda ou diamante, ele dá efeitos bons por perto.", "", "Objetivo: 1 sinalizador."]

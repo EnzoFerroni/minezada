@@ -70,7 +70,7 @@
         'Objetivo: ganhar a conquista Sem piedade.'
     ) }
     @{ t = 'Aliança incômoda'; id = 'Desafios > Aliança incômoda'; opcional = $true; conquista = 'minecraft:nether/uneasy_alliance'; sacola = 'lendaria'; depois = 'Monstros caçados'; d = @(
-        'Leve um &eGhast&r vivo do Nether até o mundo normal e só o derrote depois de chegar lá.'
+        'Traga um &eGhast&r do Nether para o mundo normal e só o derrote depois de chegar lá.'
         ''
         'Você pode prendê-lo com um &elaço&r ou colocar em um &ebarco&r para atravessar o portal.'
         ''

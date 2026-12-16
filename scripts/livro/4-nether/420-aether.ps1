@@ -114,7 +114,7 @@
         'Objetivo: derrotar o Espírito do Sol.'
     ) }
     @{ t = 'Dormir no céu'; conquista = 'aether:aether_sleep'; depois = 'Espírito do Sol'; d = @(
-        'Com o &eEspírito do Sol&r vivo, o Aether fica em dia eterno; depois da luta, a noite volta.'
+        'Antes da luta com o &eEspírito do Sol&r, o Aether fica em dia eterno. Depois que você vence, a noite volta.'
         ''
         'A &eCama de Skyroot&r (lã e tábuas de skyroot; aperte &eR&r no JEI) marca o ponto de volta de dia e pula a noite. Não funciona perto de monstros.'
         ''
