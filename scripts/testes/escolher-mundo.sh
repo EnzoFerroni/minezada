@@ -20,6 +20,13 @@ touch -t 202601050000 "$SYNC_DIR/mundo.lista"
 espera mundo.lista "espelho mais novo que o mundo.tar.gz"
 touch -t 202601060000 "$SYNC_DIR/mundo.tar.gz"
 espera mundo.tar.gz "mundo.tar.gz mais novo que o espelho"
+# Com rclone: vale o espelho do remoto, menos quando o ultimo stop so conseguiu gravar na pasta do app.
+rc=(rclone); rm "$SYNC_DIR/mundo.tar.gz"; mkdir -p "$server/.espelho"
+touch -t 202601070000 "$server/.espelho/mundo.lista"; escolher_mundo
+[ "$origem" = "$server/.espelho/mundo.lista" ] || { echo "FALHA remoto mais novo: veio $origem"; falhou=1; }
+touch -t 202601080000 "$SYNC_DIR/mundo.lista"; escolher_mundo
+[ "$origem" = "$SYNC_DIR/mundo.lista" ] || { echo "FALHA pasta do app mais nova que o remoto: veio $origem"; falhou=1; }
+rc=(); rm -r "$server/.espelho"; touch -t 202601090000 "$SYNC_DIR/mundo.tar.gz"
 # GitHub falso: copia nova vem como pasta com mundo.lista; copia de antes do zip, como arquivo.
 printf '#!/bin/sh\nmkdir -p "$4"; touch "$4/mundo.lista"\n' > "$t/java"; chmod +x "$t/java"
 JAVA="$t/java"; sem_github=0

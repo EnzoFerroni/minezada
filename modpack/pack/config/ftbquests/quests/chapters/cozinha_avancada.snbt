@@ -1,0 +1,256 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cozinha_avancada"
+	group: "4373F9EADA2BDC66"
+	icon: { id: "minecraft:honey_bottle" }
+	id: "1E7DF0FAC8B0B21A"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "576080C5CFED18AC"
+			rewards: [{ id: "7D4049E4E5D53C0D", type: "xp", xp: 150 }, { id: "427AE90F083497D4", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "5350EBB5491BC3FF", item: { count: 8, id: "minecraft:bone_meal" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "4CD137825E4D18FE", item: { count: 1, id: "vinery:red_grape_seeds" }, type: "item" }]
+			x: 0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["576080C5CFED18AC"]
+			id: "275B19F6949F9E6B"
+			rewards: [{ id: "69C28009399974F5", type: "xp", xp: 30 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "5D03F273FBC35AAB", item: { count: 1, id: "vinery:grapevine_stem" }, type: "item" }]
+			x: 2d
+			y: 0.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["576080C5CFED18AC"]
+			id: "685B706000504761"
+			rewards: [{ id: "0A4FEB236CED0447", type: "xp", xp: 30 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "151E32999B6903D7", item: { count: 1, id: "vinery:straw_hat" }, type: "item" }]
+			x: 3.5d
+			y: 0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["576080C5CFED18AC"]
+			id: "0BE2DBAF3DCCC9C2"
+			rewards: [{ id: "22B429C6B0F5C40E", type: "xp", xp: 30 }]
+			tasks: [{ id: "5951B06A5CD5E642", item: { count: 1, id: "vinery:apple_press" }, type: "item" }]
+			x: 2d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0BE2DBAF3DCCC9C2"]
+			id: "005D30705E3EB7FC"
+			rewards: [{ id: "7175B462CD246FC9", type: "xp", xp: 30 }]
+			tasks: [{ id: "69378F9F0ADCD6A3", item: { count: 1, id: "vinery:fermentation_barrel" }, type: "item" }]
+			x: 4d
+			y: 1.5d
+		}
+		{
+			dependencies: ["005D30705E3EB7FC"]
+			id: "1BE2BF5FDF26A658"
+			rewards: [{ id: "1EB731F2AA7C3297", type: "xp", xp: 150 }, { id: "2E36037777B9071C", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "1F9B334F618F9239", item: { count: 4, id: "minecraft:glass_bottle" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "585F4495A5154E55", item: { count: 1, id: "vinery:red_wine" }, type: "item" }]
+			x: 6d
+			y: 1.5d
+		}
+		{
+			id: "3013EA0B5B5E5542"
+			rewards: [{ id: "6A9274FF1B1AC5EE", type: "xp", xp: 30 }]
+			tasks: [{ id: "05980034C6DB6F73", item: { count: 1, id: "sushigocrafting:rice" }, type: "item" }]
+			x: 0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["3013EA0B5B5E5542"]
+			id: "4319AC2E22640CD6"
+			rewards: [{ id: "262D5F57B05EAE3F", type: "xp", xp: 30 }]
+			tasks: [{ id: "5BFBB5FD7F273FA0", item: { count: 1, id: "sushigocrafting:roller" }, type: "item" }]
+			x: 2d
+			y: 8.0d
+		}
+		{
+			dependencies: ["4319AC2E22640CD6"]
+			id: "1E5FCEF013696B5D"
+			rewards: [{ id: "12DBFD8B82DA9931", type: "xp", xp: 150 }, { id: "684AD2F1A0D776F2", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "2B8E90580178497F", item: { count: 1, id: "sushigocrafting:onigiri" }, type: "item" }]
+			x: 4d
+			y: 8.0d
+		}
+		{
+			id: "1EA8FD8C6F52FDC6"
+			rewards: [{ id: "12B403AD821D00AD", type: "xp", xp: 150 }, { id: "00A31379A3AE9F85", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "7526592384C82C57", item: { count: 1, id: "minecraft:milk_bucket" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "58D65DA55D024116", type: "checkmark" }]
+			x: 0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["1EA8FD8C6F52FDC6"]
+			id: "7FC502687D4E887D"
+			rewards: [{ id: "16709A45C03111A3", type: "xp", xp: 30 }, { id: "0C33D582E93CAD64", item: { count: 1, id: "minecraft:milk_bucket" }, type: "item" }]
+			tasks: [{ id: "6D8E37EE8382C158", item: { count: 1, id: "meadow:cheese_form" }, type: "item" }]
+			x: 2d
+			y: 11.5d
+		}
+		{
+			dependencies: ["7FC502687D4E887D"]
+			id: "14682B94DF01C72B"
+			rewards: [{ id: "3C8A574F1F645B0B", type: "xp", xp: 30 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "0AE94232BFE07A90", item: { count: 1, id: "meadow:fondue_pot" }, type: "item" }]
+			x: 4d
+			y: 11.5d
+		}
+		{
+			dependencies: ["1EA8FD8C6F52FDC6"]
+			id: "57B5AF2175725D79"
+			rewards: [{ id: "36236BEF939C4B32", type: "xp", xp: 30 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "0206F72EB1110189", type: "checkmark" }]
+			x: 2d
+			y: 10.0d
+		}
+		{
+			dependencies: ["1EA8FD8C6F52FDC6"]
+			id: "637CAEE7FEA9F7E4"
+			rewards: [{ id: "74D841F4580F5EC4", type: "xp", xp: 150 }, { id: "5CA317254C65CAA7", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "5F350CE2113035C7", item: { count: 1, id: "minecraft:milk_bucket" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "3B587C0A76FD3F83", item: { count: 1, id: "brewinandchewin:keg" }, type: "item" }]
+			x: 2d
+			y: 13.0d
+		}
+		{
+			dependencies: ["637CAEE7FEA9F7E4"]
+			id: "753469FDC1F5B34D"
+			rewards: [{ id: "75A831170D4387D4", type: "xp", xp: 30 }]
+			tasks: [{ id: "2A8D6C6D4DB95EE2", item: { count: 1, id: "brewinandchewin:flaxen_cheese_wheel" }, type: "item" }]
+			x: 4d
+			y: 13.0d
+		}
+		{
+			dependencies: ["753469FDC1F5B34D"]
+			id: "1AC659790EE586C9"
+			rewards: [{ id: "046A2FD0382B98F1", type: "xp", xp: 30 }]
+			tasks: [{ id: "20D91A64EA6E713C", item: { count: 1, id: "brewinandchewin:pizza" }, type: "item" }]
+			x: 6d
+			y: 13.0d
+		}
+		{
+			dependencies: ["576080C5CFED18AC"]
+			id: "758EBB8B17F7AFBE"
+			rewards: [{ id: "27DA77C9262990CA", type: "xp", xp: 30 }]
+			tasks: [{ id: "7247318A93203DF3", item: { count: 4, id: "create:bar_of_chocolate" }, type: "item" }]
+			x: 2d
+			y: 3.0d
+		}
+		{
+			dependencies: ["576080C5CFED18AC"]
+			id: "41ACC6F31407787B"
+			rewards: [{ id: "38AC9555DFE1BA64", type: "xp", xp: 150 }, { id: "56D3C13200A9EAAD", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "0982744F6771A528", item: { count: 2, id: "create:copper_sheet" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "7BB20A9C7AC1228F", item: { count: 1, id: "sliceanddice:slicer" }, type: "item" }]
+			x: 2d
+			y: 5.25d
+		}
+		{
+			dependencies: ["41ACC6F31407787B"]
+			id: "551CAD9B6542F3AD"
+			rewards: [{ id: "13E0DAAA2E6E50CC", type: "xp", xp: 30 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "53D238D48A6CC6DF", item: { count: 1, id: "sliceanddice:sprinkler" }, type: "item" }]
+			x: 4d
+			y: 4.5d
+		}
+		{
+			dependencies: ["758EBB8B17F7AFBE"]
+			id: "7E028F2BACAF2AF6"
+			rewards: [{ id: "5FFD1C10DD2A325C", type: "xp", xp: 150 }, { id: "4BAC432F1FB6F43F", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "083D7104EF287DC9", item: { count: 8, id: "minecraft:cocoa_beans" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "07ECA5A0F710E105", item: { count: 1, id: "create_confectionery:cocoa_powder" }, type: "item" }]
+			x: 4d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7E028F2BACAF2AF6"]
+			id: "1E30D33C23725DEB"
+			rewards: [{ id: "7FBF5DA9DFC6ACFD", type: "xp", xp: 30 }]
+			tasks: [{ id: "7E60600319737C48", item: { count: 1, id: "create_confectionery:cocoa_butter" }, type: "item" }]
+			x: 6d
+			y: 3.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["7E028F2BACAF2AF6"]
+			id: "5ABE1E8BC4C84B82"
+			rewards: [{ id: "594871B21440F9CF", type: "xp", xp: 30 }]
+			tasks: [{ id: "1E2691BB4E804B65", item: { count: 1, id: "create_confectionery:full_chocolate_bar" }, type: "item" }]
+			x: 7.5d
+			y: 3d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["7E028F2BACAF2AF6"]
+			id: "642678A29669230F"
+			rewards: [{ id: "53551436394A87A6", type: "xp", xp: 30 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "5CC410DCCFBFD00A", item: { count: 1, id: "create_confectionery:marshmallow" }, type: "item" }]
+			x: 9d
+			y: 3d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["7E028F2BACAF2AF6"]
+			id: "060E1C6F2D2D774F"
+			rewards: [{ id: "20F1EA156A4299DA", type: "xp", xp: 30 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "2C618CEC79F97FAA", item: { count: 1, id: "create_confectionery:gingerbread" }, type: "item" }]
+			x: 10.5d
+			y: 3d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["576080C5CFED18AC"]
+			id: "0A058744BB36E323"
+			rewards: [{ id: "4A924BF924BF7235", type: "xp", xp: 150 }, { id: "130A416C6E370C5A", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "505A8E87E5E64DB2", item: { count: 1, id: "minecraft:milk_bucket" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "69C23778C3ECA845", item: { count: 1, id: "dndesires:vanilla_milkshake" }, type: "item" }]
+			x: 5d
+			y: 0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["41ACC6F31407787B"]
+			id: "577B50F4C3ED884A"
+			rewards: [{ id: "1EA6483FBAABB52C", type: "xp", xp: 150 }, { id: "199E74A24FCB8282", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "1D7DAA08AF7F1184", item: { count: 8, id: "minecraft:golden_carrot" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "78ECE4BE4F469AAA", type: "checkmark" }]
+			x: 4d
+			y: 6.0d
+		}
+	]
+}

@@ -295,6 +295,7 @@ cut-through | Acerte o mob através da grama alta e das flores.
 bartering-station | Bloco para trocar ouro com os piglins sem chegar perto deles.
 
 ## Visual e ambiente
+bobby-reneoforged | Guarda no seu computador o terreno que você já visitou e mostra ele de longe, além do que o servidor manda.
 hats-renewed | Mais de 430 chapéus cosméticos, todos liberados para cada jogador. Escolha qual usar no menu de chapéus (só visual, não muda a armadura; mobs não usam chapéu).
 travelers-titles | Título na tela ao entrar em um bioma ou dimensão novo, estilo RPG.
 fresh-animations | Pacote de recursos (já vem ligado): mobs com animações muito mais vivas, piscando e se mexendo.

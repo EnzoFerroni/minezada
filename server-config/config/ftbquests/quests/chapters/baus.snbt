@@ -1,0 +1,188 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "baus"
+	group: "2A64FDD2182C23F1"
+	icon: { id: "ironchest:iron_chest" }
+	id: "3182A11AFFBFAF93"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4DD8BD036B5EA3BE"
+			rewards: [{ id: "4C3B96D5E86B3C91", type: "xp", xp: 75 }, { id: "2B74820EA6C1C83D", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "717C55304EF89AF5", item: { count: 4, id: "minecraft:gold_ingot" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "0AE358CED0498334", item: { count: 1, id: "ironchest:iron_chest" }, type: "item" }]
+			x: 0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4DD8BD036B5EA3BE"]
+			id: "1CECFA968B433D2B"
+			rewards: [{ id: "77A4942B51CE2A96", type: "xp", xp: 15 }]
+			tasks: [{ id: "019D1288BC6C7C6B", item: { count: 1, id: "ironchest:copper_chest" }, type: "item" }]
+			x: 2d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4DD8BD036B5EA3BE"]
+			id: "0FA7BF0D23604734"
+			rewards: [{ id: "1C819344978583B8", type: "xp", xp: 15 }]
+			tasks: [{ id: "2331671F54163319", item: { count: 1, id: "ironchest:gold_chest" }, type: "item" }]
+			x: 2d
+			y: 3d
+		}
+		{
+			dependencies: ["0FA7BF0D23604734"]
+			id: "1D0EB3E9DEC69443"
+			rewards: [{ id: "45E16F89735F3F28", type: "xp", xp: 15 }]
+			tasks: [{ id: "0AE37130199110EB", item: { count: 1, id: "ironchest:diamond_chest" }, type: "item" }]
+			x: 4d
+			y: 3d
+		}
+		{
+			dependencies: ["1D0EB3E9DEC69443"]
+			id: "64E1F8AE330EFC22"
+			rewards: [{ id: "218F1E0FB04A8BEE", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "13A956D83EABCECA", item: { count: 1, id: "ironchest:crystal_chest" }, type: "item" }]
+			x: 6d
+			y: 3d
+		}
+		{
+			dependencies: ["1CECFA968B433D2B"]
+			id: "473440BACC297969"
+			rewards: [{ id: "18E33D5262730974", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "2E3F19347D512FC6", item: { count: 1, id: "ironchest:dirt_chest" }, type: "item" }]
+			x: 4d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4DD8BD036B5EA3BE"]
+			id: "5968D9D5379F78E9"
+			rewards: [{ id: "2AEE7870344261FB", type: "xp", xp: 15 }]
+			tasks: [{ id: "062B56AA32640DC0", item: { count: 1, id: "ironchest:iron_to_gold_chest_upgrade" }, type: "item" }]
+			x: 2d
+			y: 0d
+		}
+		{
+			id: "6D93AAA52D2FC80F"
+			rewards: [{ id: "32AF6CCF04A0B694", type: "xp", xp: 75 }, { id: "3EB2C7961809E9B1", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "2F8E1B1F99973F2A", item: { count: 1, id: "sophisticatedstorage:basic_to_iron_tier_upgrade" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "7B948442127C39BD", item: { count: 1, components: {"sophisticatedstorage:wood_type":"oak"}, id: "sophisticatedstorage:chest" }, match_components: "none", type: "item" }]
+			x: 0d
+			y: 8d
+		}
+		{
+			dependencies: ["6D93AAA52D2FC80F"]
+			id: "7BC3A5BD3552D288"
+			rewards: [{ id: "54490258F3573AA2", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "46E0D22A8401FD42", item: { count: 1, components: {"sophisticatedstorage:wood_type":"spruce"}, id: "sophisticatedstorage:limited_barrel_1" }, match_components: "none", type: "item" }]
+			x: 2d
+			y: 5d
+		}
+		{
+			dependencies: ["6D93AAA52D2FC80F"]
+			id: "4DDF47459511DAEB"
+			rewards: [{ id: "774C16BF52B97BE2", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "631B1D146CCD3174", item: { count: 1, id: "sophisticatedstorage:packing_tape" }, type: "item" }]
+			x: 2d
+			y: 6.5d
+		}
+		{
+			dependencies: ["6D93AAA52D2FC80F"]
+			id: "4DDA90E8204EA425"
+			rewards: [{ id: "3D40A5537A75DAA6", type: "xp", xp: 15 }]
+			tasks: [{ id: "1F4E7AE3463A3550", item: { count: 1, id: "sophisticatedstorage:basic_to_copper_tier_upgrade" }, type: "item" }]
+			x: 2d
+			y: 8d
+		}
+		{
+			dependencies: ["4DDA90E8204EA425"]
+			id: "41A1464920A0B5B4"
+			rewards: [{ id: "6E4FA75D9A3C0B28", type: "xp", xp: 15 }]
+			tasks: [{ id: "48E977CC7D264384", item: { count: 1, id: "sophisticatedstorage:iron_to_gold_tier_upgrade" }, type: "item" }]
+			x: 4d
+			y: 8d
+		}
+		{
+			dependencies: ["41A1464920A0B5B4"]
+			id: "71DA6A44A518405D"
+			rewards: [{ id: "4C895EC9FD2D2930", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "008689FBEF48E206", item: { count: 1, id: "sophisticatedstorage:diamond_to_netherite_tier_upgrade" }, type: "item" }]
+			x: 6d
+			y: 8d
+		}
+		{
+			dependencies: ["6D93AAA52D2FC80F"]
+			id: "5174A1CF92C8E30B"
+			rewards: [{ id: "39432B35CF53329C", type: "xp", xp: 15 }]
+			tasks: [{ id: "6F2C36A22660BCC5", item: { count: 1, id: "sophisticatedstorage:pickup_upgrade" }, type: "item" }]
+			x: 2d
+			y: 10.25d
+		}
+		{
+			dependencies: ["5174A1CF92C8E30B"]
+			id: "0E891395A80A2467"
+			rewards: [{ id: "21303FA3EC7F2079", type: "xp", xp: 15 }]
+			tasks: [{ id: "25EAD0AF5929D6FB", item: { count: 1, id: "sophisticatedstorage:magnet_upgrade" }, type: "item" }]
+			x: 4d
+			y: 9.5d
+		}
+		{
+			dependencies: ["0E891395A80A2467"]
+			id: "04FC67485BA010C4"
+			rewards: [{ id: "2FD36CADAD405687", type: "xp", xp: 15 }]
+			tasks: [{ id: "38A036366289BD60", item: { count: 1, id: "sophisticatedstorage:hopper_upgrade" }, type: "item" }]
+			x: 6d
+			y: 9.5d
+		}
+		{
+			dependencies: ["04FC67485BA010C4"]
+			id: "5DA8D58F6F17AF54"
+			rewards: [{ id: "5F57E9932FE5850D", type: "xp", xp: 15 }]
+			tasks: [{ id: "3E997E1FDE1B8589", item: { count: 1, id: "sophisticatedstorage:smelting_upgrade" }, type: "item" }]
+			x: 8d
+			y: 9.5d
+		}
+		{
+			dependencies: ["5DA8D58F6F17AF54"]
+			id: "3946D5703300ADCA"
+			rewards: [{ id: "46A4041BB635D81D", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "5E0CA76796138319", item: { count: 1, id: "sophisticatedstorage:feeding_upgrade" }, type: "item" }]
+			x: 10d
+			y: 9.5d
+		}
+		{
+			dependencies: ["5174A1CF92C8E30B"]
+			id: "747E27C6109B9FE4"
+			rewards: [{ id: "2976A9B35AFBD1B5", type: "xp", xp: 15 }]
+			tasks: [{ id: "3AA095E42818DA1B", item: { count: 1, id: "sophisticatedstorage:crafting_upgrade" }, type: "item" }]
+			x: 4d
+			y: 11d
+		}
+		{
+			dependencies: ["747E27C6109B9FE4"]
+			id: "2D482DFB4472988B"
+			rewards: [{ id: "5BCEE78A13EF7DE4", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "5AEB51DE475971B5", item: { count: 1, id: "sophisticatedstorage:pump_upgrade" }, type: "item" }]
+			x: 6d
+			y: 11d
+		}
+	]
+}

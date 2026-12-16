@@ -2,21 +2,21 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "multiblocos"
-	group: "7CC142C1A4DD18F1"
+	group: "48A9BF446C608E6B"
 	icon: { id: "mekanism:dynamic_valve" }
 	id: "1C24292D365C6CD5"
-	order_index: 48
+	order_index: 24
 	quest_links: [ ]
 	quests: [
 		{
 			id: "3B8BB4D6F953D147"
-			rewards: [{ id: "40FD61D3CF66EA5F", type: "xp", xp: 500 }, { id: "6563B05ABF41D322", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "7DD1F4D0D720DDB0", item: { count: 16, id: "mekanism:ingot_steel" }, type: "item" }]
+			rewards: [{ id: "40FD61D3CF66EA5F", type: "xp", xp: 500 }, { id: "6563B05ABF41D322", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "7DD1F4D0D720DDB0", item: { count: 16, id: "mekanism:ingot_steel" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
 			tasks: [{ id: "498C8B34CA329926", type: "checkmark" }]
 			x: 0d
-			y: 3d
+			y: 3.75d
 		}
 		{
 			dependencies: ["3B8BB4D6F953D147"]
@@ -32,24 +32,24 @@
 		{
 			dependencies: ["3B8BB4D6F953D147"]
 			id: "5A77309C9D3AFA3E"
-			rewards: [{ id: "101AD682938A7CAB", type: "xp", xp: 500 }, { id: "193A7DB6615DCF2B", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "4354307254B0A2F9", item: { count: 8, id: "mekanism:dynamic_tank" }, type: "item" }]
+			rewards: [{ id: "101AD682938A7CAB", type: "xp", xp: 500 }, { id: "193A7DB6615DCF2B", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "4354307254B0A2F9", item: { count: 8, id: "mekanism:dynamic_tank" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
 			tasks: [{ id: "5C1A697FB169A159", item: { count: 2, id: "mekanism:dynamic_valve" }, type: "item" }]
 			x: 2d
-			y: 3.75d
+			y: 5.25d
 		}
 		{
 			dependencies: ["5A77309C9D3AFA3E"]
 			id: "22ADAA5B390B756B"
-			rewards: [{ id: "39EACFBF5F002C03", type: "xp", xp: 500 }, { id: "06B176B7B7ACF336", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "5EF2756CA780860C", item: { count: 8, id: "mekanism:boiler_casing" }, type: "item" }]
+			rewards: [{ id: "39EACFBF5F002C03", type: "xp", xp: 500 }, { id: "06B176B7B7ACF336", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "5EF2756CA780860C", item: { count: 8, id: "mekanism:boiler_casing" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
 			tasks: [{ id: "3AF7571436A0481A", item: { count: 2, id: "mekanism:boiler_valve" }, type: "item" }]
 			x: 4d
-			y: 3.75d
+			y: 5.25d
 		}
 		{
 			dependencies: ["22ADAA5B390B756B"]
@@ -57,7 +57,7 @@
 			rewards: [{ id: "0F1E1FE449D0C2C8", type: "xp", xp: 100 }, { id: "318C8BFC9B4EDC6F", item: { count: 1, id: "mekanism:pressure_disperser" }, type: "item" }]
 			tasks: [{ id: "568FFF4412EB4EBC", item: { count: 1, id: "mekanism:superheating_element" }, type: "item" }]
 			x: 6d
-			y: 3.75d
+			y: 5.25d
 		}
 		{
 			dependencies: ["5A1EC64B43558051"]
@@ -67,18 +67,18 @@
 			optional: true
 			tasks: [{ id: "3212BA17D4D97708", item: { count: 1, id: "mekanism:resistive_heater" }, type: "item" }]
 			x: 8d
-			y: 1.5d
+			y: 3d
 		}
 		{
 			dependencies: ["5A1EC64B43558051"]
 			id: "6650C018631AF305"
-			rewards: [{ id: "4D7FBB3639449EE7", type: "xp", xp: 500 }, { id: "31386B06C5E84392", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "3DC79DA0BF4CFFF0", item: { count: 8, id: "mekanism:pressure_disperser" }, type: "item" }]
+			rewards: [{ id: "4D7FBB3639449EE7", type: "xp", xp: 500 }, { id: "31386B06C5E84392", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "3DC79DA0BF4CFFF0", item: { count: 8, id: "mekanism:pressure_disperser" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
 			tasks: [{ id: "68C0CF963973055F", item: { count: 1, id: "mekanismgenerators:turbine_rotor" }, type: "item" }]
 			x: 8d
-			y: 4.5d
+			y: 6d
 		}
 		{
 			dependencies: ["6650C018631AF305"]
@@ -86,7 +86,7 @@
 			rewards: [{ id: "450101835906599B", type: "xp", xp: 100 }, { id: "1614D684038083B2", item: { count: 2, id: "mekanismgenerators:turbine_valve" }, type: "item" }]
 			tasks: [{ id: "491AA9ADFDE2B75D", item: { count: 1, id: "mekanismgenerators:rotational_complex" }, type: "item" }]
 			x: 10d
-			y: 4.5d
+			y: 6d
 		}
 		{
 			dependencies: ["7EB35CFEFB3A52D3"]
@@ -94,18 +94,18 @@
 			rewards: [{ id: "51D2C859D38DEC58", type: "xp", xp: 100 }]
 			tasks: [{ id: "766A8CCE6BE79339", item: { count: 8, id: "mekanismgenerators:turbine_vent" }, type: "item" }]
 			x: 12d
-			y: 4.5d
+			y: 6d
 		}
 		{
 			dependencies: ["50F16AAD0D6ED465"]
 			id: "5AB571FAE9D36514"
-			rewards: [{ id: "29EA9FCA45BBAE8F", type: "xp", xp: 500 }, { id: "7A7DF7D08AE61E53", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "67CB971B42DE97C1", item: { count: 8, id: "mekanism:induction_casing" }, type: "item" }]
+			rewards: [{ id: "29EA9FCA45BBAE8F", type: "xp", xp: 500 }, { id: "7A7DF7D08AE61E53", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "67CB971B42DE97C1", item: { count: 8, id: "mekanism:induction_casing" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
 			tasks: [{ id: "16F9E8479D1BBB90", item: { count: 2, id: "mekanism:induction_port" }, type: "item" }]
 			x: 14d
-			y: 4.5d
+			y: 6d
 		}
 		{
 			dependencies: ["5AB571FAE9D36514"]
@@ -113,18 +113,18 @@
 			rewards: [{ id: "4FC7F3EED6C739DA", type: "xp", xp: 100 }]
 			tasks: [{ id: "6C243BAF6B9B5169", item: { count: 1, id: "mekanism:basic_induction_provider" }, type: "item" }]
 			x: 16d
-			y: 4.5d
+			y: 6d
 		}
 		{
 			dependencies: ["5214DEF359B22DB7"]
 			id: "117111D32489D32E"
-			rewards: [{ id: "69C036FD1A5460DB", type: "xp", xp: 500 }, { id: "01BE895CDAA881AE", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "37D4CEC6190F1A5B", item: { count: 8, id: "mekanismgenerators:fission_reactor_casing" }, type: "item" }]
+			rewards: [{ id: "69C036FD1A5460DB", type: "xp", xp: 500 }, { id: "01BE895CDAA881AE", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "37D4CEC6190F1A5B", item: { count: 8, id: "mekanismgenerators:fission_reactor_casing" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
 			tasks: [{ id: "36E95E000C425EA7", item: { count: 4, id: "mekanismgenerators:fission_reactor_port" }, type: "item" }]
 			x: 18d
-			y: 4.5d
+			y: 6d
 		}
 		{
 			dependencies: ["117111D32489D32E"]
@@ -134,7 +134,7 @@
 			optional: true
 			tasks: [{ id: "30C08EBFD5181870", item: { count: 8, id: "mekanismgenerators:reactor_glass" }, type: "item" }]
 			x: 20d
-			y: 3d
+			y: 4.5d
 		}
 		{
 			dependencies: ["117111D32489D32E"]
@@ -142,7 +142,7 @@
 			rewards: [{ id: "62A974F5CCBB4A58", type: "xp", xp: 100 }]
 			tasks: [{ id: "6AC63F5976C3BE08", item: { count: 1, id: "mekanismgenerators:control_rod_assembly" }, type: "item" }]
 			x: 20d
-			y: 5.25d
+			y: 6.75d
 		}
 		{
 			dependencies: ["7E2AA2C3047390E3"]
@@ -152,18 +152,26 @@
 			optional: true
 			tasks: [{ id: "5237186530F21F53", item: { count: 1, id: "mekanism:geiger_counter" }, type: "item" }]
 			x: 22d
-			y: 4.5d
+			y: 6d
 		}
 		{
 			dependencies: ["7E2AA2C3047390E3"]
 			id: "6BEE828AD39214ED"
-			rewards: [{ id: "7D086A648DB7891E", type: "xp", xp: 500 }, { id: "4B64D886EEBDF4FD", item: { components: { "ftbquests:loot_crate": "minezada_aventura_epica_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "75C3D40FEBBBD172", item: { count: 8, id: "mekanism:advanced_pressurized_tube" }, type: "item" }]
+			rewards: [{ id: "7D086A648DB7891E", type: "xp", xp: 500 }, { id: "4B64D886EEBDF4FD", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_epica_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "75C3D40FEBBBD172", item: { count: 8, id: "mekanism:advanced_pressurized_tube" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			min_width: 220
 			tasks: [{ id: "3FE44D86C8376E61", item: { count: 4, id: "mekanism:radioactive_waste_barrel" }, type: "item" }]
 			x: 22d
-			y: 6d
+			y: 7.5d
+		}
+		{
+			dependencies: ["3B8BB4D6F953D147"]
+			id: "1EB27C4C2B4D01BD"
+			rewards: [{ id: "6AD5BACFA7CB0F17", type: "xp", xp: 100 }]
+			tasks: [{ id: "4220EBD3CFB6238D", type: "checkmark" }]
+			x: 2d
+			y: 1.5d
 		}
 	]
 }

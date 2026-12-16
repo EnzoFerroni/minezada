@@ -2,10 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "plantar_minerios"
-	group: "56FE4A3E1541BCA4"
+	group: "257C6965F4E4EC57"
 	icon: { id: "mysticalagriculture:inferium_essence" }
 	id: "3E3DEEE047FC3DC9"
-	order_index: 30
+	order_index: 28
 	quest_links: [ ]
 	quests: [
 		{
@@ -16,7 +16,7 @@
 			min_width: 220
 			tasks: [{ id: "24C067FFFE2F9B56", item: { count: 16, id: "mysticalagriculture:inferium_essence" }, type: "item" }]
 			x: 0d
-			y: 3.75d
+			y: 6d
 		}
 		{
 			dependencies: ["18C4838499E4AB07"]
@@ -24,7 +24,7 @@
 			rewards: [{ id: "629999D5B27E12C9", type: "xp", xp: 60 }]
 			tasks: [{ id: "103DABB341FB6BA8", item: { count: 8, id: "mysticalagriculture:prosperity_shard" }, type: "item" }]
 			x: 2d
-			y: 3.75d
+			y: 6d
 		}
 		{
 			dependencies: ["0795287AFA07A7F3"]
@@ -33,7 +33,7 @@
 			min_width: 220
 			tasks: [{ id: "59550852641C6C34", item: { count: 1, id: "matc:inferium_crystal" }, type: "item" }]
 			x: 4d
-			y: 3.75d
+			y: 6d
 		}
 		{
 			dependencies: ["3E70F75BC8D4CC9A"]
@@ -43,7 +43,7 @@
 			size: 1.5d
 			tasks: [{ id: "412DA2B949DBDAC2", item: { count: 1, id: "mysticalagriculture:infusion_altar" }, type: "item" }]
 			x: 6d
-			y: 2.25d
+			y: 3.75d
 		}
 		{
 			dependencies: ["086D2DB909945B49"]
@@ -51,7 +51,7 @@
 			rewards: [{ id: "605FCD2A605AC859", type: "xp", xp: 60 }]
 			tasks: [{ id: "2B00F290B18A0A54", item: { count: 1, id: "mysticalagriculture:wand" }, type: "item" }]
 			x: 8d
-			y: 2.25d
+			y: 3.75d
 		}
 		{
 			dependencies: ["205FBAC55E572EB9"]
@@ -61,7 +61,7 @@
 			size: 1.5d
 			tasks: [{ id: "75864864DE0DBED2", type: "checkmark" }]
 			x: 10d
-			y: 2.25d
+			y: 3.75d
 		}
 		{
 			dependencies: ["64A1CBD6FB1C171D"]
@@ -69,7 +69,7 @@
 			rewards: [{ id: "58BDD2ED09881134", type: "xp", xp: 60 }]
 			tasks: [{ id: "16F89A41FCB1CA37", item: { count: 4, id: "mysticalagriculture:inferium_farmland" }, type: "item" }]
 			x: 12d
-			y: 2.25d
+			y: 3d
 		}
 		{
 			dependencies: ["7EE69E94160A1599"]
@@ -95,7 +95,7 @@
 			rewards: [{ id: "1D3CA9DE43925C8C", type: "xp", xp: 60 }]
 			tasks: [{ id: "226167FE5C49E680", item: { count: 8, id: "mysticalagriculture:prudentium_essence" }, type: "item" }]
 			x: 6d
-			y: 6.75d
+			y: 10.5d
 		}
 		{
 			dependencies: ["1B74729726BC7695"]
@@ -103,7 +103,7 @@
 			rewards: [{ id: "33DB8EACDF150D9B", type: "xp", xp: 60 }]
 			tasks: [{ id: "0FCDE50F771A1A90", item: { count: 1, id: "mysticalagriculture:inferium_sickle" }, type: "item" }]
 			x: 8d
-			y: 6d
+			y: 9d
 		}
 		{
 			dependencies: ["23679B379BD7D916"]
@@ -113,7 +113,7 @@
 			optional: true
 			tasks: [{ id: "28874D6F975A4A3F", item: { count: 1, id: "mysticalagriculture:tinkering_table" }, type: "item" }]
 			x: 10d
-			y: 6d
+			y: 9d
 		}
 		{
 			dependencies: ["64A1CBD6FB1C171D"]
@@ -131,7 +131,7 @@
 			optional: true
 			tasks: [{ id: "517B7B93440F3090", item: { count: 1, id: "mysticalagriculture:harvester" }, type: "item" }]
 			x: 12d
-			y: 4.5d
+			y: 6d
 		}
 		{
 			dependencies: ["578BE3719C0828EF"]
@@ -141,7 +141,7 @@
 			optional: true
 			tasks: [{ id: "5045F64F100A790C", item: { count: 1, id: "mysticalagriculture:seed_reprocessor" }, type: "item" }]
 			x: 14d
-			y: 4.5d
+			y: 6d
 		}
 		{
 			dependencies: ["1B74729726BC7695"]
@@ -151,7 +151,7 @@
 			size: 1.5d
 			tasks: [{ id: "38345A492D80215F", item: { count: 8, id: "mysticalagriculture:supremium_essence" }, type: "item" }]
 			x: 8d
-			y: 7.5d
+			y: 10.5d
 		}
 		{
 			dependencies: ["4684EB204EC58BEB"]
@@ -163,7 +163,77 @@
 			optional: true
 			tasks: [{ id: "15A8771A675D35E7", item: { count: 1, id: "mysticalagriculture:awakened_supremium_essence" }, type: "item" }]
 			x: 10d
+			y: 10.5d
+		}
+		{
+			dependencies: ["64A1CBD6FB1C171D"]
+			id: "24D3F1CA0E440E74"
+			rewards: [{ id: "308986445AD78949", type: "xp", xp: 300 }, { id: "00EBB0F76CBAB19E", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "3E36C2BD43953534", item: { count: 4, id: "mysticalagriculture:prudentium_essence" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "3072E28A6EB6F85B", item: { count: 1, id: "mysticalagriculture:wood_seeds" }, type: "item" }]
+			x: 12d
 			y: 7.5d
+		}
+		{
+			dependencies: ["24D3F1CA0E440E74"]
+			id: "733F8A8A6DD63F85"
+			rewards: [{ id: "4C6144A9495F4515", type: "xp", xp: 60 }]
+			tasks: [{ id: "695ABE64AA5EF906", item: { count: 1, id: "mysticalagriculture:coal_seeds" }, type: "item" }]
+			x: 14d
+			y: 7.5d
+		}
+		{
+			dependencies: ["733F8A8A6DD63F85"]
+			id: "270D487E1994F794"
+			rewards: [{ id: "46A4806DB68696F4", type: "xp", xp: 60 }]
+			tasks: [{ id: "2464469CF66E1C9F", item: { count: 1, id: "mysticalagriculture:iron_seeds" }, type: "item" }]
+			x: 16d
+			y: 7.5d
+		}
+		{
+			dependencies: ["1B74729726BC7695"]
+			id: "1FCCE85322293CF9"
+			rewards: [{ id: "596BCDACE77B56AC", type: "xp", xp: 60 }]
+			tasks: [{ id: "5FA162DD4F9B24CE", item: { count: 8, id: "mysticalagriculture:tertium_essence" }, type: "item" }]
+			x: 8d
+			y: 12d
+		}
+		{
+			dependencies: ["1FCCE85322293CF9"]
+			id: "352AA33D211CBAEA"
+			rewards: [{ id: "6274CAC666D143DE", type: "xp", xp: 60 }]
+			tasks: [{ id: "4C792E384B962A99", item: { count: 8, id: "mysticalagriculture:imperium_essence" }, type: "item" }]
+			x: 10d
+			y: 12d
+		}
+		{
+			dependencies: ["7EE69E94160A1599"]
+			id: "5DD989FB41E8E539"
+			rewards: [{ id: "079A23E81ACB4835", type: "xp", xp: 60 }]
+			tasks: [{ id: "5FC5BA6B74F146CB", item: { count: 1, id: "mysticalagriculture:tertium_farmland" }, type: "item" }]
+			x: 14d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5DD989FB41E8E539"]
+			id: "09272A4A12993B6E"
+			rewards: [{ id: "5C7F3323094DD3A4", type: "xp", xp: 60 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "05C65CFC890D1850", item: { count: 1, id: "mysticalagriculture:supremium_farmland" }, type: "item" }]
+			x: 16d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5792473F28CC4DA1"]
+			id: "52AFF62758FC09A3"
+			rewards: [{ id: "48FF63A0A460DFE3", type: "xp", xp: 60 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "078F6ACC93C1DC25", item: { count: 1, id: "mysticalagriculture:supremium_growth_accelerator" }, type: "item" }]
+			x: 16d
+			y: 3d
 		}
 	]
 }

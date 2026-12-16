@@ -2,10 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "create_4_vapor"
-	group: "7CC142C1A4DD18F1"
+	group: "0F3B64399E5502DB"
 	icon: { id: "create:steam_engine" }
 	id: "02BBF7D0EFCFECA3"
-	order_index: 41
+	order_index: 15
 	quest_links: [ ]
 	quests: [
 		{
@@ -15,7 +15,7 @@
 			size: 1.5d
 			tasks: [{ id: "23914B378A18A86B", type: "checkmark" }]
 			x: 0d
-			y: 1.5d
+			y: 2.25d
 		}
 		{
 			dependencies: ["16DD7A9FEEB83380"]
@@ -23,7 +23,7 @@
 			rewards: [{ id: "4DCB19D3EE25F4D6", type: "xp", xp: 100 }]
 			tasks: [{ id: "1AF0B6818405D5B6", item: { count: 8, id: "create:fluid_pipe" }, type: "item" }]
 			x: 2d
-			y: 1.5d
+			y: 2.25d
 		}
 		{
 			dependencies: ["29A5D1D83610A227"]
@@ -41,7 +41,7 @@
 			size: 1.5d
 			tasks: [{ id: "106B46DA7A0D5DBF", item: { count: 1, id: "create:mechanical_pump" }, type: "item" }]
 			x: 4d
-			y: 3.0d
+			y: 3.75d
 		}
 		{
 			dependencies: ["29A5D1D83610A227"]
@@ -88,9 +88,8 @@
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "429486278E5C6935", item: { count: 1, id: "create:steam_engine" }, type: "item" }]
-			x: 10.5d
-			y: 3d
-			hide_dependency_lines: true
+			x: 6d
+			y: 4.5d
 		}
 		{
 			id: "6BF5B515A5AC73B0"
@@ -99,7 +98,7 @@
 			size: 1.5d
 			tasks: [{ id: "33A73BD642052E1B", item: { count: 1, id: "dndesires:freezing_sail" }, type: "item" }]
 			x: 0d
-			y: 5.75d
+			y: 7.25d
 		}
 		{
 			dependencies: ["6BF5B515A5AC73B0"]
@@ -107,7 +106,7 @@
 			rewards: [{ id: "4D33146E391D53A9", type: "xp", xp: 100 }, { id: "7E70E27E51F2A07F", item: { count: 4, id: "create:iron_sheet" }, type: "item" }]
 			tasks: [{ id: "40C5197DB5359022", item: { count: 1, id: "dndesires:stirling_engine" }, type: "item" }]
 			x: 2d
-			y: 5.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["6BF5B515A5AC73B0"]
@@ -115,7 +114,7 @@
 			rewards: [{ id: "2138CB2B44631EA9", type: "xp", xp: 100 }, { id: "33F0CDDCD51A9C82", item: { count: 1, id: "create:copper_casing" }, type: "item" }]
 			tasks: [{ id: "1AC26B8F348A29B1", item: { count: 1, id: "dndesires:hydraulic_press" }, type: "item" }]
 			x: 2d
-			y: 6.5d
+			y: 8d
 		}
 		{
 			dependencies: ["10CF6C86C566D85F"]
@@ -125,7 +124,7 @@
 			optional: true
 			tasks: [{ id: "58D8E90FCB17CA14", item: { count: 1, id: "dndesires:industrial_fan" }, type: "item" }]
 			x: 4d
-			y: 6.5d
+			y: 8d
 		}
 		{
 			id: "4580884D2DDA4206"
@@ -134,7 +133,7 @@
 			size: 1.5d
 			tasks: [{ id: "33EC648FF6A10E5F", item: { count: 1, id: "create_enchantment_industry:blaze_enchanter" }, type: "item" }]
 			x: 0d
-			y: 8.5d
+			y: 10d
 		}
 		{
 			dependencies: ["4580884D2DDA4206"]
@@ -142,7 +141,7 @@
 			rewards: [{ id: "2CF8461ACD13E778", type: "xp", xp: 100 }]
 			tasks: [{ id: "2ADF912EC8517252", item: { count: 1, id: "create_enchantment_industry:mechanical_grindstone" }, type: "item" }]
 			x: 2d
-			y: 8.5d
+			y: 10.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -153,7 +152,7 @@
 			optional: true
 			tasks: [{ id: "078168851F57E418", item: { count: 1, id: "create_enchantment_industry:blaze_forger" }, type: "item" }]
 			x: 3.5d
-			y: 8.5d
+			y: 10d
 			hide_dependency_lines: true
 		}
 		{
@@ -164,8 +163,34 @@
 			optional: true
 			tasks: [{ id: "5FE7FB3D516DE929", item: { count: 1, id: "create_enchantment_industry:printer" }, type: "item" }]
 			x: 5d
-			y: 8.5d
+			y: 10d
 			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["1615B5298EDF8AEC"]
+			id: "5341CB8B55350C3D"
+			rewards: [{ id: "0FCDDF9DEA1A6767", type: "xp", xp: 100 }]
+			tasks: [{ id: "7D8DCC0E34EB7303", type: "checkmark" }]
+			x: 8d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5341CB8B55350C3D"]
+			id: "6A973D6D9474F01A"
+			rewards: [{ id: "331A3B346B72C3BF", type: "xp", xp: 100 }]
+			tasks: [{ id: "1C1FD046636F063A", type: "checkmark" }]
+			x: 10d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6A973D6D9474F01A"]
+			id: "043402CEA5EFE673"
+			rewards: [{ id: "5252AA378056639A", type: "xp", xp: 500 }, { id: "4D1799BF3B40A0BB", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "4BCD22002A4D54C6", item: { count: 4, id: "create:fluid_tank" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "43B669DA232F2EE5", item: { count: 1, id: "create:steam_whistle" }, type: "item" }]
+			x: 12d
+			y: 4.5d
 		}
 	]
 }

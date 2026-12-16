@@ -65,7 +65,8 @@ $rpLigados = @('fast-better-grass', 'simple-grass-flowers', 'better-leaves',
 # e Sodium Extra presos nas versoes que aceitam a 0.8.13.
 # Farmer's Delight 1.3.4 e Mob Capturing Tool 4.1.0 (cf): o mods/minezada-corte do pack (fonte em modpack/corte-rapido) so aceita estas;
 # com outra, o jogo nao abre.
-$presas = @{ 'farmers-delight' = 'XTVZDOol'; 'cf:630272' = '6073136'; 'accessories' = 'Fb55Fgjz'; 'customskinloader' = '9B1Mb9IZ'; 'structory' = 'MXU49bpN'; 'structory-towers' = 'lefqbuOP'; 'sodium' = 'uMOpc5uV'; 'createbetterfps' = 'dxmPYimo'; 'sodium-extra' = 'T819dLGI'; 'easy-mob-farm' = 'kD2icdGb' }
+# Bobby 5.2.4-0.4: a versao medida no Mac e no Windows (#257).
+$presas = @{ 'bobby-reneoforged' = 'ohyA90nX'; 'farmers-delight' = 'XTVZDOol'; 'cf:630272' = '6073136'; 'accessories' = 'Fb55Fgjz'; 'customskinloader' = '9B1Mb9IZ'; 'structory' = 'MXU49bpN'; 'structory-towers' = 'lefqbuOP'; 'sodium' = 'uMOpc5uV'; 'createbetterfps' = 'dxmPYimo'; 'sodium-extra' = 'T819dLGI'; 'easy-mob-farm' = 'kD2icdGb' }
 # Dependencias que o jar exige mas a versao no Modrinth nao declara (ids de projeto do Modrinth).
 # Hamster 3.7.0: architectury, geckolib, fzzy-config, patchouli e accessories (ver acima).
 $depsExtras = @{ 'create-railways-navigator' = @('sbIsGaOV'); 'adorable-hamster-pets' = @('lhGA9TYQ', '8BmcQJ2H', 'hYykXjDp', 'nU0bVIaL', 'jtmvUHXj') ; 'emotecraft' = @('gedNE4y2'); 'lets-do-vinery' = @('fUmGbGfK') }  # playerAnimator: o Modrinth marca como embutido, o jar exige

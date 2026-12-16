@@ -2,7 +2,7 @@
 	id: "6FA7AB5379B7D475"
 	loot_crate: { color: 12281599, drops: { boss: 0, monster: 0, passive: 0 }, glow: true, item_name: "Sacola épica: Aventura", string_id: "minezada_aventura_epica_3" }
 	loot_size: 1
-	order_index: 7
+	order_index: 6
 	rewards: [
 		{ count: 5, id: "2F7BF07E93029AC9", item: { count: 1, id: "minecraft:diamond" }, weight: 10.0f }
 		{ count: 1, id: "1E5FE4E86A3CCC7E", item: { count: 1, id: "minecraft:totem_of_undying" }, weight: 10.0f }

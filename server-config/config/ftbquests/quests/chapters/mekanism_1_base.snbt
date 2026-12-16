@@ -2,10 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "mekanism_1_base"
-	group: "56FE4A3E1541BCA4"
+	group: "48A9BF446C608E6B"
 	icon: { id: "mekanism:metallurgic_infuser" }
 	id: "4C61EA718945886A"
-	order_index: 33
+	order_index: 20
 	quest_links: [ ]
 	quests: [
 		{

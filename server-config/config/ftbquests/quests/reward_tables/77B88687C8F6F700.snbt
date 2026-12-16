@@ -2,7 +2,7 @@
 	id: "77B88687C8F6F700"
 	loot_crate: { color: 12281599, drops: { boss: 0, monster: 0, passive: 0 }, glow: true, item_name: "Sacola épica: Aventura", string_id: "minezada_aventura_epica_5" }
 	loot_size: 1
-	order_index: 9
+	order_index: 7
 	rewards: [
 		{ count: 5, id: "4BFD101141BD4171", item: { count: 1, id: "minecraft:diamond" }, weight: 10.0f }
 		{ count: 2, id: "7210AB542E7F339B", item: { count: 1, id: "minecraft:netherite_scrap" }, weight: 10.0f }

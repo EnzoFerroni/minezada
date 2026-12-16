@@ -79,6 +79,17 @@ confere "linha que ja estava la ao abrir: envia" velho "$(cat "$MUNDO_REMOTO/mun
 novo; echo "outro fechado 1" > "$dono_txt"; touch "$t/sem-internet"; marcar_aberto 2> /dev/null; rm "$t/sem-internet"; abre teste
 confere "abriu sem internet e caiu: mundo daqui" teste "$dono"
 
+# Remoto fora no stop: o mundo vai pela pasta do app. Na abertura, com o remoto de volta, vence o mais novo.
+volta() { mkdir -p "$server/.espelho"; cp "$MUNDO_REMOTO/mundo.lista" "$server/.espelho/"; touch -t 202601010000 "$server/.espelho/mundo.lista"; sem_github=1; root="$t"; ler_dono; escolher_mundo 2> "$t/aviso"; }
+novo; marcar_aberto; touch "$t/sem-internet"; envia; rm "$t/sem-internet"
+confere "remoto fora no stop: vai pela pasta do app" velho "$(cat "$SYNC_DIR/mundo.lista")"
+volta
+confere "remoto de volta: vence a pasta, mais nova" "$SYNC_DIR/mundo.lista" "$origem"
+echo "outro fechado 2" > "$dono_txt"; volta
+confere "outro foi dono depois: vence o remoto" "$server/.espelho/mundo.lista" "$origem"
+confere "outro foi dono depois: guarda a copia da pasta" velho "$(cat "$SYNC_DIR"/backups/conflito-*/mundo/obj 2>/dev/null)"
+confere "outro foi dono depois: avisa" 1 "$(grep -c "AVISO: 'teste' jogou sem o Drive" "$t/aviso")"
+
 # --esperar: sem a trava na pasta do app, ainda espera o remoto fechar.
 limite_entrega=2; passo_entrega=1
 novo; rm "$SYNC_DIR/host.lock"; echo "outro aberto 2" > "$dono_txt"

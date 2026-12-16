@@ -10,7 +10,17 @@ function Conferir($nome, $ok) {
     if ($ok) { Write-Host "ok   $nome" } else { Write-Host "FALHA $nome"; $script:falhas++ }
 }
 
-foreach ($caso in 'normal', 'aberto', 'fechado', 'remoto-normal', 'remoto-aberto', 'remoto-fechado') {
+# O rclone.exe pode continuar em uso por alguns segundos depois de sair.
+function Apagar($pastas) {
+    for ($i = 0; $i -lt 15; $i++) {
+        Remove-Item -Recurse -Force $pastas -ErrorAction SilentlyContinue
+        if (-not (Test-Path $pastas | Where-Object { $_ })) { return }
+        Start-Sleep 1
+    }
+    Write-Warning "Sobrou pasta temporaria: $pastas"
+}
+
+foreach ($caso in 'normal', 'aberto', 'fechado', 'remoto-normal', 'remoto-fora', 'remoto-aberto', 'remoto-fechado') {
     $t = Join-Path ([IO.Path]::GetTempPath()) "minezada-desligar-$caso-$PID"
     $sync = Join-Path $t 'drive'; $server = Join-Path $t 'server'
     $libs = Join-Path $server "libraries/net/neoforged/neoforge/$neo"
@@ -40,6 +50,8 @@ public class Falso {
         Path dono = Path.of(System.getenv("MUNDO_REMOTO") + "-dono.txt");
         if (a[0].startsWith("remoto-") && !Files.readString(dono).startsWith(System.getenv("COMPUTERNAME") + " aberto ")) System.exit(8);
         if (a[0].equals("remoto-aberto") || a[0].equals("remoto-fechado")) Files.writeString(dono, "OUTRO " + a[0].substring(7) + " 9\n");
+        // Um arquivo no lugar da pasta do mundo: o envio do rclone falha.
+        if (a[0].equals("remoto-fora")) { Path m = Path.of(System.getenv("MUNDO_REMOTO")); Files.delete(m); Files.writeString(m, ""); }
         if (a[0].equals("aberto")) Files.writeString(s.resolve("host.lock"), "OUTRO\n");
         if (a[0].equals("fechado")) Files.delete(s.resolve("host.lock"));
         if (a[0].equals("aberto") || a[0].equals("fechado")) Files.writeString(s.resolve("ultimo-host.txt"), "OUTRO\n");
@@ -58,7 +70,13 @@ public class Falso {
     $dono = "$(Get-Content "$env:MUNDO_REMOTO-dono.txt" -ErrorAction SilentlyContinue)"
     $guardado = @(Get-ChildItem $server -Directory -Filter 'world.conflito-*')
     Conferir "${caso}: o servidor falso rodou" (Test-Path (Join-Path $server 'rodou.txt'))
-    if ($caso -like '*normal') {
+    if ($caso -eq 'remoto-fora') {
+        $id = ($dono -split ' ')[-1]
+        Conferir "${caso}: enviou pela pasta do app" (Test-Path (Join-Path $sync 'mundo.lista'))
+        Conferir "${caso}: anotou a sessao" ("$(Get-Content (Join-Path $sync 'mundo.dono') -ErrorAction SilentlyContinue)" -eq "$env:COMPUTERNAME $id")
+        Conferir "${caso}: soltou a trava" (-not $trava)
+    }
+    elseif ($caso -like '*normal') {
         Conferir "${caso}: enviou o mundo" $enviou
         Conferir "${caso}: soltou a trava" (-not $trava)
         if ($remoto) { Conferir "${caso}: fechou no remoto" ($dono -like "$env:COMPUTERNAME fechado *") }
@@ -73,11 +91,11 @@ public class Falso {
     }
     if ($falhas -gt $antes) { Write-Host $saida }
     if ($remoto -and -not (Test-Path $rclone)) { Copy-Item (Join-Path $t 'tools/rclone') $rclone -Recurse }
-    Remove-Item -Recurse -Force $t
+    Apagar $t
 }
 # Abertura: o dono lido do host.lock, corrigido pelo remoto.
 $ast = [Management.Automation.Language.Parser]::ParseFile((Join-Path $repo 'scripts/iniciar.ps1'), [ref]$null, [ref]$null)
-foreach ($f in $ast.FindAll({ param($n) $n -is [Management.Automation.Language.FunctionDefinitionAst] -and $n.Name -in 'Ler-Dono', 'Outro-Remoto', 'Dono-Visto', 'Conferir-Dono', 'Remoto-Mundo' }, $true)) { . ([scriptblock]::Create($f.Extent.Text)) }
+foreach ($f in $ast.FindAll({ param($n) $n -is [Management.Automation.Language.FunctionDefinitionAst] -and $n.Name -in 'Ler-Dono', 'Outro-Remoto', 'Dono-Visto', 'Conferir-Dono', 'Remoto-Mundo', 'Testar-Pasta' }, $true)) { . ([scriptblock]::Create($f.Extent.Text)) }
 $t = Join-Path ([IO.Path]::GetTempPath()) "minezada-dono-$PID"; $server = $t; $eu = 'EU'; $env:MUNDO_REMOTO = "$t/mundo"
 New-Item -ItemType Directory -Force $t | Out-Null
 $exe = Join-Path $rclone 'rclone.exe'
@@ -93,7 +111,21 @@ Conferir 'abertura: outro ja fechou, baixa o mundo' ((Conferir-Dono $rc 'EU') -e
 Set-Content "$t/.dono-visto" 'OUTRO fechado 2'
 Conferir 'abertura: queda depois do outro, mundo daqui' ((Conferir-Dono $rc 'EU') -eq 'EU')
 Conferir 'abertura: sem internet nao muda nada' ((Conferir-Dono @($exe, '--config', "$t/rclone.conf", '--opcao-que-nao-existe') 'EU') -eq 'EU')
-Remove-Item -Recurse -Force $t, $rclone
+# Abertura com a pasta do app mais nova que o remoto: vale a pasta, a menos que outro host tenha sido dono depois.
+$sync = Join-Path $t 'drive'; New-Item -ItemType Directory -Force "$sync/mundo" | Out-Null
+Set-Content "$sync/mundo/obj" 'jogo daqui'; Set-Content "$sync/mundo.lista" 'x'; Set-Content "$sync/mundo.dono" 'EU 1'; Set-Content "$t/velha.lista" 'x'
+(Get-Item "$t/velha.lista").LastWriteTimeUtc = [datetime]'2026-01-01'
+$nova = Get-Item "$sync/mundo.lista"; $velha = Get-Item "$t/velha.lista"
+Conferir 'abertura: remoto mais novo vence a pasta' (-not (Testar-Pasta $rc $velha $nova))
+Set-Content "$t/mundo-dono.txt" 'EU aberto 1'
+Conferir 'abertura: remoto fora no stop, vence a pasta' (Testar-Pasta $rc $nova $velha)
+Set-Content "$t/mundo-dono.txt" 'OUTRO fechado 2'
+$WarningPreference = 'Continue'
+$r = @(Testar-Pasta $rc $nova $velha 3>&1)
+Conferir 'abertura: outro foi dono depois, vence o remoto' ($r[-1] -eq $false)
+Conferir 'abertura: avisou da copia guardada' ("$($r[0])" -match "'EU' jogou sem o Drive")
+Conferir 'abertura: copia da pasta guardada' ("$(Get-Content "$sync/backups/conflito-*/mundo/obj")" -eq 'jogo daqui')
+Apagar @($t, $rclone)
 if ($falhas) { throw "$falhas falha(s)" }
 Write-Host 'Tudo certo.'
 exit 0  # o ultimo caso deixa o codigo de erro do rclone

@@ -1,0 +1,188 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "farm_de_minerio"
+	group: "5579EA1D94B1285C"
+	icon: { id: "mekanism:crystal_iron" }
+	id: "7FE8FC9F5533563E"
+	order_index: 33
+	quest_links: [
+		{ id: "1F15B082CCC018C3", linked_quest: "39D969140E03999C", x: 4d, y: 3d }
+	]
+	quests: [
+		{
+			id: "04127F2998912B26"
+			rewards: [{ id: "24A0EF57EB4C0A6B", type: "xp", xp: 300 }, { id: "224DD4C1C90E3626", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "71FABDAC23C5D4F3", item: { count: 8, id: "minecraft:iron_ingot" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			min_width: 220
+			tasks: [{ id: "69DDA379D1408A49", type: "checkmark" }]
+			x: 0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["04127F2998912B26"]
+			id: "005FC4D326BBFB7F"
+			rewards: [{ id: "32EF538613A803F4", type: "xp", xp: 60 }]
+			tasks: [{ id: "410DAE6611225AAA", type: "checkmark" }]
+			x: 2d
+			y: 0d
+		}
+		{
+			dependencies: ["04127F2998912B26"]
+			id: "315CC08082410FCC"
+			rewards: [{ id: "6FDCB312C6F7631C", type: "xp", xp: 300 }, { id: "5F7E16C4C34F345E", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "4A6DC0E911243EB7", item: { count: 4, id: "create:belt_connector" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			min_width: 220
+			optional: true
+			tasks: [{ id: "5BF96C44DAB907C4", item: { count: 2, id: "create:crushing_wheel" }, type: "item" }]
+			x: 2d
+			y: 2.25d
+		}
+		{
+			dependencies: ["315CC08082410FCC"]
+			id: "1BCE0681629F4CB0"
+			rewards: [{ id: "225698DE11336692", type: "xp", xp: 60 }, { id: "20C9CD71D61AADEE", item: { count: 8, id: "minecraft:redstone" }, type: "item" }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "3C7909C6A55D3AFC", item: { count: 1, id: "create:encased_fan" }, type: "item" }]
+			x: 4d
+			y: 1.5d
+		}
+		{
+			dependencies: ["04127F2998912B26"]
+			id: "466A0CDDA8F4FF5E"
+			rewards: [{ id: "017D2EBBA3F836D3", type: "xp", xp: 60 }]
+			tasks: [{ id: "4361111041AC96C2", item: { count: 1, id: "mekanism:basic_energy_cube" }, type: "item" }]
+			x: 2d
+			y: 6.75d
+		}
+		{
+			dependencies: ["466A0CDDA8F4FF5E"]
+			id: "5A0FA976C920EE1F"
+			rewards: [{ id: "11902E3EC977AEA3", type: "xp", xp: 300 }, { id: "02A5D9B68E0140E3", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "7F466BFCCF288A2E", item: { count: 8, id: "mekanism:basic_logistical_transporter" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "5324C3B83A62E15B", item: { count: 1, id: "mekanism:energized_smelter" }, type: "item" }]
+			x: 4d
+			y: 6.75d
+		}
+		{
+			dependencies: ["5A0FA976C920EE1F"]
+			id: "3F767C81D34C447B"
+			rewards: [{ id: "220C1F27BDCA2FF9", type: "xp", xp: 60 }]
+			tasks: [{ id: "2F510D3CC8683794", item: { count: 1, id: "mekanism:configurator" }, type: "item" }]
+			x: 6d
+			y: 6.75d
+		}
+		{
+			dependencies: ["3F767C81D34C447B"]
+			id: "3346904C68829AA6"
+			rewards: [{ id: "7808FC38BA04508D", type: "xp", xp: 60 }, { id: "0D5EF6771921C226", item: { count: 8, id: "mekanism:basic_pressurized_tube" }, type: "item" }]
+			tasks: [{ id: "3F43FA30F54BFBAA", item: { count: 16, id: "minecraft:iron_ingot" }, type: "item" }]
+			x: 8d
+			y: 6.75d
+		}
+		{
+			dependencies: ["3346904C68829AA6"]
+			id: "10144CC0A361F1EF"
+			rewards: [{ id: "1833C2414AAB1FA4", type: "xp", xp: 60 }]
+			tasks: [{ id: "6578340D34838C00", item: { count: 2, id: "mekanism:basic_chemical_tank" }, type: "item" }]
+			x: 10d
+			y: 8.25d
+		}
+		{
+			dependencies: ["10144CC0A361F1EF"]
+			id: "0D823C9BEEE0EAF6"
+			rewards: [{ id: "29A68D577BE42BEB", type: "xp", xp: 300 }, { id: "764A1EFDE93E8FB8", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "2FEB7C374CC97384", item: { count: 4, id: "mekanism:alloy_infused" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "0ADDFA1D29F882D7", item: { count: 1, id: "mekanism:crusher" }, type: "item" }]
+			x: 12d
+			y: 8.25d
+		}
+		{
+			dependencies: ["0D823C9BEEE0EAF6"]
+			id: "3D2BF51331B2240B"
+			rewards: [{ id: "33D384C21EF94CB0", type: "xp", xp: 60 }]
+			tasks: [{ id: "035204801DC1F21E", type: "checkmark" }]
+			x: 14d
+			y: 8.25d
+		}
+		{
+			dependencies: ["3D2BF51331B2240B"]
+			id: "1AD8A35CE3B16D14"
+			rewards: [{ id: "3B2EE7DFEC559DF6", type: "xp", xp: 60 }, { id: "7C5CCDD06FBB7864", item: { count: 2, id: "mekanism:thermal_evaporation_valve" }, type: "item" }]
+			tasks: [{ id: "2E0CC439A9137911", item: { count: 1, id: "mekanism:thermal_evaporation_controller" }, type: "item" }]
+			x: 16d
+			y: 9d
+		}
+		{
+			dependencies: ["1AD8A35CE3B16D14"]
+			id: "570E4EE7A4BE78E6"
+			rewards: [{ id: "283BD3B83F12B075", type: "xp", xp: 300 }, { id: "11898427654F10C1", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "5E9963951A285D93", item: { count: 8, id: "minecraft:gunpowder" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "0A29003DB67BC13C", item: { count: 1, id: "mekanism:chemical_injection_chamber" }, type: "item" }]
+			x: 18d
+			y: 9d
+		}
+		{
+			dependencies: ["570E4EE7A4BE78E6"]
+			id: "2CE0A4D72582A273"
+			rewards: [{ id: "39870DB856C444E7", type: "xp", xp: 60 }]
+			tasks: [{ id: "0FE175D09F2DD9E8", item: { count: 8, id: "mekanism:dust_sulfur" }, type: "item" }]
+			x: 20d
+			y: 9d
+		}
+		{
+			dependencies: ["2CE0A4D72582A273"]
+			id: "08A00D6B39C666D3"
+			rewards: [{ id: "702BDFE5C515ACAC", type: "xp", xp: 60 }]
+			tasks: [{ id: "1F7F9225B6F790AF", item: { count: 1, id: "mekanism:chemical_oxidizer" }, type: "item" }]
+			x: 22d
+			y: 9d
+		}
+		{
+			dependencies: ["08A00D6B39C666D3"]
+			id: "1E47C23E2DDB8A04"
+			rewards: [{ id: "6F3924D8987F12C1", type: "xp", xp: 300 }, { id: "5E9C28073FA437D0", item: { components: { "ftbquests:loot_crate": "minezada_mekanism_epica_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "02639AED9FA70809", item: { count: 2, id: "mekanism:upgrade_speed" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "6C29290A40E512AE", item: { count: 1, id: "mekanism:chemical_washer" }, type: "item" }]
+			x: 24d
+			y: 9d
+		}
+		{
+			dependencies: ["3346904C68829AA6"]
+			id: "6D71BDB302F7E818"
+			rewards: [{ id: "06C10A55F56A5374", type: "xp", xp: 60 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "62887AD4C4E0D503", item: { count: 1, id: "mekanism:upgrade_speed" }, type: "item" }]
+			x: 10d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3346904C68829AA6"]
+			id: "70D00E2430F79D1C"
+			rewards: [{ id: "3807821FAA719F09", type: "xp", xp: 60 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "53A74E54F5D05C05", item: { count: 1, id: "mekanism:basic_smelting_factory" }, type: "item" }]
+			x: 10d
+			y: 6d
+		}
+		{
+			dependencies: ["3D2BF51331B2240B"]
+			id: "46AF980F8FBB9673"
+			rewards: [{ id: "303CA020BD419B25", type: "xp", xp: 60 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "158446418E05BC18", item: { count: 1, id: "mekanism:logistical_sorter" }, type: "item" }]
+			x: 16d
+			y: 7.5d
+		}
+	]
+}
