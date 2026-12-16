@@ -62,5 +62,5 @@ Mapa completo, com todo o terreno gerado: não achamos lugar grátis que sirva. 
 ## Prazos
 
 - **Domínio `minezada.dpdns.org`:** grátis, um por conta. Registrado em 18/11/2026 e vale 1 ano. Só renova, de graça, com menos de 180 dias para vencer, no [painel](https://dash.domain.digitalplat.org). O bot avisa o dono no privado todo dia 1º a partir de 01/06/2027; depois de renovar, mude `DOMINIO_RENOVAR` em `bot/worker.js`.
-- **Teste grátis da Tuya:** quando vence, a tomada para de responder ao bot. A renovação é um pedido no painel, que a [Tuya aprova](https://support.tuya.com/en/help/_detail/Kbm9zue1v7vvu). A Tuya avisa por e-mail antes de vencer. O bot confere uma vez por dia e avisa o dono no privado se já venceu.
+- **Teste grátis da Tuya:** vale até 14/01/2027 (conferido no painel em 16/12/2026). Quando vence, a tomada para de responder ao bot. A renovação é um pedido no painel, que a [Tuya aprova](https://support.tuya.com/en/help/_detail/Kbm9zue1v7vvu). A Tuya avisa por e-mail antes de vencer. O bot confere uma vez por dia e avisa o dono no privado se já venceu.
 - **Cópias do mundo:** ficam as 6 mais novas e a última de cada um dos 7 dias no GitHub, e 3 no Drive.
