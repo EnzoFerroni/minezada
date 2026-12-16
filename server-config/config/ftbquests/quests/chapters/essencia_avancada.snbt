@@ -2,10 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "essencia_avancada"
-	group: "7CC142C1A4DD18F1"
+	group: "257C6965F4E4EC57"
 	icon: { id: "mysticalagradditions:insanium_essence" }
 	id: "193C01CF2B81EF8E"
-	order_index: 53
+	order_index: 28
 	quest_links: [ ]
 	quests: [
 		{

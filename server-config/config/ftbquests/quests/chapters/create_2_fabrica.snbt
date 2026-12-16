@@ -2,10 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "create_2_fabrica"
-	group: "2BD55006ADEF2968"
+	group: "0F3B64399E5502DB"
 	icon: { id: "create:mechanical_press" }
 	id: "5857663DCAC25A7E"
-	order_index: 23
+	order_index: 12
 	quest_links: [ ]
 	quests: [
 		{
@@ -15,7 +15,7 @@
 			size: 1.5d
 			tasks: [{ id: "7A7E17D0ED1C2A8D", type: "checkmark" }]
 			x: 0d
-			y: 5.25d
+			y: 6d
 		}
 		{
 			dependencies: ["7C462A98B72B51B6"]
@@ -162,6 +162,25 @@
 			tasks: [{ id: "76CC30770E5269F7", item: { count: 1, id: "create:rope_pulley" }, type: "item" }]
 			x: 10d
 			y: 6d
+		}
+		{
+			dependencies: ["7C462A98B72B51B6"]
+			id: "7D151FDC19987794"
+			rewards: [{ id: "26E52DD4737E0BBE", type: "xp", xp: 30 }, { id: "38F8DF706E28EDFB", item: { count: 4, id: "minecraft:paper" }, type: "item" }]
+			min_width: 220
+			tasks: [{ id: "5051AA12B009389B", item: { count: 1, id: "create:schematic_table" }, type: "item" }]
+			x: 2d
+			y: 12d
+		}
+		{
+			dependencies: ["7D151FDC19987794"]
+			id: "5F9C011E549AB5C9"
+			rewards: [{ id: "2A4BAAD3623D1022", type: "xp", xp: 150 }, { id: "0C526ACBD1C36C20", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "3F5C38CA97DFD04D", item: { count: 8, id: "minecraft:gunpowder" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "5730EE1674392C4E", item: { count: 1, id: "create:schematicannon" }, type: "item" }]
+			x: 4d
+			y: 12d
 		}
 	]
 }

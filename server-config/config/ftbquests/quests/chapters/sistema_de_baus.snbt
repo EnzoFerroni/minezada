@@ -2,12 +2,12 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "sistema_de_baus"
-	group: "56FE4A3E1541BCA4"
+	group: "257C6965F4E4EC57"
 	icon: { id: "sophisticatedstorage:diamond_chest" }
 	id: "681BDE0851A9BDC0"
-	order_index: 37
+	order_index: 26
 	quest_links: [
-		{ id: "218ED534FC99F19C", linked_quest: "5DC3ABDE25A74521", x: 14d, y: 4.5d }
+		{ id: "218ED534FC99F19C", linked_quest: "5DC3ABDE25A74521", x: 14d, y: 6d }
 	]
 	quests: [
 		{
@@ -17,7 +17,7 @@
 			size: 1.5d
 			tasks: [{ id: "447F819257AF1636", type: "checkmark" }]
 			x: 0d
-			y: 3.75d
+			y: 5.25d
 		}
 		{
 			dependencies: ["6A1241A89AD173B2"]
@@ -25,7 +25,7 @@
 			rewards: [{ id: "7B285BCADD384A65", type: "xp", xp: 60 }]
 			tasks: [{ id: "0EACD89844E3E0E3", item: { count: 4, id: "sophisticatedstorage:limited_iron_barrel_4" }, type: "item" }]
 			x: 2d
-			y: 3.75d
+			y: 5.25d
 		}
 		{
 			dependencies: ["437CF93EB62D89EE"]
@@ -33,7 +33,7 @@
 			rewards: [{ id: "078D89C9EA1F2935", type: "xp", xp: 60 }]
 			tasks: [{ id: "77650D05A4497E42", item: { count: 1, id: "sophisticatedstorage:storage_tool" }, type: "item" }]
 			x: 4d
-			y: 3.75d
+			y: 5.25d
 		}
 		{
 			dependencies: ["064A08B33AEB55DC"]
@@ -43,7 +43,7 @@
 			size: 1.5d
 			tasks: [{ id: "120034AC920E8CD0", item: { count: 2, id: "sophisticatedstorage:diamond_chest" }, type: "item" }]
 			x: 6d
-			y: 3.75d
+			y: 5.25d
 		}
 		{
 			dependencies: ["3BE3D944C59EBE3F"]
@@ -51,7 +51,7 @@
 			rewards: [{ id: "2A92BA71B6E23A20", type: "xp", xp: 60 }]
 			tasks: [{ id: "593FC7407AE020E0", item: { count: 2, id: "sophisticatedstorage:stack_upgrade_tier_2" }, type: "item" }]
 			x: 8d
-			y: 3.75d
+			y: 5.25d
 		}
 		{
 			dependencies: ["246E8F398C8F503E"]
@@ -59,7 +59,7 @@
 			rewards: [{ id: "3F85E8739BAC39A1", type: "xp", xp: 60 }]
 			tasks: [{ id: "2148E59F8D6C4E7E", item: { count: 2, id: "sophisticatedstorage:filter_upgrade" }, type: "item" }]
 			x: 10d
-			y: 5.25d
+			y: 6.75d
 		}
 		{
 			dependencies: ["09F5D5B0EFA79BA8"]
@@ -69,7 +69,7 @@
 			size: 1.5d
 			tasks: [{ id: "399EFFBC986BFE17", item: { count: 4, id: "create:andesite_funnel" }, type: "item" }]
 			x: 12d
-			y: 5.25d
+			y: 6.75d
 		}
 		{
 			dependencies: ["2D05FA0B6DCF077E"]
@@ -77,7 +77,7 @@
 			rewards: [{ id: "5BB25F97A664663D", type: "xp", xp: 60 }]
 			tasks: [{ id: "1BD17F40C981AC39", type: "checkmark" }]
 			x: 14d
-			y: 6.75d
+			y: 8.25d
 		}
 		{
 			dependencies: ["30FCB42669F16312"]
@@ -87,7 +87,7 @@
 			size: 1.5d
 			tasks: [{ id: "20A697A200938FF8", item: { count: 4, id: "toms_storage:trim" }, type: "item" }]
 			x: 16d
-			y: 6.75d
+			y: 8.25d
 		}
 		{
 			dependencies: ["2C8C90D78FA532E3"]
@@ -95,7 +95,7 @@
 			rewards: [{ id: "38C9AC1F16DA12AB", type: "xp", xp: 60 }]
 			tasks: [{ id: "411491415027AB7B", item: { count: 1, id: "toms_storage:inventory_configurator" }, type: "item" }]
 			x: 18d
-			y: 7.5d
+			y: 9d
 		}
 		{
 			dependencies: ["1E1038C78FA1D9E6"]
@@ -105,7 +105,7 @@
 			size: 1.5d
 			tasks: [{ id: "1BCE64825834250A", item: { count: 1, id: "toms_storage:inventory_interface" }, type: "item" }]
 			x: 20d
-			y: 7.5d
+			y: 9d
 		}
 		{
 			dependencies: ["246E8F398C8F503E"]
@@ -115,7 +115,7 @@
 			optional: true
 			tasks: [{ id: "65D24AC324CFE5B4", item: { count: 1, id: "sophisticatedstorage:compacting_upgrade" }, type: "item" }]
 			x: 10d
-			y: 0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["246E8F398C8F503E"]
@@ -125,7 +125,7 @@
 			optional: true
 			tasks: [{ id: "22C46B20BA5B191D", item: { count: 1, id: "sophisticatedstorage:void_upgrade" }, type: "item" }]
 			x: 10d
-			y: 1.5d
+			y: 3d
 		}
 		{
 			dependencies: ["2D05FA0B6DCF077E"]
@@ -135,7 +135,7 @@
 			optional: true
 			tasks: [{ id: "2C98022839BEC68B", item: { count: 1, id: "create:attribute_filter" }, type: "item" }]
 			x: 14d
-			y: 3d
+			y: 4.5d
 		}
 		{
 			dependencies: ["2C8C90D78FA532E3"]
@@ -145,7 +145,59 @@
 			optional: true
 			tasks: [{ id: "41455EAA9661EBAC", item: { count: 1, id: "toms_storage:inventory_cable_connector" }, type: "item" }]
 			x: 18d
-			y: 6d
+			y: 7.5d
+		}
+		{
+			dependencies: ["6A1241A89AD173B2"]
+			id: "7C9F822A0A6B37E5"
+			rewards: [{ id: "701E9628CDA01C70", type: "xp", xp: 60 }, { id: "2AC03B879F6FA9C9", item: { count: 8, id: "minecraft:redstone" }, type: "item" }]
+			tasks: [{ id: "39CDBD373A1CF85E", item: { count: 1, id: "sophisticatedstorage:controller" }, type: "item" }]
+			x: 2d
+			y: 0d
+		}
+		{
+			dependencies: ["6A1241A89AD173B2"]
+			id: "14C3543BF6E08B2D"
+			rewards: [{ id: "3D3C9FE832CEA5FA", type: "xp", xp: 300 }, { id: "28F0BA7AED4127B7", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "084CBA77524A1924", item: { count: 16, id: "toms_storage:inventory_cable" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			optional: true
+			tasks: [{ id: "4C88C1156E4B3069", item: { count: 1, id: "toms_storage:storage_terminal" }, type: "item" }]
+			x: 2d
+			y: 10.5d
+		}
+		{
+			dependencies: ["14C3543BF6E08B2D"]
+			id: "73EAAF58010A84F3"
+			rewards: [{ id: "775D82E491C8A26E", type: "xp", xp: 60 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "616C8962DA28051C", item: { count: 1, id: "toms_storage:inventory_connector" }, type: "item" }]
+			x: 4d
+			y: 10.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["14C3543BF6E08B2D"]
+			id: "28315E407FFFB7DB"
+			rewards: [{ id: "7C7537FA4127D8B6", type: "xp", xp: 60 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "0836501DD9A495C3", item: { count: 1, id: "toms_storage:crafting_terminal" }, type: "item" }]
+			x: 5.5d
+			y: 10.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["14C3543BF6E08B2D"]
+			id: "28915A92C10ED59B"
+			rewards: [{ id: "36824A580AB61D2A", type: "xp", xp: 60 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "1D905711F75FC479", item: { count: 1, id: "toms_storage:wireless_terminal" }, type: "item" }]
+			x: 7d
+			y: 10.5d
+			hide_dependency_lines: true
 		}
 	]
 }

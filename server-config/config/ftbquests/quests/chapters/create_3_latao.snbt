@@ -2,10 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "create_3_latao"
-	group: "7CC142C1A4DD18F1"
+	group: "0F3B64399E5502DB"
 	icon: { id: "create:brass_ingot" }
 	id: "3F6243A6BBBFEB48"
-	order_index: 40
+	order_index: 13
 	quest_links: [ ]
 	quests: [
 		{

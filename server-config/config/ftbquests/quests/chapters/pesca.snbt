@@ -2,10 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "pesca"
-	group: "44FE8BB87A84984A"
+	group: "4373F9EADA2BDC66"
 	icon: { id: "minecraft:fishing_rod" }
 	id: "30000BAB957D930C"
-	order_index: 9
+	order_index: 6
 	quest_links: [ ]
 	quests: [
 		{

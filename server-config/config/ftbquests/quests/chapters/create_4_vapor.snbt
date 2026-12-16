@@ -2,10 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "create_4_vapor"
-	group: "7CC142C1A4DD18F1"
+	group: "0F3B64399E5502DB"
 	icon: { id: "create:steam_engine" }
 	id: "02BBF7D0EFCFECA3"
-	order_index: 41
+	order_index: 14
 	quest_links: [ ]
 	quests: [
 		{

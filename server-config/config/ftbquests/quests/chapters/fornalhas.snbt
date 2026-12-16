@@ -2,10 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "fornalhas"
-	group: "2BD55006ADEF2968"
+	group: "4373F9EADA2BDC66"
 	icon: { id: "minecraft:furnace" }
 	id: "64FBC3AE633D0A83"
-	order_index: 14
+	order_index: 10
 	quest_links: [ ]
 	quests: [
 		{

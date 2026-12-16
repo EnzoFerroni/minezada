@@ -2,10 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "o_end_e_dragoes"
-	group: "43BD739692EE157C"
+	group: "0B7482EA7957301C"
 	icon: { id: "minecraft:dragon_egg" }
 	id: "46932124ED971A35"
-	order_index: 57
+	order_index: 44
 	quest_links: [ ]
 	quests: [
 		{

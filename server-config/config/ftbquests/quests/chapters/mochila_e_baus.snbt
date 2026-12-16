@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "mochila_e_baus"
-	group: "44FE8BB87A84984A"
+	group: "2A64FDD2182C23F1"
 	icon: { id: "sophisticatedbackpacks:backpack" }
 	id: "25D41E448E070155"
 	order_index: 3
@@ -103,7 +103,7 @@
 			size: 1.5d
 			tasks: [{ id: "7B948442127C39BD", item: { count: 1, components: {"sophisticatedstorage:wood_type":"oak"}, id: "sophisticatedstorage:chest" }, match_components: "none", type: "item" }]
 			x: 2d
-			y: 4.5d
+			y: 5.25d
 		}
 		{
 			dependencies: ["6D93AAA52D2FC80F"]
@@ -114,7 +114,6 @@
 			tasks: [{ id: "46E0D22A8401FD42", item: { count: 1, components: {"sophisticatedstorage:wood_type":"spruce"}, id: "sophisticatedstorage:limited_barrel_1" }, match_components: "none", type: "item" }]
 			x: 4d
 			y: 4.5d
-			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["6D93AAA52D2FC80F"]
@@ -123,62 +122,8 @@
 			shape: "circle"
 			optional: true
 			tasks: [{ id: "631B1D146CCD3174", item: { count: 1, id: "sophisticatedstorage:packing_tape" }, type: "item" }]
-			x: 5.5d
-			y: 4.5d
-			hide_dependency_lines: true
-		}
-		{
-			dependencies: ["6D93AAA52D2FC80F"]
-			id: "7C9F822A0A6B37E5"
-			rewards: [{ id: "701E9628CDA01C70", type: "xp", xp: 15 }, { id: "2AC03B879F6FA9C9", item: { count: 8, id: "minecraft:redstone" }, type: "item" }]
-			tasks: [{ id: "39CDBD373A1CF85E", item: { count: 1, id: "sophisticatedstorage:controller" }, type: "item" }]
-			x: 7d
-			y: 4.5d
-			hide_dependency_lines: true
-		}
-		{
-			dependencies: ["585BC78BCC23604E"]
-			id: "14C3543BF6E08B2D"
-			rewards: [{ id: "3D3C9FE832CEA5FA", type: "xp", xp: 75 }, { id: "28F0BA7AED4127B7", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "084CBA77524A1924", item: { count: 16, id: "toms_storage:inventory_cable" }, type: "item" }]
-			shape: "gear"
-			size: 1.5d
-			optional: true
-			tasks: [{ id: "4C88C1156E4B3069", item: { count: 1, id: "toms_storage:storage_terminal" }, type: "item" }]
-			x: 2d
-			y: 6.0d
-		}
-		{
-			dependencies: ["14C3543BF6E08B2D"]
-			id: "73EAAF58010A84F3"
-			rewards: [{ id: "775D82E491C8A26E", type: "xp", xp: 15 }]
-			shape: "circle"
-			optional: true
-			tasks: [{ id: "616C8962DA28051C", item: { count: 1, id: "toms_storage:inventory_connector" }, type: "item" }]
 			x: 4d
 			y: 6.0d
-			hide_dependency_lines: true
-		}
-		{
-			dependencies: ["14C3543BF6E08B2D"]
-			id: "28315E407FFFB7DB"
-			rewards: [{ id: "7C7537FA4127D8B6", type: "xp", xp: 15 }]
-			shape: "circle"
-			optional: true
-			tasks: [{ id: "0836501DD9A495C3", item: { count: 1, id: "toms_storage:crafting_terminal" }, type: "item" }]
-			x: 5.5d
-			y: 6.0d
-			hide_dependency_lines: true
-		}
-		{
-			dependencies: ["14C3543BF6E08B2D"]
-			id: "28915A92C10ED59B"
-			rewards: [{ id: "36824A580AB61D2A", type: "xp", xp: 15 }]
-			shape: "circle"
-			optional: true
-			tasks: [{ id: "1D905711F75FC479", item: { count: 1, id: "toms_storage:wireless_terminal" }, type: "item" }]
-			x: 7d
-			y: 6.0d
-			hide_dependency_lines: true
 		}
 	]
 }

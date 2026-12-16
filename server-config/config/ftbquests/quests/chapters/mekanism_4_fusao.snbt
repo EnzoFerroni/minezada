@@ -2,10 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "mekanism_4_fusao"
-	group: "7CC142C1A4DD18F1"
+	group: "48A9BF446C608E6B"
 	icon: { id: "mekanismgenerators:fission_reactor_casing" }
 	id: "0F5F46FB93FF3915"
-	order_index: 55
+	order_index: 22
 	quest_links: [ ]
 	quests: [
 		{

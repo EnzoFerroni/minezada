@@ -22,11 +22,15 @@ $destino = Join-Path $root 'server-config/config/ftbquests/quests'
 
 # Grupos da lateral do livro, nesta ordem.
 $grupos = @(
-    @{ t = 'Era da Madeira'; icone = 'minecraft:oak_log' }
-    @{ t = 'Era do Ferro'; icone = 'minecraft:iron_ingot' }
-    @{ t = 'Era do Diamante'; icone = 'minecraft:diamond' }
-    @{ t = 'Era do Nether'; icone = 'minecraft:netherite_ingot' }
-    @{ t = 'Era do End'; icone = 'minecraft:ender_eye' }
+    @{ t = 'Começo'; icone = 'minecraft:oak_log' }
+    @{ t = 'Dia a dia'; icone = 'minecraft:bread' }
+    @{ t = 'Create'; icone = 'create:cogwheel' }
+    @{ t = 'Mekanism'; icone = 'mekanism:steel_casing' }
+    @{ t = 'Outros mods grandes'; icone = 'tconstruct:crafting_station' }
+    @{ t = 'Farms'; icone = 'minecraft:hay_block' }
+    @{ t = 'Exploração'; icone = 'minecraft:compass' }
+    @{ t = 'Dimensões'; icone = 'minecraft:obsidian' }
+    @{ t = 'Chefes'; icone = 'minecraft:wither_skeleton_skull' }
     @{ t = 'Museu'; icone = 'minecraft:item_frame' }
 )
 
@@ -34,7 +38,8 @@ $grupos = @(
 # marco ganha 5x o XP e uma sacola do tema do capitulo (scripts/livro-premios.ps1). Todo capitulo precisa estar na lista.
 $eraXp = @{ 1 = 15; 2 = 30; 3 = 60; 4 = 100; 5 = 150 }
 . (Join-Path $PSScriptRoot 'livro-premios.ps1')
-$eraNome = @{ 1 = 'Era da madeira'; 2 = 'Era do ferro'; 3 = 'Era do diamante'; 4 = 'Era do Nether'; 5 = 'Era do End' }
+# Aviso de quando comecar, embaixo do subtitulo do capitulo.
+$eraQuando = @{ 1 = 'Comece quando quiser'; 2 = 'Comece quando tiver ferro'; 3 = 'Comece quando tiver diamante'; 4 = 'Comece depois de ir ao Nether'; 5 = 'Comece depois de ir ao End' }
 $eraDe = @{}
 
 # Um arquivo por capitulo em scripts/livro/<grupo>/; a ordem do nome e a ordem no livro.
@@ -243,7 +248,8 @@ foreach ($c in $capitulos) {
     $temaCap = $temaPorGrupo[$c['g']]; foreach ($r in $temaPorTitulo) { if ($c.t -match $r[0]) { $temaCap = $r[1]; break } }
     if (-not $sacolas[$temaCap]) { throw "Capitulo $($c.t): sem tema de sacola" }
     $lang += "`tchapter.$cid.title: $(Txt $c.t)"
-    if ($c['sub']) { $lang += "`tchapter.$cid.chapter_subtitle: [$(Txt $c['sub'])]" }
+    $subs = @($c['sub'], $(if ($c['g'] -ne 'Museu') { $eraQuando[$eraDe[$c.t]] }) | Where-Object { $_ })
+    if ($subs) { $lang += "`tchapter.$cid.chapter_subtitle: [$(@($subs | ForEach-Object { Txt $_ }) -join ', ')]" }
     # Desenho em arvore: x pela profundidade (missao depois da outra vai para a direita). Cada ramo ganha uma faixa
     # propria na vertical e o pai fica no meio dos filhos, assim as linhas nao se cruzam. Com mais de um pai, o ramo
     # segue o primeiro. Soltas (sem dependencia) ficam em grade embaixo da arvore.
@@ -414,7 +420,10 @@ $semMissao = @{
     'servidor, login ou skin' = 'modflared', 'mixauth', 'skinrestorer', 'customskinloader', 'crash-assistant', 'bluemap'
     'biblioteca' = 'cf:404465', 'cf:404468', 'cf:885449', 'cf:943925', 'cf:889915', 'cf:1809664'
     'o proprio livro' = 'cf:289412'
-    'funciona sozinho ou so muda a tela' = 'guide-shelf', 'certain-questing-additions', 'ftb-quests-optimizer', 'bettersearch', 'appleskin', 'better-advancements', 'yungs-menu-tweaks', 'polymorph', 'travelers-titles', 'sodium-dynamic-lights', 'tectonic', 'yungs-bridges', 'yungs-extras', 'easy-anvils', 'mac-input-fixes-neoforged', 'double-doors', 'cf:1834655', 'araxers-bestiary', 'useful-spyglass', 'buildprint', 'createschematicchecker', 'create-blueprint-tweaks', 'visual-blueprint-materials', 'create-bright-ponders'
+    'decoracao: o livro nao pede para decorar' = 'beautify', 'bubblellaneous', 'connected-glass', 'handcrafted', 'macaws-bridges', 'macaws-doors', 'macaws-fences-and-walls', 'macaws-furniture', 'macaws-holidays', 'macaws-lights-and-lamps', 'macaws-paths-and-pavings', 'macaws-roofs', 'macaws-stairs', 'macaws-trapdoors', 'macaws-windows', 'rechiseled', 'twigs', 'underlay', 'create-deco', 'copycats', 'interiors', 'rechiseled-create'
+    'bicho: fica no Zoologico' = 'archies-dinosaurs', 'creeper-overhaul', 'nyfs-spiders', 'variants-and-ventures'
+    'diversao' = 'cf:896915', 'immersive-melodies', 'hats-renewed'
+    'funciona sozinho ou so muda a tela' = 'guide-shelf', 'enchantment-descriptions', 'certain-questing-additions', 'ftb-quests-optimizer', 'bettersearch', 'appleskin', 'better-advancements', 'yungs-menu-tweaks', 'polymorph', 'travelers-titles', 'sodium-dynamic-lights', 'tectonic', 'yungs-bridges', 'yungs-extras', 'easy-anvils', 'mac-input-fixes-neoforged', 'double-doors', 'cf:1834655', 'araxers-bestiary', 'useful-spyglass', 'buildprint', 'createschematicchecker', 'create-blueprint-tweaks', 'visual-blueprint-materials', 'create-bright-ponders'
     'ajuda no JEI' = 'just-enough-effect-descriptions-jeed', 'justenoughbreeding', 'advanced-loot-info', 'just-enough-professions-jep', 'just-enough-archaeology', 'just-enough-beacons-reforged', 'just-enough-mekanism-multiblocks', 'jea', 'jei-crafting-tree', 'cf:1733311', 'durability-tooltip', 'tips', 'more-overlays-updated', 'betterf3', 'searchables', 'trashslot', 'netherportalfix', 'fast-ip-ping', 'packet-fixer', 'ksyxis', 'reeses-sodium-options', 'create-jei-compat', 'create-aeronautics-ultimatefactory-recipe-fix', 'jefa', 'jei-integration-reborn', 'jei-trim-hider', 'jeioptimizer', 'jerm', 'sophisticated-jei-index', 'uei'
 }
 # Meta fixa para mod com muitas variantes (madeira, cor) que inflam a contagem de itens.

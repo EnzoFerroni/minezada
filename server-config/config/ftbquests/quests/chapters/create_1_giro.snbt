@@ -2,10 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "create_1_giro"
-	group: "2BD55006ADEF2968"
+	group: "0F3B64399E5502DB"
 	icon: { id: "create:cogwheel" }
 	id: "1FA51C830B7DAFDD"
-	order_index: 22
+	order_index: 11
 	quest_links: [ ]
 	quests: [
 		{

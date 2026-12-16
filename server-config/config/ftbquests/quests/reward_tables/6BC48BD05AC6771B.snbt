@@ -1,9 +1,0 @@
-{
-	id: "6BC48BD05AC6771B"
-	loot_crate: { color: 12281599, drops: { boss: 0, monster: 0, passive: 0 }, glow: true, item_name: "Sacola épica: Aventura", string_id: "minezada_aventura_epica_2" }
-	loot_size: 1
-	order_index: 6
-	rewards: [
-		{ count: 1, id: "37318D628494DA64", item: { count: 1, id: "explorerscompass:explorerscompass" }, weight: 10.0f }
-	]
-}

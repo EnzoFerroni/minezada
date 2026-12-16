@@ -14,11 +14,11 @@ $sacolaTipo = [ordered]@{
 
 # Tema de cada capítulo pelo título (primeira regra que casar). Sem regra: o tema do grupo.
 $temaPorTitulo = @(
-    @('^(Create|Fornalhas|Tinkers|Netherite)', 'create'), @('^(Mekanism|Linha de minério)', 'mekanism'), @('^(Cozinha|Sabores|Plantar|Essência|Bichos em bloco|Pesca)', 'cozinha')
-    @('^(Casa|Blocos|Decorar)', 'construcao'), @('Aether', 'aether'), @('^Twilight', 'twilight')
+    @('^(Create|Fornalhas|Tinkers|Farm de (pedra|lava))', 'create'), @('^(Mekanism|Multiblocos|Casa de força|Farm de minério)', 'mekanism'), @('^(Cozinha|Plantar|Essência|Farm de (comida|bichos)|Pesca)', 'cozinha')
+    @('^Construção', 'construcao'), @('Aether', 'aether'), @('^Twilight', 'twilight')
     @('^(Undergarden|Nether$|Chefes)', 'profundezas'), @('^Espaço', 'espaco')
 )
-$temaPorGrupo = @{ 'Era da Madeira' = 'comeco'; 'Era do Ferro' = 'aventura'; 'Era do Diamante' = 'aventura'; 'Era do Nether' = 'aventura'; 'Era do End' = 'aventura'; 'Museu' = 'aventura' }
+$temaPorGrupo = @{ 'Começo' = 'comeco'; 'Dia a dia' = 'comeco'; 'Create' = 'create'; 'Mekanism' = 'mekanism'; 'Outros mods grandes' = 'aventura'; 'Farms' = 'aventura'; 'Exploração' = 'aventura'; 'Dimensões' = 'aventura'; 'Chefes' = 'profundezas'; 'Museu' = 'aventura' }
 
 $temaNome = @{
     comeco = 'Começo'; cozinha = 'Cozinha e fazenda'; construcao = 'Construção'; create = 'Create'; mekanism = 'Mekanism'

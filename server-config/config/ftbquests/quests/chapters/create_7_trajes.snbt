@@ -2,10 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "create_7_trajes"
-	group: "7CC142C1A4DD18F1"
+	group: "0F3B64399E5502DB"
 	icon: { id: "create:copper_backtank" }
 	id: "5271541F48637450"
-	order_index: 44
+	order_index: 17
 	quest_links: [ ]
 	quests: [
 		{
@@ -15,7 +15,7 @@
 			size: 1.5d
 			tasks: [{ id: "4640DD9296695400", type: "checkmark" }]
 			x: 0d
-			y: 5.25d
+			y: 4.5d
 		}
 		{
 			dependencies: ["078FCB844339FE00"]
@@ -49,32 +49,13 @@
 		}
 		{
 			dependencies: ["078FCB844339FE00"]
-			id: "7D151FDC19987794"
-			rewards: [{ id: "26E52DD4737E0BBE", type: "xp", xp: 100 }, { id: "38F8DF706E28EDFB", item: { count: 4, id: "minecraft:paper" }, type: "item" }]
-			min_width: 220
-			tasks: [{ id: "5051AA12B009389B", item: { count: 1, id: "create:schematic_table" }, type: "item" }]
-			x: 2d
-			y: 7.5d
-		}
-		{
-			dependencies: ["7D151FDC19987794"]
-			id: "5F9C011E549AB5C9"
-			rewards: [{ id: "2A4BAAD3623D1022", type: "xp", xp: 500 }, { id: "0C526ACBD1C36C20", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "3F5C38CA97DFD04D", item: { count: 8, id: "minecraft:gunpowder" }, type: "item" }]
-			shape: "gear"
-			size: 1.5d
-			tasks: [{ id: "5730EE1674392C4E", item: { count: 1, id: "create:schematicannon" }, type: "item" }]
-			x: 4d
-			y: 7.5d
-		}
-		{
-			dependencies: ["078FCB844339FE00"]
 			id: "55423C9DF5B6B4AF"
 			rewards: [{ id: "3D982C38D3AC0196", type: "xp", xp: 500 }, { id: "3EDE475CBE965587", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "46284A91D5B1392D", item: { count: 8, id: "minecraft:copper_ingot" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "4B807713F760F0E7", item: { count: 1, id: "create_sa:andesite_exoskeleton_chestplate" }, type: "item" }]
 			x: 2d
-			y: 9.75d
+			y: 8.25d
 		}
 		{
 			dependencies: ["55423C9DF5B6B4AF"]
@@ -84,7 +65,7 @@
 			optional: true
 			tasks: [{ id: "2076B8D0554FB231", item: { count: 1, id: "create_sa:grapplin_whisk" }, type: "item" }]
 			x: 4d
-			y: 9d
+			y: 7.5d
 		}
 		{
 			dependencies: ["55423C9DF5B6B4AF"]
@@ -92,7 +73,7 @@
 			rewards: [{ id: "0E14EDE79A5EC317", type: "xp", xp: 100 }]
 			tasks: [{ id: "2E9689A904464F1B", item: { count: 1, id: "create_sa:small_fueling_tank" }, type: "item" }]
 			x: 4d
-			y: 10.5d
+			y: 9d
 		}
 		{
 			dependencies: ["395C34344949C66B"]
@@ -100,7 +81,7 @@
 			rewards: [{ id: "330E8A96BD799430", type: "xp", xp: 100 }]
 			tasks: [{ id: "119F7DDF97F8F772", item: { count: 1, id: "create_sa:portable_drill" }, type: "item" }]
 			x: 6d
-			y: 10.5d
+			y: 9d
 		}
 		{
 			dependencies: ["3B1DAC2D4BBEDF21"]
@@ -108,7 +89,7 @@
 			rewards: [{ id: "648A156C8A613641", type: "xp", xp: 100 }]
 			tasks: [{ id: "45B8E49C32C092DE", item: { count: 1, id: "dndesires:handheld_drill" }, type: "item" }]
 			x: 8d
-			y: 10.5d
+			y: 9d
 		}
 		{
 			dependencies: ["1CD64CA9B6660FE5"]

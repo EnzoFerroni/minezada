@@ -2,10 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "mekanism_2_5x"
-	group: "56FE4A3E1541BCA4"
+	group: "48A9BF446C608E6B"
 	icon: { id: "mekanism:enrichment_chamber" }
 	id: "4CD4B32D8298859B"
-	order_index: 34
+	order_index: 20
 	quest_links: [ ]
 	quests: [
 		{

@@ -2,10 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "cozinha_basica"
-	group: "44FE8BB87A84984A"
+	group: "4373F9EADA2BDC66"
 	icon: { id: "farmersdelight:cooking_pot" }
 	id: "61083727F37B3F99"
-	order_index: 7
+	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{

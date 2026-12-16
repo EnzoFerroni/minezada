@@ -2,10 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "plantar_minerios"
-	group: "56FE4A3E1541BCA4"
+	group: "257C6965F4E4EC57"
 	icon: { id: "mysticalagriculture:inferium_essence" }
 	id: "3E3DEEE047FC3DC9"
-	order_index: 30
+	order_index: 27
 	quest_links: [ ]
 	quests: [
 		{

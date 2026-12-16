@@ -2,10 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "chefes_e_abismo"
-	group: "7CC142C1A4DD18F1"
+	group: "7316E6155E5FAF99"
 	icon: { id: "minecraft:wither_skeleton_skull" }
 	id: "708BF2CA459D6FDD"
-	order_index: 52
+	order_index: 47
 	quest_links: [ ]
 	quests: [
 		{
@@ -15,7 +15,7 @@
 			size: 1.5d
 			tasks: [{ id: "39ACF0D4FCB45C41", type: "checkmark" }]
 			x: 0d
-			y: 3.75d
+			y: 0d
 		}
 		{
 			dependencies: ["4A95AE35C356C0E0"]
@@ -23,7 +23,8 @@
 			rewards: [{ id: "274702795DD3D50D", type: "xp", xp: 100 }]
 			tasks: [{ advancement: "nova_structures:adventure/kill_all_minibosses", criterion: "", id: "0310A37D53C46C62", type: "advancement" }]
 			x: 2d
-			y: 0d
+			y: 0.0d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["4A95AE35C356C0E0"]
@@ -32,8 +33,9 @@
 			shape: "circle"
 			optional: true
 			tasks: [{ id: "38BCDD62037E031B", structure: "minecraft:trial_chambers", type: "structure" }]
-			x: 2d
-			y: 1.5d
+			x: 3.5d
+			y: 0d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["4A95AE35C356C0E0"]
@@ -43,7 +45,8 @@
 			size: 1.5d
 			tasks: [{ entity: "mowziesmobs:ferrous_wroughtnaut", id: "1C7B0A0A3870B179", type: "kill", value: 1L }]
 			x: 2d
-			y: 3d
+			y: 1.5d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["4A95AE35C356C0E0"]
@@ -51,7 +54,8 @@
 			rewards: [{ id: "39620976E33AB3E0", type: "xp", xp: 100 }]
 			tasks: [{ advancement: "aquamirae:adventure/find_ice_maze", criterion: "", id: "39F9585952ACEECB", type: "advancement" }]
 			x: 2d
-			y: 4.5d
+			y: 3.5d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["54E18E87E8CA9A57"]
@@ -61,7 +65,7 @@
 			optional: true
 			tasks: [{ advancement: "aquamirae:adventure/obtain_shell_horn", criterion: "", id: "31BD6CD4CD9C23D2", type: "advancement" }]
 			x: 4d
-			y: 4.5d
+			y: 3.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -72,7 +76,7 @@
 			optional: true
 			tasks: [{ advancement: "aquamirae:adventure/tame_shellback", criterion: "", id: "41ED8D5A5221C445", type: "advancement" }]
 			x: 5.5d
-			y: 4.5d
+			y: 3.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -82,7 +86,8 @@
 			shape: "diamond"
 			tasks: [{ entity: "minecraft:elder_guardian", id: "6DC8D495F32202E5", type: "kill", value: 1L }]
 			x: 2d
-			y: 6.75d
+			y: 6.25d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["6EAA7D65C829EAEC"]
@@ -91,7 +96,7 @@
 			shape: "diamond"
 			tasks: [{ entity: "mowziesmobs:frostmaw", id: "6319E0B98FFEF714", type: "kill", value: 1L }]
 			x: 4d
-			y: 3d
+			y: 1.5d
 		}
 		{
 			dependencies: ["54E18E87E8CA9A57"]
@@ -101,7 +106,7 @@
 			size: 1.5d
 			tasks: [{ entity: "aquamirae:captain_cornelia", id: "78BDE3620FF1B0A7", type: "kill", value: 1L }]
 			x: 7d
-			y: 4.5d
+			y: 3.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -111,7 +116,7 @@
 			shape: "diamond"
 			tasks: [{ entity: "mowziesmobs:umvuthi", id: "0022A39B5686BD74", type: "kill", value: 1L }]
 			x: 6d
-			y: 3d
+			y: 1.5d
 		}
 		{
 			dependencies: ["308D71C4D5520C9A"]
@@ -121,7 +126,7 @@
 			optional: true
 			tasks: [{ advancement: "mowziesmobs:sculptor_challenge", criterion: "", id: "136B03C048273A76", type: "advancement" }]
 			x: 8d
-			y: 3d
+			y: 1.5d
 		}
 		{
 			dependencies: ["542C1529514AFB08"]
@@ -131,7 +136,7 @@
 			size: 1.5d
 			tasks: [{ entity: "minecraft:wither", id: "48D0049DD50E05D2", type: "kill", value: 1L }]
 			x: 4d
-			y: 6.75d
+			y: 6.25d
 		}
 		{
 			dependencies: ["62726123703DF347"]
@@ -139,7 +144,7 @@
 			rewards: [{ id: "7FE6292DC50063B6", type: "xp", xp: 100 }]
 			tasks: [{ id: "387A9DA2287E6870", structure: "minecraft:ancient_city", type: "structure" }]
 			x: 6d
-			y: 6.75d
+			y: 6.25d
 		}
 		{
 			dependencies: ["15713B24620EFAFA"]
@@ -149,7 +154,7 @@
 			optional: true
 			tasks: [{ entity: "minecraft:warden", id: "0D2E17092912829F", type: "kill", value: 1L }]
 			x: 8d
-			y: 6d
+			y: 5.5d
 		}
 		{
 			dependencies: ["15713B24620EFAFA"]
@@ -159,7 +164,39 @@
 			size: 1.5d
 			tasks: [{ dimension: "deeperdarker:otherside", id: "3AECDD69DF154D58", type: "dimension" }]
 			x: 8d
-			y: 7.5d
+			y: 7d
+		}
+		{
+			dependencies: ["4A95AE35C356C0E0"]
+			id: "7BDA7D54BE931EC1"
+			rewards: [{ id: "5DB289161064F4A1", type: "xp", xp: 500 }, { id: "6A4E5D029F076B9D", item: { components: { "ftbquests:loot_crate": "minezada_profundezas_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ advancement: "friendsandfoes:adventure/kill_iceologer", criterion: "", id: "40FF167D19374F20", type: "advancement" }]
+			x: 5d
+			y: 0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["4A95AE35C356C0E0"]
+			id: "54B3009DF47EC508"
+			rewards: [{ id: "649AC2543F832204", type: "xp", xp: 500 }, { id: "5DDC97FB47ED353C", item: { components: { "ftbquests:loot_crate": "minezada_profundezas_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ advancement: "mowziesmobs:kill_foliaath", criterion: "", id: "020CC4D0EF8EA243", type: "advancement" }]
+			x: 2d
+			y: 9d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["54B3009DF47EC508"]
+			id: "35845196EA60A07A"
+			rewards: [{ id: "018CDB83F9AAAE2D", type: "xp", xp: 100 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ advancement: "mowziesmobs:sneak_grove", criterion: "", id: "7E278DE85925FC7E", type: "advancement" }]
+			x: 4d
+			y: 9d
 		}
 	]
 }

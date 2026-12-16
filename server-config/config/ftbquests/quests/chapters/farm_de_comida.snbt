@@ -2,17 +2,17 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "farm_de_comida"
-	group: "2BD55006ADEF2968"
+	group: "5579EA1D94B1285C"
 	icon: { id: "farmersdelight:vegetable_soup" }
 	id: "54884EFED6FA01AE"
-	order_index: 25
+	order_index: 29
 	quest_links: [
 		{ id: "51C25BD90EB37487", linked_quest: "5D8954105C424FBC", x: 10d, y: 7.5d }
 	]
 	quests: [
 		{
 			id: "617017491185D9BF"
-			rewards: [{ id: "5D5ABCD597EED897", type: "xp", xp: 150 }, { id: "0184178D1950C06F", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "41EBD316337BF601", item: { count: 8, id: "create:andesite_alloy" }, type: "item" }]
+			rewards: [{ id: "5D5ABCD597EED897", type: "xp", xp: 150 }, { id: "0184178D1950C06F", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "41EBD316337BF601", item: { count: 8, id: "create:andesite_alloy" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "1E2C0BEE258814A7", type: "checkmark" }]
@@ -30,7 +30,7 @@
 		{
 			dependencies: ["617017491185D9BF"]
 			id: "2FC4AD3221B3F4A6"
-			rewards: [{ id: "69335678AC8B5CBA", type: "xp", xp: 150 }, { id: "60AC04490B229DDC", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "02EF13D977610A00", item: { count: 8, id: "create:shaft" }, type: "item" }]
+			rewards: [{ id: "69335678AC8B5CBA", type: "xp", xp: 150 }, { id: "60AC04490B229DDC", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "02EF13D977610A00", item: { count: 8, id: "create:shaft" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "64CD1903AA17FD03", item: { count: 1, id: "create:large_water_wheel" }, type: "item" }]
@@ -56,7 +56,7 @@
 		{
 			dependencies: ["4C547003B0160F8C"]
 			id: "30627AA172224C4E"
-			rewards: [{ id: "535356895DDBB92F", type: "xp", xp: 150 }, { id: "38AF351D05BBBA85", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "15A54EEDCC883A93", item: { count: 4, id: "create:belt_connector" }, type: "item" }]
+			rewards: [{ id: "535356895DDBB92F", type: "xp", xp: 150 }, { id: "38AF351D05BBBA85", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "15A54EEDCC883A93", item: { count: 4, id: "create:belt_connector" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "70F0FBD7A8B0FCFA", item: { count: 16, id: "minecraft:wheat" }, type: "item" }]
@@ -82,7 +82,7 @@
 		{
 			dependencies: ["04B2558DFF2B5EEB"]
 			id: "3F323383D146CC28"
-			rewards: [{ id: "350158E5BB668B6F", type: "xp", xp: 150 }, { id: "0919616295599748", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "168F0E73965BB462", item: { count: 4, id: "farmersdelight:organic_compost" }, type: "item" }]
+			rewards: [{ id: "350158E5BB668B6F", type: "xp", xp: 150 }, { id: "0919616295599748", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "168F0E73965BB462", item: { count: 4, id: "farmersdelight:organic_compost" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "410951941E012727", item: { count: 16, id: "minecraft:bread" }, type: "item" }]
@@ -100,7 +100,7 @@
 		{
 			dependencies: ["3AF4FC6F44AAED58"]
 			id: "19B59FE2A6AF4FF9"
-			rewards: [{ id: "38BFCAE844A6CF0B", type: "xp", xp: 150 }, { id: "2C09B428A940B9CE", item: { components: { "ftbquests:loot_crate": "minezada_aventura_epica_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "52FACDDC720A0CEE", item: { count: 8, id: "minecraft:golden_carrot" }, type: "item" }]
+			rewards: [{ id: "38BFCAE844A6CF0B", type: "xp", xp: 150 }, { id: "2C09B428A940B9CE", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_epica_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "52FACDDC720A0CEE", item: { count: 8, id: "minecraft:golden_carrot" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "1716DA4001E3DEE8", item: { count: 8, id: "farmersdelight:vegetable_soup" }, type: "item" }]
@@ -110,7 +110,7 @@
 		{
 			dependencies: ["4C547003B0160F8C"]
 			id: "2933C70E453C00CF"
-			rewards: [{ id: "6E0BA12EE435E952", type: "xp", xp: 150 }, { id: "6CDFBF1698081E1C", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "4AE775080E51A54F", item: { count: 8, id: "minecraft:oak_sapling" }, type: "item" }]
+			rewards: [{ id: "6E0BA12EE435E952", type: "xp", xp: 150 }, { id: "6CDFBF1698081E1C", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "4AE775080E51A54F", item: { count: 8, id: "minecraft:oak_sapling" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ id: "58E95210782625C5", item: { count: 16, id: "minecraft:oak_log" }, type: "item" }]

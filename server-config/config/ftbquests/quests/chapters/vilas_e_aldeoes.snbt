@@ -1,0 +1,137 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "vilas_e_aldeoes"
+	group: "4373F9EADA2BDC66"
+	icon: { id: "minecraft:emerald" }
+	id: "4056908385114479"
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6769BB8BDB9FB348"
+			rewards: [{ id: "0A38110691395328", type: "xp", xp: 30 }]
+			tasks: [{ id: "2AD093491C51FC55", type: "checkmark" }]
+			x: 0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6769BB8BDB9FB348"]
+			id: "13666A7B942A18A7"
+			rewards: [{ id: "4D1B7E2A66F25516", type: "xp", xp: 150 }, { id: "3EFDD52B5B02F4C3", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "6637AE8F74B1ECCF", item: { count: 2, id: "minecraft:iron_ingot" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "0E4F9A0B2C85219E", type: "checkmark" }]
+			x: 2d
+			y: 0d
+		}
+		{
+			dependencies: ["13666A7B942A18A7"]
+			id: "579B2A5DE10FF9E5"
+			rewards: [{ id: "2A0BEC48A856D1B8", type: "xp", xp: 30 }]
+			tasks: [{ id: "731A51CB2F8A2867", item: { count: 1, id: "minecraft:iron_sword" }, type: "item" }]
+			x: 4d
+			y: 0d
+		}
+		{
+			id: "61FE8977BFD63E24"
+			rewards: [{ id: "43C77F88F8831D85", type: "xp", xp: 150 }, { id: "348394EACD913E3E", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "7964E8C7A6417BBD", item: { count: 8, id: "minecraft:glass" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "3B23FEEC9BE0ED69", item: { count: 1, id: "villagersplus:occultist_table" }, type: "item" }]
+			x: 0d
+			y: 5d
+		}
+		{
+			dependencies: ["61FE8977BFD63E24"]
+			id: "73BFEDEBDA7A66A6"
+			rewards: [{ id: "08104889E39840D3", type: "xp", xp: 30 }]
+			tasks: [{ id: "5E257E3A8DAADAF1", item: { count: 1, id: "villagersplus:oceanographer_table" }, type: "item" }]
+			x: 2d
+			y: 5d
+		}
+		{
+			dependencies: ["73BFEDEBDA7A66A6"]
+			id: "527C6445BC11466E"
+			rewards: [{ id: "0C310816A4AD840D", type: "xp", xp: 30 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "1DFDB842D1B5D175", item: { count: 1, id: "villagersplus:oak_horticulturist_table" }, type: "item" }]
+			x: 4d
+			y: 5d
+		}
+		{
+			dependencies: ["6769BB8BDB9FB348"]
+			id: "57D6F9512FCCBCB1"
+			rewards: [{ id: "2E16EF93726D409A", type: "xp", xp: 150 }, { id: "2783FD602F2617AE", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "65D108FB789ADC50", item: { count: 4, id: "minecraft:emerald" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			min_width: 220
+			tasks: [{ id: "266989EF8405F826", type: "checkmark" }]
+			x: 2d
+			y: 2.25d
+		}
+		{
+			dependencies: ["57D6F9512FCCBCB1"]
+			id: "445AEC5920F30E30"
+			rewards: [{ id: "469F6EBCEFFB0959", type: "xp", xp: 150 }, { id: "5D9BEEB762895417", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "0C02693DF5163D7D", item: { count: 8, id: "minecraft:glass_pane" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			min_width: 220
+			tasks: [{ id: "0ECC0C35B19BC9B2", item: { count: 1, id: "easy_villagers:villager" }, type: "item" }]
+			x: 4d
+			y: 2.25d
+		}
+		{
+			dependencies: ["445AEC5920F30E30"]
+			id: "7984EC01842FD988"
+			rewards: [{ id: "74CA4658C21184B4", type: "xp", xp: 30 }]
+			tasks: [{ id: "64BBC4D2F4B96931", item: { count: 1, id: "easy_villagers:trader" }, type: "item" }]
+			x: 6d
+			y: 3d
+		}
+		{
+			dependencies: ["445AEC5920F30E30"]
+			id: "2EF2A98548B159AF"
+			rewards: [{ id: "2E60ABEF71C339BC", type: "xp", xp: 30 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "636D8F7028B5AC3D", item: { count: 1, id: "easy_villagers:farmer" }, type: "item" }]
+			x: 6d
+			y: 1.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["445AEC5920F30E30"]
+			id: "7683E87C1DCD2894"
+			rewards: [{ id: "707A394E9F11F050", type: "xp", xp: 30 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "028A316199DFD4D4", item: { count: 1, id: "easy_villagers:breeder" }, type: "item" }]
+			x: 7.5d
+			y: 1.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["445AEC5920F30E30"]
+			id: "237EE5A970D34D1B"
+			rewards: [{ id: "00EC3386FE78E1F6", type: "xp", xp: 150 }, { id: "3413C6B684323920", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "3CF7250506C3A6AA", item: { count: 1, id: "minecraft:hopper" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "6CA76863F0AED8AE", item: { count: 1, id: "easy_villagers:iron_farm" }, type: "item" }]
+			x: 9d
+			y: 1.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["7984EC01842FD988"]
+			id: "02B76E4A9AF2D879"
+			rewards: [{ id: "1A9D14BC9CDAE0D5", type: "xp", xp: 30 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "6EA7CCDC6BCC15B2", item: { count: 1, id: "easy_villagers:auto_trader" }, type: "item" }]
+			x: 8d
+			y: 3d
+		}
+	]
+}
