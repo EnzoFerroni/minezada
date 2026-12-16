@@ -31,4 +31,19 @@ confere "aprovados no fim, lista de antes igual" "$(printf '# lista\nDono op\r\n
 confere "aprovado sai dos recusados" "" "$(recusados "$tmp/log")"
 liberar '' || true
 confere "resposta vazia nao muda a lista" 6 "$(wc -l < "$lista" | tr -d ' ')"
+
+# Troca de host: so com ASSUMIR=1 e memoria; na queda, so com o tunel sem servidor.
+confere "memoria livre lida de verdade" sim "$([ "$(memoria_livre_mb)" -gt 100 ] && echo sim)"
+# shellcheck disable=SC2329
+memoria_livre_mb() { echo "$livre"; }
+# shellcheck disable=SC2329
+codigo_tunel() { echo "$codigo"; }
+livre=8192; RAM=6G; ASSUMIR=""; confere "sem ASSUMIR nao se oferece" 0 "$(pode_assumir)"
+ASSUMIR=1; confere "com memoria se oferece" 1 "$(pode_assumir)"
+livre=8191; confere "sem memoria nao se oferece" 0 "$(pode_assumir)"
+RAM=4096M; confere "RAM em MB" 1 "$(pode_assumir)"
+confere "fechou: espera o mundo" --esperar "$(opcao_troca assumir)"
+codigo=530; confere "caiu: resgata" --resgatar "$(opcao_troca resgatar)"
+codigo=101; confere "host antigo voltou: nao abre" "" "$(opcao_troca resgatar)"
+codigo=000; confere "sem internet: nao abre" "" "$(opcao_troca resgatar)"
 exit $falhou

@@ -1,8 +1,9 @@
 #!/usr/bin/env bash
 # Faz tudo para hospedar: atualiza o repo, instala Java, cria config.env, instala/atualiza o pack,
 # puxa o mundo da pasta sincronizada, liga os tuneis (Cloudflare e playit), roda e devolve o mundo.
-# Uso: ./iniciar.command (Mac, duplo clique) ou ./scripts/iniciar.sh [--forcar] [--sem-github] [--assumir | --esperar] [--auto]
+# Uso: ./iniciar.command (Mac, duplo clique) ou ./scripts/iniciar.sh [--forcar] [--sem-github] [--assumir | --esperar | --resgatar] [--auto]
 # --assumir: pede para o host atual desligar e assume quando o mundo chegar. --esperar: assume quando ele desligar.
+# --resgatar: o host atual caiu; assume so se a copia mais nova do mundo baixar inteira. Nunca usa o mundo daqui.
 # --sem-github: usa so o Drive, para voltar a um mundo antigo de proposito.
 set -euo pipefail
 
@@ -12,9 +13,10 @@ main() {
   server="$root/server"
   tools="$root/tools"
   eu="$(hostname -s)"
-  forcar=0; sem_github=0; assumir=0; esperar=0; auto=0
+  forcar=0; sem_github=0; assumir=0; esperar=0; resgatar=0; auto=0
   case " $* " in *" --assumir "*) assumir=1 ;; esac
   case " $* " in *" --esperar "*) esperar=1 ;; esac
+  case " $* " in *" --resgatar "*) resgatar=1 ;; esac
   case " $* " in *" --forcar "*) forcar=1 ;; esac
   case " $* " in *" --sem-github "*) sem_github=1 ;; esac
   # --auto: sem perguntas, para o bot do Discord (scripts/bot.sh).
@@ -121,7 +123,7 @@ main() {
     estado="$SYNC_DIR/mundo.tar.gz"
     [ $((assumir + esperar)) -eq 0 ] || esperar_entrega $assumir
     dono=""; [ -f "$lock" ] && dono="$(tr -d '[:space:]' < "$lock")"
-    if [ -n "$dono" ] && [ "$dono" != "$eu" ] && [ $forcar -eq 0 ]; then
+    if [ -n "$dono" ] && [ "$dono" != "$eu" ] && [ $((forcar + resgatar)) -eq 0 ]; then
       die "Servidor ja esta ativo em '$dono'. Se tiver certeza que nao esta, rode com --forcar."
     fi
     [ $forcar -eq 1 ] || conferir_espaco "$server" "$SYNC_DIR"
@@ -129,9 +131,12 @@ main() {
     origem=""
     preparar_rclone || true
     if [ "$dono" != "$eu" ]; then
+      [ $resgatar -eq 0 ] || [ ${#rc[@]} -gt 0 ] || die "Sem o rclone nao sei qual e a copia mais nova do mundo. Nao abri."
       if [ ${#rc[@]} -gt 0 ] && ! baixar_rclone; then
+        [ $resgatar -eq 0 ] || die "O mundo mais novo nao baixou. Nao abri, para nao voltar a um mundo antigo."
         echo "AVISO: o rclone nao baixou o mundo; uso a pasta do app do Drive." >&2; rc=()
       fi
+      [ $resgatar -eq 0 ] || [ -f "$server/.espelho/mundo.lista" ] || die "A copia do mundo no Drive nao esta inteira. Nao abri."
       escolher_mundo
       [ -n "$origem" ] || [ ! -d "$server/world" ] || [ $forcar -eq 1 ] \
         || die "Nenhum mundo na pasta do Drive, e o desta maquina pode ser antigo. Espere o Drive sincronizar. Para usar o daqui mesmo assim: --forcar."

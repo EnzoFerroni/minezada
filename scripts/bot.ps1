@@ -34,6 +34,26 @@ function Liberar-Aprovado($aprovados) {
         Add-Content $log "$(Get-Date -Format s) aprovado no Discord: $linha"
     }
 }
+# 101 = servidor aberto em algum lugar; 5xx = tunel sem servidor; outro = sem internet aqui.
+function Codigo-Tunel($url) {
+    & curl.exe -s -o NUL -m 8 --http1.1 -w '%{http_code}' -H 'Connection: Upgrade' -H 'Upgrade: websocket' -H 'Sec-WebSocket-Version: 13' -H "Sec-WebSocket-Key: $([Convert]::ToBase64String([guid]::NewGuid().ToByteArray()))" $url
+}
+
+function Memoria-Livre { [int]((Get-CimInstance Win32_OperatingSystem).FreePhysicalMemory / 1KB) }  # em MB
+
+# Esta maquina pode receber o servidor de outro host: ASSUMIR=1 no config.env e memoria para o servidor mais 2 GB.
+function Pode-Assumir($cfg) {
+    if ("$($cfg.ASSUMIR)" -ne '1') { return 0 }
+    $mb = if ($cfg.RAM -match '^(\d+)([GM])$') { [int]$Matches[1] * $(if ($Matches[2] -eq 'G') { 1024 } else { 1 }) } else { 6144 }
+    [int]((Memoria-Livre) -ge $mb + 2048)
+}
+
+# Opcao do iniciar.ps1 para a troca de host pedida no Discord; vazio = nao abre. Na queda, so com o tunel sem servidor:
+# o host antigo pode ter voltado depois da pergunta.
+function Opcao-Troca($acao) {
+    if ($acao -eq 'assumir') { '-Esperar' }
+    elseif ($acao -eq 'resgatar' -and "$(Codigo-Tunel $Tunel)" -match '^5\d\d$') { '-Resgatar' }
+}
 if ($env:BOT_TESTE) { return }
 
 # PC voltou de uma queda com a trava ainda em nome dele: a sessao caiu sem stop, entao reabre o servidor (uma vez so).
@@ -66,7 +86,7 @@ while ($true) {
             if ($trava -ne $env:COMPUTERNAME -or $rodando -or $abrindo) { $conferiuQueda = $true }
             else {
                 # 101 = servidor aberto em algum lugar; 5xx = tunel sem servidor; outro (sem internet): tenta na proxima volta.
-                $codigo = & curl.exe -s -o NUL -m 8 --http1.1 -w '%{http_code}' -H 'Connection: Upgrade' -H 'Upgrade: websocket' -H 'Sec-WebSocket-Version: 13' -H "Sec-WebSocket-Key: $([Convert]::ToBase64String([guid]::NewGuid().ToByteArray()))" $Tunel
+                $codigo = Codigo-Tunel $Tunel
                 if ($codigo -match '^(101|5\d\d)$') { $conferiuQueda = $true }
                 if ($codigo -match '^5\d\d$') {
                     Add-Content $log "$(Get-Date -Format s) a sessao caiu sem stop: reabrindo o servidor"
@@ -74,11 +94,16 @@ while ($true) {
                 }
             }
         }
-        $r = Invoke-RestMethod "$($seg.URL)/host?nome=pc&rodando=$([int]$rodando)&pronto=$([int]$pronto)&jogadores=$jogadores&fora=$fora" -Headers @{ Authorization = "Bearer $($seg.HOST_TOKEN)" } -TimeoutSec 20
+        $r = Invoke-RestMethod "$($seg.URL)/host?nome=pc&rodando=$([int]$rodando)&pronto=$([int]$pronto)&jogadores=$jogadores&fora=$fora&assumir=$(Pode-Assumir $cfg)" -Headers @{ Authorization = "Bearer $($seg.HOST_TOKEN)" } -TimeoutSec 20
         Liberar-Aprovado $r.liberar
         if ($r.acao) { Add-Content $log "$(Get-Date -Format s) $($r.acao) pedido por $($r.quem)" }
         if ($r.acao -eq 'ligar' -and -not $rodando) {
             Start-Process powershell -ArgumentList '-ExecutionPolicy', 'Bypass', '-File', (Join-Path $root 'scripts\iniciar.ps1'), '-Auto'
+        } elseif (-not $rodando -and $r.acao -in 'assumir', 'resgatar') {
+            $opcao = Opcao-Troca $r.acao
+            $abrindo = Get-CimInstance Win32_Process -Filter "Name='powershell.exe'" | Where-Object { $_.CommandLine -match 'iniciar\.ps1' }
+            if (-not $opcao -or $abrindo) { Add-Content $log "$(Get-Date -Format s) $($r.acao): nao abri (servidor ja aberto, abrindo ou sem internet)" }
+            else { Start-Process powershell -ArgumentList '-ExecutionPolicy', 'Bypass', '-File', (Join-Path $root 'scripts\iniciar.ps1'), '-Auto', $opcao }
         } elseif ($rodando -and ($r.acao -eq 'forcar' -or ($r.acao -eq 'desligar' -and $jogadores -eq 0))) {
             Set-Content (Join-Path $sync 'pedido.txt') 'desligar'
         }
