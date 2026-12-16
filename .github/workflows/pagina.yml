@@ -171,8 +171,8 @@ jobs:
         if: steps.mundo.outputs.pular != 'true' && steps.mundo.outputs.id != ''
         with:
           path: bluemap/web
-          key: bluemap-visitado-${{ github.run_id }}
-          restore-keys: bluemap-visitado-
+          key: bluemap-presenca-${{ github.run_id }}
+          restore-keys: bluemap-presenca-
       - name: Mapa do mundo (BlueMap)
         if: steps.mundo.outputs.pular != 'true' && steps.mundo.outputs.id != ''
         env:
@@ -222,7 +222,7 @@ jobs:
         if: steps.mundo.outputs.pular != 'true' && steps.mundo.outputs.id != ''
         with:
           path: bluemap/web
-          key: bluemap-visitado-${{ github.run_id }}
+          key: bluemap-presenca-${{ github.run_id }}
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         if: steps.mundo.outputs.pular != 'true'
         with:
@@ -254,7 +254,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api --paginate "repos/$GITHUB_REPOSITORY/actions/caches?key=bluemap-visitado-&sort=created_at&direction=desc&per_page=100" \
+          gh api --paginate "repos/$GITHUB_REPOSITORY/actions/caches?key=bluemap-presenca-&sort=created_at&direction=desc&per_page=100" \
             -q '.actions_caches[].id' > ids.txt
           gh api --paginate "repos/$GITHUB_REPOSITORY/actions/caches?key=bluemap-web-&per_page=100" -q '.actions_caches[].id' > antigos.txt
           { tail -n +3 ids.txt; cat antigos.txt; } | while read -r id; do gh api -X DELETE "repos/$GITHUB_REPOSITORY/actions/caches/$id"; done

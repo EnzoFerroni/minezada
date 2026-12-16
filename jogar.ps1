@@ -116,6 +116,44 @@ try {
     Move-Item -Force "$inst\.minecraft\minezada.ps1.novo" "$inst\.minecraft\minezada.ps1"
 } catch { Remove-Item "$inst\.minecraft\minezada.ps1.novo" -ErrorAction SilentlyContinue }
 
+# Java 25 do jogo (Temurin, versao e SHA-256 fixos): ocupa menos memoria e trava bem menos que o 21 (#240). Roda a cada
+# abertura, porque o zip acima reescreve o instance.cfg. Falhou: volta ao Java automatico do Prism, sem as opcoes
+# novas (o Java 21 nao conhece a primeira e o jogo nem abriria).
+$javaVersao = '25.0.5.1+2'
+$javaSha = '3260a1b9899f30ac80d737daafc053042c525249f52d066101fbf81d78d73f25'
+$javaDir = Join-Path $dados 'java\minezada-25'
+$javaw = Join-Path $javaDir 'bin\javaw.exe'
+try {
+    if (-not ((Test-Path $javaw) -and (Get-Content "$javaDir\minezada-versao.txt" -ErrorAction SilentlyContinue) -eq $javaVersao)) {
+        Write-Host 'Baixando o Java do jogo (56 MB, so na primeira vez)...'
+        $javaTmp = Join-Path $env:TEMP "minezada-java-$PID"
+        New-Item -ItemType Directory -Force $javaTmp | Out-Null
+        $javaUrl = "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-$($javaVersao -replace '\+', '%2B')/OpenJDK25U-jre_x64_windows_hotspot_$($javaVersao -replace '\+', '_').zip"
+        Invoke-WebRequest $javaUrl -OutFile "$javaTmp\java.zip"
+        if ((Get-FileHash "$javaTmp\java.zip" -Algorithm SHA256).Hash -ne $javaSha) { throw 'o Java baixado nao confere (checksum)' }
+        Expand-Archive "$javaTmp\java.zip" "$javaTmp\x" -Force
+        Remove-Item -Recurse -Force $javaDir -ErrorAction SilentlyContinue
+        New-Item -ItemType Directory -Force (Split-Path $javaDir) | Out-Null
+        Move-Item (Get-ChildItem "$javaTmp\x" -Directory | Select-Object -First 1).FullName $javaDir
+        Set-Content "$javaDir\minezada-versao.txt" $javaVersao
+    }
+} catch { Write-Warning "O Java do jogo nao atualizou: $_" }
+finally { if ($javaTmp) { Remove-Item -Recurse -Force $javaTmp -ErrorAction SilentlyContinue } }
+# Um Java 25 ja baixado que funciona continua em uso. Pelo cmd: no PS 5.1 o stderr do java -version viraria erro.
+$javaOk = (Test-Path $javaw) -and (cmd /c "`"$javaDir\bin\java.exe`" -XX:+UseCompactObjectHeaders -version 2>&1" | Out-String) -match 'version "25'
+if (-not $javaOk) { Write-Warning 'Sem o Java 25: o jogo abre com o Java do launcher.' }
+# UTF-8 sem BOM: o caminho do Java pode ter acento (nome do usuario).
+$cfgInst = [IO.File]::ReadAllLines("$inst\instance.cfg")
+if ($javaOk -or ($cfgInst -match '^JavaPath=.*minezada-25')) {
+    $cfgInst = @($cfgInst | Where-Object { $_ -notmatch '^(JavaPath|AutomaticJava|OverrideJavaLocation|IgnoreJavaCompatibility|OverrideJavaArgs|JvmArgs)=' })
+    if ($javaOk) {
+        $i = [array]::IndexOf($cfgInst, '[General]')
+        $cfgInst = @($cfgInst[0..$i]) + "JavaPath=$($javaw.Replace('\', '/'))" + 'AutomaticJava=false' + 'OverrideJavaLocation=true' + 'IgnoreJavaCompatibility=true' +
+            'OverrideJavaArgs=true' + 'JvmArgs=-XX:+UseCompactObjectHeaders -XX:+UseStringDeduplication' + @($cfgInst | Select-Object -Skip ($i + 1))
+    }
+    [IO.File]::WriteAllLines("$inst\instance.cfg", [string[]]$cfgInst)
+}
+
 # 4. Atalho opcional na Area de Trabalho. Quem ja tem o atalho ganha a versao nova sem pergunta.
 # O atalho baixa este script a cada abertura (-Abrir) e atualiza o que mudou; sem internet, abre o launcher direto.
 $comoAbrir = 'abrir o Prism Launcher e jogar a instancia Minezada'

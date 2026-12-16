@@ -25,19 +25,14 @@ cf:1733311 | Best in Pack: aperte Alt+I para ver a lista do melhor item do pack 
 durability-tooltip | Mostra a durabilidade exata de ferramentas e armaduras ao passar o mouse.
 tips | Dicas do jogo e dos mods na tela de carregamento.
 akashic-tome | Livro + estante fazem o Tomo Akáshico: junte nele os livros de guia dos mods (na mesa de trabalho) e leve todos em um espaço só.
-guideme | Biblioteca de livros de guia (com cenas 3D) usada por alguns mods.
-modonomicon | Biblioteca de livros de guia usada por alguns mods.
 guide-shelf | Botão no inventário para abrir os livros de guia dos mods sem carregar o livro.
 item-descriptions | Segure Ctrl com o mouse em um item, bloco ou bicho e veja uma explicação curta do que ele faz.
 mekanism-ponders | Animações que mostram passo a passo como montar e usar as máquinas do Mekanism (segure W no item).
 jei-worldgen | No JEI, mostra em que altura e bioma cada minério e estrutura aparecem.
 field-guide | Enciclopédia de plantas, bichos e monstros: olhe para eles com a luneta para descobrir e colecionar.
 araxers-bestiary | Guia de cada mob: vida, dano, onde nasce e o que deixa cair.
-biology-dictionary | Dicionário dos bichos do jogo e dos mods, com informações de cada um.
 useful-spyglass | Olhar um bicho ou jogador com a luneta mostra a vida e outras informações dele.
 jeioptimizer | Deixa o JEI mais rápido para montar a lista de itens ao entrar no mundo.
-just-enough-structures | No JEI, lista todas as estruturas do jogo e dos mods, com o que tem em cada uma.
-advanced-worldgen-info | No JEI, mais detalhes de onde cada coisa aparece no mundo.
 create-jei-compat | Mostra melhor no JEI as receitas das máquinas do Create.
 uei | No JEI, explica cada encantamento: níveis, itens que aceitam e com quais não combina.
 jei-integration-reborn | Mais dicas no texto dos itens (comida, ferramenta, durabilidade e outros).
@@ -62,7 +57,6 @@ cf:404465 | FTB Library: biblioteca do FTB Quests.
 cf:404468 | FTB Teams: times do FTB Quests (missões em grupo).
 certain-questing-additions | Livro de missões mais bonito: animações, zoom e barra de rolagem.
 ftb-quests-optimizer | Livro de missões mais leve no servidor.
-extraquests | Tipos novos de missão e prêmio para o livro.
 cf:889915 | FTB XMod Compat: clique no item de uma missão para ver a receita no JEI.
 cf:943925 | FTB Filter System: missões que aceitam qualquer madeira, qualquer cobre e afins.
 
@@ -306,9 +300,6 @@ travelers-titles | Título na tela ao entrar em um bioma ou dimensão novo, esti
 fresh-animations | Pacote de recursos (já vem ligado): mobs com animações muito mais vivas, piscando e se mexendo.
 entity-model-features | Necessário para o Fresh Animations funcionar.
 3dskinlayers | As camadas da skin (jaqueta, chapéu) aparecem em 3D.
-ambientsounds | Sons de ambiente: vento, pássaros, grilos, água, cavernas.
-sound-physics-remastered | Som com eco e abafamento realistas em cavernas e salas fechadas.
-distanthorizons | Enxerga muito mais longe (montanhas no horizonte) desenhando o terreno distante em versão simplificada e leve. No servidor mostra os lugares por onde você já passou. **Opcional**: na primeira abertura aparece uma janela para marcar. No PC funciona junto com Complementary, BSL, Photon e Bliss; **no Mac ele fica desligado**: fechou o jogo em um M4 e impede os shaders de abrir (limite de texturas do Mac).
 not-enough-animations | Animações em terceira pessoa: segurar mapa, comer, subir escada e mais aparecem para os outros jogadores.
 sodium-dynamic-lights | Luz dinâmica: tocha, lanterna e outros itens iluminam ao redor quando você ou outro jogador os segura, com ou sem shader. Roda só no seu computador.
 
@@ -354,7 +345,6 @@ particle-core | Esconde partículas fora da visão e otimiza o desenho delas.
 options-profiles | Perfis de gráfico prontos em Opções → Perfis, iguais para PC e Mac: 1 - Minimo, 2 - Leve, 3 - Medio, 4 - Alto, 5 - Shader Leve, 6 - Shader e 7 - Ultra.
 sodium-extra | Mais opções de vídeo (contador de FPS, neblina, animações) para calibrar o desempenho.
 dynamic-fps | Baixa o FPS quando o jogo está minimizado ou em segundo plano: menos calor e bateria.
-moreculling | Deixa de desenhar faces de blocos que você não vê (folhas, vidro): mais FPS.
 chunky | Pré-gera o mundo no servidor para não travar ao explorar terreno novo.
 lmd | Let Me Despawn: mob que pegou um item some normalmente (devolve o item no chão), menos mobs acumulados.
 servercore | Servidor mais leve: otimiza o tick de mobs, itens e o spawn.

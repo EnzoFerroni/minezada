@@ -1,0 +1,17 @@
+{
+  "yacl3.config.variantsandventures:variantsandventures.category.vanilla_mobs.group.frostbite": "Frostbite",
+  "yacl3.config.variantsandventures:variantsandventures.enableBetterFrostbiteSpawns": "Ativar melhores gerações de Frostbite",
+  "yacl3.config.variantsandventures:variantsandventures.enableBetterFrostbiteSpawns.desc": "Quando ativado, o frostbite pode surgir no lugar do zumbi em biomas frios.",
+  "yacl3.config.variantsandventures:variantsandventures.frostbiteSpawnChance": "Chance de geração de Frostbite",
+  "yacl3.config.variantsandventures:variantsandventures.frostbiteSpawnChance.desc": "Chance de geração do frostbite, por exemplo, 80% significa que o frostbite surgirá no lugar de 80% de todos os zumbis gerados em biomas frios.",
+  "yacl3.config.variantsandventures:variantsandventures.frostbiteMinimumYLevel": "Nível Y mínimo para gerações de Frostbite",
+  "yacl3.config.variantsandventures:variantsandventures.frostbiteMinimumYLevel.desc": "Nível Y mínimo para gerações de frostbite, por exemplo, 62 significa que o frostbite só surgirá acima do nível Y do oceano.",
+  "yacl3.config.variantsandventures:variantsandventures.enableFrostbiteSpawners": "Ativar geradores de Frostbite em masmorras",
+  "yacl3.config.variantsandventures:variantsandventures.enableFrostbiteSpawners.desc": "Quando ativado, os geradores em masmorras de biomas frios podem ser geradores de frostbite em vez de geradores de zumbi.",
+  "yacl3.config.variantsandventures:variantsandventures.frostbiteSpawnerChance": "Chance de geradores de Frostbite em masmorras",
+  "yacl3.config.variantsandventures:variantsandventures.frostbiteSpawnerChance.desc": "Chance de gerador de frostbite em masmorras, por exemplo, 80% significa que o gerador de frostbite ficará no lugar de 80% de todos os geradores de zumbi em biomas frios.",
+  "yacl3.config.variantsandventures:variantsandventures.enableFrostbiteSpawnersInTrialChambers": "Ativar geradores de Frostbite nas Câmaras do Desafio",
+  "yacl3.config.variantsandventures:variantsandventures.enableFrostbiteSpawnersInTrialChambers.desc": "Quando ativado, os geradores nas câmaras do desafio também podem ser geradores de frostbite.",
+  "yacl3.config.variantsandventures:variantsandventures.enableParchedSpawnersInTrialChambers": "Ativar geradores de Parched nas Câmaras do Desafio",
+  "yacl3.config.variantsandventures:variantsandventures.enableParchedSpawnersInTrialChambers.desc": "Quando ativado, os geradores nas câmaras do desafio também podem ser geradores de parched."
+}
