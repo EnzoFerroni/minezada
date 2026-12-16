@@ -35,7 +35,7 @@ if (-not $Rodar -and (Test-Path (Join-Path $root '.git')) -and (Get-Command git 
 
 # Troca de host: esta maquina ja se preparou; espera o outro soltar a trava e o mundo dele chegar inteiro (o
 # mundo.sha256 do stop confere se o Drive terminou de sincronizar). -Assumir tambem pede o desligamento.
-function Esperar-Entrega($sync, $pedir, $limite = 1200) {
+function Esperar-Entrega($sync, $pedir, $limite = 1200, $rc = $null) {
     $lock = Join-Path $sync 'host.lock'; $estado = Join-Path $sync 'mundo.tar.gz'; $soma = Join-Path $sync 'mundo.sha256'
     $dono = "$(Get-Content $lock -Raw -ErrorAction SilentlyContinue)".Trim()
     if ($dono -eq $eu) { return }
@@ -46,7 +46,9 @@ function Esperar-Entrega($sync, $pedir, $limite = 1200) {
     Write-Host 'Esperando o mundo chegar. Pode deixar esta janela aberta.'
     $fim = (Get-Date).AddSeconds($limite)
     while ((Get-Date) -lt $fim) {
-        if (-not (Test-Path $lock)) {
+        # Sem a trava na pasta do app, o remoto ainda pode dizer que o outro esta aberto (app atrasado).
+        $remoto = "$(if (-not (Test-Path $lock)) { Ler-Dono $rc (Remoto-Mundo) })"
+        if (-not (Test-Path $lock) -and -not ($remoto -match '^(\S+) aberto ' -and $matches[1] -ne $eu)) {
             if (-not (Test-Path $soma)) { return }
             $quer = "$(Get-Content $soma -Raw -ErrorAction SilentlyContinue)".Trim()
             if ((Test-Path $estado) -and (Get-FileHash $estado -ErrorAction SilentlyContinue).Hash -eq $quer) { return }
@@ -192,15 +194,80 @@ function Baixar-Rclone($rc) {
 
 # Sobe o espelho local para minezada-mundo: obj/ novos, depois a lista e so entao apaga os velhos (sem lixeira). Nessa
 # ordem, uma queda no meio do envio deixa no Drive o mundo de antes ou o novo, nunca uma lista com arquivo faltando.
-# Nao usa nada de fora: a copia da sessao roda esta funcao em um Start-Job.
-function Enviar-Rclone($rc, $esp, $remoto, $extra = @()) {
+# Confere o dono de novo antes da lista: a internet pode ter voltado no meio do envio.
+# So usa de fora Ler-Dono e Outro-Remoto: a copia da sessao roda esta funcao em um Start-Job, que recebe as duas.
+function Enviar-Rclone($rc, $esp, $remoto, $eu, $visto, $extra = @()) {
     $r = @($rc[1..($rc.Count - 1)]) + $extra
     & $rc[0] @r copy (Join-Path $esp 'mundo') $remoto --exclude /mundo.lista | Out-Host
     if ($LASTEXITCODE) { return $false }
+    if (Outro-Remoto $rc $remoto $eu $visto) { return $false }
     & $rc[0] @r copyto (Join-Path $esp 'mundo.lista') "$remoto/mundo.lista" | Out-Host
     if ($LASTEXITCODE) { return $false }
     & $rc[0] @r sync (Join-Path $esp 'mundo') $remoto --exclude /mundo.lista | Out-Host
     -not $LASTEXITCODE
+}
+
+# Dono do mundo no remoto do rclone, em minezada-mundo-dono.txt: "nome aberto id" ou "nome fechado id". Fica ao lado da
+# pasta do mundo porque o rclone nao ve o host.lock (escopo drive.file) e o sync apagaria um arquivo dentro dela.
+# server/.dono-visto guarda a linha do remoto quando esta maquina abriu; "?" = nao deu para saber, e ai so vale a pasta do app.
+# Ler-Dono devolve a linha, '' se ninguem gravou ainda e $null sem rclone ou sem internet. Igual ao iniciar.sh.
+function Ler-Dono($rc, $remoto) {
+    if (-not $rc) { return $null }
+    $ErrorActionPreference = 'Continue'  # no PS 5.1, com Stop, o stderr do rclone viraria erro fatal
+    $r = $rc[1..($rc.Count - 1)]
+    $linha = & $rc[0] @r --contimeout 5s --timeout 10s --retries 1 --low-level-retries 2 cat "$remoto-dono.txt" 2>$null
+    # 3 e 4 = o arquivo nao existe.
+    if ($LASTEXITCODE -in 3, 4) { return '' }
+    if ($LASTEXITCODE) { return $null }
+    "$(@($linha)[0])".Trim()
+}
+
+# Nome de quem assumiu depois que esta maquina abriu; vazio se ninguem.
+function Outro-Remoto($rc, $remoto, $eu, $visto) {
+    if ($visto -eq '?') { return '' }
+    $linha = Ler-Dono $rc $remoto
+    $nome = "$linha".Split(' ')[0]
+    if ($nome -and $linha -ne $visto -and $nome -ne $eu) { $nome } else { '' }
+}
+
+function Dono-Visto { "$(Get-Content (Join-Path $server '.dono-visto') -ErrorAction SilentlyContinue | Select-Object -First 1)".Trim() }
+
+# Gravar-Dono aberto | fechado. O id muda a cada abertura. Sem BOM e com LF: o iniciar.sh le o mesmo arquivo.
+function Gravar-Dono($rc, $estado) {
+    if (-not $rc) { return $false }
+    $ErrorActionPreference = 'Continue'
+    if ($estado -eq 'aberto') { $script:sessao = "$([DateTimeOffset]::UtcNow.ToUnixTimeSeconds())-$PID" }
+    $novo = Join-Path $server '.dono-novo'
+    [IO.File]::WriteAllText($novo, "$eu $estado $(if ($script:sessao) { $script:sessao } else { '0' })`n")
+    $r = $rc[1..($rc.Count - 1)]
+    & $rc[0] @r --contimeout 5s --timeout 10s --ignore-times copyto $novo "$(Remoto-Mundo)-dono.txt" 2>$null | Out-Null
+    -not $LASTEXITCODE
+}
+
+function Marcar-Aberto($rc) {
+    $visto = Join-Path $server '.dono-visto'
+    if (Gravar-Dono $rc 'aberto') { Copy-Item -Force (Join-Path $server '.dono-novo') $visto; return }
+    if ($rc) { Write-Warning 'Nao gravei no Drive que o servidor abriu aqui.' }
+    $linha = Ler-Dono $rc (Remoto-Mundo)
+    [IO.File]::WriteAllText($visto, "$(if ($null -eq $linha) { '?' } else { $linha })`n")
+}
+
+# Na abertura, corrige o dono (lido do host.lock) pelo remoto: a pasta do app pode estar atrasada.
+function Conferir-Dono($rc, $dono) {
+    if (-not $rc) { return $dono }
+    $linha = Ler-Dono $rc (Remoto-Mundo)
+    if ($null -eq $linha) {
+        Write-Warning 'Sem resposta do Drive. Nao conferi se outro host assumiu; uso a trava da pasta do app.'
+        return $dono
+    }
+    $nome, $estado = $linha.Split(' ')
+    if (-not $nome -or $nome -eq $eu) { return $dono }
+    if ($dono -eq $eu) {
+        if ((Dono-Visto) -in '?', $linha) { return $dono }
+        Write-Warning "'$nome' assumiu o servidor depois da queda daqui. O mundo desta maquina e antigo e nao vai ser usado."
+        $dono = ''
+    }
+    if (@($estado)[0] -eq 'aberto') { $nome } else { $dono }
 }
 
 function Achar-Drive {
@@ -362,8 +429,10 @@ if (-not $Rodar) {
         if (-not (Test-Path $sync)) { throw "SYNC_DIR nao existe: $sync" }
         $lock = Join-Path $sync 'host.lock'
         $estado = Join-Path $sync 'mundo.tar.gz'
-        if ($Assumir -or $Esperar) { Esperar-Entrega $sync $Assumir }
-        $dono = if (Test-Path $lock) { (Get-Content $lock -Raw).Trim() } else { '' }
+        $rc = Preparar-Rclone $sync
+        if ($Assumir -or $Esperar) { Esperar-Entrega $sync $Assumir -rc $rc }
+        $dono = if (Test-Path $lock) { "$(Get-Content $lock -Raw)".Trim() } else { '' }
+        $dono = Conferir-Dono $rc $dono
         if ($dono -and $dono -ne $eu -and -not ($Forcar -or $Resgatar)) {
             throw "Servidor ja esta ativo em '$dono'. Se tiver certeza que nao esta, rode com -Forcar."
         }
@@ -379,7 +448,6 @@ if (-not $Rodar) {
         }
         # Trava ja era desta maquina = ultima sessao caiu sem enviar; o mundo local e o mais novo.
         $origem = $null
-        $rc = Preparar-Rclone $sync
         if ($dono -ne $eu) {
             if ($Resgatar -and -not $rc) { throw 'Sem o rclone nao sei qual e a copia mais nova do mundo. Nao abri.' }
             if ($rc -and -not (Baixar-Rclone $rc)) {
@@ -505,14 +573,14 @@ function Avisar-Selo($motivo) {
 # Se o PC cair, o proximo host baixa de la. Sem segredos/github.txt, nada.
 # Outro host assumiu (-Forcar) enquanto esta maquina estava sem internet: o mundo bom agora e o dele, e o daqui nao pode
 # ir por cima. Se ele ja fechou, a trava sumiu, mas o ultimo-host.txt continua com o nome dele. Devolve o nome do
-# outro; vazio se ninguem assumiu.
+# outro; vazio se ninguem assumiu. Por ultimo confere no remoto, que nao depende de o app do Drive ter sincronizado.
 function Trava-Alheia {
     if (-not $sync) { return '' }
     foreach ($f in 'host.lock', 'ultimo-host.txt') {
         $d = "$(Get-Content (Join-Path $sync $f) -Raw -ErrorAction SilentlyContinue)".Trim()
         if ($d -and $d -ne $eu) { return $d }
     }
-    ''
+    Outro-Remoto $rcDono (Remoto-Mundo) $eu (Dono-Visto)
 }
 
 function Foto-Github {
@@ -558,7 +626,8 @@ function Foto-Passo([switch]$Comecar) {
     if (-not $rc -or (Trava-Alheia)) { return }
     if ($foto.Envio) { Remove-Job $foto.Envio -Force }
     # Limite de 2 MB/s: o envio nao toma a internet de quem esta jogando.
-    $foto.Envio = Start-Job -ScriptBlock ${function:Enviar-Rclone} -ArgumentList $rc, (Join-Path $server '.espelho'), (Remoto-Mundo), @('--bwlimit', '2M')
+    $funcoes = [scriptblock]::Create("function Ler-Dono {${function:Ler-Dono}}; function Outro-Remoto {${function:Outro-Remoto}}")
+    $foto.Envio = Start-Job -InitializationScript $funcoes -ScriptBlock ${function:Enviar-Rclone} -ArgumentList $rc, (Join-Path $server '.espelho'), (Remoto-Mundo), $eu, (Dono-Visto), @('--bwlimit', '2M')
 }
 
 # Servidor vazio por VAZIO_MINUTOS (config.env; 0 desliga isso): manda stop, que salva e envia o mundo como sempre.
@@ -600,7 +669,12 @@ function Conferir-Pedido {
 
 # Fica no Drive depois de fechar: quem abriu antes e volta sem internet ve que outro ja jogou (Trava-Alheia). Antes do
 # try: o finally ja le este arquivo.
-if ($sync) { Set-Content (Join-Path $sync 'ultimo-host.txt') $eu }
+$rcDono = $null
+if ($sync) {
+    try { Set-Content (Join-Path $sync 'ultimo-host.txt') $eu } catch { Write-Warning 'Nao gravei o ultimo-host.txt na pasta do Drive.' }
+    $rcDono = Preparar-Rclone $sync
+    Marcar-Aberto $rcDono
+}
 Push-Location $server
 try {
     # 6. Rede: tuneis da Cloudflare e do playit. Quem esta nesta maquina entra por localhost; o resto, pelo tunel.
@@ -704,12 +778,13 @@ finally {
     if ($foto.Copia -and -not $foto.Copia.HasExited) { [void]$foto.Copia.WaitForExit(120000) }
     if ($foto.Envio) { [void](Wait-Job $foto.Envio -Timeout 600); Remove-Job $foto.Envio -Force }
     Mostrar-Tempo 'espera da copia em andamento'
-    $outro = Trava-Alheia
-    if ($outro) {
+    function Guardar-Conflito($outro) {
         $guardado = Join-Path $server "world.conflito-$(Get-Date -Format yyyyMMdd-HHmmss)"
         Move-Item (Join-Path $server 'world') $guardado
         Write-Warning "'$outro' assumiu o servidor. O mundo daqui nao foi enviado, para nao apagar o dele. Guardei em $guardado"
     }
+    $outro = Trava-Alheia
+    if ($outro) { Guardar-Conflito $outro }
     elseif ($sync) {
         # Espelho: so os arquivos que mudaram (MundoDrive.java); a versao antiga de cada um vai para backups/espelho-*.
         # Com rclone, o espelho fica em server/.espelho e sobe pela API; sem ele (ou se falhar), vai pela pasta do app.
@@ -720,16 +795,19 @@ finally {
             & $cfg.JAVA (Join-Path $PSScriptRoot 'MundoDrive.java') enviar $server (Join-Path $server '.espelho') | Out-Host
             $falhou = $LASTEXITCODE
             Mostrar-Tempo 'copia para o espelho'
-            $subiu = -not $falhou -and (Enviar-Rclone $rc (Join-Path $server '.espelho') (Remoto-Mundo))
+            $subiu = -not $falhou -and (Enviar-Rclone $rc (Join-Path $server '.espelho') (Remoto-Mundo) $eu (Dono-Visto))
             Mostrar-Tempo 'envio ao Drive'
             if ($subiu) {
                 $ok = $true
                 # O espelho antigo do app do Drive sai: a copia certa agora e a minezada-mundo.
                 Remove-Item -Recurse -Force (Join-Path $sync 'mundo'), (Join-Path $sync 'mundo.lista'), (Join-Path $sync 'mundo.sha256') -ErrorAction SilentlyContinue
             }
-            else { Write-Warning 'O rclone falhou; enviando pela pasta do app do Drive.' }
+            else {
+                $outro = Trava-Alheia
+                if ($outro) { Guardar-Conflito $outro } else { Write-Warning 'O rclone falhou; enviando pela pasta do app do Drive.' }
+            }
         }
-        if (-not $ok) {
+        if (-not $ok -and -not $outro) {
             Write-Host 'Enviando mundo para a pasta sincronizada...'
             & $cfg.JAVA (Join-Path $PSScriptRoot 'MundoDrive.java') enviar $server $sync | Out-Host
             $falhou = $LASTEXITCODE
@@ -739,7 +817,8 @@ finally {
                 Set-Content (Join-Path $sync 'mundo.sha256') (Get-FileHash (Join-Path $sync 'mundo.lista')).Hash
             }
         }
-        if (-not $ok) {
+        if ($outro) { }
+        elseif (-not $ok) {
             Write-Warning "Falha ao enviar o mundo. Trava mantida em $eu; rode de novo nesta maquina."
         }
         else {
@@ -751,6 +830,8 @@ finally {
                 Move-Item -Force $estado (Join-Path $bk "mundo-$antes.tar.gz")
             }
             Remove-Item (Join-Path $bk 'sessao-atual.tar.gz') -ErrorAction SilentlyContinue
+            # Antes da trava: quem espera a trava sumir ja encontra o remoto fechado.
+            if ($rc -and -not (Gravar-Dono $rc 'fechado')) { Write-Warning "Nao gravei no Drive que o servidor fechou. Se outro host disser que '$eu' esta ativo, abra nele com -Forcar." }
             Remove-Item $lock
             Write-Host 'Pronto. Outro host ja pode iniciar.'
             # Depois da trava: ao GitHub vai so o que mudou desde a copia completa do dia. Sem rclone, o server/.espelho
