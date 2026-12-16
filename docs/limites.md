@@ -6,7 +6,7 @@ Tudo aqui usa plano grátis, e cada serviço tem um teto. Esta lista diz quanto 
 
 | O quê | Limite | Uso | Ao passar | Como melhorar |
 |---|---|---|---|---|
-| Página com o mapa (GitHub Pages) | [1 GB por site](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) | 1,05 GB | O mapa fica fora da página | Desenhar só o terreno visitado (feito, falta medir). Depois: mapa em outro serviço |
+| Página com o mapa (GitHub Pages) | [1 GB por site](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) | 807 MB em 15/12, crescendo uns 42 MB por hora de jogo | Acima de 900 MB o mapa fica fora da página | Desenhar só onde alguém ficou 20 s por perto (feito, falta medir; estimativa: 58% do terreno de antes). Depois: mapa em outro serviço |
 | Cache das Actions | [10 GB por repositório](https://docs.github.com/en/actions/reference/workflows-and-actions/dependency-caching) | 11,2 GB, quase tudo mapa antigo | O GitHub apaga o mais velho, e a Action seguinte fica lenta | Guardar só os 2 últimos mapas (feito, falta medir) |
 | Arquivo em Release (cópia do mundo) | [2 GB por arquivo](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases) | 1,89 GB | O envio ao GitHub falha; o Drive continua | Cópia em partes de 1,5 GB (feito, falta ver com o mundo real) |
 | Memória do PC para hospedar | 16 GB | 6 GB do servidor; o jogo usa uns 9 GB | Hospedar e jogar juntos trava | Hospedar no Mac (24 GB) |
@@ -29,8 +29,8 @@ Tudo aqui usa plano grátis, e cada serviço tem um teto. Esta lista diz quanto 
 
 Ordem: gastar menos, depois dividir, e só então trocar de serviço. Nada de várias contas para somar cotas grátis: isso costuma violar os termos e pode derrubar tudo.
 
-**Mapa da página** (1,05 GB em 214 mil arquivos)
-1. Desenhar só o terreno visitado. Feito; falta medir.
+**Mapa da página** (807 MB em 15/12; era 1,05 GB em 214 mil arquivos)
+1. Desenhar só o terreno visitado, com 20 s de presença (`min-inhabited-time` no `scripts/MapaBlueMap.java`). Feito; falta medir.
 2. Se crescer de novo: um repositório só para o mapa. Cada repositório tem o [próprio site](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages), com o próprio 1 GB.
 3. Último caso: tirar a camada de perto (`enable-hires`). O mapa encolhe muito, mas perde o detalhe dos blocos.
 
