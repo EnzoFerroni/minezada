@@ -138,6 +138,8 @@ $ajustes = @(
     @('config/DistantHorizons.toml', 'showHighVanillaRenderDistanceWarning', 'false'),
     @('config/DistantHorizons.toml', 'showLowMemoryWarningOnStartup', 'false'),
     @('config/terralith.json', 'intro_message', 'false'),
+    # Medidor do spark em segundo plano: em mundo sozinho derruba o Java no Mac (SIGSEGV no async-profiler).
+    @('config/spark/config.json', 'backgroundProfiler', 'false'),
     @('config/minihud.json', 'hudAlignment', '"top_right"'),
     @('config/bestinpack/bestinpack.json', 'keyConflictWarning', 'false'),
     @('config/bestinpack/bestinpack.json', 'welcomeMessage', 'false'),
