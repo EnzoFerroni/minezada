@@ -10,3 +10,7 @@ id = "f3b1404fefb64d199217532a82524b20"
 [[routes]]
 pattern = "bot.minezada.dpdns.org"
 custom_domain = true
+
+# Confere se o host caiu (worker.js, conferirQueda). O plano gratis da 5 agendamentos por conta.
+[triggers]
+crons = ["*/5 * * * *"]
