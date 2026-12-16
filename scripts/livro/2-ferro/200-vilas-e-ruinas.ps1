@@ -29,7 +29,7 @@
         ''
         'Objetivo: achar uma vila no pântano.'
     ) }
-    @{ t = 'Cem estruturas'; id = 'Pelo mundo > Cem estruturas'; opcional = $true; mod = @('moogs-voyager-structures'); depois = 'Viajante'; sub = 'Moog''s Voyager Structures'; d = @(
+    @{ t = 'Cem estruturas'; id = 'Pelo mundo > Cem estruturas'; opcional = $true; mod = @('moogs-voyager-structures'); depois = 'Vila nova'; sub = 'Moog''s Voyager Structures'; d = @(
         'O &eMoog''s Voyager Structures&r espalha mais de 100 estruturas pequenas pelo mundo: casas, poços, ilhas flutuantes e muito mais.'
         ''
         'Objetivo: achar três estruturas diferentes e clicar em &aConcluir&r.'

@@ -1,0 +1,171 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create_4_vapor"
+	group: "7CC142C1A4DD18F1"
+	icon: { id: "create:steam_engine" }
+	id: "02BBF7D0EFCFECA3"
+	order_index: 36
+	quest_links: [ ]
+	quests: [
+		{
+			id: "16DD7A9FEEB83380"
+			rewards: [{ id: "71A6E1420BDF3AC8", type: "xp", xp: 500 }, { id: "76E1FE966F24219F", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "4AA7DE11F825CB01", item: { count: 4, id: "create:copper_sheet" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "23914B378A18A86B", type: "checkmark" }]
+			x: 0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["16DD7A9FEEB83380"]
+			id: "29A5D1D83610A227"
+			rewards: [{ id: "4DCB19D3EE25F4D6", type: "xp", xp: 100 }]
+			tasks: [{ id: "1AF0B6818405D5B6", item: { count: 8, id: "create:fluid_pipe" }, type: "item" }]
+			x: 2d
+			y: 1.5d
+		}
+		{
+			dependencies: ["29A5D1D83610A227"]
+			id: "03E53EBB9D337B3B"
+			rewards: [{ id: "198623A98A1F2747", type: "xp", xp: 100 }]
+			tasks: [{ id: "20BE6EFAEF801406", item: { count: 4, id: "create:fluid_tank" }, type: "item" }]
+			x: 4d
+			y: 0d
+		}
+		{
+			dependencies: ["29A5D1D83610A227"]
+			id: "7DF410A08F8BAAB0"
+			rewards: [{ id: "26EDA2365CEDACA2", type: "xp", xp: 500 }, { id: "6B9BDDE99274F0DD", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "636867C9029B815D", item: { count: 4, id: "create:copper_sheet" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "106B46DA7A0D5DBF", item: { count: 1, id: "create:mechanical_pump" }, type: "item" }]
+			x: 4d
+			y: 3.0d
+		}
+		{
+			dependencies: ["29A5D1D83610A227"]
+			id: "1A5F6B1778F51BEC"
+			rewards: [{ id: "0282CDAC704C8F78", type: "xp", xp: 100 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "6F00C42F61EAC004", item: { count: 1, id: "create:fluid_valve" }, type: "item" }]
+			x: 4d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7DF410A08F8BAAB0"]
+			id: "35A6D64C2E361449"
+			rewards: [{ id: "7E68286E5107E9F3", type: "xp", xp: 100 }]
+			tasks: [{ id: "378A77FF6A7192CA", item: { count: 1, id: "create:spout" }, type: "item" }]
+			x: 6d
+			y: 3.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["7DF410A08F8BAAB0"]
+			id: "1AD92E13DBC0B7F7"
+			rewards: [{ id: "1584702C05B6B0A9", type: "xp", xp: 100 }]
+			tasks: [{ id: "55B0D80F2874C5D3", item: { count: 1, id: "create:item_drain" }, type: "item" }]
+			x: 7.5d
+			y: 3d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["7DF410A08F8BAAB0"]
+			id: "2646B4220FD325B6"
+			rewards: [{ id: "4D6D909E4291E4F9", type: "xp", xp: 100 }, { id: "1BD8060D73D2E991", item: { components: { "ftbquests:loot_crate": "minezada_create_epica_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "20A9F9875435D049", item: { count: 4, id: "create:fluid_pipe" }, type: "item" }]
+			shape: "hexagon"
+			tasks: [{ id: "71C81402B207A026", item: { count: 1, id: "create:hose_pulley" }, type: "item" }]
+			x: 9d
+			y: 3d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["7DF410A08F8BAAB0"]
+			id: "1615B5298EDF8AEC"
+			rewards: [{ id: "1CE229FFBECD1C03", type: "xp", xp: 500 }, { id: "027B1D185C3E702F", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "3EEAFCB0A2DB9563", item: { count: 8, id: "minecraft:coal_block" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "429486278E5C6935", item: { count: 1, id: "create:steam_engine" }, type: "item" }]
+			x: 10.5d
+			y: 3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "6BF5B515A5AC73B0"
+			rewards: [{ id: "16E7771185A1EC34", type: "xp", xp: 500 }, { id: "4B6F89B5FA08D6ED", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "1AEB3784DD407259", item: { count: 2, id: "create:white_sail" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "33A73BD642052E1B", item: { count: 1, id: "dndesires:freezing_sail" }, type: "item" }]
+			x: 0d
+			y: 5.75d
+		}
+		{
+			dependencies: ["6BF5B515A5AC73B0"]
+			id: "50325B791736CE73"
+			rewards: [{ id: "4D33146E391D53A9", type: "xp", xp: 100 }, { id: "7E70E27E51F2A07F", item: { count: 4, id: "create:iron_sheet" }, type: "item" }]
+			tasks: [{ id: "40C5197DB5359022", item: { count: 1, id: "dndesires:stirling_engine" }, type: "item" }]
+			x: 2d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6BF5B515A5AC73B0"]
+			id: "10CF6C86C566D85F"
+			rewards: [{ id: "2138CB2B44631EA9", type: "xp", xp: 100 }, { id: "33F0CDDCD51A9C82", item: { count: 1, id: "create:copper_casing" }, type: "item" }]
+			tasks: [{ id: "1AC26B8F348A29B1", item: { count: 1, id: "dndesires:hydraulic_press" }, type: "item" }]
+			x: 2d
+			y: 6.5d
+		}
+		{
+			dependencies: ["10CF6C86C566D85F"]
+			id: "6BFDBDBBF6A983E6"
+			rewards: [{ id: "4FE1D375F69D0281", type: "xp", xp: 100 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "58D8E90FCB17CA14", item: { count: 1, id: "dndesires:industrial_fan" }, type: "item" }]
+			x: 4d
+			y: 6.5d
+		}
+		{
+			id: "4580884D2DDA4206"
+			rewards: [{ id: "79251C7FE0BE4CA0", type: "xp", xp: 500 }, { id: "06B9F924D633C906", item: { components: { "ftbquests:loot_crate": "minezada_create_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "216AEB92448DE53A", item: { count: 8, id: "minecraft:experience_bottle" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "33EC648FF6A10E5F", item: { count: 1, id: "create_enchantment_industry:blaze_enchanter" }, type: "item" }]
+			x: 0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["4580884D2DDA4206"]
+			id: "546FCB3759D59308"
+			rewards: [{ id: "2CF8461ACD13E778", type: "xp", xp: 100 }]
+			tasks: [{ id: "2ADF912EC8517252", item: { count: 1, id: "create_enchantment_industry:mechanical_grindstone" }, type: "item" }]
+			x: 2d
+			y: 8.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["4580884D2DDA4206"]
+			id: "6B458A724FAA83E6"
+			rewards: [{ id: "06AEDA799F0FF4C5", type: "xp", xp: 100 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "078168851F57E418", item: { count: 1, id: "create_enchantment_industry:blaze_forger" }, type: "item" }]
+			x: 3.5d
+			y: 8.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["4580884D2DDA4206"]
+			id: "4FDEF835250CDDCE"
+			rewards: [{ id: "3201E315B21D4BAB", type: "xp", xp: 100 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "5FE7FB3D516DE929", item: { count: 1, id: "create_enchantment_industry:printer" }, type: "item" }]
+			x: 5d
+			y: 8.5d
+			hide_dependency_lines: true
+		}
+	]
+}

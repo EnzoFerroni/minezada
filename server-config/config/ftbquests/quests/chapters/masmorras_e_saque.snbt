@@ -1,0 +1,147 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "masmorras_e_saque"
+	group: "2BD55006ADEF2968"
+	icon: { id: "minecraft:chest" }
+	id: "163A6632DD75D2F1"
+	order_index: 20
+	quest_links: [ ]
+	quests: [
+		{
+			id: "32D94C7A6E9E47F3"
+			rewards: [{ id: "0DD3EE6039AB85C9", type: "xp", xp: 150 }, { id: "7C1286BDE5B62CDD", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ advancement: "lootr:1chest", criterion: "", id: "55C28CFFE55A2896", type: "advancement" }]
+			x: 0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["32D94C7A6E9E47F3"]
+			id: "6E9DF870F1EE70DB"
+			rewards: [{ id: "282685686E79E68A", type: "xp", xp: 30 }]
+			tasks: [{ advancement: "nova_structures:adventure/find_tavern", criterion: "", id: "5F37D2C838B2C83A", type: "advancement" }]
+			x: 2d
+			y: 0d
+		}
+		{
+			dependencies: ["32D94C7A6E9E47F3"]
+			id: "5C0144FA3796F319"
+			rewards: [{ id: "45F275B973F72D7E", type: "xp", xp: 150 }, { id: "39AD1CF9C6E446B5", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ advancement: "betterdungeons:small_dungeon", criterion: "", id: "556DBA29228372BA", type: "advancement" }]
+			x: 2d
+			y: 3.75d
+		}
+		{
+			dependencies: ["5C0144FA3796F319"]
+			id: "0554847C6B75FAFD"
+			rewards: [{ id: "46CCDD9277E7A170", type: "xp", xp: 30 }]
+			tasks: [{ id: "5A0AE05399F773CE", structure: "bettermineshafts:mineshaft_oak", type: "structure" }]
+			x: 4d
+			y: 4.5d
+		}
+		{
+			dependencies: ["32D94C7A6E9E47F3"]
+			id: "78C7BB77263FD95E"
+			rewards: [{ id: "14D8A041928E775E", type: "xp", xp: 150 }, { id: "7D9C5442017DBFB0", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "115205D43E93F02C", item: { count: 1, id: "artifacts:cloud_in_a_bottle" }, type: "item" }]
+			x: 2d
+			y: 8.25d
+		}
+		{
+			dependencies: ["78C7BB77263FD95E"]
+			id: "52B2EF0F2DB06B0F"
+			rewards: [{ id: "6ACB2153D248DB3A", type: "xp", xp: 30 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "052F9662D84E53CD", item: { count: 1, id: "artifacts:running_shoes" }, type: "item" }]
+			x: 4d
+			y: 9d
+		}
+		{
+			dependencies: ["52B2EF0F2DB06B0F"]
+			id: "65EE0EFB7FCD176D"
+			rewards: [{ id: "7EB07E4C10674143", type: "xp", xp: 30 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "69A5C9564B03F307", item: { count: 1, id: "artifacts:flame_pendant" }, type: "item" }]
+			x: 6d
+			y: 9d
+		}
+		{
+			dependencies: ["78C7BB77263FD95E"]
+			id: "1F816EA6021ECBEB"
+			rewards: [{ id: "5FDD5C4498E1C1C2", type: "xp", xp: 30 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ advancement: "artifacts:chest_slayer", criterion: "", id: "203B32EB68CA6B3E", type: "advancement" }]
+			x: 4d
+			y: 7.5d
+		}
+		{
+			dependencies: ["5C0144FA3796F319"]
+			id: "5986D0349E56B5E6"
+			rewards: [{ id: "2BA3C0866EB2AC8A", type: "xp", xp: 30 }]
+			tasks: [{ advancement: "betterdungeons:zombie_dungeon", criterion: "", id: "575C08B95B9BB0BC", type: "advancement" }]
+			x: 4d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5C0144FA3796F319"]
+			id: "6BABF886E99DA889"
+			rewards: [{ id: "2ECBF3A6A324DF07", type: "xp", xp: 30 }]
+			tasks: [{ advancement: "betterdungeons:skeleton_dungeon", criterion: "", id: "5865999416EB31BA", type: "advancement" }]
+			x: 4d
+			y: 3d
+		}
+		{
+			dependencies: ["5C0144FA3796F319"]
+			id: "33F9E4AC341B7B5A"
+			rewards: [{ id: "611418945664EEE8", type: "xp", xp: 30 }]
+			tasks: [{ advancement: "betterdungeons:spider_dungeon", criterion: "", id: "250A7B8EECA2EF43", type: "advancement" }]
+			x: 4d
+			y: 6d
+		}
+		{
+			dependencies: ["33F9E4AC341B7B5A"]
+			id: "14113656C9D6F019"
+			rewards: [{ id: "3691080D9866EB2C", type: "xp", xp: 30 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ advancement: "betterdungeons:all_dungeons", criterion: "", id: "42E6BFE1F2B969A4", type: "advancement" }]
+			x: 6d
+			y: 6d
+		}
+		{
+			dependencies: ["0554847C6B75FAFD"]
+			id: "483C00533D048B09"
+			rewards: [{ id: "19AFA1DF699C9029", type: "xp", xp: 30 }]
+			tasks: [{ id: "1C77298B4220EA05", structure: "betterwitchhuts:witch_hut", type: "structure" }]
+			x: 6d
+			y: 4.5d
+		}
+		{
+			dependencies: ["483C00533D048B09"]
+			id: "683D02C3F87080FA"
+			rewards: [{ id: "7B408E9310B9E671", type: "xp", xp: 30 }]
+			tasks: [{ id: "7A592AADD5F12BD4", structure: "betterjungletemples:jungle_temple", type: "structure" }]
+			x: 8d
+			y: 4.5d
+		}
+		{
+			dependencies: ["683D02C3F87080FA"]
+			id: "2FA4E4C4A25029E0"
+			rewards: [{ id: "194C3F9529AE071F", type: "xp", xp: 150 }, { id: "4B922A595A210048", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_2" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ advancement: "betterdeserttemples:temple_clear", criterion: "", id: "50D700C961476BCD", type: "advancement" }]
+			x: 10d
+			y: 4.5d
+		}
+	]
+}
