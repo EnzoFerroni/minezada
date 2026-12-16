@@ -2,7 +2,7 @@
 	id: "20D9FF8FD800CAA7"
 	loot_crate: { color: 14211288, drops: { boss: 0, monster: 0, passive: 0 }, glow: false, item_name: "Sacola comum: Create", string_id: "minezada_create_comum_2" }
 	loot_size: 2
-	order_index: 23
+	order_index: 18
 	rewards: [
 		{ count: 16, id: "505400BC9529B30E", item: { count: 1, id: "create:andesite_alloy" }, weight: 10.0f }
 		{ count: 8, id: "148DE5642ACDB6C5", item: { count: 1, id: "create:cogwheel" }, weight: 10.0f }

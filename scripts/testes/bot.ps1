@@ -1,0 +1,53 @@
+# Testa a whitelist pelo Discord no bot.ps1: nicks recusados no log e gravacao dos aprovados no jogadores.txt.
+$ErrorActionPreference = 'Stop'
+$raiz = Split-Path (Split-Path $PSScriptRoot)
+$tmp = Join-Path ([IO.Path]::GetTempPath()) "minezada-bot-$([guid]::NewGuid())"
+$script:falhou = $false
+function Confere($nome, $esperado, $veio) {
+    if ($esperado -ceq $veio) { Write-Host "ok: $nome" } else { Write-Host "FALHOU: $nome`n esperado: $esperado`n veio: $veio"; $script:falhou = $true }
+}
+try {
+    New-Item -ItemType Directory -Force (Join-Path $tmp 'scripts'), (Join-Path $tmp 'drive') | Out-Null
+    Copy-Item (Join-Path $raiz 'scripts/bot.ps1') (Join-Path $tmp 'scripts')
+    [IO.File]::WriteAllText((Join-Path $tmp 'config.env'), "SYNC_DIR=$(Join-Path $tmp 'drive')")
+    $arquivo = Join-Path $tmp 'drive/jogadores.txt'
+    $antes = "# lista`nDono op`r`nantigo # amigo`nUltimo"
+    [IO.File]::WriteAllText($arquivo, $antes)
+    $login = '[Server thread/INFO] [net.minecraft.server.network.ServerLoginPacketListenerImpl/]: Disconnecting'
+    $nao = 'You are not white-listed on this server!'
+    $logTeste = Join-Path $tmp 'log'
+    [IO.File]::WriteAllLines($logTeste, [string[]]@(
+        "[15dez.2026 20:00:00.000] $login Novo_1 (/127.0.0.1:1): $nao"
+        "[15dez.2026 20:00:01.000] $login dono (/[::1]:2): $nao"
+        "[15dez.2026 20:00:02.000] $login Antigo (/[::1]:2): $nao"
+        "[15dez.2026 20:00:03.000] $login Novo_2 (/127.0.0.1:1): $nao"
+        "[15dez.2026 20:00:04.000] $login Novo_1 (/127.0.0.1:1): $nao"
+        "[15dez.2026 20:00:05.000] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: <Dono> $login Falso (/1): $nao"
+    ))
+    $env:BOT_TESTE = '1'
+    . (Join-Path $tmp 'scripts/bot.ps1')
+    Confere 'recusados: sem repetir, sem quem esta na lista, sem chat' 'Novo_1,Novo_2' (Ler-Recusado $logTeste)
+    Liberar-Aprovado 'Novo_1,Novo_2 sem-original,dono sem-original,Mau op,$(x),ab'
+    Confere 'aprovados no fim, lista de antes igual' "$antes`r`nNovo_1`r`nNovo_2 sem-original`r`n" ([IO.File]::ReadAllText($arquivo))
+    Confere 'aprovado sai dos recusados' '' (Ler-Recusado $logTeste)
+    Liberar-Aprovado ''
+    Confere 'resposta vazia nao muda a lista' 6 (@(Get-Content $arquivo).Count)
+
+    # Troca de host: so com ASSUMIR=1 e memoria; na queda, so com o tunel sem servidor.
+    function Memoria-Livre { $script:livre }
+    function Codigo-Tunel { $script:codigo }
+    $script:livre = 8192
+    Confere 'sem ASSUMIR nao se oferece' '0' "$(Pode-Assumir @{ RAM = '6G' })"
+    Confere 'com memoria se oferece' '1' "$(Pode-Assumir @{ RAM = '6G'; ASSUMIR = '1' })"
+    $script:livre = 8191
+    Confere 'sem memoria nao se oferece' '0' "$(Pode-Assumir @{ RAM = '6G'; ASSUMIR = '1' })"
+    Confere 'RAM em MB' '1' "$(Pode-Assumir @{ RAM = '4096M'; ASSUMIR = '1' })"
+    Confere 'fechou: espera o mundo' '-Esperar' "$(Opcao-Troca 'assumir')"
+    $script:codigo = '530'; Confere 'caiu: resgata' '-Resgatar' "$(Opcao-Troca 'resgatar')"
+    $script:codigo = '101'; Confere 'host antigo voltou: nao abre' '' "$(Opcao-Troca 'resgatar')"
+    $script:codigo = '000'; Confere 'sem internet: nao abre' '' "$(Opcao-Troca 'resgatar')"
+} finally {
+    Remove-Item Env:BOT_TESTE -ErrorAction SilentlyContinue
+    Remove-Item -Recurse -Force $tmp -ErrorAction SilentlyContinue
+}
+if ($script:falhou) { exit 1 }

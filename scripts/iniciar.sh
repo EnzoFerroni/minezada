@@ -1,8 +1,9 @@
 #!/usr/bin/env bash
 # Faz tudo para hospedar: atualiza o repo, instala Java, cria config.env, instala/atualiza o pack,
 # puxa o mundo da pasta sincronizada, liga os tuneis (Cloudflare e playit), roda e devolve o mundo.
-# Uso: ./iniciar.command (Mac, duplo clique) ou ./scripts/iniciar.sh [--forcar] [--sem-github] [--assumir | --esperar] [--auto]
+# Uso: ./iniciar.command (Mac, duplo clique) ou ./scripts/iniciar.sh [--forcar] [--sem-github] [--assumir | --esperar | --resgatar] [--auto]
 # --assumir: pede para o host atual desligar e assume quando o mundo chegar. --esperar: assume quando ele desligar.
+# --resgatar: o host atual caiu; assume so se a copia mais nova do mundo baixar inteira. Nunca usa o mundo daqui.
 # --sem-github: usa so o Drive, para voltar a um mundo antigo de proposito.
 set -euo pipefail
 
@@ -12,9 +13,10 @@ main() {
   server="$root/server"
   tools="$root/tools"
   eu="$(hostname -s)"
-  forcar=0; sem_github=0; assumir=0; esperar=0; auto=0
+  forcar=0; sem_github=0; assumir=0; esperar=0; resgatar=0; auto=0
   case " $* " in *" --assumir "*) assumir=1 ;; esac
   case " $* " in *" --esperar "*) esperar=1 ;; esac
+  case " $* " in *" --resgatar "*) resgatar=1 ;; esac
   case " $* " in *" --forcar "*) forcar=1 ;; esac
   case " $* " in *" --sem-github "*) sem_github=1 ;; esac
   # --auto: sem perguntas, para o bot do Discord (scripts/bot.sh).
@@ -119,19 +121,23 @@ main() {
     esac
     lock="$SYNC_DIR/host.lock"
     estado="$SYNC_DIR/mundo.tar.gz"
+    preparar_rclone || true
     [ $((assumir + esperar)) -eq 0 ] || esperar_entrega $assumir
     dono=""; [ -f "$lock" ] && dono="$(tr -d '[:space:]' < "$lock")"
-    if [ -n "$dono" ] && [ "$dono" != "$eu" ] && [ $forcar -eq 0 ]; then
+    conferir_dono
+    if [ -n "$dono" ] && [ "$dono" != "$eu" ] && [ $((forcar + resgatar)) -eq 0 ]; then
       die "Servidor ja esta ativo em '$dono'. Se tiver certeza que nao esta, rode com --forcar."
     fi
     [ $forcar -eq 1 ] || conferir_espaco "$server" "$SYNC_DIR"
     # Trava ja era desta maquina = ultima sessao caiu sem enviar; o mundo local e o mais novo.
     origem=""
-    preparar_rclone || true
     if [ "$dono" != "$eu" ]; then
+      [ $resgatar -eq 0 ] || [ ${#rc[@]} -gt 0 ] || die "Sem o rclone nao sei qual e a copia mais nova do mundo. Nao abri."
       if [ ${#rc[@]} -gt 0 ] && ! baixar_rclone; then
+        [ $resgatar -eq 0 ] || die "O mundo mais novo nao baixou. Nao abri, para nao voltar a um mundo antigo."
         echo "AVISO: o rclone nao baixou o mundo; uso a pasta do app do Drive." >&2; rc=()
       fi
+      [ $resgatar -eq 0 ] || [ -f "$server/.espelho/mundo.lista" ] || die "A copia do mundo no Drive nao esta inteira. Nao abri."
       escolher_mundo
       [ -n "$origem" ] || [ ! -d "$server/world" ] || [ $forcar -eq 1 ] \
         || die "Nenhum mundo na pasta do Drive, e o desta maquina pode ser antigo. Espere o Drive sincronizar. Para usar o daqui mesmo assim: --forcar."
@@ -186,6 +192,11 @@ main() {
   [ -n "$cf_pid$tunel_pid" ] || echo "AVISO: nenhum tunel conectou: so esta maquina consegue entrar (localhost)." >&2
   trap 'kill $tunel_pid $cf_pid 2>/dev/null || true' EXIT
 
+# Fica no Drive depois de fechar: quem abriu antes e volta sem internet ve que outro ja jogou (trava_alheia).
+if [ -n "$SYNC_DIR" ]; then
+  { echo "$eu" > "$SYNC_DIR/ultimo-host.txt"; } 2>/dev/null || echo "AVISO: nao gravei o ultimo-host.txt na pasta do Drive." >&2
+  marcar_aberto
+fi
 echo "Iniciando servidor com $RAM de RAM. Para desligar e salvar: digite 'stop', aperte Ctrl+C ou feche esta janela."
   # Flags do Aikar: coleta de lixo G1 ajustada para servidor de Minecraft (menos travadas).
   flags="-XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:+AlwaysPreTouch -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M -XX:G1ReservePercent=20 -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:InitiatingHeapOccupancyPercent=15 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1"
@@ -337,13 +348,81 @@ pausar_gravacao() {
   return 1
 }
 
+# Outro host assumiu (--forcar) enquanto esta maquina estava sem internet: o mundo bom agora e o dele, e o daqui nao pode
+# ir por cima. Se ele ja fechou, a trava sumiu, mas o ultimo-host.txt continua com o nome dele. Deixa o nome em $outro;
+# falha se ninguem assumiu. Sem echo nem $(): no bash 3.2 do
+# macOS, um echo que falhou no console (servidor ja fechado) sai dentro do $() seguinte e estraga o nome.
+# Por ultimo confere no remoto, que nao depende de o app do Drive ter sincronizado.
+trava_alheia() {
+  local f visto=""
+  for f in host.lock ultimo-host.txt; do
+    outro=""
+    { read -r outro < "${SYNC_DIR:-/nada}/$f"; } 2>/dev/null || true
+    outro="${outro//[[:space:]]/}"
+    [ -z "$outro" ] || [ "$outro" = "$eu" ] || return 0
+  done
+  outro=""
+  { read -r visto < "$server/.dono-visto"; } 2>/dev/null || true
+  [ "$visto" != "?" ] && ler_dono && [ -n "$dono_remoto" ] && [ "$dono_remoto" != "$visto" ] || return 1
+  [ "${dono_remoto%% *}" != "$eu" ] || return 1
+  outro="${dono_remoto%% *}"
+}
+
+# Dono do mundo no remoto do rclone, em minezada-mundo-dono.txt: "nome aberto id" ou "nome fechado id". Fica ao lado da
+# pasta do mundo porque o rclone nao ve o host.lock (escopo drive.file) e o sync apagaria um arquivo dentro dela.
+# server/.dono-visto guarda a linha do remoto quando esta maquina abriu; "?" = nao deu para saber, e ai so vale a pasta do app.
+# ler_dono preenche dono_remoto (vazio = ninguem gravou ainda); falha sem rclone ou sem internet. Le por arquivo, nao
+# por $(), pelo mesmo motivo do trava_alheia.
+ler_dono() {
+  local r=0
+  dono_remoto=""
+  [ ${#rc[@]} -gt 0 ] || return 1
+  "${rc[@]}" --contimeout 5s --timeout 10s --retries 1 --low-level-retries 2 \
+    cat "${MUNDO_REMOTO:-minezada:minezada-mundo}-dono.txt" > "$server/.dono-lido" 2>/dev/null || r=$?
+  # 3 e 4 = o arquivo nao existe.
+  case $r in 0) read -r dono_remoto < "$server/.dono-lido" || true ;; 3 | 4) ;; *) return 1 ;; esac
+}
+
+# gravar_dono aberto | fechado. O id muda a cada abertura.
+gravar_dono() {
+  [ ${#rc[@]} -gt 0 ] || return 1
+  [ "$1" = fechado ] || sessao="$(date +%s)-$$"
+  echo "$eu $1 ${sessao:-0}" > "$server/.dono-novo"
+  "${rc[@]}" --contimeout 5s --timeout 10s --ignore-times \
+    copyto "$server/.dono-novo" "${MUNDO_REMOTO:-minezada:minezada-mundo}-dono.txt" 2>/dev/null
+}
+
+marcar_aberto() {
+  if gravar_dono aberto; then cp "$server/.dono-novo" "$server/.dono-visto"; return 0; fi
+  [ ${#rc[@]} -eq 0 ] || echo "AVISO: nao gravei no Drive que o servidor abriu aqui." >&2
+  if ler_dono; then echo "$dono_remoto" > "$server/.dono-visto"; else echo "?" > "$server/.dono-visto"; fi
+}
+
+# Na abertura, corrige $dono (lido do host.lock) pelo remoto: a pasta do app pode estar atrasada.
+conferir_dono() {
+  local nome estado visto=""
+  [ ${#rc[@]} -gt 0 ] || return 0
+  if ! ler_dono; then
+    echo "AVISO: sem resposta do Drive. Nao conferi se outro host assumiu; uso a trava da pasta do app." >&2; return 0
+  fi
+  nome="${dono_remoto%% *}"; estado="${dono_remoto#* }"; estado="${estado%% *}"
+  [ -n "$nome" ] && [ "$nome" != "$eu" ] || return 0
+  if [ "$dono" = "$eu" ]; then
+    { read -r visto < "$server/.dono-visto"; } 2>/dev/null || true
+    [ "$visto" != "?" ] && [ "$visto" != "$dono_remoto" ] || return 0
+    echo "AVISO: '$nome' assumiu o servidor depois da queda daqui. O mundo desta maquina e antigo e nao vai ser usado." >&2
+    dono=""
+  fi
+  [ "$estado" != aberto ] || dono="$nome"
+}
+
 # Copia da sessao em server/.espelho: so o que mudou. Com rclone, sobe para o Drive a no maximo 2 MB/s, para nao tomar
 # a internet de quem esta jogando. Se a maquina cair, o iniciar recupera daqui o que estragou.
 copia_da_sessao() {
   local ok=1
   pausar_gravacao && "${JAVA:-java}" "$(dirname "${BASH_SOURCE[0]}")/MundoDrive.java" enviar "$server" "$server/.espelho" > /dev/null && ok=0
   echo "save-on" >&4 2>/dev/null || true
-  [ $ok -eq 0 ] && [ ${#rc[@]} -gt 0 ] || return 0
+  [ $ok -eq 0 ] && [ ${#rc[@]} -gt 0 ] && ! trava_alheia || return 0
   enviar_rclone --bwlimit 2M > /dev/null 2>&1 || true
 }
 
@@ -351,7 +430,7 @@ copia_da_sessao() {
 # da sessao atualizou ha poucos minutos: nao pausa a gravacao. So para o GitHub: copias no Drive enchiam a lixeira dele.
 # Se a maquina cair, o proximo host baixa de la. Sem segredos/github.txt no Drive, nada.
 foto_do_mundo() {
-  [ -n "${SYNC_DIR:-}" ] && [ -f "$SYNC_DIR/segredos/github.txt" ] && [ -f "$server/.espelho/mundo.lista" ] || return 0
+  [ -n "${SYNC_DIR:-}" ] && [ -f "$SYNC_DIR/segredos/github.txt" ] && [ -f "$server/.espelho/mundo.lista" ] && ! trava_alheia || return 0
   "${JAVA:-java}" "$(dirname "${BASH_SOURCE[0]}")/MundoGithub.java" "$server/.espelho" "$SYNC_DIR" > /dev/null || true
 }
 
@@ -408,7 +487,8 @@ esperar_entrega() {
   echo "Esperando o mundo chegar. Pode deixar esta janela aberta."
   fim=$(($(date +%s) + ${limite_entrega:-1200}))
   while [ "$(date +%s)" -lt "$fim" ]; do
-    if [ ! -f "$lock" ]; then
+    # Sem a trava na pasta do app, o remoto ainda pode dizer que o outro esta aberto (app atrasado).
+    if [ ! -f "$lock" ] && ! { ler_dono && [ "${dono_remoto%% *}" != "$eu" ] && [[ "$dono_remoto" = *" aberto "* ]]; }; then
       [ -f "$soma" ] || return 0
       quer="$(tr -d '[:space:]' < "$soma" | tr 'A-F' 'a-f')"
       [ "$(sha256 "$estado" 2>/dev/null)" != "$quer" ] || return 0
@@ -500,21 +580,32 @@ baixar_rclone() {
 
 # Sobe o espelho local para minezada-mundo: obj/ novos, depois a lista e so entao apaga os velhos (sem lixeira). Nessa
 # ordem, uma queda no meio do envio deixa no Drive o mundo de antes ou o novo, nunca uma lista com arquivo faltando.
+# Confere o dono de novo antes da lista: a internet pode ter voltado no meio do envio.
 # Argumentos: opcoes a mais do rclone.
 enviar_rclone() {
   local esp="$server/.espelho" remoto="${MUNDO_REMOTO:-minezada:minezada-mundo}"
   "${rc[@]}" "$@" copy "$esp/mundo" "$remoto" --exclude /mundo.lista \
+    && ! trava_alheia \
     && "${rc[@]}" "$@" copyto "$esp/mundo.lista" "$remoto/mundo.lista" \
     && "${rc[@]}" "$@" sync "$esp/mundo" "$remoto" --exclude /mundo.lista
+}
+
+# Outro host assumiu ($outro): o mundo daqui fica guardado, sem envio.
+guardar_conflito() {
+  local guardado
+  guardado="$server/world.conflito-$(date +%Y%m%d-%H%M%S)"
+  mv "$server/world" "$guardado"
+  echo "AVISO: '$outro' assumiu o servidor. O mundo daqui nao foi enviado, para nao apagar o dele. Guardei em $guardado" >&2
 }
 
 # Envia o mundo para o espelho (so o que mudou; MundoDrive.java) e libera a trava. Com rclone, o espelho fica em
 # server/.espelho e sobe pela API; sem ele (ou se falhar), vai para a pasta do app do Drive como antes.
 enviar_mundo() {
-  local ok=0 drive
+  local ok=0 drive outro
   drive="$(dirname "${BASH_SOURCE[0]}")/MundoDrive.java"
   mkdir -p "$server/logs"
   [ -z "${foto_pid:-}" ] || medir "espera da copia em andamento" wait "$foto_pid" 2>/dev/null || true
+  if trava_alheia; then guardar_conflito; return 0; fi
   if [ ${#rc[@]} -gt 0 ]; then
     echo "Enviando mundo para o Drive (rclone)..."
     if medir "copia para o espelho" "${JAVA:-java}" "$drive" enviar "$server" "$server/.espelho" && medir "envio ao Drive" enviar_rclone; then
@@ -522,6 +613,7 @@ enviar_mundo() {
       # O espelho antigo do app do Drive sai: a copia certa agora e a minezada-mundo.
       rm -rf "$SYNC_DIR/mundo" "$SYNC_DIR/mundo.lista" "$SYNC_DIR/mundo.sha256"
     else
+      if trava_alheia; then guardar_conflito; return 0; fi
       echo "AVISO: o rclone falhou; enviando pela pasta do app do Drive." >&2
     fi
   fi
@@ -533,6 +625,9 @@ enviar_mundo() {
     [ ! -f "$SYNC_DIR/mundo.tar.gz" ] \
       || mv -f "$SYNC_DIR/mundo.tar.gz" "$SYNC_DIR/backups/mundo-$(date -r "$SYNC_DIR/mundo.tar.gz" +%Y%m%d-%H%M).tar.gz"
     rm -f "$SYNC_DIR/backups/sessao-atual.tar.gz"
+    # Antes da trava: quem espera a trava sumir ja encontra o remoto fechado.
+    [ ${#rc[@]} -eq 0 ] || gravar_dono fechado \
+      || echo "AVISO: nao gravei no Drive que o servidor fechou. Se outro host disser que '$eu' esta ativo, abra nele com --forcar." >&2
     rm -f "$SYNC_DIR/host.lock"
     echo "Pronto. Outro host ja pode iniciar."
     # Depois da trava: ao GitHub vai so o que mudou desde a copia completa do dia. Sem rclone, o server/.espelho ainda

@@ -203,6 +203,10 @@ Ela instala o que faltar, pede o desligamento, espera o mundo chegar inteiro pel
 o tempo de salvar, subir e baixar o mundo, que depende da internet das duas. Com `--esperar` / `-Esperar` ela não pede
 nada: fica de prontidão e assume quando você der `stop` na outra.
 
+**Pelo Discord:** ponha `ASSUMIR=1` no `config.env` das máquinas que podem assumir. Quando o servidor fecha ou cai com
+gente jogando, o bot pergunta no privado do dono se deve abrir em outra, e um toque basta. Depois de uma queda o mundo
+volta da última cópia da sessão, e o que foi feito depois dela se perde. Detalhes em [bot](bot.md).
+
 ## Servidor vazio
 
 Sem ninguém jogando por 30 minutos, o `iniciar` desliga o servidor sozinho: salva, envia o mundo e solta a trava,
@@ -215,6 +219,8 @@ pré-gerar o mundo).
 - Máquina caiu sem `stop`? Rode de novo nela: o mundo local é conferido, reparado se preciso e enviado no próximo `stop`.
 - Só use `iniciar.bat -Forcar` / `iniciar.command --forcar` em outra máquina se a original não tiver
   volta (perde o que mudou desde a última cópia que subiu: uns 10 minutos com o rclone, 30 sem ele).
+- A original voltou depois disso, ainda com o servidor aberto? Ao fechar, ela vê que a trava é de outra máquina, não envia o
+  mundo e guarda o dela em `server/world.conflito-<data>`.
 
 ## Segurança
 

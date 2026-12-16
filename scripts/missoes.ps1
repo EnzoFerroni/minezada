@@ -11,6 +11,7 @@
 # da anterior. O livro e desenhado em arvore a partir disso. Texto aceita cores do jogo (&e amarelo, &a verde, &b azul, &c vermelho, &l negrito,
 # &r volta ao normal) e "{@pagebreak}" sozinho em uma linha para comecar outra pagina. mod = slug (ou lista) do mods.txt que a missao
 # ensina, para missao sem id do mod (teclas, mecanicas); conta na cobertura em docs/missoes.md.
+# id = nome antigo (missao: 'Capitulo > Missao'; capitulo: 'Capitulo') de quem mudou de nome ou de lugar: mantem o progresso. era (no capitulo) vale no lugar de $eraDe.
 # livro = id de um livro do Patchouli (ex.: 'mysticalagriculture:guide'), com p = 'patchouli:guide_book': o premio vem como aquele livro.
 # Este arquivo tem BOM (UTF-8): os textos podem ter acento.
 # Recusa (e o CI falha) item sem nome ou modelo, titulo ou descricao vazia, titulo repetido, missao em cima de outra
@@ -21,10 +22,11 @@ $destino = Join-Path $root 'server-config/config/ftbquests/quests'
 
 # Grupos da lateral do livro, nesta ordem.
 $grupos = @(
-    @{ t = 'Começo'; icone = 'minecraft:oak_sapling' }
-    @{ t = 'Tecnologia'; icone = 'create:cogwheel' }
-    @{ t = 'Dimensões'; icone = 'minecraft:ender_eye' }
-    @{ t = 'Aventura'; icone = 'minecraft:iron_sword' }
+    @{ t = 'Era da Madeira'; icone = 'minecraft:oak_log' }
+    @{ t = 'Era do Ferro'; icone = 'minecraft:iron_ingot' }
+    @{ t = 'Era do Diamante'; icone = 'minecraft:diamond' }
+    @{ t = 'Era do Nether'; icone = 'minecraft:netherite_ingot' }
+    @{ t = 'Era do End'; icone = 'minecraft:ender_eye' }
     @{ t = 'Museu'; icone = 'minecraft:item_frame' }
 )
 
@@ -33,20 +35,11 @@ $grupos = @(
 $eraXp = @{ 1 = 15; 2 = 30; 3 = 60; 4 = 100; 5 = 150 }
 . (Join-Path $PSScriptRoot 'livro-premios.ps1')
 $eraNome = @{ 1 = 'Era da madeira'; 2 = 'Era do ferro'; 3 = 'Era do diamante'; 4 = 'Era do Nether'; 5 = 'Era do End' }
-$eraDe = @{
-    'Nunca joguei Minecraft' = 1; 'Primeiros passos' = 1; 'Configurar o jogo' = 1; 'Jogar junto' = 1; 'Mochila e baús' = 1
-    'Cozinha e fazenda 1: o básico' = 1; 'Cozinha e fazenda 2: receitas e armários' = 1; 'Cozinha e fazenda 3: vinho, sushi e pesca' = 1; 'Pesca 2: anzóis e tesouros' = 2; 'Construir' = 1; 'Construir 2: enfeites e blocos' = 1; 'Decorar 1: móveis e interior' = 1; 'Decorar 2: telhados, janelas e vidros' = 1; 'Decorar 3: portas, pontes e gadgets' = 1; 'Decorar 4: cercas, luzes e festas' = 1; 'Animais' = 1; 'Bichos do mundo 1: domar e caçar' = 1; 'Bichos do mundo 2: monstros e perigos' = 1; 'Utilidades 1: mineração e ajudas' = 2; 'Utilidades 2: trocas, vilas e música' = 2; 'Explorar' = 1
-    'Create 1: o básico' = 2; 'Create 2: primeiras máquinas' = 2; 'Create 3: era do latão' = 3; 'Create 4: fluidos e vapor' = 3
-    'Create 5: trens' = 3; 'Create 6: logística' = 4; 'Create: ferramentas' = 3; 'Create: energia' = 3; 'Create: addons' = 3; 'Create: viagem e motores' = 3
-    'Mekanism 1: começo' = 3; 'Mekanism 2: processar minério' = 3; 'Mekanism 3: avançado' = 4; 'Mekanism 4: geradores' = 4; 'Mekanism 5: reatores' = 4; 'Tinkers 1: ferramentas' = 2; 'Tinkers 2: Nether e slime' = 4; 'Create: encantamento' = 3; 'Create: minério' = 3; 'Create: Connected' = 3; 'Create: Dreams and Desires' = 3; 'Create: decoração' = 2; 'Create: trens extras' = 3; 'Create: Aeronautics' = 4
-    'Agricultura mística' = 3; 'Agricultura mística 2: addons' = 4; 'Cozinha e fazenda 4: queijo, Nether e bebidas' = 2; 'Bichos em um bloco' = 2; 'Fornalhas' = 2
-    'Dimensões' = 3; 'Aether' = 3; 'Twilight Forest' = 3; 'Undergarden' = 3; 'Espaço' = 4; 'Espaço: outros planetas' = 5; 'Deep Aether' = 4; 'Twilight Forest 2: torres e gelo' = 4
-    'Masmorras e tesouros' = 2; 'Pelo mundo' = 2; 'Grandes estruturas' = 3; 'Nether e End' = 4; 'Caçador de chefes' = 4
-    'Volta ao mundo' = 3; 'Comece aqui' = 1; 'Desafios' = 4; 'Colecionador' = 4; 'Estrela da Minezada' = 5
-}
+$eraDe = @{}
 
 # Um arquivo por capitulo em scripts/livro/<grupo>/; a ordem do nome e a ordem no livro.
 $capitulos = @(Get-ChildItem (Join-Path $PSScriptRoot 'livro') -Recurse -Filter *.ps1 | Sort-Object FullName | ForEach-Object { . $_.FullName })
+foreach ($c in $capitulos) { if ($c['era']) { $eraDe[$c.t] = $c['era'] } }
 
 # Confere os ids nos jars do pack (tools/jars, baixados pelo montar-pack): item que nao existe deixaria a missao
 # impossivel. Ids do Minecraft (minecraft:) ficam de fora. Sem tools/jars, avisa e segue.
@@ -194,6 +187,8 @@ $md5 = [Security.Cryptography.MD5]::Create()
 function Sem($s) { -join ($s.Normalize([Text.NormalizationForm]::FormD).ToCharArray() | Where-Object { [Globalization.CharUnicodeInfo]::GetUnicodeCategory($_) -ne 'NonSpacingMark' }) }
 # Primeiro byte abaixo de 0x80: id que comeca com 8 a F vira numero negativo e o jogo nao acha o texto dele no lang.
 function Id($s) { $h = $md5.ComputeHash([Text.Encoding]::UTF8.GetBytes((Sem $s)))[0..7]; $h[0] = $h[0] -band 0x7F; -join ($h | ForEach-Object { $_.ToString('X2') }) }
+# Missao ou capitulo que mudou de nome ou de lugar leva id = o nome antigo (missao: 'Capitulo > Missao'), para o progresso continuar valendo.
+function IdMissao($c, $m) { if ($m['id']) { Id ("missao/" + ($m['id'] -replace ' > ', '/')) } else { Id "missao/$($c.t)/$($m.t)" } }
 function Txt($s) { '"' + $s.Replace('\', '\\').Replace('"', '\"') + '"' }
 
 $utf8 = New-Object Text.UTF8Encoding $false
@@ -221,7 +216,8 @@ foreach ($c in $capitulos) {
 }
 # Ligacao entre capitulos: 'Capitulo > Missao' em depois (dependencia de outro capitulo, sem linha no desenho)
 # ou em link (no que mostra a missao do outro capitulo e abre ela ao clicar; sempre folha).
-$todas = @{}; foreach ($c in $capitulos) { foreach ($m in $c.m) { if (-not $m['link']) { $todas["$($c.t) > $($m.t)"] = Id "missao/$($c.t)/$($m.t)" } } }
+$todas = @{}; foreach ($c in $capitulos) { foreach ($m in $c.m) { if (-not $m['link']) { $todas["$($c.t) > $($m.t)"] = IdMissao $c $m } } }
+$idDe = @{}; foreach ($c in $capitulos) { foreach ($m in $c.m) { if (-not $m['link']) { $i = IdMissao $c $m; if ($idDe[$i]) { $erros += "$($c.t): '$($m.t)' tem o mesmo id de '$($idDe[$i])'" }; $idDe[$i] = "$($c.t) > $($m.t)" } } }
 foreach ($c in $capitulos) { if (-not $eraDe.ContainsKey($c.t)) { throw "Capitulo $($c.t) sem era em `$eraDe" } }
 foreach ($k in $eraDe.Keys) { if (-not ($capitulos | Where-Object { $_.t -eq $k })) { throw "`$eraDe tem '$k', que nao e capitulo" } }
 function Tarefa($t, $tid) {
@@ -240,7 +236,7 @@ function Tarefa($t, $tid) {
 }
 $ordem = 0; $sacolasUsadas = New-Object 'Collections.Generic.SortedSet[string]' ([StringComparer]::Ordinal)
 foreach ($c in $capitulos) {
-    $cid = Id "capitulo/$($c.t)"; $nome = ((Sem $c.t).ToLower() -replace '[^a-z0-9]+', '_').Trim('_')
+    $cid = Id "capitulo/$(if ($c['id']) { $c['id'] } else { $c.t })"; $nome = ((Sem $c.t).ToLower() -replace '[^a-z0-9]+', '_').Trim('_')
     if ($c['g'] -and -not $gids[$c['g']]) { throw "Capitulo $($c.t): grupo '$($c['g'])' nao esta em `$grupos" }
     $grupo = if ($c['g']) { $gids[$c['g']] } else { '' }
     $temaCap = $temaPorGrupo[$c['g']]; foreach ($r in $temaPorTitulo) { if ($c.t -match $r[0]) { $temaCap = $r[1]; break } }
@@ -252,7 +248,7 @@ foreach ($c in $capitulos) {
     # segue o primeiro. Soltas (sem dependencia) ficam em grade embaixo da arvore.
     $qs = @(); $antT = $null; $tit = @{}; $paisDe = @{}; $prof = @{}; $posY = @{}; $filhos = @{}; $raizes = @(); $links = New-Object Collections.Generic.HashSet[string]
     foreach ($m in $c.m) {
-        $qid = Id "missao/$($c.t)/$($m.t)"
+        $qid = IdMissao $c $m
         $tarefa = if ($m['tarefas']) { $i = 0; (@($m['tarefas']) | ForEach-Object { Tarefa $_ (Id "tarefa/$qid/$(($i++))") }) -join ', ' } else { Tarefa $m (Id "tarefa/$qid") }
         $era = if ($eraDe.ContainsKey($c.t)) { $eraDe[$c.t] } else { 2 }
         $xp = if ($m['xp']) { $m['xp'] } elseif ($m['marco']) { 5 * $eraXp[$era] } else { $eraXp[$era] }

@@ -1,0 +1,122 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "essencia_avancada"
+	group: "7CC142C1A4DD18F1"
+	icon: { id: "mysticalagradditions:insanium_essence" }
+	id: "193C01CF2B81EF8E"
+	order_index: 46
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1596320769463733"
+			rewards: [{ id: "19984D7EAF52826B", type: "xp", xp: 500 }, { id: "1913938AFC33FFBE", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "629C3668A0EBA5BB", item: { count: 2, id: "mysticalagriculture:inferium_farmland" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "42DB81AD0EFF302F", type: "checkmark" }]
+			x: 0d
+			y: 3d
+		}
+		{
+			dependencies: ["1596320769463733"]
+			id: "297C7628AC184CD5"
+			rewards: [{ id: "7C6381A95F476F8A", type: "xp", xp: 500 }, { id: "3F8C9DEBBF67647D", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "2086F1CC594B4417", item: { count: 16, id: "mysticalagriculture:inferium_essence" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "44F8F5A5203830EF", type: "checkmark" }]
+			x: 2d
+			y: 1.5d
+		}
+		{
+			dependencies: ["297C7628AC184CD5"]
+			id: "3BFCEC578D56343D"
+			rewards: [{ id: "27319468CC6EF97C", type: "xp", xp: 100 }]
+			tasks: [{ id: "6F073D3203231D97", type: "checkmark" }]
+			x: 4d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1596320769463733"]
+			id: "47915F3DB52AA9A0"
+			rewards: [{ id: "7493AA81CBB6D255", type: "xp", xp: 100 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "62FFFB62FA77D852", item: { count: 1, id: "mysticalagradditions:inferium_paxel" }, type: "item" }]
+			x: 2d
+			y: 0d
+		}
+		{
+			dependencies: ["1596320769463733"]
+			id: "67572E5C5FBB82ED"
+			rewards: [{ id: "2408D95BA564A583", type: "xp", xp: 100 }, { id: "5C1309528D387A97", item: { count: 1, id: "farmersdelight:pie_crust" }, type: "item" }]
+			tasks: [{ id: "4382435161B00BE1", item: { count: 1, id: "mysticaldelight:inferium_knife" }, type: "item" }]
+			x: 2d
+			y: 3d
+		}
+		{
+			dependencies: ["67572E5C5FBB82ED"]
+			id: "3692A708A74BA96E"
+			rewards: [{ id: "54E551A75387AF9C", type: "xp", xp: 100 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "0BB861E026018F42", item: { count: 1, id: "mysticaldelight:crop_agglomeratio" }, type: "item" }]
+			x: 4d
+			y: 3d
+		}
+		{
+			dependencies: ["1596320769463733"]
+			id: "0B7F5A0DFC24936B"
+			rewards: [{ id: "67BEDFEF90876A0B", type: "xp", xp: 500 }, { id: "250DD4537335039E", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "70C17BEF7D74E41C", item: { count: 1, id: "matc:prudentium_crystal" }, type: "item" }]
+			x: 2d
+			y: 5.25d
+		}
+		{
+			dependencies: ["0B7F5A0DFC24936B"]
+			id: "7CA54DE098F561E7"
+			rewards: [{ id: "04BEFCC6C88D29B1", type: "xp", xp: 100 }]
+			tasks: [{ id: "2851747B5E451A0A", item: { count: 1, id: "matc:supremium_crystal" }, type: "item" }]
+			x: 4d
+			y: 5.25d
+		}
+		{
+			dependencies: ["7CA54DE098F561E7"]
+			id: "711259CAD7887B2E"
+			rewards: [{ id: "3665747F3258B3A2", type: "xp", xp: 500 }, { id: "36D68FF686CED2AE", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_comum_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "1B46C8BA64335B16", item: { count: 1, id: "minecraft:diamond_block" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "0AE62F495F3EA165", item: { count: 1, id: "mysticalagradditions:insanium_essence" }, type: "item" }]
+			x: 6d
+			y: 5.25d
+		}
+		{
+			dependencies: ["711259CAD7887B2E"]
+			id: "5C649CCB5A70EC5E"
+			rewards: [{ id: "397DC8394D3FA2E2", type: "xp", xp: 100 }, { id: "657B7632123F1EBB", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_epica_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "hexagon"
+			tasks: [{ id: "5F051EFAB56D399C", item: { count: 1, id: "mysticalagriculture:master_infusion_crystal" }, type: "item" }]
+			x: 8d
+			y: 4.5d
+		}
+		{
+			dependencies: ["711259CAD7887B2E"]
+			id: "48A57D974E62E656"
+			rewards: [{ id: "1F09DDAEBD80D7D8", type: "xp", xp: 100 }]
+			tasks: [{ id: "168217C006FA8861", item: { count: 1, id: "mysticalagradditions:insanium_farmland" }, type: "item" }]
+			x: 8d
+			y: 6d
+		}
+		{
+			dependencies: ["48A57D974E62E656"]
+			id: "10B73BC1465CD6B1"
+			rewards: [{ id: "381399F1F6067EDA", type: "xp", xp: 100 }, { id: "4B5CC7BE2C777CB3", item: { components: { "ftbquests:loot_crate": "minezada_cozinha_epica_4" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "hexagon"
+			optional: true
+			tasks: [{ id: "7E8C666273261B6E", item: { count: 1, id: "mysticalagradditions:nether_star_crux" }, type: "item" }]
+			x: 10d
+			y: 6d
+		}
+	]
+}

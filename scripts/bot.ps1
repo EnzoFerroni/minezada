@@ -12,6 +12,50 @@ if (-not $sync) { throw 'config.env sem SYNC_DIR.' }
 $log = Join-Path $root 'server\logs\bot.log'
 New-Item -ItemType Directory -Force (Split-Path $log) | Out-Null
 
+$lista = Join-Path $sync 'jogadores.txt'
+function Na-Lista($nick) { [bool](Select-String -Quiet -Pattern "^[^A-Za-z0-9_#]*$nick(\s|#|$)" -LiteralPath $lista) }
+# Nicks recusados pela whitelist nesta sessao do servidor e que nao estao no jogadores.txt (os 5 ultimos, com virgula).
+function Ler-Recusado($arquivo) {
+    if (-not (Test-Path -LiteralPath $lista)) { return '' }
+    $nicks = @(Select-String -LiteralPath $arquivo -ErrorAction SilentlyContinue -Pattern '^\[[^\]]*\] \[[^\]]*\] \[[^\]]*ServerLoginPacketListenerImpl[^\]]*\]: Disconnecting (\w{3,16}) \(.*\): You are not white-listed on this server!' |
+        ForEach-Object { $_.Matches[0].Groups[1].Value })
+    [array]::Reverse($nicks)
+    $vistos = @{}
+    (@($nicks | Where-Object { -not $vistos[$_] -and ($vistos[$_] = $true) -and -not (Na-Lista $_) }) | Select-Object -First 5) -join ','
+}
+# Grava no jogadores.txt quem o dono aprovou no Discord ("Nick" ou "Nick sem-original"). Nick que ja esta la nao muda.
+function Liberar-Aprovado($aprovados) {
+    if (-not $aprovados -or -not (Test-Path -LiteralPath $lista)) { return }
+    foreach ($linha in ($aprovados -split ',' | Where-Object { $_ -match '^[A-Za-z0-9_]{3,16}( sem-original)?$' })) {
+        if (Na-Lista ($linha -split ' ')[0]) { continue }
+        # Arquivo sem quebra no fim: o nick novo grudaria no ultimo. ASCII puro, entao o BOM e os acentos de antes ficam como estao.
+        $atual = [IO.File]::ReadAllText($lista)
+        [IO.File]::AppendAllText($lista, $(if ($atual -and -not $atual.EndsWith("`n")) { "`r`n" }) + "$linha`r`n")
+        Add-Content $log "$(Get-Date -Format s) aprovado no Discord: $linha"
+    }
+}
+# 101 = servidor aberto em algum lugar; 5xx = tunel sem servidor; outro = sem internet aqui.
+function Codigo-Tunel($url) {
+    & curl.exe -s -o NUL -m 8 --http1.1 -w '%{http_code}' -H 'Connection: Upgrade' -H 'Upgrade: websocket' -H 'Sec-WebSocket-Version: 13' -H "Sec-WebSocket-Key: $([Convert]::ToBase64String([guid]::NewGuid().ToByteArray()))" $url
+}
+
+function Memoria-Livre { [int]((Get-CimInstance Win32_OperatingSystem).FreePhysicalMemory / 1KB) }  # em MB
+
+# Esta maquina pode receber o servidor de outro host: ASSUMIR=1 no config.env e memoria para o servidor mais 2 GB.
+function Pode-Assumir($cfg) {
+    if ("$($cfg.ASSUMIR)" -ne '1') { return 0 }
+    $mb = if ($cfg.RAM -match '^(\d+)([GM])$') { [int]$Matches[1] * $(if ($Matches[2] -eq 'G') { 1024 } else { 1 }) } else { 6144 }
+    [int]((Memoria-Livre) -ge $mb + 2048)
+}
+
+# Opcao do iniciar.ps1 para a troca de host pedida no Discord; vazio = nao abre. Na queda, so com o tunel sem servidor:
+# o host antigo pode ter voltado depois da pergunta.
+function Opcao-Troca($acao) {
+    if ($acao -eq 'assumir') { '-Esperar' }
+    elseif ($acao -eq 'resgatar' -and "$(Codigo-Tunel $Tunel)" -match '^5\d\d$') { '-Resgatar' }
+}
+if ($env:BOT_TESTE) { return }
+
 # PC voltou de uma queda com a trava ainda em nome dele: a sessao caiu sem stop, entao reabre o servidor (uma vez so).
 # Espera 3 min para o Drive sincronizar a trava e so abre se o tunel disser que nao ha servidor em outra maquina.
 $ligado = Get-Date
@@ -25,7 +69,9 @@ while ($true) {
         $jogadores = -1
         # Pronto = o servidor terminou de abrir (a porta abre antes do mundo carregar).
         $pronto = $false
+        $fora = ''
         if ($rodando) {
+            $fora = Ler-Recusado (Join-Path $root 'server\logs\latest.log')
             $pronto = [bool](Select-String -Quiet -Pattern '\]: Done \(' (Join-Path $root 'server\logs\latest.log') -ErrorAction SilentlyContinue)
             $ult = Select-String -Pattern '\]: There are (\d+) of a max' (Join-Path $root 'server\logs\latest.log') -ErrorAction SilentlyContinue | Select-Object -Last 1
             # So vale resposta de ate 200 s (o list vem a cada 2 min; sem ele a contagem velha nao serve). Hora do log = hora local.
@@ -40,18 +86,27 @@ while ($true) {
             if ($trava -ne $env:COMPUTERNAME -or $rodando -or $abrindo) { $conferiuQueda = $true }
             else {
                 # 101 = servidor aberto em algum lugar; 5xx = tunel sem servidor; outro (sem internet): tenta na proxima volta.
-                $codigo = & curl.exe -s -o NUL -m 8 --http1.1 -w '%{http_code}' -H 'Connection: Upgrade' -H 'Upgrade: websocket' -H 'Sec-WebSocket-Version: 13' -H "Sec-WebSocket-Key: $([Convert]::ToBase64String([guid]::NewGuid().ToByteArray()))" $Tunel
+                $codigo = Codigo-Tunel $Tunel
                 if ($codigo -match '^(101|5\d\d)$') { $conferiuQueda = $true }
                 if ($codigo -match '^5\d\d$') {
                     Add-Content $log "$(Get-Date -Format s) a sessao caiu sem stop: reabrindo o servidor"
-                    Start-Process powershell -ArgumentList '-ExecutionPolicy', 'Bypass', '-File', (Join-Path $root 'scripts\iniciar.ps1'), '-Auto'
+                    Start-Process powershell -ArgumentList '-ExecutionPolicy', 'Bypass', '-File', "`"$root\scripts\iniciar.ps1`"", '-Auto'
                 }
             }
         }
-        $r = Invoke-RestMethod "$($seg.URL)/host?nome=pc&rodando=$([int]$rodando)&pronto=$([int]$pronto)&jogadores=$jogadores" -Headers @{ Authorization = "Bearer $($seg.HOST_TOKEN)" } -TimeoutSec 20
+        # Voltou de uma queda (trava ainda daqui): nos primeiros 10 min nao diz "fechado", senao o bot oferece a troca de host
+        # enquanto esta maquina reabre.
+        if (-not $rodando -and ((Get-Date) - $ligado).TotalMinutes -lt 10 -and "$(Get-Content (Join-Path $sync 'host.lock') -Raw -ErrorAction SilentlyContinue)".Trim() -eq $env:COMPUTERNAME) { Start-Sleep 30; continue }
+        $r = Invoke-RestMethod "$($seg.URL)/host?nome=pc&rodando=$([int]$rodando)&pronto=$([int]$pronto)&jogadores=$jogadores&fora=$fora&assumir=$(Pode-Assumir $cfg)" -Headers @{ Authorization = "Bearer $($seg.HOST_TOKEN)" } -TimeoutSec 20
+        Liberar-Aprovado $r.liberar
         if ($r.acao) { Add-Content $log "$(Get-Date -Format s) $($r.acao) pedido por $($r.quem)" }
         if ($r.acao -eq 'ligar' -and -not $rodando) {
-            Start-Process powershell -ArgumentList '-ExecutionPolicy', 'Bypass', '-File', (Join-Path $root 'scripts\iniciar.ps1'), '-Auto'
+            Start-Process powershell -ArgumentList '-ExecutionPolicy', 'Bypass', '-File', "`"$root\scripts\iniciar.ps1`"", '-Auto'
+        } elseif (-not $rodando -and $r.acao -in 'assumir', 'resgatar') {
+            $opcao = Opcao-Troca $r.acao
+            $abrindo = Get-CimInstance Win32_Process -Filter "Name='powershell.exe'" | Where-Object { $_.CommandLine -match 'iniciar\.ps1' }
+            if (-not $opcao -or $abrindo) { Add-Content $log "$(Get-Date -Format s) $($r.acao): nao abri (servidor ja aberto, abrindo ou sem internet)" }
+            else { Start-Process powershell -ArgumentList '-ExecutionPolicy', 'Bypass', '-File', "`"$root\scripts\iniciar.ps1`"", '-Auto', $opcao }
         } elseif ($rodando -and ($r.acao -eq 'forcar' -or ($r.acao -eq 'desligar' -and $jogadores -eq 0))) {
             Set-Content (Join-Path $sync 'pedido.txt') 'desligar'
         }

@@ -3,7 +3,7 @@
 # "ligar" abre o iniciar.sh --auto no Terminal; "desligar" (so com 0 jogadores) ou "forcar" (dono) grava pedido.txt no Drive.
 # Roda pelo LaunchAgent org.minezada.bot. Le URL e HOST_TOKEN de segredos/bot-host.txt.
 set -u
-root="$(cd "$(dirname "$0")/.." && pwd)"
+root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 porta="${1:-25565}"
 SYNC_DIR=""
 # shellcheck disable=SC1091
@@ -11,6 +11,55 @@ SYNC_DIR=""
 [ -n "$SYNC_DIR" ] || { echo "config.env sem SYNC_DIR." >&2; exit 1; }
 log="$root/server/logs/bot.log"
 mkdir -p "$(dirname "$log")"
+
+# Nicks recusados pela whitelist nesta sessao do servidor e que nao estao no jogadores.txt (os 5 ultimos, com virgula).
+recusados() {
+  local lista="$SYNC_DIR/jogadores.txt"
+  [ -f "$lista" ] || return 0
+  sed -nE 's/^\[[^]]*\] \[[^]]*\] \[[^]]*ServerLoginPacketListenerImpl[^]]*\]: Disconnecting ([A-Za-z0-9_]{3,16}) \(.*\): You are not white-listed on this server!.*/\1/p' "$1" 2>/dev/null \
+    | awk '{ a[NR] = $0 } END { for (i = NR; i > 0; i--) if (!v[tolower(a[i])]++) print a[i] }' \
+    | while read -r nick; do grep -qiE "^[^A-Za-z0-9_#]*$nick([[:space:]#]|\$)" "$lista" || echo "$nick"; done | head -5 | paste -sd, -
+}
+
+# Grava no jogadores.txt quem o dono aprovou no Discord ("Nick" ou "Nick sem-original"). Nick que ja esta la nao muda.
+liberar() {
+  local lista="$SYNC_DIR/jogadores.txt" linha
+  [ -f "$lista" ] || return 0
+  printf '%s\n' "$1" | tr ',' '\n' | grep -E '^[A-Za-z0-9_]{3,16}( sem-original)?$' | while read -r linha; do
+    grep -qiE "^[^A-Za-z0-9_#]*${linha%% *}([[:space:]#]|\$)" "$lista" && continue
+    # Arquivo sem quebra no fim: o nick novo grudaria no ultimo.
+    [ -z "$(tail -c 1 "$lista")" ] || echo >> "$lista"
+    echo "$linha" >> "$lista"
+    echo "$(date +%FT%T) aprovado no Discord: $linha" >> "$log"
+  done
+}
+memoria_livre_mb() {
+  if [ -r /proc/meminfo ]; then awk '/^MemAvailable/ { print int($2 / 1024) }' /proc/meminfo; return; fi
+  vm_stat | awk '/page size of/ { p = $8 } /^Pages (free|inactive|speculative|purgeable)/ { gsub(/\./, "", $NF); n += $NF } END { print int(n * p / 1048576) }'
+}
+
+# Esta maquina pode receber o servidor de outro host: ASSUMIR=1 no config.env e memoria para o servidor mais 2 GB.
+pode_assumir() {
+  local mb="${RAM:-6G}"
+  case "$mb" in *[Gg]) mb=$((${mb%?} * 1024)) ;; *[Mm]) mb="${mb%?}" ;; esac
+  if [ "${ASSUMIR:-0}" = 1 ] && [ "$(memoria_livre_mb)" -ge $((mb + 2048)) ]; then echo 1; else echo 0; fi
+}
+
+# 101 = servidor aberto em algum lugar; 5xx = tunel sem servidor; outro = sem internet aqui.
+codigo_tunel() {
+  curl -s -o /dev/null -m 8 --http1.1 -w '%{http_code}' -H 'Connection: Upgrade' -H 'Upgrade: websocket' \
+    -H 'Sec-WebSocket-Version: 13' -H "Sec-WebSocket-Key: $(head -c 16 /dev/urandom | base64)" https://mc.minezada.dpdns.org
+}
+
+# Opcao do iniciar.sh para a troca de host pedida no Discord; vazio = nao abre. Na queda, so com o tunel sem servidor:
+# o host antigo pode ter voltado depois da pergunta.
+opcao_troca() {
+  case "$1" in
+    assumir) echo --esperar ;;
+    resgatar) case "$(codigo_tunel)" in 5??) echo --resgatar ;; esac ;;
+  esac
+}
+[ "${BOT_TESTE:-}" != 1 ] || return 0
 
 while true; do
   url="$(sed -n 's/^[[:space:]]*URL[[:space:]]*=[[:space:]]*//p' "$SYNC_DIR/segredos/bot-host.txt" 2>/dev/null | tr -d '\r')"
@@ -21,8 +70,10 @@ while true; do
   jogadores=-1
   # Pronto = o servidor terminou de abrir (a porta abre antes do mundo carregar).
   pronto=0
+  fora=""
   if [ "$rodando" -eq 1 ]; then
     grep -q ']: Done (' "$root/server/logs/latest.log" 2>/dev/null && pronto=1
+    fora="$(recusados "$root/server/logs/latest.log")"
     linha="$(grep ']: There are [0-9]* of a max' "$root/server/logs/latest.log" 2>/dev/null | tail -1)"
     n="$(printf '%s' "$linha" | sed -n 's/.*]: There are \([0-9]*\) of a max.*/\1/p')"
     hora="$(printf '%s' "$linha" | sed -n 's/^[^ ]* \([0-9][0-9]:[0-9][0-9]:[0-9][0-9]\).*/\1/p')"
@@ -33,12 +84,20 @@ while true; do
     fi
   fi
   # Token pelo stdin do curl (-H @-): nunca aparece no ps.
-  if r="$(printf 'Authorization: Bearer %s\n' "$token" | curl -fsS -m 20 -H @- "$url/host?nome=mac&rodando=$rodando&pronto=$pronto&jogadores=$jogadores" 2>&1)"; then
+  if r="$(printf 'Authorization: Bearer %s\n' "$token" | curl -fsS -m 20 -H @- "$url/host?nome=mac&rodando=$rodando&pronto=$pronto&jogadores=$jogadores&fora=$fora&assumir=$(pode_assumir)" 2>&1)"; then
     acao="$(printf '%s' "$r" | sed -n 's/.*"acao"[[:space:]]*:[[:space:]]*"\([a-z]*\)".*/\1/p')"
     quem="$(printf '%s' "$r" | sed -n 's/.*"quem"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/p')"
+    liberar "$(printf '%s' "$r" | sed -n 's/.*"liberar"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/p')"
     [ -z "$acao" ] || echo "$(date +%FT%T) $acao pedido por $quem" >> "$log"
     if [ "$acao" = ligar ] && [ "$rodando" -eq 0 ]; then
       osascript -e "tell application \"Terminal\" to do script quoted form of \"$root/scripts/iniciar.sh\" & \" --auto\"" > /dev/null
+    elif [ "$rodando" -eq 0 ] && { [ "$acao" = assumir ] || [ "$acao" = resgatar ]; }; then
+      opcao="$(opcao_troca "$acao")"
+      if [ -z "$opcao" ] || pgrep -f 'scripts/iniciar\.sh' > /dev/null; then
+        echo "$(date +%FT%T) $acao: nao abri (servidor ja aberto, abrindo ou sem internet)" >> "$log"
+      else
+        osascript -e "tell application \"Terminal\" to do script quoted form of \"$root/scripts/iniciar.sh\" & \" --auto $opcao\"" > /dev/null
+      fi
     elif [ "$rodando" -eq 1 ] && { [ "$acao" = forcar ] || { [ "$acao" = desligar ] && [ "$jogadores" = 0 ]; }; }; then
       echo desligar > "$SYNC_DIR/pedido.txt"
     fi

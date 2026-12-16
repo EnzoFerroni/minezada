@@ -57,6 +57,8 @@ jobs:
         run: /bin/bash scripts/testes/minezada.sh
       - name: De onde vem o mundo (iniciar.sh)
         run: /bin/bash scripts/testes/escolher-mundo.sh
+      - name: Trava do mundo no remoto (iniciar.sh, rclone falso)
+        run: /bin/bash scripts/testes/trava-remota.sh
       - name: resetar.sh (repo, servidor e Drive falsos)
         run: /bin/bash scripts/testes/resetar.sh
       - name: Java 25 do jogar.sh (baixa, liga e volta ao do Prism se falhar)
@@ -74,6 +76,8 @@ jobs:
         run: /bin/bash scripts/testes/desligar.sh
       - name: Bot do Discord (avisos, Discord falso)
         run: node scripts/testes/bot.mjs
+      - name: Bot do host (recusados e aprovados da whitelist)
+        run: /bin/bash scripts/testes/bot.sh
       - name: Whitelist
         run: java scripts/testes/WhitelistTeste.java
       - name: Mundo no GitHub (GitHub falso, local)
@@ -127,9 +131,16 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
+      - name: Desligar (trava e mundo em pastas falsas)
+        if: runner.os == 'Windows'
+        shell: powershell
+        run: scripts/testes/desligar.ps1
       - name: Resetar (repo, servidor e Drive falsos)
         shell: powershell
         run: scripts/testes/resetar.ps1
+      - name: Bot do host (recusados e aprovados da whitelist)
+        shell: powershell
+        run: scripts/testes/bot.ps1
       - name: Whitelist
         run: java scripts/testes/WhitelistTeste.java
       - name: Mundo no GitHub (GitHub falso, local)

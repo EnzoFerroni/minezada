@@ -1,0 +1,155 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ajustes_e_amigos"
+	group: "44FE8BB87A84984A"
+	icon: { id: "minecraft:comparator" }
+	id: "1F33DBF9A46668C3"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "04D10938AF8DA8FC"
+			rewards: [{ id: "54A617AEEA80D770", type: "xp", xp: 75 }, { id: "451B021C7FEBF841", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "0B66A4ECB4C20CCC", item: { count: 2, id: "minecraft:bread" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "53AF7F9E69E2290F", type: "checkmark" }]
+			x: 0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["04D10938AF8DA8FC"]
+			id: "664F6D458BB6D586"
+			rewards: [{ id: "7F05D9DCEFDFCF5F", type: "xp", xp: 15 }, { id: "78DFC06C9456F95B", item: { count: 2, id: "minecraft:bread" }, type: "item" }]
+			tasks: [{ id: "713DF956FE95B723", type: "checkmark" }]
+			x: 2d
+			y: 0.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["04D10938AF8DA8FC"]
+			id: "5C6CE0818FCB2627"
+			rewards: [{ id: "40AD4617CD6090B6", type: "xp", xp: 15 }]
+			tasks: [{ id: "4AFCEE51EF37C360", type: "checkmark" }]
+			x: 3.5d
+			y: 0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["04D10938AF8DA8FC"]
+			id: "6A77CD4E9A116D45"
+			rewards: [{ id: "0E71E6A57826A5C9", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "0E5BA2662819B625", type: "checkmark" }]
+			x: 5d
+			y: 0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["04D10938AF8DA8FC"]
+			id: "3BB4E147310AB93E"
+			rewards: [{ id: "0178DA40A09334C3", type: "xp", xp: 15 }]
+			tasks: [{ id: "2D2D8D0E3934C8D2", type: "checkmark" }]
+			x: 6.5d
+			y: 0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["04D10938AF8DA8FC"]
+			id: "25EFC3F24F871763"
+			rewards: [{ id: "691D28194D500ABE", type: "xp", xp: 15 }]
+			tasks: [{ id: "6E16F0E6BF188FB8", type: "checkmark" }]
+			x: 2d
+			y: 1.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["04D10938AF8DA8FC"]
+			id: "3746488C5D50F6FE"
+			rewards: [{ id: "78EBAAD8899D94D2", type: "xp", xp: 15 }, { id: "4F535843DE6B742B", item: { count: 1, id: "minecraft:painting" }, type: "item" }]
+			tasks: [{ id: "31D56E32C94A8158", type: "checkmark" }]
+			x: 3.5d
+			y: 1.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["04D10938AF8DA8FC"]
+			id: "4660402F42D5CF4A"
+			rewards: [{ id: "1986052BD7D658F8", type: "xp", xp: 75 }, { id: "6BB7F4214D34AE4C", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "0805AEFA894B0DBD", item: { count: 4, id: "minecraft:torch" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "22EF6C8C914F5906", type: "checkmark" }]
+			x: 2d
+			y: 3d
+		}
+		{
+			dependencies: ["4660402F42D5CF4A"]
+			id: "6BF3DC517302B795"
+			rewards: [{ id: "3BD955E007DD2CFD", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "343D3C7BC189BF92", type: "checkmark" }]
+			x: 4d
+			y: 3d
+		}
+		{
+			id: "7D21D0370D9584DF"
+			rewards: [{ id: "03263C07C17CD1CA", type: "xp", xp: 75 }, { id: "22A723C9C76982AA", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "3CE9442F704AC4BE", item: { count: 4, id: "minecraft:bread" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "5F62CB5646AAEFFE", type: "checkmark" }]
+			x: 0d
+			y: 5.75d
+		}
+		{
+			dependencies: ["7D21D0370D9584DF"]
+			id: "4B170B6D1700B73F"
+			rewards: [{ id: "1F7493D83E1A9050", type: "xp", xp: 15 }, { id: "49098D710FEDA513", item: { count: 8, id: "minecraft:cookie" }, type: "item" }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "65D81552CAEE1316", type: "checkmark" }]
+			x: 2d
+			y: 5.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["7D21D0370D9584DF"]
+			id: "0548AD0433996E56"
+			rewards: [{ id: "2CB88F74908D5023", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "72D7E68C5CC07816", type: "checkmark" }]
+			x: 3.5d
+			y: 5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["7D21D0370D9584DF"]
+			id: "71065BAEE6AA8765"
+			rewards: [{ id: "6B3E42FC80AC7F9C", type: "xp", xp: 75 }, { id: "1B677FA2081B542E", item: { components: { "ftbquests:loot_crate": "minezada_comeco_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "71AF7BEECB530297", item: { count: 8, id: "minecraft:torch" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "2F254D3BF54F421B", type: "checkmark" }]
+			x: 2d
+			y: 6.5d
+		}
+		{
+			dependencies: ["71065BAEE6AA8765"]
+			id: "4C66431652609E42"
+			rewards: [{ id: "08E358109C29D199", type: "xp", xp: 15 }, { id: "43744674BC22307D", item: { count: 1, id: "minecraft:cake" }, type: "item" }]
+			tasks: [{ id: "41D9422F66648E3C", type: "checkmark" }]
+			x: 4d
+			y: 6.5d
+		}
+		{
+			dependencies: ["7D21D0370D9584DF"]
+			id: "5441376D6D4E0E30"
+			rewards: [{ id: "59EBE8E714CB3D6C", type: "xp", xp: 15 }]
+			tasks: [{ id: "2E2E91569C8B49DB", type: "checkmark" }]
+			x: 5d
+			y: 5d
+			hide_dependency_lines: true
+		}
+	]
+}

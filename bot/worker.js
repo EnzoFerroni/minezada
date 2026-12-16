@@ -68,8 +68,8 @@ async function hosts(env) {
   return r
 }
 // Conferencia sem depender do bot do host: o tunel so aceita o WebSocket com o servidor aberto.
-async function abertoPeloTunel() {
-  const r = await fetch(SERVIDOR, { headers: { upgrade: 'websocket' }, signal: AbortSignal.timeout(8000) }).catch(() => null)
+async function abertoPeloTunel(limite = 8000) {
+  const r = await fetch(SERVIDOR, { headers: { upgrade: 'websocket' }, signal: AbortSignal.timeout(limite) }).catch(() => null)
   if (r?.webSocket) { r.webSocket.accept(); r.webSocket.close() }
   return r?.status === 101
 }
@@ -152,6 +152,7 @@ async function comando(env, i, ctx) {
     await env.BOT.put('amigos', JSON.stringify(nova))
     return msg(nome === 'adicionar' ? `<@${alvo}> agora pode usar o bot.` : `<@${alvo}> saiu da lista do bot.`)
   }
+  if (nome === 'computadores') return msg(dono ? await resumoComputadores(env) : 'So o dono usa este comando.', true)
   if (nome === 'permissoes') {
     const nomes = amigos.map((id) => `<@${id}>`).join(', ')
     return msg([
@@ -204,8 +205,17 @@ async function botao(env, i) {
   if (partes[0] === 'forcar') {
     if (partes[1] !== 'pc' && partes[1] !== 'mac') return msg('Botao invalido.', true)
     await pedir(env, partes[1], 'forcar', quem)
+    await env.BOT.put('fechando', '1', { expirationTtl: PEDIDO_VALE })
     return json({ type: 7, data: { content: 'Pedido enviado: o servidor salva e fecha em ate 1 minuto.', components: [] } })
   }
+  if (partes[0] === 'assumir' || partes[0] === 'resgatar') {
+    if (partes[1] !== 'pc' && partes[1] !== 'mac') return msg('Botao invalido.', true)
+    // Botao antigo: outro host pode ter aberto sem o bot saber. 2 s: o Discord espera a resposta por 3.
+    if (Object.values(await hosts(env)).some((h) => h.rodando) || await abertoPeloTunel(2000)) return json({ type: 7, data: { content: 'O servidor ja esta aberto.', components: [] } })
+    await pedir(env, partes[1], partes[0], quem)
+    return json({ type: 7, data: { content: `Abrindo no ${partes[1].toUpperCase()}. Aviso no canal quando abrir; sem aviso em 20 minutos, veja a janela do servidor nele.`, components: [] } })
+  }
+  if (['entrar', 'entrar-sem', 'barrar'].includes(partes[0])) return responderFora(env, partes[0], partes[1])
   if (partes[0] === 'recusar') return json({ type: 7, data: { content: `O dono recusou o pedido de <@${partes[1]}>.`, components: [], allowed_mentions: { parse: [] } } })
   const [, host, pediu] = partes
   if (host !== 'pc' && host !== 'mac') return msg('Botao invalido.', true)
@@ -213,17 +223,47 @@ async function botao(env, i) {
   return json({ type: 7, data: { content: `Abrindo no ${host.toUpperCase()} (pedido de <@${pediu}>). Uns 5 minutos.`, components: [], allowed_mentions: { parse: [] } } })
 }
 
+// Troca de host: pergunta ao dono, no privado, se outra maquina assume. So entra quem mandou assumir=1 (ASSUMIR no config.env
+// e memoria livre). "assumir" espera o mundo chegar; "resgatar" e para queda e pega a ultima copia.
+async function oferecer(env, saiu, acao) {
+  const h = await hosts(env)
+  if (Object.values(h).some((x) => x.rodando)) return
+  const livres = Object.keys(h).filter((n) => n !== saiu && h[n].assumir)
+  const motivo = acao === 'resgatar' ? `O servidor (${saiu}) parou de responder com gente jogando.` : `O servidor (${saiu}) fechou com gente jogando.`
+  const { id } = await discord(env, '/users/@me/channels', 'POST', { recipient_id: env.DONO })
+  await discord(env, `/channels/${id}/messages`, 'POST', livres.length ? {
+    content: `${motivo} Abrir em outro computador?${acao === 'resgatar' ? ' Volta da ultima copia do mundo: o que foi feito depois dela se perde.' : ''}`,
+    components: [{ type: 1, components: livres.map((n) => ({ type: 2, style: 3, label: `Abrir no ${n.toUpperCase()}`, custom_id: `${acao}:${n}` })) }],
+  } : { content: `${motivo} Nenhum outro computador esta disponivel para assumir.` })
+}
+
+// Roda a cada 5 min (wrangler.toml): host sem sinal ha uns 5 a 10 min e tunel fechado = caiu. Avisa uma vez.
+async function conferirQueda(env) {
+  const atual = await env.BOT.get('aberto')
+  if (!atual || (await hosts(env))[atual] || (await abertoPeloTunel())) return
+  const ultimo = await env.BOT.get(`host:${atual}`, 'json')
+  await env.BOT.put('aberto', '')
+  await noCanal(env, `O servidor (${atual}) parou de responder.`)
+  if (ultimo?.jogadores !== 0) await oferecer(env, atual, 'resgatar')
+}
+
 // Avisa no canal quando o servidor termina de abrir e quando fecha. KV "aberto" = host do ultimo aviso.
 // Uma chave so: o PC que volta de uma queda nao anuncia "fechado" com o servidor aberto no Mac.
-async function anunciar(env, nome, rodando, pronto) {
+async function anunciar(env, nome, rodando, pronto, jogavam) {
   const atual = (await env.BOT.get('aberto')) ?? ''
   const novo = rodando && pronto ? nome : !rodando && atual === nome ? '' : atual
   if (novo === atual) return
   await env.BOT.put('aberto', novo)
   await noCanal(env, novo ? `Servidor aberto (${nome}), podem entrar.` : 'Servidor fechado.')
+  if (novo) return
+  // O dono mandou fechar com gente jogando: nao pergunta.
+  if (await env.BOT.get('fechando')) return env.BOT.delete('fechando')
+  if (jogavam > 0) await oferecer(env, nome, 'assumir')
 }
 
-// Host pergunta: ?nome=pc|mac&rodando=0|1&pronto=0|1&jogadores=N (-1 = nao sabe). Resposta: {"acao": "ligar" | "desligar" | "forcar" | null}.
+// Host pergunta: ?nome=pc|mac&rodando=0|1&pronto=0|1&jogadores=N (-1 = nao sabe)&fora=nicks recusados pela whitelist
+// &assumir=0|1 (pode receber o servidor de outro host).
+// Resposta: {"acao": "ligar" | "desligar" | "forcar" | "assumir" | "resgatar" | null, "liberar": "Nick,Outro sem-original"}.
 // "desligar" o host so cumpre com 0 jogadores; "forcar" (so o dono) fecha mesmo com gente.
 async function host(req, env, ctx) {
   const auth = req.headers.get('authorization') ?? ''
@@ -237,18 +277,123 @@ async function host(req, env, ctx) {
   // KV gratis tem 1000 gravacoes por dia: so grava quando muda ou a cada 5 min.
   const antes = await env.BOT.get(`host:${nome}`, 'json')
   if (!antes || antes.rodando !== rodando || antes.jogadores !== jogadores || Date.now() - antes.t > 300000) {
-    await env.BOT.put(`host:${nome}`, JSON.stringify({ t: Date.now(), rodando, jogadores }), { expirationTtl: HOST_VALE })
+    await env.BOT.put(`host:${nome}`, JSON.stringify({ t: Date.now(), rodando, jogadores, assumir: u.searchParams.get('assumir') === '1' }), { expirationTtl: 3600 })
   }
-  ctx.waitUntil(anunciar(env, nome, rodando, u.searchParams.get('pronto') === '1').catch((e) => console.log(`aviso: ${e.message}`)))
+  ctx.waitUntil(anunciar(env, nome, rodando, u.searchParams.get('pronto') === '1', antes?.jogadores).catch((e) => console.log(`aviso: ${e.message}`)))
   const p = await env.BOT.get(`pedido:${nome}`, 'json')
   if (p) await env.BOT.delete(`pedido:${nome}`)
-  return json({ acao: p?.acao ?? null, quem: p?.quem ?? null })
+  // Aprovados so vao para quem esta com o servidor aberto: e ele que le o jogadores.txt.
+  const liberar = rodando ? (await env.BOT.get('liberar', 'json')) ?? [] : []
+  if (liberar.length) await env.BOT.delete('liberar')
+  const fora = (u.searchParams.get('fora') ?? '').split(',').filter(Boolean).slice(0, 5)
+  if (rodando && fora.length) ctx.waitUntil(perguntarFora(env, fora).catch((e) => console.log(`fora: ${e.message}`)))
+  return json({ acao: p?.acao ?? null, quem: p?.quem ?? null, liberar: liberar.join(',') })
+}
+
+// Pecas do computador de cada jogador, mandadas pelo minezada.ps1 e minezada.sh. Sem login: so aceita o formato exato, e o
+// resumo (/computadores) e so do dono. O IP nao e lido nem guardado.
+const texto = (v) => typeof v === 'string' && /^[A-Za-z0-9 ._,()@+/-]{0,80}$/.test(v)
+const inteiro = (max) => (v) => Number.isInteger(v) && v >= 0 && v <= max
+const PECAS = {
+  v: (v) => v === 1,
+  id: (v) => typeof v === 'string' && /^[0-9a-f]{32}$/.test(v),
+  sistema: texto, processador: texto, nucleos: inteiro(1024), ram_mb: inteiro(4194304), video: texto, disco_livre_gb: inteiro(1000000),
+  tela: (v) => typeof v === 'string' && /^(\d{3,5}x\d{3,5})?$/.test(v),
+  jogo_mb: inteiro(4194304), perfil: texto,
+  pack: (v) => typeof v === 'string' && /^[0-9.]{0,20}$/.test(v),
+  erro: (v) => v === null || typeof v === 'boolean',
+  atrasos: (v) => v === null || inteiro(1000000)(v),
+}
+async function computador(req, env) {
+  // Sem tamanho declarado nao le o corpo.
+  const tamanho = Number(req.headers.get('content-length') ?? Infinity)
+  if (!(tamanho <= 2048)) return new Response('', { status: 413 })
+  const c = await req.json().catch(() => null)
+  const campos = Object.keys(PECAS)
+  if (!c || typeof c !== 'object' || Object.keys(c).length !== campos.length || !campos.every((k) => Object.hasOwn(c, k) && PECAS[k](c[k]))) return new Response('', { status: 400 })
+  const { v, id, ...pecas } = c
+  const antes = await env.BOT.get(`computador:${id}`, 'json')
+  // O KV gratis tem 1000 gravacoes por dia, divididas com o /host: 40 computadores, uma gravacao a cada 3 h por computador.
+  // shortcut: a lista do KV demora a atualizar e envios ao mesmo tempo podem passar de 40; usar Durable Object se abusarem.
+  if (antes ? Date.now() - antes.t < 3 * 3600000 : (await env.BOT.list({ prefix: 'computador:' })).keys.length >= 40) return new Response('', { status: 429 })
+  await env.BOT.put(`computador:${id}`, JSON.stringify({ t: Date.now(), ...pecas }), { expirationTtl: 90 * 86400 })
+  return new Response(null, { status: 204 })
+}
+async function resumoComputadores(env) {
+  const { keys } = await env.BOT.list({ prefix: 'computador:' })
+  const todos = (await Promise.all(keys.map(async (k) => ({ id: k.name.slice(11, 15), ...(await env.BOT.get(k.name, 'json')) })))).filter((c) => c.t)
+  if (!todos.length) return 'Nenhum computador enviou as pecas ainda.'
+  const gb = (mb) => Math.round(mb / 102.4) / 10
+  // Menos memoria primeiro: o mais fraco define a meta do pack.
+  const linhas = todos.sort((a, b) => a.ram_mb - b.ram_mb).map((c) => [
+    c.id, c.sistema, c.processador, `${c.nucleos} nucleos`, `${gb(c.ram_mb)} GB`, c.video, c.tela, `${c.disco_livre_gb} GB livres`,
+    `jogo ${gb(c.jogo_mb)} GB`, c.perfil, c.pack, c.erro ? 'fechou com erro' : '', c.atrasos ? `${c.atrasos} atrasos` : '',
+    `ha ${Math.floor((Date.now() - c.t) / 86400000)} d`,
+  ].filter(Boolean).join(' | '))
+  // O Discord aceita 2000 caracteres por mensagem.
+  let r = `${todos.length} computadores:`, n = 0
+  for (const l of linhas) { if (r.length + l.length > 1900) break; r += `\n${l}`; n++ }
+  return n < linhas.length ? `${r}\ne mais ${linhas.length - n}.` : r
+}
+
+// Quem tentou entrar sem estar na whitelist: o host manda o nick e so o dono aprova ou recusa, por botao no privado.
+// KV "fora" = { nick: { t, estado } }, uma chave so. Espera antes de perguntar de novo sobre o mesmo nick, em horas.
+const NICK = /^[A-Za-z0-9_]{3,16}$/
+const FORA_VALE = { perguntado: 24, aprovado: 0.25, recusado: 30 * 24 }
+const FORA_MAX = 20              // perguntas abertas ao mesmo tempo: nick inventado nao enche o privado nem o KV
+async function lerFora(env) {
+  const todos = Object.entries((await env.BOT.get('fora', 'json')) ?? {})
+  return Object.fromEntries(todos.filter(([, f]) => Date.now() - f.t < FORA_VALE[f.estado] * 3600000))
+}
+const gravarFora = (env, fora) => env.BOT.put('fora', JSON.stringify(fora))
+async function contaOriginal(nick) {
+  const r = await fetch(`https://api.mojang.com/users/profiles/minecraft/${nick}`, { signal: AbortSignal.timeout(5000) }).catch(() => null)
+  return r?.status === 200 ? 'Existe conta original com esse nick. Se a pessoa nao e a dona da conta, use "Aprovar sem original".'
+    : r?.status === 404 ? 'Nao existe conta original com esse nick.' : 'Nao consegui ver se o nick tem conta original.'
+}
+async function perguntarFora(env, nicks) {
+  for (const nick of nicks) {
+    // Le de novo a cada nick: o dono pode ter respondido enquanto a pergunta anterior era enviada.
+    const fora = await lerFora(env)
+    // PlayitProbe e o teste do tunel, nao uma pessoa.
+    if (!NICK.test(nick) || nick === 'PlayitProbe' || Object.hasOwn(fora, nick.toLowerCase())) continue
+    if (Object.values(fora).filter((f) => f.estado === 'perguntado').length >= FORA_MAX) return
+    // Grava antes de perguntar: com o KV sem cota, nao repete a mensagem a cada 30 s.
+    fora[nick.toLowerCase()] = { t: Date.now(), estado: 'perguntado' }
+    await gravarFora(env, fora)
+    const corpo = {
+      content: `\`${nick}\` tentou entrar no servidor e nao esta liberado. ${await contaOriginal(nick)}`,
+      allowed_mentions: { parse: [] },
+      components: [{ type: 1, components: [
+        { type: 2, style: 3, label: 'Aprovar', custom_id: `entrar:${nick}` },
+        { type: 2, style: 1, label: 'Aprovar sem original', custom_id: `entrar-sem:${nick}` },
+        { type: 2, style: 4, label: 'Recusar', custom_id: `barrar:${nick}` },
+      ] }],
+    }
+    const { id } = await discord(env, '/users/@me/channels', 'POST', { recipient_id: env.DONO })
+    await discord(env, `/channels/${id}/messages`, 'POST', corpo)
+  }
+}
+async function responderFora(env, acao, nick) {
+  if (!NICK.test(nick ?? '')) return msg('Botao invalido.', true)
+  const aprovado = acao !== 'barrar'
+  if (aprovado) {
+    const linha = acao === 'entrar-sem' ? `${nick} sem-original` : nick
+    const fila = (await env.BOT.get('liberar', 'json')) ?? []
+    await env.BOT.put('liberar', JSON.stringify([...fila.filter((l) => l.split(' ')[0] !== nick), linha]))
+  }
+  await gravarFora(env, { ...(await lerFora(env)), [nick.toLowerCase()]: { t: Date.now(), estado: aprovado ? 'aprovado' : 'recusado' } })
+  const content = !aprovado ? `\`${nick}\` recusado. Nao pergunto de novo por 30 dias.`
+    : `\`${nick}\` aprovado${acao === 'entrar-sem' ? ' sem original' : ''}. Pode entrar em uns 2 minutos, com o servidor aberto.`
+  return json({ type: 7, data: { content, components: [] } })
 }
 
 export default {
+  async scheduled(_evento, env) { await conferirQueda(env) },
   async fetch(req, env, ctx) {
     const u = new URL(req.url)
     if (u.pathname === '/host' && req.method === 'GET') return host(req, env, ctx)
+    if (u.pathname === '/computador' && req.method === 'POST') return computador(req, env)
     if (u.pathname !== '/' || req.method !== 'POST') return new Response('', { status: 404 })
     const corpo = await req.text()
     if (!(await assinaturaOk(req, corpo, env))) return new Response('assinatura invalida', { status: 401 })

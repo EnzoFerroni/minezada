@@ -47,6 +47,8 @@ $datapacks = @('bubblellaneous')
 $soServidor = @('chunky')
 # Fica so no jogo, mesmo que o site diga outra coisa (o CurseForge nao diz o lado).
 $soCliente = @('best-in-pack')
+# O Modrinth marca so servidor, mas o 7.5 so abre as duas folhas juntas se o jogador tambem tiver (#249).
+$tambemCliente = @('double-doors')
 # Opcionais (slug = descricao): o packwiz mostra uma janela na primeira abertura para cada um marcar (vem desmarcado).
 $opcionais = @{}
 # Pacotes de recursos que ja vem ligados, nesta ordem (o ultimo tem prioridade:
@@ -61,7 +63,8 @@ $rpLigados = @('fast-better-grass', 'simple-grass-flowers', 'better-leaves',
 # Structory e Towers: as versoes 26.x vem marcadas para 1.21.1 no Modrinth, mas o jogo recusa o jar.
 # Sodium 0.8.13: a 0.8.15 declara incompatible com o veil 4.3.2 do Sable. Create Better FPS
 # e Sodium Extra presos nas versoes que aceitam a 0.8.13.
-$presas = @{ 'accessories' = 'Fb55Fgjz'; 'customskinloader' = '9B1Mb9IZ'; 'structory' = 'MXU49bpN'; 'structory-towers' = 'lefqbuOP'; 'sodium' = 'uMOpc5uV'; 'createbetterfps' = 'dxmPYimo'; 'sodium-extra' = 'T819dLGI'; 'easy-mob-farm' = 'kD2icdGb' }
+# Farmer's Delight 1.3.4: o mods/minezada-corte do pack (fonte em modpack/corte-rapido) so aceita esta; com outra, o jogo nao abre.
+$presas = @{ 'farmers-delight' = 'XTVZDOol'; 'accessories' = 'Fb55Fgjz'; 'customskinloader' = '9B1Mb9IZ'; 'structory' = 'MXU49bpN'; 'structory-towers' = 'lefqbuOP'; 'sodium' = 'uMOpc5uV'; 'createbetterfps' = 'dxmPYimo'; 'sodium-extra' = 'T819dLGI'; 'easy-mob-farm' = 'kD2icdGb' }
 # Dependencias que o jar exige mas a versao no Modrinth nao declara (ids de projeto do Modrinth).
 # Hamster 3.7.0: architectury, geckolib, fzzy-config, patchouli e accessories (ver acima).
 $depsExtras = @{ 'create-railways-navigator' = @('sbIsGaOV'); 'adorable-hamster-pets' = @('lhGA9TYQ', '8BmcQJ2H', 'hYykXjDp', 'nU0bVIaL', 'jtmvUHXj') ; 'emotecraft' = @('gedNE4y2'); 'lets-do-vinery' = @('fUmGbGfK') }  # playerAnimator: o Modrinth marca como embutido, o jar exige
@@ -118,7 +121,7 @@ while ($fila.Count) {
     $deps = @($v.dependencies | Where-Object { $_.dependency_type -eq 'required' -and $_.project_id } | ForEach-Object project_id) + @($depsExtras[$p.slug] | Where-Object { $_ })
     $deps | ForEach-Object { $fila.Enqueue($_) }
     $projs[$p.id] = [pscustomobject]@{ p = $p; v = $v; f = $f; pasta = $pasta; deps = $deps
-        cliente = $p.client_side -ne 'unsupported' -and $p.slug -notin $soServidor -and -not $dp; servidor = $p.server_side -ne 'unsupported' -and $p.slug -notin $soCliente }
+        cliente = ($p.client_side -ne 'unsupported' -or $p.slug -in $tambemCliente) -and $p.slug -notin $soServidor -and -not $dp; servidor = $p.server_side -ne 'unsupported' -and $p.slug -notin $soCliente }
     $rf = if ($dp) { $v.files | Where-Object file_type -eq 'required-resource-pack' | Select-Object -First 1 }
     if ($rf) {
         $projs["$($p.id)-recursos"] = [pscustomobject]@{ p = [pscustomobject]@{ slug = "$($p.slug)-recursos"; title = "$($p.title) (recursos)"; icon_url = $p.icon_url }
@@ -247,7 +250,7 @@ if (Test-Path $soltos) {
         if ($rel -like 'config/ftbquests/*') { [IO.File]::WriteAllText($dest, [IO.File]::ReadAllText($dest).Replace("`r`n", "`n"), (New-Object Text.UTF8Encoding $false)) }
         # minezada.ps1/.sh (rodam antes de abrir), o texto do Ultimine (fora de baixo do minimapa), o Crash Assistant (pt-BR, sem dados para terceiros) e os pacotes de
         # recursos proprios (resourcepacks/) sempre atualizam: sem preserve.
-        $pres = if ($rel -like 'minezada.*' -or $rel -like 'moonlight-global-datapacks/minezada-*' -or $rel -eq 'config/ftbultimine-client.snbt' -or $rel -eq 'config/crash_assistant/config.toml' -or $rel -eq 'config/buildprint/config.pack.json' -or $rel -like 'resourcepacks/*' -or $rel -like 'config/ftbquests/*' -or $rel -eq 'mundo-id.txt') { '' } else { "preserve = true`n" }
+        $pres = if ($rel -like 'minezada.*' -or $rel -like 'moonlight-global-datapacks/minezada-*' -or $rel -eq 'config/ftbultimine-client.snbt' -or $rel -eq 'config/crash_assistant/config.toml' -or $rel -eq 'config/buildprint/config.pack.json' -or $rel -like 'resourcepacks/*' -or $rel -like 'mods/*' -or $rel -like 'config/ftbquests/*' -or $rel -eq 'mundo-id.txt') { '' } else { "preserve = true`n" }
         $idx += "`n[[files]]`nfile = $(Toml $rel)`nhash = `"$(Sha256 $dest)`"`n$pres"
     }
 }
@@ -552,3 +555,10 @@ Write-Host 'Modo patinho: ok'
 
 # Livro de missoes e cobertura por mod (docs/missoes.md): mod novo aparece como "falta".
 & (Join-Path $PSScriptRoot 'missoes.ps1')
+
+# O pack copiou o livro la em cima, antes de o missoes.ps1 gerar o novo: se mudou, o jogo sozinho ficaria com o antigo.
+$velhos = @(Get-ChildItem $livro -Recurse -File | Where-Object {
+        $d = Join-Path $pw ('config/ftbquests/quests/' + $_.FullName.Substring($livro.Length + 1))
+        -not (Test-Path $d) -or [IO.File]::ReadAllText($d) -cne [IO.File]::ReadAllText($_.FullName).Replace("`r`n", "`n") })
+$sobra = @(Get-ChildItem (Join-Path $pw 'config/ftbquests/quests') -Recurse -File).Count -ne @(Get-ChildItem $livro -Recurse -File).Count  # capitulo que saiu
+if ($velhos -or $sobra) { Write-Host "O livro mudou nesta montagem ($($velhos.Count) arquivos): rode o montar-pack de novo." -ForegroundColor Red; exit 1 }
