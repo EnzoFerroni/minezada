@@ -22,11 +22,15 @@ $destino = Join-Path $root 'server-config/config/ftbquests/quests'
 
 # Grupos da lateral do livro, nesta ordem.
 $grupos = @(
-    @{ t = 'Era da Madeira'; icone = 'minecraft:oak_log' }
-    @{ t = 'Era do Ferro'; icone = 'minecraft:iron_ingot' }
-    @{ t = 'Era do Diamante'; icone = 'minecraft:diamond' }
-    @{ t = 'Era do Nether'; icone = 'minecraft:netherite_ingot' }
-    @{ t = 'Era do End'; icone = 'minecraft:ender_eye' }
+    @{ t = 'Começo'; icone = 'minecraft:oak_log' }
+    @{ t = 'Dia a dia'; icone = 'minecraft:bread' }
+    @{ t = 'Create'; icone = 'create:cogwheel' }
+    @{ t = 'Mekanism'; icone = 'mekanism:steel_casing' }
+    @{ t = 'Outros mods grandes'; icone = 'tconstruct:crafting_station' }
+    @{ t = 'Farms'; icone = 'minecraft:hay_block' }
+    @{ t = 'Exploração'; icone = 'minecraft:compass' }
+    @{ t = 'Dimensões'; icone = 'minecraft:obsidian' }
+    @{ t = 'Chefes'; icone = 'minecraft:wither_skeleton_skull' }
     @{ t = 'Museu'; icone = 'minecraft:item_frame' }
 )
 
@@ -34,7 +38,8 @@ $grupos = @(
 # marco ganha 5x o XP e uma sacola do tema do capitulo (scripts/livro-premios.ps1). Todo capitulo precisa estar na lista.
 $eraXp = @{ 1 = 15; 2 = 30; 3 = 60; 4 = 100; 5 = 150 }
 . (Join-Path $PSScriptRoot 'livro-premios.ps1')
-$eraNome = @{ 1 = 'Era da madeira'; 2 = 'Era do ferro'; 3 = 'Era do diamante'; 4 = 'Era do Nether'; 5 = 'Era do End' }
+# Aviso de quando comecar, embaixo do subtitulo do capitulo.
+$eraQuando = @{ 1 = 'Comece quando quiser'; 2 = 'Comece quando tiver ferro'; 3 = 'Comece quando tiver diamante'; 4 = 'Comece depois de ir ao Nether'; 5 = 'Comece depois de ir ao End' }
 $eraDe = @{}
 
 # Um arquivo por capitulo em scripts/livro/<grupo>/; a ordem do nome e a ordem no livro.
@@ -112,7 +117,7 @@ if (Test-Path $jarsDir) {
     }
     $faltam = @(foreach ($c in $capitulos) {
         foreach ($id in @($c.icone) + @($c.m | ForEach-Object { $_['item']; $_['p'] })) {
-            if ($id -and $id -notlike 'minecraft:*' -and -not $(if ($comNome.Contains($id.Split(':')[0])) { $nomes.Contains($id) -and $existe.Contains($id) } else { $existe.Contains($id) })) { "$($c.t): $id" } }
+            if ($id -and $id -notlike 'minecraft:*' -and -not $(if ($comNome.Contains($id.Split(':')[0])) { ($nomes.Contains($id) -or $id -like 'mysticalagriculture:*_seeds') -and $existe.Contains($id) } else { $existe.Contains($id) })) { "$($c.t): $id" } }
         foreach ($id in @($c.m | ForEach-Object { $_['dim']; $_['mata']; $_['estrutura']; $_['bioma']; $_['conquista']; $_['olhaBicho'] })) {
             if ($id -and $id -notlike 'minecraft:*' -and -not $existe.Contains($id)) { "$($c.t): $id" } } })
     $faltam += @(foreach ($c in $capitulos) {
@@ -139,6 +144,10 @@ if ($museu) {
         if ($tipo -in 'olhaBicho', 'estrutura', 'bioma') { return $existe.Contains($id) }
         $(if ($comNome.Contains($id.Split(':')[0])) { $nomes.Contains($id) } else { $true }) -and $existe.Contains($id)
     }
+    # Comidas: muitos mods nao usam a tag c:foods. scripts/livro-comidas.txt e a lista tirada do jogo aberto (item com o
+    # componente FOOD). As da tag vem primeiro, na ordem de sempre: a tarefa e numerada e trocar a ordem trocaria o progresso.
+    $comidaTag = @{}; foreach ($k in $museu.comida.Keys) { $comidaTag[$k] = 1 }
+    foreach ($l in [IO.File]::ReadAllLines((Join-Path $PSScriptRoot 'livro-comidas.txt'))) { if ($l.Trim()) { $museu.comida[$l.Trim()] = 1 } }
     $colecoes = @(
         @{ t = 'Zoológico'; lista = 'ovo'; tipo = 'olhaBicho'; icone = 'minecraft:lead'; p = 'minecraft:spyglass'; sub = 'Todos os bichos do pack, até os perigosos'
             d = 'Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.'; o = 'olhar para cada bicho da lista' }
@@ -151,14 +160,18 @@ if ($museu) {
         @{ t = 'Discoteca'; lista = 'disco'; tipo = 'item'; icone = 'minecraft:jukebox'; p = 'minecraft:jukebox'; sub = 'Todos os discos'
             d = 'Cada missão tem os discos de um mod. Alguns caem quando um esqueleto mata um creeper; outros vêm de baús de estruturas.'; o = 'ter cada disco da lista' }
     )
+    $semFonte = @()
     foreach ($col in $colecoes) {
         $intro = "Como funciona"
         $ms = @(@{ t = $intro; marco = $true; sub = 'Coleção'; p = $col.p; d = @($col.sub + '. Todas as missões deste capítulo são opcionais e cada uma dá uma sacola.', '', 'Passe o mouse nas tarefas para ver o nome de cada coisa.', '', 'Clique em &aConcluir&r.') })
         $porMod = [ordered]@{}; $vistas = New-Object Collections.Generic.HashSet[string]
         # Ordem por codigo da letra: a da cultura muda entre Windows e Linux, e o CI via um livro diferente.
         $chaves = [string[]]@($museu[$col.lista].Keys); [Array]::Sort($chaves, [StringComparer]::Ordinal)
+        if ($col.lista -eq 'comida') { $chaves = @($chaves | Where-Object { $comidaTag[$_] }) + @($chaves | Where-Object { -not $comidaTag[$_] }) }
         foreach ($id in $chaves) {
-            if (-not (Valido $id $col.tipo)) { continue }
+            # Comida da lista do jogo existe com certeza; so sai a que nenhuma receita, loot ou tag cita (nao da para conseguir).
+            if ($col.lista -eq 'comida' -and -not $comidaTag[$id]) { if ($id -notlike 'minecraft:*' -and -not $usados.Contains($id)) { $semFonte += $id; continue } }
+            elseif (-not (Valido $id $col.tipo)) { continue }
             $ns = $id.Split(':')[0]; if (-not $porMod.Contains($ns)) { $porMod[$ns] = @() }
             if ($col.tipo -eq 'estrutura') {
                 # Variantes (tavern_mangrove, spruce_well) contam como uma; no maximo 8 por mod: tarefa de estrutura pesa no servidor.
@@ -173,13 +186,17 @@ if ($museu) {
             for ($i = 0; $i -lt $ids.Count; $i += 12) {
                 $parte = @($ids[$i..([math]::Min($i + 11, $ids.Count - 1))])
                 $tit = if ($ids.Count -gt 12) { "$nome $([math]::Floor($i / 12) + 1)" } else { $nome }
-                $ms += @{ t = $tit; depois = $intro; opcional = $true; sacola = 'comum'; d = @($col.d, '', "Objetivo: $($col.o) ($($parte.Count)).")
+                # Mod que tinha ate 12 comidas ganhou numero no titulo: a primeira parte fica com o id do nome sem numero.
+                $antes = if ($col.lista -eq 'comida' -and $i -eq 0 -and $ids.Count -gt 12 -and @($ids | Where-Object { $comidaTag[$_] }).Count -in 1..12) { "$($col.t) > $nome" }
+                $ms += @{ t = $tit; id = $antes; depois = $intro; opcional = $true; sacola = 'comum'; d = @($col.d, '', "Objetivo: $($col.o) ($($parte.Count)).")
                     tarefas = @($parte | ForEach-Object { @{ $col.tipo = $_ } }) }
             }
         }
         if ($ms.Count -gt 1) { $capitulos += @{ t = $col.t; g = 'Museu'; icone = $col.icone; sub = $col.sub; m = $ms }; $eraDe[$col.t] = 3 }
     }
 }
+
+if ($semFonte) { Write-Host "Gourmet: $($semFonte.Count) comidas sem fonte, de fora: $($semFonte -join ', ')" }
 
 # Id fixo pelo nome (16 hex), para o progresso dos jogadores nao se perder quando o livro for gerado de novo.
 # O nome entra sem acento: acentuar um titulo antigo nao muda o id.
@@ -243,7 +260,8 @@ foreach ($c in $capitulos) {
     $temaCap = $temaPorGrupo[$c['g']]; foreach ($r in $temaPorTitulo) { if ($c.t -match $r[0]) { $temaCap = $r[1]; break } }
     if (-not $sacolas[$temaCap]) { throw "Capitulo $($c.t): sem tema de sacola" }
     $lang += "`tchapter.$cid.title: $(Txt $c.t)"
-    if ($c['sub']) { $lang += "`tchapter.$cid.chapter_subtitle: [$(Txt $c['sub'])]" }
+    $subs = @($c['sub'], $(if ($c['g'] -ne 'Museu') { $eraQuando[$eraDe[$c.t]] }) | Where-Object { $_ })
+    if ($subs) { $lang += "`tchapter.$cid.chapter_subtitle: [$(@($subs | ForEach-Object { Txt $_ }) -join ', ')]" }
     # Desenho em arvore: x pela profundidade (missao depois da outra vai para a direita). Cada ramo ganha uma faixa
     # propria na vertical e o pai fica no meio dos filhos, assim as linhas nao se cruzam. Com mais de um pai, o ramo
     # segue o primeiro. Soltas (sem dependencia) ficam em grade embaixo da arvore.
@@ -414,7 +432,10 @@ $semMissao = @{
     'servidor, login ou skin' = 'modflared', 'mixauth', 'skinrestorer', 'customskinloader', 'crash-assistant', 'bluemap'
     'biblioteca' = 'cf:404465', 'cf:404468', 'cf:885449', 'cf:943925', 'cf:889915', 'cf:1809664'
     'o proprio livro' = 'cf:289412'
-    'funciona sozinho ou so muda a tela' = 'guide-shelf', 'certain-questing-additions', 'ftb-quests-optimizer', 'bettersearch', 'appleskin', 'better-advancements', 'yungs-menu-tweaks', 'polymorph', 'travelers-titles', 'sodium-dynamic-lights', 'tectonic', 'yungs-bridges', 'yungs-extras', 'easy-anvils', 'mac-input-fixes-neoforged', 'double-doors', 'cf:1834655', 'araxers-bestiary', 'useful-spyglass', 'buildprint', 'createschematicchecker', 'create-blueprint-tweaks', 'visual-blueprint-materials', 'create-bright-ponders'
+    'decoracao: o livro nao pede para decorar' = 'beautify', 'bubblellaneous', 'connected-glass', 'handcrafted', 'macaws-bridges', 'macaws-doors', 'macaws-fences-and-walls', 'macaws-furniture', 'macaws-holidays', 'macaws-lights-and-lamps', 'macaws-paths-and-pavings', 'macaws-roofs', 'macaws-stairs', 'macaws-trapdoors', 'macaws-windows', 'rechiseled', 'twigs', 'underlay', 'create-deco', 'copycats', 'interiors', 'rechiseled-create'
+    'bicho: fica no Zoologico' = 'archies-dinosaurs', 'creeper-overhaul', 'nyfs-spiders', 'variants-and-ventures'
+    'diversao' = 'cf:896915', 'immersive-melodies', 'hats-renewed'
+    'funciona sozinho ou so muda a tela' = 'guide-shelf', 'bobby-reneoforged', 'enchantment-descriptions', 'certain-questing-additions', 'ftb-quests-optimizer', 'bettersearch', 'appleskin', 'better-advancements', 'yungs-menu-tweaks', 'polymorph', 'travelers-titles', 'sodium-dynamic-lights', 'tectonic', 'yungs-bridges', 'yungs-extras', 'easy-anvils', 'mac-input-fixes-neoforged', 'double-doors', 'cf:1834655', 'araxers-bestiary', 'useful-spyglass', 'buildprint', 'createschematicchecker', 'create-blueprint-tweaks', 'visual-blueprint-materials', 'create-bright-ponders'
     'ajuda no JEI' = 'just-enough-effect-descriptions-jeed', 'justenoughbreeding', 'advanced-loot-info', 'just-enough-professions-jep', 'just-enough-archaeology', 'just-enough-beacons-reforged', 'just-enough-mekanism-multiblocks', 'jea', 'jei-crafting-tree', 'cf:1733311', 'durability-tooltip', 'tips', 'more-overlays-updated', 'betterf3', 'searchables', 'trashslot', 'netherportalfix', 'fast-ip-ping', 'packet-fixer', 'ksyxis', 'reeses-sodium-options', 'create-jei-compat', 'create-aeronautics-ultimatefactory-recipe-fix', 'jefa', 'jei-integration-reborn', 'jei-trim-hider', 'jeioptimizer', 'jerm', 'sophisticated-jei-index', 'uei'
 }
 # Meta fixa para mod com muitas variantes (madeira, cor) que inflam a contagem de itens.

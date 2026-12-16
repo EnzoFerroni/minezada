@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "ajustes_e_amigos"
-	group: "44FE8BB87A84984A"
+	group: "2A64FDD2182C23F1"
 	icon: { id: "minecraft:comparator" }
 	id: "1F33DBF9A46668C3"
 	order_index: 2

@@ -1,0 +1,95 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "construcao"
+	group: "4373F9EADA2BDC66"
+	icon: { id: "constructionstick:diamond_stick" }
+	id: "4B61318F0A475F94"
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			id: "24EE59817D3CC496"
+			rewards: [{ id: "7221C1842952EBD7", type: "xp", xp: 75 }, { id: "0F13F10B26439DD4", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "124CBDC01F76D8BA", item: { count: 2, id: "minecraft:iron_ingot" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "619193594B7B9D2A", item: { count: 1, id: "constructionstick:wooden_stick" }, type: "item" }]
+			x: 0d
+			y: 3d
+		}
+		{
+			dependencies: ["24EE59817D3CC496"]
+			id: "76F957EED4BF88A9"
+			rewards: [{ id: "30F5CE1570D26070", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "04240AE88D56FA25", item: { count: 1, id: "constructionstick:diamond_stick" }, type: "item" }]
+			x: 2d
+			y: 0.75d
+		}
+		{
+			dependencies: ["76F957EED4BF88A9"]
+			id: "2F1F3B4D5D9BA85C"
+			rewards: [{ id: "5C4C1D1C9AC15F18", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "433BC7498B728F03", item: { count: 1, id: "constructionstick:template_angel" }, type: "item" }]
+			x: 4d
+			y: 0d
+		}
+		{
+			dependencies: ["24EE59817D3CC496"]
+			id: "06909E9BE559946B"
+			rewards: [{ id: "1DA159A4D1E92747", type: "xp", xp: 75 }, { id: "6E53CCC962449F84", item: { components: { "ftbquests:loot_crate": "minezada_construcao_comum_1" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }, { id: "6169E4B38C346322", item: { count: 8, id: "minecraft:redstone" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "2CC1A6CB6385218E", item: { count: 1, id: "buildinggadgets2:gadget_building" }, type: "item" }]
+			x: 2d
+			y: 3.75d
+		}
+		{
+			dependencies: ["06909E9BE559946B"]
+			id: "64A39B816D12A19B"
+			rewards: [{ id: "05F7017D949E0684", type: "xp", xp: 15 }]
+			tasks: [{ id: "71CC755D5E112365", item: { count: 1, id: "buildinggadgets2:gadget_copy_paste" }, type: "item" }]
+			x: 4d
+			y: 3d
+		}
+		{
+			dependencies: ["06909E9BE559946B"]
+			id: "28D0C7E1182F1CC8"
+			rewards: [{ id: "2C979B11CB8E9F30", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "5DA1405C3A729B6B", item: { count: 1, id: "buildinggadgets2:gadget_destruction" }, type: "item" }]
+			x: 4d
+			y: 4.5d
+		}
+		{
+			dependencies: ["24EE59817D3CC496"]
+			id: "741F90CAAA54EB54"
+			rewards: [{ id: "74E90A9F3BF96066", type: "xp", xp: 15 }]
+			tasks: [{ id: "055080D98C6B4EAC", item: { count: 1, id: "constructionstick:copper_stick" }, type: "item" }]
+			x: 2d
+			y: 6d
+		}
+		{
+			dependencies: ["741F90CAAA54EB54"]
+			id: "43A7170D1D9A10E3"
+			rewards: [{ id: "0FD6E8EA568A3191", type: "xp", xp: 15 }]
+			tasks: [{ id: "12997113E60D283F", item: { count: 1, id: "constructionstick:iron_stick" }, type: "item" }]
+			x: 4d
+			y: 6d
+		}
+		{
+			dependencies: ["76F957EED4BF88A9"]
+			id: "6342AACB94053244"
+			rewards: [{ id: "266840C93592BC12", type: "xp", xp: 15 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ id: "628ACDB23C03D385", item: { count: 1, id: "constructionstick:netherite_stick" }, type: "item" }]
+			x: 4d
+			y: 1.5d
+		}
+	]
+}

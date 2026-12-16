@@ -5,7 +5,7 @@
 	group: "694A51B9FC42FD86"
 	icon: { id: "minecraft:cake" }
 	id: "111A41E1ACDC4A89"
-	order_index: 62
+	order_index: 51
 	quest_links: [ ]
 	quests: [
 		{
@@ -15,7 +15,7 @@
 			size: 1.5d
 			tasks: [{ id: "48E7D371583C52E1", type: "checkmark" }]
 			x: 0d
-			y: 8.25d
+			y: 23.25d
 		}
 		{
 			dependencies: ["0C5FF53C7B98A218"]
@@ -78,8 +78,30 @@
 			rewards: [{ id: "20C3AFA0CE96C772", type: "xp", xp: 60 }, { id: "7C883DCCFE9A0E14", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "octagon"
 			optional: true
-			tasks: [{ id: "6B7EA4D70B5B40C4", item: { count: 1, id: "brewinandchewin:pickled_pickles" }, type: "item" }, { id: "69D25B86B83C4071", item: { count: 1, id: "brewinandchewin:pizza" }, type: "item" }, { id: "471CC8A3E35973F3", item: { count: 1, id: "brewinandchewin:pizza_slice" }, type: "item" }, { id: "232B2B30C9EA80E5", item: { count: 1, id: "brewinandchewin:quiche" }, type: "item" }, { id: "2A1C42075E929938", item: { count: 1, id: "brewinandchewin:scarlet_pierogi" }, type: "item" }, { id: "0776AEA5C55E2A4A", item: { count: 1, id: "brewinandchewin:sweet_berry_jam" }, type: "item" }, { id: "23A380226F02F337", item: { count: 1, id: "brewinandchewin:vegetable_omelet" }, type: "item" }]
+			tasks: [{ id: "6B7EA4D70B5B40C4", item: { count: 1, id: "brewinandchewin:pickled_pickles" }, type: "item" }, { id: "69D25B86B83C4071", item: { count: 1, id: "brewinandchewin:pizza" }, type: "item" }, { id: "471CC8A3E35973F3", item: { count: 1, id: "brewinandchewin:pizza_slice" }, type: "item" }, { id: "232B2B30C9EA80E5", item: { count: 1, id: "brewinandchewin:quiche" }, type: "item" }, { id: "2A1C42075E929938", item: { count: 1, id: "brewinandchewin:scarlet_pierogi" }, type: "item" }, { id: "0776AEA5C55E2A4A", item: { count: 1, id: "brewinandchewin:sweet_berry_jam" }, type: "item" }, { id: "23A380226F02F337", item: { count: 1, id: "brewinandchewin:vegetable_omelet" }, type: "item" }, { id: "47B18FDAE17EAE35", item: { count: 1, id: "brewinandchewin:beer" }, type: "item" }, { id: "58AA7A205305B495", item: { count: 1, id: "brewinandchewin:bloody_mary" }, type: "item" }, { id: "58A1335C866024BD", item: { count: 1, id: "brewinandchewin:dread_nog" }, type: "item" }, { id: "39FB58D5A0053506", item: { count: 1, id: "brewinandchewin:egg_grog" }, type: "item" }, { id: "3DA7F4AAB0990B31", item: { count: 1, id: "brewinandchewin:flaxen_cheese_wedge" }, type: "item" }]
 			x: 3.5d
+			y: 1.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "0BC5C672485E1368"
+			rewards: [{ id: "67BAA761F9CECB42", type: "xp", xp: 60 }, { id: "1D9F8A5F13382575", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "36F77AB1295A90F2", item: { count: 1, id: "brewinandchewin:glittering_grenadine" }, type: "item" }, { id: "36C772E24B64F199", item: { count: 1, id: "brewinandchewin:kombucha" }, type: "item" }, { id: "65AD649C5D22310E", item: { count: 1, id: "brewinandchewin:mead" }, type: "item" }, { id: "31FA87EC8D26DE55", item: { count: 1, id: "brewinandchewin:pale_jane" }, type: "item" }, { id: "357CBF4BC3E1F5E6", item: { count: 1, id: "brewinandchewin:quiche_slice" }, type: "item" }, { id: "5FA2AE40C6C9E3D8", item: { count: 1, id: "brewinandchewin:red_rum" }, type: "item" }, { id: "1CDF5F42291E17A9", item: { count: 1, id: "brewinandchewin:rice_wine" }, type: "item" }, { id: "33DB9E72AE0750F2", item: { count: 1, id: "brewinandchewin:saccharine_rum" }, type: "item" }, { id: "6A446C67B6EC513C", item: { count: 1, id: "brewinandchewin:salty_folly" }, type: "item" }, { id: "3F9CE85C10792B45", item: { count: 1, id: "brewinandchewin:scarlet_cheese_wedge" }, type: "item" }, { id: "62D540FB83B53933", item: { count: 1, id: "brewinandchewin:steel_toe_stout" }, type: "item" }, { id: "289C03F122132D1F", item: { count: 1, id: "brewinandchewin:strongroot_ale" }, type: "item" }]
+			x: 5d
+			y: 1.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "41CECA25046F39FA"
+			rewards: [{ id: "76476D17EFD1C2AA", type: "xp", xp: 60 }, { id: "72F26988030201BA", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "77D68D2F7378A125", item: { count: 1, id: "brewinandchewin:vodka" }, type: "item" }, { id: "6C78BAF772181CA2", item: { count: 1, id: "brewinandchewin:withering_dross" }, type: "item" }]
+			x: 6.5d
 			y: 1.5d
 			hide_dependency_lines: true
 		}
@@ -90,8 +112,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "39F093E6C795083E", item: { count: 1, id: "create:bar_of_chocolate" }, type: "item" }, { id: "00F394CC730E20C0", item: { count: 1, id: "create:builders_tea" }, type: "item" }, { id: "09AF18C6401BD752", item: { count: 1, id: "create:chocolate_glazed_berries" }, type: "item" }, { id: "264BF1481E90F577", item: { count: 1, id: "create:dough" }, type: "item" }, { id: "583299120093A72E", item: { count: 1, id: "create:honeyed_apple" }, type: "item" }, { id: "6085DE289FEE985E", item: { count: 1, id: "create:sweet_roll" }, type: "item" }]
-			x: 5d
-			y: 1.5d
+			x: 2d
+			y: 3.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -101,8 +123,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "359E3AE380C160F6", item: { count: 1, id: "createaddition:chocolate_cake" }, type: "item" }, { id: "5D3B1F594607D4B9", item: { count: 1, id: "createaddition:honey_cake" }, type: "item" }]
-			x: 6.5d
-			y: 1.5d
+			x: 3.5d
+			y: 3d
 			hide_dependency_lines: true
 		}
 		{
@@ -112,8 +134,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "22CFC81820A23C75", item: { count: 1, id: "croptopia:almond_brittle" }, type: "item" }, { id: "7FBC466377883198", item: { count: 1, id: "croptopia:anchovy" }, type: "item" }, { id: "2BBEC5D437900390", item: { count: 1, id: "croptopia:anchovy_pizza" }, type: "item" }, { id: "1BB95F265B36C9F2", item: { count: 1, id: "croptopia:apple_pie" }, type: "item" }, { id: "213374A69AD9EB38", item: { count: 1, id: "croptopia:artichoke_dip" }, type: "item" }, { id: "46C71A82AED70D3C", item: { count: 1, id: "croptopia:baked_beans" }, type: "item" }, { id: "7932EEAC03849983", item: { count: 1, id: "croptopia:baked_crepes" }, type: "item" }, { id: "21762CD6C22EB811", item: { count: 1, id: "croptopia:baked_sweet_potato" }, type: "item" }, { id: "4FF40A31915C8777", item: { count: 1, id: "croptopia:baked_yam" }, type: "item" }, { id: "70AA15E8AE360C16", item: { count: 1, id: "croptopia:banana_cream_pie" }, type: "item" }, { id: "408E5D10AFA8FB3B", item: { count: 1, id: "croptopia:banana_nut_bread" }, type: "item" }, { id: "61D2B901AF4EB5D9", item: { count: 1, id: "croptopia:banana_smoothie" }, type: "item" }]
-			x: 2d
-			y: 3.0d
+			x: 5d
+			y: 3d
 			hide_dependency_lines: true
 		}
 		{
@@ -123,7 +145,7 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "72D6146D128AFB56", item: { count: 1, id: "croptopia:beef_jerky" }, type: "item" }, { id: "78D906361FF48998", item: { count: 1, id: "croptopia:beef_wellington" }, type: "item" }, { id: "738D01346B6BF1C7", item: { count: 1, id: "croptopia:beer" }, type: "item" }, { id: "76FA7336AB07259A", item: { count: 1, id: "croptopia:beetroot_salad" }, type: "item" }, { id: "0F6B8E5284044AA2", item: { count: 1, id: "croptopia:blt" }, type: "item" }, { id: "532E0A834324986F", item: { count: 1, id: "croptopia:borscht" }, type: "item" }, { id: "23488F02F0815FE8", item: { count: 1, id: "croptopia:brownies" }, type: "item" }, { id: "33D7AC9EE74C6B03", item: { count: 1, id: "croptopia:butter" }, type: "item" }, { id: "77D5E8DD375363A2", item: { count: 1, id: "croptopia:buttered_toast" }, type: "item" }, { id: "1B91205415D93A97", item: { count: 1, id: "croptopia:cabbage_roll" }, type: "item" }, { id: "7ED53AC2F6E5258C", item: { count: 1, id: "croptopia:caesar_salad" }, type: "item" }, { id: "6DE616424D76A4CF", item: { count: 1, id: "croptopia:calamari" }, type: "item" }]
-			x: 3.5d
+			x: 6.5d
 			y: 3d
 			hide_dependency_lines: true
 		}
@@ -134,8 +156,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "2AAD53BFCD3B1C44", item: { count: 1, id: "croptopia:candied_kumquats" }, type: "item" }, { id: "40755DA513966654", item: { count: 1, id: "croptopia:candied_nuts" }, type: "item" }, { id: "618F622A38E1F90B", item: { count: 1, id: "croptopia:candy_corn" }, type: "item" }, { id: "21F1FE917FFD118A", item: { count: 1, id: "croptopia:cashew_chicken" }, type: "item" }, { id: "665A5AB77125C1D5", item: { count: 1, id: "croptopia:cheese" }, type: "item" }, { id: "5178ED97BFC99395", item: { count: 1, id: "croptopia:cheese_cake" }, type: "item" }, { id: "29A825847129FD3C", item: { count: 1, id: "croptopia:cheese_pizza" }, type: "item" }, { id: "7E92A82C767FEE03", item: { count: 1, id: "croptopia:cheeseburger" }, type: "item" }, { id: "486B65485EC485AF", item: { count: 1, id: "croptopia:cherry_pie" }, type: "item" }, { id: "08FD4DB74105F161", item: { count: 1, id: "croptopia:chicken_and_dumplings" }, type: "item" }, { id: "129942D65C267CE6", item: { count: 1, id: "croptopia:chicken_and_noodles" }, type: "item" }, { id: "17A3C4C180CA8D41", item: { count: 1, id: "croptopia:chicken_and_rice" }, type: "item" }]
-			x: 5d
-			y: 3d
+			x: 2d
+			y: 4.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -145,8 +167,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "7E11CB453E6CF448", item: { count: 1, id: "croptopia:chocolate" }, type: "item" }, { id: "0FB046786C75CC2D", item: { count: 1, id: "croptopia:chocolate_milkshake" }, type: "item" }, { id: "5EED0D2B6ED6ABCD", item: { count: 1, id: "croptopia:cinnamon_roll" }, type: "item" }, { id: "7F32223E4A089F01", item: { count: 1, id: "croptopia:clam" }, type: "item" }, { id: "144FD694EA3838B5", item: { count: 1, id: "croptopia:coffee" }, type: "item" }, { id: "7AF0328436489CA5", item: { count: 1, id: "croptopia:cooked_anchovy" }, type: "item" }, { id: "3CB6FEAC92F183AF", item: { count: 1, id: "croptopia:cooked_bacon" }, type: "item" }, { id: "6BF516C695D2D007", item: { count: 1, id: "croptopia:cooked_calamari" }, type: "item" }, { id: "04DD8992D34AFEBA", item: { count: 1, id: "croptopia:cooked_ravager_meat" }, type: "item" }, { id: "7E3A14D57530F16E", item: { count: 1, id: "croptopia:cooked_shrimp" }, type: "item" }, { id: "1E0DC0D5FB0BFC2A", item: { count: 1, id: "croptopia:cooked_tuna" }, type: "item" }, { id: "578C1973C8696535", item: { count: 1, id: "croptopia:corn_bread" }, type: "item" }]
-			x: 6.5d
-			y: 3d
+			x: 3.5d
+			y: 4.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -156,7 +178,7 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "7A5A7EE2952856A6", item: { count: 1, id: "croptopia:cornish_pasty" }, type: "item" }, { id: "1D8923DBC7C9D725", item: { count: 1, id: "croptopia:crab" }, type: "item" }, { id: "6D1193A4E9E80B4B", item: { count: 1, id: "croptopia:crab_legs" }, type: "item" }, { id: "178B849F90933BAF", item: { count: 1, id: "croptopia:croque_madame" }, type: "item" }, { id: "3864F35CE2E16C17", item: { count: 1, id: "croptopia:croque_monsieur" }, type: "item" }, { id: "375B9272EC968B4A", item: { count: 1, id: "croptopia:cucumber_salad" }, type: "item" }, { id: "3A840AC005BE2A51", item: { count: 1, id: "croptopia:dauphine_potatoes" }, type: "item" }, { id: "2E6F4F4537295909", item: { count: 1, id: "croptopia:deep_fried_shrimp" }, type: "item" }, { id: "574662B3BAE6DC1F", item: { count: 1, id: "croptopia:doughnut" }, type: "item" }, { id: "5E32D9B6FA18AB25", item: { count: 1, id: "croptopia:egg_roll" }, type: "item" }, { id: "7518BBC9C6D09EF8", item: { count: 1, id: "croptopia:eton_mess" }, type: "item" }, { id: "506DD8E547AA3312", item: { count: 1, id: "croptopia:figgy_pudding" }, type: "item" }]
-			x: 2d
+			x: 5d
 			y: 4.5d
 			hide_dependency_lines: true
 		}
@@ -167,7 +189,7 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "0298ADA474DC6810", item: { count: 1, id: "croptopia:fish_and_chips" }, type: "item" }, { id: "6221A0C819105A19", item: { count: 1, id: "croptopia:french_fries" }, type: "item" }, { id: "77082862ED8BE28E", item: { count: 1, id: "croptopia:fried_calamari" }, type: "item" }, { id: "7FFF9050CDB76D8E", item: { count: 1, id: "croptopia:fried_chicken" }, type: "item" }, { id: "050D22988D8D38BA", item: { count: 1, id: "croptopia:fried_frog_legs" }, type: "item" }, { id: "1F1DD3867CF012AC", item: { count: 1, id: "croptopia:frog_legs" }, type: "item" }, { id: "77C1815B156C8840", item: { count: 1, id: "croptopia:fruit_salad" }, type: "item" }, { id: "00F252473FF268A7", item: { count: 1, id: "croptopia:fruit_smoothie" }, type: "item" }, { id: "2F84E4919B3E5D1C", item: { count: 1, id: "croptopia:glowing_calamari" }, type: "item" }, { id: "33699EFF4B31F14E", item: { count: 1, id: "croptopia:goulash" }, type: "item" }, { id: "2F951F1FA280E853", item: { count: 1, id: "croptopia:grilled_cheese" }, type: "item" }, { id: "02B50A48196BFA21", item: { count: 1, id: "croptopia:grilled_oysters" }, type: "item" }]
-			x: 3.5d
+			x: 6.5d
 			y: 4.5d
 			hide_dependency_lines: true
 		}
@@ -178,8 +200,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "2523D671AC43BF96", item: { count: 1, id: "croptopia:ground_pork" }, type: "item" }, { id: "2D416AF084B868A5", item: { count: 1, id: "croptopia:ham_sandwich" }, type: "item" }, { id: "0721A440D30D3216", item: { count: 1, id: "croptopia:hamburger" }, type: "item" }, { id: "391BF009CA499A52", item: { count: 1, id: "croptopia:hashed_brown" }, type: "item" }, { id: "5ED64D9CAE2512D4", item: { count: 1, id: "croptopia:kale_chips" }, type: "item" }, { id: "05989EBF65AC47B4", item: { count: 1, id: "croptopia:kale_smoothie" }, type: "item" }, { id: "7FC0CB9C03743CB5", item: { count: 1, id: "croptopia:leafy_salad" }, type: "item" }, { id: "264583E049103E4C", item: { count: 1, id: "croptopia:leek_soup" }, type: "item" }, { id: "414B9DA0E5C2CBB1", item: { count: 1, id: "croptopia:lemon_chicken" }, type: "item" }, { id: "2A50A1D1F78DEEFD", item: { count: 1, id: "croptopia:lemonade" }, type: "item" }, { id: "71F5B03648AEA61B", item: { count: 1, id: "croptopia:limeade" }, type: "item" }, { id: "218B8839CE44E4CE", item: { count: 1, id: "croptopia:macaron" }, type: "item" }]
-			x: 5d
-			y: 4.5d
+			x: 2d
+			y: 6.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -189,8 +211,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "69AFA90FAC3EA42B", item: { count: 1, id: "croptopia:mango_ice_cream" }, type: "item" }, { id: "0509AFD16C415D08", item: { count: 1, id: "croptopia:mashed_potatoes" }, type: "item" }, { id: "124473F64A30FCAF", item: { count: 1, id: "croptopia:mead" }, type: "item" }, { id: "1C829F2A15D266D5", item: { count: 1, id: "croptopia:meringue" }, type: "item" }, { id: "600A11FB539BECC1", item: { count: 1, id: "croptopia:nougat" }, type: "item" }, { id: "53318D675BB84DE6", item: { count: 1, id: "croptopia:nutty_cookie" }, type: "item" }, { id: "58CD05514E719417", item: { count: 1, id: "croptopia:oatmeal" }, type: "item" }, { id: "71B8F3EA95C70830", item: { count: 1, id: "croptopia:onion_rings" }, type: "item" }, { id: "20DFECAAED509AED", item: { count: 1, id: "croptopia:oyster" }, type: "item" }, { id: "32A7D12131E2F3FF", item: { count: 1, id: "croptopia:peanut_butter_and_jam" }, type: "item" }, { id: "7020B0B6065B3F72", item: { count: 1, id: "croptopia:pecan_ice_cream" }, type: "item" }, { id: "3A44B751E9B3EE78", item: { count: 1, id: "croptopia:pecan_pie" }, type: "item" }]
-			x: 6.5d
-			y: 4.5d
+			x: 3.5d
+			y: 6d
 			hide_dependency_lines: true
 		}
 		{
@@ -200,8 +222,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "7C3396B890196BA2", item: { count: 1, id: "croptopia:pepperoni" }, type: "item" }, { id: "7F770A8E00B2458E", item: { count: 1, id: "croptopia:pineapple_pepperoni_pizza" }, type: "item" }, { id: "499BE75FB64D7688", item: { count: 1, id: "croptopia:pizza" }, type: "item" }, { id: "657B7FE85746A0FA", item: { count: 1, id: "croptopia:popcorn" }, type: "item" }, { id: "362273AE54482796", item: { count: 1, id: "croptopia:pork_and_beans" }, type: "item" }, { id: "701BAC39A64BF6F9", item: { count: 1, id: "croptopia:pork_jerky" }, type: "item" }, { id: "1B1342F220BD6680", item: { count: 1, id: "croptopia:potato_chips" }, type: "item" }, { id: "4B73E7E5B54B921F", item: { count: 1, id: "croptopia:protein_bar" }, type: "item" }, { id: "7D35BD2407943E9C", item: { count: 1, id: "croptopia:pumpkin_bars" }, type: "item" }, { id: "04A7430C4D07F141", item: { count: 1, id: "croptopia:pumpkin_soup" }, type: "item" }, { id: "44CB67DBC05076BB", item: { count: 1, id: "croptopia:pumpkin_spice_latte" }, type: "item" }, { id: "52BCDE4E6D6CB9D5", item: { count: 1, id: "croptopia:quiche" }, type: "item" }]
-			x: 2d
-			y: 6.0d
+			x: 5d
+			y: 6d
 			hide_dependency_lines: true
 		}
 		{
@@ -211,7 +233,7 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "22AE74CF1DA771AE", item: { count: 1, id: "croptopia:raisin_oatmeal_cookie" }, type: "item" }, { id: "083386C89373FBFF", item: { count: 1, id: "croptopia:raisins" }, type: "item" }, { id: "77E55377D488F166", item: { count: 1, id: "croptopia:rhubarb_pie" }, type: "item" }, { id: "316108EFF0D5F5FE", item: { count: 1, id: "croptopia:roasted_nuts" }, type: "item" }, { id: "44099C134209D667", item: { count: 1, id: "croptopia:roasted_pumpkin_seeds" }, type: "item" }, { id: "2B080F44DA86CAD1", item: { count: 1, id: "croptopia:roasted_sunflower_seeds" }, type: "item" }, { id: "33F4EE33C6AC2653", item: { count: 1, id: "croptopia:roe" }, type: "item" }, { id: "25539DFEAEDDF03E", item: { count: 1, id: "croptopia:rum" }, type: "item" }, { id: "729C56A67612C637", item: { count: 1, id: "croptopia:rum_raisin_ice_cream" }, type: "item" }, { id: "59D6FC8559D288B2", item: { count: 1, id: "croptopia:salsa" }, type: "item" }, { id: "1A45FE2A4DDE1777", item: { count: 1, id: "croptopia:saucy_chips" }, type: "item" }, { id: "5E64C8713161857D", item: { count: 1, id: "croptopia:sausage" }, type: "item" }]
-			x: 3.5d
+			x: 6.5d
 			y: 6d
 			hide_dependency_lines: true
 		}
@@ -222,8 +244,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "46025A161274D382", item: { count: 1, id: "croptopia:scones" }, type: "item" }, { id: "714BD376C59A2720", item: { count: 1, id: "croptopia:scrambled_eggs" }, type: "item" }, { id: "194C375C55B6A28A", item: { count: 1, id: "croptopia:sea_lettuce" }, type: "item" }, { id: "497BFCF41427DAB7", item: { count: 1, id: "croptopia:shepherds_pie" }, type: "item" }, { id: "3B387D7F005C6598", item: { count: 1, id: "croptopia:shrimp" }, type: "item" }, { id: "007353D3F61DD813", item: { count: 1, id: "croptopia:snicker_doodle" }, type: "item" }, { id: "2BBE8098F96850A4", item: { count: 1, id: "croptopia:soy_milk" }, type: "item" }, { id: "24BDD3743DD0825B", item: { count: 1, id: "croptopia:spaghetti_squash" }, type: "item" }, { id: "398FAB597C84661B", item: { count: 1, id: "croptopia:steamed_clams" }, type: "item" }, { id: "76A9E277D4F0C770", item: { count: 1, id: "croptopia:steamed_crab" }, type: "item" }, { id: "7EB0B46AC7A408D0", item: { count: 1, id: "croptopia:steamed_rice" }, type: "item" }, { id: "6F9E31945911E565", item: { count: 1, id: "croptopia:sticky_toffee_pudding" }, type: "item" }]
-			x: 5d
-			y: 6d
+			x: 2d
+			y: 7.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -233,8 +255,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "3F1064FD5BA72CB0", item: { count: 1, id: "croptopia:strawberry_ice_cream" }, type: "item" }, { id: "3205C003BB343008", item: { count: 1, id: "croptopia:strawberry_smoothie" }, type: "item" }, { id: "2FA48F54446E6DCE", item: { count: 1, id: "croptopia:sunny_side_eggs" }, type: "item" }, { id: "443FB934C57C42B4", item: { count: 1, id: "croptopia:supreme_pizza" }, type: "item" }, { id: "2F55E6067A81E7E4", item: { count: 1, id: "croptopia:sushi" }, type: "item" }, { id: "3ED1AC7232239239", item: { count: 1, id: "croptopia:sweet_crepes" }, type: "item" }, { id: "004C286263CB9EEF", item: { count: 1, id: "croptopia:sweet_potato_fries" }, type: "item" }, { id: "3576A04521660CFC", item: { count: 1, id: "croptopia:taco" }, type: "item" }, { id: "1F815F0B2D7377F5", item: { count: 1, id: "croptopia:tea" }, type: "item" }, { id: "4B0853A111C0DA08", item: { count: 1, id: "croptopia:the_big_breakfast" }, type: "item" }, { id: "68BDB559588300DD", item: { count: 1, id: "croptopia:toast" }, type: "item" }, { id: "7DD30F2962B15A02", item: { count: 1, id: "croptopia:toast_with_jam" }, type: "item" }]
-			x: 6.5d
-			y: 6d
+			x: 3.5d
+			y: 7.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -244,7 +266,7 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "5AF335F1088A1C1D", item: { count: 1, id: "croptopia:tofu" }, type: "item" }, { id: "59051BCDB2C9A4B7", item: { count: 1, id: "croptopia:tofu_and_dumplings" }, type: "item" }, { id: "032A5F90CDF2F057", item: { count: 1, id: "croptopia:tofuburger" }, type: "item" }, { id: "4F65700A1FC4CBEF", item: { count: 1, id: "croptopia:tortilla" }, type: "item" }, { id: "5B968049BF90D2A3", item: { count: 1, id: "croptopia:trail_mix" }, type: "item" }, { id: "62C5FEBF19060C19", item: { count: 1, id: "croptopia:treacle_tart" }, type: "item" }, { id: "2BDF5027AA61EB15", item: { count: 1, id: "croptopia:trifle" }, type: "item" }, { id: "47A49A1B1B59DB93", item: { count: 1, id: "croptopia:tuna" }, type: "item" }, { id: "63A815522ED41247", item: { count: 1, id: "croptopia:tuna_roll" }, type: "item" }, { id: "124752DFF9BD021D", item: { count: 1, id: "croptopia:tuna_sandwich" }, type: "item" }, { id: "3EDDE83C5E803E92", item: { count: 1, id: "croptopia:vanilla_ice_cream" }, type: "item" }, { id: "130DCBDB1D67C2C4", item: { count: 1, id: "croptopia:veggie_salad" }, type: "item" }]
-			x: 2d
+			x: 5d
 			y: 7.5d
 			hide_dependency_lines: true
 		}
@@ -254,9 +276,130 @@
 			rewards: [{ id: "2A4F95629928DC7F", type: "xp", xp: 60 }, { id: "5D02121F0AAF9AA9", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "octagon"
 			optional: true
-			tasks: [{ id: "5FD55ECE5026D64B", item: { count: 1, id: "croptopia:wine" }, type: "item" }, { id: "2B9D6A653F37C16D", item: { count: 1, id: "croptopia:yam_jam" }, type: "item" }, { id: "104BB7229148B679", item: { count: 1, id: "croptopia:yoghurt" }, type: "item" }]
-			x: 3.5d
+			tasks: [{ id: "5FD55ECE5026D64B", item: { count: 1, id: "croptopia:wine" }, type: "item" }, { id: "2B9D6A653F37C16D", item: { count: 1, id: "croptopia:yam_jam" }, type: "item" }, { id: "104BB7229148B679", item: { count: 1, id: "croptopia:yoghurt" }, type: "item" }, { id: "7C32D674B7C7B1E6", item: { count: 1, id: "croptopia:ajvar" }, type: "item" }, { id: "1A7C75BCCB518E98", item: { count: 1, id: "croptopia:ajvar_toast" }, type: "item" }, { id: "5314784C6A61ED30", item: { count: 1, id: "croptopia:almond" }, type: "item" }, { id: "534BCC8BA7ADFC69", item: { count: 1, id: "croptopia:apple_juice" }, type: "item" }, { id: "5F676C370FD603F6", item: { count: 1, id: "croptopia:apricot" }, type: "item" }, { id: "5861968E19FB7D2A", item: { count: 1, id: "croptopia:apricot_jam" }, type: "item" }, { id: "4C797969C1DDCEF6", item: { count: 1, id: "croptopia:artichoke" }, type: "item" }, { id: "4F4003F0D048A8A5", item: { count: 1, id: "croptopia:asparagus" }, type: "item" }, { id: "4E52A739F1DFA366", item: { count: 1, id: "croptopia:avocado" }, type: "item" }]
+			x: 6.5d
 			y: 7.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "5925DCC34DAA8507"
+			rewards: [{ id: "1E4FF257262B3C47", type: "xp", xp: 60 }, { id: "21152EA47C4D50BF", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "1BC576E54CAE6113", item: { count: 1, id: "croptopia:avocado_toast" }, type: "item" }, { id: "2FFBBEB5AD029F62", item: { count: 1, id: "croptopia:bacon" }, type: "item" }, { id: "4B7185389AC43D53", item: { count: 1, id: "croptopia:banana" }, type: "item" }, { id: "78DDD6211576DCC0", item: { count: 1, id: "croptopia:barley" }, type: "item" }, { id: "4E20E361708AA75A", item: { count: 1, id: "croptopia:basil" }, type: "item" }, { id: "2254724BC9014324", item: { count: 1, id: "croptopia:beef_stew" }, type: "item" }, { id: "31DE7DC036FE9A16", item: { count: 1, id: "croptopia:beef_stir_fry" }, type: "item" }, { id: "712B8D264AC7021E", item: { count: 1, id: "croptopia:bellpepper" }, type: "item" }, { id: "5F85F6F683983755", item: { count: 1, id: "croptopia:blackbean" }, type: "item" }, { id: "0CA63E4999AA390B", item: { count: 1, id: "croptopia:blackberry" }, type: "item" }, { id: "38DF98509EE0ED24", item: { count: 1, id: "croptopia:blackberry_jam" }, type: "item" }, { id: "6B36871DF530364A", item: { count: 1, id: "croptopia:blueberry" }, type: "item" }]
+			x: 2d
+			y: 9.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "01C7EA937573B721"
+			rewards: [{ id: "1C97538E2C357956", type: "xp", xp: 60 }, { id: "7459F428924124FC", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "5EADB5150F2F8746", item: { count: 1, id: "croptopia:blueberry_jam" }, type: "item" }, { id: "4ED4F757101C67DD", item: { count: 1, id: "croptopia:broccoli" }, type: "item" }, { id: "43F47897BB32974E", item: { count: 1, id: "croptopia:burrito" }, type: "item" }, { id: "4B2A943468040F32", item: { count: 1, id: "croptopia:buttered_green_beans" }, type: "item" }, { id: "129294BB495900AF", item: { count: 1, id: "croptopia:cabbage" }, type: "item" }, { id: "3977FB64ABCA9A1E", item: { count: 1, id: "croptopia:cantaloupe" }, type: "item" }, { id: "1AE41CBAE846A64F", item: { count: 1, id: "croptopia:carnitas" }, type: "item" }, { id: "1E8A26E3592DBE67", item: { count: 1, id: "croptopia:cashew" }, type: "item" }, { id: "5D26C9F5534CDD3C", item: { count: 1, id: "croptopia:cauliflower" }, type: "item" }, { id: "36058A24B4B2DD7B", item: { count: 1, id: "croptopia:celery" }, type: "item" }, { id: "3130CCB7982C1BE1", item: { count: 1, id: "croptopia:cheesy_asparagus" }, type: "item" }, { id: "7C93D20ED5B49239", item: { count: 1, id: "croptopia:cherry" }, type: "item" }]
+			x: 3.5d
+			y: 9d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "39F2D7C90B1B5A3B"
+			rewards: [{ id: "0777A4024F1B1E24", type: "xp", xp: 60 }, { id: "7AFFC95283F01CB5", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "5FE14DAF13A4BB25", item: { count: 1, id: "croptopia:cherry_jam" }, type: "item" }, { id: "25D1ABA947B9F724", item: { count: 1, id: "croptopia:chile_pepper" }, type: "item" }, { id: "6170367865D2F53E", item: { count: 1, id: "croptopia:chili_relleno" }, type: "item" }, { id: "2E6DCCD9DF634568", item: { count: 1, id: "croptopia:chimichanga" }, type: "item" }, { id: "1F2EE6907623A920", item: { count: 1, id: "croptopia:chocolate_ice_cream" }, type: "item" }, { id: "0541A01A8FC8D895", item: { count: 1, id: "croptopia:churros" }, type: "item" }, { id: "69CB1FFB83C96093", item: { count: 1, id: "croptopia:coconut" }, type: "item" }, { id: "21E16FECF6D2DC16", item: { count: 1, id: "croptopia:coffee_beans" }, type: "item" }, { id: "0E1195B40AE1B217", item: { count: 1, id: "croptopia:corn" }, type: "item" }, { id: "75A8C691E4AF144E", item: { count: 1, id: "croptopia:cranberry" }, type: "item" }, { id: "5F370F66E904E933", item: { count: 1, id: "croptopia:cranberry_juice" }, type: "item" }, { id: "74439A7EB51AFA24", item: { count: 1, id: "croptopia:crema" }, type: "item" }]
+			x: 5d
+			y: 9d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "601485E014BEA67C"
+			rewards: [{ id: "57F92EC6E8A73E2E", type: "xp", xp: 60 }, { id: "69EDC075515BD8B6", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "7D903458D784B947", item: { count: 1, id: "croptopia:cucumber" }, type: "item" }, { id: "50C412B12471905C", item: { count: 1, id: "croptopia:currant" }, type: "item" }, { id: "5E6EBF8D26E540F7", item: { count: 1, id: "croptopia:date" }, type: "item" }, { id: "351D11861038CF18", item: { count: 1, id: "croptopia:dragon_egg_omelette" }, type: "item" }, { id: "6E48195A8ECB6165", item: { count: 1, id: "croptopia:dragonfruit" }, type: "item" }, { id: "10BFF5A937622887", item: { count: 1, id: "croptopia:eggplant" }, type: "item" }, { id: "3BFB0D13CAEB139A", item: { count: 1, id: "croptopia:eggplant_parmesan" }, type: "item" }, { id: "663A885E75E721CF", item: { count: 1, id: "croptopia:elderberry" }, type: "item" }, { id: "49D6653DDD87D2E9", item: { count: 1, id: "croptopia:elderberry_jam" }, type: "item" }, { id: "7AB7C02E06C7DEA8", item: { count: 1, id: "croptopia:enchilada" }, type: "item" }, { id: "1ADDBC551DEC8B7A", item: { count: 1, id: "croptopia:fajitas" }, type: "item" }, { id: "0FE1F3487BE6DCF9", item: { count: 1, id: "croptopia:fig" }, type: "item" }]
+			x: 6.5d
+			y: 9d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "342197130C0AAAF2"
+			rewards: [{ id: "2E9D47674D004E61", type: "xp", xp: 60 }, { id: "402E507A28DBAE74", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "509B7932B5C96A1E", item: { count: 1, id: "croptopia:fruit_cake" }, type: "item" }, { id: "5129C4988BEC2934", item: { count: 1, id: "croptopia:garlic" }, type: "item" }, { id: "640D940477FA1BEA", item: { count: 1, id: "croptopia:grape" }, type: "item" }, { id: "397D54F37656EFC3", item: { count: 1, id: "croptopia:grape_jam" }, type: "item" }, { id: "7C65C0772CB74E56", item: { count: 1, id: "croptopia:grape_juice" }, type: "item" }, { id: "796041459E56B383", item: { count: 1, id: "croptopia:grapefruit" }, type: "item" }, { id: "39BE0C093637595B", item: { count: 1, id: "croptopia:greenbean" }, type: "item" }, { id: "53A38BC3477D8C68", item: { count: 1, id: "croptopia:greenonion" }, type: "item" }, { id: "61F227DD344760C9", item: { count: 1, id: "croptopia:grilled_eggplant" }, type: "item" }, { id: "2E10493D298AB71A", item: { count: 1, id: "croptopia:honeydew" }, type: "item" }, { id: "4D190C34F6CB1975", item: { count: 1, id: "croptopia:horchata" }, type: "item" }, { id: "48D937AE47E41133", item: { count: 1, id: "croptopia:kale" }, type: "item" }]
+			x: 2d
+			y: 10.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "2371C8E96BC52B2B"
+			rewards: [{ id: "2921D5F16EAFA80D", type: "xp", xp: 60 }, { id: "4083790B664FEBF9", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "1B5D5A4B3C93AA3B", item: { count: 1, id: "croptopia:kiwi" }, type: "item" }, { id: "698D8C1DB90F3884", item: { count: 1, id: "croptopia:kiwi_sorbet" }, type: "item" }, { id: "1F62508FE45E3348", item: { count: 1, id: "croptopia:kumquat" }, type: "item" }, { id: "1F48C54DFB33E34A", item: { count: 1, id: "croptopia:leek" }, type: "item" }, { id: "119BA776D3C703FA", item: { count: 1, id: "croptopia:lemon" }, type: "item" }, { id: "07EBF550FCB33B93", item: { count: 1, id: "croptopia:lemon_coconut_bar" }, type: "item" }, { id: "047ADEE65BEBDECB", item: { count: 1, id: "croptopia:lettuce" }, type: "item" }, { id: "76A35D911323A440", item: { count: 1, id: "croptopia:lime" }, type: "item" }, { id: "59902545EBF903E9", item: { count: 1, id: "croptopia:mango" }, type: "item" }, { id: "14B88B798356ADDC", item: { count: 1, id: "croptopia:melon_juice" }, type: "item" }, { id: "0A7B8973B26E9828", item: { count: 1, id: "croptopia:nectarine" }, type: "item" }, { id: "259B4010B91C045C", item: { count: 1, id: "croptopia:nether_star_cake" }, type: "item" }]
+			x: 3.5d
+			y: 10.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "50E62C8ECC0978D2"
+			rewards: [{ id: "29D0822142B0E295", type: "xp", xp: 60 }, { id: "16E6DDFE96F362FD", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "406C61B124514E2B", item: { count: 1, id: "croptopia:nether_wart_stew" }, type: "item" }, { id: "046DB53876F21CEE", item: { count: 1, id: "croptopia:nutmeg" }, type: "item" }, { id: "4DC0915AC1C0AD72", item: { count: 1, id: "croptopia:oat" }, type: "item" }, { id: "50355DB1CB749596", item: { count: 1, id: "croptopia:olive" }, type: "item" }, { id: "0AE064FB3FC9EC7A", item: { count: 1, id: "croptopia:onion" }, type: "item" }, { id: "469ED5EB8E761B94", item: { count: 1, id: "croptopia:orange" }, type: "item" }, { id: "4414D3B019A3DC7D", item: { count: 1, id: "croptopia:orange_juice" }, type: "item" }, { id: "463763E9EC0B214D", item: { count: 1, id: "croptopia:peach" }, type: "item" }, { id: "46D215C3D4732977", item: { count: 1, id: "croptopia:peach_jam" }, type: "item" }, { id: "40125444BC5CDF34", item: { count: 1, id: "croptopia:peanut" }, type: "item" }, { id: "10A13A77444AC977", item: { count: 1, id: "croptopia:peanut_butter" }, type: "item" }, { id: "000E94D63378C9BC", item: { count: 1, id: "croptopia:peanut_butter_with_celery" }, type: "item" }]
+			x: 5d
+			y: 10.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "2B40E2722F54AC24"
+			rewards: [{ id: "37F49DB8C23F876A", type: "xp", xp: 60 }, { id: "576218D6978EEC71", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "7EC252CC0971A3A5", item: { count: 1, id: "croptopia:pear" }, type: "item" }, { id: "36C109080164600F", item: { count: 1, id: "croptopia:pecan" }, type: "item" }, { id: "5951466FD1D307FC", item: { count: 1, id: "croptopia:persimmon" }, type: "item" }, { id: "0A2ED476E7DF3438", item: { count: 1, id: "croptopia:pineapple" }, type: "item" }, { id: "71087E3BF02FE812", item: { count: 1, id: "croptopia:pineapple_juice" }, type: "item" }, { id: "0EDE24E96517492B", item: { count: 1, id: "croptopia:plum" }, type: "item" }, { id: "0184F8B274ADD0F1", item: { count: 1, id: "croptopia:potato_soup" }, type: "item" }, { id: "775ED482706C18F0", item: { count: 1, id: "croptopia:quesadilla" }, type: "item" }, { id: "0F0E56CE758622C6", item: { count: 1, id: "croptopia:radish" }, type: "item" }, { id: "56675F3B963D0EDF", item: { count: 1, id: "croptopia:raspberry" }, type: "item" }, { id: "2F59A8B7F01A8672", item: { count: 1, id: "croptopia:raspberry_jam" }, type: "item" }, { id: "071B7E703EF84FD5", item: { count: 1, id: "croptopia:ratatouille" }, type: "item" }]
+			x: 6.5d
+			y: 10.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "2D231B9A61BA8C77"
+			rewards: [{ id: "7830FDA7ECEAD231", type: "xp", xp: 60 }, { id: "3028E81D27C066B0", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "091190A3778457FC", item: { count: 1, id: "croptopia:raw_ravager_meat" }, type: "item" }, { id: "21BBEE93FBD74632", item: { count: 1, id: "croptopia:refried_beans" }, type: "item" }, { id: "70D16B3FE2939CC1", item: { count: 1, id: "croptopia:rhubarb" }, type: "item" }, { id: "0FD71F4A681BFF05", item: { count: 1, id: "croptopia:rhubarb_crisp" }, type: "item" }, { id: "76CB893AF850D15B", item: { count: 1, id: "croptopia:rice" }, type: "item" }, { id: "05F70BEDCEF48CA0", item: { count: 1, id: "croptopia:roasted_asparagus" }, type: "item" }, { id: "37D73F43E1FDE0E9", item: { count: 1, id: "croptopia:roasted_radishes" }, type: "item" }, { id: "24886957F58AB923", item: { count: 1, id: "croptopia:roasted_squash" }, type: "item" }, { id: "26E822289F1C5762", item: { count: 1, id: "croptopia:roasted_turnips" }, type: "item" }, { id: "0B9557F9816559EE", item: { count: 1, id: "croptopia:rutabaga" }, type: "item" }, { id: "268DE3EB4A526A49", item: { count: 1, id: "croptopia:saguaro" }, type: "item" }, { id: "3D584AC0ACEF8219", item: { count: 1, id: "croptopia:saguaro_juice" }, type: "item" }]
+			x: 2d
+			y: 12.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "306B8A9D07368F80"
+			rewards: [{ id: "2C4D17DABE0B3416", type: "xp", xp: 60 }, { id: "142877485054C19E", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "24447C9B3AA65D8C", item: { count: 1, id: "croptopia:soybean" }, type: "item" }, { id: "0AB681A7008071DF", item: { count: 1, id: "croptopia:spinach" }, type: "item" }, { id: "11A5D5D1D446CF22", item: { count: 1, id: "croptopia:squash" }, type: "item" }, { id: "2E2B86A647CC864C", item: { count: 1, id: "croptopia:starfruit" }, type: "item" }, { id: "13FF77E1F367A6EA", item: { count: 1, id: "croptopia:steamed_broccoli" }, type: "item" }, { id: "597FB59240722538", item: { count: 1, id: "croptopia:steamed_green_beans" }, type: "item" }, { id: "7583529F040428A6", item: { count: 1, id: "croptopia:stir_fry" }, type: "item" }, { id: "2252D8AEE994ADA8", item: { count: 1, id: "croptopia:strawberry" }, type: "item" }, { id: "60B02CD5FD2B2A35", item: { count: 1, id: "croptopia:strawberry_jam" }, type: "item" }, { id: "16C94E2E8DB20E95", item: { count: 1, id: "croptopia:stuffed_artichoke" }, type: "item" }, { id: "72751186B332C06A", item: { count: 1, id: "croptopia:stuffed_poblanos" }, type: "item" }, { id: "11993899E300ADE1", item: { count: 1, id: "croptopia:sweetpotato" }, type: "item" }]
+			x: 3.5d
+			y: 12d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "409C0FC7FBC1C5E0"
+			rewards: [{ id: "247EEFA143152035", type: "xp", xp: 60 }, { id: "3F1BC93B1F704188", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "7B84C1AAAD584CBD", item: { count: 1, id: "croptopia:tamales" }, type: "item" }, { id: "717F550CE0ABE2D7", item: { count: 1, id: "croptopia:toast_sandwich" }, type: "item" }, { id: "03552DC93B102F9E", item: { count: 1, id: "croptopia:tomatillo" }, type: "item" }, { id: "20924541F85BC964", item: { count: 1, id: "croptopia:tomato" }, type: "item" }, { id: "05FCD45EF1766861", item: { count: 1, id: "croptopia:tomato_juice" }, type: "item" }, { id: "66204ADBFD85866C", item: { count: 1, id: "croptopia:tostada" }, type: "item" }, { id: "58863850AC630D32", item: { count: 1, id: "croptopia:transcendental_breakfast" }, type: "item" }, { id: "14609B84132DACFE", item: { count: 1, id: "croptopia:tres_leche_cake" }, type: "item" }, { id: "7D2FDD38AFBDA381", item: { count: 1, id: "croptopia:turnip" }, type: "item" }, { id: "04420478D07C387D", item: { count: 1, id: "croptopia:walnut" }, type: "item" }, { id: "71A373C9147C0F38", item: { count: 1, id: "croptopia:yam" }, type: "item" }, { id: "4C20685301FA016A", item: { count: 1, id: "croptopia:zucchini" }, type: "item" }]
+			x: 5d
+			y: 12d
 			hide_dependency_lines: true
 		}
 		{
@@ -266,8 +409,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "5D2D7AEA6093CA2F", item: { count: 1, id: "culturaldelights:avocado" }, type: "item" }, { id: "31A5B8E08216C75C", item: { count: 1, id: "culturaldelights:beans" }, type: "item" }, { id: "3F330E71FE22EDB6", item: { count: 1, id: "culturaldelights:butterscotch_cinnamon_pie" }, type: "item" }, { id: "276FDBBC36FA6E66", item: { count: 1, id: "culturaldelights:butterscotch_cinnamon_pie_slice" }, type: "item" }, { id: "7984F960427BDC39", item: { count: 1, id: "culturaldelights:cooked_calamari" }, type: "item" }, { id: "5315FBAE987B8545", item: { count: 1, id: "culturaldelights:cooked_squid" }, type: "item" }, { id: "460C1675DE6D910F", item: { count: 1, id: "culturaldelights:corn_dough" }, type: "item" }, { id: "11BC69B85F5E2734", item: { count: 1, id: "culturaldelights:cut_avocado" }, type: "item" }, { id: "7B62D54D761AAB34", item: { count: 1, id: "culturaldelights:cut_cucumber" }, type: "item" }, { id: "403B8D5CCCA63DD8", item: { count: 1, id: "culturaldelights:cut_eggplant" }, type: "item" }, { id: "1C2CBF8F61775E34", item: { count: 1, id: "culturaldelights:cut_pickle" }, type: "item" }, { id: "21BA162796EC6888", item: { count: 1, id: "culturaldelights:glow_squid" }, type: "item" }]
-			x: 5d
-			y: 7.5d
+			x: 6.5d
+			y: 12d
 			hide_dependency_lines: true
 		}
 		{
@@ -276,9 +419,86 @@
 			rewards: [{ id: "72944009521AE0B1", type: "xp", xp: 60 }, { id: "1261E23D969BDDCD", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "octagon"
 			optional: true
-			tasks: [{ id: "48B457BB07599C9E", item: { count: 1, id: "culturaldelights:ice_cream" }, type: "item" }, { id: "380BB20CBBE0A54B", item: { count: 1, id: "culturaldelights:lemon" }, type: "item" }, { id: "298D674BF14614EC", item: { count: 1, id: "culturaldelights:pickle" }, type: "item" }, { id: "3CAA43A8748DEFD9", item: { count: 1, id: "culturaldelights:popcorn" }, type: "item" }, { id: "08F56D7E0625CAF0", item: { count: 1, id: "culturaldelights:raw_calamari" }, type: "item" }, { id: "2982B0383C0052B1", item: { count: 1, id: "culturaldelights:rustic_loaf_slice" }, type: "item" }, { id: "7ABB7E9447272080", item: { count: 1, id: "culturaldelights:smoked_cut_eggplant" }, type: "item" }, { id: "4599F4794A544FC0", item: { count: 1, id: "culturaldelights:smoked_eggplant" }, type: "item" }, { id: "6EDC24AFEB192C21", item: { count: 1, id: "culturaldelights:smoked_white_eggplant" }, type: "item" }, { id: "67AA51D845132205", item: { count: 1, id: "culturaldelights:squid" }, type: "item" }]
+			tasks: [{ id: "48B457BB07599C9E", item: { count: 1, id: "culturaldelights:ice_cream" }, type: "item" }, { id: "380BB20CBBE0A54B", item: { count: 1, id: "culturaldelights:lemon" }, type: "item" }, { id: "298D674BF14614EC", item: { count: 1, id: "culturaldelights:pickle" }, type: "item" }, { id: "3CAA43A8748DEFD9", item: { count: 1, id: "culturaldelights:popcorn" }, type: "item" }, { id: "08F56D7E0625CAF0", item: { count: 1, id: "culturaldelights:raw_calamari" }, type: "item" }, { id: "2982B0383C0052B1", item: { count: 1, id: "culturaldelights:rustic_loaf_slice" }, type: "item" }, { id: "7ABB7E9447272080", item: { count: 1, id: "culturaldelights:smoked_cut_eggplant" }, type: "item" }, { id: "4599F4794A544FC0", item: { count: 1, id: "culturaldelights:smoked_eggplant" }, type: "item" }, { id: "6EDC24AFEB192C21", item: { count: 1, id: "culturaldelights:smoked_white_eggplant" }, type: "item" }, { id: "67AA51D845132205", item: { count: 1, id: "culturaldelights:squid" }, type: "item" }, { id: "5CA63CB02FE715B9", item: { count: 1, id: "culturaldelights:acid" }, type: "item" }, { id: "33ED89B7FF9A12CF", item: { count: 1, id: "culturaldelights:apple_cider" }, type: "item" }]
+			x: 2d
+			y: 13.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "1C2CE2AE180E2DF6"
+			rewards: [{ id: "221283E836F30FBA", type: "xp", xp: 60 }, { id: "606692174C8F88ED", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "235B978557092C65", item: { count: 1, id: "culturaldelights:avocado_toast" }, type: "item" }, { id: "65FBECE2651D4988", item: { count: 1, id: "culturaldelights:bean_pod" }, type: "item" }, { id: "2590FE7C24B2A97E", item: { count: 1, id: "culturaldelights:beef_burrito" }, type: "item" }, { id: "5C192A9CF67EB77D", item: { count: 1, id: "culturaldelights:beer" }, type: "item" }, { id: "7E7C169A46A44A7E", item: { count: 1, id: "culturaldelights:bloody_mary" }, type: "item" }, { id: "6CE5FD97D4C15801", item: { count: 1, id: "culturaldelights:brandy" }, type: "item" }, { id: "3C9B44585BFE9C2A", item: { count: 1, id: "culturaldelights:butter" }, type: "item" }, { id: "27843DB4007E5E57", item: { count: 1, id: "culturaldelights:butterbeer" }, type: "item" }, { id: "59585CDA4C6D7711", item: { count: 1, id: "culturaldelights:buttered_toast" }, type: "item" }, { id: "13DA4E1923C1865D", item: { count: 1, id: "culturaldelights:calamari_roll" }, type: "item" }, { id: "05B5F8D0B9936A60", item: { count: 1, id: "culturaldelights:cheese_cracker" }, type: "item" }, { id: "36AB8F089E35ED85", item: { count: 1, id: "culturaldelights:cheese_wedge" }, type: "item" }]
+			x: 3.5d
+			y: 13.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "616C2D02630FDC51"
+			rewards: [{ id: "24E5391FD4234A21", type: "xp", xp: 60 }, { id: "40B3B1E1785AC318", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "7062E88D328501B8", item: { count: 1, id: "culturaldelights:cheesy_chip_wrap" }, type: "item" }, { id: "5FDDD80DF380BDA8", item: { count: 1, id: "culturaldelights:chicken_roll" }, type: "item" }, { id: "4537AA3FAB20351F", item: { count: 1, id: "culturaldelights:chicken_roll_slice" }, type: "item" }, { id: "7700F52FC5130609", item: { count: 1, id: "culturaldelights:chicken_taco" }, type: "item" }, { id: "35FD21A5BCA70A86", item: { count: 1, id: "culturaldelights:chips_with_cheese" }, type: "item" }, { id: "6309930047304DB2", item: { count: 1, id: "culturaldelights:chocolate_muffin" }, type: "item" }, { id: "79B592E5A01C9E73", item: { count: 1, id: "culturaldelights:cinnamon_cracker" }, type: "item" }, { id: "64F53927649B4098", item: { count: 1, id: "culturaldelights:cinnamon_mint_curry" }, type: "item" }, { id: "485C285D74649284", item: { count: 1, id: "culturaldelights:cola" }, type: "item" }, { id: "124AE789CD0C06F3", item: { count: 1, id: "culturaldelights:cooked_sausage" }, type: "item" }, { id: "037BEDBC9E081EB1", item: { count: 1, id: "culturaldelights:cooking_oil" }, type: "item" }, { id: "761F00922594E32A", item: { count: 1, id: "culturaldelights:corn_cob" }, type: "item" }]
+			x: 5d
+			y: 13.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "39A9473E508533B1"
+			rewards: [{ id: "76C20A3B91C36168", type: "xp", xp: 60 }, { id: "036853E6E877F671", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "711C4B359BDEC31E", item: { count: 1, id: "culturaldelights:corn_dog" }, type: "item" }, { id: "6AFC634ABC7742F5", item: { count: 1, id: "culturaldelights:creamed_corn" }, type: "item" }, { id: "5A03A0E519761C26", item: { count: 1, id: "culturaldelights:cucumber" }, type: "item" }, { id: "3D5CA5B558964646", item: { count: 1, id: "culturaldelights:egg_roll" }, type: "item" }, { id: "760AF431F9C6252A", item: { count: 1, id: "culturaldelights:eggplant" }, type: "item" }, { id: "66EDD958DF3A0352", item: { count: 1, id: "culturaldelights:eggplant_burger" }, type: "item" }, { id: "724302EB1E3A45CA", item: { count: 1, id: "culturaldelights:eggplant_parmesan" }, type: "item" }, { id: "7EA507DA6E6950CD", item: { count: 1, id: "culturaldelights:elote" }, type: "item" }, { id: "17773897B587C981", item: { count: 1, id: "culturaldelights:empanada" }, type: "item" }, { id: "76B308DCAF2D7552", item: { count: 1, id: "culturaldelights:fish_and_chips" }, type: "item" }, { id: "70BE08DCD0709F28", item: { count: 1, id: "culturaldelights:fish_taco" }, type: "item" }, { id: "6E636A1631809721", item: { count: 1, id: "culturaldelights:fried_potato" }, type: "item" }]
 			x: 6.5d
-			y: 7.5d
+			y: 13.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "7AEEFB4BD9DDF3A6"
+			rewards: [{ id: "4D136BD85365AD90", type: "xp", xp: 60 }, { id: "1BFC28F1510747D7", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "64C8E6B307DD80FA", item: { count: 1, id: "culturaldelights:gin" }, type: "item" }, { id: "22FAD5A0BE78B749", item: { count: 1, id: "culturaldelights:ginger_beer" }, type: "item" }, { id: "037E841D92438D21", item: { count: 1, id: "culturaldelights:glow_wine" }, type: "item" }, { id: "7D19107B1C6BA631", item: { count: 1, id: "culturaldelights:hearty_salad" }, type: "item" }, { id: "0A5251D8CA9F32BE", item: { count: 1, id: "culturaldelights:hot_dog" }, type: "item" }, { id: "42B89A9233174C83", item: { count: 1, id: "culturaldelights:lemon_liqueur" }, type: "item" }, { id: "2BAA66317DF35450", item: { count: 1, id: "culturaldelights:lemon_muffin" }, type: "item" }, { id: "17174E7866F42CA0", item: { count: 1, id: "culturaldelights:lemonade" }, type: "item" }, { id: "051DCBE651026268", item: { count: 1, id: "culturaldelights:margarita" }, type: "item" }, { id: "5113D8782BA6AF47", item: { count: 1, id: "culturaldelights:marshmallow" }, type: "item" }, { id: "131CAB64BE2093AC", item: { count: 1, id: "culturaldelights:marshmallow_on_a_stick" }, type: "item" }, { id: "07F8A856BE8242C7", item: { count: 1, id: "culturaldelights:mead" }, type: "item" }]
+			x: 2d
+			y: 15.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "67F74A0601C2C952"
+			rewards: [{ id: "08CFEB973FCFCEEA", type: "xp", xp: 60 }, { id: "6CEEB1566D7C5885", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "32B1BB704E20C246", item: { count: 1, id: "culturaldelights:midori_roll" }, type: "item" }, { id: "3C75194BB957103B", item: { count: 1, id: "culturaldelights:midori_roll_slice" }, type: "item" }, { id: "4A175AFF8CE8DA79", item: { count: 1, id: "culturaldelights:mojito" }, type: "item" }, { id: "3B45F64BB631D971", item: { count: 1, id: "culturaldelights:mutton_sandwich" }, type: "item" }, { id: "13410397DFC137AF", item: { count: 1, id: "culturaldelights:pickled_egg" }, type: "item" }, { id: "64BAF2FC38D2D1F6", item: { count: 1, id: "culturaldelights:poached_eggplants" }, type: "item" }, { id: "36842DFEC1111862", item: { count: 1, id: "culturaldelights:popcorn_bucket" }, type: "item" }, { id: "1B78771353F07FFA", item: { count: 1, id: "culturaldelights:pork_wrap" }, type: "item" }, { id: "589B48B232AE165E", item: { count: 1, id: "culturaldelights:pufferfish_roll" }, type: "item" }, { id: "58B09B018BDCB528", item: { count: 1, id: "culturaldelights:raw_sausage" }, type: "item" }, { id: "797D43E22E17FD09", item: { count: 1, id: "culturaldelights:refried_beans" }, type: "item" }, { id: "3C86B8F19D4E9C90", item: { count: 1, id: "culturaldelights:rice_ball" }, type: "item" }]
+			x: 3.5d
+			y: 15d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "5109C132774A085D"
+			rewards: [{ id: "687A264C6E200957", type: "xp", xp: 60 }, { id: "2C83E5735143ABE3", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "7E95E3FDC7C02FFC", item: { count: 1, id: "culturaldelights:rum" }, type: "item" }, { id: "56D8A131537B93C2", item: { count: 1, id: "culturaldelights:sausages_and_mash" }, type: "item" }, { id: "765F57CCA8251948", item: { count: 1, id: "culturaldelights:smoked_tomato" }, type: "item" }, { id: "15F600AD966CD84B", item: { count: 1, id: "culturaldelights:snag" }, type: "item" }, { id: "73533B57E4F4E094", item: { count: 1, id: "culturaldelights:spicy_curry" }, type: "item" }, { id: "01D0A91FD869090B", item: { count: 1, id: "culturaldelights:tequila" }, type: "item" }, { id: "3ABFC4FB1CA1299E", item: { count: 1, id: "culturaldelights:tofu" }, type: "item" }, { id: "105F3D66FD88D73B", item: { count: 1, id: "culturaldelights:tortilla" }, type: "item" }, { id: "37F48AD9130EEE7C", item: { count: 1, id: "culturaldelights:tortilla_chips" }, type: "item" }, { id: "2B43FE37572D9DC0", item: { count: 1, id: "culturaldelights:tropical_roll" }, type: "item" }, { id: "07CD3349453DD0FE", item: { count: 1, id: "culturaldelights:vinegar" }, type: "item" }, { id: "50CA3F1CE8C05201", item: { count: 1, id: "culturaldelights:vodka" }, type: "item" }]
+			x: 5d
+			y: 15d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "3D6FEC91624924CD"
+			rewards: [{ id: "4B43D83367540F4E", type: "xp", xp: 60 }, { id: "53375D0AC20E2C17", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "382E8BB13503527D", item: { count: 1, id: "culturaldelights:wafer" }, type: "item" }, { id: "2B2D149FB40A8659", item: { count: 1, id: "culturaldelights:whiskey" }, type: "item" }, { id: "0DC3B1B5DEBBC683", item: { count: 1, id: "culturaldelights:white_eggplant" }, type: "item" }, { id: "443A060C9F107393", item: { count: 1, id: "culturaldelights:wine" }, type: "item" }]
+			x: 6.5d
+			y: 15d
 			hide_dependency_lines: true
 		}
 		{
@@ -287,9 +507,9 @@
 			rewards: [{ id: "229E135A86F16AC6", type: "xp", xp: 60 }, { id: "535FF759CE4CBB73", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "octagon"
 			optional: true
-			tasks: [{ id: "34ABC5658721E38F", item: { count: 1, id: "deep_aether:blue_squash_slice" }, type: "item" }, { id: "58760F3E698EBF92", item: { count: 1, id: "deep_aether:cooked_aerglow_fish" }, type: "item" }, { id: "462D0291A85AD4BC", item: { count: 1, id: "deep_aether:cooked_quail" }, type: "item" }, { id: "4DA703012F02AD54", item: { count: 1, id: "deep_aether:frozen_goldenleaf_berries" }, type: "item" }, { id: "78D4AAE3B51D2AE8", item: { count: 1, id: "deep_aether:goldenleaf_berries" }, type: "item" }, { id: "5E9724E95C1415F6", item: { count: 1, id: "deep_aether:green_squash_slice" }, type: "item" }, { id: "2EBFDBCCBF902FC4", item: { count: 1, id: "deep_aether:purple_squash_slice" }, type: "item" }, { id: "71C7D1988C289765", item: { count: 1, id: "deep_aether:raw_aerglow_fish" }, type: "item" }, { id: "37E711CEF6AD81A5", item: { count: 1, id: "deep_aether:raw_quail" }, type: "item" }]
+			tasks: [{ id: "34ABC5658721E38F", item: { count: 1, id: "deep_aether:blue_squash_slice" }, type: "item" }, { id: "58760F3E698EBF92", item: { count: 1, id: "deep_aether:cooked_aerglow_fish" }, type: "item" }, { id: "462D0291A85AD4BC", item: { count: 1, id: "deep_aether:cooked_quail" }, type: "item" }, { id: "4DA703012F02AD54", item: { count: 1, id: "deep_aether:frozen_goldenleaf_berries" }, type: "item" }, { id: "78D4AAE3B51D2AE8", item: { count: 1, id: "deep_aether:goldenleaf_berries" }, type: "item" }, { id: "5E9724E95C1415F6", item: { count: 1, id: "deep_aether:green_squash_slice" }, type: "item" }, { id: "2EBFDBCCBF902FC4", item: { count: 1, id: "deep_aether:purple_squash_slice" }, type: "item" }, { id: "71C7D1988C289765", item: { count: 1, id: "deep_aether:raw_aerglow_fish" }, type: "item" }, { id: "37E711CEF6AD81A5", item: { count: 1, id: "deep_aether:raw_quail" }, type: "item" }, { id: "30D915186420CB01", item: { count: 1, id: "deep_aether:antidote" }, type: "item" }, { id: "3D903F759BD7B253", item: { count: 1, id: "deep_aether:enchanted_antidote" }, type: "item" }]
 			x: 2d
-			y: 9.0d
+			y: 16.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -298,9 +518,9 @@
 			rewards: [{ id: "263DA886E241C7E6", type: "xp", xp: 60 }, { id: "1D86EA9ADAEE28F4", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "octagon"
 			optional: true
-			tasks: [{ id: "08C2922EC63918A3", item: { count: 1, id: "deeperdarker:angler_fish" }, type: "item" }, { id: "5C326CE8CCE6F27F", item: { count: 1, id: "deeperdarker:cooked_angler_fish" }, type: "item" }]
+			tasks: [{ id: "08C2922EC63918A3", item: { count: 1, id: "deeperdarker:angler_fish" }, type: "item" }, { id: "5C326CE8CCE6F27F", item: { count: 1, id: "deeperdarker:cooked_angler_fish" }, type: "item" }, { id: "2F205521C37009EB", item: { count: 1, id: "deeperdarker:bloom_berries" }, type: "item" }]
 			x: 3.5d
-			y: 9d
+			y: 16.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -311,7 +531,7 @@
 			optional: true
 			tasks: [{ id: "386D08CFAC065A08", item: { count: 1, id: "ec_ad:coral_stew" }, type: "item" }]
 			x: 5d
-			y: 9d
+			y: 16.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -320,9 +540,42 @@
 			rewards: [{ id: "676A9D8498B75795", type: "xp", xp: 60 }, { id: "1817460FEEA95E45", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "octagon"
 			optional: true
-			tasks: [{ id: "47A1BD268FE5D178", item: { count: 1, id: "ends_delight:raw_dragon_meat" }, type: "item" }, { id: "24C1C965A4812D41", item: { count: 1, id: "ends_delight:raw_dragon_meat_cuts" }, type: "item" }, { id: "1A9CF936FE3A540B", item: { count: 1, id: "ends_delight:raw_ender_mite_meat" }, type: "item" }, { id: "6F1B5E5A03303FDF", item: { count: 1, id: "ends_delight:roasted_dragon_meat" }, type: "item" }, { id: "5529AEEDEA00B2FF", item: { count: 1, id: "ends_delight:roasted_dragon_meat_cuts" }, type: "item" }, { id: "076CA46E519CAE3B", item: { count: 1, id: "ends_delight:roasted_shulker_meat" }, type: "item" }, { id: "264D74653C3CBE00", item: { count: 1, id: "ends_delight:roasted_shulker_meat_slice" }, type: "item" }, { id: "3B2F7A74355E84A5", item: { count: 1, id: "ends_delight:shulker_meat" }, type: "item" }, { id: "688D271F64D4E578", item: { count: 1, id: "ends_delight:shulker_meat_slice" }, type: "item" }]
+			tasks: [{ id: "47A1BD268FE5D178", item: { count: 1, id: "ends_delight:raw_dragon_meat" }, type: "item" }, { id: "24C1C965A4812D41", item: { count: 1, id: "ends_delight:raw_dragon_meat_cuts" }, type: "item" }, { id: "1A9CF936FE3A540B", item: { count: 1, id: "ends_delight:raw_ender_mite_meat" }, type: "item" }, { id: "6F1B5E5A03303FDF", item: { count: 1, id: "ends_delight:roasted_dragon_meat" }, type: "item" }, { id: "5529AEEDEA00B2FF", item: { count: 1, id: "ends_delight:roasted_dragon_meat_cuts" }, type: "item" }, { id: "076CA46E519CAE3B", item: { count: 1, id: "ends_delight:roasted_shulker_meat" }, type: "item" }, { id: "264D74653C3CBE00", item: { count: 1, id: "ends_delight:roasted_shulker_meat_slice" }, type: "item" }, { id: "3B2F7A74355E84A5", item: { count: 1, id: "ends_delight:shulker_meat" }, type: "item" }, { id: "688D271F64D4E578", item: { count: 1, id: "ends_delight:shulker_meat_slice" }, type: "item" }, { id: "11FBCE66F768186A", item: { count: 1, id: "ends_delight:assorted_salad" }, type: "item" }, { id: "6E6F77100F545A2C", item: { count: 1, id: "ends_delight:bubble_tea" }, type: "item" }, { id: "190D5A519213FCA3", item: { count: 1, id: "ends_delight:chorus_cookie" }, type: "item" }]
 			x: 6.5d
-			y: 9d
+			y: 16.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "6E4DFB67DE741737"
+			rewards: [{ id: "48290AA9D6F747A1", type: "xp", xp: 60 }, { id: "07BE85A0BDD1B729", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "17DED58DF0511802", item: { count: 1, id: "ends_delight:chorus_flower_pie" }, type: "item" }, { id: "2656E1B0106AEA8B", item: { count: 1, id: "ends_delight:chorus_flower_tea" }, type: "item" }, { id: "4A5DAB22B46E65C9", item: { count: 1, id: "ends_delight:chorus_fruit_grain" }, type: "item" }, { id: "065C1BB6CAB71A11", item: { count: 1, id: "ends_delight:chorus_fruit_milk_tea" }, type: "item" }, { id: "17DA8517DB6BF8B0", item: { count: 1, id: "ends_delight:chorus_fruit_pie_slice" }, type: "item" }, { id: "736DB95F2AD276D3", item: { count: 1, id: "ends_delight:chorus_fruit_popsicle" }, type: "item" }, { id: "6CAA4AC47A5AA4DD", item: { count: 1, id: "ends_delight:chorus_fruit_wine" }, type: "item" }, { id: "0BCB1641049E5ACF", item: { count: 1, id: "ends_delight:chorus_sauce" }, type: "item" }, { id: "2A732D95806F05C3", item: { count: 1, id: "ends_delight:chorus_succulent" }, type: "item" }, { id: "188F2B55182A6630", item: { count: 1, id: "ends_delight:dragon_breath_and_chorus_soup" }, type: "item" }, { id: "1FAA379C1F511F5A", item: { count: 1, id: "ends_delight:dragon_breath_soda" }, type: "item" }, { id: "5D94018670282951", item: { count: 1, id: "ends_delight:dragon_leg" }, type: "item" }]
+			x: 2d
+			y: 18.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "48ACC985BE41AE27"
+			rewards: [{ id: "7B5D018D322B88B2", type: "xp", xp: 60 }, { id: "382F625751EBF99E", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "3879210C7FE4B9A7", item: { count: 1, id: "ends_delight:dragon_leg_with_sauce" }, type: "item" }, { id: "2139E7EE187D9FEC", item: { count: 1, id: "ends_delight:dragon_meat_stew" }, type: "item" }, { id: "501827686F1FEFB8", item: { count: 1, id: "ends_delight:dried_endermite_meat" }, type: "item" }, { id: "02C7ABBB75D232B8", item: { count: 1, id: "ends_delight:end_barbecue_stick" }, type: "item" }, { id: "0F9966F1D6E8EFD7", item: { count: 1, id: "ends_delight:end_mixed_salad" }, type: "item" }, { id: "4D4F5FB2724D82AC", item: { count: 1, id: "ends_delight:ender_bamboo_rice" }, type: "item" }, { id: "47A89DEDAEE6AC69", item: { count: 1, id: "ends_delight:ender_congee" }, type: "item" }, { id: "097D5408BB019D88", item: { count: 1, id: "ends_delight:ender_noodle" }, type: "item" }, { id: "0FBBD0F2F8FE88DE", item: { count: 1, id: "ends_delight:ender_sausage" }, type: "item" }, { id: "2ADD0F23D175623A", item: { count: 1, id: "ends_delight:enderman_gristle" }, type: "item" }, { id: "59022C2D00FA2F6A", item: { count: 1, id: "ends_delight:enderman_gristle_stew" }, type: "item" }, { id: "0FAE75062F1B182F", item: { count: 1, id: "ends_delight:fried_dragon_egg" }, type: "item" }]
+			x: 3.5d
+			y: 18d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "718C04BE7882E272"
+			rewards: [{ id: "1F06936E6A9E2880", type: "xp", xp: 60 }, { id: "19CE686FB64A36B9", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "529FFF67C736201D", item: { count: 1, id: "ends_delight:grilled_shulker" }, type: "item" }, { id: "05FF760905E17E92", item: { count: 1, id: "ends_delight:liquid_dragon_egg" }, type: "item" }, { id: "663F037A23A461E6", item: { count: 1, id: "ends_delight:raw_ender_sausage" }, type: "item" }, { id: "79522DE4BAEEF72C", item: { count: 1, id: "ends_delight:roasted_dragon_steak" }, type: "item" }, { id: "1C343FE0E14B9926", item: { count: 1, id: "ends_delight:shulker_omelette" }, type: "item" }, { id: "355E719F3A2D2ECF", item: { count: 1, id: "ends_delight:shulker_omelette_mixture" }, type: "item" }, { id: "6A2562D5741E2829", item: { count: 1, id: "ends_delight:shulker_soup" }, type: "item" }, { id: "0B5C8651EC1FD611", item: { count: 1, id: "ends_delight:smoked_dragon_leg" }, type: "item" }, { id: "090D50447D717F38", item: { count: 1, id: "ends_delight:steamed_dragon_egg" }, type: "item" }, { id: "72571364C83FAF82", item: { count: 1, id: "ends_delight:stir_fried_shulker_meat" }, type: "item" }, { id: "43131DAD78E3B4C5", item: { count: 1, id: "ends_delight:stuffed_rice_cake" }, type: "item" }]
+			x: 5d
+			y: 18d
 			hide_dependency_lines: true
 		}
 		{
@@ -332,8 +585,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "3909FDF87C5BA293", item: { count: 1, id: "farmersdelight:apple_pie" }, type: "item" }, { id: "668CE71C4EC7DFE0", item: { count: 1, id: "farmersdelight:apple_pie_slice" }, type: "item" }, { id: "3F88A193B1153DC0", item: { count: 1, id: "farmersdelight:bacon" }, type: "item" }, { id: "7B6011CAAB31F299", item: { count: 1, id: "farmersdelight:baked_cod_stew" }, type: "item" }, { id: "0EE3A2ABB0CDF28B", item: { count: 1, id: "farmersdelight:beef_patty" }, type: "item" }, { id: "103CDCE5522B5377", item: { count: 1, id: "farmersdelight:beef_stew" }, type: "item" }, { id: "02599291DBF93163", item: { count: 1, id: "farmersdelight:bone_broth" }, type: "item" }, { id: "690F6CFC39D03B0B", item: { count: 1, id: "farmersdelight:cabbage" }, type: "item" }, { id: "7429500B9C72CEB3", item: { count: 1, id: "farmersdelight:cabbage_leaf" }, type: "item" }, { id: "264F1E7F7DE19450", item: { count: 1, id: "farmersdelight:chicken_cuts" }, type: "item" }, { id: "7FFC8D9398AFFD81", item: { count: 1, id: "farmersdelight:chicken_soup" }, type: "item" }, { id: "1A5BD6E50F67EA0F", item: { count: 1, id: "farmersdelight:chocolate_pie" }, type: "item" }]
-			x: 2d
-			y: 10.5d
+			x: 6.5d
+			y: 18d
 			hide_dependency_lines: true
 		}
 		{
@@ -343,8 +596,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "596B32FDF5966A04", item: { count: 1, id: "farmersdelight:chocolate_pie_slice" }, type: "item" }, { id: "6889C83AB186CD52", item: { count: 1, id: "farmersdelight:cod_slice" }, type: "item" }, { id: "0DC53E3DFD2FC5A7", item: { count: 1, id: "farmersdelight:cooked_bacon" }, type: "item" }, { id: "4F841EFE7A9A542F", item: { count: 1, id: "farmersdelight:cooked_chicken_cuts" }, type: "item" }, { id: "08E9DBA82D51681C", item: { count: 1, id: "farmersdelight:cooked_cod_slice" }, type: "item" }, { id: "71AE8466F22777A2", item: { count: 1, id: "farmersdelight:cooked_mutton_chops" }, type: "item" }, { id: "059AA888483FA691", item: { count: 1, id: "farmersdelight:cooked_salmon_slice" }, type: "item" }, { id: "1C225EE3EC7065C0", item: { count: 1, id: "farmersdelight:dog_food" }, type: "item" }, { id: "15144B3DB257AC6C", item: { count: 1, id: "farmersdelight:fish_stew" }, type: "item" }, { id: "6854C8A54AFAEA8B", item: { count: 1, id: "farmersdelight:fried_egg" }, type: "item" }, { id: "6FBAB08CBF7192C9", item: { count: 1, id: "farmersdelight:ham" }, type: "item" }, { id: "3620CC0F0C643AB2", item: { count: 1, id: "farmersdelight:honey_cookie" }, type: "item" }]
-			x: 3.5d
-			y: 10.5d
+			x: 2d
+			y: 19.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -354,8 +607,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "46D52B4A3C843BE4", item: { count: 1, id: "farmersdelight:minced_beef" }, type: "item" }, { id: "4CF83791E4D01326", item: { count: 1, id: "farmersdelight:mutton_chops" }, type: "item" }, { id: "7B3375FE9D8EF988", item: { count: 1, id: "farmersdelight:nether_salad" }, type: "item" }, { id: "02C84349D57890FA", item: { count: 1, id: "farmersdelight:noodle_soup" }, type: "item" }, { id: "22E75BAC2A46950B", item: { count: 1, id: "farmersdelight:onion" }, type: "item" }, { id: "5F091A7ABDE796C2", item: { count: 1, id: "farmersdelight:pie_crust" }, type: "item" }, { id: "531E5341BF52E0C7", item: { count: 1, id: "farmersdelight:pumpkin_pie_slice" }, type: "item" }, { id: "7CAF641C3AEA13B9", item: { count: 1, id: "farmersdelight:pumpkin_slice" }, type: "item" }, { id: "6FF3EFB9052C9B49", item: { count: 1, id: "farmersdelight:pumpkin_soup" }, type: "item" }, { id: "68EB5B2327DDF4EB", item: { count: 1, id: "farmersdelight:raw_pasta" }, type: "item" }, { id: "03F11220F7F11903", item: { count: 1, id: "farmersdelight:salmon_slice" }, type: "item" }, { id: "42108407297C600F", item: { count: 1, id: "farmersdelight:smoked_ham" }, type: "item" }]
-			x: 5d
-			y: 10.5d
+			x: 3.5d
+			y: 19.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -364,9 +617,42 @@
 			rewards: [{ id: "562A1901E3F2E122", type: "xp", xp: 60 }, { id: "783C50364123EA04", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "octagon"
 			optional: true
-			tasks: [{ id: "21916E18B4DDD69D", item: { count: 1, id: "farmersdelight:sweet_berry_cheesecake" }, type: "item" }, { id: "7112ACD31DDF5AD9", item: { count: 1, id: "farmersdelight:sweet_berry_cheesecake_slice" }, type: "item" }, { id: "47DE2C439AB21FC5", item: { count: 1, id: "farmersdelight:sweet_berry_cookie" }, type: "item" }, { id: "3E1876B375F8132B", item: { count: 1, id: "farmersdelight:tomato" }, type: "item" }, { id: "1C768F85C2092179", item: { count: 1, id: "farmersdelight:tomato_sauce" }, type: "item" }, { id: "728247834FD86363", item: { count: 1, id: "farmersdelight:vegetable_soup" }, type: "item" }, { id: "4C76AE1253E1D588", item: { count: 1, id: "farmersdelight:wheat_dough" }, type: "item" }]
+			tasks: [{ id: "21916E18B4DDD69D", item: { count: 1, id: "farmersdelight:sweet_berry_cheesecake" }, type: "item" }, { id: "7112ACD31DDF5AD9", item: { count: 1, id: "farmersdelight:sweet_berry_cheesecake_slice" }, type: "item" }, { id: "47DE2C439AB21FC5", item: { count: 1, id: "farmersdelight:sweet_berry_cookie" }, type: "item" }, { id: "3E1876B375F8132B", item: { count: 1, id: "farmersdelight:tomato" }, type: "item" }, { id: "1C768F85C2092179", item: { count: 1, id: "farmersdelight:tomato_sauce" }, type: "item" }, { id: "728247834FD86363", item: { count: 1, id: "farmersdelight:vegetable_soup" }, type: "item" }, { id: "4C76AE1253E1D588", item: { count: 1, id: "farmersdelight:wheat_dough" }, type: "item" }, { id: "4E361F6DD178C410", item: { count: 1, id: "farmersdelight:apple_cider" }, type: "item" }, { id: "3E7F260184C9EB38", item: { count: 1, id: "farmersdelight:bacon_and_eggs" }, type: "item" }, { id: "481E3EB6BA6F25D9", item: { count: 1, id: "farmersdelight:bacon_sandwich" }, type: "item" }, { id: "19EDC96A65D2F369", item: { count: 1, id: "farmersdelight:barbecue_stick" }, type: "item" }, { id: "27E38726DAB72A9F", item: { count: 1, id: "farmersdelight:cabbage_rolls" }, type: "item" }]
+			x: 5d
+			y: 19.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "67900F87CE389AFF"
+			rewards: [{ id: "421F7A00474ED058", type: "xp", xp: 60 }, { id: "3D191D07FEC0999E", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "308F0145860794B5", item: { count: 1, id: "farmersdelight:cake_slice" }, type: "item" }, { id: "5F0E0FC99171C24E", item: { count: 1, id: "farmersdelight:chicken_sandwich" }, type: "item" }, { id: "26BE5E30C2627261", item: { count: 1, id: "farmersdelight:cod_roll" }, type: "item" }, { id: "6B5AAB49EA79A79F", item: { count: 1, id: "farmersdelight:cooked_rice" }, type: "item" }, { id: "02216FEE68185D52", item: { count: 1, id: "farmersdelight:dumplings" }, type: "item" }, { id: "710A8D19CF6E2F1F", item: { count: 1, id: "farmersdelight:egg_sandwich" }, type: "item" }, { id: "743A074EDFA25EFA", item: { count: 1, id: "farmersdelight:fried_rice" }, type: "item" }, { id: "4FDDDA5E1204777F", item: { count: 1, id: "farmersdelight:fruit_salad" }, type: "item" }, { id: "32AF437EA81CBBB7", item: { count: 1, id: "farmersdelight:gleaming_salad" }, type: "item" }, { id: "5CD10CF0B36F5BE9", item: { count: 1, id: "farmersdelight:glow_berry_custard" }, type: "item" }, { id: "33295EA51F5962A1", item: { count: 1, id: "farmersdelight:grilled_salmon" }, type: "item" }, { id: "3D4242C3B5530850", item: { count: 1, id: "farmersdelight:hamburger" }, type: "item" }]
 			x: 6.5d
-			y: 10.5d
+			y: 19.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "746A5A331FA8B22C"
+			rewards: [{ id: "49DDA962C69CC69E", type: "xp", xp: 60 }, { id: "7B2B92EA53B031AC", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "077DC07356E8D518", item: { count: 1, id: "farmersdelight:honey_glazed_ham" }, type: "item" }, { id: "231778D261B3714A", item: { count: 1, id: "farmersdelight:kelp_roll" }, type: "item" }, { id: "4FF9FB7D52DB02C9", item: { count: 1, id: "farmersdelight:kelp_roll_slice" }, type: "item" }, { id: "7B961345637BEC62", item: { count: 1, id: "farmersdelight:melon_popsicle" }, type: "item" }, { id: "51E62B389C3D6D33", item: { count: 1, id: "farmersdelight:mixed_salad" }, type: "item" }, { id: "286C5DA8D3F88CEB", item: { count: 1, id: "farmersdelight:mushroom_rice" }, type: "item" }, { id: "6EF3D5AB9A77F928", item: { count: 1, id: "farmersdelight:mutton_wrap" }, type: "item" }, { id: "454D96E18DECA954", item: { count: 1, id: "farmersdelight:onion_soup" }, type: "item" }, { id: "1A2ADACCD860A1F4", item: { count: 1, id: "farmersdelight:pasta_with_meatballs" }, type: "item" }, { id: "766A2ED4C265E850", item: { count: 1, id: "farmersdelight:pasta_with_mutton_chop" }, type: "item" }, { id: "322F71D164F7A881", item: { count: 1, id: "farmersdelight:ratatouille" }, type: "item" }, { id: "47F181A2491479A2", item: { count: 1, id: "farmersdelight:roast_chicken" }, type: "item" }]
+			x: 2d
+			y: 21.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "55ED7AC171A69005"
+			rewards: [{ id: "253EA4F185F4FB71", type: "xp", xp: 60 }, { id: "78C623A67F6388A4", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "0B3AEF41DECEB440", item: { count: 1, id: "farmersdelight:roasted_mutton_chops" }, type: "item" }, { id: "1EA7F01390DB99C2", item: { count: 1, id: "farmersdelight:salmon_roll" }, type: "item" }, { id: "13CD149B27152316", item: { count: 1, id: "farmersdelight:shepherds_pie" }, type: "item" }, { id: "2478807DED328390", item: { count: 1, id: "farmersdelight:squid_ink_pasta" }, type: "item" }, { id: "6A1BF702A5F8D04D", item: { count: 1, id: "farmersdelight:steak_and_potatoes" }, type: "item" }, { id: "1C75568956DF9D28", item: { count: 1, id: "farmersdelight:stuffed_potato" }, type: "item" }, { id: "6C1DD17B76AB46D3", item: { count: 1, id: "farmersdelight:stuffed_pumpkin" }, type: "item" }, { id: "6488523C3F85F823", item: { count: 1, id: "farmersdelight:vegetable_noodles" }, type: "item" }]
+			x: 3.5d
+			y: 21d
 			hide_dependency_lines: true
 		}
 		{
@@ -376,8 +662,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "4A885420CD166830", item: { count: 1, id: "galosphere:golden_lichen_cordyceps" }, type: "item" }, { id: "7DD50830BBF76CD4", item: { count: 1, id: "galosphere:lichen_cordyceps" }, type: "item" }, { id: "64879A884F3F70D8", item: { count: 1, id: "galosphere:preserved_flesh" }, type: "item" }, { id: "42113B0D504D552F", item: { count: 1, id: "galosphere:salted_jerky" }, type: "item" }]
-			x: 2d
-			y: 12.0d
+			x: 5d
+			y: 21d
 			hide_dependency_lines: true
 		}
 		{
@@ -387,8 +673,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "52F41672856D27C9", item: { count: 1, id: "minecraft:apple" }, type: "item" }, { id: "5B28BB7F95356159", item: { count: 1, id: "minecraft:baked_potato" }, type: "item" }, { id: "0871DC8A336ECE02", item: { count: 1, id: "minecraft:beef" }, type: "item" }, { id: "689A973D99374CAA", item: { count: 1, id: "minecraft:beetroot" }, type: "item" }, { id: "3AA4E4E7CD44AD76", item: { count: 1, id: "minecraft:beetroot_soup" }, type: "item" }, { id: "305D1EAFF2B70DC6", item: { count: 1, id: "minecraft:bread" }, type: "item" }, { id: "4DB5EAD3950FBAA0", item: { count: 1, id: "minecraft:carrot" }, type: "item" }, { id: "3007281DA0F93C52", item: { count: 1, id: "minecraft:chicken" }, type: "item" }, { id: "602D690CC837DF51", item: { count: 1, id: "minecraft:chorus_fruit" }, type: "item" }, { id: "3FA88CEB1BE2364B", item: { count: 1, id: "minecraft:cod" }, type: "item" }, { id: "5803961308050BDC", item: { count: 1, id: "minecraft:cooked_beef" }, type: "item" }, { id: "3CA9AA32022624D8", item: { count: 1, id: "minecraft:cooked_chicken" }, type: "item" }]
-			x: 3.5d
-			y: 12d
+			x: 6.5d
+			y: 21d
 			hide_dependency_lines: true
 		}
 		{
@@ -398,8 +684,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "0C44761E77769595", item: { count: 1, id: "minecraft:cooked_cod" }, type: "item" }, { id: "0137C64DCA3E8E2F", item: { count: 1, id: "minecraft:cooked_mutton" }, type: "item" }, { id: "4E6D23E65F3F632D", item: { count: 1, id: "minecraft:cooked_porkchop" }, type: "item" }, { id: "7F9B0A784DD417AF", item: { count: 1, id: "minecraft:cooked_rabbit" }, type: "item" }, { id: "530129946F07919A", item: { count: 1, id: "minecraft:cooked_salmon" }, type: "item" }, { id: "15DD2FAF180758E6", item: { count: 1, id: "minecraft:cookie" }, type: "item" }, { id: "5D54551B0E9F3465", item: { count: 1, id: "minecraft:dried_kelp" }, type: "item" }, { id: "3CF73BCAF705AEE2", item: { count: 1, id: "minecraft:glow_berries" }, type: "item" }, { id: "196F7C4202B86FA0", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }, { id: "28F8B125034670B7", item: { count: 1, id: "minecraft:golden_carrot" }, type: "item" }, { id: "4C63CAE963963C5B", item: { count: 1, id: "minecraft:honey_bottle" }, type: "item" }, { id: "34E4997089D23CE0", item: { count: 1, id: "minecraft:melon_slice" }, type: "item" }]
-			x: 5d
-			y: 12d
+			x: 2d
+			y: 22.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -408,9 +694,20 @@
 			rewards: [{ id: "021427965553D2C4", type: "xp", xp: 60 }, { id: "48ABDD8980CA5555", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "octagon"
 			optional: true
-			tasks: [{ id: "104E5DDF7C37FD08", item: { count: 1, id: "minecraft:mushroom_stew" }, type: "item" }, { id: "3D42BC1E26D1D3DB", item: { count: 1, id: "minecraft:mutton" }, type: "item" }, { id: "79EF28B9DE4B905F", item: { count: 1, id: "minecraft:porkchop" }, type: "item" }, { id: "3EA98FBD1BBAD3D6", item: { count: 1, id: "minecraft:potato" }, type: "item" }, { id: "5DB1D6A81203D3D2", item: { count: 1, id: "minecraft:pufferfish" }, type: "item" }, { id: "6B8E85C7447327BB", item: { count: 1, id: "minecraft:pumpkin_pie" }, type: "item" }, { id: "4FB23451EA431A66", item: { count: 1, id: "minecraft:rabbit" }, type: "item" }, { id: "7F517237452C376E", item: { count: 1, id: "minecraft:rabbit_stew" }, type: "item" }, { id: "0846B641287A4ADA", item: { count: 1, id: "minecraft:salmon" }, type: "item" }, { id: "02DAB094B8145AAF", item: { count: 1, id: "minecraft:sweet_berries" }, type: "item" }, { id: "6C2274D30BEE3D45", item: { count: 1, id: "minecraft:tropical_fish" }, type: "item" }]
-			x: 6.5d
-			y: 12d
+			tasks: [{ id: "104E5DDF7C37FD08", item: { count: 1, id: "minecraft:mushroom_stew" }, type: "item" }, { id: "3D42BC1E26D1D3DB", item: { count: 1, id: "minecraft:mutton" }, type: "item" }, { id: "79EF28B9DE4B905F", item: { count: 1, id: "minecraft:porkchop" }, type: "item" }, { id: "3EA98FBD1BBAD3D6", item: { count: 1, id: "minecraft:potato" }, type: "item" }, { id: "5DB1D6A81203D3D2", item: { count: 1, id: "minecraft:pufferfish" }, type: "item" }, { id: "6B8E85C7447327BB", item: { count: 1, id: "minecraft:pumpkin_pie" }, type: "item" }, { id: "4FB23451EA431A66", item: { count: 1, id: "minecraft:rabbit" }, type: "item" }, { id: "7F517237452C376E", item: { count: 1, id: "minecraft:rabbit_stew" }, type: "item" }, { id: "0846B641287A4ADA", item: { count: 1, id: "minecraft:salmon" }, type: "item" }, { id: "02DAB094B8145AAF", item: { count: 1, id: "minecraft:sweet_berries" }, type: "item" }, { id: "6C2274D30BEE3D45", item: { count: 1, id: "minecraft:tropical_fish" }, type: "item" }, { id: "50B99DA27670ADC8", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, type: "item" }]
+			x: 3.5d
+			y: 22.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "65F12413EC82EB19"
+			rewards: [{ id: "0DE7942EC2621D85", type: "xp", xp: 60 }, { id: "05C8956B3EA79C30", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "40B73F4703A55A6D", item: { count: 1, id: "minecraft:ominous_bottle" }, type: "item" }, { id: "2AC8E418ECFF303C", item: { count: 1, id: "minecraft:poisonous_potato" }, type: "item" }, { id: "71493EFDDB1A5A3D", item: { count: 1, id: "minecraft:rotten_flesh" }, type: "item" }, { id: "43C25B8C5DCAD04D", item: { count: 1, id: "minecraft:spider_eye" }, type: "item" }, { id: "32140021EE302384", item: { count: 1, id: "minecraft:suspicious_stew" }, type: "item" }]
+			x: 5d
+			y: 22.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -420,8 +717,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "116FF12C629E79FA", item: { count: 1, id: "mynethersdelight:boiled_egg" }, type: "item" }, { id: "533A42A6DABC9EA9", item: { count: 1, id: "mynethersdelight:burnt_roll" }, type: "item" }, { id: "45D76CC0187E6BA0", item: { count: 1, id: "mynethersdelight:cooked_loin" }, type: "item" }, { id: "54B32B0A8AA23C48", item: { count: 1, id: "mynethersdelight:egg_soup" }, type: "item" }, { id: "24891102532A6BED", item: { count: 1, id: "mynethersdelight:enchanted_golden_egg" }, type: "item" }, { id: "459993D98F5BBB66", item: { count: 1, id: "mynethersdelight:ghasmati" }, type: "item" }, { id: "5BAEC1095E048223", item: { count: 1, id: "mynethersdelight:ghast_dough" }, type: "item" }, { id: "6271E8F6FAF067F3", item: { count: 1, id: "mynethersdelight:ghasta" }, type: "item" }, { id: "2F4583CDB6AA8A27", item: { count: 1, id: "mynethersdelight:golden_egg" }, type: "item" }, { id: "0A181ED1B98F0715", item: { count: 1, id: "mynethersdelight:hoglin_loin" }, type: "item" }, { id: "1AC8823027068951", item: { count: 1, id: "mynethersdelight:hoglin_sausage" }, type: "item" }, { id: "4AE0D412D880CC38", item: { count: 1, id: "mynethersdelight:magma_cake_block" }, type: "item" }]
-			x: 2d
-			y: 13.5d
+			x: 6.5d
+			y: 22.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -430,9 +727,53 @@
 			rewards: [{ id: "0722CB4CB8FD2F73", type: "xp", xp: 60 }, { id: "22F69C75469CCDBB", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "octagon"
 			optional: true
-			tasks: [{ id: "3EB634C2A727857C", item: { count: 1, id: "mynethersdelight:magma_cake_slice" }, type: "item" }, { id: "27101A9D973E2356", item: { count: 1, id: "mynethersdelight:minced_strider" }, type: "item" }, { id: "484A1E0EAD7B4D4E", item: { count: 1, id: "mynethersdelight:roasted_sausage" }, type: "item" }, { id: "45334714EAB44BA3", item: { count: 1, id: "mynethersdelight:rock_soup" }, type: "item" }, { id: "27A9064835D61319", item: { count: 1, id: "mynethersdelight:slices_of_bread" }, type: "item" }, { id: "57862F0359451307", item: { count: 1, id: "mynethersdelight:spicy_noodle_soup" }, type: "item" }, { id: "539B9CEF6BB75DD3", item: { count: 1, id: "mynethersdelight:strider_slice" }, type: "item" }, { id: "62E61CBC7B738A7F", item: { count: 1, id: "mynethersdelight:toasts" }, type: "item" }]
+			tasks: [{ id: "3EB634C2A727857C", item: { count: 1, id: "mynethersdelight:magma_cake_slice" }, type: "item" }, { id: "27101A9D973E2356", item: { count: 1, id: "mynethersdelight:minced_strider" }, type: "item" }, { id: "484A1E0EAD7B4D4E", item: { count: 1, id: "mynethersdelight:roasted_sausage" }, type: "item" }, { id: "45334714EAB44BA3", item: { count: 1, id: "mynethersdelight:rock_soup" }, type: "item" }, { id: "27A9064835D61319", item: { count: 1, id: "mynethersdelight:slices_of_bread" }, type: "item" }, { id: "57862F0359451307", item: { count: 1, id: "mynethersdelight:spicy_noodle_soup" }, type: "item" }, { id: "539B9CEF6BB75DD3", item: { count: 1, id: "mynethersdelight:strider_slice" }, type: "item" }, { id: "62E61CBC7B738A7F", item: { count: 1, id: "mynethersdelight:toasts" }, type: "item" }, { id: "1235C965E96A3F51", item: { count: 1, id: "mynethersdelight:bacon-wrapped_sausage_on_a_stick" }, type: "item" }, { id: "59504476B40EAD12", item: { count: 1, id: "mynethersdelight:bleeding_tartar" }, type: "item" }, { id: "506754A38D9552BC", item: { count: 1, id: "mynethersdelight:blue_tenderloin_steak" }, type: "item" }, { id: "7800137EBF5F3397", item: { count: 1, id: "mynethersdelight:breakfast_sampler" }, type: "item" }]
+			x: 2d
+			y: 24.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "0A2BCDEE67DA201D"
+			rewards: [{ id: "77768373F54EC9C4", type: "xp", xp: 60 }, { id: "6D78DC22A68E0011", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "69B25FABEF6CEC9E", item: { count: 1, id: "mynethersdelight:bullet_pepper" }, type: "item" }, { id: "6E77458053141ED2", item: { count: 1, id: "mynethersdelight:chilidog" }, type: "item" }, { id: "41D67C00D24D9C58", item: { count: 1, id: "mynethersdelight:crimson_stroganoff" }, type: "item" }, { id: "56CF27004AE9D76D", item: { count: 1, id: "mynethersdelight:deviled_egg" }, type: "item" }, { id: "6CCBD041A4B7C2A8", item: { count: 1, id: "mynethersdelight:dried_ghast_with_milk" }, type: "item" }, { id: "012EC2595894F5EC", item: { count: 1, id: "mynethersdelight:fried_hoglin_chop" }, type: "item" }, { id: "183B7AAD8353F81B", item: { count: 1, id: "mynethersdelight:fries_ghasta" }, type: "item" }, { id: "18F3C9471D6CFD70", item: { count: 1, id: "mynethersdelight:ghast_salad" }, type: "item" }, { id: "541C6677FBE07304", item: { count: 1, id: "mynethersdelight:ghast_sourdough" }, type: "item" }, { id: "5322006CA2FB63D8", item: { count: 1, id: "mynethersdelight:giant_takoyaki" }, type: "item" }, { id: "1E19B7F4970A879F", item: { count: 1, id: "mynethersdelight:hot_cream" }, type: "item" }, { id: "70197E69A1E75BDF", item: { count: 1, id: "mynethersdelight:hot_cream_cone" }, type: "item" }]
 			x: 3.5d
-			y: 13.5d
+			y: 24d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "649EB31E5E4973B8"
+			rewards: [{ id: "7E202277BE9AF574", type: "xp", xp: 60 }, { id: "11ED65696BB78307", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "12C0C3328FFA6CB1", item: { count: 1, id: "mynethersdelight:hot_wings" }, type: "item" }, { id: "44D5262FB1576F9B", item: { count: 1, id: "mynethersdelight:hot_wings_bucket" }, type: "item" }, { id: "0AA0BF97D7B76D1A", item: { count: 1, id: "mynethersdelight:hotdog" }, type: "item" }, { id: "30937AA8B5350159", item: { count: 1, id: "mynethersdelight:hotdog_with_mixed_salad" }, type: "item" }, { id: "784362C02495BD80", item: { count: 1, id: "mynethersdelight:hotdog_with_nether_salad" }, type: "item" }, { id: "141D5D75E03580DF", item: { count: 1, id: "mynethersdelight:nether_burger" }, type: "item" }, { id: "761A077D38F77EDC", item: { count: 1, id: "mynethersdelight:plate_of_cold_striderloaf" }, type: "item" }, { id: "3A651AA939513380", item: { count: 1, id: "mynethersdelight:plate_of_ghasta_with_cream" }, type: "item" }, { id: "0B9EBF843AFF5939", item: { count: 1, id: "mynethersdelight:plate_of_striderloaf" }, type: "item" }, { id: "0F446ACDB2F55700", item: { count: 1, id: "mynethersdelight:plate_of_stuffed_hoglin" }, type: "item" }, { id: "3D8A0577E68FA56F", item: { count: 1, id: "mynethersdelight:plate_of_stuffed_hoglin_ham" }, type: "item" }, { id: "5E6DF26288C4DE99", item: { count: 1, id: "mynethersdelight:plate_of_stuffed_hoglin_snout" }, type: "item" }]
+			x: 5d
+			y: 24d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "5BEB0C29E1E90CF3"
+			rewards: [{ id: "3C0EE631788FA51E", type: "xp", xp: 60 }, { id: "046F8E5064FABF1C", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "6A9B015C0662F2CC", item: { count: 1, id: "mynethersdelight:red_loin_on_a_stick" }, type: "item" }, { id: "7701ADF6EF08D921", item: { count: 1, id: "mynethersdelight:roast_ear" }, type: "item" }, { id: "7C2B77E1CDCD395B", item: { count: 1, id: "mynethersdelight:sausage_and_potatoes" }, type: "item" }, { id: "1C39A0F29B3C5808", item: { count: 1, id: "mynethersdelight:scotch_eggs" }, type: "item" }, { id: "53472447FFDEBF1C", item: { count: 1, id: "mynethersdelight:sizzling_pudding" }, type: "item" }, { id: "7FC1DB523A4B417C", item: { count: 1, id: "mynethersdelight:spicy_cotton" }, type: "item" }, { id: "3099ED63EF5DEE2F", item: { count: 1, id: "mynethersdelight:spicy_curry" }, type: "item" }, { id: "4765A3E35A6BD252", item: { count: 1, id: "mynethersdelight:spicy_hoglin_stew" }, type: "item" }, { id: "1317181CAA5779F8", item: { count: 1, id: "mynethersdelight:spicy_skewer" }, type: "item" }, { id: "64C478A3318BA377", item: { count: 1, id: "mynethersdelight:strider_egg" }, type: "item" }, { id: "5090B78DDBD7344A", item: { count: 1, id: "mynethersdelight:strider_stew" }, type: "item" }, { id: "185A5BFB5977E879", item: { count: 1, id: "mynethersdelight:strider_with_grilled_fungus" }, type: "item" }]
+			x: 6.5d
+			y: 24d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "71EEC0D02A3A4CFC"
+			rewards: [{ id: "22BC929A300DADA2", type: "xp", xp: 60 }, { id: "381B333E2C1F9609", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "6C7D5E923E77BB9F", item: { count: 1, id: "mynethersdelight:stuffed_pepper" }, type: "item" }, { id: "3384CDC67EDD698D", item: { count: 1, id: "mynethersdelight:tear_popsicle" }, type: "item" }, { id: "785581E96EFC6B2A", item: { count: 1, id: "mynethersdelight:twisted_ghasta" }, type: "item" }]
+			x: 2d
+			y: 25.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -442,8 +783,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "5DB7D4DFDE84BB1B", item: { count: 1, id: "naturalist:anglerfish" }, type: "item" }, { id: "442AD5592F05CB1B", item: { count: 1, id: "naturalist:bass" }, type: "item" }, { id: "471969AA770ADAAF", item: { count: 1, id: "naturalist:blobfish" }, type: "item" }, { id: "5109791F1C401331", item: { count: 1, id: "naturalist:bushmeat" }, type: "item" }, { id: "4AD6E05DD2F2393E", item: { count: 1, id: "naturalist:catfish" }, type: "item" }, { id: "68408CCDF3429979", item: { count: 1, id: "naturalist:clam_meat" }, type: "item" }, { id: "24237FBC2A55ED59", item: { count: 1, id: "naturalist:cooked_anglerfish" }, type: "item" }, { id: "7E724AFA3B2840B7", item: { count: 1, id: "naturalist:cooked_bass" }, type: "item" }, { id: "082B5853A2474F5C", item: { count: 1, id: "naturalist:cooked_blobfish" }, type: "item" }, { id: "24BDD551DCC24781", item: { count: 1, id: "naturalist:cooked_bushmeat" }, type: "item" }, { id: "56FD367F28D3D710", item: { count: 1, id: "naturalist:cooked_catfish" }, type: "item" }, { id: "4452C8F3D3ED2FFC", item: { count: 1, id: "naturalist:cooked_clam_meat" }, type: "item" }]
-			x: 5d
-			y: 13.5d
+			x: 3.5d
+			y: 25.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -453,8 +794,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "729FD46BF9CD37A6", item: { count: 1, id: "naturalist:cooked_crab_meat" }, type: "item" }, { id: "66D37D3C18AE2A1E", item: { count: 1, id: "naturalist:cooked_drumstick" }, type: "item" }, { id: "3B1561BCF9263A48", item: { count: 1, id: "naturalist:cooked_duck" }, type: "item" }, { id: "1604131C35AE4576", item: { count: 1, id: "naturalist:cooked_egg" }, type: "item" }, { id: "6792B78B81B0FD65", item: { count: 1, id: "naturalist:cooked_lizard_tail" }, type: "item" }, { id: "3DE65C514AB6DA31", item: { count: 1, id: "naturalist:cooked_mammoth_meat" }, type: "item" }, { id: "3F94A4B2F5E9734F", item: { count: 1, id: "naturalist:cooked_piranha" }, type: "item" }, { id: "348EE843A512239C", item: { count: 1, id: "naturalist:cooked_venison" }, type: "item" }, { id: "5B049D2FD02BAA72", item: { count: 1, id: "naturalist:crab_meat" }, type: "item" }, { id: "3B96C09BBCFFC070", item: { count: 1, id: "naturalist:drumstick" }, type: "item" }, { id: "2DF37342B0A3458B", item: { count: 1, id: "naturalist:duck" }, type: "item" }, { id: "3BDA613A898BC491", item: { count: 1, id: "naturalist:lizard_tail" }, type: "item" }]
-			x: 6.5d
-			y: 13.5d
+			x: 5d
+			y: 25.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -464,8 +805,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "0D2086E25B7D5E3B", item: { count: 1, id: "naturalist:mammoth_meat" }, type: "item" }, { id: "45F2F28ABEDF0830", item: { count: 1, id: "naturalist:morsel" }, type: "item" }, { id: "061E7F812DBB771C", item: { count: 1, id: "naturalist:piranha" }, type: "item" }, { id: "336C9143D6C91FC2", item: { count: 1, id: "naturalist:venison" }, type: "item" }]
-			x: 2d
-			y: 15.0d
+			x: 6.5d
+			y: 25.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -474,9 +815,9 @@
 			rewards: [{ id: "3F021566CF36F3B7", type: "xp", xp: 60 }, { id: "3C1B9C010CC00B2F", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "octagon"
 			optional: true
-			tasks: [{ id: "4E7608BF6C0DFAE3", item: { count: 1, id: "refurbished_furniture:bread_slice" }, type: "item" }, { id: "60D2A400FFD1D0B2", item: { count: 1, id: "refurbished_furniture:toast" }, type: "item" }]
-			x: 3.5d
-			y: 15d
+			tasks: [{ id: "4E7608BF6C0DFAE3", item: { count: 1, id: "refurbished_furniture:bread_slice" }, type: "item" }, { id: "60D2A400FFD1D0B2", item: { count: 1, id: "refurbished_furniture:toast" }, type: "item" }, { id: "70FD0B4C504D9C11", item: { count: 1, id: "refurbished_furniture:cheese" }, type: "item" }, { id: "3EFE7CF98F53E524", item: { count: 1, id: "refurbished_furniture:cheese_sandwich" }, type: "item" }, { id: "6907161606ED96FF", item: { count: 1, id: "refurbished_furniture:cheese_toastie" }, type: "item" }, { id: "4FB209F53739A4F1", item: { count: 1, id: "refurbished_furniture:glow_berry_jam_toast" }, type: "item" }, { id: "0ACF121EF841EE86", item: { count: 1, id: "refurbished_furniture:meatlovers_pizza_slice" }, type: "item" }, { id: "38F0002C483591EF", item: { count: 1, id: "refurbished_furniture:sweet_berry_jam_toast" }, type: "item" }, { id: "6D10F95143E23366", item: { count: 1, id: "refurbished_furniture:vegetable_pizza_slice" }, type: "item" }]
+			x: 2d
+			y: 27.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -485,9 +826,9 @@
 			rewards: [{ id: "46CCC81F66606E53", type: "xp", xp: 60 }, { id: "1F19459A764F7621", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "octagon"
 			optional: true
-			tasks: [{ id: "70BF687BA48795FE", item: { count: 1, id: "supplementaries:candy" }, type: "item" }, { id: "22469880B2682D83", item: { count: 1, id: "supplementaries:pancake" }, type: "item" }]
-			x: 5d
-			y: 15d
+			tasks: [{ id: "70BF687BA48795FE", item: { count: 1, id: "supplementaries:candy" }, type: "item" }, { id: "22469880B2682D83", item: { count: 1, id: "supplementaries:pancake" }, type: "item" }, { id: "34C439A36168F9D4", item: { count: 1, id: "supplementaries:lumisene_bottle" }, type: "item" }, { id: "40E80BDB63A76D9F", item: { count: 1, id: "supplementaries:soap" }, type: "item" }]
+			x: 3.5d
+			y: 27d
 			hide_dependency_lines: true
 		}
 		{
@@ -497,8 +838,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "04326A95D4014BA6", item: { count: 1, id: "twilightforest:beef_jerky" }, type: "item" }, { id: "49764B1FE4076A62", item: { count: 1, id: "twilightforest:berry_medley" }, type: "item" }, { id: "415FA6764A0D216E", item: { count: 1, id: "twilightforest:blackberry" }, type: "item" }, { id: "49E78C8D0890D7A0", item: { count: 1, id: "twilightforest:blightberry" }, type: "item" }, { id: "275CD1AF7645E95F", item: { count: 1, id: "twilightforest:blueberry" }, type: "item" }, { id: "0956D2292461A6DA", item: { count: 1, id: "twilightforest:chicken_jerky" }, type: "item" }, { id: "2C76D3FE3BF9E1F3", item: { count: 1, id: "twilightforest:cicada" }, type: "item" }, { id: "781A16ECA68700A5", item: { count: 1, id: "twilightforest:cod_jerky" }, type: "item" }, { id: "7B7EF28F162A53C6", item: { count: 1, id: "twilightforest:cooked_meef" }, type: "item" }, { id: "2D87B82399F6578C", item: { count: 1, id: "twilightforest:cooked_venison" }, type: "item" }, { id: "4C2BD0E372E8BD25", item: { count: 1, id: "twilightforest:duskberry" }, type: "item" }, { id: "083081AE2F062B36", item: { count: 1, id: "twilightforest:experiment_115" }, type: "item" }]
-			x: 6.5d
-			y: 15d
+			x: 5d
+			y: 27d
 			hide_dependency_lines: true
 		}
 		{
@@ -508,8 +849,8 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "6918B98C0133540D", item: { count: 1, id: "twilightforest:firefly" }, type: "item" }, { id: "51E6D5C60F3F505A", item: { count: 1, id: "twilightforest:fugu_jerky" }, type: "item" }, { id: "286E4C8095055570", item: { count: 1, id: "twilightforest:gelatinous_maze_slime_drop" }, type: "item" }, { id: "075E74A8A531C61F", item: { count: 1, id: "twilightforest:gelatinous_slime_drop" }, type: "item" }, { id: "7B0FFB5BC061C608", item: { count: 1, id: "twilightforest:hydra_chop" }, type: "item" }, { id: "45B2E48498F345D9", item: { count: 1, id: "twilightforest:maloberry" }, type: "item" }, { id: "10D7768ED5FFCD45", item: { count: 1, id: "twilightforest:maze_wafer" }, type: "item" }, { id: "4A14A4BFB00DA1C9", item: { count: 1, id: "twilightforest:meef_jerky" }, type: "item" }, { id: "5EAF056C55D8A8D2", item: { count: 1, id: "twilightforest:meef_stroganoff" }, type: "item" }, { id: "768B555A0C573BD8", item: { count: 1, id: "twilightforest:monster_jerky" }, type: "item" }, { id: "5B89B216AE937F9C", item: { count: 1, id: "twilightforest:moonworm" }, type: "item" }, { id: "0A12D8593A6CE51F", item: { count: 1, id: "twilightforest:moss_soup" }, type: "item" }]
-			x: 2d
-			y: 16.5d
+			x: 6.5d
+			y: 27d
 			hide_dependency_lines: true
 		}
 		{
@@ -519,8 +860,19 @@
 			shape: "octagon"
 			optional: true
 			tasks: [{ id: "722199DF75E2C8E8", item: { count: 1, id: "twilightforest:mutton_jerky" }, type: "item" }, { id: "59289D401E56B833", item: { count: 1, id: "twilightforest:pork_jerky" }, type: "item" }, { id: "162D170F27C627B3", item: { count: 1, id: "twilightforest:rabbit_jerky" }, type: "item" }, { id: "3E3438D706A85036", item: { count: 1, id: "twilightforest:raspberry" }, type: "item" }, { id: "4BF7AECE7F8259BA", item: { count: 1, id: "twilightforest:raw_meef" }, type: "item" }, { id: "49FAD81DCACDA7F7", item: { count: 1, id: "twilightforest:raw_venison" }, type: "item" }, { id: "40C97CB83AC09CE6", item: { count: 1, id: "twilightforest:salmon_jerky" }, type: "item" }, { id: "1DE60C2867C39EDA", item: { count: 1, id: "twilightforest:skyberry" }, type: "item" }, { id: "47CE2D8048AFDB67", item: { count: 1, id: "twilightforest:stingberry" }, type: "item" }, { id: "52C74FA287B00E40", item: { count: 1, id: "twilightforest:torchberries" }, type: "item" }, { id: "5903A967B3A153CA", item: { count: 1, id: "twilightforest:tropical_fish_jerky" }, type: "item" }, { id: "0A9948A533A7C6D9", item: { count: 1, id: "twilightforest:venison_jerky" }, type: "item" }]
+			x: 2d
+			y: 28.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "0D1B2ED2EE100B56"
+			rewards: [{ id: "2026EC4D0780623B", type: "xp", xp: 60 }, { id: "5BB0482E97DA9ED7", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "78D27DFE25BDCCD2", item: { count: 1, id: "twilightforest:shika_senbei" }, type: "item" }]
 			x: 3.5d
-			y: 16.5d
+			y: 28.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -531,7 +883,7 @@
 			optional: true
 			tasks: [{ id: "7BC6CD162F3CAA01", item: { count: 1, id: "undergarden:blisterberry" }, type: "item" }, { id: "5CB5053CB867A42E", item: { count: 1, id: "undergarden:blood_globule" }, type: "item" }, { id: "701BE6E770323B79", item: { count: 1, id: "undergarden:bloody_stew" }, type: "item" }, { id: "358397AC529B74DC", item: { count: 1, id: "undergarden:cooked_gwibling" }, type: "item" }, { id: "4B3274AA5B1BC056", item: { count: 1, id: "undergarden:droopvine_item" }, type: "item" }, { id: "6F7B79EF7721A049", item: { count: 1, id: "undergarden:dweller_steak" }, type: "item" }, { id: "2B8B8E6CB88A0F3A", item: { count: 1, id: "undergarden:gloomgourd_pie" }, type: "item" }, { id: "40BCD1530FAF4CAA", item: { count: 1, id: "undergarden:gloomper_leg" }, type: "item" }, { id: "282DA24F8A4C2B4E", item: { count: 1, id: "undergarden:goo_ball" }, type: "item" }, { id: "178FA2F3ABE9E2B7", item: { count: 1, id: "undergarden:indigo_stew" }, type: "item" }, { id: "32B2C85F71724055", item: { count: 1, id: "undergarden:inky_stew" }, type: "item" }, { id: "3CACEE9388A3B413", item: { count: 1, id: "undergarden:raw_dweller_meat" }, type: "item" }]
 			x: 5d
-			y: 16.5d
+			y: 28.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -540,9 +892,537 @@
 			rewards: [{ id: "4485050BA76991F9", type: "xp", xp: 60 }, { id: "51BBFB6EB4492F21", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
 			shape: "octagon"
 			optional: true
-			tasks: [{ id: "4AAE6292F0B3B81C", item: { count: 1, id: "undergarden:raw_gloomper_leg" }, type: "item" }, { id: "2A500F3C1F235177", item: { count: 1, id: "undergarden:raw_gwibling" }, type: "item" }, { id: "66EA5A6AA582B485", item: { count: 1, id: "undergarden:roasted_underbeans" }, type: "item" }, { id: "2AE1D1FABB05F017", item: { count: 1, id: "undergarden:rotten_blisterberry" }, type: "item" }, { id: "63E1A27DD8350529", item: { count: 1, id: "undergarden:slop_bowl" }, type: "item" }, { id: "3679C179DD579F24", item: { count: 1, id: "undergarden:underbeans" }, type: "item" }, { id: "7317ABA4F6C28093", item: { count: 1, id: "undergarden:veiled_stew" }, type: "item" }]
+			tasks: [{ id: "4AAE6292F0B3B81C", item: { count: 1, id: "undergarden:raw_gloomper_leg" }, type: "item" }, { id: "2A500F3C1F235177", item: { count: 1, id: "undergarden:raw_gwibling" }, type: "item" }, { id: "66EA5A6AA582B485", item: { count: 1, id: "undergarden:roasted_underbeans" }, type: "item" }, { id: "2AE1D1FABB05F017", item: { count: 1, id: "undergarden:rotten_blisterberry" }, type: "item" }, { id: "63E1A27DD8350529", item: { count: 1, id: "undergarden:slop_bowl" }, type: "item" }, { id: "3679C179DD579F24", item: { count: 1, id: "undergarden:underbeans" }, type: "item" }, { id: "7317ABA4F6C28093", item: { count: 1, id: "undergarden:veiled_stew" }, type: "item" }, { id: "14792504D2B9BEE6", item: { count: 1, id: "undergarden:gronglet" }, type: "item" }, { id: "0CE9B613CFF8F34F", item: { count: 1, id: "undergarden:rogdoric_gronglet" }, type: "item" }, { id: "0C0AE5081DFDF634", item: { count: 1, id: "undergarden:utheric_gronglet" }, type: "item" }]
 			x: 6.5d
-			y: 16.5d
+			y: 28.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "7292FAC992359BD6"
+			rewards: [{ id: "392965C6201F5726", type: "xp", xp: 60 }, { id: "021ED36C1DC577A6", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "2733304FD9B70BEE", item: { count: 1, id: "ad_astra:cheese" }, type: "item" }]
+			x: 2d
+			y: 30.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "2FC7E1D058AAEBAB"
+			rewards: [{ id: "4B6EE58C592C5D3C", type: "xp", xp: 60 }, { id: "5EB298E1FD6DBA1F", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "50D59723B4D3329E", item: { count: 1, id: "adorablehamsterpets:cheese" }, type: "item" }, { id: "36A885FE75FF65F6", item: { count: 1, id: "adorablehamsterpets:cucumber" }, type: "item" }, { id: "58C416DFFB52E2EE", item: { count: 1, id: "adorablehamsterpets:green_beans" }, type: "item" }, { id: "3FD8C8CDB91BAFFC", item: { count: 1, id: "adorablehamsterpets:hamster_food_mix" }, type: "item" }, { id: "6C3A301869822D5B", item: { count: 1, id: "adorablehamsterpets:sliced_cucumber" }, type: "item" }, { id: "3E69B10CEAD02BA0", item: { count: 1, id: "adorablehamsterpets:steamed_green_beans" }, type: "item" }]
+			x: 3.5d
+			y: 30d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "53B15AEBCDE72BD9"
+			rewards: [{ id: "369941276E081E3A", type: "xp", xp: 60 }, { id: "1928CE68061FF8D1", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "147DABCF34CADD00", item: { count: 1, id: "alexsmobs:banana" }, type: "item" }, { id: "1762FCCFC066A9B6", item: { count: 1, id: "alexsmobs:blobfish" }, type: "item" }, { id: "1278AB7839167FCD", item: { count: 1, id: "alexsmobs:boiled_emu_egg" }, type: "item" }, { id: "3DB0DA1F00B19B01", item: { count: 1, id: "alexsmobs:cooked_catfish" }, type: "item" }, { id: "35F2F8361145DA23", item: { count: 1, id: "alexsmobs:cooked_kangaroo_meat" }, type: "item" }, { id: "42A5946C1CE07D22", item: { count: 1, id: "alexsmobs:cooked_lobster_tail" }, type: "item" }, { id: "21BC9AC4E373FEEA", item: { count: 1, id: "alexsmobs:cooked_moose_ribs" }, type: "item" }, { id: "3A9FC37A4310D58D", item: { count: 1, id: "alexsmobs:cosmic_cod" }, type: "item" }, { id: "31C49AFEEA3630A9", item: { count: 1, id: "alexsmobs:fish_oil" }, type: "item" }, { id: "67B25C236FA03476", item: { count: 1, id: "alexsmobs:flying_fish" }, type: "item" }, { id: "4E31951779F9D335", item: { count: 1, id: "alexsmobs:gongylidia" }, type: "item" }, { id: "330E11576FC8BC2F", item: { count: 1, id: "alexsmobs:kangaroo_burger" }, type: "item" }]
+			x: 5d
+			y: 30d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "7DD51F6D4065C929"
+			rewards: [{ id: "4BBD2BDDBB9AC6A6", type: "xp", xp: 60 }, { id: "2011119A8856B6EC", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "62E912D97E8CEB6F", item: { count: 1, id: "alexsmobs:kangaroo_meat" }, type: "item" }, { id: "76CBF09D4CCCEDD3", item: { count: 1, id: "alexsmobs:lobster_tail" }, type: "item" }, { id: "786417C2F90EAD47", item: { count: 1, id: "alexsmobs:maggot" }, type: "item" }, { id: "143C24658F1D4F6C", item: { count: 1, id: "alexsmobs:moose_ribs" }, type: "item" }, { id: "71D9C8885B6EC721", item: { count: 1, id: "alexsmobs:mosquito_repellent_stew" }, type: "item" }, { id: "0419CFC96FCA2C72", item: { count: 1, id: "alexsmobs:rainbow_jelly" }, type: "item" }, { id: "78911AAC162798F0", item: { count: 1, id: "alexsmobs:raw_catfish" }, type: "item" }, { id: "77C5DD5CC8887CF7", item: { count: 1, id: "alexsmobs:sopa_de_macaco" }, type: "item" }]
+			x: 6.5d
+			y: 30d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "7EB5B3321015532A"
+			rewards: [{ id: "1A0BA3637E04EC1B", type: "xp", xp: 60 }, { id: "63EE80F40BA148EB", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "699B8578173F3C77", item: { count: 1, id: "amcdelight:banana_bread" }, type: "item" }, { id: "59F357922049361B", item: { count: 1, id: "amcdelight:blubber" }, type: "item" }, { id: "4B6B6CC783C264FB", item: { count: 1, id: "amcdelight:bug_skewer" }, type: "item" }, { id: "621CC07B35A5B984", item: { count: 1, id: "amcdelight:calamari" }, type: "item" }, { id: "38180B5D4F4DDDC4", item: { count: 1, id: "amcdelight:catfish_gumbo" }, type: "item" }, { id: "61013019F498D6DD", item: { count: 1, id: "amcdelight:catfish_slice" }, type: "item" }, { id: "74AA48967772DAE3", item: { count: 1, id: "amcdelight:cooked_catfish_slice" }, type: "item" }, { id: "592950B7CA344A48", item: { count: 1, id: "amcdelight:cooked_fish_fillet" }, type: "item" }, { id: "49BB6EAEBF54B4BA", item: { count: 1, id: "amcdelight:cooked_fowl_cut" }, type: "item" }, { id: "27EC563985170B39", item: { count: 1, id: "amcdelight:cooked_game_cut" }, type: "item" }, { id: "0AC9BA67B7714191", item: { count: 1, id: "amcdelight:cooked_kangaroo_cuts" }, type: "item" }, { id: "09B159A488F7AC55", item: { count: 1, id: "amcdelight:cooked_lobster_meat" }, type: "item" }]
+			x: 2d
+			y: 31.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "3F593951F615EB31"
+			rewards: [{ id: "3A43424A2A920FFD", type: "xp", xp: 60 }, { id: "55B7CCB86D0C5C56", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "336581CF2689FE0E", item: { count: 1, id: "amcdelight:cooked_moose_cuts" }, type: "item" }, { id: "6830B91F6A4208A2", item: { count: 1, id: "amcdelight:cooked_predator_cut" }, type: "item" }, { id: "0C495F13A028ACA6", item: { count: 1, id: "amcdelight:cooked_reptile_cut" }, type: "item" }, { id: "241DD939A51BF98E", item: { count: 1, id: "amcdelight:cooked_shark_steak" }, type: "item" }, { id: "1CDD743743846057", item: { count: 1, id: "amcdelight:cooked_small_game_cut" }, type: "item" }, { id: "53E029CC1F9A7D03", item: { count: 1, id: "amcdelight:cosmic_chowder" }, type: "item" }, { id: "610EEAEC40E9378F", item: { count: 1, id: "amcdelight:cosmic_cod_slice" }, type: "item" }, { id: "636586D7F4E399DF", item: { count: 1, id: "amcdelight:emu_omelette" }, type: "item" }, { id: "06BAA5BA91B00C1D", item: { count: 1, id: "amcdelight:farseer_confit" }, type: "item" }, { id: "6520898DC46C7BA6", item: { count: 1, id: "amcdelight:fish_fillet" }, type: "item" }, { id: "5682B2088C929A9A", item: { count: 1, id: "amcdelight:flying_fish_roll" }, type: "item" }, { id: "39D2E0CB7DA1A7C2", item: { count: 1, id: "amcdelight:fowl_cut" }, type: "item" }]
+			x: 3.5d
+			y: 31.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "2AF638CFD394D30E"
+			rewards: [{ id: "406529AD533D9DCE", type: "xp", xp: 60 }, { id: "0CA573E4A23188A2", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "63EFD561EB0261C0", item: { count: 1, id: "amcdelight:fried_calamari" }, type: "item" }, { id: "50818FEC31ABCF5F", item: { count: 1, id: "amcdelight:game_cut" }, type: "item" }, { id: "2C1F47704F1A863B", item: { count: 1, id: "amcdelight:gongylidia_risotto" }, type: "item" }, { id: "6F6100A8BF1627BB", item: { count: 1, id: "amcdelight:hemolymph_jelly" }, type: "item" }, { id: "50CDC56FB3F3A1FC", item: { count: 1, id: "amcdelight:jungle_fruit_bowl" }, type: "item" }, { id: "5BD3736717071C76", item: { count: 1, id: "amcdelight:kangaroo_cuts" }, type: "item" }, { id: "0B11A5BE995DEBD8", item: { count: 1, id: "amcdelight:kangaroo_stew" }, type: "item" }, { id: "47993510F9053FD8", item: { count: 1, id: "amcdelight:lobster_bisque" }, type: "item" }, { id: "4897338775AB9A14", item: { count: 1, id: "amcdelight:lobster_meat" }, type: "item" }, { id: "4D41ADC4D2FA0644", item: { count: 1, id: "amcdelight:mimicream_trifle" }, type: "item" }, { id: "220CF79448DFD8A8", item: { count: 1, id: "amcdelight:moose_cuts" }, type: "item" }, { id: "74A10AE72597F387", item: { count: 1, id: "amcdelight:moose_roast" }, type: "item" }]
+			x: 5d
+			y: 31.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "3FD94019071620F7"
+			rewards: [{ id: "6664B462E337D9DE", type: "xp", xp: 60 }, { id: "2E0DCA6627D0E032", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "18D2153DE18C25B9", item: { count: 1, id: "amcdelight:orca_platter" }, type: "item" }, { id: "0578AD23C84BF05D", item: { count: 1, id: "amcdelight:predator_cut" }, type: "item" }, { id: "05AFE0C421E57114", item: { count: 1, id: "amcdelight:rainbow_jelly_parfait" }, type: "item" }, { id: "2A922DF922C569D7", item: { count: 1, id: "amcdelight:rendered_blubber" }, type: "item" }, { id: "419194093D7DFE84", item: { count: 1, id: "amcdelight:reptile_cut" }, type: "item" }, { id: "733EDE9575CD0502", item: { count: 1, id: "amcdelight:serpent_soup" }, type: "item" }, { id: "6E935261D36CC850", item: { count: 1, id: "amcdelight:shark_steak" }, type: "item" }, { id: "214EB0521A03E9C6", item: { count: 1, id: "amcdelight:sliced_banana" }, type: "item" }, { id: "0308F31AD56F9F77", item: { count: 1, id: "amcdelight:small_game_cut" }, type: "item" }, { id: "5E2583EEBBF59DD7", item: { count: 1, id: "amcdelight:soul_broth" }, type: "item" }, { id: "5F04A6D580A5F60C", item: { count: 1, id: "amcdelight:straddlite_stew" }, type: "item" }, { id: "1B4357A585E17E4F", item: { count: 1, id: "amcdelight:sunbird_roast" }, type: "item" }]
+			x: 6.5d
+			y: 31.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "5B347A29CF89EBFF"
+			rewards: [{ id: "40946AB1F0EECE73", type: "xp", xp: 60 }, { id: "5FA071106F06F308", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "2B7DD84CFCE4BA11", item: { count: 1, id: "amcdelight:tendon_jerky" }, type: "item" }, { id: "728359FAB2E8B3BA", item: { count: 1, id: "amcdelight:tiger_curry" }, type: "item" }, { id: "0BFA277BEF0BC038", item: { count: 1, id: "amcdelight:void_worm_terrine" }, type: "item" }]
+			x: 2d
+			y: 33.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "19F1829FB84C0049"
+			rewards: [{ id: "3CFF28F40DADA55A", type: "xp", xp: 60 }, { id: "67C25ABAD1B5E5FC", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "4A95496EE8D4069E", item: { count: 1, id: "aquamirae:cooked_spinefish" }, type: "item" }, { id: "13435B86D13CEB18", item: { count: 1, id: "aquamirae:esca" }, type: "item" }, { id: "06C43A5F24F28165", item: { count: 1, id: "aquamirae:esca_skewer" }, type: "item" }, { id: "51EE393EF2824A70", item: { count: 1, id: "aquamirae:fin" }, type: "item" }, { id: "5C2C940E674C11D4", item: { count: 1, id: "aquamirae:jawbreaker" }, type: "item" }, { id: "676BCC7F7610B563", item: { count: 1, id: "aquamirae:jellyfish_jelly" }, type: "item" }, { id: "340E9481BDC6E749", item: { count: 1, id: "aquamirae:poseidon_breakfast" }, type: "item" }, { id: "3182E9AAE8AC7920", item: { count: 1, id: "aquamirae:sea_casserole" }, type: "item" }, { id: "3459BAD05B10C526", item: { count: 1, id: "aquamirae:sea_stew" }, type: "item" }, { id: "6538601FFEC714C7", item: { count: 1, id: "aquamirae:sharp_bones" }, type: "item" }, { id: "26CF5799D1F2352E", item: { count: 1, id: "aquamirae:spinefish" }, type: "item" }, { id: "418B89452BDC5D3C", item: { count: 1, id: "aquamirae:void_squid" }, type: "item" }]
+			x: 3.5d
+			y: 33d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "1DB8AEC8BA7B74AB"
+			rewards: [{ id: "330ED605F7C60CA4", type: "xp", xp: 60 }, { id: "41C894A6B7A56F21", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "268662244B61FC0F", item: { count: 1, id: "artifacts:eternal_steak" }, type: "item" }, { id: "5D719840B4DB4EF0", item: { count: 1, id: "artifacts:everlasting_beef" }, type: "item" }, { id: "1B549155C2A006A4", item: { count: 1, id: "artifacts:onion_ring" }, type: "item" }]
+			x: 5d
+			y: 33d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "28952A77C7A0ECDC"
+			rewards: [{ id: "13B18776F23A983C", type: "xp", xp: 60 }, { id: "2D19761D8B7076DC", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "36DCEDD5E95856CF", item: { count: 1, id: "camping:marshmallow" }, type: "item" }, { id: "55D3DAD23D87D03B", item: { count: 1, id: "camping:roasted_marshmallow" }, type: "item" }]
+			x: 6.5d
+			y: 33d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "53ED294D4A5FF6F2"
+			rewards: [{ id: "5953612232C80D2A", type: "xp", xp: 60 }, { id: "26840EBEDE1AFD20", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "163AC269D88DA05A", item: { count: 1, id: "create_confectionery:bar_of_black_chocolate" }, type: "item" }, { id: "6F5048ABFB13716B", item: { count: 1, id: "create_confectionery:bar_of_caramel" }, type: "item" }, { id: "76756941509B2543", item: { count: 1, id: "create_confectionery:bar_of_ruby_chocolate" }, type: "item" }, { id: "4143862249920EF2", item: { count: 1, id: "create_confectionery:bar_of_white_chocolate" }, type: "item" }, { id: "54B33847715BB138", item: { count: 1, id: "create_confectionery:black_chocolate_candy" }, type: "item" }, { id: "33C3EC72A15091B1", item: { count: 1, id: "create_confectionery:black_chocolate_candy_1" }, type: "item" }, { id: "25BA22DAC2E6D498", item: { count: 1, id: "create_confectionery:black_chocolate_candy_2" }, type: "item" }, { id: "3CBF462CAFC1EA95", item: { count: 1, id: "create_confectionery:black_chocolate_candy_3" }, type: "item" }, { id: "459580E0807C39FC", item: { count: 1, id: "create_confectionery:black_chocolate_glazed_berries" }, type: "item" }, { id: "3D554825646D32AD", item: { count: 1, id: "create_confectionery:black_chocolate_glazed_marshmallow" }, type: "item" }, { id: "0DC4E47620DB259F", item: { count: 1, id: "create_confectionery:candy_cane" }, type: "item" }, { id: "16251181A637CCC3", item: { count: 1, id: "create_confectionery:candy_cane_axe" }, type: "item" }]
+			x: 2d
+			y: 34.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "20B43D71354113AC"
+			rewards: [{ id: "51F7903BA421A607", type: "xp", xp: 60 }, { id: "69081C1E5C8DE33F", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "796B82EC1F692366", item: { count: 1, id: "create_confectionery:candy_cane_hoe" }, type: "item" }, { id: "13ABCB7516428959", item: { count: 1, id: "create_confectionery:candy_cane_pickaxe" }, type: "item" }, { id: "67457AAF40915BC6", item: { count: 1, id: "create_confectionery:candy_cane_shovel" }, type: "item" }, { id: "75F9B7C05F1AE037", item: { count: 1, id: "create_confectionery:candy_cane_sword" }, type: "item" }, { id: "0753635B1104231D", item: { count: 1, id: "create_confectionery:caramel_glazed_berries" }, type: "item" }, { id: "176A29DEFAA4088A", item: { count: 1, id: "create_confectionery:caramelized_marshmellow_on_a_stick" }, type: "item" }, { id: "796215DE6AE40EA0", item: { count: 1, id: "create_confectionery:chocolate_candy" }, type: "item" }, { id: "2CDAFDC5360CEED3", item: { count: 1, id: "create_confectionery:chocolate_candy_1" }, type: "item" }, { id: "691AA77C3EF50E7C", item: { count: 1, id: "create_confectionery:chocolate_candy_2" }, type: "item" }, { id: "72FA6C86D8605ED4", item: { count: 1, id: "create_confectionery:chocolate_candy_3" }, type: "item" }, { id: "2D0E0749C2354EB4", item: { count: 1, id: "create_confectionery:chocolate_glazed_marshmallow" }, type: "item" }, { id: "6F528085B5AF6106", item: { count: 1, id: "create_confectionery:full_black_chocolate_bar" }, type: "item" }]
+			x: 3.5d
+			y: 34.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "5C90AE3DB214133D"
+			rewards: [{ id: "779AA7C1D4B577DF", type: "xp", xp: 60 }, { id: "59534E701B54C3CC", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "2ABE16662BA03BC1", item: { count: 1, id: "create_confectionery:full_chocolate_bar" }, type: "item" }, { id: "3815CC12FDAAADEB", item: { count: 1, id: "create_confectionery:full_ruby_chocolate_bar" }, type: "item" }, { id: "1D16398FE8E88D17", item: { count: 1, id: "create_confectionery:full_white_chocolate_bar" }, type: "item" }, { id: "315049B31B0F4E9C", item: { count: 1, id: "create_confectionery:gingerbread" }, type: "item" }, { id: "4909875C6130ABB3", item: { count: 1, id: "create_confectionery:gingerbread_man" }, type: "item" }, { id: "0543261F897FD1FA", item: { count: 1, id: "create_confectionery:honey_candy" }, type: "item" }, { id: "13B09BEFF3999E02", item: { count: 1, id: "create_confectionery:hot_chocolate_bottle" }, type: "item" }, { id: "20C009D01CEB2656", item: { count: 1, id: "create_confectionery:marshmallow" }, type: "item" }, { id: "12B491259FDA4747", item: { count: 1, id: "create_confectionery:marshmallow_on_a_stick" }, type: "item" }, { id: "2B524E59E781C7E9", item: { count: 1, id: "create_confectionery:ruby_chocolate_candy" }, type: "item" }, { id: "293962D6EAAA99F7", item: { count: 1, id: "create_confectionery:ruby_chocolate_candy_1" }, type: "item" }, { id: "7AC4DCE30582BD51", item: { count: 1, id: "create_confectionery:ruby_chocolate_candy_2" }, type: "item" }]
+			x: 5d
+			y: 34.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "3223C29178F4D2F1"
+			rewards: [{ id: "3E3917DBD607E09B", type: "xp", xp: 60 }, { id: "134BA8A50D00F343", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "7286C56B9FE70CC1", item: { count: 1, id: "create_confectionery:ruby_chocolate_candy_3" }, type: "item" }, { id: "54C3BE01D1ED866D", item: { count: 1, id: "create_confectionery:ruby_chocolate_glazed_berries" }, type: "item" }, { id: "67D05A744A23F793", item: { count: 1, id: "create_confectionery:ruby_chocolate_glazed_marshmallow" }, type: "item" }, { id: "6EEFB2721C37FE4A", item: { count: 1, id: "create_confectionery:soothing_hot_chocolate" }, type: "item" }, { id: "2E72CB145014BFA6", item: { count: 1, id: "create_confectionery:white_chocolate_candy" }, type: "item" }, { id: "7B8C045B88F78512", item: { count: 1, id: "create_confectionery:white_chocolate_candy_1" }, type: "item" }, { id: "2BF68F615E190D4A", item: { count: 1, id: "create_confectionery:white_chocolate_candy_2" }, type: "item" }, { id: "7722C990F008A6DD", item: { count: 1, id: "create_confectionery:white_chocolate_candy_3" }, type: "item" }, { id: "360285BA741486C7", item: { count: 1, id: "create_confectionery:white_chocolate_glazed_berries" }, type: "item" }, { id: "1B6268541D9E8356", item: { count: 1, id: "create_confectionery:white_chocolate_glazed_marshmallow" }, type: "item" }]
+			x: 6.5d
+			y: 34.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "3623D7D957ECC04C"
+			rewards: [{ id: "4915A6688B51C776", type: "xp", xp: 60 }, { id: "45636885FBAD82D0", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "7844E70FD96298CD", item: { count: 1, id: "crittersandcompanions:acorn" }, type: "item" }, { id: "2DDDAD47701B8857", item: { count: 1, id: "crittersandcompanions:koi_fish" }, type: "item" }]
+			x: 2d
+			y: 36.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "55990079D0F37EFA"
+			rewards: [{ id: "71010488B2398484", type: "xp", xp: 60 }, { id: "331FD0D0841B7677", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "5AFEAB3DF9D37F4C", item: { count: 1, id: "dndesires:chocolate_milkshake" }, type: "item" }, { id: "28B41956BD122199", item: { count: 1, id: "dndesires:glowberry_milkshake" }, type: "item" }, { id: "09062A7A3D46094F", item: { count: 1, id: "dndesires:pumpkin_milkshake" }, type: "item" }, { id: "76B79217B07C2CEC", item: { count: 1, id: "dndesires:strawberry_milkshake" }, type: "item" }, { id: "27E56B980380720A", item: { count: 1, id: "dndesires:vanilla_milkshake" }, type: "item" }]
+			x: 3.5d
+			y: 36d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "6F7E8E36ADDCAB7A"
+			rewards: [{ id: "35682CDEB97CD0C1", type: "xp", xp: 60 }, { id: "7D9EB2206260E932", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "4B09BF652937E5C6", item: { count: 1, id: "herbalbrews:black_tea" }, type: "item" }, { id: "5780272DE834605A", item: { count: 1, id: "herbalbrews:coffee" }, type: "item" }, { id: "333AD1023202D894", item: { count: 1, id: "herbalbrews:coffee_beans" }, type: "item" }, { id: "41556F30DA8646BB", item: { count: 1, id: "herbalbrews:dried_black_tea" }, type: "item" }, { id: "7008E50D21548483", item: { count: 1, id: "herbalbrews:dried_green_tea" }, type: "item" }, { id: "789FFDA4C814D447", item: { count: 1, id: "herbalbrews:dried_oolong_tea" }, type: "item" }, { id: "394E7C0225F9C210", item: { count: 1, id: "herbalbrews:green_tea" }, type: "item" }, { id: "214EFCA9336A35FE", item: { count: 1, id: "herbalbrews:hibiscus_tea" }, type: "item" }, { id: "2FDE81F67E1FD2CF", item: { count: 1, id: "herbalbrews:lavender_tea" }, type: "item" }, { id: "007E7BEA62093EC7", item: { count: 1, id: "herbalbrews:milk_coffee" }, type: "item" }, { id: "553EE36AA6284BAB", item: { count: 1, id: "herbalbrews:oolong_tea" }, type: "item" }, { id: "7D25638B24CDE98E", item: { count: 1, id: "herbalbrews:rooibos_leaf" }, type: "item" }]
+			x: 5d
+			y: 36d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "69D6704CC95259A2"
+			rewards: [{ id: "6F9E9A2C9B5F9609", type: "xp", xp: 60 }, { id: "47571CE48641060A", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "4855651AC988837A", item: { count: 1, id: "herbalbrews:rooibos_tea" }, type: "item" }, { id: "702C4949B58E42E9", item: { count: 1, id: "herbalbrews:tea_blossom" }, type: "item" }, { id: "7B0AB8D2529609EC", item: { count: 1, id: "herbalbrews:yerba_mate_leaf" }, type: "item" }, { id: "0CC173771C404386", item: { count: 1, id: "herbalbrews:yerba_mate_tea" }, type: "item" }]
+			x: 6.5d
+			y: 36d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "4CFC9BE95E4C4135"
+			rewards: [{ id: "478C6AF7F5EA3F69", type: "xp", xp: 60 }, { id: "2DC934A151B84E86", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "569E1458BC7B5484", item: { count: 1, id: "mcwholidays:candy_cane" }, type: "item" }]
+			x: 2d
+			y: 37.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "2AC1B834CB05123E"
+			rewards: [{ id: "4A6A30C6716B6635", type: "xp", xp: 60 }, { id: "5D26F01C9A699748", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "0C56023BB3153857", item: { count: 1, id: "meadow:amethyst_cheese_slice" }, type: "item" }, { id: "7E8C63CD76834796", item: { count: 1, id: "meadow:buffalo_cheese_slice" }, type: "item" }, { id: "1E075ADD8E0B6E31", item: { count: 1, id: "meadow:cheese_roll" }, type: "item" }, { id: "7CE3B200E9CA1F8E", item: { count: 1, id: "meadow:cheese_sandwich" }, type: "item" }, { id: "53BB79F8F1C45599", item: { count: 1, id: "meadow:cheese_slice" }, type: "item" }, { id: "03AB71BEB266413E", item: { count: 1, id: "meadow:cheese_stick" }, type: "item" }, { id: "499D2431029A3C7A", item: { count: 1, id: "meadow:cheese_tart_slice" }, type: "item" }, { id: "7B3DA6DD4DDF5121", item: { count: 1, id: "meadow:cheesecake_slice" }, type: "item" }, { id: "2FE9C8498987CCFB", item: { count: 1, id: "meadow:cooked_buffalo_meat" }, type: "item" }, { id: "769E4573B02A4C9D", item: { count: 1, id: "meadow:goat_cheese_slice" }, type: "item" }, { id: "0B1FC67EFE5764B1", item: { count: 1, id: "meadow:grain_cheese_slice" }, type: "item" }, { id: "69C3614A2F3C0107", item: { count: 1, id: "meadow:raw_buffalo_meat" }, type: "item" }]
+			x: 3.5d
+			y: 37.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "511ED7E30F22F764"
+			rewards: [{ id: "1947F7A2C13ED19B", type: "xp", xp: 60 }, { id: "5DE22919304EDAEE", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "500947900E99D659", item: { count: 1, id: "meadow:sausage_with_cheese" }, type: "item" }, { id: "61F4018D1BC99BFA", item: { count: 1, id: "meadow:sheep_cheese_slice" }, type: "item" }, { id: "7664537013DE0007", item: { count: 1, id: "meadow:warped_cheese_slice" }, type: "item" }]
+			x: 5d
+			y: 37.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "17C32A5E89D0DC51"
+			rewards: [{ id: "4BD369C034AE091C", type: "xp", xp: 60 }, { id: "4AB67C7FA6C67C5C", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "187ABBFE2CAF9E88", item: { count: 1, id: "mowziesmobs:glowing_jelly" }, type: "item" }]
+			x: 6.5d
+			y: 37.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "6D2799A788ABB8E4"
+			rewards: [{ id: "62E4156900699F48", type: "xp", xp: 60 }, { id: "50CD28FA67D4D104", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "3D870AC0C2CAFD14", item: { count: 1, id: "mysticalagradditions:imperium_apple" }, type: "item" }, { id: "027AA94F93FA8524", item: { count: 1, id: "mysticalagradditions:inferium_apple" }, type: "item" }, { id: "2205A13C8F49DCC8", item: { count: 1, id: "mysticalagradditions:insanium_apple" }, type: "item" }, { id: "59227476ABB75B28", item: { count: 1, id: "mysticalagradditions:prudentium_apple" }, type: "item" }, { id: "77A7A1E6E9E17496", item: { count: 1, id: "mysticalagradditions:supremium_apple" }, type: "item" }, { id: "35744B6D8374AE13", item: { count: 1, id: "mysticalagradditions:tertium_apple" }, type: "item" }]
+			x: 2d
+			y: 39.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "08F06FB5E77FAFAC"
+			rewards: [{ id: "49255465242915D1", type: "xp", xp: 60 }, { id: "6FFB38F4473DB151", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "6C87D2E0F8FD3A3B", item: { count: 1, id: "mysticaldelight:blaze_chili" }, type: "item" }, { id: "768E44B883C08D19", item: { count: 1, id: "mysticaldelight:creeper_curry" }, type: "item" }, { id: "06C05331543E9BAC", item: { count: 1, id: "mysticaldelight:imperium_pie_slice" }, type: "item" }, { id: "7E2DE3E9C1C7504E", item: { count: 1, id: "mysticaldelight:inferium_pie_slice" }, type: "item" }, { id: "7C0D7406E40DD617", item: { count: 1, id: "mysticaldelight:prudentium_pie_slice" }, type: "item" }, { id: "2C1C223B02E521EF", item: { count: 1, id: "mysticaldelight:quintessence_stew" }, type: "item" }, { id: "4FAE89220AD14FE9", item: { count: 1, id: "mysticaldelight:supremium_pie_slice" }, type: "item" }, { id: "01C3BEA761E687DF", item: { count: 1, id: "mysticaldelight:tertium_pie_slice" }, type: "item" }, { id: "2CE9CFACBE91A6B7", item: { count: 1, id: "mysticaldelight:tidal_chowder" }, type: "item" }, { id: "7F33BA22AF1361B9", item: { count: 1, id: "mysticaldelight:void_gumbo" }, type: "item" }, { id: "7C1598911BF28234", item: { count: 1, id: "mysticaldelight:wailing_tonic" }, type: "item" }]
+			x: 3.5d
+			y: 39d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "26848C051A89004D"
+			rewards: [{ id: "40C2FB1EF98E1815", type: "xp", xp: 60 }, { id: "557F90F544A1265B", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "6D1B83C83DCBBF0D", item: { count: 1, id: "oceansdelight:baked_tentacle_on_a_stick" }, type: "item" }, { id: "19DDA15329EAB6E2", item: { count: 1, id: "oceansdelight:bowl_of_guardian_soup" }, type: "item" }, { id: "75666EEBAAA0BE34", item: { count: 1, id: "oceansdelight:braised_sea_pickle" }, type: "item" }, { id: "0487FA0338BDAED0", item: { count: 1, id: "oceansdelight:cabbage_wrapped_elder_guardian" }, type: "item" }, { id: "0C5E2B3046F61AFB", item: { count: 1, id: "oceansdelight:cooked_elder_guardian_slice" }, type: "item" }, { id: "7F8AAA2BACC379E4", item: { count: 1, id: "oceansdelight:cooked_guardian_tail" }, type: "item" }, { id: "7FF8BE7D44DF03ED", item: { count: 1, id: "oceansdelight:cooked_stuffed_cod" }, type: "item" }, { id: "4089B3861F93268E", item: { count: 1, id: "oceansdelight:cooked_stuffed_squid" }, type: "item" }, { id: "4A68B88EA54BC217", item: { count: 1, id: "oceansdelight:cut_tentacles" }, type: "item" }, { id: "23DB718BA610ADE5", item: { count: 1, id: "oceansdelight:elder_guardian_roll" }, type: "item" }, { id: "73A455B48263B294", item: { count: 1, id: "oceansdelight:elder_guardian_slab" }, type: "item" }, { id: "1533059EE7F90A1C", item: { count: 1, id: "oceansdelight:elder_guardian_slice" }, type: "item" }]
+			x: 5d
+			y: 39d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "41C7D0A0106744D0"
+			rewards: [{ id: "3CDCA47FD516E6BD", type: "xp", xp: 60 }, { id: "6187CEEF41FDF927", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "67909F9DF5805C60", item: { count: 1, id: "oceansdelight:fugu_roll" }, type: "item" }, { id: "5C400D7078C56BAD", item: { count: 1, id: "oceansdelight:fugu_slice" }, type: "item" }, { id: "5BC73AA12DA387F5", item: { count: 1, id: "oceansdelight:guardian_tail" }, type: "item" }, { id: "2C39ACFFB7A25104", item: { count: 1, id: "oceansdelight:honey_fried_kelp" }, type: "item" }, { id: "588AA2D7A85F503B", item: { count: 1, id: "oceansdelight:kelp_encrusted_cod" }, type: "item" }, { id: "1DE000342340C721", item: { count: 1, id: "oceansdelight:seagrass_salad" }, type: "item" }, { id: "732D9D1ACB104102", item: { count: 1, id: "oceansdelight:squid_rings" }, type: "item" }, { id: "5817830C7AA9979D", item: { count: 1, id: "oceansdelight:stuffed_cod" }, type: "item" }, { id: "597E70C0DB6F6BEA", item: { count: 1, id: "oceansdelight:stuffed_squid" }, type: "item" }, { id: "267B95FC924DD51E", item: { count: 1, id: "oceansdelight:tentacle_on_a_stick" }, type: "item" }, { id: "1719E20900B04881", item: { count: 1, id: "oceansdelight:tentacles" }, type: "item" }]
+			x: 6.5d
+			y: 39d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "716BFE68E1EBE07F"
+			rewards: [{ id: "7E30049CF28CB2BC", type: "xp", xp: 60 }, { id: "7F82CEAA3123D22B", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "31AEC429905734B6", item: { count: 1, id: "sushigocrafting:avocado_maki" }, type: "item" }, { id: "6627A740BF7853D3", item: { count: 1, id: "sushigocrafting:cheese" }, type: "item" }, { id: "332F4C31812F44BA", item: { count: 1, id: "sushigocrafting:chicken_temaki" }, type: "item" }, { id: "7B612385BD317804", item: { count: 1, id: "sushigocrafting:crab_california" }, type: "item" }, { id: "46B8134F2D42A467", item: { count: 1, id: "sushigocrafting:crab_cheese_california" }, type: "item" }, { id: "35BC4E4BAD68909D", item: { count: 1, id: "sushigocrafting:crab_cucumber_california" }, type: "item" }, { id: "786A5E75D2D81E2F", item: { count: 1, id: "sushigocrafting:crab_maki" }, type: "item" }, { id: "5D00F68CB093027E", item: { count: 1, id: "sushigocrafting:cucumber_maki" }, type: "item" }, { id: "0E6320097CB61392", item: { count: 1, id: "sushigocrafting:onigiri" }, type: "item" }, { id: "562EED6F99BC30F4", item: { count: 1, id: "sushigocrafting:salmon_california" }, type: "item" }, { id: "2114D4865C28DCDA", item: { count: 1, id: "sushigocrafting:salmon_cheese_california" }, type: "item" }, { id: "7FFAEB307364CC42", item: { count: 1, id: "sushigocrafting:salmon_cucumber_california" }, type: "item" }]
+			x: 2d
+			y: 40.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "752983BA2A25F996"
+			rewards: [{ id: "75B39F55695B86DE", type: "xp", xp: 60 }, { id: "312E65C43F0BB3A1", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "1E89903449B65B96", item: { count: 1, id: "sushigocrafting:salmon_gunkan" }, type: "item" }, { id: "4BD2B857E8121C50", item: { count: 1, id: "sushigocrafting:salmon_maki" }, type: "item" }, { id: "2809A9E06DD6E5D4", item: { count: 1, id: "sushigocrafting:salmon_nigiri" }, type: "item" }, { id: "486DC643E17EAFD3", item: { count: 1, id: "sushigocrafting:salmon_temaki" }, type: "item" }, { id: "04689F7BE255CA73", item: { count: 1, id: "sushigocrafting:sesame_seed" }, type: "item" }, { id: "16224CB1F274290C", item: { count: 1, id: "sushigocrafting:shrimp" }, type: "item" }, { id: "4760868E4260F19F", item: { count: 1, id: "sushigocrafting:shrimp_nigiri" }, type: "item" }, { id: "7F04A0DF3FCD995E", item: { count: 1, id: "sushigocrafting:shrimp_temaki" }, type: "item" }, { id: "459BF22D281A20CE", item: { count: 1, id: "sushigocrafting:soy_sauce" }, type: "item" }, { id: "7792EA7BCFFF75AF", item: { count: 1, id: "sushigocrafting:tobiko_crab_california" }, type: "item" }, { id: "0DAB23AD27B9FCA7", item: { count: 1, id: "sushigocrafting:tobiko_crab_cheese_california" }, type: "item" }, { id: "3CED04E8849146F3", item: { count: 1, id: "sushigocrafting:tobiko_crab_cucumber_california" }, type: "item" }]
+			x: 3.5d
+			y: 40.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "2314777754A50FFA"
+			rewards: [{ id: "4A53FF155923E05A", type: "xp", xp: 60 }, { id: "5859294619620DCF", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "4611A577C93F3167", item: { count: 1, id: "sushigocrafting:tobiko_salmon_california" }, type: "item" }, { id: "0AB823876875AD39", item: { count: 1, id: "sushigocrafting:tobiko_salmon_cheese_california" }, type: "item" }, { id: "585120804866ED57", item: { count: 1, id: "sushigocrafting:tobiko_salmon_cucumber_california" }, type: "item" }, { id: "2C13E09150788BE2", item: { count: 1, id: "sushigocrafting:tobiko_tuna_california" }, type: "item" }, { id: "0C8F8B21F2E808A2", item: { count: 1, id: "sushigocrafting:tobiko_tuna_cheese_california" }, type: "item" }, { id: "18E9C39FE28910D0", item: { count: 1, id: "sushigocrafting:tobiko_tuna_cucumber_california" }, type: "item" }, { id: "132114A69E93F710", item: { count: 1, id: "sushigocrafting:tuna_california" }, type: "item" }, { id: "1EE00C29B4984EB5", item: { count: 1, id: "sushigocrafting:tuna_cheese_california" }, type: "item" }, { id: "184FAAEA42F6D245", item: { count: 1, id: "sushigocrafting:tuna_cucumber_california" }, type: "item" }, { id: "15FAFBBFCC88F26D", item: { count: 1, id: "sushigocrafting:tuna_gunkan" }, type: "item" }, { id: "6275AFA98157CFEE", item: { count: 1, id: "sushigocrafting:tuna_maki" }, type: "item" }, { id: "58BC6BFBD6EADB84", item: { count: 1, id: "sushigocrafting:tuna_nigiri" }, type: "item" }]
+			x: 5d
+			y: 40.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "2DB8433EA06CAE22"
+			rewards: [{ id: "27ADF5E95BE99528", type: "xp", xp: 60 }, { id: "46EE9AD0EBFCBFD0", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "011203C90A0318DB", item: { count: 1, id: "sushigocrafting:tuna_temaki" }, type: "item" }, { id: "67684C9E87FC44A2", item: { count: 1, id: "sushigocrafting:wakame_gunkan" }, type: "item" }]
+			x: 6.5d
+			y: 40.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "4E6E2756CD4F0C13"
+			rewards: [{ id: "2F72812379068917", type: "xp", xp: 60 }, { id: "50140C7C7D4C470B", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "276869A898D627CD", item: { count: 1, id: "tconstruct:bacon" }, type: "item" }, { id: "27608076E587F74B", item: { count: 1, id: "tconstruct:cheese_block" }, type: "item" }, { id: "2132644FF60E9714", item: { count: 1, id: "tconstruct:cheese_ingot" }, type: "item" }, { id: "6CC874F2046841CC", item: { count: 1, id: "tconstruct:earth_slime_bottle" }, type: "item" }, { id: "358934DD1FAF3B82", item: { count: 1, id: "tconstruct:ender_slime_bottle" }, type: "item" }, { id: "54829DFB5D70F1F6", item: { count: 1, id: "tconstruct:ichor_slime_bottle" }, type: "item" }, { id: "147E96C3F870AE67", item: { count: 1, id: "tconstruct:jeweled_apple" }, type: "item" }, { id: "720AF539F92A0EAB", item: { count: 1, id: "tconstruct:meat_soup" }, type: "item" }, { id: "62CB1B0AEAA40DC3", item: { count: 1, id: "tconstruct:sky_slime_bottle" }, type: "item" }, { id: "75E8AD1E5FB36117", item: { count: 1, id: "tconstruct:venom_bottle" }, type: "item" }]
+			x: 2d
+			y: 42.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "3351B7CF4491B621"
+			rewards: [{ id: "0E37A11A6E122E7B", type: "xp", xp: 60 }, { id: "2F6AA46DD75F40C1", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "3B0026DFF3997070", item: { count: 1, id: "twilightdelight:antler_wine" }, type: "item" }, { id: "25EB03F754C52127", item: { count: 1, id: "twilightdelight:aurora_pie_slice" }, type: "item" }, { id: "2DBECE8F29424EAA", item: { count: 1, id: "twilightdelight:aurora_snowflake_cheese_sandwich" }, type: "item" }, { id: "07CC1F315D90BDE9", item: { count: 1, id: "twilightdelight:aurora_snowflake_crystal_dumplings" }, type: "item" }, { id: "337FFF58FBDDE7E2", item: { count: 1, id: "twilightdelight:aurora_snowflake_ricecake" }, type: "item" }, { id: "55A7A5C378285B40", item: { count: 1, id: "twilightdelight:aurora_snowflake_yogurt" }, type: "item" }, { id: "5623F34089998A88", item: { count: 1, id: "twilightdelight:berry_stick" }, type: "item" }, { id: "042928233BED8F7B", item: { count: 1, id: "twilightdelight:blackberry_jelly" }, type: "item" }, { id: "2419CFD8B97A5379", item: { count: 1, id: "twilightdelight:blightberry_jelly" }, type: "item" }, { id: "37EB1C14045C0C4D", item: { count: 1, id: "twilightdelight:blueberry_jelly" }, type: "item" }, { id: "3C0A560929D507CA", item: { count: 1, id: "twilightdelight:borer_tear_soup" }, type: "item" }, { id: "70E3CDD01BDFCFC0", item: { count: 1, id: "twilightdelight:bowl_of_chaos_stew" }, type: "item" }]
+			x: 3.5d
+			y: 42d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "037282F69730D589"
+			rewards: [{ id: "7CB7F3017CB3B30A", type: "xp", xp: 60 }, { id: "72C14B2CCE6557C6", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "315CE4CAB85B9260", item: { count: 1, id: "twilightdelight:bowl_of_ghastling_mousse_cake" }, type: "item" }, { id: "3229B91F4E5A016D", item: { count: 1, id: "twilightdelight:bowl_of_yeti_borscht" }, type: "item" }, { id: "5A1C63FFEFAF13AD", item: { count: 1, id: "twilightdelight:chaos_ink_drink" }, type: "item" }, { id: "51D48FDD68E6BD7E", item: { count: 1, id: "twilightdelight:chocolate_113" }, type: "item" }, { id: "1056B625B94DA16F", item: { count: 1, id: "twilightdelight:chocolate_wafer" }, type: "item" }, { id: "4314DD02797F1F4E", item: { count: 1, id: "twilightdelight:cooked_helmet_crab_claw" }, type: "item" }, { id: "066F3BF124B8A3BE", item: { count: 1, id: "twilightdelight:cooked_insect" }, type: "item" }, { id: "527FB7E243E875CA", item: { count: 1, id: "twilightdelight:cooked_meef_slice" }, type: "item" }, { id: "2566920FA76ED06B", item: { count: 1, id: "twilightdelight:cooked_naga_meat" }, type: "item" }, { id: "5331C31CA64A7A1D", item: { count: 1, id: "twilightdelight:cooked_naga_piece" }, type: "item" }, { id: "2CD78C844571CF6A", item: { count: 1, id: "twilightdelight:cooked_tomahawk_smeak" }, type: "item" }, { id: "7968EDEA53975DA8", item: { count: 1, id: "twilightdelight:cooked_tomahawk_smeaxe" }, type: "item" }]
+			x: 5d
+			y: 42d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "43E2241EF543F33F"
+			rewards: [{ id: "23E4FBDDBD1BBB78", type: "xp", xp: 60 }, { id: "657AC5D06BAA8D35", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "160D1EC75FD4B74A", item: { count: 1, id: "twilightdelight:cooked_venison_rib" }, type: "item" }, { id: "3639997BEA3E93E7", item: { count: 1, id: "twilightdelight:cooked_yeti_meat" }, type: "item" }, { id: "360372E27A81A8DD", item: { count: 1, id: "twilightdelight:cooked_yeti_meat_slice" }, type: "item" }, { id: "51FA3CD3A829947C", item: { count: 1, id: "twilightdelight:copper_berry_jelly" }, type: "item" }, { id: "357C071768E25826", item: { count: 1, id: "twilightdelight:crab_claw_pasta" }, type: "item" }, { id: "4EB346E23D34F311", item: { count: 1, id: "twilightdelight:deadbug_stick" }, type: "item" }, { id: "34EC28245F2B7B15", item: { count: 1, id: "twilightdelight:duskberry_jelly" }, type: "item" }, { id: "2845E76B1CF7F504", item: { count: 1, id: "twilightdelight:essence_berry_jelly" }, type: "item" }, { id: "56479E8A829136C6", item: { count: 1, id: "twilightdelight:experiment_110" }, type: "item" }, { id: "4B30278D0FAF00D0", item: { count: 1, id: "twilightdelight:experiment_113" }, type: "item" }, { id: "1AB4D155180B0B15", item: { count: 1, id: "twilightdelight:fiery_blood_curd" }, type: "item" }, { id: "7F84B6522D240B16", item: { count: 1, id: "twilightdelight:fried_hydra_chop" }, type: "item" }]
+			x: 6.5d
+			y: 42d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "3295446588C39FB9"
+			rewards: [{ id: "74005CA7ED84D5D4", type: "xp", xp: 60 }, { id: "758576EAE5CDC9A6", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "243A2757D2132637", item: { count: 1, id: "twilightdelight:fried_insect" }, type: "item" }, { id: "534548F682CE3882", item: { count: 1, id: "twilightdelight:ghast_brain_salad" }, type: "item" }, { id: "4C3DE94D89864597", item: { count: 1, id: "twilightdelight:ghast_burger" }, type: "item" }, { id: "52B798FECFE54E41", item: { count: 1, id: "twilightdelight:ghast_tentacle_salad" }, type: "item" }, { id: "66B573D14DD58767", item: { count: 1, id: "twilightdelight:glacier_apple" }, type: "item" }, { id: "6B820347A6FEE80D", item: { count: 1, id: "twilightdelight:glacier_ice_tea" }, type: "item" }, { id: "6E760861C0B3A2CC", item: { count: 1, id: "twilightdelight:glacier_popsicle" }, type: "item" }, { id: "00792034F5CB9148", item: { count: 1, id: "twilightdelight:glow_113" }, type: "item" }, { id: "658CA3F127526E88", item: { count: 1, id: "twilightdelight:glow_venison_rib_with_pasta" }, type: "item" }, { id: "2615A85302BD95C8", item: { count: 1, id: "twilightdelight:glowing_curry_rice" }, type: "item" }, { id: "7F13A4BC79D9FECE", item: { count: 1, id: "twilightdelight:glowstew" }, type: "item" }, { id: "2AE780428CFE582D", item: { count: 1, id: "twilightdelight:gold_berry_jelly" }, type: "item" }]
+			x: 2d
+			y: 43.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "51017DDBC607369F"
+			rewards: [{ id: "09F7F00E78FDB129", type: "xp", xp: 60 }, { id: "368B3D3B2A7C119A", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "326DEA1C10C6E1F7", item: { count: 1, id: "twilightdelight:grilled_ghast" }, type: "item" }, { id: "33278B9954215F7E", item: { count: 1, id: "twilightdelight:grilled_tomahawk_smeak" }, type: "item" }, { id: "54E9439A7391FDC5", item: { count: 1, id: "twilightdelight:honey_113" }, type: "item" }, { id: "0B5DCF1A7EB0E157", item: { count: 1, id: "twilightdelight:hydra_burger" }, type: "item" }, { id: "1C27478EC8513899", item: { count: 1, id: "twilightdelight:hydra_piece" }, type: "item" }, { id: "7DFAB53F3EBBDD3D", item: { count: 1, id: "twilightdelight:hydra_skewer" }, type: "item" }, { id: "566648BA8D71A1E7", item: { count: 1, id: "twilightdelight:hydra_stew" }, type: "item" }, { id: "5BF3EC02BD5FBB5C", item: { count: 1, id: "twilightdelight:hydra_stuffed_potato" }, type: "item" }, { id: "6C2172E9908B5F29", item: { count: 1, id: "twilightdelight:insect_roll" }, type: "item" }, { id: "0644095AA108EF67", item: { count: 1, id: "twilightdelight:iron_berry_jelly" }, type: "item" }, { id: "0F001C20BCE1DAA2", item: { count: 1, id: "twilightdelight:jack_phantom" }, type: "item" }, { id: "25F6A2A1F0415BE8", item: { count: 1, id: "twilightdelight:liveroot_pork_fried_rice" }, type: "item" }]
+			x: 3.5d
+			y: 43.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "1C152A8101FE226D"
+			rewards: [{ id: "3715D98B1640FBFA", type: "xp", xp: 60 }, { id: "3FC8100BDE23A686", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "3204D0C8A8A54310", item: { count: 1, id: "twilightdelight:liveroot_venison_noodle_soup" }, type: "item" }, { id: "43B13E0D2C36924C", item: { count: 1, id: "twilightdelight:magic_cake_scroll" }, type: "item" }, { id: "43EC10A9FAF8433E", item: { count: 1, id: "twilightdelight:maloberry_jelly" }, type: "item" }, { id: "02E7BDFCF5863586", item: { count: 1, id: "twilightdelight:maze_slime_wafer" }, type: "item" }, { id: "396C3545DCB2C934", item: { count: 1, id: "twilightdelight:meef_wrap" }, type: "item" }, { id: "7A96E67E2A2D37AE", item: { count: 1, id: "twilightdelight:milky_113" }, type: "item" }, { id: "4B21D59AFC8711F0", item: { count: 1, id: "twilightdelight:mushgloom_meef_pasta" }, type: "item" }, { id: "220AE886D8AC7091", item: { count: 1, id: "twilightdelight:mushgloom_sauce" }, type: "item" }, { id: "02E404534FE5A830", item: { count: 1, id: "twilightdelight:naga_chip" }, type: "item" }, { id: "3C1C7EA48E879C50", item: { count: 1, id: "twilightdelight:naga_meatball_congee" }, type: "item" }, { id: "7B3752B88B1047A3", item: { count: 1, id: "twilightdelight:naga_skewers" }, type: "item" }, { id: "04A9D0D6B7103F30", item: { count: 1, id: "twilightdelight:naga_stew" }, type: "item" }]
+			x: 5d
+			y: 43.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "697C9C552439F56C"
+			rewards: [{ id: "290657CC98D64D46", type: "xp", xp: 60 }, { id: "32784BDF8A6E298D", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "1D24207670A4F489", item: { count: 1, id: "twilightdelight:omazeo" }, type: "item" }, { id: "6249C2C23E84D293", item: { count: 1, id: "twilightdelight:phantom_bone_broth" }, type: "item" }, { id: "1DC90DE3C161C26F", item: { count: 1, id: "twilightdelight:phantom_energy_bar" }, type: "item" }, { id: "5C15B09CC51646F0", item: { count: 1, id: "twilightdelight:phytochemical_juice" }, type: "item" }, { id: "56C648BFFBA90A7F", item: { count: 1, id: "twilightdelight:plate_of_delicious_in_maze" }, type: "item" }, { id: "10B851DA46FEB1FA", item: { count: 1, id: "twilightdelight:plate_of_lily_chicken" }, type: "item" }, { id: "0EE955A83F4D1471", item: { count: 1, id: "twilightdelight:plate_of_meef_wellington" }, type: "item" }, { id: "5D522E5E6CBB6F3E", item: { count: 1, id: "twilightdelight:plate_of_saucy_grilled_naga" }, type: "item" }, { id: "0F901764DD1D136A", item: { count: 1, id: "twilightdelight:raspberry_jelly" }, type: "item" }, { id: "1D648119EDB4B506", item: { count: 1, id: "twilightdelight:raw_insect" }, type: "item" }, { id: "725D931E52534857", item: { count: 1, id: "twilightdelight:raw_meef_slice" }, type: "item" }, { id: "48F74B9C32BA6D5F", item: { count: 1, id: "twilightdelight:raw_naga_meat" }, type: "item" }]
+			x: 6.5d
+			y: 43.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "3F128475F8D2F8C0"
+			rewards: [{ id: "5D3EA07A0C84CD6A", type: "xp", xp: 60 }, { id: "3936A5CBE1D8DECF", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "12BE5BC1D151C44B", item: { count: 1, id: "twilightdelight:raw_naga_piece" }, type: "item" }, { id: "3E3A59461CD01519", item: { count: 1, id: "twilightdelight:raw_tomahawk_smeak" }, type: "item" }, { id: "3237BA4DCC647A55", item: { count: 1, id: "twilightdelight:raw_tomahawk_smeaxe" }, type: "item" }, { id: "060503D7BDAF2A3C", item: { count: 1, id: "twilightdelight:raw_venison_rib" }, type: "item" }, { id: "7E3E0E2AA5CBE19C", item: { count: 1, id: "twilightdelight:raw_yeti_meat" }, type: "item" }, { id: "506C85FB6B8052A2", item: { count: 1, id: "twilightdelight:raw_yeti_meat_slice" }, type: "item" }, { id: "2CC91E8642AE0DF3", item: { count: 1, id: "twilightdelight:red_thread_pasta" }, type: "item" }, { id: "2D6F73632F26FF73", item: { count: 1, id: "twilightdelight:redcanp" }, type: "item" }, { id: "2D2228ECC3CF1204", item: { count: 1, id: "twilightdelight:regret_soup" }, type: "item" }, { id: "4D910D7CB7165708", item: { count: 1, id: "twilightdelight:skyberry_jelly" }, type: "item" }, { id: "77A76F1D70867509", item: { count: 1, id: "twilightdelight:slime_wafer" }, type: "item" }, { id: "176D2198A81933D7", item: { count: 1, id: "twilightdelight:stingberry_jelly" }, type: "item" }]
+			x: 2d
+			y: 45.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "127C85C34E8057D0"
+			rewards: [{ id: "683935B0E593279A", type: "xp", xp: 60 }, { id: "3DD2D9104E54A6DB", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "42EB0EACD1117C47", item: { count: 1, id: "twilightdelight:stuffed_crab_claw" }, type: "item" }, { id: "6CF907497D5A26FD", item: { count: 1, id: "twilightdelight:tear_drink" }, type: "item" }, { id: "245B4D7F6AEDEFDB", item: { count: 1, id: "twilightdelight:thickcut_ghast_fries" }, type: "item" }, { id: "411D972B0DD962C7", item: { count: 1, id: "twilightdelight:thorn_rose_tea" }, type: "item" }, { id: "4122B8FF7F9006B8", item: { count: 1, id: "twilightdelight:thousand_plant_stew" }, type: "item" }, { id: "1340D97D3F54E8BA", item: { count: 1, id: "twilightdelight:tomato_sauce_113" }, type: "item" }, { id: "559A5FAB6706454D", item: { count: 1, id: "twilightdelight:tomb_of_the_phantom" }, type: "item" }, { id: "66C8919B5707D9B9", item: { count: 1, id: "twilightdelight:torchberry_cookie" }, type: "item" }, { id: "64D1245BCD6D776E", item: { count: 1, id: "twilightdelight:torchberry_juice" }, type: "item" }, { id: "2022E5CCEA53B75E", item: { count: 1, id: "twilightdelight:torchberry_pie_slice" }, type: "item" }, { id: "6DD36C616910B053", item: { count: 1, id: "twilightdelight:torchberry_venison_sandwich" }, type: "item" }, { id: "44B1E6407272E478", item: { count: 1, id: "twilightdelight:twilight_cake_slice" }, type: "item" }]
+			x: 3.5d
+			y: 45d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "27061D5874B4B30E"
+			rewards: [{ id: "3AE515C13F576F6A", type: "xp", xp: 60 }, { id: "723CD25EDD3CC19C", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "07E59EAB787C0200", item: { count: 1, id: "twilightdelight:twilight_salad" }, type: "item" }, { id: "40CBE4A1F6D319DE", item: { count: 1, id: "twilightdelight:twilight_spring" }, type: "item" }, { id: "3F566C7C27C2B34E", item: { count: 1, id: "twilightdelight:velvet_antler_slice" }, type: "item" }, { id: "28DA637779869DD3", item: { count: 1, id: "twilightdelight:velvet_antler_stewed_chicken_soup" }, type: "item" }, { id: "493975EB6E87657A", item: { count: 1, id: "twilightdelight:witchcraft_bone_broth" }, type: "item" }, { id: "01FB136A58372DD9", item: { count: 1, id: "twilightdelight:yeti_meat_stew" }, type: "item" }, { id: "18742C2BE7707418", item: { count: 1, id: "twilightdelight:yeti_pemmican" }, type: "item" }, { id: "6E868DC7E6AA37D0", item: { count: 1, id: "twilightdelight:yeti_shredded_meat_hand_pulled_rice" }, type: "item" }, { id: "32444AAFD4B8D54F", item: { count: 1, id: "twilightdelight:yeti_wrap" }, type: "item" }]
+			x: 5d
+			y: 45d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "32A4FCE4C0C6837D"
+			rewards: [{ id: "3AD2E552249B97C9", type: "xp", xp: 60 }, { id: "3779DB8CAAF4A6B7", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "7D87C272A3413702", item: { count: 1, id: "vinery:aegis_wine" }, type: "item" }, { id: "50EE4B8DA4FD31D7", item: { count: 1, id: "vinery:apple_cider" }, type: "item" }, { id: "617C65E7D1F655CF", item: { count: 1, id: "vinery:apple_mash" }, type: "item" }, { id: "0DB22DB2CF3EB3C9", item: { count: 1, id: "vinery:apple_wine" }, type: "item" }, { id: "03845D5D052D81CF", item: { count: 1, id: "vinery:bolvar_wine" }, type: "item" }, { id: "12CC07413A32918C", item: { count: 1, id: "vinery:bottle_mojang_noir" }, type: "item" }, { id: "76DCCBE2326A5A3B", item: { count: 1, id: "vinery:chenet_wine" }, type: "item" }, { id: "3957B13023C98CF1", item: { count: 1, id: "vinery:cherry" }, type: "item" }, { id: "7714E5310AA7B7F4", item: { count: 1, id: "vinery:cherry_wine" }, type: "item" }, { id: "1460DBD78EB58621", item: { count: 1, id: "vinery:chorus_wine" }, type: "item" }, { id: "0F8AAA5633ED34CE", item: { count: 1, id: "vinery:clark_wine" }, type: "item" }, { id: "62FEFA2E4F93EF16", item: { count: 1, id: "vinery:creepers_crush" }, type: "item" }]
+			x: 6.5d
+			y: 45d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "627CB3C243982837"
+			rewards: [{ id: "5F5620A26A4EEB53", type: "xp", xp: 60 }, { id: "0498D75A05A62ED7", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "278CD0834F430B0E", item: { count: 1, id: "vinery:cristel_wine" }, type: "item" }, { id: "7C4BF940AB6EBABD", item: { count: 1, id: "vinery:eiswein" }, type: "item" }, { id: "7D52930B600F8AF2", item: { count: 1, id: "vinery:glowing_wine" }, type: "item" }, { id: "4E6DD45C524D97CC", item: { count: 1, id: "vinery:jellie_wine" }, type: "item" }, { id: "7D4E8E35C6C5DC20", item: { count: 1, id: "vinery:jo_special_mixture" }, type: "item" }, { id: "55FD9904F57D854B", item: { count: 1, id: "vinery:jungle_grapes_red" }, type: "item" }, { id: "472DB5F7AB11CE70", item: { count: 1, id: "vinery:jungle_grapes_white" }, type: "item" }, { id: "087C1A454C757573", item: { count: 1, id: "vinery:kelp_cider" }, type: "item" }, { id: "3B4D80D3068B6052", item: { count: 1, id: "vinery:lilitu_wine" }, type: "item" }, { id: "67755F54633EE05A", item: { count: 1, id: "vinery:magnetic_wine" }, type: "item" }, { id: "6E670B95FB5C9BF3", item: { count: 1, id: "vinery:mead" }, type: "item" }, { id: "5D17E55BF3757696", item: { count: 1, id: "vinery:mellohi_wine" }, type: "item" }]
+			x: 2d
+			y: 46.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "560C093CA6AE345B"
+			rewards: [{ id: "21E14CB7C0599227", type: "xp", xp: 60 }, { id: "06A33D79A52535DD", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "686E763364D85458", item: { count: 1, id: "vinery:noir_wine" }, type: "item" }, { id: "320F2D717FD1AAD8", item: { count: 1, id: "vinery:red_grape" }, type: "item" }, { id: "0EEDC2A5DE0991DB", item: { count: 1, id: "vinery:red_wine" }, type: "item" }, { id: "343C2896BAC17779", item: { count: 1, id: "vinery:savanna_grapes_red" }, type: "item" }, { id: "76A571D0813279C7", item: { count: 1, id: "vinery:savanna_grapes_white" }, type: "item" }, { id: "632CD56F03DC219D", item: { count: 1, id: "vinery:solaris_wine" }, type: "item" }, { id: "42E32C9B70C1B0BB", item: { count: 1, id: "vinery:stal_wine" }, type: "item" }, { id: "2B5DBE6156B3340E", item: { count: 1, id: "vinery:strad_wine" }, type: "item" }, { id: "41CD7C551E8717EE", item: { count: 1, id: "vinery:taiga_grapes_red" }, type: "item" }, { id: "690A267F0A119F50", item: { count: 1, id: "vinery:taiga_grapes_white" }, type: "item" }, { id: "3BD7934780FC1BB6", item: { count: 1, id: "vinery:villagers_fright" }, type: "item" }, { id: "38D6ED98D76746CE", item: { count: 1, id: "vinery:white_grape" }, type: "item" }]
+			x: 3.5d
+			y: 46.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "0AE6527E8887F7B4"
+			rewards: [{ id: "06B1760E2BD8F306", type: "xp", xp: 60 }, { id: "4BBEA3158AF8C449", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "5F4194A143D344F6", item: { count: 1, id: "wildernature:bison_meat" }, type: "item" }, { id: "2354A5D68580EA19", item: { count: 1, id: "wildernature:cassowary_meat" }, type: "item" }, { id: "4812117A7BE832E3", item: { count: 1, id: "wildernature:cooked_bison_meat" }, type: "item" }, { id: "24D9413172FA45FC", item: { count: 1, id: "wildernature:cooked_cassowary_meat" }, type: "item" }, { id: "0D8704486C148747", item: { count: 1, id: "wildernature:cooked_pelican_meat" }, type: "item" }, { id: "3DCA3690985345B3", item: { count: 1, id: "wildernature:cooked_turkey_meat" }, type: "item" }, { id: "3AB4FE0429E02BBE", item: { count: 1, id: "wildernature:cooked_venison" }, type: "item" }, { id: "0C2515D560B65DB1", item: { count: 1, id: "wildernature:hazelnut" }, type: "item" }, { id: "7E1011B825163A68", item: { count: 1, id: "wildernature:pelican_meat" }, type: "item" }, { id: "3DB718ADB17FAECD", item: { count: 1, id: "wildernature:turkey_meat" }, type: "item" }, { id: "5646D08C3A4C15B8", item: { count: 1, id: "wildernature:venison" }, type: "item" }]
+			x: 5d
+			y: 46.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["0C5FF53C7B98A218"]
+			id: "1A061BCE81E4DC7A"
+			rewards: [{ id: "7A4E3BE25B67C52A", type: "xp", xp: 60 }, { id: "354DBDF50018AA95", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_3" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "79B5AABBD6CA3C18", item: { count: 1, id: "yungscavebiomes:prickly_peach" }, type: "item" }]
+			x: 6.5d
+			y: 46.5d
 			hide_dependency_lines: true
 		}
 	]

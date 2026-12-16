@@ -2,10 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "biomas_e_cavernas"
-	group: "56FE4A3E1541BCA4"
+	group: "309DB6A33634EBC1"
 	icon: { id: "minecraft:spore_blossom" }
 	id: "294150E1ACE7C93E"
-	order_index: 27
+	order_index: 37
 	quest_links: [ ]
 	quests: [
 		{
@@ -15,7 +15,7 @@
 			size: 1.5d
 			tasks: [{ id: "570C7DAE5DF19F56", type: "checkmark" }]
 			x: 0d
-			y: 3.75d
+			y: 0d
 		}
 		{
 			dependencies: ["4C18048CCC7E2F79"]
@@ -23,7 +23,8 @@
 			rewards: [{ id: "7804305800D8B11E", type: "xp", xp: 60 }]
 			tasks: [{ biome: "terralith:sakura_valley", id: "0B819CCD88F2F6A5", type: "biome" }]
 			x: 2d
-			y: 0.75d
+			y: 3.75d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["4C18048CCC7E2F79"]
@@ -31,7 +32,8 @@
 			rewards: [{ id: "10CB4E8285A757B6", type: "xp", xp: 60 }]
 			tasks: [{ id: "038AD073CDD2FB65", item: { count: 16, id: "biomesoplenty:redwood_log" }, type: "item" }]
 			x: 2d
-			y: 3d
+			y: 6.5d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["372A40FEA08957FE"]
@@ -39,7 +41,7 @@
 			rewards: [{ id: "5A8C5BE759C5F237", type: "xp", xp: 60 }]
 			tasks: [{ biome: "biomesoplenty:mystic_grove", id: "091422FB6C372501", type: "biome" }]
 			x: 4d
-			y: 3d
+			y: 6.5d
 		}
 		{
 			dependencies: ["3EB32C924FED67C3"]
@@ -49,7 +51,7 @@
 			optional: true
 			tasks: [{ biome: "biomesoplenty:lavender_field", id: "70EFE203A6936B25", type: "biome" }]
 			x: 6d
-			y: 3d
+			y: 6.5d
 		}
 		{
 			dependencies: ["17BDBDBC5BC45F13"]
@@ -59,7 +61,7 @@
 			optional: true
 			tasks: [{ biome: "biomesoplenty:hot_springs", id: "696931A24F16CFA1", type: "biome" }]
 			x: 8d
-			y: 3d
+			y: 6.5d
 		}
 		{
 			dependencies: ["2D8F878CD7BC1FBE"]
@@ -67,7 +69,7 @@
 			rewards: [{ id: "7ECAE1B87BBE52E6", type: "xp", xp: 60 }]
 			tasks: [{ biome: "terralith:volcanic_crater", id: "46F0F624E2BDF0BD", type: "biome" }]
 			x: 4d
-			y: 0.75d
+			y: 3.75d
 		}
 		{
 			dependencies: ["03E2F1D49DC8D627"]
@@ -77,7 +79,7 @@
 			optional: true
 			tasks: [{ id: "2CAEB5DC990B69D3", item: { count: 1, id: "biomesoplenty:rose_quartz_chunk" }, type: "item" }]
 			x: 6d
-			y: 0d
+			y: 3d
 		}
 		{
 			dependencies: ["03E2F1D49DC8D627"]
@@ -87,7 +89,7 @@
 			size: 1.5d
 			tasks: [{ biome: "terralith:skylands_summer", id: "24FADF19A8B084B2", type: "biome" }]
 			x: 6d
-			y: 1.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["4C18048CCC7E2F79"]
@@ -97,7 +99,8 @@
 			size: 1.5d
 			tasks: [{ biome: "terralith:cave/underground_jungle", id: "29B6045B4877DC5C", type: "biome" }]
 			x: 2d
-			y: 6d
+			y: 10d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["3B3207C8DEDCCC12"]
@@ -105,7 +108,7 @@
 			rewards: [{ id: "598AF7E8A6F8AFD8", type: "xp", xp: 60 }]
 			tasks: [{ biome: "yungscavebiomes:frosted_caves", id: "763516F526E1560E", type: "biome" }]
 			x: 4d
-			y: 4.5d
+			y: 8.5d
 		}
 		{
 			dependencies: ["18014FAD5C025736"]
@@ -113,7 +116,7 @@
 			rewards: [{ id: "651B9A4CDB993353", type: "xp", xp: 60 }]
 			tasks: [{ biome: "yungscavebiomes:lost_caves", id: "1024E45E61CC94D8", type: "biome" }]
 			x: 6d
-			y: 4.5d
+			y: 8.5d
 		}
 		{
 			dependencies: ["10D39B57C7A1C28C"]
@@ -121,7 +124,7 @@
 			rewards: [{ id: "2658278435C0C0C7", type: "xp", xp: 60 }]
 			tasks: [{ id: "28744313EFAF1192", item: { count: 16, id: "yungscavebiomes:ancient_sandstone" }, type: "item" }]
 			x: 8d
-			y: 4.5d
+			y: 8.5d
 		}
 		{
 			dependencies: ["3B3207C8DEDCCC12"]
@@ -131,7 +134,7 @@
 			size: 1.5d
 			tasks: [{ biome: "galosphere:crystal_canyons", id: "0C4EDC5797880BAD", type: "biome" }]
 			x: 4d
-			y: 6.75d
+			y: 10.75d
 		}
 		{
 			dependencies: ["7BC3B396EEDF2733"]
@@ -141,7 +144,7 @@
 			optional: true
 			tasks: [{ id: "42D3E49062B6F670", item: { count: 1, id: "galosphere:glow_flare" }, type: "item" }]
 			x: 6d
-			y: 6d
+			y: 10d
 		}
 		{
 			dependencies: ["7BC3B396EEDF2733"]
@@ -149,7 +152,7 @@
 			rewards: [{ id: "4A8F6F71930590DC", type: "xp", xp: 60 }]
 			tasks: [{ biome: "galosphere:pink_salt_caves", id: "4E73F883EE365ABB", type: "biome" }]
 			x: 6d
-			y: 7.5d
+			y: 11.5d
 		}
 		{
 			dependencies: ["64B96F0B1E7C9085"]
@@ -157,7 +160,7 @@
 			rewards: [{ id: "5A76B8C168F044E0", type: "xp", xp: 60 }]
 			tasks: [{ id: "16A0D358E9E32C06", item: { count: 1, id: "galosphere:palladium_ingot" }, type: "item" }]
 			x: 8d
-			y: 7.5d
+			y: 11.5d
 		}
 		{
 			dependencies: ["05B0D934F088BC87"]
@@ -165,7 +168,42 @@
 			rewards: [{ id: "784C2316656039C0", type: "xp", xp: 60 }]
 			tasks: [{ id: "0589EA4604B58602", item: { count: 1, id: "galosphere:sterling_helmet" }, type: "item" }]
 			x: 10d
-			y: 7.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["4C18048CCC7E2F79"]
+			id: "0F2CA8646830B374"
+			rewards: [{ id: "4AF4CA5A05C23B97", type: "xp", xp: 60 }]
+			tasks: [{ biome: "minecraft:mushroom_fields", id: "10837A3131D48BCA", type: "biome" }]
+			x: 2d
+			y: 0d
+		}
+		{
+			dependencies: ["4C18048CCC7E2F79"]
+			id: "2CFD320264430E6D"
+			rewards: [{ id: "4006512EC5B65910", type: "xp", xp: 60 }]
+			tasks: [{ advancement: "galosphere:adventure/find_forgotten_ruins", criterion: "", id: "27487081839E8A0C", type: "advancement" }]
+			x: 2d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4C18048CCC7E2F79"]
+			id: "6841C627B5ED58C3"
+			rewards: [{ id: "3E1980C5656E185D", type: "xp", xp: 60 }]
+			tasks: [{ biome: "incendium:inverted_forest", id: "6745A1E322EA08E6", type: "biome" }]
+			x: 2d
+			y: 13.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: ["6841C627B5ED58C3"]
+			id: "40C014566C6CA7D2"
+			rewards: [{ id: "613A8362D80183CD", type: "xp", xp: 60 }]
+			shape: "circle"
+			optional: true
+			tasks: [{ biome: "incendium:weeping_valley", id: "47B34BB1E1B1F28B", type: "biome" }]
+			x: 4d
+			y: 13.5d
 		}
 	]
 }

@@ -296,7 +296,7 @@ if [ ! -f .minezada-hud-1 ]; then
     perl -0pi -e 's/("mainRenderingToggle":\s*\{[^}]*?"keys":\s*)"H"/${1}"F6"/; s/("openConfigGui":\s*\{\s*"keys":\s*)"H,C"/${1}"F8"/' config/minihud.json
   else
     mkdir -p config
-    printf '%s\n' '{"Generic":{"mainRenderingToggle":{"enabled":true,"hotkey":{"keys":"F6"}},"openConfigGui":{"keys":"F8"}},"config_version":1}' > config/minihud.json
+    printf '%s\n' '{"Generic":{"mainRenderingToggle":{"enabled":true,"hotkey":{"keys":"F6"}},"openConfigGui":{"keys":"F8"},"hudAlignment":"top_right"},"config_version":1}' > config/minihud.json
   fi
   : > .minezada-hud-1
 fi
