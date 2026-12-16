@@ -12,7 +12,8 @@ if (-not $sync) { throw 'config.env sem SYNC_DIR.' }
 $log = Join-Path $root 'server\logs\bot.log'
 New-Item -ItemType Directory -Force (Split-Path $log) | Out-Null
 
-$lista = Join-Path $sync 'jogadores.txt'
+# Sem Join-Path: no login o Drive ainda nao montou o G: e ele derrubaria o bot aqui, fora do try.
+$lista = "$sync\jogadores.txt"
 function Na-Lista($nick) { [bool](Select-String -Quiet -Pattern "^[^A-Za-z0-9_#]*$nick(\s|#|$)" -LiteralPath $lista) }
 # Nicks recusados pela whitelist nesta sessao do servidor e que nao estao no jogadores.txt (os 5 ultimos, com virgula).
 function Ler-Recusado($arquivo) {

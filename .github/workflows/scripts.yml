@@ -121,6 +121,10 @@ jobs:
         if: runner.os == 'Windows'
         shell: powershell
         run: scripts/testes/logs-servidor.ps1
+      - name: Atualizar e recomecar com as mesmas opcoes (iniciar.ps1 em repo falso)
+        if: runner.os == 'Windows'
+        shell: powershell
+        run: scripts/testes/iniciar-atualiza.ps1
       - name: Antes de abrir o jogo (minezada.ps1 em pasta falsa)
         shell: powershell
         run: scripts/testes/minezada.ps1

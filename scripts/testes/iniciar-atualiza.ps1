@@ -1,0 +1,28 @@
+# iniciar.ps1 com versao nova no repo: atualiza e recomeca pelo script novo, com as mesmas opcoes.
+$ErrorActionPreference = 'Stop'
+$raiz = Split-Path (Split-Path $PSScriptRoot)
+$tmp = Join-Path ([IO.Path]::GetTempPath()) "minezada-iniciar-$([guid]::NewGuid())"
+$reexec = $env:MINEZADA_REEXEC
+$env:MINEZADA_REEXEC = $null
+try {
+    $origem = Join-Path $tmp 'origem'; $host1 = Join-Path $tmp 'host'
+    New-Item -ItemType Directory -Force (Join-Path $origem 'scripts') | Out-Null
+    $g = '-c', 'user.name=teste', '-c', 'user.email=teste@example.com', '-c', 'core.autocrlf=false', '-c', 'commit.gpgsign=false'
+    # O git escreve no stderr; com 'Stop' o PS 5.1 aborta.
+    $ErrorActionPreference = 'Continue'
+    git init -q $origem
+    Copy-Item (Join-Path $raiz 'scripts/iniciar.ps1') (Join-Path $origem 'scripts')
+    git -C $origem add . ; git -C $origem @g commit -q -m antes
+    git clone -q $origem $host1
+    # A versao nova so anota as opcoes que recebeu.
+    Set-Content (Join-Path $origem 'scripts/iniciar.ps1') 'param([switch]$Auto, [switch]$Esperar, [switch]$Forcar); Set-Content "$PSScriptRoot\veio.txt" "$Auto $Esperar $Forcar"'
+    git -C $origem add . ; git -C $origem @g commit -q -m depois
+    powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $host1 'scripts/iniciar.ps1') -Auto -Esperar
+    $veio = "$(Get-Content (Join-Path $host1 'scripts/veio.txt') -ErrorAction SilentlyContinue)"
+} finally {
+    $env:MINEZADA_REEXEC = $reexec
+    Remove-Item -Recurse -Force $tmp -ErrorAction SilentlyContinue
+}
+if ($veio -cne 'True True False') { Write-Host "FALHOU: opcoes na versao nova`n esperado: True True False`n veio: $veio"; exit 1 }
+Write-Host 'ok: atualiza e recomeca com as mesmas opcoes'
+exit 0
