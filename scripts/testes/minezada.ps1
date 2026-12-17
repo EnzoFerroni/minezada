@@ -52,6 +52,27 @@ try {
     Conferir 'mundo novo: mapa de mundo sozinho mantido' (Test-Path 'xaero\world-map\Novo mundo')
     Conferir 'mundo novo: id novo' ((Get-Content .minezada-mundo-id -Raw).Trim() -eq 'mundo-2')
     Conferir 'radar do jogador mantido na segunda vez' ((Get-Content config\xaero\minimap\profiles\entity_radar_categories\default.cfg.json -Raw).Trim() -eq 'meu')
+    # Perfil da primeira abertura: pela memoria e pela placa de video; quem ja abriu fica com o que escolheu.
+    New-Item -ItemType Directory -Force "$d\options-profiles\1 - Minimo", "$d\options-profiles\2 - Leve" | Out-Null
+    Gravar 'options-profiles\1 - Minimo\options.txt' "renderDistance:4`n"
+    Gravar 'options-profiles\2 - Leve\options.txt' "renderDistance:6`n"
+    Move-Item config\iris.properties iris.guardado; $opGuardado = [IO.File]::ReadAllText("$d\options.txt")
+    foreach ($c in @(
+            @(8192, 'NVIDIA GeForce GTX 1650', 4), @(12288, 'NVIDIA GeForce GTX 1650', 6), @(32768, 'NVIDIA GeForce RTX 3060', 10),
+            @(16384, 'Intel(R) UHD Graphics 620', 6), @(16384, 'AMD Radeon(TM) Graphics', 6), @(16384, 'AMD Radeon(TM) Vega 8 Graphics', 6),
+            @(16384, 'Intel(R) UHD Graphics + NVIDIA GeForce RTX 4050 Laptop GPU', 10), @(16384, 'AMD Radeon RX 6600', 10), @(16384, 'AMD Radeon R9 380 Series', 10), @(16384, 'Placa Nova', 10))) {
+        Remove-Item .minezada-perfil-1 -ErrorAction SilentlyContinue
+        Gravar 'options.txt' ("renderDistance:10`n" + ($opGuardado -replace '(?m)^renderDistance:.*\r?\n', ''))
+        $env:MINEZADA_RAM_MB = $c[0]; $env:MINEZADA_VIDEO = $c[1]
+        & powershell -NoProfile -ExecutionPolicy Bypass -File $script | Out-Null
+        Conferir "primeiro perfil: $($c[0]) MB com $($c[1])" ((Get-Content options.txt -Raw) -match "(?m)^renderDistance:$($c[2])\s*$")
+    }
+    $env:MINEZADA_RAM_MB = '8192'; Gravar 'options.txt' ("renderDistance:10`n" + $opGuardado)
+    & powershell -NoProfile -ExecutionPolicy Bypass -File $script | Out-Null
+    Conferir 'segunda abertura nao troca o perfil' ((Get-Content options.txt -Raw) -match '(?m)^renderDistance:10\s*$')
+    Remove-Item Env:MINEZADA_RAM_MB, Env:MINEZADA_VIDEO
+    Remove-Item 'options-profiles\1 - Minimo', 'options-profiles\2 - Leve' -Recurse -Force
+    Move-Item iris.guardado config\iris.properties -Force; Gravar 'options.txt' $opGuardado
     # Pacote em zip vira pasta ligada; pasta do jogador fica; pasta de zip que saiu do pack some.
     Add-Type -AssemblyName System.IO.Compression.FileSystem
     New-Item -ItemType Directory -Force "$d\zipfonte", "$d\resourcepacks\meu", "$d\resourcepacks\velho" | Out-Null

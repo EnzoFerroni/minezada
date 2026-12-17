@@ -63,10 +63,11 @@ $rpLigados = @('fast-better-grass', 'simple-grass-flowers', 'better-leaves',
 # Structory e Towers: as versoes 26.x vem marcadas para 1.21.1 no Modrinth, mas o jogo recusa o jar.
 # Sodium 0.8.13: a 0.8.15 declara incompatible com o veil 4.3.2 do Sable. Create Better FPS
 # e Sodium Extra presos nas versoes que aceitam a 0.8.13.
-# Farmer's Delight 1.3.4 e Mob Capturing Tool 4.1.0 (cf): o mods/minezada-corte do pack (fonte em modpack/corte-rapido) so aceita estas;
+# Farmer's Delight 1.3.4, Mob Capturing Tool 4.1.0 (cf), Emotecraft 2.4.12 e Hats Renewed 21.1.3: o mods/minezada-corte do
+# pack (fonte em modpack/corte-rapido) so aceita estas;
 # com outra, o jogo nao abre.
 # Bobby 5.2.4-0.4: a versao medida no Mac e no Windows (#257).
-$presas = @{ 'bobby-reneoforged' = 'ohyA90nX'; 'farmers-delight' = 'XTVZDOol'; 'cf:630272' = '6073136'; 'accessories' = 'Fb55Fgjz'; 'customskinloader' = '9B1Mb9IZ'; 'structory' = 'MXU49bpN'; 'structory-towers' = 'lefqbuOP'; 'sodium' = 'uMOpc5uV'; 'createbetterfps' = 'dxmPYimo'; 'sodium-extra' = 'T819dLGI'; 'easy-mob-farm' = 'kD2icdGb' }
+$presas = @{ 'bobby-reneoforged' = 'ohyA90nX'; 'farmers-delight' = 'XTVZDOol'; 'emotecraft' = 'fu6N0NgM'; 'hats-renewed' = 'w2L6Xp7S'; 'cf:630272' = '6073136'; 'accessories' = 'Fb55Fgjz'; 'customskinloader' = '9B1Mb9IZ'; 'structory' = 'MXU49bpN'; 'structory-towers' = 'lefqbuOP'; 'sodium' = 'uMOpc5uV'; 'createbetterfps' = 'dxmPYimo'; 'sodium-extra' = 'T819dLGI'; 'easy-mob-farm' = 'kD2icdGb' }
 # Dependencias que o jar exige mas a versao no Modrinth nao declara (ids de projeto do Modrinth).
 # Hamster 3.7.0: architectury, geckolib, fzzy-config, patchouli e accessories (ver acima).
 $depsExtras = @{ 'create-railways-navigator' = @('sbIsGaOV'); 'adorable-hamster-pets' = @('lhGA9TYQ', '8BmcQJ2H', 'hYykXjDp', 'nU0bVIaL', 'jtmvUHXj') ; 'emotecraft' = @('gedNE4y2'); 'lets-do-vinery' = @('fUmGbGfK') }  # playerAnimator: o Modrinth marca como embutido, o jar exige
@@ -167,7 +168,7 @@ while ($cfFila.Count) {
 # minezada-corte: o nosso mod (fonte em modpack/corte-rapido) fica anexado a uma Release, sem jar compilado no repo.
 # Versao nova: anexar o jar a uma Release e trocar versao, url, sha1 e tamanho. Nao apagar a Release que a url usa.
 $jarsFixos = @(@('ponder', 'Ponder', '1.0.92+mc1.21.1', 'https://maven.createmod.net/net/createmod/ponder/ponder-neoforge/1.0.92+mc1.21.1/ponder-neoforge-1.0.92+mc1.21.1.jar', 'ff593fa654f793bbfcf17e5a29f5c5d84a95b716', 822405, 'https://github.com/Creators-of-Create/Ponder'),
-    @('minezada-corte', 'Minezada Corte', '1.1.0', 'https://github.com/EnzoFerroni/minezada/releases/download/v2026.12.16.3/minezada-corte-1.1.0.jar', '1b8932522321079dcb9389692fdd8d50c963deda', 3540, 'https://github.com/EnzoFerroni/minezada/tree/main/modpack/corte-rapido'))
+    @('minezada-corte', 'Minezada Corte', '1.2.0', 'https://github.com/EnzoFerroni/minezada/releases/download/v2026.12.17.1/minezada-corte-1.2.0.jar', 'e8cdf19848e4c0b42865338bef6715ed0083777f', 5185, 'https://github.com/EnzoFerroni/minezada/tree/main/modpack/corte-rapido'))
 foreach ($j in $jarsFixos) {
     $projs["url:$($j[0])"] = [pscustomobject]@{ p = [pscustomobject]@{ slug = $j[0]; title = $j[1]; link = $j[6] }
         v = [pscustomobject]@{ version_number = $j[2] }; f = [pscustomobject]@{ filename = Split-Path $j[3] -Leaf; url = $j[3]; hashes = @{ sha1 = $j[4] }; size = $j[5] }

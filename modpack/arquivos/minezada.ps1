@@ -244,11 +244,14 @@ $mf = 'config/modernfix-mixins.properties'
 if (-not (Test-Path $mf) -or -not (Select-String -Path $mf -Pattern '^mixin\.perf\.dynamic_resources=' -Quiet)) {
     Add-Content $mf 'mixin.perf.dynamic_resources=true' -Encoding ASCII
 }
-# Primeira abertura em computador com pouca memoria: comeca no perfil que cabe nele. Mesmos limites do jogar.ps1.
+# Primeira abertura em computador com pouca memoria ou sem placa de video dedicada: comeca no perfil que cabe nele.
+# Mesmos limites de memoria do jogar.ps1. Placa que o script nao conhece conta como dedicada.
 # Quem ja abriu o jogo fica com o que escolheu.
 if (-not (Test-Path .minezada-perfil-1)) {
     $mb = if ($env:MINEZADA_RAM_MB) { [int]$env:MINEZADA_RAM_MB } else { [int]((Get-CimInstance Win32_ComputerSystem).TotalPhysicalMemory / 1MB) }
-    $p = if ($mb -le 0 -or $mb -ge 15360) { '' } elseif ($mb -lt 11264) { '1 - Minimo' } else { '2 - Leve' }
+    $video = if ($env:MINEZADA_VIDEO) { $env:MINEZADA_VIDEO } else { @(Get-CimInstance Win32_VideoController -ErrorAction SilentlyContinue).Name -join ' + ' }
+    $integrada = $video -match 'Intel.*(HD|UHD|Iris)|Radeon(\(TM\))? (Vega \d+ |R\d )?Graphics' -and $video -notmatch 'NVIDIA|GeForce|Quadro|Radeon (RX|Pro)|Arc'
+    $p = if ($mb -gt 0 -and $mb -lt 11264) { '1 - Minimo' } elseif ($integrada -or ($mb -gt 0 -and $mb -lt 15360)) { '2 - Leve' } else { '' }
     if ($p -and -not (Test-Path logs/latest.log) -and -not (Test-Path config/iris.properties) -and (Test-Path "options-profiles/$p/options.txt")) {
         $novas = @(Get-Content "options-profiles/$p/options.txt" -Encoding UTF8 | Where-Object { $_ })
         $chaves = @($novas | ForEach-Object { $_.Split(':')[0] })
