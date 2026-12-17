@@ -45,6 +45,12 @@ pode_assumir() {
   if [ "${ASSUMIR:-0}" = 1 ] && [ "$(memoria_livre_mb)" -ge $((mb + 2048)) ]; then echo 1; else echo 0; fi
 }
 
+# Mac em casa: 1 = na tomada, 2 = na tomada e com a tampa fechada (ninguem usando), 0 = na bateria ou sem pmset.
+em_casa() {
+  pmset -g ps 2>/dev/null | grep -q "'AC Power'" || { echo 0; return; }
+  if ioreg -r -k AppleClamshellState -d 1 | grep -q '"AppleClamshellState" = Yes'; then echo 2; else echo 1; fi
+}
+
 # 101 = servidor aberto em algum lugar; 5xx = tunel sem servidor; outro = sem internet aqui.
 codigo_tunel() {
   curl -s -o /dev/null -m 8 --http1.1 -w '%{http_code}' -H 'Connection: Upgrade' -H 'Upgrade: websocket' \
@@ -84,7 +90,7 @@ while true; do
     fi
   fi
   # Token pelo stdin do curl (-H @-): nunca aparece no ps.
-  if r="$(printf 'Authorization: Bearer %s\n' "$token" | curl -fsS -m 20 -H @- "$url/host?nome=mac&rodando=$rodando&pronto=$pronto&jogadores=$jogadores&fora=$fora&assumir=$(pode_assumir)" 2>&1)"; then
+  if r="$(printf 'Authorization: Bearer %s\n' "$token" | curl -fsS -m 20 -H @- "$url/host?nome=mac&rodando=$rodando&pronto=$pronto&jogadores=$jogadores&fora=$fora&assumir=$(pode_assumir)&casa=$(em_casa)" 2>&1)"; then
     acao="$(printf '%s' "$r" | sed -n 's/.*"acao"[[:space:]]*:[[:space:]]*"\([a-z]*\)".*/\1/p')"
     quem="$(printf '%s' "$r" | sed -n 's/.*"quem"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/p')"
     liberar "$(printf '%s' "$r" | sed -n 's/.*"liberar"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/p')"

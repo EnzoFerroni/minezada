@@ -46,4 +46,13 @@ confere "fechou: espera o mundo" --esperar "$(opcao_troca assumir)"
 codigo=530; confere "caiu: resgata" --resgatar "$(opcao_troca resgatar)"
 codigo=101; confere "host antigo voltou: nao abre" "" "$(opcao_troca resgatar)"
 codigo=000; confere "sem internet: nao abre" "" "$(opcao_troca resgatar)"
+
+# Mac em casa: tomada e tampa.
+# shellcheck disable=SC2329
+pmset() { echo "Now drawing from '$fonte'"; }
+# shellcheck disable=SC2329
+ioreg() { echo "  \"AppleClamshellState\" = $tampa"; }
+fonte='AC Power'; tampa=Yes; confere "tomada e tampa fechada" 2 "$(em_casa)"
+tampa=No; confere "tomada e tampa aberta" 1 "$(em_casa)"
+fonte='Battery Power'; tampa=Yes; confere "na bateria nao conta" 0 "$(em_casa)"
 exit $falhou

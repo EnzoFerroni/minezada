@@ -175,3 +175,38 @@ tuyaErro = 1106; assert.equal((await passada('2027-01-02T15:00:00Z')).length, 0)
 tuyaErro = 28841002; assert.match((await passada('2027-01-02T15:00:00Z'))[0], /Tuya/)
 assert.equal((await passada('2027-01-02T16:00:00Z')).length, 0)
 console.log('ok: prazos')
+
+// /ligar: o Mac em casa vem primeiro; se ele nao buscar o pedido em 2 min, liga o PC.
+tuyaErro = null
+const respostas = []
+const fetchTuya = globalThis.fetch
+globalThis.fetch = async (url, o) => {
+  if (String(url).includes('/webhooks/')) { respostas.push(JSON.parse(o.body).content); return new Response('{}') }
+  return fetchTuya(url, o)
+}
+const relogio = globalThis.setTimeout
+globalThis.setTimeout = (f, ms) => relogio(f, ms === 5000 ? 0 : ms)
+env.APPLICATION_ID = '9'
+const casa = async (n) => (await worker.fetch(new Request(`https://bot/host?nome=mac&rodando=0&casa=${n}`, { headers: { authorization: 'Bearer x' } }), env, { waitUntil: () => {} })).json()
+async function pedeLigar(quem, n) {
+  limpa(); respostas.length = 0
+  if (n !== null) await casa(n)
+  const fim = []
+  const body = JSON.stringify({ type: 2, token: 'k', channel_id: '1', member: { user: { id: quem } }, data: { name: 'ligar' } })
+  const sig = Buffer.from(await crypto.subtle.sign('Ed25519', par.privateKey, Buffer.from('1' + body))).toString('hex')
+  await worker.fetch(new Request('https://bot/', { method: 'POST', body, headers: { 'x-signature-ed25519': sig, 'x-signature-timestamp': '1' } }), env, { waitUntil: (p) => fim.push(p) })
+  await Promise.all(fim)
+  return ['mac', 'pc'].filter((h) => kv.has(`pedido:${h}`)).join()
+}
+const envelhecer = () => kv.set('pedido:mac', JSON.stringify({ ...JSON.parse(kv.get('pedido:mac')), t: Date.now() - 130000 }))
+assert.equal(await pedeLigar('20', 2), 'mac'); assert.match(respostas[0], /no Mac/)
+assert.equal((await casa(2)).acao, 'ligar')
+assert.equal(await pedeLigar('20', 1), 'pc'); assert.equal(await pedeLigar('10', 1), 'mac')
+assert.equal(await pedeLigar('10', 0), 'pc'); assert.equal(await pedeLigar('20', null), 'pc'); assert.match(respostas[0], /ligou o PC/)
+await pedeLigar('20', 2); await worker.scheduled({}, env); assert.equal(kv.has('pedido:pc'), false)
+envelhecer(); await worker.scheduled({}, env); await worker.scheduled({}, env)
+assert.equal(kv.has('pedido:mac'), false); assert.equal(kv.has('pedido:pc'), true)
+assert.equal(canal.length, 1); assert.match(canal[0].content, /Mac nao respondeu.*ligou o PC/)
+await pedeLigar('20', 2); envelhecer(); tunel = 101; await worker.scheduled({}, env)
+assert.equal(kv.has('pedido:pc'), false); assert.equal(canal.length, 0)
+console.log('ok: Mac primeiro')
