@@ -2325,6 +2325,20 @@
 	quest.583A36E73CF8DE32.title: "Como chegamos aqui"
 	quest.583A36E73CF8DE32.quest_subtitle: "Desafio supremo"
 	quest.583A36E73CF8DE32.quest_desc: ["Ative todos os efeitos do Minecraft no seu personagem ao mesmo tempo.", "", "Este é o desafio mais difícil do jogo, então planeje com calma o uso de poções, &esinalizador&r e bichos.", "", "Objetivo: ganhar a conquista A que ponto chegamos?."]
+	chapter.4A5D3D49CA855AC6.title: "Troféus e cartas"
+	chapter.4A5D3D49CA855AC6.chapter_subtitle: ["Uma estátua e uma carta de cada bicho"]
+	quest.6DBD8BB3E0BCCDA1.title: "Como conseguir troféus"
+	quest.6DBD8BB3E0BCCDA1.quest_subtitle: "Comece por aqui"
+	quest.6DBD8BB3E0BCCDA1.quest_desc: ["Todo bicho que &evocê&r mata pode soltar um &etroféu&r: uma estátua dele para enfeitar a base.", "", "A chance é de &e2 em 100&r nos bichos comuns e de &e20 em 100&r nos chefes. O &eDragão do Ender&r sempre solta. O encantamento &ePilhagem&r aumenta a chance.", "", "Clique em &aConcluir&r."]
+	quest.2329B630BD5AA6CF.title: "Primeiro troféu"
+	quest.2329B630BD5AA6CF.quest_desc: ["Uma farm de bichos em que você dá o golpe final junta troféus bem mais rápido.", "", "Objetivo: ter 1 troféu de qualquer bicho."]
+	quest.4FE9F93C58B07CB6.title: "Troféu de item"
+	quest.4FE9F93C58B07CB6.quest_desc: ["Também dá para fazer o troféu de um &eitem&r, para expor algo raro sem guardar em baú.", "", "Aperte &eU&r no troféu dentro do JEI para ver a receita. Leva pepitas de ferro, pó de redstone e o item que você quer mostrar.", "", "Clique em &aConcluir&r."]
+	quest.6B8C8D55A9D59592.title: "Cartas de bicho"
+	quest.6B8C8D55A9D59592.quest_subtitle: "Easy Mob Farm"
+	quest.6B8C8D55A9D59592.quest_desc: ["Todo bicho que &evocê&r mata tem &e10 em 100&r de chance de soltar o &eCartão de Captura&r dele. Na pescaria, a chance é de &e15 em 100&r.", "", "Poucos cartões vêm &ebrilhantes&r: 1 em 100. Esses valem guardar.", "", "Objetivo: conseguir seu primeiro cartão."]
+	quest.567C0E4DE9A80686.title: "Fichário de cartas"
+	quest.567C0E4DE9A80686.quest_desc: ["O &eFichário de cartas&r guarda a coleção em um item só. Leva &ecouro&r, &elinha&r e um &elivro&r; aperte &eR&r nele no JEI para ver a receita.", "", "Também existem o fichário do &eNether&r, com pó de blaze, e o do &eEnd&r, com pérola do ender.", "", "Objetivo: fazer o Fichário de cartas."]
 	chapter.5907BF64BF87173C.title: "Zoológico"
 	chapter.5907BF64BF87173C.chapter_subtitle: ["Todos os bichos do pack, até os perigosos"]
 	quest.126CF2440561A7F1.title: "Como funciona"

@@ -284,7 +284,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Tecnologia | Mekanism Tools (`cf:268567`) | 72 | 69/5 | ok | 100% | Farm de minério, Guardar energia, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão, Multiblocos |
 | Visual e ambiente | 3D Skin Layers (`3dskinlayers`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
 | Visual e ambiente | [EMF] Entity Model Features (`entity-model-features`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
-| Visual e ambiente | Bobby ReNeoForged [Unofficial Port] (`bobby-reneoforged`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | - |  |
+| Visual e ambiente | Bobby ReNeoForged [Unofficial Port] (`bobby-reneoforged`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Visual e ambiente | Fresh Animations (`fresh-animations`) | 0 | 1/1 | ok | - | Ajustes e amigos |
 | Visual e ambiente | Hats Renewed (`hats-renewed`) | 1 | 0/3 | nao precisa (diversao) | 100% |  |
 | Visual e ambiente | Not Enough Animations (`not-enough-animations`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
