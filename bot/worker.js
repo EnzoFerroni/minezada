@@ -16,7 +16,7 @@ const enc = new TextEncoder()
 const hex = (b) => [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, '0')).join('')
 const deHex = (s) => new Uint8Array(s.match(/../g).map((h) => parseInt(h, 16)))
 const json = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { 'content-type': 'application/json' } })
-const msg = (content, privada = false) => json({ type: 4, data: { content, flags: privada ? 64 : 0, allowed_mentions: { parse: [] } } })
+const msg = (content, privada = false) => json({ type: 4, data: { content, flags: privada ? 64 : 4096, allowed_mentions: { parse: [] } } })
 const dormir = (ms) => new Promise((r) => setTimeout(r, ms))
 
 async function assinaturaOk(req, corpo, env) {
@@ -86,77 +86,75 @@ async function discord(env, caminho, metodo, corpo) {
   if (!r.ok) throw new Error(`Discord ${r.status}: ${await r.text()}`)
   return r.json()
 }
+// Canal: curto e sem notificar ninguem. Detalhe (qual computador, quem pediu, erro) vai so no privado do dono.
+const SILENCIOSA = 4096
+const ABRINDO = 'Servidor abrindo, uns 5 minutos.'
 const noCanal = (env, content) =>
-  discord(env, `/channels/${env.CANAL}/messages`, 'POST', { content, allowed_mentions: { parse: [] } })
-// Mensagem privada ao dono quando outra pessoa usa o bot. Falha (privado fechado) nao atrapalha o comando.
-async function avisarDono(env, quem, content) {
-  if (quem === env.DONO) return
-  try {
-    const { id } = await discord(env, '/users/@me/channels', 'POST', { recipient_id: env.DONO })
-    await discord(env, `/channels/${id}/messages`, 'POST', { content, allowed_mentions: { parse: [] } })
-  } catch (e) { console.log(`privado: ${e.message}`) }
+  discord(env, `/channels/${env.CANAL}/messages`, 'POST', { content, flags: SILENCIOSA, allowed_mentions: { parse: [] } })
+async function noPrivado(env, corpo) {
+  const { id } = await discord(env, '/users/@me/channels', 'POST', { recipient_id: env.DONO })
+  await discord(env, `/channels/${id}/messages`, 'POST', { allowed_mentions: { parse: [] }, ...corpo })
 }
+// Aviso ao dono. Falha (privado fechado) nao atrapalha o comando.
+const avisarDono = (env, content) => noPrivado(env, { content }).catch((e) => console.log(`privado: ${e.message}`))
 const responderDepois = (env, i, content) =>
   discord(env, `/webhooks/${env.APPLICATION_ID}/${i.token}/messages/@original`, 'PATCH', { content, allowed_mentions: { parse: [] } })
 
-// /ligar demora (Tuya + espera do rele): responde "pensando" e termina em segundo plano.
+// /ligar demora (Tuya + espera do rele): responde "pensando" so para quem pediu e termina em segundo plano.
 async function ligar(env, i, quem) {
   try {
-    const abertos = Object.entries(await hosts(env)).filter(([, h]) => h.rodando)
-    if (abertos.length) return await responderDepois(env, i, `O servidor ja esta aberto (${abertos[0][0]}).`)
-    if (await abertoPeloTunel()) return await responderDepois(env, i, 'O servidor ja esta aberto.')
+    if (Object.values(await hosts(env)).some((h) => h.rodando) || await abertoPeloTunel()) return await responderDepois(env, i, 'O servidor ja esta aberto.')
     // Mac em casa vem sempre primeiro. Com o dono usando, o pedido espera 2 min para ele poder mandar para o PC.
     const casa = (await hosts(env)).mac?.casa ?? 0
     if (casa === 1) {
       await env.BOT.put('pedido:mac', JSON.stringify({ acao: 'ligar', quem, t: Date.now() + DONO_RESPONDE * 1000 }), { expirationTtl: PEDIDO_VALE })
-      await discord(env, `/channels/${env.CANAL}/messages`, 'POST', {
-        content: `<@${env.DONO}>, <@${quem}> quer abrir o servidor e voce esta usando o Mac. Sem resposta em 2 minutos, abre no Mac.`,
-        allowed_mentions: { users: [env.DONO] },
+      await noPrivado(env, {
+        content: `<@${quem}> quer abrir o servidor e voce esta usando o Mac. Sem resposta em 2 minutos, abre no Mac.`,
         components: [{ type: 1, components: [
           { type: 2, style: 3, label: 'Abrir no Mac agora', custom_id: `agora:${quem}` },
           { type: 2, style: 1, label: 'Mandar para o PC', custom_id: `mandar:${quem}` },
         ] }],
-      })
-      return await responderDepois(env, i, 'O dono esta usando o Mac. Sem resposta dele em 2 minutos, o servidor abre la.')
-    }
-    if (casa === 2) {
+      }).catch((e) => console.log(`privado: ${e.message}`))
+    } else if (casa === 2) {
       await pedir(env, 'mac', 'ligar', quem)
-      await responderDepois(env, i, `<@${quem}> pediu o servidor no Mac. Abre em uns 5 minutos; se o Mac nao responder, tento o PC.`)
-      return await avisarDono(env, quem, `<@${quem}> abriu o servidor no Mac.`)
+      await avisarDono(env, `<@${quem}> abriu o servidor no Mac. Se ele nao responder em 2 minutos, vai para o PC.`)
+    } else if (!await ligarPc(env, quem)) {
+      return await responderDepois(env, i, 'Perguntei ao dono. O canal avisa quando o servidor abrir.')
     }
-    await responderDepois(env, i, await ligarPc(env, quem))
+    await responderDepois(env, i, 'Pedido feito.')
+    await noCanal(env, ABRINDO)
   } catch (e) {
-    await responderDepois(env, i, `Deu erro: ${e.message}`).catch(() => {})
+    await avisarDono(env, `/ligar de <@${quem}> deu erro: ${e.message}`)
+    await responderDepois(env, i, 'Nao consegui abrir o servidor. Ja avisei o dono.').catch(() => {})
   }
 }
 
-// Liga o PC pela tomada, ou pergunta ao dono se ele ja esta ligado. Devolve o texto para quem pediu.
+// Liga o PC pela tomada (true), ou pergunta ao dono no privado se ele ja esta ligado (false).
 async function ligarPc(env, quem, escolhido = false) {
   const t = await tomada(env)
   const pcVivo = (await hosts(env)).pc
   if (pcVivo && escolhido) {
     await pedir(env, 'pc', 'ligar', quem)
-    return 'Abrindo no PC. Uns 5 minutos.'
+    await avisarDono(env, 'Abrindo no PC, que ja estava ligado.')
+    return true
   }
   if (pcVivo || (t.ligada && t.watts >= WATTS_PC_LIGADO)) {
     // PC em uso: nunca corta a energia. Pergunta ao dono.
-    await discord(env, `/channels/${env.CANAL}/messages`, 'POST', {
-      content: `<@${env.DONO}>, <@${quem}> quer abrir o servidor e o PC esta ligado.`,
-      allowed_mentions: { users: [env.DONO] },
+    await noPrivado(env, {
+      content: `<@${quem}> quer abrir o servidor e o PC esta ligado.`,
       components: [{ type: 1, components: [
         { type: 2, style: 3, label: 'Abrir no PC', custom_id: `abrir:pc:${quem}` },
         { type: 2, style: 1, label: 'Abrir no Mac', custom_id: `abrir:mac:${quem}` },
         { type: 2, style: 4, label: 'Recusar', custom_id: `recusar:${quem}` },
       ] }],
     })
-    await avisarDono(env, quem, `<@${quem}> quer abrir o servidor e o PC esta ligado. Responda em <#${env.CANAL}>.`)
-    return 'O PC do dono esta em uso. Perguntei a ele no canal.'
+    return false
   }
   await pedir(env, 'pc', 'ligar', quem)
   if (t.ligada) { await t.mudar(false); await dormir(5000) }
   await t.mudar(true)
-  await avisarDono(env, quem, `<@${quem}> ligou o PC para abrir o servidor.`)
-  return `<@${quem}> ligou o PC. O servidor abre em uns 5 minutos.`
+  await avisarDono(env, `Liguei o PC para abrir o servidor (pedido de <@${quem}>).`)
+  return true
 }
 
 // O Mac pode ter saido de casa ou dormido depois do ultimo sinal: pedido que ele nao buscou vai para o PC.
@@ -165,7 +163,8 @@ async function passarParaPc(env) {
   if (p?.acao !== 'ligar' || Date.now() - p.t < MAC_BUSCA * 1000) return
   await env.BOT.delete('pedido:mac')
   if (Object.values(await hosts(env)).some((h) => h.rodando) || await abertoPeloTunel()) return
-  await noCanal(env, `O Mac nao respondeu. ${await ligarPc(env, p.quem).catch((e) => `Deu erro no PC: ${e.message}`)}`)
+  await avisarDono(env, 'O Mac nao respondeu. Vou tentar o PC.')
+  await ligarPc(env, p.quem).catch((e) => avisarDono(env, `Deu erro no PC: ${e.message}`))
 }
 
 async function comando(env, i, ctx) {
@@ -219,7 +218,7 @@ async function comando(env, i, ctx) {
   if (nome === 'ligar') {
     if (await env.BOT.get('bloqueado')) return msg('O dono bloqueou o servidor por agora.', true)
     ctx.waitUntil(ligar(env, i, quem))
-    return json({ type: 5 })
+    return json({ type: 5, data: { flags: 64 } })
   }
   if (nome === 'desligar') {
     const h = await hosts(env)
@@ -231,8 +230,8 @@ async function comando(env, i, ctx) {
     if (n !== 0) return json({ type: 4, data: { flags: 64, content: n > 0 ? `Tem ${n} jogando. Fechar mesmo assim?` : 'Nao sei quantos estao jogando. Fechar mesmo assim?',
       components: [{ type: 1, components: [{ type: 2, style: 4, label: 'Fechar mesmo assim', custom_id: `forcar:${alvo}` }] }] } })
     await pedir(env, alvo, 'desligar', quem)
-    ctx.waitUntil(avisarDono(env, quem, `<@${quem}> pediu para fechar o servidor (${alvo}).`))
-    return msg(`<@${quem}> pediu para fechar o servidor${n > 0 ? ` com ${n} jogando` : ''}. Ele salva e fecha em ate 1 minuto.`)
+    if (!dono) ctx.waitUntil(avisarDono(env, `<@${quem}> pediu para fechar o servidor (${alvo}).`))
+    return msg('Servidor fechando em ate 1 minuto.')
   }
   return msg('Comando desconhecido.', true)
 }
@@ -263,14 +262,18 @@ async function botao(env, i, ctx) {
       return json({ type: 7, data: { content: 'Abrindo no MAC. Uns 5 minutos.', components: [] } })
     }
     await env.BOT.delete('pedido:mac')
-    // A tomada demora mais que os 3 s do Discord: o resultado vai para o canal.
-    ctx.waitUntil(ligarPc(env, partes[1], true).catch((e) => `Deu erro no PC: ${e.message}`).then((t) => noCanal(env, t)))
+    // A tomada demora mais que os 3 s do Discord: o resultado vai em outra mensagem.
+    ctx.waitUntil(ligarPc(env, partes[1], true).catch((e) => avisarDono(env, `Deu erro no PC: ${e.message}`)))
     return json({ type: 7, data: { content: 'Mandando para o PC.', components: [] } })
   }
-  if (partes[0] === 'recusar') return json({ type: 7, data: { content: `O dono recusou o pedido de <@${partes[1]}>.`, components: [], allowed_mentions: { parse: [] } } })
+  if (partes[0] === 'recusar') {
+    ctx.waitUntil(noCanal(env, 'O dono nao pode abrir o servidor agora.'))
+    return json({ type: 7, data: { content: `O dono recusou o pedido de <@${partes[1]}>.`, components: [], allowed_mentions: { parse: [] } } })
+  }
   const [, host, pediu] = partes
   if (host !== 'pc' && host !== 'mac') return msg('Botao invalido.', true)
   await pedir(env, host, 'ligar', pediu)
+  ctx.waitUntil(noCanal(env, ABRINDO))
   return json({ type: 7, data: { content: `Abrindo no ${host.toUpperCase()} (pedido de <@${pediu}>). Uns 5 minutos.`, components: [], allowed_mentions: { parse: [] } } })
 }
 
@@ -294,7 +297,7 @@ async function conferirQueda(env) {
   if (!atual || (await hosts(env))[atual] || (await abertoPeloTunel())) return
   const ultimo = await env.BOT.get(`host:${atual}`, 'json')
   await env.BOT.put('aberto', '')
-  await noCanal(env, `O servidor (${atual}) parou de responder.`)
+  await noCanal(env, 'O servidor caiu.')
   if (ultimo?.jogadores !== 0) await oferecer(env, atual, 'resgatar')
 }
 
@@ -305,11 +308,11 @@ async function conferirPrazos(env, quando) {
   const d = new Date(quando)
   if (d.getUTCHours() !== 15 || d.getUTCMinutes() >= 5) return
   if (d.getUTCDate() === 1 && d.toISOString().slice(0, 10) >= DOMINIO_RENOVAR) {
-    await avisarDono(env, '', 'Hora de renovar o dominio minezada.dpdns.org, de graca: https://dash.domain.digitalplat.org')
+    await avisarDono(env, 'Hora de renovar o dominio minezada.dpdns.org, de graca: https://dash.domain.digitalplat.org')
   }
   try { await tomada(env) } catch (e) {
     // 28841002: o teste gratis da Tuya venceu.
-    if (e.message.includes('28841002')) await avisarDono(env, '', 'O teste gratis da Tuya venceu e o bot nao liga mais o PC. Peca mais prazo em https://platform.tuya.com (Cloud > IoT Core > Extend Trial Period).')
+    if (e.message.includes('28841002')) await avisarDono(env, 'O teste gratis da Tuya venceu e o bot nao liga mais o PC. Peca mais prazo em https://platform.tuya.com (Cloud > IoT Core > Extend Trial Period).')
   }
 }
 
@@ -320,7 +323,7 @@ async function anunciar(env, nome, rodando, pronto, jogavam) {
   const novo = rodando && pronto ? nome : !rodando && atual === nome ? '' : atual
   if (novo === atual) return
   await env.BOT.put('aberto', novo)
-  await noCanal(env, novo ? `Servidor aberto (${nome}), podem entrar.` : 'Servidor fechado.')
+  await noCanal(env, novo ? 'Servidor aberto, podem entrar.' : 'Servidor fechado.')
   if (novo) return
   // O dono mandou fechar com gente jogando: nao pergunta.
   if (await env.BOT.get('fechando')) return env.BOT.delete('fechando')
