@@ -1231,6 +1231,11 @@ hash = "1a9a6527ff2f72f9565ca0c64e730d9757f360c5a6b8b87a19c18a2e5f1656e1"
 metafile = true
 
 [[files]]
+file = "mods/minezada-corte.pw.toml"
+hash = "b27ddb4e71ac0d1318aeef311ff0c908d9296b0aecc593cabea77c3452469204"
+metafile = true
+
+[[files]]
 file = "mods/mixauth.pw.toml"
 hash = "b1cf3cf2f9f93763015d9eb443e392f90bbec70a7b4d64e842cd5e0e4786b70c"
 metafile = true
@@ -2458,10 +2463,6 @@ hash = "8a13467bbf686a8cb225d9adecbe040d935fd8521cc162cf9600fa32d7177dda"
 preserve = true
 
 [[files]]
-file = "mods/minezada-corte-1.1.0.jar"
-hash = "78fa2768b3e9b7d0da60f95819a96f9ce42619200dad59ebad9996ed3ad3ce05"
-
-[[files]]
 file = "moonlight-global-datapacks/minezada-chapeus/data/minecraft/tags/function/load.json"
 hash = "43fc91ee91276f528854220b10845cc5e1a1693df2a3caaf39f07471e5b46d5e"
 
@@ -3302,7 +3303,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "ba93d7d54c48ea0449e461b35d48159e4ef0cff5fe3d7edb333b9e4fee632805"
+hash = "a51035198f46341f808533bb7c34c7f36ec71517845503925cf2772ebfe30729"
 
 [[files]]
 file = "servers.dat"
