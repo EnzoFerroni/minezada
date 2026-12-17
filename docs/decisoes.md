@@ -104,3 +104,26 @@ Fica faltando o que o Prism e o `minezada` fazem sozinhos: perfis de gráfico j�
 | Página com mapa e placar | GitHub Pages (`site/`), publicada pela Action **Pagina**. O `iniciar` sobe o mundo para o release `mundo` do repositório **privado** do mundo a cada 30 minutos e no `stop` (uma cópia completa por dia e, no resto, só o que mudou; `scripts/MundoGithub.java`, com o token de `segredos/github.txt` no Drive); a Action baixa com o segredo `MUNDO_TOKEN` e os programas de `sword/` tiram dele o mapa, o placar e o céu do último salvamento. O mundo não é publicado, só o que sai dele. Onde cada um saiu do jogo só entra com a variável `MOSTRAR_POSICOES=sim`, porque mostra a base de cada um | Ler o Drive pela API do Google (pede projeto no Google Cloud e mexer no Drive por fora do script do host), mundo no próprio repositório (é público), Release no repositório do pack (público também) |
 
 O que mudou em cada versão: [Releases](https://github.com/EnzoFerroni/minezada/releases). O histórico mais antigo fica no git.
+
+## Livro de missões
+
+Como escrever: `docs/livro-estilo.md`. O que cada mod tem hoje: `docs/missoes.md`. A pesquisa sobre livros de packs grandes está nos comentários da #150.
+
+| Decisão | Motivo | Onde |
+|---|---|---|
+| Ensinar cada mod do básico ao avançado, sem precisar de Google | A maioria nunca jogou com mods | #150 |
+| Títulos curtos e uma missão só por item | Título longo cortava na lista, e a mesma missão aparecia em mais de um capítulo | #238 |
+| Dividido por assunto, e não por eras | Com as eras, um mod ficava partido entre grupos. A era virou um aviso de quando começar o capítulo | #274 |
+| Missão que muda de nome ou de lugar mantém o `id` antigo | Sem isso, quem já fez a missão perde o progresso | #238 |
+| Farms grandes em capítulos próprios; só a de pedra tem esquema pronto | Os outros esquemas precisam ser montados e testados em sobrevivência | #232, #275 |
+| Troféus e cartas de bicho no Museu | Coleção opcional, que não trava a progressão | #289 |
+
+Em 17/12/2026 o livro foi dado como pronto, e as issues dele foram fechadas. Ideias para quando ele voltar a mudar:
+
+- **Aether:** missões opcionais para moa preta, armadura de Gravitita, espada e lança de Valquíria, martelo de Zephyr e as estruturas pequenas do Deep Aether (lista na #274).
+- **Esquemas prontos do Create:** farm de comida, de madeira, de lava, linha de minério e farm de XP (#275).
+
+## Onde o servidor abre
+
+- O `/ligar` abre primeiro no Mac do dono, que fica na tomada e acordado com a tampa fechada (`scripts/mac-acordado.sh`). Se o Mac estiver na bateria ou não responder, abre no PC, ligado pela tomada inteligente. Os dois caminhos foram testados em 17/12/2026. Detalhes em `docs/bot.md`.
+- O canal do bot só recebe avisos curtos e silenciosos, e o detalhe vai no privado do dono. O Discord não tem opção para o dono silenciar um canal para todos, então o bot marca cada mensagem como silenciosa.

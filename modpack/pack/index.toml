@@ -2059,7 +2059,7 @@ hash = "3704fa02fdd6adbfefa4abab4c95afa8d5059dc099dd855998c0cef7a23aaf85"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/cartografo.snbt"
-hash = "e58e9e45e14f22d85979e76f4d876b8756772e323f3808bad74a4e1a6802ec34"
+hash = "636eadd27bd789ef76328d79b9ded7721050f80a6eab7cc595a46f2cd341dc02"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chefes_e_abismo.snbt"
@@ -2119,7 +2119,7 @@ hash = "ac71e67b86368d2686ec2cfb51b930f18cc0ae6992fa4f510b3c528c8c9d5827"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/discoteca.snbt"
-hash = "4ac6c0ff61945703e869a2f953fc8c29d32735abd6e02869959b064deccf2d2c"
+hash = "4d1842afb7b42cadbda0c32d9b9c5807debe325b0bbd8996303ec0670ba19a04"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/espaco_1_lua.snbt"
@@ -2167,7 +2167,7 @@ hash = "4a45bb7231b841b41a763c66380aaa7eef8e161c88dc69f99e31495930a91d33"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/gourmet.snbt"
-hash = "7f62a896252395a1aab02e42e8b12af1a27d386dd787be2282f918a3cfaef7cb"
+hash = "7df5861ece3a85677185e3625abe17dd174f5e85ba3d6ff7571129f9d1addcf3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guardar_energia.snbt"
@@ -2238,6 +2238,10 @@ file = "config/ftbquests/quests/chapters/tinkers_2_ligas.snbt"
 hash = "8dfb94689a23183927b41c2c716e5d6d467ac8ecf06a4830872cb0bb5b16e9b9"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/trofeus_e_cartas.snbt"
+hash = "e4b29c27faa769f0e95e22b0ac80c4e02e8dc7f1c66a054d4f8edddbf651efb3"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/twilight_forest.snbt"
 hash = "235206a72809f9c218f976b762d4099d2f517cc60d5b8942f40c63fff193c82c"
 
@@ -2247,7 +2251,7 @@ hash = "13704c9e5a6090d864f86fed9da47018d454fa04dbe951e84577a52cc8c3a851"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/viajante.snbt"
-hash = "34ae40fd3ce338127bc236fc1008d7bc889bb3258471efb0b96c70fcdfb41df7"
+hash = "5732779592cdfe5d822872f223a3d791a28c48886e164b835a2eef1e5bf6c7dd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/vilas_e_aldeoes.snbt"
@@ -2255,7 +2259,7 @@ hash = "2a99dc775a0636916169cbdfcd1bcd4d35c1542943482fb1c6e9ddc27b203a24"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/zoologico.snbt"
-hash = "4c457c26bd987494bcb29ae5df53300ab28e880e1dc2f440ef4113ae70b73271"
+hash = "dea05fe2c393038cb933ba295062595f61469fcb717f42a45e0f0627c93335b6"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -2263,11 +2267,11 @@ hash = "40cb38f1c2de90f472336b09a86505c35737cc95a2c14540a32e82bcdb9ce136"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "51003c573d1f44f7bf2a0a89d5e8865ac2a0049c8ce95c9d91e844b1e2a9c9a4"
+hash = "28666a5f5ab3be55af00cbfb958798fd164510c5414e4894ac4f83579aba8890"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "51003c573d1f44f7bf2a0a89d5e8865ac2a0049c8ce95c9d91e844b1e2a9c9a4"
+hash = "28666a5f5ab3be55af00cbfb958798fd164510c5414e4894ac4f83579aba8890"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/02136ECDD8AA56BD.snbt"
@@ -2770,6 +2774,10 @@ hash = "c1e1852f335bb0bd6dd1163e4ecc05e6438bc3dc62a3c886ae87f03b2650d66f"
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/bloomingnature/lang/pt_br.json"
 hash = "5b14c03e2c238d9ea5cd2c6b98542fd6244bde06a3b389da01d71a0d0ebcb055"
+
+[[files]]
+file = "resourcepacks/minezada-pt-br/assets/bobby/lang/pt_br.json"
+hash = "f1ef89f73fb50c1b26ed684a391f2bd018237a72e89130d7bcf378d84c201564"
 
 [[files]]
 file = "resourcepacks/minezada-pt-br/assets/buildprint/lang/pt_br.json"
@@ -3303,7 +3311,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "a51035198f46341f808533bb7c34c7f36ec71517845503925cf2772ebfe30729"
+hash = "15f2624d646371eae11ab3dbe498a2972a48a0c81ce8cf75f5d58416c9b1060a"
 
 [[files]]
 file = "servers.dat"

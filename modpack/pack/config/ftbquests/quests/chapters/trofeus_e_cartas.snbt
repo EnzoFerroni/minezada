@@ -1,0 +1,58 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "trofeus_e_cartas"
+	group: "694A51B9FC42FD86"
+	icon: { id: "trophymanager:trophy" }
+	id: "4A5D3D49CA855AC6"
+	order_index: 50
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6DBD8BB3E0BCCDA1"
+			rewards: [{ id: "3D89992E7170DEAF", type: "xp", xp: 750 }, { id: "72BEE5DB2E06E86F", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_5" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "169D16EE5C90A109", type: "checkmark" }]
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["6DBD8BB3E0BCCDA1"]
+			id: "2329B630BD5AA6CF"
+			rewards: [{ id: "57F68DBF9C1B618C", type: "xp", xp: 150 }]
+			shape: "octagon"
+			tasks: [{ id: "11541C3AC2E72748", item: { count: 1, id: "trophymanager:trophy" }, type: "item" }]
+			x: 2d
+			y: 0d
+		}
+		{
+			dependencies: ["2329B630BD5AA6CF"]
+			id: "4FE9F93C58B07CB6"
+			rewards: [{ id: "11BA0A0B71DCC7E0", type: "xp", xp: 150 }]
+			shape: "octagon"
+			optional: true
+			tasks: [{ id: "66E476A4BE6DE407", type: "checkmark" }]
+			x: 4d
+			y: 0d
+		}
+		{
+			id: "6B8C8D55A9D59592"
+			rewards: [{ id: "7B124EFEE1E6575C", type: "xp", xp: 750 }, { id: "26BEED5A088DE4B0", item: { components: { "ftbquests:loot_crate": "minezada_aventura_comum_5" }, count: 1, id: "ftbquests:lootcrate" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ advancement: "easy_mob_farm:mob_catcher/first_capture_card", criterion: "", id: "717F7769BDBB2176", type: "advancement" }]
+			x: 0d
+			y: 2d
+		}
+		{
+			dependencies: ["6B8C8D55A9D59592"]
+			id: "567C0E4DE9A80686"
+			rewards: [{ id: "3EB769E43E3FD5A5", type: "xp", xp: 150 }]
+			shape: "octagon"
+			tasks: [{ id: "59D46D35210BC3E3", item: { count: 1, id: "easy_mob_farm:card_binder" }, type: "item" }]
+			x: 2d
+			y: 2d
+		}
+	]
+}

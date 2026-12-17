@@ -1,0 +1,5 @@
+{
+  "bobby.dynamic_multi_world.not_enabled": "[Bobby] O gerenciamento dinâmico de mundos não está ligado.",
+  "option.bobby.dynamic_multi_world": "Gerenciamento dinâmico de mundos",
+  "tooltip.option.bobby.dynamic_multi_world": "Para servidores com vários mundos de mesmo nome.\n\nCom isto ligado, cada troca de mundo começa um cache local novo. Se dois caches tiverem chunks parecidos em número suficiente, eles são juntados sozinhos.\nPor isso, em mundos com pouca coisa para reconhecer (como os planos), talvez seja preciso andar um pouco até o Bobby mostrar os chunks guardados.\n\nSe o seu cache atual mistura vários mundos, talvez seja preciso apagar ele antes, para o Bobby não juntar tudo.\nPede um `/bobby upgrade` depois de ligar, se já houver cache."
+}
