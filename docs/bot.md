@@ -6,7 +6,7 @@ Liga e fecha o servidor pelo Discord. Roda em um Cloudflare Worker gratis (`bot/
 
 | Comando | Quem | O que faz |
 |---|---|---|
-| `/ligar` | lista do bot | Servidor fechado e PC desligado: liga a tomada (o PC liga e abre o servidor). PC ligado: pergunta ao dono no canal (Abrir no PC, Abrir no Mac, Recusar). |
+| `/ligar` | lista do bot | Mac na tomada: abre sempre nele. Se o dono estiver usando o Mac, pergunta no canal (Abrir no Mac agora, Mandar para o PC) e, sem resposta em 2 min, abre no Mac. Sem Mac e com o PC desligado: liga a tomada (o PC liga e abre o servidor). PC ligado: pergunta ao dono no canal (Abrir no PC, Abrir no Mac, Recusar). |
 | `/desligar` | lista do bot | Fecha o servidor salvando o mundo, so com ninguem jogando (o host confere de novo antes). O dono pode fechar com gente, depois de confirmar em um botao. Nao desliga o PC. |
 | `/estado` | lista do bot | Servidor, PC, quantos jogando e bloqueio. |
 | `/permissoes` | lista do bot | Quem pode usar o bot e o que cada um pode. |
@@ -29,6 +29,8 @@ O bot avisa no canal quando o servidor termina de abrir e quando fecha. O dono r
 - Troca de host: fechou com gente jogando, o dono recebe no privado um botao para abrir em outra maquina. So aparece quem tem `ASSUMIR=1` no `config.env` e memoria livre para o servidor mais 2 GB. O host escolhido abre com `--esperar` / `-Esperar`, que espera o mundo chegar. Fechar pelo bot com gente jogando nao pergunta.
 - Queda: um agendamento do Worker confere a cada 5 min. Sem sinal do host por 5 a 10 min e com o tunel fechado, ele avisa no canal e faz a mesma pergunta. O host escolhido confere o tunel de novo e abre com `--resgatar` / `-Resgatar`, so se a copia mais nova do mundo baixar inteira.
 - No Mac, `scripts/bot.sh` roda por um LaunchAgent (`org.minezada.bot`). Ele abre um app pequeno feito com `osacompile`, porque o macOS nao deixa um processo do launchd ler a pasta do Google Drive.
+- Mac primeiro: o `bot.sh` manda `casa` (0 = bateria, 1 = tomada e em uso, 2 = tomada e tampa fechada ou 5 min sem teclado nem mouse). Se o Mac nao buscar o pedido em 2 min, o agendamento de 5 min passa para o PC e avisa no canal.
+- `scripts/mac-acordado.sh` (uma vez, com `sudo`) deixa o Mac acordado com a tampa fechada, so na tomada. Na bateria ele volta a dormir. `--remover` desfaz. Mac desligado ou reiniciado espera alguem digitar a senha: deixar ligado.
 - Sem noticia do host em 10 min, o `/estado` e o `/ligar` conferem pelo tunel se o servidor esta aberto.
 - `POST /computador` recebe as pecas do `minezada.ps1` e do `minezada.sh`. Nao tem senha (o script e publico), entao o Worker so aceita ate 2048 bytes com os campos exatos de `PECAS`, 40 computadores e uma gravacao a cada 3 h por computador. Guarda no KV por 90 dias, em `computador:<numero aleatorio>`, sem IP.
 - O jogo so envia quando algo mudou ou depois de 30 dias. Desliga com `sem-envio.txt` na pasta `.minecraft`. `MINEZADA_BOT` troca o endereco nos testes.

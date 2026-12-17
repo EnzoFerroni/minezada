@@ -7,6 +7,8 @@ const TUYA = 'https://openapi.tuyaus.com'
 const WATTS_PC_LIGADO = 20       // abaixo disso o PC esta desligado (a tomada fica em ~0-3 W)
 const ESPERA_USO = 120           // segundos entre dois /ligar ou /desligar da mesma pessoa
 const PEDIDO_VALE = 900          // pedido some depois de 15 min sem host buscar
+const MAC_BUSCA = 120           // o Mac busca pedidos a cada 30 s; sem buscar em 2 min, vai para o PC
+const DONO_RESPONDE = 120       // dono usando o Mac: tempo para ele mandar para o PC antes de abrir no Mac
 const HOST_VALE = 600            // sem noticia do host em 10 min: considera fechado
 const SERVIDOR = 'https://mc.minezada.dpdns.org' // rota do tunel: responde 101 so com o servidor aberto
 const enc = new TextEncoder()
@@ -103,30 +105,67 @@ async function ligar(env, i, quem) {
     const abertos = Object.entries(await hosts(env)).filter(([, h]) => h.rodando)
     if (abertos.length) return await responderDepois(env, i, `O servidor ja esta aberto (${abertos[0][0]}).`)
     if (await abertoPeloTunel()) return await responderDepois(env, i, 'O servidor ja esta aberto.')
-    const t = await tomada(env)
-    const pcVivo = (await hosts(env)).pc
-    if (pcVivo || (t.ligada && t.watts >= WATTS_PC_LIGADO)) {
-      // PC em uso: nunca corta a energia. Pergunta ao dono.
+    // Mac em casa vem sempre primeiro. Com o dono usando, o pedido espera 2 min para ele poder mandar para o PC.
+    const casa = (await hosts(env)).mac?.casa ?? 0
+    if (casa === 1) {
+      await env.BOT.put('pedido:mac', JSON.stringify({ acao: 'ligar', quem, t: Date.now() + DONO_RESPONDE * 1000 }), { expirationTtl: PEDIDO_VALE })
       await discord(env, `/channels/${env.CANAL}/messages`, 'POST', {
-        content: `<@${env.DONO}>, <@${quem}> quer abrir o servidor e o PC esta ligado.`,
+        content: `<@${env.DONO}>, <@${quem}> quer abrir o servidor e voce esta usando o Mac. Sem resposta em 2 minutos, abre no Mac.`,
         allowed_mentions: { users: [env.DONO] },
         components: [{ type: 1, components: [
-          { type: 2, style: 3, label: 'Abrir no PC', custom_id: `abrir:pc:${quem}` },
-          { type: 2, style: 1, label: 'Abrir no Mac', custom_id: `abrir:mac:${quem}` },
-          { type: 2, style: 4, label: 'Recusar', custom_id: `recusar:${quem}` },
+          { type: 2, style: 3, label: 'Abrir no Mac agora', custom_id: `agora:${quem}` },
+          { type: 2, style: 1, label: 'Mandar para o PC', custom_id: `mandar:${quem}` },
         ] }],
       })
-      await avisarDono(env, quem, `<@${quem}> quer abrir o servidor e o PC esta ligado. Responda em <#${env.CANAL}>.`)
-      return await responderDepois(env, i, 'O PC do dono esta em uso. Perguntei a ele no canal.')
+      return await responderDepois(env, i, 'O dono esta usando o Mac. Sem resposta dele em 2 minutos, o servidor abre la.')
     }
-    await pedir(env, 'pc', 'ligar', quem)
-    if (t.ligada) { await t.mudar(false); await dormir(5000) }
-    await t.mudar(true)
-    await responderDepois(env, i, `<@${quem}> ligou o PC. O servidor abre em uns 5 minutos.`)
-    await avisarDono(env, quem, `<@${quem}> ligou o PC para abrir o servidor.`)
+    if (casa === 2) {
+      await pedir(env, 'mac', 'ligar', quem)
+      await responderDepois(env, i, `<@${quem}> pediu o servidor no Mac. Abre em uns 5 minutos; se o Mac nao responder, tento o PC.`)
+      return await avisarDono(env, quem, `<@${quem}> abriu o servidor no Mac.`)
+    }
+    await responderDepois(env, i, await ligarPc(env, quem))
   } catch (e) {
     await responderDepois(env, i, `Deu erro: ${e.message}`).catch(() => {})
   }
+}
+
+// Liga o PC pela tomada, ou pergunta ao dono se ele ja esta ligado. Devolve o texto para quem pediu.
+async function ligarPc(env, quem, escolhido = false) {
+  const t = await tomada(env)
+  const pcVivo = (await hosts(env)).pc
+  if (pcVivo && escolhido) {
+    await pedir(env, 'pc', 'ligar', quem)
+    return 'Abrindo no PC. Uns 5 minutos.'
+  }
+  if (pcVivo || (t.ligada && t.watts >= WATTS_PC_LIGADO)) {
+    // PC em uso: nunca corta a energia. Pergunta ao dono.
+    await discord(env, `/channels/${env.CANAL}/messages`, 'POST', {
+      content: `<@${env.DONO}>, <@${quem}> quer abrir o servidor e o PC esta ligado.`,
+      allowed_mentions: { users: [env.DONO] },
+      components: [{ type: 1, components: [
+        { type: 2, style: 3, label: 'Abrir no PC', custom_id: `abrir:pc:${quem}` },
+        { type: 2, style: 1, label: 'Abrir no Mac', custom_id: `abrir:mac:${quem}` },
+        { type: 2, style: 4, label: 'Recusar', custom_id: `recusar:${quem}` },
+      ] }],
+    })
+    await avisarDono(env, quem, `<@${quem}> quer abrir o servidor e o PC esta ligado. Responda em <#${env.CANAL}>.`)
+    return 'O PC do dono esta em uso. Perguntei a ele no canal.'
+  }
+  await pedir(env, 'pc', 'ligar', quem)
+  if (t.ligada) { await t.mudar(false); await dormir(5000) }
+  await t.mudar(true)
+  await avisarDono(env, quem, `<@${quem}> ligou o PC para abrir o servidor.`)
+  return `<@${quem}> ligou o PC. O servidor abre em uns 5 minutos.`
+}
+
+// O Mac pode ter saido de casa ou dormido depois do ultimo sinal: pedido que ele nao buscou vai para o PC.
+async function passarParaPc(env) {
+  const p = await env.BOT.get('pedido:mac', 'json')
+  if (p?.acao !== 'ligar' || Date.now() - p.t < MAC_BUSCA * 1000) return
+  await env.BOT.delete('pedido:mac')
+  if (Object.values(await hosts(env)).some((h) => h.rodando) || await abertoPeloTunel()) return
+  await noCanal(env, `O Mac nao respondeu. ${await ligarPc(env, p.quem).catch((e) => `Deu erro no PC: ${e.message}`)}`)
 }
 
 async function comando(env, i, ctx) {
@@ -198,7 +237,7 @@ async function comando(env, i, ctx) {
   return msg('Comando desconhecido.', true)
 }
 
-async function botao(env, i) {
+async function botao(env, i, ctx) {
   const quem = i.member?.user?.id ?? i.user?.id
   if (quem !== env.DONO) return msg('So o dono responde isto.', true)
   const partes = i.data.custom_id.split(':')
@@ -216,6 +255,18 @@ async function botao(env, i) {
     return json({ type: 7, data: { content: `Abrindo no ${partes[1].toUpperCase()}. Aviso no canal quando abrir; sem aviso em 20 minutos, veja a janela do servidor nele.`, components: [] } })
   }
   if (['entrar', 'entrar-sem', 'barrar'].includes(partes[0])) return responderFora(env, partes[0], partes[1])
+  if (partes[0] === 'agora' || partes[0] === 'mandar') {
+    const p = await env.BOT.get('pedido:mac', 'json')
+    if (p?.acao !== 'ligar') return json({ type: 7, data: { content: 'O pedido ja foi para o Mac ou venceu.', components: [] } })
+    if (partes[0] === 'agora') {
+      await pedir(env, 'mac', 'ligar', partes[1])
+      return json({ type: 7, data: { content: 'Abrindo no MAC. Uns 5 minutos.', components: [] } })
+    }
+    await env.BOT.delete('pedido:mac')
+    // A tomada demora mais que os 3 s do Discord: o resultado vai para o canal.
+    ctx.waitUntil(ligarPc(env, partes[1], true).catch((e) => `Deu erro no PC: ${e.message}`).then((t) => noCanal(env, t)))
+    return json({ type: 7, data: { content: 'Mandando para o PC.', components: [] } })
+  }
   if (partes[0] === 'recusar') return json({ type: 7, data: { content: `O dono recusou o pedido de <@${partes[1]}>.`, components: [], allowed_mentions: { parse: [] } } })
   const [, host, pediu] = partes
   if (host !== 'pc' && host !== 'mac') return msg('Botao invalido.', true)
@@ -277,7 +328,7 @@ async function anunciar(env, nome, rodando, pronto, jogavam) {
 }
 
 // Host pergunta: ?nome=pc|mac&rodando=0|1&pronto=0|1&jogadores=N (-1 = nao sabe)&fora=nicks recusados pela whitelist
-// &assumir=0|1 (pode receber o servidor de outro host).
+// &assumir=0|1 (pode receber o servidor de outro host)&casa=0|1|2 (so o Mac: 1 = na tomada e em uso, 2 = na tomada e sem ninguem usando).
 // Resposta: {"acao": "ligar" | "desligar" | "forcar" | "assumir" | "resgatar" | null, "liberar": "Nick,Outro sem-original"}.
 // "desligar" o host so cumpre com 0 jogadores; "forcar" (so o dono) fecha mesmo com gente.
 async function host(req, env, ctx) {
@@ -289,13 +340,16 @@ async function host(req, env, ctx) {
   const rodando = u.searchParams.get('rodando') === '1'
   const n = parseInt(u.searchParams.get('jogadores') ?? '', 10)
   const jogadores = Number.isInteger(n) && n >= 0 ? n : -1
+  const casa = Number(/^[12]$/.exec(u.searchParams.get('casa') ?? '')?.[0] ?? 0)
   // KV gratis tem 1000 gravacoes por dia: so grava quando muda ou a cada 5 min.
   const antes = await env.BOT.get(`host:${nome}`, 'json')
-  if (!antes || antes.rodando !== rodando || antes.jogadores !== jogadores || Date.now() - antes.t > 300000) {
-    await env.BOT.put(`host:${nome}`, JSON.stringify({ t: Date.now(), rodando, jogadores, assumir: u.searchParams.get('assumir') === '1' }), { expirationTtl: 3600 })
+  if (!antes || antes.rodando !== rodando || antes.jogadores !== jogadores || (antes.casa ?? 0) !== casa || Date.now() - antes.t > 300000) {
+    await env.BOT.put(`host:${nome}`, JSON.stringify({ t: Date.now(), rodando, jogadores, casa, assumir: u.searchParams.get('assumir') === '1' }), { expirationTtl: 3600 })
   }
   ctx.waitUntil(anunciar(env, nome, rodando, u.searchParams.get('pronto') === '1', antes?.jogadores).catch((e) => console.log(`aviso: ${e.message}`)))
-  const p = await env.BOT.get(`pedido:${nome}`, 'json')
+  const guardado = await env.BOT.get(`pedido:${nome}`, 'json')
+  // Hora no futuro: ainda esperando o dono responder.
+  const p = guardado && guardado.t <= Date.now() ? guardado : null
   if (p) await env.BOT.delete(`pedido:${nome}`)
   // Aprovados so vao para quem esta com o servidor aberto: e ele que le o jogadores.txt.
   const liberar = rodando ? (await env.BOT.get('liberar', 'json')) ?? [] : []
@@ -406,6 +460,7 @@ async function responderFora(env, acao, nick) {
 export default {
   async scheduled(evento, env) {
     await conferirQueda(env)
+    await passarParaPc(env).catch((e) => console.log(`mac: ${e.message}`))
     await conferirPrazos(env, evento.scheduledTime)
   },
   async fetch(req, env, ctx) {
@@ -418,7 +473,7 @@ export default {
     const i = JSON.parse(corpo)
     if (i.type === 1) return json({ type: 1 })
     if (i.type === 2) return comando(env, i, ctx)
-    if (i.type === 3) return botao(env, i)
+    if (i.type === 3) return botao(env, i, ctx)
     return new Response('', { status: 400 })
   },
 }
