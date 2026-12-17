@@ -145,6 +145,13 @@ jobs:
           sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -q -o Acquire::Retries=3 -o Acquire::http::Timeout=60 \
             x11-xserver-utils libgl1-mesa-dri mesa-vulkan-drivers
 
+      # As vezes o jogo trava ao fechar o mundo e o log para ali. Passou de 12 min (o normal e ~3), guarda a pilha de cada
+      # Java nos logs, antes do limite do passo seguinte.
+      - name: Deixar pronta a captura da pilha
+        run: |
+          mkdir -p run/logs
+          nohup bash -c 'sleep 720; for p in $(pgrep -x java); do timeout 60 jstack -l "$p" > "run/logs/pilha-$p.txt" 2>&1; done' > /dev/null 2>&1 &
+
       - name: Abrir o jogo e entrar em um mundo
         timeout-minutes: 15
         uses: headlesshq/mc-runtime-test@1b891c928eeadfcff3009fbb169b11e15bfd29b5 # 5.1.0

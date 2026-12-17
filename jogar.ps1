@@ -5,6 +5,16 @@
 param([switch]$Abrir)
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
+# Falha sem mensagem propria (internet, disco): diz o que fazer antes do texto do Windows. O erro segue, porque o
+# atalho depende dele para abrir o launcher direto.
+trap {
+    $livre = (Get-PSDrive ($env:APPDATA.Substring(0, 1)) -ErrorAction SilentlyContinue).Free
+    Write-Host "`nERRO: a instalacao parou e nada seu foi apagado." -ForegroundColor Yellow
+    if ($livre -and $livre -lt 4GB) { Write-Host "O disco tem so $([int]($livre / 1GB)) GB livres. Libere pelo menos 4 GB e rode o comando de novo." }
+    elseif ($_.Exception -is [Net.WebException]) { Write-Host 'Nao deu para baixar. Confira a internet e rode o comando de novo.' }
+    else { Write-Host 'Rode o comando de novo. Se repetir, mande no grupo uma foto desta janela.' }
+    break
+}
 $zipUrl = 'https://github.com/EnzoFerroni/minezada/raw/main/modpack/minezada-prism.zip'
 $dados = "$env:APPDATA\PrismLauncher"
 $locais = "$env:LOCALAPPDATA\Programs\PrismLauncher\prismlauncher.exe", "$env:ProgramFiles\PrismLauncher\prismlauncher.exe"

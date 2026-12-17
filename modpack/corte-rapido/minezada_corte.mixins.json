@@ -1,1 +1,1 @@
-{"required": true, "package": "minezada.corte", "compatibilityLevel": "JAVA_21", "mixins": ["ItemAbilityIngredientMixin", "FileWatcherMixin"], "injectors": {"defaultRequire": 1}}
+{"required": true, "package": "minezada.corte", "compatibilityLevel": "JAVA_21", "mixins": ["ItemAbilityIngredientMixin", "FileWatcherMixin", "EmoteSerializerMixin"], "client": ["HatsModMixin"], "injectors": {"defaultRequire": 1}}

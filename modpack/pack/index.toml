@@ -1232,7 +1232,7 @@ metafile = true
 
 [[files]]
 file = "mods/minezada-corte.pw.toml"
-hash = "b27ddb4e71ac0d1318aeef311ff0c908d9296b0aecc593cabea77c3452469204"
+hash = "569d96a0d9ad7200cce300b43bd6020363424c15166eb129284f93997ae71d41"
 metafile = true
 
 [[files]]
@@ -2455,7 +2455,7 @@ preserve = true
 
 [[files]]
 file = "minezada.ps1"
-hash = "b8bd22b50d3327bc278c3b9002310ccb1cbff9d12f6ba4651053f8fe0477e75c"
+hash = "e4c68cd11998d8062b6f0eabbb193d64e944c4918540bbddd78d6c65e6798897"
 
 [[files]]
 file = "minezada.sh"
@@ -3311,7 +3311,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "15f2624d646371eae11ab3dbe498a2972a48a0c81ce8cf75f5d58416c9b1060a"
+hash = "65d3c12c10908169ca461c8ac95f84e350cbf5e3b579aaf480f0d1950636ea77"
 
 [[files]]
 file = "servers.dat"
