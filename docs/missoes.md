@@ -2,7 +2,7 @@
 
 Gerado pelo `scripts/missoes.ps1`. Nao edite a mao: rode o script depois de mexer no livro, no `mods.txt` ou na traducao. A Action Pack abre a issue "Pack incompleto" com o que falta.
 
-55 capitulos, 1203 missoes. Mods: 144 ok, 37 abaixo da meta, 0 faltando, 157 sem necessidade de missao. Traducao: 1 mods abaixo de 100% em pt-BR.
+56 capitulos, 1208 missoes. Mods: 144 ok, 37 abaixo da meta, 0 faltando, 157 sem necessidade de missao. Traducao: 0 mods abaixo de 100% em pt-BR.
 
 Meta de missoes pelo tamanho do mod: sem itens 1, ate 30 itens 3, ate 150 itens 5, mais que isso 10 (menos os de $metaFixa no missoes.ps1, com muitas variantes de madeira ou cor).
 
@@ -68,7 +68,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Aprender e guias | Visual Blueprint Materials (`visual-blueprint-materials`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 100% |  |
 | Aventura e chefes | Artifacts (`artifacts`) | 49 | 4/5 | pouco | 100% | Masmorras e saque |
 | Aventura e chefes | Better Archeology (`better-archeology`) | 92 | 4/5 | pouco | 100% | Pé na estrada |
-| Aventura e chefes | Jonn's Trophies (`jonns-trophies`) | 1 | 1/3 | pouco | 100% | Bichos e pets |
+| Aventura e chefes | Jonn's Trophies (`jonns-trophies`) | 1 | 2/3 | pouco | 100% | Bichos e pets, Troféus e cartas |
 | Aventura e chefes | Lootr (`lootr`) | 9 | 1/3 | pouco | 100% | Masmorras e saque |
 | Aventura e chefes | When Dungeons Arise (`when-dungeons-arise`) | 0 | 12/1 | ok | 100% | Estruturas raras |
 | Baús e armazenamento | Iron Chests (`cf:228756`) | 21 | 7/3 | ok | 100% | Baús |
@@ -231,7 +231,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Mobs e animais | Creeper Overhaul (`creeper-overhaul`) | 18 | 0/3 | nao precisa (bicho: fica no Zoologico) | 100% |  |
 | Mobs e animais | Critters and Companions (`critters-and-companions`) | 39 | 1/5 | pouco | 100% | Bichos e pets |
 | Mobs e animais | Dragon Mounts Remastered (`dmr`) | 2 | 4/3 | ok | 100% | O End e dragões |
-| Mobs e animais | Easy Mob Farm (`easy-mob-farm`) | 67 | 11/4 | ok | 100% | Farm de bichos, Vilas e aldeões |
+| Mobs e animais | Easy Mob Farm (`easy-mob-farm`) | 67 | 13/4 | ok | 100% | Farm de bichos, Troféus e cartas, Vilas e aldeões |
 | Mobs e animais | Easy Villagers (`easy-villagers`) | 10 | 9/3 | ok | 100% | Vilas e aldeões |
 | Mobs e animais | Friends&Foes (Forge/NeoForge) (`cf:602059`) | 83 | 3/5 | pouco | 100% | Bichos e pets, Chefes e abismo, Nether |
 | Mobs e animais | Guard Villagers (`guard-villagers`) | 4 | 2/3 | pouco | 100% | Vilas e aldeões |
@@ -284,7 +284,7 @@ pt-BR: textos do mod (en_us) com traducao no proprio mod, no Brazilian Project o
 | Tecnologia | Mekanism Tools (`cf:268567`) | 72 | 69/5 | ok | 100% | Farm de minério, Guardar energia, Mekanism 1: base, Mekanism 2: 5x, Mekanism 3: elite, Mekanism 4: fusão, Multiblocos |
 | Visual e ambiente | 3D Skin Layers (`3dskinlayers`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
 | Visual e ambiente | [EMF] Entity Model Features (`entity-model-features`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |
-| Visual e ambiente | Bobby ReNeoForged [Unofficial Port] (`bobby-reneoforged`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | 86% |  |
+| Visual e ambiente | Bobby ReNeoForged [Unofficial Port] (`bobby-reneoforged`) | 0 | 0/1 | nao precisa (funciona sozinho ou so muda a tela) | - |  |
 | Visual e ambiente | Fresh Animations (`fresh-animations`) | 0 | 1/1 | ok | - | Ajustes e amigos |
 | Visual e ambiente | Hats Renewed (`hats-renewed`) | 1 | 0/3 | nao precisa (diversao) | 100% |  |
 | Visual e ambiente | Not Enough Animations (`not-enough-animations`) | 0 | 0/1 | nao precisa (visual ou som) | 100% |  |

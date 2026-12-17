@@ -161,12 +161,15 @@ while ($cfFila.Count) {
         pasta = 'mods'; deps = @(); cliente = $true; servidor = $m.slug -notin $soCliente }
     Write-Host ('{0,-30} {1} (CurseForge)' -f $m.slug, $cf.displayName)
 }
-# Jar fixo de fora do Modrinth e do CurseForge (slug, nome, versao, url, sha1, tamanho); o avulso vence o embutido.
+# Jar fixo de fora do Modrinth e do CurseForge (slug, nome, versao, url, sha1, tamanho, pagina); o avulso vence o embutido.
 # Ponder 1.0.92: o 1.0.82 embutido no Create 6.0.10 derruba a abertura as vezes (ConcurrentModificationException
 # em StitchedSprite quando addons do Create montam em paralelo); o 1.0.92 usa ConcurrentHashMap.
-$jarsFixos = @(, @('ponder', 'Ponder', '1.0.92+mc1.21.1', 'https://maven.createmod.net/net/createmod/ponder/ponder-neoforge/1.0.92+mc1.21.1/ponder-neoforge-1.0.92+mc1.21.1.jar', 'ff593fa654f793bbfcf17e5a29f5c5d84a95b716', 822405))
+# minezada-corte: o nosso mod (fonte em modpack/corte-rapido) fica anexado a uma Release, sem jar compilado no repo.
+# Versao nova: anexar o jar a uma Release e trocar versao, url, sha1 e tamanho. Nao apagar a Release que a url usa.
+$jarsFixos = @(@('ponder', 'Ponder', '1.0.92+mc1.21.1', 'https://maven.createmod.net/net/createmod/ponder/ponder-neoforge/1.0.92+mc1.21.1/ponder-neoforge-1.0.92+mc1.21.1.jar', 'ff593fa654f793bbfcf17e5a29f5c5d84a95b716', 822405, 'https://github.com/Creators-of-Create/Ponder'),
+    @('minezada-corte', 'Minezada Corte', '1.1.0', 'https://github.com/EnzoFerroni/minezada/releases/download/v2026.12.16.3/minezada-corte-1.1.0.jar', '1b8932522321079dcb9389692fdd8d50c963deda', 3540, 'https://github.com/EnzoFerroni/minezada/tree/main/modpack/corte-rapido'))
 foreach ($j in $jarsFixos) {
-    $projs["url:$($j[0])"] = [pscustomobject]@{ p = [pscustomobject]@{ slug = $j[0]; title = $j[1]; link = 'https://github.com/Creators-of-Create/Ponder' }
+    $projs["url:$($j[0])"] = [pscustomobject]@{ p = [pscustomobject]@{ slug = $j[0]; title = $j[1]; link = $j[6] }
         v = [pscustomobject]@{ version_number = $j[2] }; f = [pscustomobject]@{ filename = Split-Path $j[3] -Leaf; url = $j[3]; hashes = @{ sha1 = $j[4] }; size = $j[5] }
         pasta = 'mods'; deps = @(); cliente = $true; servidor = $true }
 }

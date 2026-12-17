@@ -5,3 +5,6 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    # Sem isto o titulo vem como "chore(deps): ..." e o check "padrao" recusa.
+    commit-message:
+      prefix: chore

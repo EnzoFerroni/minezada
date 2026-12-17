@@ -62,6 +62,8 @@ jobs:
         run: |
           if [ -z "$PRIVADO_REGEX" ]; then
             if [ "$GITHUB_EVENT_NAME" = pull_request ]; then echo "PR de fork sem segredo: pulado"; exit 0; fi
+            # O GitHub nao entrega segredos ao dependabot, nem no push da branch dele.
+            if [ "$GITHUB_ACTOR" = 'dependabot[bot]' ]; then echo "Dependabot sem segredo: pulado"; exit 0; fi
             echo "::error::segredo PRIVADO_REGEX vazio"; exit 1
           fi
           achou=$(git grep -I -n -i -E -e "$PRIVADO_REGEX" -- . ':!*.jar' | cut -d: -f1,2 || true)

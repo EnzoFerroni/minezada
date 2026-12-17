@@ -1,0 +1,8 @@
+name = "Minezada Corte"
+filename = "minezada-corte-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/EnzoFerroni/minezada/releases/download/v2026.12.16.3/minezada-corte-1.1.0.jar"
+hash-format = "sha1"
+hash = "1b8932522321079dcb9389692fdd8d50c963deda"
