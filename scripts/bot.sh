@@ -45,10 +45,13 @@ pode_assumir() {
   if [ "${ASSUMIR:-0}" = 1 ] && [ "$(memoria_livre_mb)" -ge $((mb + 2048)) ]; then echo 1; else echo 0; fi
 }
 
-# Mac em casa: 1 = na tomada, 2 = na tomada e com a tampa fechada (ninguem usando), 0 = na bateria ou sem pmset.
+# Segundos sem teclado nem mouse.
+parado_s() { ioreg -r -c IOHIDSystem -d 1 | awk '/"HIDIdleTime" =/ { print int($NF / 1000000000); exit }'; }
+
+# Mac em casa: 2 = na tomada e sem ninguem usando (tampa fechada ou 5 min parado), 1 = na tomada e em uso, 0 = na bateria ou sem pmset.
 em_casa() {
   pmset -g ps 2>/dev/null | grep -q "'AC Power'" || { echo 0; return; }
-  if ioreg -r -k AppleClamshellState -d 1 | grep -q '"AppleClamshellState" = Yes'; then echo 2; else echo 1; fi
+  if ioreg -r -k AppleClamshellState -d 1 | grep -q '"AppleClamshellState" = Yes' || [ "$(parado_s)" -ge 300 ]; then echo 2; else echo 1; fi
 }
 
 # 101 = servidor aberto em algum lugar; 5xx = tunel sem servidor; outro = sem internet aqui.

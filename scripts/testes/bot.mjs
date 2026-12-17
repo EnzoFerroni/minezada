@@ -90,7 +90,7 @@ async function aberto(fora, rodando = 1) {
 async function clicar(custom_id, quem = '10') {
   const body = JSON.stringify({ type: 3, user: { id: quem }, data: { custom_id } })
   const sig = Buffer.from(await crypto.subtle.sign('Ed25519', par.privateKey, Buffer.from('1' + body))).toString('hex')
-  const r = await worker.fetch(new Request('https://bot/', { method: 'POST', body, headers: { 'x-signature-ed25519': sig, 'x-signature-timestamp': '1' } }), env, {})
+  const r = await worker.fetch(new Request('https://bot/', { method: 'POST', body, headers: { 'x-signature-ed25519': sig, 'x-signature-timestamp': '1' } }), env, { waitUntil: () => {} })
   return (await r.json()).data.content
 }
 await aberto('Amigo_1', 0); assert.equal(dms.length, 0)
@@ -201,7 +201,20 @@ async function pedeLigar(quem, n) {
 const envelhecer = () => kv.set('pedido:mac', JSON.stringify({ ...JSON.parse(kv.get('pedido:mac')), t: Date.now() - 130000 }))
 assert.equal(await pedeLigar('20', 2), 'mac'); assert.match(respostas[0], /no Mac/)
 assert.equal((await casa(2)).acao, 'ligar')
-assert.equal(await pedeLigar('20', 1), 'pc'); assert.equal(await pedeLigar('10', 1), 'mac')
+// Dono usando: espera 2 min; ele adianta, manda para o PC ou nao responde.
+const semEspera = () => kv.set('pedido:mac', JSON.stringify({ ...JSON.parse(kv.get('pedido:mac')), t: Date.now() - 1000 }))
+assert.equal(await pedeLigar('20', 1), 'mac'); assert.deepEqual(botoes(canal[0]), ['agora:20', 'mandar:20'])
+assert.equal((await casa(1)).acao, null); semEspera(); assert.equal((await casa(1)).acao, 'ligar')
+assert.match(await clicar('mandar:20'), /ja foi para o Mac/)
+await pedeLigar('20', 1); await clicar('agora:20'); assert.equal((await casa(1)).acao, 'ligar')
+for (const pcLigado of [false, true]) {
+  await pedeLigar('20', 1); if (pcLigado) await sinal('pc', 0, -1)
+  canal.length = 0
+  assert.match(await clicar('mandar:20', '20'), /So o dono/); assert.match(await clicar('mandar:20'), /Mandando/)
+  await new Promise((r) => relogio(r, 50))
+  assert.equal(kv.has('pedido:mac'), false); assert.equal(kv.has('pedido:pc'), true)
+  assert.match(canal[0].content, pcLigado ? /Abrindo no PC/ : /ligou o PC/)
+}
 assert.equal(await pedeLigar('10', 0), 'pc'); assert.equal(await pedeLigar('20', null), 'pc'); assert.match(respostas[0], /ligou o PC/)
 await pedeLigar('20', 2); await worker.scheduled({}, env); assert.equal(kv.has('pedido:pc'), false)
 envelhecer(); await worker.scheduled({}, env); await worker.scheduled({}, env)
