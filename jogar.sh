@@ -1,7 +1,10 @@
 #!/usr/bin/env bash
 # Instala/atualiza o Minezada e abre o jogo. Rode no Terminal (serve para instalar, atualizar e reparar):
 #   curl -fsSL https://raw.githubusercontent.com/EnzoFerroni/minezada/main/jogar.sh | bash
-set -euo pipefail
+set -Eeuo pipefail
+# Falha sem mensagem propria (internet, disco): diz o que fazer. O -E leva o trap para dentro das funcoes; o
+# BASH_SUBSHELL evita repetir a mensagem quando a falha e dentro de $( ).
+trap '[ "$BASH_SUBSHELL" -gt 0 ] || printf "\nERRO: a instalacao parou e nada seu foi apagado.\nConfira a internet e se ha 4 GB livres no disco, e rode o comando de novo. Se repetir, mande no grupo uma foto desta janela.\n" >&2' ERR
 # No CI o GITHUB_TOKEN evita o limite de acessos da API (o jogador nao tem e nao precisa).
 gh_auth=(); [ -n "${GITHUB_TOKEN:-}" ] && gh_auth=(-H "Authorization: Bearer $GITHUB_TOKEN")
 # --abrir: modo do atalho Minezada, que baixa este script a cada abertura. Sem perguntas; so refaz o launcher e a
@@ -153,7 +156,7 @@ curl -fsSL "$zip_url" -o "$tmp/pack.zip"
 hash="$(shasum -a 256 "$tmp/pack.zip" 2>/dev/null || sha256sum "$tmp/pack.zip")"; hash="${hash%% *}"
 if [ $atalho = 0 ] || [ "$(cat "$inst/minezada-zip.txt" 2>/dev/null)" != "$hash" ]; then
 mkdir -p "$tmp/x" "$inst/.minecraft"
-(cd "$tmp/x" && unzip -q ../pack.zip)
+unzip -q "$tmp/pack.zip" -d "$tmp/x"
 # shortcut: instance.cfg e sobrescrito (zera tempo de jogo do Prism); trocar por merge se incomodar.
 cp "$tmp/x/instance.cfg" "$tmp/x/mmc-pack.json" "$inst/"
 # Memoria do jogo: 6 GB com 16 GB+ de RAM, 3 GB abaixo de 12 GB (cabe com o dynamic_resources do ModernFix, ligado
