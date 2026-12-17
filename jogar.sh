@@ -156,7 +156,7 @@ curl -fsSL "$zip_url" -o "$tmp/pack.zip"
 hash="$(shasum -a 256 "$tmp/pack.zip" 2>/dev/null || sha256sum "$tmp/pack.zip")"; hash="${hash%% *}"
 if [ $atalho = 0 ] || [ "$(cat "$inst/minezada-zip.txt" 2>/dev/null)" != "$hash" ]; then
 mkdir -p "$tmp/x" "$inst/.minecraft"
-(cd "$tmp/x" && unzip -q ../pack.zip)
+unzip -q "$tmp/pack.zip" -d "$tmp/x"
 # shortcut: instance.cfg e sobrescrito (zera tempo de jogo do Prism); trocar por merge se incomodar.
 cp "$tmp/x/instance.cfg" "$tmp/x/mmc-pack.json" "$inst/"
 # Memoria do jogo: 6 GB com 16 GB+ de RAM, 3 GB abaixo de 12 GB (cabe com o dynamic_resources do ModernFix, ligado
