@@ -107,6 +107,13 @@ async function noPrivado(env, corpo) {
   const { id } = await discord(env, '/users/@me/channels', 'POST', { recipient_id: env.DONO })
   await discord(env, `/channels/${id}/messages`, 'POST', { allowed_mentions: { parse: [] }, ...corpo })
 }
+// Nome escrito no texto: no privado, o Discord mostra a mencao de quem nao esta no cache do aparelho como "usuario-desconhecido".
+// Sem resposta da API, fica a mencao.
+const nomeDe = async (env, id) => {
+  const u = await discord(env, `/users/${id}`, 'GET').catch(() => null)
+  const n = (u?.global_name || u?.username || '').replace(/[\\`*_~|<>@\[\]()#:]/g, '').trim()
+  return n ? `**${n}**` : `<@${id}>`
+}
 // Aviso ao dono. Falha (privado fechado) nao atrapalha o comando.
 const avisarDono = (env, content) => noPrivado(env, { content }).catch((e) => console.log(`privado: ${e.message}`))
 const responderDepois = (env, i, content) =>
@@ -122,7 +129,7 @@ async function ligar(env, i, quem) {
     if (casa === 1) {
       await env.BOT.put('pedido:mac', JSON.stringify({ acao: 'ligar', quem, t: Date.now() + DONO_RESPONDE * 1000 }), { expirationTtl: PEDIDO_VALE })
       await noPrivado(env, {
-        content: `<@${quem}> quer abrir o servidor e voce esta usando o Mac. Sem resposta em 2 minutos, abre no Mac.`,
+        content: `${await nomeDe(env, quem)} quer abrir o servidor e voce esta usando o Mac. Sem resposta em 2 minutos, abre no Mac.`,
         components: [{ type: 1, components: [
           { type: 2, style: 3, label: 'Abrir no Mac agora', custom_id: `agora:${quem}` },
           { type: 2, style: 1, label: 'Mandar para o PC', custom_id: `mandar:${quem}` },
@@ -130,14 +137,14 @@ async function ligar(env, i, quem) {
       }).catch((e) => console.log(`privado: ${e.message}`))
     } else if (casa === 2) {
       await pedir(env, 'mac', 'ligar', quem)
-      await avisarDono(env, `<@${quem}> abriu o servidor no Mac. Se ele nao responder em 2 minutos, vai para o PC.`)
+      await avisarDono(env, `${await nomeDe(env, quem)} abriu o servidor no Mac. Se ele nao responder em 2 minutos, vai para o PC.`)
     } else if (!await ligarPc(env, quem)) {
       return await responderDepois(env, i, 'O computador do servidor esta em uso. Se o dono nao recusar, abre em 2 minutos. O canal avisa.')
     }
     await responderDepois(env, i, 'Pedido feito.')
     await noCanal(env, ABRINDO)
   } catch (e) {
-    await avisarDono(env, `/ligar de <@${quem}> deu erro: ${e.message}`)
+    await avisarDono(env, `/ligar de ${await nomeDe(env, quem)} deu erro: ${e.message}`)
     await responderDepois(env, i, 'Nao consegui abrir o servidor. Ja avisei o dono.').catch(() => {})
   }
 }
@@ -160,7 +167,7 @@ async function ligarPc(env, quem, escolhido = false, vez = 0) {
     // "espera": a tomada ainda nao foi mexida. Se o PC desligar nesse meio tempo, o insistirPc liga.
     await env.BOT.put('pedido:pc', JSON.stringify({ acao: 'ligar', quem, t: Date.now() + DONO_RESPONDE * 1000, espera: true }), { expirationTtl: PEDIDO_VALE })
     await noPrivado(env, {
-      content: `<@${quem}> quer abrir o servidor e o PC esta ligado. Sem resposta em 2 minutos, abre no PC.`,
+      content: `${await nomeDe(env, quem)} quer abrir o servidor e o PC esta ligado. Sem resposta em 2 minutos, abre no PC.`,
       components: [{ type: 1, components: [
         { type: 2, style: 3, label: 'Abrir no PC agora', custom_id: `abrir:pc:${quem}` },
         { type: 2, style: 1, label: 'Abrir no Mac', custom_id: `abrir:mac:${quem}` },
@@ -171,7 +178,7 @@ async function ligarPc(env, quem, escolhido = false, vez = 0) {
   }
   await pedir(env, 'pc', 'ligar', quem)
   await religar(t)
-  await avisarDono(env, `Liguei o PC para abrir o servidor (pedido de <@${quem}>).`)
+  await avisarDono(env, `Liguei o PC para abrir o servidor (pedido de ${await nomeDe(env, quem)}).`)
   return true
 }
 async function esquecerPc(env) {
@@ -188,7 +195,7 @@ async function conferirAbertura(env) {
   if (a.vez === 0) return ligarPc(env, a.quem, true, 1)
   await env.BOT.delete('abrir:pc')
   await noCanal(env, 'Nao consegui abrir o servidor. Ja avisei o dono.')
-  await avisarDono(env, `Tentei abrir no PC duas vezes e o servidor nao abriu (pedido de <@${a.quem}>). Veja a janela do servidor ou o iniciar.log no PC.`)
+  await avisarDono(env, `Tentei abrir no PC duas vezes e o servidor nao abriu (pedido de ${await nomeDe(env, a.quem)}). Veja a janela do servidor ou o iniciar.log no PC.`)
 }
 
 // O Mac pode ter saido de casa ou dormido depois do ultimo sinal: pedido que ele nao buscou vai para o PC.
@@ -210,7 +217,7 @@ async function insistirPc(env) {
   // Pedido que esperava o dono: o PC desligou depois da pergunta, entao esta e a primeira tentativa.
   if (p.espera) await pedir(env, 'pc', 'ligar', p.quem)
   await religar(t)
-  await avisarDono(env, p.espera ? `Liguei o PC para abrir o servidor (pedido de <@${p.quem}>).` : 'O PC ainda nao ligou. Tentei de novo pela tomada.')
+  await avisarDono(env, p.espera ? `Liguei o PC para abrir o servidor (pedido de ${await nomeDe(env, p.quem)}).` : 'O PC ainda nao ligou. Tentei de novo pela tomada.')
 }
 
 // PC desligado: desliga a tomada tambem, e o proximo /ligar so precisa religar. So olha entre 10 min e 1 h depois do ultimo
@@ -291,7 +298,7 @@ async function comando(env, i, ctx) {
     if (n !== 0) return json({ type: 4, data: { flags: 64, content: n > 0 ? `Tem ${n} jogando. Fechar mesmo assim?` : 'Nao sei quantos estao jogando. Fechar mesmo assim?',
       components: [{ type: 1, components: [{ type: 2, style: 4, label: 'Fechar mesmo assim', custom_id: `forcar:${alvo}` }] }] } })
     await pedir(env, alvo, 'desligar', quem)
-    if (!dono) ctx.waitUntil(avisarDono(env, `<@${quem}> pediu para fechar o servidor (${alvo}).`))
+    if (!dono) ctx.waitUntil(avisarDono(env, `${await nomeDe(env, quem)} pediu para fechar o servidor (${alvo}).`))
     return msg('Servidor fechando em ate 1 minuto.')
   }
   return msg('Comando desconhecido.', true)
@@ -331,7 +338,7 @@ async function botao(env, i, ctx) {
     if (Object.values(await hosts(env)).some((h) => h.rodando)) return json({ type: 7, data: { content: 'O servidor ja abriu. Para fechar, use /desligar.', components: [] } })
     await esquecerPc(env)
     ctx.waitUntil(noCanal(env, 'O dono nao pode abrir o servidor agora.'))
-    return json({ type: 7, data: { content: `O dono recusou o pedido de <@${partes[1]}>.`, components: [], allowed_mentions: { parse: [] } } })
+    return json({ type: 7, data: { content: `O dono recusou o pedido de ${await nomeDe(env, partes[1])}.`, components: [], allowed_mentions: { parse: [] } } })
   }
   const [, host, pediu] = partes
   if (host !== 'pc' && host !== 'mac') return msg('Botao invalido.', true)
@@ -344,7 +351,7 @@ async function botao(env, i, ctx) {
     ctx.waitUntil(ligarPc(env, pediu, true).catch((e) => avisarDono(env, `Deu erro no PC: ${e.message}`)))
   }
   ctx.waitUntil(noCanal(env, ABRINDO))
-  return json({ type: 7, data: { content: `Abrindo no ${host.toUpperCase()} (pedido de <@${pediu}>). Uns 5 minutos.`, components: [], allowed_mentions: { parse: [] } } })
+  return json({ type: 7, data: { content: `Abrindo no ${host.toUpperCase()} (pedido de ${await nomeDe(env, pediu)}). Uns 5 minutos.`, components: [], allowed_mentions: { parse: [] } } })
 }
 
 // Troca de host: pergunta ao dono, no privado, se outra maquina assume. So entra quem mandou assumir=1 (ASSUMIR no config.env

@@ -116,7 +116,7 @@ Como escrever: `docs/livro-estilo.md`. O que cada mod tem hoje: `docs/missoes.md
 | Dividido por assunto, e não por eras | Com as eras, um mod ficava partido entre grupos. A era virou um aviso de quando começar o capítulo | #274 |
 | Missão que muda de nome ou de lugar mantém o `id` antigo | Sem isso, quem já fez a missão perde o progresso | #238 |
 | Farms grandes em capítulos próprios; só a de pedra tem esquema pronto | Os outros esquemas precisam ser montados e testados em sobrevivência | #232, #275 |
-| Troféus e cartas de bicho no Museu | Coleção opcional, que não trava a progressão | #289 |
+| Troféus e cartas de criaturas no Museu | Coleção opcional, que não trava a progressão | #289 |
 
 Em 17/12/2026 o livro foi dado como pronto, e as issues dele foram fechadas. Ideias para quando ele voltar a mudar:
 

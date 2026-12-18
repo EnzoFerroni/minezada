@@ -42,9 +42,9 @@
         'Objetivo: fazer a jardineira de carvalho.'
     ) }
     @{ t = 'Fazenda sem bagunça'; id = 'Bichos em um bloco > Fazenda sem bagunça'; marco = $true; mod = @('easy-villagers', 'easy-mob-farm'); depois = 'Trocar ofertas do aldeão'; sub = 'Leia antes'; d = @(
-        'Fazendas de bicho normais precisam de muito espaço e deixam o servidor lento.'
+        'Fazendas de animais normais precisam de muito espaço e deixam o servidor lento.'
         ''
-        'Aqui o bicho fica &edentro de um bloco&r: o aldeão vira item, o golem de ferro vira uma fazenda e os outros bichos viram cartões.'
+        'Aqui o animal fica &edentro de um bloco&r: o aldeão vira item, o golem de ferro vira uma fazenda e os outros animais viram cartões.'
         ''
         'Em qualquer item, &eR&r mostra a receita e &eU&r mostra para que ele serve.'
         ''

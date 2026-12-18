@@ -14,7 +14,7 @@
         'Objetivo: matar todos os minichefes.'
     ) }
     @{ t = 'Câmaras de desafio'; id = 'Pelo mundo > Câmaras de desafio'; opcional = $true; estrutura = 'minecraft:trial_chambers'; depois = 'Armado até os dentes'; d = @(
-        'São salas com &eGeradores do Desafio&r que colocam ondas de bichos para você enfrentar.'
+        'São salas com &eGeradores do Desafio&r que colocam ondas de monstros para você enfrentar.'
         ''
         'Vença todas as ondas para ganhar &eChaves do Desafio&r e abrir os cofres do local.'
         ''

@@ -42,7 +42,7 @@
         'Clique em &aConcluir&r.'
     ); p = 'create:sturdy_sheet'; n = 2 }
     @{ t = 'Horário'; id = 'Create 5: trens > Horário'; marco = $true; item = 'create:schedule'; sacola = 'epica'; depois = 'Montar um trem'; sub = 'Trem automático'; d = @(
-        'Com um &ehorário&r na mão, clique em quem está nos &econtroles&r, que pode até ser um bicho sentado.'
+        'Com um &ehorário&r na mão, clique em quem está nos &econtroles&r, que pode até ser uma criatura sentada.'
         ''
         'Assim o trem passa a andar sozinho seguindo a lista de estações que você configurou.'
         ''
@@ -135,7 +135,7 @@
     @{ t = 'Ligar o trem'; depois = 'Montar a ferrovia'; d = @(
         'Em uma &eestação&r, entre no modo de montagem, aplique &erevestimento de trem&r no trilho, cole os blocos com &esuper cola&r (&eW&r no item) e coloque os &econtroles&r (&eW&r no item).'
         ''
-        'Ponha um bicho sentado ou queimador de blaze na frente dos controles e confirme a montagem.'
+        'Ponha uma criatura sentada ou queimador de blaze na frente dos controles e confirme a montagem.'
         ''
         'Clique em &aConcluir&r.'
     ) }

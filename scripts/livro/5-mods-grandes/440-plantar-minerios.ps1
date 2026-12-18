@@ -1,6 +1,6 @@
 ﻿@{ t = 'Plantar minérios'; g = 'Outros mods grandes'; era = 3; icone = 'mysticalagriculture:inferium_essence'; sub = 'Cultive minérios, recursos e criaturas'; m = @(
     @{ t = 'Minério que se planta'; id = 'Agricultura mística > Minério que se planta'; marco = $true; item = 'mysticalagriculture:inferium_essence'; q = 16; depois = ''; sub = 'Comece por aqui'; d = @(
-        'O &eMystical Agriculture&r cria sementes de recursos e bichos que crescem como trigo.'
+        'O &eMystical Agriculture&r cria sementes de recursos e criaturas que crescem como trigo.'
         ''
         'Comece com &eEssência de Infério&r: ache o minério entre Y -32 e 64 ou mate criaturas. Aperte &eU&r nela no JEI.'
         ''
@@ -87,8 +87,8 @@
         ''
         'Objetivo: fazer 1 Mesa de Ajustes.'
     ) }
-    @{ t = 'Sementes de bichos'; id = 'Agricultura mística > Sementes de bichos'; item = 'mysticalagriculture:soul_jar'; depois = 'Primeira semente'; sub = 'Almas'; d = @(
-        'Sementes de bichos pedem almas: mate criaturas com a &eAdaga de Almalio&r para encher o &eJarro de Almas&r e criar a semente.'
+    @{ t = 'Sementes de criaturas'; id = 'Agricultura mística > Sementes de bichos'; item = 'mysticalagriculture:soul_jar'; depois = 'Primeira semente'; sub = 'Almas'; d = @(
+        'Sementes de criaturas pedem almas: mate criaturas com a &eAdaga de Almalio&r para encher o &eJarro de Almas&r e criar a semente.'
         ''
         'O &eMinério de Almalio&r nasce em Pedra das Almas no Nether e funde em Pó de Almalio. Aperte &eR&r no JEI.'
         ''

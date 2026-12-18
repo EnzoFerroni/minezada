@@ -18,14 +18,14 @@
         'Clique em &aConcluir&r.'
     ); p = 'minecraft:torch'; n = 8 }
     @{ t = 'O que é isso?'; id = 'Primeiros passos > O que é isso?'; mod = @('jade', 'jade-addons-forge'); depois = 'Bem-vindo ao Minezada'; sub = 'Jade'; d = @(
-        'Mire em qualquer bloco ou bicho para ver o nome e o mod dele no &etopo da tela&r.'
+        'Mire em qualquer bloco ou criatura para ver o nome e o mod no &etopo da tela&r.'
         ''
-        'Isso mostra de qual mod é um bloco, a vida de um bicho ou o que há dentro de uma máquina.'
+        'Isso mostra de qual mod é um bloco, a vida de uma criatura ou o que há dentro de uma máquina.'
         ''
         'Clique em &aConcluir&r.'
     ) }
     @{ t = 'Para que serve?'; id = 'Primeiros passos > Para que serve?'; mod = @('item-descriptions'); depois = 'Receitas: R e U'; sub = 'Item Descriptions'; d = @(
-        'Achou um item, bloco ou bicho e não sabe para que serve? Passe o mouse nele e segure &eCtrl&r.'
+        'Achou um item, bloco ou animal e não sabe para que serve? Passe o mouse nele e segure &eCtrl&r.'
         ''
         'Aparece uma explicação curta do item. Para ver a receita no JEI, aperte &eR&r nele.'
         ''
@@ -34,7 +34,7 @@
     @{ t = 'Mapa e minimapa'; id = 'Primeiros passos > Mapa'; marco = $true; mod = @('xaeros-minimap', 'xaeros-world-map'); depois = 'Bem-vindo ao Minezada'; sub = 'Nunca mais se perca'; d = @(
         'O &eminimapa&r fica no canto da tela. A tecla &eM&r abre o mapa do mundo e &eN&r marca um ponto (waypoint) na sua casa.'
         ''
-        'Aperte &eY&r para mudar tamanho, posição e mostrar coordenadas, bioma ou hora. Em &eY > Radar de entidades&r, ligue bichos e monstros.'
+        'Aperte &eY&r para mudar tamanho, posição e mostrar coordenadas, bioma ou hora. Em &eY > Radar de entidades&r, ligue animais e monstros.'
         ''
         'Clique em &aConcluir&r.'
     ); p = 'minecraft:bread'; n = 4 }
@@ -46,9 +46,9 @@
         'Clique em &aConcluir&r.'
     ) }
     @{ t = 'Atravessar a grama'; id = 'Utilidades 1: mineração e ajudas > Atravessar a grama'; mod = @('cut-through'); depois = 'O que é isso?'; sub = 'Cut Through'; d = @(
-        'Com o &eCut Through&r, você consegue &eatacar bichos atrás de blocos transparentes&r, como grama alta, sem quebrar o bloco.'
+        'Com o &eCut Through&r, você consegue &eatacar criaturas atrás de blocos transparentes&r, como grama alta, sem quebrar o bloco.'
         ''
-        'Basta mirar no bicho atrás da grama e atacar normalmente.'
+        'Basta mirar na criatura atrás da grama e atacar normalmente.'
         ''
         'Clique em &aConcluir&r.'
     ) }
@@ -80,10 +80,10 @@
         ''
         'Clique em &aConcluir&r.'
     ) }
-    @{ t = 'Carregar baús e bichos'; id = 'Primeiros passos > Carregar baús e bichos'; opcional = $true; mod = @('carry-on'); depois = 'Bancada que mostra'; sub = 'Carry On'; d = @(
+    @{ t = 'Carregar baús e animais'; id = 'Primeiros passos > Carregar baús e bichos'; opcional = $true; mod = @('carry-on'); depois = 'Bancada que mostra'; sub = 'Carry On'; d = @(
         'Com as &emãos vazias&r, segure &eShift&r (tecla &eCarry&r em Controles) e clique com o botão direito em um baú para carregá-lo inteiro, com os itens dentro.'
         ''
-        'Clique com o botão direito em um bloco para soltar. Funciona com alguns bichos, mas alguns blocos de mods não podem ser carregados.'
+        'Clique com o botão direito em um bloco para soltar. Funciona com alguns animais, mas alguns blocos de mods não podem ser carregados.'
         ''
         'Clique em &aConcluir&r.'
     ) }
@@ -111,7 +111,7 @@
     @{ t = 'Altura dos minérios'; id = 'Utilidades 1: mineração e ajudas > Altura dos minérios'; mod = @('just-enough-resources-jer'); depois = 'Bem-vindo ao Minezada'; sub = 'Just Enough Resources'; d = @(
         'No JEI, aperte &eU&r sobre um minério para abrir as abas do &eJust Enough Resources&r. A aba de geração do mundo mostra em qual altura o minério aparece.'
         ''
-        'Sobre um bicho ou monstro, a aba &eMob Drops&r mostra o que ele solta, a experiência e os biomas onde aparece.'
+        'Sobre um animal ou monstro, a aba &eMob Drops&r mostra o que ele solta, a experiência e os biomas onde aparece.'
         ''
         'Clique em &aConcluir&r.'
     ) }

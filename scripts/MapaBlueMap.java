@@ -340,7 +340,7 @@ static final Pattern ESTRUTURA = Pattern.compile("\\{\"id\":\"([^\"]+)\",\"x\":(
                 case "portais" -> "Portais do Nether";
                 case "jogadores" -> "Jogadores";
                 case "estruturas" -> "Estruturas";
-                case "bichos" -> "Bichos";
+                case "bichos" -> "Animais";
                 case "mortes" -> "Mortes";
                 case "calor" -> "Calor";
                 default -> "Terrenos do OPAC";

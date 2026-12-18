@@ -149,8 +149,8 @@ if ($museu) {
     $comidaTag = @{}; foreach ($k in $museu.comida.Keys) { $comidaTag[$k] = 1 }
     foreach ($l in [IO.File]::ReadAllLines((Join-Path $PSScriptRoot 'livro-comidas.txt'))) { if ($l.Trim()) { $museu.comida[$l.Trim()] = 1 } }
     $colecoes = @(
-        @{ t = 'Zoológico'; lista = 'ovo'; tipo = 'olhaBicho'; icone = 'minecraft:lead'; p = 'minecraft:spyglass'; sub = 'Todos os bichos do pack, até os perigosos'
-            d = 'Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.'; o = 'olhar para cada bicho da lista' }
+        @{ t = 'Zoológico'; lista = 'ovo'; tipo = 'olhaBicho'; icone = 'minecraft:lead'; p = 'minecraft:spyglass'; sub = 'Todos os animais do pack, até os perigosos'
+            d = 'Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.'; o = 'olhar para cada animal da lista' }
         @{ t = 'Gourmet'; lista = 'comida'; tipo = 'item'; icone = 'minecraft:cake'; p = 'minecraft:bowl'; sub = 'Uma de cada comida'
             d = 'Cada missão tem as comidas de um mod. Ter a comida no inventário já conta; comer comida nova também dá coração extra (Spice of Life).'; o = 'ter uma de cada comida da lista' }
         @{ t = 'Cartógrafo'; lista = 'estrutura'; tipo = 'estrutura'; icone = 'minecraft:filled_map'; p = 'explorerscompass:explorerscompass'; sub = 'Todas as estruturas'
