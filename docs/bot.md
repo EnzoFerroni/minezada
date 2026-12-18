@@ -16,7 +16,7 @@ Liga e fecha o servidor pelo Discord. Roda em um Cloudflare Worker gratis (`bot/
 
 Quem tenta entrar sem estar liberado aparece no privado do dono, com o nick, se existe conta original com ele e os botoes Aprovar, Aprovar sem original e Recusar. Aprovado entra em uns 2 minutos; recusado nao pergunta de novo por 30 dias.
 
-Cada pessoa espera 2 minutos entre um comando e outro. O bot nunca corta a tomada com o PC ligado (acima de 20 W).
+Cada pessoa espera 2 minutos entre um comando e outro. O bot nunca corta a tomada com o PC ligado (acima de 20 W). Com o PC desligado e a tomada ligada, ele corta por 15 s e religa; se o PC nao buscar o pedido em 3 min, o agendamento de 5 min repete o corte e avisa o dono.
 
 O canal so recebe avisos curtos (abrindo, aberto, fechado, caiu), com a opcao do Discord de nao notificar ninguem. Quem pediu, em qual computador abre, perguntas e erros vao so no privado do dono.
 
