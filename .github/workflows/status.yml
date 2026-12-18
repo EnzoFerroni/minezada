@@ -121,7 +121,7 @@ jobs:
           # A pagina mostra quem esta jogando agora. O historico.txt guarda so a quantidade, nunca os nicks. Quem desliga
           # "Permitir listagem em servidores" no jogo vem como "Anonymous Player" e fica de fora.
           jq -c --arg t "$(cat agora.txt)" '
-            .nomes = [(.nomes // [])[] | select(test("^[A-Za-z0-9_]{3,16}$"))]
+            (.nomes = [(.nomes // [])[] | select(test("^[A-Za-z0-9_]{3,16}$"))])
             + {
               atualizado: $t,
               schemaVersion: 1,
