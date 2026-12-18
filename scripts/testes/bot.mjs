@@ -185,7 +185,7 @@ globalThis.fetch = async (url, o) => {
   return fetchTuya(url, o)
 }
 const relogio = globalThis.setTimeout
-globalThis.setTimeout = (f, ms) => relogio(f, ms === 5000 ? 0 : ms)
+globalThis.setTimeout = (f, ms) => relogio(f, [5000, 15000, 30000].includes(ms) ? 0 : ms)
 env.APPLICATION_ID = '9'
 const casa = async (n) => (await worker.fetch(new Request(`https://bot/host?nome=mac&rodando=0&casa=${n}`, { headers: { authorization: 'Bearer x' } }), env, { waitUntil: () => {} })).json()
 async function pedeLigar(quem, n) {
@@ -208,7 +208,16 @@ assert.equal(await pedeLigar('20', 1), 'mac'); assert.deepEqual(botoes(privado[0
 assert.equal((await casa(1)).acao, null); semEspera(); assert.equal((await casa(1)).acao, 'ligar')
 assert.match(await clicar('mandar:20'), /ja foi para o Mac/)
 await pedeLigar('20', 1); await clicar('agora:20'); assert.equal((await casa(1)).acao, 'ligar')
+let estado = [], comandos = []
+const semTomada = globalThis.fetch
+globalThis.fetch = async (url, o) => {
+  if (String(url).endsWith('/status')) return new Response(JSON.stringify({ success: true, result: estado }))
+  if (String(url).endsWith('/commands')) comandos.push(JSON.parse(o.body).commands[0].value)
+  return semTomada(url, o)
+}
+const consumo = (ligada, potencia) => [{ code: 'switch_1', value: ligada }, { code: 'cur_power', value: potencia }]
 for (const pcLigado of [false, true]) {
+  estado = consumo(true, pcLigado ? 950 : 0)
   await pedeLigar('20', 1); if (pcLigado) await sinal('pc', 0, -1)
   privado.length = 0
   assert.match(await clicar('mandar:20', '20'), /So o dono/); assert.match(await clicar('mandar:20'), /Mandando/)
@@ -216,6 +225,7 @@ for (const pcLigado of [false, true]) {
   assert.equal(kv.has('pedido:mac'), false); assert.equal(kv.has('pedido:pc'), true)
   assert.match(privado[0].content, pcLigado ? /Abrindo no PC/ : /Liguei o PC/)
 }
+estado = []
 assert.equal(await pedeLigar('10', 0), 'pc'); assert.equal(await pedeLigar('20', null), 'pc'); assert.match(privado[0].content, /Liguei o PC/)
 await pedeLigar('20', 2); await worker.scheduled({}, env); assert.equal(kv.has('pedido:pc'), false)
 envelhecer(); await worker.scheduled({}, env); await worker.scheduled({}, env)
@@ -223,10 +233,63 @@ assert.equal(kv.has('pedido:mac'), false); assert.equal(kv.has('pedido:pc'), tru
 assert.equal(canal.length, 1); assert.match(privado[1].content, /Mac nao respondeu/); assert.match(privado[2].content, /Liguei o PC/)
 await pedeLigar('20', 2); envelhecer(); tunel = 101; await worker.scheduled({}, env)
 assert.equal(kv.has('pedido:pc'), false); assert.equal(canal.length, 1)
-// PC ligado e sem Mac: pergunta so no privado; recusa avisa o canal sem detalhe.
-tunel = 530; limpa(); await sinal('pc', 0, -1)
+// PC que nao ligou: depois de 3 min corta e religa a tomada de novo. Com consumo, pedido novo ou ja buscado, nao mexe.
+tunel = 530
+for (const [ligada, potencia, idade, acao, esperado] of [
+  [true, 0, 200, 'ligar', [false, true]], [false, 0, 200, 'ligar', [true]],
+  [true, 950, 200, 'ligar', []], [true, 0, 60, 'ligar', []], [true, 0, 200, 'desligar', []], [true, 0, 200, null, []],
+]) {
+  limpa(); comandos = []; estado = [{ code: 'switch_1', value: ligada }, { code: 'cur_power', value: potencia }]
+  if (acao) kv.set('pedido:pc', JSON.stringify({ acao, quem: '20', t: Date.now() - idade * 1000 }))
+  await worker.scheduled({}, env)
+  assert.deepEqual(comandos, esperado); assert.equal(privado.length, esperado.length ? 1 : 0)
+  assert.equal(kv.has('pedido:pc'), acao !== null)
+}
+// PC desligado ha mais de 10 min: desliga a tomada, menos com consumo (tambem na segunda leitura), sinal recente ou pedido.
+const desligada = [{ code: 'switch_1', value: false }], ociosa = [{ code: 'switch_1', value: true }, { code: 'cur_power', value: 0 }]
+const emUso = [{ code: 'switch_1', value: true }, { code: 'cur_power', value: 950 }]
+for (const [leituras, idade, pedido, esperado] of [
+  [[ociosa, ociosa], 700, false, [false]], [[ociosa, emUso], 700, false, []], [[emUso, emUso], 700, false, []],
+  [[desligada, desligada], 700, false, []], [[ociosa, ociosa], 60, false, []], [[ociosa, ociosa], null, false, []], [[ociosa, ociosa], 700, true, []],
+]) {
+  limpa(); comandos = []
+  const fila = [...leituras]
+  const comFila = globalThis.fetch
+  globalThis.fetch = async (url, o) => { if (String(url).endsWith('/status')) estado = fila.shift() ?? estado; return comFila(url, o) }
+  if (idade !== null) kv.set('host:pc', JSON.stringify({ t: Date.now() - idade * 1000, rodando: false, jogadores: -1 }))
+  if (pedido) kv.set('pedido:pc', JSON.stringify({ acao: 'ligar', quem: '20', t: Date.now() }))
+  await worker.scheduled({}, env)
+  assert.deepEqual(comandos, esperado)
+  globalThis.fetch = comFila
+}
+// PC ligado e sem Mac: avisa no privado e abre em 2 min; recusa cancela e avisa o canal sem detalhe.
+tunel = 530; limpa(); await sinal('pc', 0, -1); estado = consumo(true, 950); comandos = []
 const guarda = new Map(kv); const limpaAntes = kv.clear; kv.clear = () => { limpaAntes.call(kv); for (const [a, b] of guarda) kv.set(a, b) }
-assert.equal(await pedeLigar('20', null), ''); assert.equal(canal.length, 0); assert.match(respostas[0], /Perguntei ao dono/)
+assert.equal(await pedeLigar('20', null), 'pc'); assert.equal(canal.length, 0); assert.match(respostas[0], /abre em 2 minutos/)
+assert.equal(await sinal('pc', 0, -1), null)
 assert.deepEqual(botoes(privado[0]), ['abrir:pc:20', 'abrir:mac:20', 'recusar:20'])
 await clicar('recusar:20'); assert.deepEqual(canal.map((m) => m.content), ['O dono nao pode abrir o servidor agora.'])
+assert.equal(kv.has('pedido:pc'), false); assert.equal(kv.has('abrir:pc'), false)
+const vence = (k, s) => kv.set(k, JSON.stringify({ ...JSON.parse(kv.get(k)), t: Date.now() - s * 1000 }))
+const espera = () => new Promise((r) => relogio(r, 50))
+// Dono nao respondeu: abre sozinho.
+await pedeLigar('20', null); vence('pedido:pc', 1); assert.equal(await sinal('pc', 0, -1), 'ligar'); assert.deepEqual(comandos, [])
+// Com um pedido em andamento, outro /ligar nao pergunta de novo.
+guarda.set('abrir:pc', kv.get('abrir:pc')); await pedeLigar('20', null); guarda.delete('abrir:pc')
+assert.match(respostas[0], /ja esta abrindo/); assert.equal(privado.length, 0)
+// PC desligado ha menos de 10 min (sinal ainda vale): liga a tomada sem perguntar.
+estado = consumo(true, 0); assert.equal(await pedeLigar('20', null), 'pc')
+assert.deepEqual(comandos, [false, true]); assert.equal(botoes(privado[0]), undefined); assert.match(privado[0].content, /Liguei o PC/)
+// PC desligou depois da pergunta: o botao e o agendamento ligam a tomada.
+for (const agir of [() => clicar('abrir:pc:20'), () => worker.scheduled({}, env)]) {
+  estado = consumo(true, 950); await pedeLigar('20', null); estado = consumo(true, 0); comandos = []
+  await agir(); await espera()
+  assert.deepEqual(comandos, [false, true]); assert.ok(JSON.parse(kv.get('pedido:pc')).t <= Date.now())
+}
+// Pedido buscado e servidor fechado depois de 10 min: tenta mais uma vez e depois avisa. Servidor aberto encerra o pedido.
+await pedeLigar('20', null); kv.delete('pedido:pc'); comandos = []; await worker.scheduled({}, env); assert.deepEqual(comandos, [])
+vence('abrir:pc', 700); await worker.scheduled({}, env); assert.deepEqual(comandos, [false, true]); assert.equal(kv.has('pedido:pc'), true)
+kv.delete('pedido:pc'); vence('abrir:pc', 700); canal.length = 0; await worker.scheduled({}, env)
+assert.deepEqual(canal.map((m) => m.content), ['Nao consegui abrir o servidor. Ja avisei o dono.']); assert.equal(kv.has('abrir:pc'), false)
+await pedeLigar('20', null); await sinal('pc', 1, 0); assert.equal(kv.has('abrir:pc'), false)
 console.log('ok: Mac primeiro')

@@ -73,6 +73,10 @@ h2 { margin: 0 0 12px; font-size: 22px; font-weight: 600; color: var(--texto); }
 .servidor img { width: 72px; height: 72px; grid-row: span 3; }
 .servidor .nome { font-size: 22px; font-weight: 600; }
 .servidor .motd { color: #d8d8d8; }
+.servidor .online { grid-column: 2; display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 8px; }
+.servidor .online[hidden] { display: none; }
+.servidor .online span { display: inline-flex; align-items: center; gap: 6px; }
+.servidor .online img { width: 24px; height: 24px; image-rendering: pixelated; }
 .servidor .extra { color: #bdbdbd; font-size: 15px; }
 .servidor .direita { grid-row: 1; grid-column: 3; display: flex; align-items: center; gap: 8px; color: #f0f0f0; }
 @media (max-width: 560px) {
@@ -309,6 +313,7 @@ h3.grupo { margin: 20px 0 10px; font-size: 18px; font-weight: 600; }
     <div class="direita"><span id="servidor-jog">…</span><span class="sinal" id="sinal"><i style="height:4px"></i><i style="height:7px"></i><i style="height:10px"></i><i style="height:13px"></i><i style="height:16px"></i></span></div>
     <div class="motd" id="servidor-motd">Consultando…</div>
     <div class="extra" id="servidor-extra"></div>
+    <div class="online" id="servidor-online" hidden></div>
   </div>
 
   <nav class="abas" id="abas" aria-label="Partes da página">
@@ -625,7 +630,11 @@ async function servidor(h) {
   if (icone.getAttribute("src") !== src) icone.src = src;
   const s = await pega(doStatus("status.json"));
   const jog = document.getElementById("servidor-jog"), motd = document.getElementById("servidor-motd"), extra = document.getElementById("servidor-extra");
-  const sinal = document.getElementById("sinal");
+  const sinal = document.getElementById("sinal"), online = document.getElementById("servidor-online");
+  // O servidor manda ate 12 nicks; quem esconde o nome entra so na conta.
+  const nomes = s && s.online ? s.nomes || [] : [], resto = nomes.length ? s.jogadores - nomes.length : 0;
+  online.hidden = !nomes.length;
+  online.innerHTML = nomes.map(n => `<span><img src="${cabeca(n)}" alt="">${esc(n)}</span>`).join("") + (resto > 0 ? `<span>e mais ${resto}</span>` : "");
   if (s && s.online) {
     jog.textContent = `${s.jogadores}/${s.max}`;
     sinal.classList.add("on");
