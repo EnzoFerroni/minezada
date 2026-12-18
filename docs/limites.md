@@ -17,7 +17,7 @@ Tudo aqui usa plano grátis, e cada serviço tem um teto. Esta lista diz quanto 
 |---|---|---|---|
 | Gravações do bot (Cloudflare KV) | [1.000 por dia](https://developers.cloudflare.com/kv/platform/limits/) | até uns 900 por dia (conta pelo código): 580 com os dois hosts ligados direto e 320 das peças dos computadores (40 computadores, uma a cada 3 h). Com 8 jogadores, umas 64 no lugar das 320 | O bot deixa de saber quem está ligado até o dia virar |
 | Pedidos ao bot (Cloudflare Workers) | [100.000 por dia, 10 ms de CPU cada](https://developers.cloudflare.com/workers/platform/limits/) | até uns 5.800 por dia | O bot para até a meia-noite UTC |
-| API da tomada (Tuya, teste grátis) | [uns 26 mil pedidos por mês](https://developer.tuya.com/en/docs/iot/membership-service?id=K9m8k45jwvg9j), só uso pessoal | só quando alguém liga o PC pelo bot | A tomada para de responder ao bot até o mês virar; o app continua |
+| API da tomada (Tuya, teste grátis) | [uns 26 mil pedidos por mês](https://developer.tuya.com/en/docs/iot/membership-service?id=K9m8k45jwvg9j), só uso pessoal | quando alguém liga o PC pelo bot e na primeira hora depois de o PC desligar | A tomada para de responder ao bot até o mês virar; o app continua |
 | API do GitHub sem login | [60 pedidos por hora por internet (IP)](https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api) | 1 ou 2 por abertura do jogo; a página não usa mais | No jogo, o pack pode vir do cache antigo |
 | API do GitHub nas Actions | 1.000 pedidos por hora por repositório | não medido | Actions falham com erro 403 |
 | Tráfego da página | 100 GB por mês (aviso, não corte) | não medido | O GitHub pode pedir para reduzir |

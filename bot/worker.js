@@ -5,6 +5,10 @@
 
 const TUYA = 'https://openapi.tuyaus.com'
 const WATTS_PC_LIGADO = 20       // abaixo disso o PC esta desligado (a tomada fica em ~0-3 W)
+// Com 5 s a fonte ainda tinha carga e a placa-mae nao percebia a queda. Maximo uns 20 s: o Worker morre 30 s depois de responder.
+const CORTE = 15000              // ms com a tomada desligada antes de religar
+const CONFIRMA = 30000           // ms entre as duas leituras antes de desligar a tomada
+const PC_BUSCA = 180             // o PC busca o pedido uns 60 s depois de ligar; sem buscar em 3 min, corta a tomada de novo
 const ESPERA_USO = 120           // segundos entre dois /ligar ou /desligar da mesma pessoa
 const PEDIDO_VALE = 900          // pedido some depois de 15 min sem host buscar
 const MAC_BUSCA = 120           // o Mac busca pedidos a cada 30 s; sem buscar em 2 min, vai para o PC
@@ -53,6 +57,12 @@ async function tomada(env) {
     watts: (est.cur_power ?? 0) / 10,
     mudar: (v) => tuya(env, 'POST', `${caminho}/commands`, JSON.stringify({ commands: [{ code: 'switch_1', value: v }] }), token),
   }
+}
+
+// A BIOS liga o PC quando a energia volta: tomada ja ligada precisa de um corte antes.
+async function religar(t) {
+  if (t.ligada) { await t.mudar(false); await dormir(CORTE) }
+  await t.mudar(true)
 }
 
 // Lista de quem pode usar: fica no KV (muda por /adicionar e /remover). Na primeira vez vem do segredo AMIGOS.
@@ -151,8 +161,7 @@ async function ligarPc(env, quem, escolhido = false) {
     return false
   }
   await pedir(env, 'pc', 'ligar', quem)
-  if (t.ligada) { await t.mudar(false); await dormir(5000) }
-  await t.mudar(true)
+  await religar(t)
   await avisarDono(env, `Liguei o PC para abrir o servidor (pedido de <@${quem}>).`)
   return true
 }
@@ -165,6 +174,31 @@ async function passarParaPc(env) {
   if (Object.values(await hosts(env)).some((h) => h.rodando) || await abertoPeloTunel()) return
   await avisarDono(env, 'O Mac nao respondeu. Vou tentar o PC.')
   await ligarPc(env, p.quem).catch((e) => avisarDono(env, `Deu erro no PC: ${e.message}`))
+}
+
+// O PC nao buscou o pedido e continua sem consumo: nao ligou. Repete o corte a cada 5 min ate o pedido vencer.
+async function insistirPc(env) {
+  const p = await env.BOT.get('pedido:pc', 'json')
+  if (p?.acao !== 'ligar' || Date.now() - p.t < PC_BUSCA * 1000) return
+  const t = await tomada(env)
+  if (t.ligada && t.watts >= WATTS_PC_LIGADO) return
+  await religar(t)
+  await avisarDono(env, 'O PC nao ligou. Cortei e religuei a tomada de novo.')
+}
+
+// PC desligado: desliga a tomada tambem, e o proximo /ligar so precisa religar. So olha entre 10 min e 1 h depois do ultimo
+// sinal (o host:pc some do KV em 1 h), para gastar pouco da cota da Tuya.
+async function desligarTomada(env) {
+  const livre = async () => {
+    const h = await env.BOT.get('host:pc', 'json')
+    return h && Date.now() - h.t >= HOST_VALE * 1000 && !(await env.BOT.get('pedido:pc'))
+  }
+  const parado = (t) => t.ligada && t.watts < WATTS_PC_LIGADO
+  if (!(await livre()) || !parado(await tomada(env))) return
+  // Alguem pode ter acabado de ligar: o consumo leva uns 10 s para aparecer.
+  await dormir(CONFIRMA)
+  const t = await tomada(env)
+  if (parado(t) && await livre()) await t.mudar(false)
 }
 
 async function comando(env, i, ctx) {
@@ -463,7 +497,10 @@ async function responderFora(env, acao, nick) {
 export default {
   async scheduled(evento, env) {
     await conferirQueda(env)
+    // Antes do passarParaPc: o pedido que ele cria agora ainda nao conta.
+    await insistirPc(env).catch((e) => console.log(`pc: ${e.message}`))
     await passarParaPc(env).catch((e) => console.log(`mac: ${e.message}`))
+    await desligarTomada(env).catch((e) => console.log(`tomada: ${e.message}`))
     await conferirPrazos(env, evento.scheduledTime)
   },
   async fetch(req, env, ctx) {

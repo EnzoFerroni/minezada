@@ -185,7 +185,7 @@ globalThis.fetch = async (url, o) => {
   return fetchTuya(url, o)
 }
 const relogio = globalThis.setTimeout
-globalThis.setTimeout = (f, ms) => relogio(f, ms === 5000 ? 0 : ms)
+globalThis.setTimeout = (f, ms) => relogio(f, ms === 15000 || ms === 30000 ? 0 : ms)
 env.APPLICATION_ID = '9'
 const casa = async (n) => (await worker.fetch(new Request(`https://bot/host?nome=mac&rodando=0&casa=${n}`, { headers: { authorization: 'Bearer x' } }), env, { waitUntil: () => {} })).json()
 async function pedeLigar(quem, n) {
@@ -223,6 +223,43 @@ assert.equal(kv.has('pedido:mac'), false); assert.equal(kv.has('pedido:pc'), tru
 assert.equal(canal.length, 1); assert.match(privado[1].content, /Mac nao respondeu/); assert.match(privado[2].content, /Liguei o PC/)
 await pedeLigar('20', 2); envelhecer(); tunel = 101; await worker.scheduled({}, env)
 assert.equal(kv.has('pedido:pc'), false); assert.equal(canal.length, 1)
+// PC que nao ligou: depois de 3 min corta e religa a tomada de novo. Com consumo, pedido novo ou ja buscado, nao mexe.
+tunel = 530
+const semTomada = globalThis.fetch
+let estado = [], comandos = []
+globalThis.fetch = async (url, o) => {
+  if (String(url).endsWith('/status')) return new Response(JSON.stringify({ success: true, result: estado }))
+  if (String(url).endsWith('/commands')) comandos.push(JSON.parse(o.body).commands[0].value)
+  return semTomada(url, o)
+}
+for (const [ligada, potencia, idade, acao, esperado] of [
+  [true, 0, 200, 'ligar', [false, true]], [false, 0, 200, 'ligar', [true]],
+  [true, 950, 200, 'ligar', []], [true, 0, 60, 'ligar', []], [true, 0, 200, 'desligar', []], [true, 0, 200, null, []],
+]) {
+  limpa(); comandos = []; estado = [{ code: 'switch_1', value: ligada }, { code: 'cur_power', value: potencia }]
+  if (acao) kv.set('pedido:pc', JSON.stringify({ acao, quem: '20', t: Date.now() - idade * 1000 }))
+  await worker.scheduled({}, env)
+  assert.deepEqual(comandos, esperado); assert.equal(privado.length, esperado.length ? 1 : 0)
+  assert.equal(kv.has('pedido:pc'), acao !== null)
+}
+// PC desligado ha mais de 10 min: desliga a tomada, menos com consumo (tambem na segunda leitura), sinal recente ou pedido.
+const desligada = [{ code: 'switch_1', value: false }], ociosa = [{ code: 'switch_1', value: true }, { code: 'cur_power', value: 0 }]
+const emUso = [{ code: 'switch_1', value: true }, { code: 'cur_power', value: 950 }]
+for (const [leituras, idade, pedido, esperado] of [
+  [[ociosa, ociosa], 700, false, [false]], [[ociosa, emUso], 700, false, []], [[emUso, emUso], 700, false, []],
+  [[desligada, desligada], 700, false, []], [[ociosa, ociosa], 60, false, []], [[ociosa, ociosa], null, false, []], [[ociosa, ociosa], 700, true, []],
+]) {
+  limpa(); comandos = []
+  const fila = [...leituras]
+  const comFila = globalThis.fetch
+  globalThis.fetch = async (url, o) => { if (String(url).endsWith('/status')) estado = fila.shift() ?? estado; return comFila(url, o) }
+  if (idade !== null) kv.set('host:pc', JSON.stringify({ t: Date.now() - idade * 1000, rodando: false, jogadores: -1 }))
+  if (pedido) kv.set('pedido:pc', JSON.stringify({ acao: 'ligar', quem: '20', t: Date.now() }))
+  await worker.scheduled({}, env)
+  assert.deepEqual(comandos, esperado)
+  globalThis.fetch = comFila
+}
+globalThis.fetch = semTomada
 // PC ligado e sem Mac: pergunta so no privado; recusa avisa o canal sem detalhe.
 tunel = 530; limpa(); await sinal('pc', 0, -1)
 const guarda = new Map(kv); const limpaAntes = kv.clear; kv.clear = () => { limpaAntes.call(kv); for (const [a, b] of guarda) kv.set(a, b) }
