@@ -7,6 +7,7 @@ const TUYA = 'https://openapi.tuyaus.com'
 const WATTS_PC_LIGADO = 20       // abaixo disso o PC esta desligado (a tomada fica em ~0-3 W)
 // Com 5 s a fonte ainda tinha carga e a placa-mae nao percebia a queda. Maximo uns 20 s: o Worker morre 30 s depois de responder.
 const CORTE = 15000              // ms com a tomada desligada antes de religar
+const CONFIRMA = 30000           // ms entre as duas leituras antes de desligar a tomada
 const PC_BUSCA = 180             // o PC busca o pedido uns 60 s depois de ligar; sem buscar em 3 min, corta a tomada de novo
 const ESPERA_USO = 120           // segundos entre dois /ligar ou /desligar da mesma pessoa
 const PEDIDO_VALE = 900          // pedido some depois de 15 min sem host buscar
@@ -183,6 +184,21 @@ async function insistirPc(env) {
   if (t.ligada && t.watts >= WATTS_PC_LIGADO) return
   await religar(t)
   await avisarDono(env, 'O PC nao ligou. Cortei e religuei a tomada de novo.')
+}
+
+// PC desligado: desliga a tomada tambem, e o proximo /ligar so precisa religar. So olha entre 10 min e 1 h depois do ultimo
+// sinal (o host:pc some do KV em 1 h), para gastar pouco da cota da Tuya.
+async function desligarTomada(env) {
+  const livre = async () => {
+    const h = await env.BOT.get('host:pc', 'json')
+    return h && Date.now() - h.t >= HOST_VALE * 1000 && !(await env.BOT.get('pedido:pc'))
+  }
+  const parado = (t) => t.ligada && t.watts < WATTS_PC_LIGADO
+  if (!(await livre()) || !parado(await tomada(env))) return
+  // Alguem pode ter acabado de ligar: o consumo leva uns 10 s para aparecer.
+  await dormir(CONFIRMA)
+  const t = await tomada(env)
+  if (parado(t) && await livre()) await t.mudar(false)
 }
 
 async function comando(env, i, ctx) {
@@ -484,6 +500,7 @@ export default {
     // Antes do passarParaPc: o pedido que ele cria agora ainda nao conta.
     await insistirPc(env).catch((e) => console.log(`pc: ${e.message}`))
     await passarParaPc(env).catch((e) => console.log(`mac: ${e.message}`))
+    await desligarTomada(env).catch((e) => console.log(`tomada: ${e.message}`))
     await conferirPrazos(env, evento.scheduledTime)
   },
   async fetch(req, env, ctx) {
