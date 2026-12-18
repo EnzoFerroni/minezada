@@ -94,7 +94,7 @@ jobs:
       # a ponta do tunel, igual o Modflared faz no jogo.
       - name: Ligar a ponta do tunel
         run: |
-          curl -fsSL "https://github.com/cloudflare/cloudflared/releases/download/$CLOUDFLARED/cloudflared-linux-amd64" -o "$RUNNER_TEMP/cloudflared"
+          curl -fsSL -m 60 --retry 3 "https://github.com/cloudflare/cloudflared/releases/download/$CLOUDFLARED/cloudflared-linux-amd64" -o "$RUNNER_TEMP/cloudflared"
           echo "$CLOUDFLARED_SHA256  $RUNNER_TEMP/cloudflared" | sha256sum -c --quiet -
           chmod +x "$RUNNER_TEMP/cloudflared"
           "$RUNNER_TEMP/cloudflared" access tcp --hostname mc.minezada.dpdns.org --url 127.0.0.1:25565 > "$RUNNER_TEMP/cloudflared.log" 2>&1 &
@@ -121,7 +121,7 @@ jobs:
           # A pagina mostra quem esta jogando agora. O historico.txt guarda so a quantidade, nunca os nicks. Quem desliga
           # "Permitir listagem em servidores" no jogo vem como "Anonymous Player" e fica de fora.
           jq -c --arg t "$(cat agora.txt)" '
-            .nomes = [(.nomes // [])[] | select(test("^[A-Za-z0-9_]{3,16}$"))]
+            (.nomes = [(.nomes // [])[] | select(test("^[A-Za-z0-9_]{3,16}$"))])
             + {
               atualizado: $t,
               schemaVersion: 1,
