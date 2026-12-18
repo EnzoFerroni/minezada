@@ -94,7 +94,7 @@ jobs:
       # a ponta do tunel, igual o Modflared faz no jogo.
       - name: Ligar a ponta do tunel
         run: |
-          curl -fsSL "https://github.com/cloudflare/cloudflared/releases/download/$CLOUDFLARED/cloudflared-linux-amd64" -o "$RUNNER_TEMP/cloudflared"
+          curl -fsSL -m 60 --retry 3 "https://github.com/cloudflare/cloudflared/releases/download/$CLOUDFLARED/cloudflared-linux-amd64" -o "$RUNNER_TEMP/cloudflared"
           echo "$CLOUDFLARED_SHA256  $RUNNER_TEMP/cloudflared" | sha256sum -c --quiet -
           chmod +x "$RUNNER_TEMP/cloudflared"
           "$RUNNER_TEMP/cloudflared" access tcp --hostname mc.minezada.dpdns.org --url 127.0.0.1:25565 > "$RUNNER_TEMP/cloudflared.log" 2>&1 &
