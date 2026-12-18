@@ -101,7 +101,11 @@ while ($true) {
         $r = Invoke-RestMethod "$($seg.URL)/host?nome=pc&rodando=$([int]$rodando)&pronto=$([int]$pronto)&jogadores=$jogadores&fora=$fora&assumir=$(Pode-Assumir $cfg)" -Headers @{ Authorization = "Bearer $($seg.HOST_TOKEN)" } -TimeoutSec 20
         Liberar-Aprovado $r.liberar
         if ($r.acao) { Add-Content $log "$(Get-Date -Format s) $($r.acao) pedido por $($r.quem)" }
-        if ($r.acao -eq 'ligar' -and -not $rodando) {
+        # O bot repete o pedido quando o servidor demora: nao abre dois.
+        $jaAbrindo = $r.acao -eq 'ligar' -and (Get-CimInstance Win32_Process -Filter "Name='powershell.exe'" | Where-Object { $_.CommandLine -match 'iniciar\.ps1.*-(Auto|Rodar)' })
+        if ($r.acao -eq 'ligar' -and -not $rodando -and -not $jaAbrindo) {
+            # Desligamento por ociosidade ja marcado (5 min de aviso) fecharia o servidor no meio. Pelo cmd: sem nada marcado o shutdown escreve erro.
+            cmd /c 'shutdown /a >nul 2>&1'
             Start-Process powershell -ArgumentList '-ExecutionPolicy', 'Bypass', '-File', "`"$root\scripts\iniciar.ps1`"", '-Auto'
         } elseif (-not $rodando -and $r.acao -in 'assumir', 'resgatar') {
             $opcao = Opcao-Troca $r.acao

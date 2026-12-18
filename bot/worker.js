@@ -7,12 +7,14 @@ const TUYA = 'https://openapi.tuyaus.com'
 const WATTS_PC_LIGADO = 20       // abaixo disso o PC esta desligado (a tomada fica em ~0-3 W)
 // Com 5 s a fonte ainda tinha carga e a placa-mae nao percebia a queda. Maximo uns 20 s: o Worker morre 30 s depois de responder.
 const CORTE = 15000              // ms com a tomada desligada antes de religar
+const RELER = 5000               // ms ate a segunda leitura quando o PC deu sinal ha pouco e esta sem consumo
 const CONFIRMA = 30000           // ms entre as duas leituras antes de desligar a tomada
 const PC_BUSCA = 180             // o PC busca o pedido uns 60 s depois de ligar; sem buscar em 3 min, corta a tomada de novo
 const ESPERA_USO = 120           // segundos entre dois /ligar ou /desligar da mesma pessoa
 const PEDIDO_VALE = 900          // pedido some depois de 15 min sem host buscar
 const MAC_BUSCA = 120           // o Mac busca pedidos a cada 30 s; sem buscar em 2 min, vai para o PC
 const DONO_RESPONDE = 120       // dono usando o Mac: tempo para ele mandar para o PC antes de abrir no Mac
+const ABRE_EM = 600              // servidor ainda fechado 10 min depois do pedido ao PC: tenta de novo
 const HOST_VALE = 600            // sem noticia do host em 10 min: considera fechado
 const SERVIDOR = 'https://mc.minezada.dpdns.org' // rota do tunel: responde 101 so com o servidor aberto
 const enc = new TextEncoder()
@@ -114,6 +116,7 @@ const responderDepois = (env, i, content) =>
 async function ligar(env, i, quem) {
   try {
     if (Object.values(await hosts(env)).some((h) => h.rodando) || await abertoPeloTunel()) return await responderDepois(env, i, 'O servidor ja esta aberto.')
+    if (await env.BOT.get('abrir:pc')) return await responderDepois(env, i, 'O servidor ja esta abrindo. O canal avisa quando der para entrar.')
     // Mac em casa vem sempre primeiro. Com o dono usando, o pedido espera 2 min para ele poder mandar para o PC.
     const casa = (await hosts(env)).mac?.casa ?? 0
     if (casa === 1) {
@@ -129,7 +132,7 @@ async function ligar(env, i, quem) {
       await pedir(env, 'mac', 'ligar', quem)
       await avisarDono(env, `<@${quem}> abriu o servidor no Mac. Se ele nao responder em 2 minutos, vai para o PC.`)
     } else if (!await ligarPc(env, quem)) {
-      return await responderDepois(env, i, 'Perguntei ao dono. O canal avisa quando o servidor abrir.')
+      return await responderDepois(env, i, 'O computador do servidor esta em uso. Se o dono nao recusar, abre em 2 minutos. O canal avisa.')
     }
     await responderDepois(env, i, 'Pedido feito.')
     await noCanal(env, ABRINDO)
@@ -139,31 +142,53 @@ async function ligar(env, i, quem) {
   }
 }
 
-// Liga o PC pela tomada (true), ou pergunta ao dono no privado se ele ja esta ligado (false).
-async function ligarPc(env, quem, escolhido = false) {
-  const t = await tomada(env)
-  const pcVivo = (await hosts(env)).pc
-  if (pcVivo && escolhido) {
-    await pedir(env, 'pc', 'ligar', quem)
-    await avisarDono(env, 'Abrindo no PC, que ja estava ligado.')
-    return true
-  }
-  if (pcVivo || (t.ligada && t.watts >= WATTS_PC_LIGADO)) {
-    // PC em uso: nunca corta a energia. Pergunta ao dono.
+// Abre no PC: religa a tomada se ele esta desligado (true). Ligado e em uso, avisa o dono e abre em 2 min se ele nao recusar (false).
+// Quem decide e o consumo: o ultimo sinal do PC ainda vale por 10 min depois de ele desligar.
+// KV "abrir:pc" = pedido que ainda nao virou servidor aberto (conferirAbertura).
+async function ligarPc(env, quem, escolhido = false, vez = 0) {
+  await env.BOT.put('abrir:pc', JSON.stringify({ quem, vez, t: Date.now() }), { expirationTtl: 3600 })
+  const comConsumo = (t) => t.ligada && t.watts >= WATTS_PC_LIGADO
+  let t = await tomada(env).catch(() => tomada(env))
+  // Sinal recente e sem consumo: le de novo antes de cortar a energia.
+  if (!comConsumo(t) && (await hosts(env)).pc) { await dormir(RELER); t = await tomada(env) }
+  if (comConsumo(t)) {
+    if (escolhido) {
+      await pedir(env, 'pc', 'ligar', quem)
+      await avisarDono(env, 'Abrindo no PC, que ja estava ligado.')
+      return true
+    }
+    // "espera": a tomada ainda nao foi mexida. Se o PC desligar nesse meio tempo, o insistirPc liga.
+    await env.BOT.put('pedido:pc', JSON.stringify({ acao: 'ligar', quem, t: Date.now() + DONO_RESPONDE * 1000, espera: true }), { expirationTtl: PEDIDO_VALE })
     await noPrivado(env, {
-      content: `<@${quem}> quer abrir o servidor e o PC esta ligado.`,
+      content: `<@${quem}> quer abrir o servidor e o PC esta ligado. Sem resposta em 2 minutos, abre no PC.`,
       components: [{ type: 1, components: [
-        { type: 2, style: 3, label: 'Abrir no PC', custom_id: `abrir:pc:${quem}` },
+        { type: 2, style: 3, label: 'Abrir no PC agora', custom_id: `abrir:pc:${quem}` },
         { type: 2, style: 1, label: 'Abrir no Mac', custom_id: `abrir:mac:${quem}` },
         { type: 2, style: 4, label: 'Recusar', custom_id: `recusar:${quem}` },
       ] }],
-    })
+    }).catch((e) => console.log(`privado: ${e.message}`))
     return false
   }
   await pedir(env, 'pc', 'ligar', quem)
   await religar(t)
   await avisarDono(env, `Liguei o PC para abrir o servidor (pedido de <@${quem}>).`)
   return true
+}
+async function esquecerPc(env) {
+  await env.BOT.delete('abrir:pc')
+  if ((await env.BOT.get('pedido:pc', 'json'))?.acao === 'ligar') await env.BOT.delete('pedido:pc')
+}
+
+// Pedido buscado ou vencido e servidor fechado depois de 10 min (o PC desligou no meio, o iniciar falhou): tenta mais uma vez
+// e, se nao der, avisa. Sem isto o pedido some calado.
+async function conferirAbertura(env) {
+  const a = await env.BOT.get('abrir:pc', 'json')
+  if (!a || Date.now() - a.t < ABRE_EM * 1000 || await env.BOT.get('pedido:pc')) return
+  if (Object.values(await hosts(env)).some((h) => h.rodando) || await abertoPeloTunel()) return env.BOT.delete('abrir:pc')
+  if (a.vez === 0) return ligarPc(env, a.quem, true, 1)
+  await env.BOT.delete('abrir:pc')
+  await noCanal(env, 'Nao consegui abrir o servidor. Ja avisei o dono.')
+  await avisarDono(env, `Tentei abrir no PC duas vezes e o servidor nao abriu (pedido de <@${a.quem}>). Veja a janela do servidor ou o iniciar.log no PC.`)
 }
 
 // O Mac pode ter saido de casa ou dormido depois do ultimo sinal: pedido que ele nao buscou vai para o PC.
@@ -179,11 +204,13 @@ async function passarParaPc(env) {
 // O PC nao buscou o pedido e continua sem consumo: nao ligou. Repete o corte a cada 5 min ate o pedido vencer.
 async function insistirPc(env) {
   const p = await env.BOT.get('pedido:pc', 'json')
-  if (p?.acao !== 'ligar' || Date.now() - p.t < PC_BUSCA * 1000) return
+  if (p?.acao !== 'ligar' || (!p.espera && Date.now() - p.t < PC_BUSCA * 1000)) return
   const t = await tomada(env)
   if (t.ligada && t.watts >= WATTS_PC_LIGADO) return
+  // Pedido que esperava o dono: o PC desligou depois da pergunta, entao esta e a primeira tentativa.
+  if (p.espera) await pedir(env, 'pc', 'ligar', p.quem)
   await religar(t)
-  await avisarDono(env, 'O PC nao ligou. Cortei e religuei a tomada de novo.')
+  await avisarDono(env, p.espera ? `Liguei o PC para abrir o servidor (pedido de <@${p.quem}>).` : 'O PC ainda nao ligou. Tentei de novo pela tomada.')
 }
 
 // PC desligado: desliga a tomada tambem, e o proximo /ligar so precisa religar. So olha entre 10 min e 1 h depois do ultimo
@@ -212,7 +239,7 @@ async function comando(env, i, ctx) {
 
   if (nome === 'bloquear' || nome === 'liberar') {
     if (!dono) return msg('So o dono usa este comando.', true)
-    if (nome === 'bloquear') await env.BOT.put('bloqueado', '1'); else await env.BOT.delete('bloqueado')
+    if (nome === 'bloquear') { await env.BOT.put('bloqueado', '1'); await esquecerPc(env) } else await env.BOT.delete('bloqueado')
     return msg(nome === 'bloquear' ? 'Bloqueado: ninguem abre o servidor pelo bot.' : 'Liberado.')
   }
   if (nome === 'adicionar' || nome === 'remover') {
@@ -301,12 +328,21 @@ async function botao(env, i, ctx) {
     return json({ type: 7, data: { content: 'Mandando para o PC.', components: [] } })
   }
   if (partes[0] === 'recusar') {
+    if (Object.values(await hosts(env)).some((h) => h.rodando)) return json({ type: 7, data: { content: 'O servidor ja abriu. Para fechar, use /desligar.', components: [] } })
+    await esquecerPc(env)
     ctx.waitUntil(noCanal(env, 'O dono nao pode abrir o servidor agora.'))
     return json({ type: 7, data: { content: `O dono recusou o pedido de <@${partes[1]}>.`, components: [], allowed_mentions: { parse: [] } } })
   }
   const [, host, pediu] = partes
   if (host !== 'pc' && host !== 'mac') return msg('Botao invalido.', true)
-  await pedir(env, host, 'ligar', pediu)
+  if (Object.values(await hosts(env)).some((h) => h.rodando)) return json({ type: 7, data: { content: 'O servidor ja esta aberto.', components: [] } })
+  if (host === 'mac') {
+    await esquecerPc(env)
+    await pedir(env, 'mac', 'ligar', pediu)
+  } else {
+    // O PC pode ter desligado depois da pergunta: confere a tomada. Demora mais que os 3 s do Discord.
+    ctx.waitUntil(ligarPc(env, pediu, true).catch((e) => avisarDono(env, `Deu erro no PC: ${e.message}`)))
+  }
   ctx.waitUntil(noCanal(env, ABRINDO))
   return json({ type: 7, data: { content: `Abrindo no ${host.toUpperCase()} (pedido de <@${pediu}>). Uns 5 minutos.`, components: [], allowed_mentions: { parse: [] } } })
 }
@@ -383,6 +419,7 @@ async function host(req, env, ctx) {
   if (!antes || antes.rodando !== rodando || antes.jogadores !== jogadores || (antes.casa ?? 0) !== casa || Date.now() - antes.t > 300000) {
     await env.BOT.put(`host:${nome}`, JSON.stringify({ t: Date.now(), rodando, jogadores, casa, assumir: u.searchParams.get('assumir') === '1' }), { expirationTtl: 3600 })
   }
+  if (rodando && await env.BOT.get('abrir:pc')) await env.BOT.delete('abrir:pc')
   ctx.waitUntil(anunciar(env, nome, rodando, u.searchParams.get('pronto') === '1', antes?.jogadores).catch((e) => console.log(`aviso: ${e.message}`)))
   const guardado = await env.BOT.get(`pedido:${nome}`, 'json')
   // Hora no futuro: ainda esperando o dono responder.
@@ -500,6 +537,7 @@ export default {
     // Antes do passarParaPc: o pedido que ele cria agora ainda nao conta.
     await insistirPc(env).catch((e) => console.log(`pc: ${e.message}`))
     await passarParaPc(env).catch((e) => console.log(`mac: ${e.message}`))
+    await conferirAbertura(env).catch((e) => console.log(`abrir: ${e.message}`))
     await desligarTomada(env).catch((e) => console.log(`tomada: ${e.message}`))
     await conferirPrazos(env, evento.scheduledTime)
   },
