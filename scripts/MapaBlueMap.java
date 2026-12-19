@@ -273,7 +273,7 @@ public class MapaBlueMap {
             remove-caves-below-y: %s
             cave-detection-ocean-floor: -5
             cave-detection-uses-block-light: false
-            # So terreno com alguem por perto por 20 s (400 ticks): a pe conta, passagem rapida de veiculo nao. Com 1 tick o
+            # So terreno com alguem por perto por 1 min (1200 ticks): a pe conta, passagem rapida de veiculo nao. Com 1 tick o
             # mapa ia a 807 MB em 15/12/2026 e crescia 42 MB por hora de jogo. Mudou aqui: trocar a chave do cache na pagina.yml.
             min-inhabited-time: %d
             %s
