@@ -391,20 +391,20 @@ $novo = [regex]::Replace($txt, '(?s)(<!-- mods:inicio -->).*?(<!-- mods:fim -->)
 
 Write-Host "`n$($pwMods.Count) arquivos, NeoForge $neo -> modpack/pack"
 
-# Requisitos no README, entre os marcadores: download de quem joga e de quem hospeda, recalculado a cada versao.
+# Requisitos em docs/ajuda.md, entre os marcadores: download de quem joga e de quem hospeda, recalculado a cada versao.
 $cli = ($pwMods | Where-Object lado -ne 'server' | Measure-Object tamanho -Sum).Sum + (Get-ChildItem $pw -Recurse -File -Exclude *.toml | Measure-Object Length -Sum).Sum
 $srv = ($pwMods | Where-Object { $_.lado -ne 'client' -and $_.pasta -eq 'mods' } | Measure-Object tamanho -Sum).Sum
 $req = @(
     '| | Quanto |', '|---|---|'
     "| Download dos mods, pacotes de recursos e shaders | $([math]::Round($cli / 1MB)) MB ($(@($pwMods | Where-Object lado -ne 'server').Count) arquivos) |"
     '| Espaço no disco depois de instalado | cerca de 3 GB (com Minecraft, Java e o Prism; medido em 28/11/2026) |'
-    '| RAM do computador | 8 GB no mínimo (apertado), 16 GB recomendado. Detalhes e testes em [docs/requisitos.md](docs/requisitos.md) |'
+    '| RAM do computador | 8 GB no mínimo (apertado), 16 GB recomendado. Detalhes e testes em [requisitos.md](requisitos.md) |'
     '| RAM que o jogo usa | 3 GB em computador com menos de 12 GB, 4 GB de 12 a 15 GB, 6 GB com 16 GB ou mais |'
     "| Download do servidor (para quem hospeda) | $([math]::Round($srv / 1MB)) MB de mods |"
 )
-$doc = Join-Path $root 'README.md'
+$doc = Join-Path $root 'docs/ajuda.md'
 $txt = [IO.File]::ReadAllText($doc)
-if ($txt -notmatch '<!-- requisitos:inicio -->') { throw 'README.md sem os marcadores <!-- requisitos:inicio --> / <!-- requisitos:fim -->' }
+if ($txt -notmatch '<!-- requisitos:inicio -->') { throw 'docs/ajuda.md sem os marcadores <!-- requisitos:inicio --> / <!-- requisitos:fim -->' }
 $novo = [regex]::Replace($txt, '(?s)(<!-- requisitos:inicio -->).*?(<!-- requisitos:fim -->)', { param($m) "$($m.Groups[1].Value)`n$($req -join "`n")`n$($m.Groups[2].Value)" })
 [IO.File]::WriteAllText($doc, $novo, (New-Object Text.UTF8Encoding $false))
 
