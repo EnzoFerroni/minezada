@@ -45,6 +45,9 @@ salva, o mundo volta para o Drive (com backup dos 3 últimos) e a trava é liber
    (veja **Rede**).
 7. Libera na whitelist quem está no `jogadores.txt` e sobe o servidor sem deixar a máquina suspender.
 
+A janela mostra uma barra com a porcentagem, a etapa e quanto falta; com o bot, o canal do Discord mostra o mesmo.
+O download do mundo é medido. A carga dos mods é estimada pelo tempo da última vez.
+
 ## Liberar jogadores
 
 Passo a passo curto em [comandos.md](comandos.md). Aqui, como funciona.
