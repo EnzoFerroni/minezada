@@ -404,7 +404,7 @@ public class MapaBlueMap {
     }
 
     // Mesma regra do desenho do mapa: alguem ficou por perto pelo menos TEMPO_MINIMO ticks.
-    static final int TEMPO_MINIMO = 400;
+    static final int TEMPO_MINIMO = 1200;
 
     static boolean explorado(Map<?, ?> chunk) { return chunk != null && chunk.get("InhabitedTime") instanceof Long t && t >= TEMPO_MINIMO; }
 

@@ -213,8 +213,8 @@ jobs:
           java scripts/MapaBlueMap.java "$RUNNER_TEMP/mundo" bluemap/config "$RUNNER_TEMP/marcas/mapa-pontos.json" \
             "$RUNNER_TEMP/marcas/nether-pontos.json" $pos
           cd bluemap
-          # O corte do Nether mudou: o mapa dele guardado com o teto de bedrock sai uma vez e e desenhado de novo.
-          [ -f web/nether-sem-teto ] || { rm -rf web/maps/nether; mkdir -p web; touch web/nether-sem-teto; }
+          # O tempo minimo por area subiu para 1 min: o mapa guardado sai uma vez e e desenhado de novo, sem as areas antigas.
+          [ -f web/tempo-1min ] || { rm -rf web/maps; mkdir -p web; touch web/tempo-1min; }
           java -Xmx6G -jar bluemap-cli.jar -c config -v 1.21.1 -n servidor/mods -g -r -s
           cd ..
           mkdir -p _site/mapa && cp -R bluemap/web/. _site/mapa/ && rm -f _site/mapa/sql.php
