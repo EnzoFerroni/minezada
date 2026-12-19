@@ -23,7 +23,6 @@ import java.util.zip.InflaterInputStream;
 public class MapaBlueMap {
     // Nick (so letras, numeros e _) e onde saiu, de cada jogador do placar.json.
     static final Pattern JOGADOR = Pattern.compile("\\{\"nick\":\"([A-Za-z0-9_]{1,16})\"[^{]*?(?:\\{[^}]*\\}[^{]*?)*?\"saiu\":\\{\"dimensao\":\"([a-z0-9_.:/-]+)\"[^}]*?\"x\":(-?\\d+),\"y\":(-?\\d+),\"z\":(-?\\d+)");
-static final Pattern ESTRUTURA = Pattern.compile("\\{\"id\":\"([^\"]+)\",\"x\":(-?\\d+),\"z\":(-?\\d+)\\}");
     static final Pattern BICHO = Pattern.compile("\\{\"tipo\":\"([^\"]+)\",\"nome\":\"((?:[^\"\\\\]|\\\\.)*)\",\"dono\":\"([^\"]*)\",\"dimensao\":\"([^\"]+)\",\"x\":(-?\\d+),\"y\":(-?\\d+),\"z\":(-?\\d+)");
     static final Pattern MORTE = Pattern.compile("\\{\"nick\":\"([^\"]*)\",\"dimensao\":\"([^\"]+)\",\"x\":(-?[\\d.]+),\"y\":(-?[\\d.]+),\"z\":(-?[\\d.]+),\"quando_ms\":(\\d+)");
         static final Pattern VILA = Pattern.compile("\\{\"x\":(-?\\d+),\"z\":(-?\\d+)\\}");
@@ -102,39 +101,42 @@ static final Pattern ESTRUTURA = Pattern.compile("\\{\"id\":\"([^\"]+)\",\"x\":(
         // Marcadores por mapa: id do mapa -> conjunto -> marcadores (JSON pronto para o HOCON).
         Map<String, Map<String, Map<String, String>>> marcas = new LinkedHashMap<>();
         for (Mapa m : ativos) marcas.put(m.id(), new LinkedHashMap<>());
-        String idOverworld = "overworld";
 
-        // Vilas: os sinos que o pontos achou (so overworld).
-        // Uma vila tem varios sinos: os que ficam a menos de 100 blocos viram um marcador so.
-        Map<String, String> vilas = new LinkedHashMap<>();
-        Matcher mv = VILA.matcher(Files.readString(pontos, StandardCharsets.UTF_8));
-        List<int[]> sinos = new ArrayList<>();
-        while (mv.find()) {
-            int x = Integer.parseInt(mv.group(1)), z = Integer.parseInt(mv.group(2));
-            if (sinos.stream().anyMatch(s -> Math.hypot(s[0] - x, s[1] - z) < 100)) continue;
-            sinos.add(new int[] { x, z });
-            vilas.put("vila-" + sinos.size(), marcador("poi", mv.group(1), "64", mv.group(2), "Vila", "Vila", true, "vila"));
-        }
-        if (marcas.containsKey(idOverworld)) marcas.get(idOverworld).put("vilas", vilas);
-
-        // Estruturas que ja apareceram (sword estruturas), com nome e icone pela tabela TIPOS.
-        Path pasta = pontos.getParent();
+        // Chefes do Twilight, so onde alguem ja chegou perto.
+        Map<String, String> nicks = nicks(mundo.resolve("whitelist.json"));
         for (Mapa m : ativos) {
-            List<Estrutura> achadas = new ArrayList<>();
-            Path arq = pasta.resolve(m.id() + "-estruturas.json");
-            if (m.pasta().startsWith("dimensions/")) achadas = estruturas(world.resolve(m.pasta()).resolve("region"));
-            else if (Files.exists(arq)) {
-                Matcher me = ESTRUTURA.matcher(Files.readString(arq, StandardCharsets.UTF_8));
-                while (me.find()) achadas.add(new Estrutura(me.group(1), Integer.parseInt(me.group(2)), Integer.parseInt(me.group(3)), false));
-            }
+            if (!m.dimensao().equals("twilightforest:twilight_forest")) continue;
             int n = 0;
-            for (Estrutura e : achadas) {
-                String[] t = tipo(e.id());
-                if (t == null) continue;
-                n++;
-                String nome = t[0] + (e.vencido() ? " (já vencido)" : "");
-                marcas.get(m.id()).computeIfAbsent(t[2], k -> new LinkedHashMap<>()).put("estrutura-" + n,
-                    marcador("poi", "" + e.x(), "64", "" + e.z(), nome, nome, true, e.vencido() ? "bandeira" : t[1]));
+            for (Chefe c : chefes(world.resolve(m.pasta()).resolve("region"))) {
+                String nome = c.nome() + (c.vencido() ? " (já vencido)" : "");
+                marcas.get(m.id()).computeIfAbsent("chefes", k -> new LinkedHashMap<>()).put("chefe-" + ++n,
+                    marcador("poi", "" + c.x(), "64", "" + c.z(), nome, nome, true, c.vencido() ? "bandeira" : "espada"));
+            }
+        }
+
+        // Lugares descobertos: onde alguem ja abriu um bau de estrutura (o Lootr guarda o bau, o lugar e quem abriu).
+        List<Lugar> lugares = lugares(world.resolve("data/lootr"));
+        for (Lugar l : lugares) {
+            Mapa m = ativos.stream().filter(x -> x.dimensao().equals(l.dimensao)).findFirst().orElse(null);
+            if (m == null) continue;
+            String[] t = LUGARES[l.tipo];
+            var grupo = marcas.get(m.id()).computeIfAbsent(l.vila() ? "vilas" : "lugares", k -> new LinkedHashMap<>());
+            String quem = String.join(", ", l.quem.stream().map(nicks::get).filter(java.util.Objects::nonNull).toList());
+            grupo.put("lugar-" + (grupo.size() + 1), marcador("poi", "" + l.x, "" + l.y, "" + l.z, t[1],
+                t[1] + (quem.isEmpty() ? "" : ". Já passou aqui: " + quem), true, t[2]));
+        }
+
+        // Vilas em que ninguem abriu bau: os sinos que o pontos achou (so overworld), onde alguem ja chegou perto.
+        if (marcas.containsKey("overworld")) {
+            Map<String, String> vilas = marcas.get("overworld").computeIfAbsent("vilas", k -> new LinkedHashMap<>());
+            List<int[]> perto = new ArrayList<>();
+            for (Lugar l : lugares) if (l.vila() && l.dimensao.equals("minecraft:overworld")) perto.add(new int[] { l.x, l.z });
+            Matcher mv = VILA.matcher(Files.readString(pontos, StandardCharsets.UTF_8));
+            while (mv.find()) {
+                int x = Integer.parseInt(mv.group(1)), z = Integer.parseInt(mv.group(2));
+                if (perto.stream().anyMatch(s -> Math.hypot(s[0] - x, s[1] - z) < 150) || !explorado(world.resolve("region"), x, z)) continue;
+                perto.add(new int[] { x, z });
+                vilas.put("sino-" + perto.size(), marcador("poi", "" + x, "64", "" + z, "Vila", "Vila", true, "vila"));
             }
         }
 
@@ -168,6 +170,8 @@ static final Pattern ESTRUTURA = Pattern.compile("\\{\"id\":\"([^\"]+)\",\"x\":(
                     String dono = w.get("OwnerUsername") instanceof String s ? s : "";
                     // Sem nome e sem dono ninguem usa: ficam de fora, sao a maioria e lotam o mapa.
                     if (nome.isEmpty() && dono.isEmpty()) continue;
+                    // O das vilas ja nasce com nome: sem dono, so vale onde alguem chegou perto.
+                    if (dono.isEmpty() && !explorado(world.resolve(m.pasta()).resolve("region"), pos[0], pos[2])) continue;
                     String rotulo = !nome.isEmpty() ? nome : (dono.isEmpty() ? "Waystone" : "Waystone de " + dono);
                     n++;
                     marcas.get(m.id()).computeIfAbsent("waystones", k -> new LinkedHashMap<>()).put(
@@ -209,7 +213,7 @@ static final Pattern ESTRUTURA = Pattern.compile("\\{\"id\":\"([^\"]+)\",\"x\":(
             }
 
             // Onde cada um morreu (sword mortes, do mod Corpse).
-            Path mortes = pasta.resolve("mortes.json");
+            Path mortes = pontos.getParent().resolve("mortes.json");
             if (Files.exists(mortes)) {
                 Matcher mm = MORTE.matcher(Files.readString(mortes, StandardCharsets.UTF_8));
                 int n = 0;
@@ -271,7 +275,7 @@ static final Pattern ESTRUTURA = Pattern.compile("\\{\"id\":\"([^\"]+)\",\"x\":(
             cave-detection-uses-block-light: false
             # So terreno com alguem por perto por 20 s (400 ticks): a pe conta, passagem rapida de veiculo nao. Com 1 tick o
             # mapa ia a 807 MB em 15/12/2026 e crescia 42 MB por hora de jogo. Mudou aqui: trocar a chave do cache na pagina.yml.
-            min-inhabited-time: 400
+            min-inhabited-time: %d
             %s
             render-edges: true
             edge-light-strength: 8
@@ -285,7 +289,7 @@ static final Pattern ESTRUTURA = Pattern.compile("\\{\"id\":\"([^\"]+)\",\"x\":(
             ignore-missing-light-data: false
             marker-sets: %s
             """.formatted(mundo.resolve("world").toString().replace('\\', '/'), m.dimensao(), m.nome(), m.ordem(), cor, vazio,
-                luz, cavernas, mascara, marcas);
+                luz, cavernas, TEMPO_MINIMO, mascara, marcas);
     }
 
     // Um bloco HOCON com os conjuntos de marcadores do mapa (vazio = {}).
@@ -324,74 +328,107 @@ static final Pattern ESTRUTURA = Pattern.compile("\\{\"id\":\"([^\"]+)\",\"x\":(
     // Grupos que comecam desligados (a pagina tem botoes para ligar).
     static final java.util.Set<String> ESCONDIDOS = java.util.Set.of("vilas", "lugares", "bichos", "mortes");
 
-    // Id, nome, icone e grupo: so o que alguem procuraria. O que nao casa fica de fora.
-    static final String[][] TIPOS = {
-        { "mowziesmobs:frostmaw", "Frostmaw", "espada", "chefes" },
-        { "twilightforest:naga_courtyard", "Naga", "espada", "chefes" },
-        { "twilightforest:lich_tower", "Lich", "espada", "chefes" },
-        { "twilightforest:labyrinth", "Minoshroom", "espada", "chefes" },
-        { "twilightforest:hydra_lair", "Hidra", "espada", "chefes" },
-        { "twilightforest:knight_stronghold", "Cavaleiros fantasmas", "espada", "chefes" },
-        { "twilightforest:dark_tower", "Ur-Ghast", "espada", "chefes" },
-        { "twilightforest:yeti_cave", "Yeti alfa", "espada", "chefes" },
-        { "twilightforest:aurora_palace", "Rainha da Neve", "espada", "chefes" },
-        { "aether:bronze_dungeon", "Masmorra de bronze", "espada", "chefes" },
-        { "aether:silver_dungeon", "Masmorra de prata", "espada", "chefes" },
-        { "aether:gold_dungeon", "Masmorra de ouro", "espada", "chefes" },
-        { "deep_aether:brass_dungeon", "Masmorra de latão", "espada", "chefes" },
-        { "ad_astra:moon_dungeon", "Masmorra da Lua", "espada", "chefes" },
-        { "twilightforest:troll_cave", "Caverna dos trolls", "torre", "lugares" },
-        { "twilightforest:final_castle", "Castelo final", "torre", "lugares" },
-        { "twilightforest:quest_grove", "Bosque do carneiro", "templo", "lugares" },
-        { "aether_villages:olympic_citadel", "Cidadela do Aether", "vila", "lugares" },
-        { "ad_astra:lunarian_village", "Vila lunar", "vila", "lugares" },
-        { "ad_astra:lunar_tower", "Torre lunar", "torre", "lugares" },
-        { "minecraft:fortress|:.*nether_fortress", "Fortaleza do Nether", "torre", "lugares" },
-        { "minecraft:bastion_remnant", "Bastião", "torre", "lugares" },
-        { "end_city", "Cidade do End", "torre", "lugares" },
-        { "mansion", "Mansão", "torre", "lugares" },
-        { "pillager_outpost", "Posto de saqueadores", "bandeira", "lugares" },
-        { "desert_pyramid|desert_temple", "Templo do deserto", "templo", "lugares" },
-        { "jungle_pyramid|jungle_temple", "Templo da selva", "templo", "lugares" },
-        { "monument", "Monumento do oceano", "templo", "lugares" },
-        { "swamp_hut|witch", "Cabana de bruxa", "torre", "lugares" },
+    // Tabela de loot do bau, nome do lugar e icone. A primeira regra que casa vale; o que nao casa fica de fora.
+    static final String[][] LUGARES = {
+        { "ancient_city", "Cidade ancestral", "caveira" },
+        { "trial_chambers", "Câmara de provação", "espada" },
+        { "stronghold", "Fortaleza do End", "portal" },
+        { "mansion|manor", "Mansão", "torre" },
+        { "aether.*dungeon", "Masmorra do Aether", "espada" },
+        { "labyrinth|hedge_maze|troll_vault|troll_garden|dark_tower|aurora_palace|lich_tower", "Masmorra do Twilight", "espada" },
+        { "shipwreck|/ship|pirate_ship|airship|galley|heavenly_conqueror|heavenly_rider|blimp|nether_port", "Navio", "navio" },
+        { "mineshaft|mining_complex|scorched_mines|miner_outpost", "Mina", "picareta" },
+        { "village|ribbits|dark_forest_settlement|olympic_citadel", "Vila", "vila" },
+        { "pyramid|temple|oceanmonument|ocean_monument|fortresses/jungle|sanctuary|monastery|cathedral|umvuthana_grove|shrine/combat|jungle_ruin", "Templo", "templo" },
+        { "bastion|piglin_outstation|incendium:pipeline", "Bastião", "torre" },
+        { "nether_bridge|nether_fortress|betterfortresses|mega_fortress|barrels/citadel|incendium:sanctum|incendium:reactor|blackstone_castle|cities/nether", "Fortaleza do Nether", "torre" },
+        { "tower|lighthouse", "Torre", "torre" },
+        { "pillager|illager|outpost|illusioner|iceologer", "Saqueadores", "bandeira" },
+        { "dungeon|mechanical_nest|bunker|crypt|mausoleum|small_arena|maze_camp", "Masmorra", "espada" },
     };
 
-    // Nome, icone e grupo.
-    static String[] tipo(String id) {
-        for (String[] t : TIPOS) if (Pattern.compile(t[0]).matcher(id).find()) return new String[] { t[1], t[2], t[3] };
-        return null;
+    static class Lugar {
+        final String dimensao;
+        final int tipo, x, y, z;
+        final java.util.Set<String> quem = new java.util.TreeSet<>();
+        boolean vila() { return LUGARES[tipo][1].equals("Vila"); }
+        Lugar(String dimensao, int tipo, int[] p) { this.dimensao = dimensao; this.tipo = tipo; x = p[0]; y = p[1]; z = p[2]; }
     }
 
-    record Estrutura(String id, int x, int z, boolean vencido) {}
+    // Os baus do mesmo tipo a menos de 150 blocos viram um lugar so.
+    static List<Lugar> lugares(Path lootr) throws IOException {
+        List<Lugar> r = new ArrayList<>();
+        if (!Files.isDirectory(lootr)) return r;
+        List<Path> arqs;
+        try (Stream<Path> s = Files.walk(lootr)) { arqs = s.filter(p -> p.toString().endsWith(".dat")).sorted().toList(); }
+        for (Path arq : arqs) {
+            if (!(lerNbt(arq).get("data") instanceof Map<?, ?> d) || !(d.get("position") instanceof int[] p) || p.length != 3
+                || !(d.get("dimension") instanceof String dim) || !(d.get("table") instanceof String tabela)
+                || !(d.get("actualOpeners") instanceof List<?> abriu) || abriu.isEmpty()) continue;
+            int t = 0;
+            while (t < LUGARES.length && !Pattern.compile(LUGARES[t][0]).matcher(tabela).find()) t++;
+            if (t == LUGARES.length) continue;
+            int tipo = t;
+            Lugar l = r.stream().filter(x -> x.tipo == tipo && x.dimensao.equals(dim) && Math.hypot(x.x - p[0], x.z - p[2]) < 150).findFirst().orElse(null);
+            if (l == null) r.add(l = new Lugar(dim, tipo, p));
+            for (Object o : abriu) if (o instanceof int[] u && u.length == 4)
+                l.quem.add(new java.util.UUID((long) u[0] << 32 | u[1] & 0xffffffffL, (long) u[2] << 32 | u[3] & 0xffffffffL).toString());
+        }
+        return r;
+    }
 
-    // Onde cada estrutura comeca, lido das regioes de uma dimensao de mod. O Twilight grava "conquered" quando o chefe cai.
-    static List<Estrutura> estruturas(Path region) throws IOException {
-        List<Estrutura> r = new ArrayList<>();
+    static final Map<String, String> CHEFES = Map.of("naga_courtyard", "Naga", "lich_tower", "Lich", "labyrinth", "Minoshroom", "hydra_lair", "Hidra",
+        "knight_stronghold", "Cavaleiros fantasmas", "dark_tower", "Ur-Ghast", "yeti_cave", "Yeti alfa", "aurora_palace", "Rainha da Neve");
+
+    record Chefe(String nome, int x, int z, boolean vencido) {}
+
+    // O Twilight grava "conquered" na estrutura quando o chefe dela cai.
+    static List<Chefe> chefes(Path region) throws IOException {
+        List<Chefe> r = new ArrayList<>();
         try (Stream<Path> arqs = Files.list(region)) {
             for (Path arq : arqs.filter(p -> p.toString().endsWith(".mca")).sorted().toList()) {
                 byte[] b = Files.readAllBytes(arq);
-                for (int i = 0; i < 4096 && b.length >= 8192; i += 4) {
-                    int o = ((b[i] & 255) << 16 | (b[i + 1] & 255) << 8 | b[i + 2] & 255) * 4096;
-                    // So zlib (2), o padrao do jogo.
-                    if (o == 0 || o + 5 > b.length || b[o + 4] != 2) continue;
-                    int n = java.nio.ByteBuffer.wrap(b, o, 4).getInt() - 1;
-                    if (n <= 0 || o + 5 + n > b.length) continue;
-                    try (DataInputStream in = new DataInputStream(new BufferedInputStream(new InflaterInputStream(new ByteArrayInputStream(b, o + 5, n))))) {
-                        in.readByte();
-                        in.readUTF();
-                        if (!(((Map<?, ?>) ler(in, 10)).get("structures") instanceof Map<?, ?> s) || !(s.get("starts") instanceof Map<?, ?> starts)) continue;
-                        for (Object v : starts.values()) {
-                            if (!(v instanceof Map<?, ?> e) || !(e.get("id") instanceof String id) || !(e.get("ChunkX") instanceof Integer x) || !(e.get("ChunkZ") instanceof Integer z)) continue;
-                            r.add(new Estrutura(id, x * 16 + 8, z * 16 + 8, e.get("conquered") instanceof Byte c && c == 1));
-                        }
-                    } catch (IOException e) {
-                        System.err.println("AVISO: chunk ilegivel em " + arq.getFileName() + ": " + e.getMessage());
+                for (int i = 0; i < 1024; i++) {
+                    Map<?, ?> c = chunk(b, i);
+                    if (c == null || !(c.get("structures") instanceof Map<?, ?> s) || !(s.get("starts") instanceof Map<?, ?> starts)) continue;
+                    for (Object v : starts.values()) {
+                        if (!(v instanceof Map<?, ?> e) || !(e.get("id") instanceof String id) || !(e.get("ChunkX") instanceof Integer x) || !(e.get("ChunkZ") instanceof Integer z)) continue;
+                        String nome = CHEFES.get(id.replace("twilightforest:", ""));
+                        boolean vencido = e.get("conquered") instanceof Byte q && q == 1;
+                        if (nome != null && (vencido || explorado(c))) r.add(new Chefe(nome, x * 16 + 8, z * 16 + 8, vencido));
                     }
                 }
             }
         }
         return r;
+    }
+
+    // Mesma regra do desenho do mapa: alguem ficou por perto pelo menos TEMPO_MINIMO ticks.
+    static final int TEMPO_MINIMO = 400;
+
+    static boolean explorado(Map<?, ?> chunk) { return chunk != null && chunk.get("InhabitedTime") instanceof Long t && t >= TEMPO_MINIMO; }
+
+    static boolean explorado(Path region, int x, int z) throws IOException {
+        int cx = x >> 4, cz = z >> 4;
+        Path arq = region.resolve("r." + (cx >> 5) + "." + (cz >> 5) + ".mca");
+        return Files.exists(arq) && explorado(chunk(Files.readAllBytes(arq), (cx & 31) + (cz & 31) * 32));
+    }
+
+    // O chunk i (0 a 1023) de uma regiao .mca, ou null se nao existe ou nao da para ler. So zlib (2), o padrao do jogo.
+    static Map<?, ?> chunk(byte[] b, int i) {
+        if (b.length < 8192) return null;
+        int o = ((b[i * 4] & 255) << 16 | (b[i * 4 + 1] & 255) << 8 | b[i * 4 + 2] & 255) * 4096;
+        if (o == 0 || o + 5 > b.length || b[o + 4] != 2) return null;
+        int n = java.nio.ByteBuffer.wrap(b, o, 4).getInt() - 1;
+        if (n <= 0 || o + 5 + n > b.length) return null;
+        try (DataInputStream in = new DataInputStream(new BufferedInputStream(new InflaterInputStream(new ByteArrayInputStream(b, o + 5, n))))) {
+            in.readByte();
+            in.readUTF();
+            return (Map<?, ?>) ler(in, 10);
+        } catch (IOException e) {
+            System.err.println("AVISO: chunk ilegivel: " + e.getMessage());
+            return null;
+        }
     }
 
     static final Map<String, String> ESPECIES = Map.ofEntries(
