@@ -425,6 +425,19 @@ static final Pattern ESTRUTURA = Pattern.compile("\\{\"id\":\"([^\"]+)\",\"x\":(
         return s;
     }
 
+    // Usado pelo Colecoes. whitelist.json: uuid -> nome (sem o hifen do UUID, como o placar).
+    static Map<String, String> nicks(Path arq) throws IOException {
+        Map<String, String> nomes = new LinkedHashMap<>();
+        if (!Files.exists(arq)) return nomes;
+        Matcher m = Pattern.compile("\\{[^{}]*\\}").matcher(Files.readString(arq));
+        while (m.find()) {
+            Matcher u = Pattern.compile("\"uuid\"\\s*:\\s*\"([^\"]+)\"").matcher(m.group());
+            Matcher n = Pattern.compile("\"name\"\\s*:\\s*\"([^\"]+)\"").matcher(m.group());
+            if (u.find() && n.find()) nomes.put(u.group(1), n.group(1));
+        }
+        return nomes;
+    }
+
     @SuppressWarnings("unchecked")
     static Map<String, Object> lerNbt(Path arq) throws IOException {
         byte[] raw = Files.readAllBytes(arq);
