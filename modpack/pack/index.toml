@@ -2021,6 +2021,10 @@ hash = "36563c265fc144d007b64cfb73191e67451d268d7b795aca9e8d0a55fda55d6f"
 metafile = true
 
 [[files]]
+file = "config/betterstats.json"
+hash = "d5dc5bad876d63a32f4489d1959edc33231bea7245b6b57561110b802ee3e06f"
+
+[[files]]
 file = "config/buildprint/config.pack.json"
 hash = "e60d3b970f63ad37294107580d772d05d5194adb0043f6f002c790d5045757c8"
 
@@ -3315,7 +3319,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "17ab4b4ab11a2b48c695eb4030ef597f917be3a6008792bb69e217d7819ca275"
+hash = "f865df6d0b2706439451c6f52f64e911f96590bf999b5258c07ae8f9c9b13671"
 
 [[files]]
 file = "servers.dat"
