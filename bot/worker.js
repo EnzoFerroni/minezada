@@ -141,7 +141,7 @@ async function mostrarProgresso(env, p) {
   if (!id) return acabou ? undefined : guardarAbrindo(env, textoProgresso(p))
   if (acabou) await env.BOT.delete('abrindo')
   await discord(env, `/channels/${env.CANAL}/messages/${id}`, 'PATCH', { content: textoProgresso(p), allowed_mentions: { parse: [] } })
-  if (p.etapa === 'erro') await avisarDono(env, 'O servidor nao abriu. O motivo esta na janela do iniciar.')
+  if (p.etapa === 'erro') await avisarDono(env, 'O servidor nao abriu. O motivo esta na janela do iniciar (Mac) ou em server/logs/bot.log e iniciar.log (PC).')
 }
 // Host que sumiu no meio (desligou, sem internet): encerra a mensagem, para a barra nao ficar parada.
 async function conferirProgresso(env) {

@@ -47,6 +47,16 @@ try {
     $script:codigo = '101'; Confere 'host antigo voltou: nao abre' '' "$(Opcao-Troca 'resgatar')"
     $script:codigo = '000'; Confere 'sem internet: nao abre' '' "$(Opcao-Troca 'resgatar')"
 
+    # Progresso da abertura: so o formato exato e so o recente.
+    $p = Join-Path $tmp '.progresso'
+    Confere 'sem abertura' '' "$(Ler-Progresso $p)"
+    [IO.File]::WriteAllText($p, "baixar 40 800 1843 130`n")
+    Confere 'progresso para a URL' '&etapa=baixar&pct=40&feito=800&total=1843&falta=130' "$(Ler-Progresso $p)"
+    (Get-Item -Force $p).LastWriteTime = (Get-Date).AddMinutes(-10)
+    Confere 'progresso velho nao vai' '' "$(Ler-Progresso $p)"
+    [IO.File]::WriteAllText($p, "baixar 40&x=1 0 0 0`n")
+    Confere 'formato errado nao vai' '' "$(Ler-Progresso $p)"
+
     # Login do Windows: o bot abre antes de o Drive montar a unidade.
     [IO.File]::WriteAllText((Join-Path $tmp 'config.env'), 'SYNC_DIR="Q:\Nao existe\minezada"')
     $abriu = try { . (Join-Path $tmp 'scripts/bot.ps1'); 'sim' } catch { "nao: $_" }
