@@ -15,6 +15,7 @@ const PEDIDO_VALE = 900          // pedido some depois de 15 min sem host buscar
 const MAC_BUSCA = 120           // o Mac busca pedidos a cada 30 s; sem buscar em 2 min, vai para o PC
 const DONO_RESPONDE = 120       // dono usando o Mac: tempo para ele mandar para o PC antes de abrir no Mac
 const ABRE_EM = 600              // servidor ainda fechado 10 min depois do pedido ao PC: tenta de novo
+const PROGRESSO_VALE = 1800      // mensagem de abertura com mais de 30 min: o host sumiu
 const HOST_VALE = 600            // sem noticia do host em 10 min: considera fechado
 const SERVIDOR = 'https://mc.minezada.dpdns.org' // rota do tunel: responde 101 so com o servidor aberto
 const enc = new TextEncoder()
@@ -103,16 +104,62 @@ const SILENCIOSA = 4096
 const ABRINDO = 'Servidor abrindo, uns 5 minutos.'
 const noCanal = (env, content) =>
   discord(env, `/channels/${env.CANAL}/messages`, 'POST', { content, flags: SILENCIOSA, allowed_mentions: { parse: [] } })
+// Quanto falta para abrir: uma mensagem so, editada a cada noticia do host (editar nao notifica). KV "abrindo" = { id, t }.
+const ETAPAS = {
+  preparar: () => 'Conferindo se tem mod novo para baixar.',
+  drive: () => 'Esperando o Google Drive sincronizar. Ele estava fechado, entao leva 1 minuto e meio a mais.',
+  entrega: () => 'Esperando o outro computador salvar e entregar o mundo.',
+  baixar: (p) => `Baixando o mundo${p.total ? `: ${tamanho(p.feito)} de ${tamanho(p.total)}` : ''}. Demora mais quando muita coisa mudou desde a ultima vez neste computador.`,
+  montar: () => 'Mundo baixado. Conferindo se esta inteiro.',
+  tuneis: () => 'Ligando a conexao para voces entrarem.',
+  mods: () => 'Carregando os mods. E a ultima etapa.',
+  pronto: () => 'Servidor aberto.',
+  erro: () => 'O servidor nao abriu. Ja avisei o dono.',
+}
+const tamanho = (mb) => mb < 1024 ? `${mb} MB` : `${(mb / 1024).toFixed(1).replace('.', ',')} GB`
+function lerProgresso(q) {
+  const etapa = q.get('etapa') ?? ''
+  if (!Object.hasOwn(ETAPAS, etapa)) return null
+  const n = (k, max) => Math.min(max, /^\d{1,9}$/.test(q.get(k) ?? '') ? Number(q.get(k)) : 0)
+  return { etapa, pct: n('pct', 100), feito: n('feito', 1e6), total: n('total', 1e6), falta: n('falta', 86400) }
+}
+function textoProgresso(p) {
+  const texto = ETAPAS[p.etapa](p)
+  if (p.etapa === 'erro' || p.etapa === 'pronto') return texto
+  const cheio = Math.round(p.pct / 5)
+  const falta = !p.falta ? '' : p.falta < 60 ? ' Falta menos de 1 minuto.' : ` Faltam uns ${Math.ceil(p.falta / 60)} minutos.`
+  return `Servidor abrindo: ${p.pct}%\n\`${'█'.repeat(cheio)}${'░'.repeat(20 - cheio)}\`\n${texto}${falta}`
+}
+async function guardarAbrindo(env, content) {
+  const { id } = await noCanal(env, content)
+  if (id) await env.BOT.put('abrindo', JSON.stringify({ id, t: Date.now() }), { expirationTtl: 7200 })
+}
+async function mostrarProgresso(env, p) {
+  const id = (await env.BOT.get('abrindo', 'json'))?.id
+  const acabou = p.etapa === 'pronto' || p.etapa === 'erro'
+  // Aberto pela janela, sem /ligar: a primeira noticia cria a mensagem.
+  if (!id) return acabou ? undefined : guardarAbrindo(env, textoProgresso(p))
+  if (acabou) await env.BOT.delete('abrindo')
+  await discord(env, `/channels/${env.CANAL}/messages/${id}`, 'PATCH', { content: textoProgresso(p), allowed_mentions: { parse: [] } })
+  if (p.etapa === 'erro') await avisarDono(env, 'O servidor nao abriu. O motivo esta na janela do iniciar (Mac) ou em server/logs/bot.log e iniciar.log (PC).')
+}
+// Host que sumiu no meio (desligou, sem internet): encerra a mensagem, para a barra nao ficar parada.
+async function conferirProgresso(env) {
+  const a = await env.BOT.get('abrindo', 'json')
+  if (!a || Date.now() - a.t < PROGRESSO_VALE * 1000) return
+  const aberto = Object.values(await hosts(env)).some((h) => h.rodando) || await abertoPeloTunel()
+  await mostrarProgresso(env, { etapa: aberto ? 'pronto' : 'erro' })
+}
 async function noPrivado(env, corpo) {
   const { id } = await discord(env, '/users/@me/channels', 'POST', { recipient_id: env.DONO })
   await discord(env, `/channels/${id}/messages`, 'POST', { allowed_mentions: { parse: [] }, ...corpo })
 }
-// Nome escrito no texto: no privado, o Discord mostra a mencao de quem nao esta no cache do aparelho como "usuario-desconhecido".
+// Nome e mencao: no privado, o Discord mostra a mencao de quem nao esta no cache do aparelho como "usuario-desconhecido".
 // Sem resposta da API, fica a mencao.
 const nomeDe = async (env, id) => {
   const u = await discord(env, `/users/${id}`, 'GET').catch(() => null)
   const n = (u?.global_name || u?.username || '').replace(/[\\`*_~|<>@\[\]()#:]/g, '').trim()
-  return n ? `**${n}**` : `<@${id}>`
+  return n ? `**${n}** (<@${id}>)` : `<@${id}>`
 }
 // Aviso ao dono. Falha (privado fechado) nao atrapalha o comando.
 const avisarDono = (env, content) => noPrivado(env, { content }).catch((e) => console.log(`privado: ${e.message}`))
@@ -142,7 +189,7 @@ async function ligar(env, i, quem) {
       return await responderDepois(env, i, 'O computador do servidor esta em uso. Se o dono nao recusar, abre em 2 minutos. O canal avisa.')
     }
     await responderDepois(env, i, 'Pedido feito.')
-    await noCanal(env, ABRINDO)
+    await guardarAbrindo(env, ABRINDO)
   } catch (e) {
     await avisarDono(env, `/ligar de ${await nomeDe(env, quem)} deu erro: ${e.message}`)
     await responderDepois(env, i, 'Nao consegui abrir o servidor. Ja avisei o dono.').catch(() => {})
@@ -350,7 +397,7 @@ async function botao(env, i, ctx) {
     // O PC pode ter desligado depois da pergunta: confere a tomada. Demora mais que os 3 s do Discord.
     ctx.waitUntil(ligarPc(env, pediu, true).catch((e) => avisarDono(env, `Deu erro no PC: ${e.message}`)))
   }
-  ctx.waitUntil(noCanal(env, ABRINDO))
+  ctx.waitUntil(guardarAbrindo(env, ABRINDO))
   return json({ type: 7, data: { content: `Abrindo no ${host.toUpperCase()} (pedido de ${await nomeDe(env, pediu)}). Uns 5 minutos.`, components: [], allowed_mentions: { parse: [] } } })
 }
 
@@ -409,6 +456,7 @@ async function anunciar(env, nome, rodando, pronto, jogavam) {
 
 // Host pergunta: ?nome=pc|mac&rodando=0|1&pronto=0|1&jogadores=N (-1 = nao sabe)&fora=nicks recusados pela whitelist
 // &assumir=0|1 (pode receber o servidor de outro host)&casa=0|1|2 (so o Mac: 1 = na tomada e em uso, 2 = na tomada e sem ninguem usando).
+// &etapa=...&pct=N&feito=MB&total=MB&falta=s: so enquanto abre, quando muda (ETAPAS).
 // Resposta: {"acao": "ligar" | "desligar" | "forcar" | "assumir" | "resgatar" | null, "liberar": "Nick,Outro sem-original"}.
 // "desligar" o host so cumpre com 0 jogadores; "forcar" (so o dono) fecha mesmo com gente.
 async function host(req, env, ctx) {
@@ -428,6 +476,8 @@ async function host(req, env, ctx) {
   }
   if (rodando && await env.BOT.get('abrir:pc')) await env.BOT.delete('abrir:pc')
   ctx.waitUntil(anunciar(env, nome, rodando, u.searchParams.get('pronto') === '1', antes?.jogadores).catch((e) => console.log(`aviso: ${e.message}`)))
+  const prog = lerProgresso(u.searchParams)
+  if (prog) ctx.waitUntil(mostrarProgresso(env, prog).catch((e) => console.log(`progresso: ${e.message}`)))
   const guardado = await env.BOT.get(`pedido:${nome}`, 'json')
   // Hora no futuro: ainda esperando o dono responder.
   const p = guardado && guardado.t <= Date.now() ? guardado : null
@@ -545,6 +595,7 @@ export default {
     await insistirPc(env).catch((e) => console.log(`pc: ${e.message}`))
     await passarParaPc(env).catch((e) => console.log(`mac: ${e.message}`))
     await conferirAbertura(env).catch((e) => console.log(`abrir: ${e.message}`))
+    await conferirProgresso(env).catch((e) => console.log(`progresso: ${e.message}`))
     await desligarTomada(env).catch((e) => console.log(`tomada: ${e.message}`))
     await conferirPrazos(env, evento.scheduledTime)
   },

@@ -18,7 +18,7 @@ Quem tenta entrar sem estar liberado aparece no privado do dono, com o nick, se 
 
 Cada pessoa espera 2 minutos entre um comando e outro. O bot nunca corta a tomada com o PC ligado (acima de 20 W). Com o PC desligado e a tomada ligada, ele corta por 15 s e religa; se o PC nao buscar o pedido em 3 min, o agendamento de 5 min repete o corte e avisa o dono. Quem diz se o PC esta ligado e o consumo da tomada, nao o ultimo sinal dele. Servidor ainda fechado 10 min depois do pedido: o bot tenta mais uma vez e, se nao abrir, avisa no canal e no privado do dono. Uns 10 a 20 min depois de o PC desligar, o bot desliga a tomada sozinho; para ligar pelo botao do gabinete, ligue antes a tomada no app.
 
-O canal so recebe avisos curtos (abrindo, aberto, fechado, caiu), com a opcao do Discord de nao notificar ninguem. Quem pediu, em qual computador abre, perguntas e erros vao so no privado do dono.
+O canal so recebe avisos curtos (abrindo, aberto, fechado, caiu), com a opcao do Discord de nao notificar ninguem. Enquanto o servidor abre, o bot edita uma mensagem so, com barra, porcentagem, a etapa e o motivo da demora. Quem pediu, em qual computador abre, perguntas e erros vao so no privado do dono.
 
 ## Como funciona
 
