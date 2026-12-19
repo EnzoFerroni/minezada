@@ -31,14 +31,12 @@ esmeralda|item/emerald
 espada|item/iron_sword
 grama|block/grass_block_side
 mesa|block/crafting_table_front
-navio|item/oak_chest_boat
 pata|item/lead
 peixe|item/cod
 pena|item/feather
 picareta|item/iron_pickaxe
 portal|block/nether_portal
 relogio|item/clock_00
-ruina|block/cracked_stone_bricks
 templo|block/chiseled_sandstone
 torre|item/crossbow_standby
 vila|item/bell
@@ -55,7 +53,7 @@ convert -size 16x16 xc:none "$tmp/topo.png" -geometry +0+3 -composite \
   \( "$e/bed/red.png" -crop 2x3+50+3 +repage \) -geometry +0+13 -composite \
   \( "$e/bed/red.png" -crop 2x3+50+3 +repage \) -geometry +14+13 -composite "$saida/cama.png"
 # Marcadores do mapa: icone de 32 px em um circulo escuro com borda dourada e sombra, para nao sumir no terreno.
-for n in bandeira caveira navio pata portal ruina templo torre vila waystone; do
+for n in bandeira caveira espada pata portal templo torre vila waystone; do
   convert -size 48x48 xc:none -fill '#00000066' -draw 'circle 25,26 25,5' -blur 0x1.5 \
     -fill '#1e1e1e' -stroke '#ffd84a' -strokewidth 3 -draw 'circle 24,24 24,4' \
     \( "$saida/$n.png" -filter point -resize 32x32 \) -gravity center -composite "$saida/mapa/$n.png"

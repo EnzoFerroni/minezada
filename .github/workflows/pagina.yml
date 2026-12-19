@@ -86,7 +86,7 @@ jobs:
           make -C "$HOME/sword" -j"$(nproc)" SWORD_NO_TLS=1
           cd sword
           mkdir -p bin
-          for p in placar estado pontos conquistas bichos calor mortes estruturas; do "$HOME/sword/shield" "$p" -o "bin/$p"; done
+          for p in placar estado pontos conquistas bichos mortes estruturas; do "$HOME/sword/shield" "$p" -o "bin/$p"; done
       - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
         if: steps.mundo.outputs.pular != 'true' && steps.mundo.outputs.id != ''
         with:
@@ -145,14 +145,12 @@ jobs:
               || echo "::warning::Evolucao falhou: a pagina fica com o historico anterior."
             # Os bichos sempre; onde cada um esta, so com as posicoes.
             sword/bin/bichos "$RUNNER_TEMP/mundo" _site/bichos.json $pos
-            # Camadas do mapa: estruturas sempre; calor e mortes mostram as bases, so com MOSTRAR_POSICOES.
+            # Camadas do mapa: estruturas sempre; mortes mostram as bases, so com MOSTRAR_POSICOES.
             M="$RUNNER_TEMP/marcas"
             sword/bin/estruturas "$RUNNER_TEMP/mundo/world" "$M/overworld-estruturas.json"
             [ ! -d "$RUNNER_TEMP/mundo/world/DIM-1/region" ] || sword/bin/estruturas "$RUNNER_TEMP/mundo/world/DIM-1" "$M/nether-estruturas.json"
             [ ! -d "$RUNNER_TEMP/mundo/world/DIM1/region" ] || sword/bin/estruturas "$RUNNER_TEMP/mundo/world/DIM1" "$M/end-estruturas.json"
             if [ "$POSICOES" = sim ]; then
-              sword/bin/calor "$RUNNER_TEMP/mundo/world" "$M/overworld-calor.json"
-              [ ! -d "$RUNNER_TEMP/mundo/world/DIM-1/region" ] || sword/bin/calor "$RUNNER_TEMP/mundo/world/DIM-1" "$M/nether-calor.json"
               sword/bin/mortes "$RUNNER_TEMP/mundo/world" "$M/mortes.json"
             fi
           fi
@@ -218,6 +216,8 @@ jobs:
           java scripts/MapaBlueMap.java "$RUNNER_TEMP/mundo" bluemap/config "$RUNNER_TEMP/marcas/mapa-pontos.json" \
             "$RUNNER_TEMP/marcas/nether-pontos.json" $pos
           cd bluemap
+          # O corte do Nether mudou: o mapa dele guardado com o teto de bedrock sai uma vez e e desenhado de novo.
+          [ -f web/nether-sem-teto ] || { rm -rf web/maps/nether; mkdir -p web; touch web/nether-sem-teto; }
           java -Xmx6G -jar bluemap-cli.jar -c config -v 1.21.1 -n servidor/mods -g -r -s
           cd ..
           mkdir -p _site/mapa && cp -R bluemap/web/. _site/mapa/ && rm -f _site/mapa/sql.php
