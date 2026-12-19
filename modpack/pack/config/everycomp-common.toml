@@ -1,0 +1,3 @@
+#Os itens ficam so na aba do Every Compat. Nas abas dos outros mods tambem, entrar no servidor demora mais.
+[general]
+	no_mod_creative_tab = true
