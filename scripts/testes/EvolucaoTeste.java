@@ -17,7 +17,7 @@ public class EvolucaoTeste {
             + "\"minecraft:walk_one_cm\":200000,\"minecraft:deaths\":3},\"minecraft:mined\":{\"minecraft:stone\":5,\"minecraft:diamond_ore\":2}}}");
 
         // 02:00 em UTC ainda e o dia anterior em Brasilia.
-        confere(roda("mundo-20261219-020000.zip", "", "a") == 0, "primeira rodada");
+        if (roda("mundo-20261219-020000.zip", "", "a") != 0) throw new IllegalStateException("a primeira rodada falhou (precisa de Java 22 ou mais)");
         String a = Files.readString(dir.resolve("a"));
         confere(a.contains("\"2026-12-18\":{\"" + J + "\":[1.0, 7, 0, 2.0, 0, 0, 2, 3]}"), "numeros do dia: " + a);
 
