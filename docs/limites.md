@@ -29,8 +29,8 @@ Tudo aqui usa plano grátis, e cada serviço tem um teto. Esta lista diz quanto 
 
 Ordem: gastar menos, depois dividir, e só então trocar de serviço. Nada de várias contas para somar cotas grátis: isso costuma violar os termos e pode derrubar tudo.
 
-**Mapa da página** (581.256 KB em 15/12; eram 821.464 KB antes do corte de 20 s)
-1. Desenhar só o terreno visitado, com 20 s de presença (`min-inhabited-time` no `scripts/MapaBlueMap.java`). Feito.
+**Mapa da página** (781.368 KB em 19/12, com o corte de 20 s)
+1. Desenhar só o terreno visitado, com 1 min de presença (`min-inhabited-time` no `scripts/MapaBlueMap.java`). Feito.
 2. Se crescer de novo: um repositório só para o mapa. Cada repositório tem o [próprio site](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages), com o próprio 1 GB.
 3. Último caso: tirar a camada de perto (`enable-hires`). O mapa encolhe muito, mas perde o detalhe dos blocos.
 
