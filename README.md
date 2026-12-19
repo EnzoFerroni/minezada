@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="docs/banner.svg" alt="Minezada" width="440">
-
-### Minecraft com mods!
+<img src="docs/banner.png" alt="Minezada: Minecraft com mods!" width="840">
 
 <a href="https://github.com/EnzoFerroni/minezada/blob/status/status.json"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FEnzoFerroni%2Fminezada%2Fstatus%2Fstatus.json&cacheSeconds=60&style=for-the-badge" alt="Servidor ligado ou desligado"></a> <a href="https://enzoferroni.github.io/minezada/"><img src="https://img.shields.io/badge/p%C3%A1gina-mapa%20e%20ranking-5d9b3a?style=for-the-badge" alt="Página: mapa e ranking"></a> <a href="docs/ajuda.md"><img src="https://img.shields.io/badge/ajuda-teclas%20e%20d%C3%BAvidas-9a6b48?style=for-the-badge" alt="Ajuda: teclas e dúvidas"></a>
 
