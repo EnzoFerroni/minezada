@@ -21,7 +21,7 @@
         'Objetivo: ganhar a conquista Duelo de atiradores.'
     ) }
     @{ t = 'Dois a dois'; id = 'Desafios > Dois a dois'; conquista = 'minecraft:husbandry/bred_all_animals'; sacola = 'lendaria'; depois = 'Hora do desafio'; d = @(
-        'Faça filhotes de todos os bichos do Minecraft que podem cruzar para completar toda a lista de criação.'
+        'Faça filhotes de todos os animais do Minecraft que podem cruzar para completar toda a lista de criação.'
         ''
         'Confira a conquista para acompanhar quais animais ainda faltam cruzar.'
         ''
@@ -100,7 +100,7 @@
     @{ t = 'Como chegamos aqui'; id = 'Desafios > Como chegamos aqui'; marco = $true; conquista = 'minecraft:nether/all_effects'; sacola = 'lendaria'; depois = 'Sinalizador completo'; sub = 'Desafio supremo'; d = @(
         'Ative todos os efeitos do Minecraft no seu personagem ao mesmo tempo.'
         ''
-        'Este é o desafio mais difícil do jogo, então planeje com calma o uso de poções, &esinalizador&r e bichos.'
+        'Este é o desafio mais difícil do jogo, então planeje com calma o uso de poções, &esinalizador&r e animais.'
         ''
         'Objetivo: ganhar a conquista A que ponto chegamos?.'
     ) }

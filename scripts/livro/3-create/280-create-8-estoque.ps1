@@ -110,7 +110,7 @@
     @{ t = 'Ligar os endereços'; depois = 'Montar os pontos'; d = @(
         'Dê um nome diferente em cada &esapo-porto&r e gire uma &ecorrente transportadora&r com seu eixo.'
         ''
-        'Ligue o &epainel de estoque&r (&eW&r no item) ao &elink de estoque&r com um &equeimador de blaze&r (&eW&r no item) ou bicho sentado na frente.'
+        'Ligue o &epainel de estoque&r (&eW&r no item) ao &elink de estoque&r com um &equeimador de blaze&r (&eW&r no item) ou criatura sentada na frente.'
         ''
         'Clique em &aConcluir&r.'
     ) }

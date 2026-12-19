@@ -2,7 +2,7 @@
     @{ t = 'Mundo do Aether'; id = 'Aether > O que é o Aether'; marco = $true; depois = ''; sub = 'Comece por aqui'; d = @(
         '{image:aether:textures/item/materials/zanite_gemstone.png width:32 height:32 align:center}'
         ''
-        'O &eAether&r é um mundo de ilhas flutuantes sobre as nuvens, com bichos mansos, ferramentas próprias, armaduras e três masmorras com chefes.'
+        'O &eAether&r é um mundo de ilhas flutuantes sobre as nuvens, com animais mansos, ferramentas próprias, armaduras e três masmorras com chefes.'
         ''
         'Aqui tudo fica no alto e os minérios têm nomes novos: &eAmbrósio&r, &eZanita&r e &eGravitita&r.'
         ''
@@ -46,7 +46,7 @@
         'Objetivo: incubar uma moa.'
     ) }
     @{ t = 'Porco voador'; opcional = $true; conquista = 'aether:mount_phyg'; depois = 'Moas e incubadora'; d = @(
-        'O &ePhyg&r é um porco com asas que vive nas ilhas flutuantes do Aether. Ele é um dos bichos mansos desse mundo.'
+        'O &ePhyg&r é um porco com asas que vive nas ilhas flutuantes do Aether. Ele é um dos animais mansos desse mundo.'
         ''
         'Quando encontrar um &ePhyg&r, coloque uma &esela&r nele usando o botão direito para montar.'
         ''
@@ -95,7 +95,7 @@
         'Objetivo: derrotar o Slider.'
     ) }
     @{ t = 'Martelo dos deuses'; opcional = $true; item = 'aether:hammer_of_kingbdogz'; depois = 'Slider'; d = @(
-        'O &eMartelo de Kingbdogz&r pode ser achado na &eMasmorra de Bronze&r. Vale guardar essa arma depois de enfrentar a primeira masmorra, pois ela atira projéteis pesados nos bichos.'
+        'O &eMartelo de Kingbdogz&r pode ser achado na &eMasmorra de Bronze&r. Vale guardar essa arma depois de enfrentar a primeira masmorra, pois ela atira projéteis pesados nos inimigos.'
         ''
         'Objetivo: ter o martelo.'
     ) }
@@ -130,7 +130,7 @@
     @{ t = 'Sobre o Deep Aether'; id = 'Deep Aether > O que é o Deep Aether'; marco = $true; depois = 'Mundo do Aether'; sub = 'Comece por aqui'; d = @(
         '{image:deep_aether:textures/item/skyjade.png width:32 height:32 align:center}'
         ''
-        'O &eDeep Aether&r adiciona ao Aether &ebiomas novos&r, bichos, um metal chamado &eJade Celeste&r, uma masmorra de latão e armaduras.'
+        'O &eDeep Aether&r adiciona ao Aether &ebiomas novos&r, criaturas, um metal chamado &eJade Celeste&r, uma masmorra de latão e armaduras.'
         ''
         'Tudo fica no mesmo mundo do Aether: basta entrar pelo mesmo portal.'
         ''

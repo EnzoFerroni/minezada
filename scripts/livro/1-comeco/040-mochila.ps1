@@ -107,7 +107,7 @@
         'Objetivo: 1 Módulo de Empilhamento - Básico.'
     ) }
     @{ t = 'Trocar ferramenta'; id = 'Mochila e baús > Trocar ferramenta'; item = 'sophisticatedbackpacks:tool_swapper_upgrade'; depois = 'Base de melhoria'; d = @(
-        'O &eMódulo de Troca de Ferramenta&r troca sua ferramenta na mão pela mais adequada da mochila quando você bate em um bloco ou bicho.'
+        'O &eMódulo de Troca de Ferramenta&r troca sua ferramenta na mão pela mais adequada da mochila quando você bate em um bloco ou criatura.'
         ''
         'A versão &eAvançado&r também deixa filtrar. Aperte &eR&r nos itens para ver as receitas.'
         ''
@@ -137,7 +137,7 @@
     @{ t = 'Módulos raros'; id = 'Mochila e baús > Módulos raros'; opcional = $true; item = 'sophisticatedbackpacks:everlasting_upgrade'; depois = 'Compactar e descartar'; d = @(
         'O &eMódulo Perpétuo&r deixa a mochila indestrutível: ela não some nem cai no vazio. O &eMódulo de Profundidade&r permite guardar mochilas dentro de outras mochilas.'
         ''
-        'O &eMódulo de Captura de Criaturas&r guarda bichos mansos; a versão &eAvançado&r guarda monstros também. Aperte &eR&r nos itens para ver as receitas.'
+        'O &eMódulo de Captura de Criaturas&r guarda animais mansos; a versão &eAvançado&r guarda monstros também. Aperte &eR&r nos itens para ver as receitas.'
         ''
         'Objetivo: 1 Módulo Perpétuo.'
     ) }

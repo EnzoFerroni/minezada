@@ -65,7 +65,7 @@
     @{ t = 'Bobina de Tesla'; id = 'Create: energia > Bobina de Tesla'; opcional = $true; item = 'createaddition:tesla_coil'; depois = 'Electrum'; d = @(
         'A &ebobina de Tesla&r usa sua rede elétrica para carregar os itens que passam embaixo dela.'
         ''
-        'Além de carregar itens, ela também dá choque nos bichos. Cada máquina precisa de um &econector&r para receber energia.'
+        'Além de carregar itens, ela também dá choque nas criaturas. Cada máquina precisa de um &econector&r para receber energia.'
         ''
         'Objetivo: fazer a bobina de Tesla.'
     ) }
