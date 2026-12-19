@@ -68,7 +68,18 @@ opcao_troca() {
     resgatar) case "$(codigo_tunel)" in 5??) echo --resgatar ;; esac ;;
   esac
 }
+
+# Progresso da abertura que o iniciar.sh grava, pronto para a URL. Vazio se nao ha abertura nos ultimos 3 min.
+ler_progresso() {
+  local a="$root/server/logs/.progresso" l
+  [ -n "$(find "$a" -mmin -3 2>/dev/null)" ] || return 0
+  l="$(cat "$a" 2>/dev/null)"
+  [[ "$l" =~ ^([a-z]+)\ ([0-9]+)\ ([0-9]+)\ ([0-9]+)\ ([0-9]+)$ ]] || return 0
+  echo "&etapa=${BASH_REMATCH[1]}&pct=${BASH_REMATCH[2]}&feito=${BASH_REMATCH[3]}&total=${BASH_REMATCH[4]}&falta=${BASH_REMATCH[5]}"
+}
 [ "${BOT_TESTE:-}" != 1 ] || return 0
+
+mandado=""
 
 while true; do
   url="$(sed -n 's/^[[:space:]]*URL[[:space:]]*=[[:space:]]*//p' "$SYNC_DIR/segredos/bot-host.txt" 2>/dev/null | tr -d '\r')"
@@ -92,8 +103,11 @@ while true; do
       [ "$idade" -lt 0 ] || [ "$idade" -gt 200 ] || jogadores="$n"
     fi
   fi
+  # So o que mudou: cada envio edita a mensagem do Discord.
+  prog="$(ler_progresso)"; novo="$prog"; [ "$prog" != "$mandado" ] || novo=""
   # Token pelo stdin do curl (-H @-): nunca aparece no ps.
-  if r="$(printf 'Authorization: Bearer %s\n' "$token" | curl -fsS -m 20 -H @- "$url/host?nome=mac&rodando=$rodando&pronto=$pronto&jogadores=$jogadores&fora=$fora&assumir=$(pode_assumir)&casa=$(em_casa)" 2>&1)"; then
+  if r="$(printf 'Authorization: Bearer %s\n' "$token" | curl -fsS -m 20 -H @- "$url/host?nome=mac&rodando=$rodando&pronto=$pronto&jogadores=$jogadores&fora=$fora&assumir=$(pode_assumir)&casa=$(em_casa)$novo" 2>&1)"; then
+    mandado="$prog"
     acao="$(printf '%s' "$r" | sed -n 's/.*"acao"[[:space:]]*:[[:space:]]*"\([a-z]*\)".*/\1/p')"
     quem="$(printf '%s' "$r" | sed -n 's/.*"quem"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/p')"
     liberar "$(printf '%s' "$r" | sed -n 's/.*"liberar"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/p')"
@@ -113,5 +127,6 @@ while true; do
   else
     echo "$(date +%FT%T) erro: $r" >> "$log"
   fi
-  sleep 30
+  # Abrindo: mais rapido, para a barra andar.
+  case "$prog" in "" | *etapa=pronto* | *etapa=erro*) sleep 30 ;; *) sleep 10 ;; esac
 done

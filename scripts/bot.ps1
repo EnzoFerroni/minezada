@@ -55,12 +55,20 @@ function Opcao-Troca($acao) {
     if ($acao -eq 'assumir') { '-Esperar' }
     elseif ($acao -eq 'resgatar' -and "$(Codigo-Tunel $Tunel)" -match '^5\d\d$') { '-Resgatar' }
 }
+# Progresso da abertura que o iniciar.ps1 grava, pronto para a URL. Vazio se nao ha abertura nos ultimos 3 min.
+function Ler-Progresso($arquivo) {
+    $a = Get-Item -LiteralPath $arquivo -Force -ErrorAction SilentlyContinue
+    if (-not $a -or ((Get-Date) - $a.LastWriteTime).TotalMinutes -ge 3) { return '' }
+    if ("$(Get-Content -LiteralPath $arquivo -Raw -ErrorAction SilentlyContinue)" -notmatch '^([a-z]+) (\d+) (\d+) (\d+) (\d+)\s*$') { return '' }
+    "&etapa=$($Matches[1])&pct=$($Matches[2])&feito=$($Matches[3])&total=$($Matches[4])&falta=$($Matches[5])"
+}
 if ($env:BOT_TESTE) { return }
 
 # PC voltou de uma queda com a trava ainda em nome dele: a sessao caiu sem stop, entao reabre o servidor (uma vez so).
 # Espera 3 min para o Drive sincronizar a trava e so abre se o tunel disser que nao ha servidor em outra maquina.
 $ligado = Get-Date
 $conferiuQueda = $false
+$mandado = ''; $prog = ''
 while ($true) {
     try {
         $seg = @{}
@@ -98,7 +106,11 @@ while ($true) {
         # Voltou de uma queda (trava ainda daqui): nos primeiros 10 min nao diz "fechado", senao o bot oferece a troca de host
         # enquanto esta maquina reabre.
         if (-not $rodando -and ((Get-Date) - $ligado).TotalMinutes -lt 10 -and "$(Get-Content (Join-Path $sync 'host.lock') -Raw -ErrorAction SilentlyContinue)".Trim() -eq $env:COMPUTERNAME) { Start-Sleep 30; continue }
-        $r = Invoke-RestMethod "$($seg.URL)/host?nome=pc&rodando=$([int]$rodando)&pronto=$([int]$pronto)&jogadores=$jogadores&fora=$fora&assumir=$(Pode-Assumir $cfg)" -Headers @{ Authorization = "Bearer $($seg.HOST_TOKEN)" } -TimeoutSec 20
+        # So o que mudou: cada envio edita a mensagem do Discord.
+        $prog = Ler-Progresso (Join-Path $root 'server\logs\.progresso')
+        $novo = if ($prog -ne $mandado) { $prog }
+        $r = Invoke-RestMethod "$($seg.URL)/host?nome=pc&rodando=$([int]$rodando)&pronto=$([int]$pronto)&jogadores=$jogadores&fora=$fora&assumir=$(Pode-Assumir $cfg)$novo" -Headers @{ Authorization = "Bearer $($seg.HOST_TOKEN)" } -TimeoutSec 20
+        $mandado = $prog
         Liberar-Aprovado $r.liberar
         if ($r.acao) { Add-Content $log "$(Get-Date -Format s) $($r.acao) pedido por $($r.quem)" }
         # O bot repete o pedido quando o servidor demora: nao abre dois.
@@ -118,5 +130,6 @@ while ($true) {
     } catch {
         Add-Content $log "$(Get-Date -Format s) erro: $($_.Exception.Message)"
     }
-    Start-Sleep 30
+    # Abrindo: mais rapido, para a barra andar.
+    Start-Sleep $(if ($prog -and $prog -notmatch 'etapa=(pronto|erro)') { 10 } else { 30 })
 }

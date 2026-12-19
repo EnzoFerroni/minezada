@@ -33,6 +33,7 @@ main() {
     fi
   fi
 
+  progresso preparar 2 "Conferindo os mods"
   # 2. config.env na primeira vez, com o que der para detectar.
   if [ ! -f "$root/config.env" ]; then
     echo "Primeira vez nesta maquina: criando config.env."
@@ -108,6 +109,7 @@ main() {
       */CloudStorage/GoogleDrive-*)
         if ! pgrep -x "Google Drive" > /dev/null; then
           echo "O Google Drive estava fechado. Abrindo agora..."
+          progresso drive 8 "Esperando o Google Drive sincronizar (uns 90 s)"
           open -a "Google Drive" || die "Nao deu para abrir o Google Drive. Abra ele e rode de novo."
           if [ "$auto" -eq 1 ]; then
             sleep 90
@@ -122,7 +124,10 @@ main() {
     lock="$SYNC_DIR/host.lock"
     estado="$SYNC_DIR/mundo.tar.gz"
     preparar_rclone || true
-    [ $((assumir + esperar)) -eq 0 ] || esperar_entrega $assumir
+    if [ $((assumir + esperar)) -ne 0 ]; then
+      progresso entrega 10 "Esperando o outro computador entregar o mundo"
+      esperar_entrega $assumir
+    fi
     dono=""; [ -f "$lock" ] && dono="$(tr -d '[:space:]' < "$lock")"
     conferir_dono
     if [ -n "$dono" ] && [ "$dono" != "$eu" ] && [ $((forcar + resgatar)) -eq 0 ]; then
@@ -138,6 +143,7 @@ main() {
         echo "AVISO: o rclone nao baixou o mundo; uso a pasta do app do Drive." >&2; rc=()
       fi
       [ $resgatar -eq 0 ] || [ -f "$server/.espelho/mundo.lista" ] || die "A copia do mundo no Drive nao esta inteira. Nao abri."
+      progresso montar 62 "Conferindo o mundo"
       escolher_mundo
       [ -n "$origem" ] || [ ! -d "$server/world" ] || [ $forcar -eq 1 ] \
         || die "Nenhum mundo na pasta do Drive, e o desta maquina pode ser antigo. Espere o Drive sincronizar. Para usar o daqui mesmo assim: --forcar."
@@ -177,7 +183,7 @@ main() {
     echo "$eu" > "$lock"
     # Janela fechada ou Ctrl+C antes do servidor abrir: solta a trava e os tuneis. Trava que ja era desta maquina fica
     # (o mundo local e o mais novo). O rodar_servidor troca este trap.
-    trap '[ "$dono" = "$eu" ] || rm -f "$lock"; kill ${tunel_pid:-} ${cf_pid:-} 2>/dev/null; exit 1' INT HUP TERM
+    trap '[ "$dono" = "$eu" ] || rm -f "$lock"; kill ${tunel_pid:-} ${cf_pid:-} 2>/dev/null; progresso erro 0 "Abertura cancelada" 2>/dev/null; exit 1' INT HUP TERM
   fi
   # Whitelist e admins: lista na pasta do Drive (vale para todos os hosts) ou, sem Drive, no servidor.
   lista="$server/jogadores.txt"; [ -z "$SYNC_DIR" ] || lista="$SYNC_DIR/jogadores.txt"
@@ -187,6 +193,7 @@ main() {
 
   # 6. Rede: tuneis da Cloudflare e do playit. Quem esta nesta maquina entra por localhost; o resto, pelo tunel.
   cf_pid=""; tunel_pid=""
+  progresso tuneis 70 "Ligando a conexao"
   iniciar_cloudflare || true
   iniciar_tunel || true
   [ -n "$cf_pid$tunel_pid" ] || echo "AVISO: nenhum tunel conectou: so esta maquina consegue entrar (localhost)." >&2
@@ -202,6 +209,7 @@ echo "Iniciando servidor com $RAM de RAM. Para desligar e salvar: digite 'stop',
   flags="-XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:+AlwaysPreTouch -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M -XX:G1ReservePercent=20 -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:InitiatingHeapOccupancyPercent=15 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1"
   inicio="$server/logs/.inicio-sessao"; mkdir -p "$server/logs"; touch "$inicio"
   rodar_servidor "$JAVA" "-Xms$RAM" "-Xmx$RAM" $flags "@libraries/net/neoforged/neoforge/$neo/unix_args.txt" nogui
+  [ -n "$pronto" ] || progresso erro 0 "O servidor fechou antes de terminar de abrir" || true
 
   kill $tunel_pid $cf_pid 2>/dev/null || true
   avisar_selo desligou
@@ -214,7 +222,49 @@ echo "Iniciando servidor com $RAM de RAM. Para desligar e salvar: digite 'stop',
   fi
 }
 
-die() { echo "ERRO: $*" >&2; exit 1; }
+die() {
+  echo "ERRO: $*" >&2
+  [ ! -f "${server:-/nada}/logs/.progresso" ] || progresso erro 0 "Nao abriu" || true
+  exit 1
+}
+
+# Quanto falta para abrir: barra nesta janela e server/logs/.progresso, que o bot.sh manda para o Discord.
+# Uso: progresso ETAPA PORCENTAGEM TEXTO [MB_PRONTOS MB_TOTAL SEGUNDOS_QUE_FALTAM]. As etapas estao em bot/worker.js.
+progresso() {
+  local arq="$server/logs/.progresso" barra falta="" ini="" fim='\n'
+  mkdir -p "$server/logs"
+  echo "$1 $2 ${4:-0} ${5:-0} ${6:-0}" > "$arq.tmp" && mv -f "$arq.tmp" "$arq"
+  barra="$(printf '%*s' $(($2 / 5)) '' | tr ' ' '#')"
+  [ "${6:-0}" -eq 0 ] || falta=", faltam uns $6 s"
+  [ "${6:-0}" -lt 90 ] || falta=", faltam uns $((($6 + 59) / 60)) min"
+  # O download atualiza a cada 2 s: na janela, sempre na mesma linha; fora dela, nada.
+  if [ "$1" = baixar ]; then [ -t 1 ] || return 0; ini='\r'; fim='\033[K'; fi
+  printf "${ini}[%-20s] %3d%% %s${fim}" "$barra" "$2" "$3$falta"
+}
+
+# Segundos que o servidor levou para carregar os mods na ultima vez (60 na primeira).
+tempo_mods() {
+  local s=""
+  { read -r s < "$server/logs/.tempo-mods"; } 2>/dev/null || true
+  case "$s" in "" | 0 | *[!0-9]*) s=60 ;; esac
+  echo "$s"
+}
+
+# Le o registro JSON do rclone e mostra o progresso; o que nao e progresso (erro) passa para a tela.
+acompanhar_rclone() {
+  local l mods bytes total eta re='"stats":\{"bytes":([0-9]+).*"eta":(null|[0-9]+),"fatalError".*"totalBytes":([0-9]+)'
+  mods="$(tempo_mods)"
+  while IFS= read -r l; do
+    if [[ ! "$l" =~ $re ]]; then echo "$l" >&2; continue; fi
+    bytes=${BASH_REMATCH[1]}; eta=${BASH_REMATCH[2]}; total=${BASH_REMATCH[3]}
+    [ "$total" -gt 0 ] || continue
+    # O que falta depois do download: carregar os mods.
+    if [ "$eta" = null ]; then eta=0; else eta=$((eta + mods)); fi
+    progresso baixar $((15 + 45 * bytes / total)) "Baixando o mundo: $((bytes / 1048576)) de $((total / 1048576)) MB" \
+      $((bytes / 1048576)) $((total / 1048576)) "$eta"
+  done
+  [ ! -t 1 ] || echo
+}
 
 # Roda o servidor (comando nos argumentos, dentro de $server) ate ele desligar por stop, Ctrl+C ou janela fechada.
 # O java fica em segundo plano com o teclado (pelo FIFO) e o script esperando por ele: assim os sinais chegam no script,
@@ -283,10 +333,18 @@ conferir_pedido() {
 # manda uma foto do mundo para a pagina. Em segundo plano: o laco que espera o java nao pode parar.
 # O latest.log da sessao anterior ainda tem o "Done": so conta o log escrito depois do start.
 durante_sessao() {
-  local n=$1 t log="$server/logs/latest.log"
+  local n=$1 t mods log="$server/logs/latest.log"
   if [ -z "$pronto" ]; then
-    [ "$(modificado "$log")" -ge "$inicio" ] 2>/dev/null && grep -qs 'Done (' "$log" || return 0
+    if ! { [ "$(modificado "$log")" -ge "$inicio" ] 2>/dev/null && grep -qs 'Done (' "$log"; }; then
+      # Sem porcentagem no NeoForge: compara com o tempo da ultima vez.
+      [ $((n % 10)) -eq 0 ] || return 0
+      mods="$(tempo_mods)"; t=$(($(date +%s) - inicio)); [ "$t" -le "$mods" ] || t=$mods
+      progresso mods $((75 + 24 * t / mods)) "Carregando os mods" 0 0 $((mods - t))
+      return 0
+    fi
     pronto=$n
+    echo $(($(date +%s) - inicio)) > "$server/logs/.tempo-mods"
+    progresso pronto 100 "Servidor aberto"
     avisar_selo ligou &
     # Explosao dropa tudo que quebra (creeper, TNT, cama no Nether). Vale no mundo; reaplicado a cada partida.
     { echo "gamerule mobExplosionDropDecay false"; echo "gamerule tntExplosionDropDecay false"; echo "gamerule blockExplosionDropDecay false"; echo "gamerule playersSleepingPercentage 1"; echo "gamerule showDeathMessages true"; } >&4 2>/dev/null || true
@@ -589,7 +647,10 @@ baixar_rclone() {
   # Pasta ainda vazia (primeiro envio nao aconteceu): nada a baixar, o mundo vem da pasta do app.
   tem="$("${rc[@]}" lsf "${remoto%%:*}:" --dirs-only --include "/${remoto#*:}/" 2>/dev/null)" || return 1
   [ -n "$tem" ] || return 0
-  "${rc[@]}" sync "$remoto" "$esp/mundo" --exclude /mundo.lista || return 1
+  progresso baixar 15 "Baixando o mundo"
+  # --check-first: compara tudo antes de baixar, para o total nao crescer no meio.
+  "${rc[@]}" sync "$remoto" "$esp/mundo" --exclude /mundo.lista --check-first --use-json-log --stats=2s --stats-log-level=NOTICE 2>&1 \
+    | acompanhar_rclone || return 1
   if [ -n "$("${rc[@]}" lsf "$remoto" --files-only --include /mundo.lista)" ]; then
     "${rc[@]}" copyto "$remoto/mundo.lista" "$esp/mundo.lista"
   fi

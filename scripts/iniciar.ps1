@@ -35,6 +35,30 @@ if (-not $Rodar -and (Test-Path (Join-Path $root '.git')) -and (Get-Command git 
     }
 }
 
+# Quanto falta para abrir: barra nesta janela e server/logs/.progresso, que o bot.ps1 manda para o Discord.
+# As etapas estao em bot/worker.js. Igual ao progresso do iniciar.sh.
+function Mostrar-Progresso($etapa, [int]$pct, $texto, [long]$feito = 0, [long]$total = 0, [int]$falta = 0) {
+    $arq = Join-Path $server 'logs\.progresso'
+    # O bot pode estar lendo o arquivo: perder uma noticia nao atrapalha a abertura.
+    try {
+        New-Item -ItemType Directory -Force (Split-Path $arq) | Out-Null
+        [IO.File]::WriteAllText($arq, "$etapa $pct $feito $total $falta`n")
+    } catch { Write-Verbose "progresso: $($_.Exception.Message)" }
+    $fim = if ($falta -ge 90) { ", faltam uns $([math]::Ceiling($falta / 60)) min" } elseif ($falta) { ", faltam uns $falta s" }
+    $linha = '[{0}] {1,3}% {2}{3}' -f ('#' * [math]::Floor($pct / 5)).PadRight(20), $pct, $texto, $fim
+    # O download atualiza a cada 2 s, sempre na mesma linha.
+    if ($etapa -eq 'baixar') { Write-Host "`r$($linha.PadRight(78))" -NoNewline } else { Write-Host $linha }
+}
+# Qualquer erro que para o script: avisa o bot e segue com o erro normal.
+trap { Mostrar-Progresso 'erro' 0 'Nao abriu'; break }
+
+# Segundos que o servidor levou para carregar os mods na ultima vez (60 na primeira).
+function Tempo-Mods {
+    $s = "$(Get-Content (Join-Path $server 'logs\.tempo-mods') -ErrorAction SilentlyContinue | Select-Object -First 1)" -as [int]
+    if ($s -gt 0) { $s } else { 60 }
+}
+if (-not $Rodar) { Mostrar-Progresso 'preparar' 2 'Conferindo os mods' }
+
 # Troca de host: esta maquina ja se preparou; espera o outro soltar a trava e o mundo dele chegar inteiro (o
 # mundo.sha256 do stop confere se o Drive terminou de sincronizar). -Assumir tambem pede o desligamento.
 function Esperar-Entrega($sync, $pedir, $limite = 1200, $rc = $null) {
@@ -185,8 +209,23 @@ function Baixar-Rclone($rc) {
     $tem = & $rc[0] @r lsf "$($remoto.Split(':')[0]):" --dirs-only --include "/$($remoto.Split(':', 2)[1])/"
     if ($LASTEXITCODE) { return $false }
     if (-not $tem) { return $true }
-    & $rc[0] @r sync $remoto (Join-Path $esp 'mundo') --exclude /mundo.lista | Out-Host
-    if ($LASTEXITCODE) { return $false }
+    Mostrar-Progresso 'baixar' 15 'Baixando o mundo'
+    $mods = Tempo-Mods
+    $ErrorActionPreference = 'Continue'  # no PS 5.1, com Stop, o stderr do rclone viraria erro fatal
+    # --check-first: compara tudo antes de baixar, para o total nao crescer no meio.
+    & $rc[0] @r sync $remoto (Join-Path $esp 'mundo') --exclude /mundo.lista --check-first --use-json-log --stats=2s --stats-log-level=NOTICE 2>&1 | ForEach-Object {
+        if ("$_" -notmatch '"stats":\{"bytes":(\d+).*"eta":(null|\d+),"fatalError".*"totalBytes":(\d+)') { Write-Host "$_"; return }
+        $bytes = [long]$Matches[1]; $total = [long]$Matches[3]
+        if (-not $total) { return }
+        # O que falta depois do download: carregar os mods.
+        $falta = if ($Matches[2] -eq 'null') { 0 } else { [int]$Matches[2] + $mods }
+        $feitoMb = [math]::Floor($bytes / 1MB); $totalMb = [math]::Floor($total / 1MB)
+        Mostrar-Progresso 'baixar' (15 + [math]::Floor(45 * $bytes / $total)) "Baixando o mundo: $feitoMb de $totalMb MB" $feitoMb $totalMb $falta
+    }
+    $falhou = $LASTEXITCODE
+    $ErrorActionPreference = 'Stop'
+    Write-Host ''
+    if ($falhou) { return $false }
     if (& $rc[0] @r lsf $remoto --files-only --include /mundo.lista) {
         & $rc[0] @r copyto "$remoto/mundo.lista" (Join-Path $esp 'mundo.lista') | Out-Host
         if ($LASTEXITCODE) { return $false }
@@ -440,6 +479,7 @@ if (-not $Rodar) {
         if ($Auto) { for ($i = 0; $i -lt 180 -and -not (Get-Process GoogleDriveFS -ErrorAction SilentlyContinue); $i++) { Start-Sleep 1 } }
         if ($sync -match '\\(Meu|My) Drive\\' -and (Test-Path $app) -and -not (Get-Process GoogleDriveFS -ErrorAction SilentlyContinue)) {
             Write-Host 'O Google Drive estava fechado. Abrindo agora...'
+            Mostrar-Progresso 'drive' 8 'Esperando o Google Drive sincronizar (uns 90 s)'
             Start-Process $app
             for ($i = 0; $i -lt 120 -and -not (Test-Path $sync); $i++) { Start-Sleep 1 }
             if ($Auto) { Start-Sleep 90 } else { Read-Host 'Espere o icone do Drive na bandeja parar de sincronizar e aperte Enter' | Out-Null }
@@ -448,7 +488,7 @@ if (-not $Rodar) {
         $lock = Join-Path $sync 'host.lock'
         $estado = Join-Path $sync 'mundo.tar.gz'
         $rc = Preparar-Rclone $sync
-        if ($Assumir -or $Esperar) { Esperar-Entrega $sync $Assumir -rc $rc }
+        if ($Assumir -or $Esperar) { Mostrar-Progresso 'entrega' 10 'Esperando o outro computador entregar o mundo'; Esperar-Entrega $sync $Assumir -rc $rc }
         $dono = if (Test-Path $lock) { "$(Get-Content $lock -Raw)".Trim() } else { '' }
         $dono = Conferir-Dono $rc $dono
         if ($dono -and $dono -ne $eu -and -not ($Forcar -or $Resgatar)) {
@@ -473,6 +513,7 @@ if (-not $Rodar) {
                 Write-Warning 'O rclone nao baixou o mundo; uso a pasta do app do Drive.'; $rc = $null
             }
             if ($Resgatar -and -not (Test-Path (Join-Path $server '.espelho/mundo.lista'))) { throw 'A copia do mundo no Drive nao esta inteira. Nao abri.' }
+            Mostrar-Progresso 'montar' 62 'Conferindo o mundo'
             $bk = Join-Path $sync 'backups'
             # Espelho (mundo.lista) ganha do mundo.tar.gz de antes dele, se for mais novo.
             $listaApp = Get-Item (Join-Path $sync 'mundo.lista') -ErrorAction SilentlyContinue
@@ -698,6 +739,7 @@ Push-Location $server
 try {
     # 6. Rede: tuneis da Cloudflare e do playit. Quem esta nesta maquina entra por localhost; o resto, pelo tunel.
     # Dentro do try: se algo falhar daqui em diante, o finally desliga os tuneis, devolve o mundo e solta a trava.
+    Mostrar-Progresso 'tuneis' 70 'Ligando a conexao'
     $cf = Iniciar-Cloudflare $cfg.SYNC_DIR
     $tunel = Iniciar-Tunel $cfg.SYNC_DIR
     if (-not ($cf -or $tunel)) { Write-Warning 'Nenhum tunel conectou: so esta maquina consegue entrar (localhost).' }
@@ -724,16 +766,26 @@ try {
     # sessao anterior ainda tem o "Done": so conta o log escrito depois do start.
     $inicio = Get-Date; $pronto = 0; $voltas = 0
     $wlog = Join-Path $server 'logs\latest.log'
-    while (-not $proc.WaitForExit(30000)) {
+    $mods = Tempo-Mods
+    # Abrindo, confere a cada 10 s para a barra andar; depois, a cada 30 s.
+    while (-not $proc.WaitForExit($(if ($pronto) { 30000 } else { 10000 }))) {
         $voltas++
         Conferir-Pedido
         if (-not $pronto) {
             if ((Test-Path $wlog) -and (Get-Item $wlog).LastWriteTime -ge $inicio -and (Select-String -Quiet -SimpleMatch 'Done (' $wlog)) {
                 $pronto = $voltas
+                $durou = [int]((Get-Date) - $inicio).TotalSeconds
+                Set-Content (Join-Path $server 'logs\.tempo-mods') $durou
+                Mostrar-Progresso 'pronto' 100 'Servidor aberto'
                 Avisar-Selo 'ligou'
                 # Explosao dropa tudo que quebra (creeper, TNT, cama no Nether). Vale no mundo; reaplicado a cada partida.
                 try { foreach ($r in 'mobExplosionDropDecay', 'tntExplosionDropDecay', 'blockExplosionDropDecay') { $proc.StandardInput.WriteLine("gamerule $r false") }; $proc.StandardInput.WriteLine('gamerule playersSleepingPercentage 1'); $proc.StandardInput.WriteLine('gamerule showDeathMessages true') }
                 catch { Write-Warning "Nao apliquei as regras de explosao: $($_.Exception.Message)" }
+            }
+            else {
+                # Sem porcentagem no NeoForge: compara com o tempo da ultima vez.
+                $s = [math]::Min($mods, [int]((Get-Date) - $inicio).TotalSeconds)
+                Mostrar-Progresso 'mods' (75 + [math]::Floor(24 * $s / $mods)) 'Carregando os mods' 0 0 ($mods - $s)
             }
         }
         else {
@@ -763,6 +815,7 @@ try {
 }
 finally {
     Pop-Location
+    if (-not $pronto) { Mostrar-Progresso 'erro' 0 'O servidor fechou antes de terminar de abrir' }
     # Quanto durou cada etapa do stop, no iniciar.log.
     $etapa = [Diagnostics.Stopwatch]::StartNew()
     function Mostrar-Tempo($nome) {
