@@ -18,7 +18,7 @@ Não sabe fabricar um item? Passe o mouse nele e aperte **R**. O **livro de miss
 
 ## O jogo fecha sozinho
 
-- Na janela que abrir, clique em **Enviar todos os logs e copiar uma mensagem para suporte** e cole no grupo.
+- Na janela que abrir, clique em **Enviar todos os logs e copiar uma mensagem para suporte** e mande para o host.
 - **Fecha sempre no Windows:** desligue a sobreposição do Discord, gravadores de tela e programas de luz RGB. Atualize o driver da placa de vídeo.
 - **PC de 8 GB fechando por falta de memória:** em **Configurações avançadas do sistema** > **Desempenho** > **Memória virtual**, marque **Gerenciar automaticamente**.
 

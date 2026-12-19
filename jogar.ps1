@@ -12,7 +12,7 @@ trap {
     Write-Host "`nERRO: a instalacao parou e nada seu foi apagado." -ForegroundColor Yellow
     if ($livre -and $livre -lt 4GB) { Write-Host "O disco tem so $([int]($livre / 1GB)) GB livres. Libere pelo menos 4 GB e rode o comando de novo." }
     elseif ($_.Exception -is [Net.WebException]) { Write-Host 'Nao deu para baixar. Confira a internet e rode o comando de novo.' }
-    else { Write-Host 'Rode o comando de novo. Se repetir, mande no grupo uma foto desta janela.' }
+    else { Write-Host 'Rode o comando de novo. Se repetir, mande para o host uma foto desta janela.' }
     break
 }
 $zipUrl = 'https://github.com/EnzoFerroni/minezada/raw/main/modpack/minezada-prism.zip'

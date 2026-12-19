@@ -40,10 +40,10 @@ Mapa do mundo, ranking e lista de mods: **[enzoferroni.github.io/minezada](https
 | Problema | Solução |
 |---|---|
 | **Erro ao instalar** | Rode o comando de novo. Ele não apaga nada. |
-| **"You are not white-listed"** | Mande o seu nick exato no grupo. |
+| **"You are not white-listed"** | Mande o seu nick exato para o host. |
 | **Pede senha** | Na primeira vez, digite `/register suasenha suasenha`. Depois, `/login suasenha`. |
 | **Jogo lento** | **Opções** > **Perfis** > **1 - Minimo**. |
-| **O jogo fechou ou é outra coisa** | Rode o comando abaixo e mande no grupo o que ele mostrar. |
+| **O jogo fechou ou é outra coisa** | Rode o comando abaixo e mande para o host o que ele mostrar. |
 
 <details>
 <summary><b>Comando para pedir ajuda</b></summary>
