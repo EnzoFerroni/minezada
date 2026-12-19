@@ -2,7 +2,7 @@
     @{ t = 'A Twilight Forest'; id = 'Twilight Forest > O que é a Twilight Forest'; depois = ''; sub = 'Comece por aqui'; d = @(
         '{image:twilightforest:textures/item/naga_scale.png width:32 height:32 align:center}'
         ''
-        'A &eTwilight Forest&r é uma floresta em eterno pôr do sol, cheia de estruturas, bichos novos e chefes em sequência.'
+        'A &eTwilight Forest&r é uma floresta em eterno pôr do sol, cheia de estruturas, criaturas novas e chefes em sequência.'
         ''
         'Algumas estruturas têm uma barreira mágica: você precisa vencer o chefe anterior para abrir. Siga a ordem deste capítulo.'
         ''

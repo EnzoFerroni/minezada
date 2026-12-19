@@ -181,6 +181,7 @@ tuyaErro = null
 const respostas = []
 const fetchTuya = globalThis.fetch
 globalThis.fetch = async (url, o) => {
+  if (String(url).includes('/api/v10/users/2')) return new Response(JSON.stringify({ username: 'ana', global_name: 'Ana *_<@1>' }))
   if (String(url).includes('/webhooks/')) { respostas.push(JSON.parse(o.body).content); return new Response('{}') }
   return fetchTuya(url, o)
 }
@@ -227,6 +228,9 @@ for (const pcLigado of [false, true]) {
 }
 estado = []
 assert.equal(await pedeLigar('10', 0), 'pc'); assert.equal(await pedeLigar('20', null), 'pc'); assert.match(privado[0].content, /Liguei o PC/)
+// Nome escrito, sem mencao nem formatacao; sem resposta da API fica a mencao.
+assert.match(privado[0].content, /pedido de \*\*Ana 1\*\*/)
+await pedeLigar('10', 0); assert.match(privado[0].content, /pedido de <@10>/)
 await pedeLigar('20', 2); await worker.scheduled({}, env); assert.equal(kv.has('pedido:pc'), false)
 envelhecer(); await worker.scheduled({}, env); await worker.scheduled({}, env)
 assert.equal(kv.has('pedido:mac'), false); assert.equal(kv.has('pedido:pc'), true)

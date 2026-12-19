@@ -322,7 +322,7 @@ h3.grupo { margin: 20px 0 10px; font-size: 18px; font-weight: 600; }
     <a class="botao" href="#ranking">Ranking</a>
     <a class="botao" href="#livro">Livro</a>
     <a class="botao" href="#colecoes">Coleções</a>
-    <a class="botao" href="#bichos">Bichos</a>
+    <a class="botao" href="#bichos">Animais</a>
     <a class="botao" href="#mapa">Mapa</a>
     <a class="botao" href="#mods">Mods</a>
     <span class="salvo" id="salvo"></span>
@@ -391,7 +391,7 @@ h3.grupo { margin: 20px 0 10px; font-size: 18px; font-weight: 600; }
   <section class="painel" data-aba="colecoes">
     <h2>Coleções</h2>
     <div class="escolha"><label for="col-quem">Jogador:</label> <select id="col-quem"></select>
-      <select id="col-tipo" aria-label="Coleção"><option value="comidas">Comidas</option><option value="mobs">Bichos e monstros derrotados</option></select>
+      <select id="col-tipo" aria-label="Coleção"><option value="comidas">Comidas</option><option value="mobs">Animais e monstros derrotados</option></select>
       <select id="col-filtro" aria-label="Mostrar"><option value="">Tudo</option><option value="tem">Só os que tem</option><option value="falta">Só os que faltam</option></select>
       <input id="col-busca" type="search" placeholder="Buscar" aria-label="Buscar"></div>
     <div id="col-total"></div>
@@ -400,8 +400,8 @@ h3.grupo { margin: 20px 0 10px; font-size: 18px; font-weight: 600; }
   </section>
 
   <section class="painel" data-aba="bichos">
-    <h2>Bichos da galera</h2>
-    <div id="lista-bichos"><p class="vazio-msg">Ninguém domesticou um bicho ainda.</p></div>
+    <h2>Animais da galera</h2>
+    <div id="lista-bichos"><p class="vazio-msg">Ninguém domesticou um animal ainda.</p></div>
   </section>
 
   <section class="painel" data-aba="mapa">
@@ -897,7 +897,7 @@ function placar(p, c) {
     const resumoCol = temCol ? `<div class="comp-cols">
       <div>${barraDe(j.missoes || 0, totMissoes, "Missões")}<a href="#livro/${encodeURIComponent(nomeDe(j))}">Ver livro</a></div>
       <div>${barraDe(j.comidas || 0, totComidas, "Comidas")}</div>
-      <div>${barraDe(j.especies || 0, totMobs, "Bichos e monstros")}<a href="#colecoes/${encodeURIComponent(nomeDe(j))}">Ver coleções</a></div>
+      <div>${barraDe(j.especies || 0, totMobs, "Animais e monstros")}<a href="#colecoes/${encodeURIComponent(nomeDe(j))}">Ver coleções</a></div>
     </div>` : "";
     return `<div class="comp-card"><div class="cab"><div class="slot"><img src="${cabeca(j.nick)}" alt="" loading="lazy"></div><div class="nick">${esc(nomeDe(j))}</div></div>
       ${s ? `<div class="barras">${barra(s.vida, "coracao", "coracaoVazio", `${num(s.vida)} corações`)}<span class="nivel" title="nível de experiência">Nível ${esc(s.nivel)}</span><span class="dim ${cls}">saiu ${esc(onde)}</span></div>` : ""}
@@ -1023,7 +1023,7 @@ const feitos = {
   "minecraft:adventure/trim_with_all_exclusive_armor_patterns": "!usou todos os enfeites raros de armadura",
   "minecraft:adventure/two_birds_one_arrow": "!matou dois phantoms com uma flecha só",
   "minecraft:adventure/whos_the_pillager_now": "matou um saqueador com a própria arma dele",
-  "minecraft:adventure/arbalistic": "!matou cinco bichos diferentes com um tiro de besta",
+  "minecraft:adventure/arbalistic": "!matou cinco criaturas diferentes com um tiro de besta",
   "minecraft:adventure/craft_decorated_pot_using_only_sherds": "fez um vaso só com cacos",
   "minecraft:adventure/adventuring_time": "!passou por todos os biomas",
   "minecraft:adventure/play_jukebox_in_meadows": "tocou música num prado",
@@ -1136,7 +1136,7 @@ function bichos(d) {
   }
   const total = es => [...es.values()].reduce((s, l) => s + l.length, 0);
   document.getElementById("lista-bichos").innerHTML = [...donos].sort((a, b) => total(b[1]) - total(a[1])).map(([dono, es]) =>
-    `<div class="dono"><div class="cab"><img src="${cabeca(dono)}" alt="" loading="lazy">${esc(dono)} <span>${total(es)} ${total(es) > 1 ? "bichos" : "bicho"}</span></div><div class="especies">${
+    `<div class="dono"><div class="cab"><img src="${cabeca(dono)}" alt="" loading="lazy">${esc(dono)} <span>${total(es)} ${total(es) > 1 ? "animais" : "animal"}</span></div><div class="especies">${
       [...es].sort((a, b) => b[1].length - a[1].length).map(([e, nomes]) => {
         const dados = [...new Set(nomes.filter(Boolean))];
         return `<span><b>${nomes.length}</b> ${esc(e)}${dados.length ? ` <i>(${esc(dados.join(", "))})</i>` : ""}</span>`;
@@ -1182,7 +1182,7 @@ function novidades() {
 // Botoes do mapa fora do menu do BlueMap: trocam o mundo e ligam/desligam cada grupo de marcadores.
 // O BlueMap roda no iframe da mesma origem e expoe window.bluemap.
 const gruposDoMapa = [["jogadores", "Jogadores", "https://mc-heads.net/avatar/MHF_Steve/16"], ["vilas", "Vilas", "icones/vila.png"],
-  ["waystones", "Waystones", "icones/waystone.png"], ["bichos", "Bichos", "icones/pata.png"], ["estruturas", "Estruturas", "icones/torre.png"],
+  ["waystones", "Waystones", "icones/waystone.png"], ["bichos", "Animais", "icones/pata.png"], ["estruturas", "Estruturas", "icones/torre.png"],
   ["mortes", "Mortes", "icones/caveira.png"], ["calor", "Onde mais jogam", ""], ["terrenos", "Terrenos", ""], ["portais", "Portais", "icones/portal.png"]];
 // Servidor ligado: o mapa abre no 3D em tempo real do servidor; o botao volta ao mapa com marcadores.
 function mapa3d() {

@@ -35,14 +35,14 @@
         'Clique em &aConcluir&r.'
     ) }
     @{ t = 'Estatísticas'; id = 'Configurar o jogo > Estatísticas'; mod = @('better-stats'); depois = 'Do seu jeito'; sub = 'Better Stats'; d = @(
-        'Na pausa (&eEsc&r), o botão &eEstatísticas&r abre uma tela completa com blocos quebrados, bichos mortos e distância andada.'
+        'Na pausa (&eEsc&r), o botão &eEstatísticas&r abre uma tela completa com blocos quebrados, criaturas mortas e distância andada.'
         ''
         'A tela tem busca e filtro para você encontrar qualquer número.'
         ''
         'Clique em &aConcluir&r.'
     ) }
     @{ t = 'Pacotes de recursos'; id = 'Configurar o jogo > Pacotes de recursos'; mod = @('fresh-animations', 'fresh-animations-extensions', '3d-crops', 'better-leaves', 'low-on-fire'); depois = 'Do seu jeito'; sub = 'Opções > Pacotes de recursos'; d = @(
-        'Em &eOpções > Pacotes de recursos&r você ativa pacotes visuais sem mudar o jogo. Bichos animados, plantações em 3D, folhas cheias e fogo menor já vêm ligados.'
+        'Em &eOpções > Pacotes de recursos&r você ativa pacotes visuais sem mudar o jogo. Criaturas animadas, plantações em 3D, folhas cheias e fogo menor já vêm ligados.'
         ''
         'Folhas cheias pesam em computador fraco. O &eModo patinho&r vem desligado e transforma águas-vivas em patinhos de borracha e bolinhas rosa.'
         ''
@@ -77,7 +77,7 @@
         'Clique em &aConcluir&r.'
     ); p = 'minecraft:cookie'; n = 8 }
     @{ t = 'Marcar um lugar'; id = 'Jogar junto > Marcar um lugar'; opcional = $true; mod = @('ping-wheel'); depois = 'Servidor de amigos'; d = @(
-        'Aponte para um bloco ou bicho e aperte o &ebotão do meio&r do mouse (&ePing Location&r) para marcar o ponto.'
+        'Aponte para um bloco ou criatura e aperte o &ebotão do meio&r do mouse (&ePing Location&r) para marcar o ponto.'
         ''
         'A marca aparece para você e seus amigos. Confira as teclas em &eOpções > Controles > Ping Wheel&r.'
         ''

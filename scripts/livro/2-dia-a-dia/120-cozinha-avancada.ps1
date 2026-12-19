@@ -81,8 +81,8 @@
         ''
         'Objetivo: fazer 1 panela de fondue.'
     ) }
-    @{ t = 'Pratos de bichos'; id = 'Cozinha e fazenda 4: queijo, Nether e bebidas > Pratos de bichos'; opcional = $true; mod = @('alexs-mobs-continued-delight'); depois = 'Cozinha avançada'; sub = 'Alex''s Mobs'; d = @(
-        'Os bichos do &eAlex''s Mobs&r agora entram em pratos do &eFarmer''s Delight&r.'
+    @{ t = 'Pratos de animais'; id = 'Cozinha e fazenda 4: queijo, Nether e bebidas > Pratos de bichos'; opcional = $true; mod = @('alexs-mobs-continued-delight'); depois = 'Cozinha avançada'; sub = 'Alex''s Mobs'; d = @(
+        'Os animais do &eAlex''s Mobs&r agora entram em pratos do &eFarmer''s Delight&r.'
         ''
         'Procure por &e@amcdelight&r na busca do JEI para ver as receitas disponíveis e cozinhe um desses pratos antes de encerrar.'
         ''

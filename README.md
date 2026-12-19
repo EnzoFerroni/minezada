@@ -61,7 +61,7 @@ Abra pelo atalho **Minezada** na Área de Trabalho (no Mac, na Mesa). Não preci
 | **Livro de missões** | Ensina o jogo e cada mod, do zero ao avançado, com prêmios |
 | **Máquinas** | Engrenagens, esteiras e trens do Create; energia e minério multiplicado do Mekanism |
 | **Novos mundos** | Aether, Twilight Forest, Undergarden e planetas com foguete |
-| **Bichos** | Dragões para montar, hamsters, gorilas e centenas de outros |
+| **Animais** | Dragões para montar, hamsters, gorilas e centenas de outros |
 | **Cozinha e fazenda** | Mais de 500 comidas. Cada comida nova conta para ganhar corações extras |
 | **Casa bonita** | Móveis, telhados, janelas e luzes para construir |
 

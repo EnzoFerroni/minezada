@@ -14,7 +14,7 @@
         'Objetivo: achar uma taverna.'
     ) }
     @{ t = 'Masmorra'; id = 'Masmorras e tesouros > Masmorra'; marco = $true; conquista = 'betterdungeons:small_dungeon'; depois = 'Baú só seu'; sub = 'YUNG''s Better Dungeons'; d = @(
-        'As pequenas salas de monstro ficaram maiores e mudam conforme o bicho: zumbi, esqueleto ou aranha. Você pode achar uma andando por cavernas e minas.'
+        'As pequenas salas de monstro ficaram maiores e mudam conforme o monstro: zumbi, esqueleto ou aranha. Você pode achar uma andando por cavernas e minas.'
         ''
         'Cuidado com o &egerador de monstros&r no centro: quebre com uma picareta ou ilumine tudo com tochas antes de abrir os baús.'
         ''

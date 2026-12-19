@@ -1,6 +1,6 @@
 ﻿@{ t = 'Nether'; g = 'Dimensões'; era = 4; icone = 'minecraft:blaze_rod'; sub = 'Do portal aos perigos e estruturas do mundo de fogo'; m = @(
     @{ t = 'Portal de obsidiana'; id = 'Dimensões > Obsidiana'; marco = $true; item = 'minecraft:obsidian'; q = 10; depois = ''; sub = 'Comece por aqui'; d = @(
-        'Além do mundo normal, há outros &emundos&r com bichos e itens próprios. Leve &ecomida&r, arma, armadura e blocos. &cNão durma em cama no Nether:&r ela explode.'
+        'Além do mundo normal, há outros &emundos&r com criaturas e itens próprios. Leve &ecomida&r, arma, armadura e blocos. &cNão durma em cama no Nether:&r ela explode.'
         ''
         'A moldura do portal usa &eobsidiana&r: 4 blocos de largura por 5 de altura, sem os 4 cantos. Faça obsidiana com água em lava parada e quebre com picareta de &ediamante&r.'
         ''

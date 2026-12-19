@@ -37,7 +37,7 @@
     @{ t = 'Torre do mago'; id = 'Pelo mundo > Torre do mago'; marco = $true; estrutura = 'structory_towers:wizard_tower'; depois = 'Viajante'; sub = 'Torres e ruínas'; d = @(
         'O &eStructory Towers&r espalha torres pelo mundo. A &etorre do mago&r aparece em florestas.'
         ''
-        'Entre com cuidado: pode ter &cbichos&r no caminho.'
+        'Entre com cuidado: pode ter &ccriaturas&r no caminho.'
         ''
         'Objetivo: achar a torre do mago.'
     ) }

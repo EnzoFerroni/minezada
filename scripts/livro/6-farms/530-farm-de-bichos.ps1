@@ -1,4 +1,4 @@
-﻿@{ t = 'Farm de bichos'; id = 'Bichos e XP'; g = 'Farms'; era = 3; icone = 'create_enchantment_industry:experience_hatch'; sub = 'Animais, monstros e XP líquido em uma fábrica só'; m = @(
+﻿@{ t = 'Farm de animais'; id = 'Bichos e XP'; g = 'Farms'; era = 3; icone = 'create_enchantment_industry:experience_hatch'; sub = 'Animais, monstros e XP líquido em uma fábrica só'; m = @(
     @{ t = 'O projeto'; id = 'Bichos e XP > O projeto'; marco = $true; sub = 'Leia antes'; mod = @('easy-mob-farm', 'create-enchantment-industry'); d = @(
         'Aqui você monta &eum galpão com duas alas&r: a dos animais (carne assada, couro e leite) e a dos monstros (pólvora e &bXP líquido&r).'
         ''
@@ -14,34 +14,34 @@
         'Clique em &aConcluir&r.'
     ) }
     @{ t = 'Rede de captura'; id = 'Bichos em um bloco > Rede de captura'; item = 'easy_mob_farm:enduring_capture_net'; depois = 'Lista de materiais'; sub = 'Easy Mob Farm'; d = @(
-        'A &eRede de Captura Duradoura&r guarda um bicho em um &eCartão de Captura de Mob&r ao clicar nele. Passe o mouse no cartão no inventário para ver o nome.'
+        'A &eRede de Captura Duradoura&r guarda um animal em um &eCartão de Captura de Mob&r ao clicar nele. Passe o mouse no cartão no inventário para ver o nome.'
         ''
         'Receita: uma guia (lead), um fio e uma pena. Há redes melhores: &eJaula de Contenção de Ferro&r, &eCristal de Ligação Místico&r e &eCorrente de Ligação do Vazio&r (aperte &eU&r no JEI).'
         ''
         'Objetivo: fazer a Rede de Captura Duradoura.'
     ) }
-    @{ t = 'Fazenda de bicho'; id = 'Bichos em um bloco > Fazenda de bicho'; marco = $true; item = 'easy_mob_farm:animal_plains_farm'; depois = 'Rede de captura'; sub = 'Drops sem bicho solto'; d = @(
+    @{ t = 'Fazenda de animais'; id = 'Bichos em um bloco > Fazenda de bicho'; marco = $true; item = 'easy_mob_farm:animal_plains_farm'; depois = 'Rede de captura'; sub = 'Drops sem animal solto'; d = @(
         'Faça o &eModelo de Fazenda de Mobs (Nível 0)&r (6 lingotes de cobre, 1 vidro e 1 funil) e junte na mesa com ovo, grama, trigo, sementes de trigo, uma flor, terra e uma pena.'
         ''
-        'Coloque no chão, abra com o botão direito e ponha o cartão no espaço do bicho. Há outros tipos no JEI.'
+        'Coloque no chão, abra com o botão direito e ponha o cartão no espaço do animal. Há outros tipos no JEI.'
         ''
         'Objetivo: fazer a Fazenda de Animais de Planície.'
     ); p = 'minecraft:experience_bottle'; n = 8 }
-    @{ t = 'Fazenda de monstros'; id = 'Bichos em um bloco > Fazenda de monstros'; item = 'easy_mob_farm:monster_plains_cave_farm'; depois = 'Fazenda de bicho'; d = @(
+    @{ t = 'Fazenda de monstros'; id = 'Bichos em um bloco > Fazenda de monstros'; item = 'easy_mob_farm:monster_plains_cave_farm'; depois = 'Fazenda de animais'; d = @(
         'A &eFazenda de Caverna de Monstros da Planície&r é feita com o mesmo modelo de nível 0, mais líquen brilhante, teia, ouro, argila e pedra.'
         ''
         'Aperte &eR&r no item para ver a receita e &eU&r nos itens da fazenda para ver os drops.'
         ''
         'Objetivo: fazer a Fazenda de Caverna de Monstros da Planície.'
     ) }
-    @{ t = 'Melhorias da fazenda'; id = 'Bichos em um bloco > Melhorias da fazenda'; opcional = $true; item = 'easy_mob_farm:experience_enhancement'; depois = 'Fazenda de bicho'; d = @(
+    @{ t = 'Melhorias da fazenda'; id = 'Bichos em um bloco > Melhorias da fazenda'; opcional = $true; item = 'easy_mob_farm:experience_enhancement'; depois = 'Fazenda de animais'; d = @(
         'As melhorias vão no espaço de &eMelhoria&r da fazenda. O &eAprimoramento de Experiência&r faz a fazenda coletar orbes de experiência como frascos.'
         ''
-        'Receita: 4 lápis-lazúli e 1 quartzo. A dica do item mostra a chance e o mínimo de experiência que o bicho precisa dar.'
+        'Receita: 4 lápis-lazúli e 1 quartzo. A dica do item mostra a chance e o mínimo de experiência que o animal precisa dar.'
         ''
         'Objetivo: fazer o Aprimoramento de Experiência.'
     ) }
-    @{ t = 'Fazendas nível 2'; id = 'Bichos e XP > Fazendas nível 2'; depois = 'Fazenda de bicho'; marco = $true; sub = 'Ala dos animais'; d = @(
+    @{ t = 'Fazendas nível 2'; id = 'Bichos e XP > Fazendas nível 2'; depois = 'Fazenda de animais'; marco = $true; sub = 'Ala dos animais'; d = @(
         'O nível 0 leva &e300 s&r (5 minutos) por ciclo; o nível 1 cai para &e272,7 s&r; o nível 2 baixa para &e250 s&r (24 ticks/s), sem nada do Nether.'
         ''
         'Use um modelo na fazenda de animais e outro na de monstros. Aperte &eR&r no item.'

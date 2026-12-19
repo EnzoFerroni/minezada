@@ -1,14 +1,14 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "farm_de_bichos"
+	filename: "farm_de_animais"
 	group: "5579EA1D94B1285C"
 	icon: { id: "create_enchantment_industry:experience_hatch" }
 	id: "59B16EFED3B88CFD"
 	order_index: 32
 	quest_links: [
-		{ id: "2A82BA90FCAB75FD", linked_quest: "4580884D2DDA4206", x: 14d, y: 10.5d }
-		{ id: "006722636A05637D", linked_quest: "02C2379554148B6C", x: 8d, y: 6d }
+		{ id: "0DDAF8AECC672E1A", linked_quest: "4580884D2DDA4206", x: 14d, y: 10.5d }
+		{ id: "25945386B5EA800B", linked_quest: "02C2379554148B6C", x: 8d, y: 6d }
 	]
 	quests: [
 		{

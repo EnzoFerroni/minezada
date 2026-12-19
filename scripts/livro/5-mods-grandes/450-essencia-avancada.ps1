@@ -156,7 +156,7 @@
         'Objetivo: fazer 1 Extrator de Almas.'
     ); p = 'mysticalagriculture:soulium_ingot'; n = 2 }
     @{ t = 'Gerador de Almalio'; opcional = $true; item = 'mysticalagriculture:soulium_spawner'; depois = 'Extrator de Almas'; d = @(
-        'O &eGerador de Almalio&r cria criaturas usando essências de bichos, como zumbi, esqueleto, creeper, blaze, enderman e esqueleto wither.'
+        'O &eGerador de Almalio&r cria criaturas usando essências de criaturas, como zumbi, esqueleto, creeper, blaze, enderman e esqueleto wither.'
         ''
         'Ele usa &eEstrutura de Máquina&r, &eLingote de Almalio&r, ferro e crânio de esqueleto wither. Aperte &eR&r para ver a receita e &eU&r para essências aceitas.'
         ''
