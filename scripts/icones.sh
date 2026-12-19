@@ -22,6 +22,11 @@ coracaoVazio|gui/sprites/hud/heart/container
 coxa|gui/sprites/hud/food_full
 coxaVazia|gui/sprites/hud/food_empty
 diamante|item/diamond
+disco|item/music_disc_cat
+bolo|item/cake
+funil|item/hopper
+livro|item/enchanted_book
+totem|item/totem_of_undying
 esmeralda|item/emerald
 espada|item/iron_sword
 grama|block/grass_block_side

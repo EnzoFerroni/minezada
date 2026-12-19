@@ -86,6 +86,13 @@ jobs:
         run: java scripts/testes/MundoDriveTeste.java
       - name: Selo avisado pelo iniciar (GitHub falso, local)
         run: java scripts/testes/SeloTeste.java
+      # O Evolucao.java usa o Colecoes.java: programa em mais de um arquivo so roda do Java 22 em diante.
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: '25'
+      - name: Evolucao dos jogadores (mundo de mentira)
+        run: java scripts/testes/EvolucaoTeste.java
 
   windows:
     if: ${{ !github.event.forced }}
@@ -153,3 +160,10 @@ jobs:
         run: java scripts/testes/MundoDriveTeste.java
       - name: Selo avisado pelo iniciar (GitHub falso, local)
         run: java scripts/testes/SeloTeste.java
+      # O Evolucao.java usa o Colecoes.java: programa em mais de um arquivo so roda do Java 22 em diante.
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: '25'
+      - name: Evolucao dos jogadores (mundo de mentira)
+        run: java scripts/testes/EvolucaoTeste.java
