@@ -281,23 +281,38 @@ h3.grupo { margin: 20px 0 10px; font-size: 18px; font-weight: 600; }
 .botao:focus-visible, .escolha select:focus-visible, .escolha input:focus-visible { outline: 2px solid var(--amarelo); outline-offset: 2px; }
 .mods-busca input { flex: 1 1 240px; min-width: 0; }
 #mods-painel .botao[aria-pressed="false"] { opacity: 1; }
-.mods-cat summary { cursor: pointer; font-size: 18px; font-weight: 600; padding: 8px 0; }
-.mods-cat summary:focus-visible { outline: 2px solid var(--amarelo); outline-offset: 2px; }
-.mods-obs { margin: -6px 0 10px; }
-.mods-grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr)); gap: 12px; }
-.mod {
-  display: flex; flex-direction: column; text-decoration: none; overflow: hidden;
-  background: #1b1022; color: var(--branco); text-shadow: 2px 2px 0 var(--borda);
-  border: 2px solid var(--borda); box-shadow: inset 0 0 0 2px #3b1478;
-}
-.mod:hover, .mod:focus-visible { box-shadow: inset 0 0 0 2px #8a4cff; outline: 2px solid var(--amarelo); outline-offset: 2px; transform: translateY(-2px); }
-.mod:hover:not(:focus-visible) { outline: none; }
-.mod .foto { aspect-ratio: 16 / 9; width: 100%; object-fit: cover; display: block; background: var(--borda); border-bottom: 2px solid var(--borda); image-rendering: auto; }
-.mod .corpo { padding: 10px 12px 12px; display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 4px 10px; }
-.mod .icone { width: 40px; height: 40px; background: var(--borda); }
-.mod b { color: var(--amarelo); font-weight: 600; font-size: 18px; align-self: center; overflow-wrap: anywhere; }
-.mod p { grid-column: 1 / -1; margin: 6px 0 0; font-size: 16px; color: #e4e4e4; overflow-wrap: anywhere; }
-@media (prefers-reduced-motion: reduce) { .mod:hover, .mod:focus-visible { transform: none; } }
+.mods-voltar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 0 0 12px; }
+.mods-voltar h3 { margin: 0; font-size: 20px; font-weight: 600; }
+.temas { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 14px; }
+.tema { position: relative; display: block; aspect-ratio: 16 / 10; overflow: hidden; background: #1e1e1e; border: 3px solid var(--borda); color: var(--branco); text-decoration: none; text-shadow: 2px 2px 0 #000; }
+.tema img { width: 100%; height: 100%; object-fit: cover; display: block; image-rendering: auto; }
+.tema span { position: absolute; left: 0; right: 0; bottom: 0; padding: 8px 12px 10px; background: rgba(0, 0, 0, .72); font-size: 15px; }
+.tema b { display: block; font-size: 20px; font-weight: 600; color: var(--amarelo); }
+.tema:hover, .tema:focus-visible { outline: 3px solid var(--branco); }
+.mods-tecnicos { margin: 16px 0 0; }
+.mods-grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 8px; }
+.mod { display: grid; grid-template: auto 1fr / 40px minmax(0, 1fr); gap: 2px 12px; padding: 10px; text-decoration: none; background: #1e1e1e; color: var(--branco); border: 2px solid var(--borda); text-shadow: 2px 2px 0 #000; }
+.mod:hover, .mod:focus-visible { background: #2c2c2c; outline: 2px solid var(--amarelo); }
+.mod .icone { width: 40px; height: 40px; grid-row: span 2; background: var(--borda); image-rendering: auto; }
+.mod b { color: var(--amarelo); font-weight: 600; font-size: 16px; overflow-wrap: anywhere; }
+.mod p { margin: 0; font-size: 15px; line-height: 1.3; color: #d8d8d8; overflow-wrap: anywhere; }
+
+/* partes da aba Jogadores e o resumo do inicio */
+.sub { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; }
+.sub a { text-decoration: none; }
+.sub a[aria-current="page"] { background: #5d8a3a; box-shadow: inset 2px 2px 0 #8fc068, inset -2px -3px 0 #3c5d22; }
+.duplo { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 0 22px; }
+.chamada { display: flex; align-items: center; gap: 16px; text-decoration: none; color: var(--branco); text-shadow: 2px 2px 0 #000; background: #3c5d22; box-shadow: inset 3px 3px 0 #8fc068, inset -3px -3px 0 #263d14; }
+.chamada img { width: 48px; height: 48px; }
+.chamada b { display: block; font-size: 22px; font-weight: 600; }
+.chamada:hover, .chamada:focus-visible { background: #4a7329; outline: 2px solid var(--amarelo); }
+.top { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 6px; }
+.top a { display: grid; grid-template-columns: 32px minmax(0, 1fr) auto; gap: 4px 10px; align-items: center; padding: 6px 10px; background: #1e1e1e; border: 2px solid #000; color: var(--branco); text-decoration: none; text-shadow: 2px 2px 0 #000; }
+.top a:hover, .top a:focus-visible { background: #2c2c2c; }
+.top img { width: 32px; height: 32px; grid-row: span 2; }
+.top b { font-weight: 400; color: var(--amarelo); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.top .progresso { grid-column: 2 / -1; height: 8px; border-width: 1px; }
+.novidades-mais summary { cursor: pointer; }
 </style>
 </head>
 <body>
@@ -318,14 +333,18 @@ h3.grupo { margin: 20px 0 10px; font-size: 18px; font-weight: 600; }
 
   <nav class="abas" id="abas" aria-label="Partes da página">
     <a class="botao" href="#inicio">Início</a>
+    <a class="botao" href="#mapa">Mapa</a>
     <a class="botao" href="#jogadores">Jogadores</a>
+    <a class="botao" href="#mods">Mods</a>
+    <span class="salvo" id="salvo"></span>
+  </nav>
+  <nav class="sub" id="sub" aria-label="Partes de Jogadores" hidden>
+    <a class="botao" href="#jogadores">Perfis</a>
     <a class="botao" href="#ranking">Ranking</a>
     <a class="botao" href="#livro">Livro</a>
     <a class="botao" href="#colecoes">Coleções</a>
     <a class="botao" href="#bichos">Animais</a>
-    <a class="botao" href="#mapa">Mapa</a>
-    <a class="botao" href="#mods">Mods</a>
-    <span class="salvo" id="salvo"></span>
+    <a class="botao" href="#servidor-numeros">Servidor</a>
   </nav>
 
   <section class="painel entrar" data-aba="inicio">
@@ -333,30 +352,43 @@ h3.grupo { margin: 20px 0 10px; font-size: 18px; font-weight: 600; }
     <p class="nota">Primeira vez? Rode o comando de instalação do <a href="https://github.com/EnzoFerroni/minezada#readme">README</a> uma vez. Depois é só abrir o atalho Minezada.</p>
   </section>
 
-  <section class="painel" id="diario-painel" data-aba="inicio">
-    <h2>Diário</h2>
-    <p class="vazio-msg" id="diario-vazio">Nenhuma conquista registrada ainda.</p>
-    <ol class="diario" id="diario" hidden></ol>
-    <button class="botao" id="diario-mais" hidden>Ver tudo</button>
-  </section>
+  <a class="painel chamada" href="#mapa" data-aba="inicio"><img src="icones/bandeira.png" alt=""><span><b>Mapa do mundo</b>Veja as casas, as vilas e por onde a galera anda.</span></a>
+
+  <div class="duplo" data-aba="inicio">
+    <section class="painel">
+      <h2>Quem mais joga</h2>
+      <ol class="top" id="top-horas"><li class="vazio-msg">Ninguém jogou ainda.</li></ol>
+      <a class="botao" href="#ranking" style="text-decoration:none">Ver ranking</a>
+    </section>
+    <section class="painel" id="diario-painel">
+      <h2>O que aconteceu</h2>
+      <p class="vazio-msg" id="diario-vazio">Nenhuma conquista registrada ainda.</p>
+      <ol class="diario" id="diario" hidden></ol>
+      <button class="botao" id="diario-mais" hidden>Ver tudo</button>
+    </section>
+  </div>
 
   <section class="painel" data-aba="inicio">
-    <h2>Horas ligado por dia</h2>
-    <div id="grafico" class="slot"><canvas id="barras"></canvas></div>
-    <div class="eixo"><span id="eixo-ini"></span><span id="eixo-fim"></span></div>
-    <p class="nota" id="hist-nota"></p>
+    <h2>O servidor em números</h2>
+    <div class="slots" id="totais-inicio"></div>
+    <p class="nota"><a href="#servidor-numeros">Ver todos os números</a></p>
   </section>
 
   <section class="painel" data-aba="inicio">
     <h2>Novidades <span id="novidades-versao" class="nota" style="margin:0"></span></h2>
-    <div class="novidades" id="novidades">Carregando…</div>
+    <p id="novidades-frase" style="margin:0 0 8px">Carregando…</p>
+    <details class="novidades-mais" id="novidades-mais" hidden><summary>O que mudou</summary><div class="novidades" id="novidades"></div></details>
     <p class="nota"><a href="https://github.com/EnzoFerroni/minezada/releases">Todas as versões</a></p>
   </section>
 
-  <section class="painel" data-aba="inicio">
-    <h2>Mods do pack</h2>
-    <p class="nota" style="margin:0 0 12px">O que tem no jogo, com foto e explicação de cada mod.</p>
-    <a class="botao" href="#mods" style="text-decoration:none">Ver a lista de mods</a>
+  <section class="painel" data-aba="servidor-numeros">
+    <h2>O servidor em números</h2>
+    <div class="slots" id="totais"></div>
+    <p class="nota">Soma de todos os jogadores da lista.</p>
+    <h3 class="grupo">Horas ligado por dia</h3>
+    <div id="grafico" class="slot"><canvas id="barras"></canvas></div>
+    <div class="eixo"><span id="eixo-ini"></span><span id="eixo-fim"></span></div>
+    <p class="nota" id="hist-nota"></p>
   </section>
   <section class="painel" data-aba="jogadores">
     <h2>Jogadores</h2>
@@ -396,7 +428,7 @@ h3.grupo { margin: 20px 0 10px; font-size: 18px; font-weight: 600; }
       <input id="col-busca" type="search" placeholder="Buscar" aria-label="Buscar"></div>
     <div id="col-total"></div>
     <div id="col-lista"><p class="vazio-msg">Sem dados de coleções por enquanto.</p></div>
-    <p class="nota">Comida nova dá coração extra (Spice of Life). Em monstros, a lista tem os que alguém do grupo já derrotou.</p>
+    <p class="nota">Comida nova dá coração extra (Spice of Life). Em monstros, a lista tem os que alguém do servidor já derrotou.</p>
   </section>
 
   <section class="painel" data-aba="bichos">
@@ -418,12 +450,10 @@ h3.grupo { margin: 20px 0 10px; font-size: 18px; font-weight: 600; }
     <p class="nota" id="mods-resumo" aria-live="polite" style="margin:0 0 12px">Carregando a lista...</p>
     <div class="escolha mods-busca">
       <input id="mods-busca" type="search" placeholder="Procurar mod (nome ou o que ele faz)" aria-label="Procurar mod">
-      <button type="button" class="botao" id="mods-todos" aria-pressed="true">Todos</button>
     </div>
-    <div class="controles" id="mods-cats" role="group" aria-label="Categorias de mods"></div>
     <p class="nota" id="mods-status" aria-live="polite" aria-atomic="true" hidden></p>
     <div id="mods-lista"></div>
-    <p class="nota">Clique em um mod para ver fotos e detalhes no site dele. Lista gerada a cada versão do pack.</p>
+    <p class="nota">Clique em um mod para ver fotos e detalhes no site dele.</p>
   </section>
 
   <p class="nota" style="text-align:center">Ícones: texturas do Minecraft (Mojang). Mapa: <a href="https://bluemap.bluecolored.de/">BlueMap</a>.</p>
@@ -859,11 +889,23 @@ function colecoes(c, js) {
   escolha("col-quem", "colecoes", js.map(j => j.nick), n => { nick = n; desenha(); });
 }
 
+// Inicio e parte Servidor: quem mais joga e a soma de todos.
+function resumo(js) {
+  const somaDe = chave => Math.round(js.reduce((s, j) => s + (j[chave] || 0), 0));
+  const caixa = ([chave, icone, titulo, fmt]) => `<div class="slot"><img src="${svg(icone)}" alt=""><div><div class="nome">${esc(titulo)}</div><div class="n">${esc(fmt(somaDe(chave)))}</div></div></div>`;
+  const de = chaves => chaves.map(k => caixa(stats.find(s => s[0] === k))).join("");
+  document.getElementById("totais-inicio").innerHTML = de(["horas", "minerados", "mobs", "km_total", "diamantes", "fabricados", "missoes", "mortes"]);
+  // Comidas e especies ficam de fora: somar as diferentes de cada um contaria a mesma varias vezes.
+  document.getElementById("totais").innerHTML = de(stats.map(s => s[0]).filter(k => !["comidas", "especies"].includes(k)));
+  const top = [...js].sort((a, b) => b.horas - a.horas).slice(0, 5);
+  document.getElementById("top-horas").innerHTML = top.map(j => `<li><a href="#jogadores/${encodeURIComponent(nomeDe(j))}"><img src="${cabeca(j.nick)}" alt="" loading="lazy"><b>${esc(nomeDe(j))}</b><span>${num(j.horas)} h</span><div class="progresso"><i style="width:${j.horas / top[0].horas * 100}%"></i></div></a></li>`).join("");
+}
+
 function placar(p, c) {
   const jbox = document.getElementById("lista-jogadores");
   const js = p ? p.jogadores.filter(j => j.horas > 0) : [];
   if (!js.length) { jbox.innerHTML = document.getElementById("medalhas").innerHTML = '<p class="vazio-msg">Ninguém jogou ainda.</p>'; return; }
-  ranking(js);
+  ranking(js); resumo(js);
   for (const j of js) {
     const d = document.createElement("details");
     d.className = "jogador";
@@ -1103,10 +1145,10 @@ function diario(d) {
   };
   document.getElementById("diario-vazio").hidden = true;
   ol.hidden = false;
-  ol.append(...lista.slice(0, 10).map(linha));
-  if (lista.length > 10) {
+  ol.append(...lista.slice(0, 5).map(linha));
+  if (lista.length > 5) {
     mais.hidden = false; mais.textContent = `Ver tudo (${lista.length})`;
-    mais.onclick = () => { ol.append(...lista.slice(10).map(linha)); mais.hidden = true; };
+    mais.onclick = () => { ol.append(...lista.slice(5).map(linha)); mais.hidden = true; };
   }
 }
 
@@ -1164,18 +1206,23 @@ function entrar() {
 function novidades() {
   const box = document.getElementById("novidades");
   pega(doStatus("novidades.json")).then(r => r || pega("https://api.github.com/repos/EnzoFerroni/minezada/releases/latest")).then(r => {
-    if (!r || !r.body) { box.textContent = "Não foi possível carregar as novidades agora."; return; }
+    const frase = document.getElementById("novidades-frase");
+    if (!r || !r.body) { frase.textContent = "Não foi possível carregar as novidades agora."; return; }
     document.getElementById("novidades-versao").textContent = `${r.name || r.tag_name}`;
-    let h = "", lista = false;
+    const texto = l => esc(l).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+    let h = "", lista = false, primeira = "";
     for (const l of r.body.split(/^## Mods desde/m)[0].split(/\r?\n/)) {
       const li = /^\s*[-*] (.*)/.exec(l);
       if (li && !lista) { h += "<ul>"; lista = true; }
       if (!li && lista) { h += "</ul>"; lista = false; }
-      if (li) h += `<li>${esc(li[1])}</li>`;
+      if (li) h += `<li>${texto(li[1])}</li>`;
       else if (/^#+ /.test(l)) h += `<h3>${esc(l.replace(/^#+ /, ""))}</h3>`;
-      else if (l.trim()) h += `<p>${esc(l)}</p>`;
+      else if (l.trim() && !h && !primeira) primeira = texto(l);
+      else if (l.trim()) h += `<p>${texto(l)}</p>`;
     }
     box.innerHTML = h + (lista ? "</ul>" : "");
+    frase.innerHTML = primeira || "Saiu uma versão nova do jogo.";
+    document.getElementById("novidades-mais").hidden = !h;
   });
 }
 
@@ -1244,12 +1291,22 @@ function botoesDoMapa() {
 // Lista de mods do pack (site/mods.json), baixada so quando a aba #mods abre.
 const semAcento = s => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 const urlSegura = u => typeof u === "string" && /^https?:\/\//i.test(u.trim()) ? u.trim() : "";
+// A vitrine da aba Mods: cada tema junta categorias do mods.json. Categoria fora daqui cai nos tecnicos.
+const temasDeMods = [
+  { id: "maquinas", nome: "Máquinas", frase: "Engrenagens, trens, naves e energia", cats: ["Tecnologia", "Create: addons"], foto: "https://cdn.modrinth.com/data/oWaK0Q19/images/b0f37794880f9da33cb27db1f8782ef40a6611df_350.webp" },
+  { id: "mundos", nome: "Mundos", frase: "Dimensões, planetas e biomas novos", cats: ["Dimensões", "Biomas, terreno e cavernas"], foto: "https://cdn.modrinth.com/data/YhmgMVyu/images/6bcfa05c5228af0eaa3abb567cea8072720f2fc1_350.webp" },
+  { id: "animais", nome: "Animais", frase: "Animais e criaturas pelo mundo", cats: ["Mobs e animais"], foto: "https://cdn.modrinth.com/data/F8BQNPWX/images/b1936e953824cf37600191ca71755bd0eaadedb1_350.webp" },
+  { id: "comida", nome: "Comida", frase: "Cozinha, plantações e receitas", cats: ["Comida e fazenda"], foto: "https://cdn.modrinth.com/data/R2OftAxM/images/a5a80d8833b40a7cc5c2baa06ecc7960c819ac74_350.webp" },
+  { id: "construcao", nome: "Construção", frase: "Móveis, telhados, portas e luzes", cats: ["Construção e decoração"], foto: "https://cdn.modrinth.com/data/pJmCFF0p/images/75c4a32997610267795bb955f039cf53e897178d_350.webp" },
+  { id: "aventura", nome: "Aventura", frase: "Chefes, estruturas, mochilas e viagem", cats: ["Aventura e chefes", "Estruturas", "Mapas e viagem", "Ferramentas", "Baús e armazenamento"], foto: "https://cdn.modrinth.com/data/8DfbfASn/images/49d30adf89cbbfff2c4bd41c8bc0d8ea96a9c6ab_350.webp" },
+  { id: "tecnicos", nome: "Mods técnicos", cats: [] },
+];
+const temaDoMod = m => (temasDeMods.find(x => x.cats.includes(m.cat)) || { id: "tecnicos" }).id;
 let modsCarregando = false, modsPronto = false;
 async function mods() {
   if (modsCarregando || modsPronto) return;
   modsCarregando = true;
   const resumo = document.getElementById("mods-resumo"), busca = document.getElementById("mods-busca");
-  const todos = document.getElementById("mods-todos"), catsBox = document.getElementById("mods-cats");
   const status = document.getElementById("mods-status"), lista = document.getElementById("mods-lista");
   resumo.textContent = "Carregando a lista...";
   const d = await pega("mods.json");
@@ -1257,79 +1314,48 @@ async function mods() {
   if (!d || !Array.isArray(d.mods)) { resumo.textContent = "Não foi possível carregar a lista."; return; }
   modsPronto = true;
   resumo.textContent = `${num(d.mods.length)} mods · Minecraft ${d.mc || ""} · pack ${d.versao || ""}`;
-  const itens = d.mods.map(m => ({ m, cat: m.cat || "Outros", texto: semAcento(`${m.nome || ""} ${m.desc || ""} ${m.cat || ""}`) }));
-  let cat = "";
+  const itens = d.mods.map(m => ({ m, tema: temaDoMod(m), cat: (m.cat || "Outros").split(" (")[0], texto: semAcento(`${m.nome || ""} ${m.desc || ""} ${m.cat || ""}`) }));
   const cartao = m => {
     const link = urlSegura(m.link), el = document.createElement(link ? "a" : "div");
     el.className = "mod";
     if (link) { el.href = link; el.target = "_blank"; el.rel = "noopener"; }
-    const foto = urlSegura(m.foto);
-    if (foto) { const img = document.createElement("img"); img.className = "foto"; img.src = foto; img.alt = ""; img.loading = "lazy"; el.append(img); }
-    const corpo = document.createElement("div"); corpo.className = "corpo";
-    const icone = urlSegura(m.icone);
-    if (icone) { const img = document.createElement("img"); img.className = "icone"; img.src = icone; img.alt = ""; img.loading = "lazy"; corpo.append(img); }
-    else { const vazio = document.createElement("span"); vazio.className = "icone"; corpo.append(vazio); }
+    const icone = urlSegura(m.icone), img = document.createElement(icone ? "img" : "span"); img.className = "icone";
+    if (icone) { img.src = icone; img.alt = ""; img.loading = "lazy"; }
     const nome = document.createElement("b"); nome.textContent = m.nome || "";
     const desc = document.createElement("p"); desc.textContent = m.desc || "";
-    corpo.append(nome, desc); el.append(corpo);
+    el.append(img, nome, desc);
     return el;
   };
+  const grade = l => { const g = document.createElement("div"); g.className = "mods-grade"; g.append(...l.map(x => cartao(x.m))); return g; };
   const desenha = () => {
-    const q = semAcento(busca.value.trim()), porCat = new Map();
-    let visiveis = 0;
-    for (const item of itens) {
-      if (cat && item.cat !== cat) continue;
-      if (q && !item.texto.includes(q)) continue;
-      if (!porCat.has(item.cat)) porCat.set(item.cat, []);
-      porCat.get(item.cat).push(item.m);
-      visiveis++;
-    }
-    lista.textContent = "";
-    if (q || cat) {
-      status.hidden = false;
-      status.textContent = visiveis ? `Mostrando ${num(visiveis)} de ${num(itens.length)} mods.` : "Nenhum mod com esse filtro.";
+    const q = semAcento(busca.value.trim()), [aba, pedido] = location.hash.slice(1).split("/");
+    const tema = aba === "mods" && temasDeMods.find(x => x.id === pedido);
+    lista.textContent = ""; status.hidden = !q;
+    if (q) {
+      const achados = itens.filter(x => x.texto.includes(q));
+      status.textContent = achados.length ? `${num(achados.length)} de ${num(itens.length)} mods.` : "Nenhum mod com esse nome.";
+      lista.append(grade(achados));
+    } else if (tema) {
+      const meus = itens.filter(x => x.tema === tema.id), cats = [...new Set(meus.map(x => x.cat))];
+      lista.innerHTML = `<div class="mods-voltar"><a class="botao" href="#mods" style="text-decoration:none">Voltar</a><h3>${esc(tema.nome)}</h3></div>`;
+      for (const c of cats) {
+        if (cats.length > 1) { const h = document.createElement("h3"); h.className = "grupo"; h.textContent = c; lista.append(h); }
+        lista.append(grade(meus.filter(x => x.cat === c)));
+      }
     } else {
-      status.hidden = true; status.textContent = "";
+      const total = id => itens.filter(x => x.tema === id).length;
+      lista.innerHTML = `<div class="temas">${temasDeMods.filter(x => x.foto).map(x => `<a class="tema" href="#mods/${x.id}"><img src="${x.foto}" alt="" loading="lazy"><span><b>${esc(x.nome)}</b>${esc(x.frase)}</span></a>`).join("")}</div>
+        <p class="mods-tecnicos"><a href="#mods/tecnicos">Mods técnicos (${total("tecnicos")})</a>: desempenho, visual, menus e ajudas.</p>`;
     }
-    if (!porCat.size) {
-      if (!q && !cat) { const p = document.createElement("p"); p.className = "vazio-msg"; p.textContent = "Nenhum mod na lista."; lista.append(p); }
-      return;
-    }
-    const frag = document.createDocumentFragment();
-    for (const [c, grupo] of porCat) {
-      const i = c.indexOf(" ("), titulo = i > -1 ? c.slice(0, i) : c, obs = i > -1 ? c.slice(i + 2).replace(/\)$/, "") : "";
-      const bloco = document.createElement("details"); bloco.className = "mods-cat"; bloco.open = !!(q || cat);
-      const h = document.createElement("summary"); h.className = "grupo";
-      const cont = document.createElement("span"); cont.className = "nota"; cont.textContent = `(${grupo.length})`;
-      h.append(`${titulo} `, cont); bloco.append(h); frag.append(bloco);
-      if (obs) { const p = document.createElement("p"); p.className = "nota mods-obs"; p.textContent = obs; bloco.append(p); }
-      const grade = document.createElement("div"); grade.className = "mods-grade";
-      for (const m of grupo) grade.append(cartao(m));
-      bloco.append(grade);
-    }
-    lista.append(frag);
   };
-  const escolher = (c, botao) => {
-    cat = c;
-    todos.setAttribute("aria-pressed", String(botao === todos));
-    catsBox.querySelectorAll(".botao").forEach(b => b.setAttribute("aria-pressed", String(b === botao)));
-    desenha();
-  };
-  catsBox.textContent = "";
-  for (const c of [...new Set(itens.map(x => x.cat))]) {
-    const b = document.createElement("button");
-    b.type = "button"; b.className = "botao"; b.setAttribute("aria-pressed", "false");
-    b.textContent = c.split(" (")[0];
-    b.onclick = () => escolher(c, b);
-    catsBox.append(b);
-  }
-  todos.onclick = () => escolher("", todos);
   busca.oninput = desenha;
+  addEventListener("hashchange", () => { if (location.hash.startsWith("#mods")) { busca.value = ""; desenha(); } });
   desenha();
 }
 
 // Abas pelo endereco (#ranking): o link abre direto na aba e o botao voltar funciona. Mapa e mods so carregam quando aparecem.
 let mapaAberto = false;
+const partesDeJogadores = ["jogadores", "ranking", "livro", "colecoes", "bichos", "servidor-numeros"];
 function abas() {
   const barra = document.getElementById("abas");
   const nomes = [...new Set([...document.querySelectorAll("[data-aba]")].map(s => s.dataset.aba))];
@@ -1337,14 +1363,17 @@ function abas() {
     const pedida = location.hash.slice(1).split("/")[0], aba = nomes.includes(pedida) ? pedida : "inicio";
     const ativoAntes = document.activeElement;
     document.querySelectorAll("[data-aba]").forEach(s => s.classList.toggle("fechada", s.dataset.aba !== aba));
-    document.querySelectorAll("#abas a").forEach(a => a.getAttribute("href") === `#${aba}` ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+    const emJogadores = partesDeJogadores.includes(aba);
+    const marca = (sel, atual) => document.querySelectorAll(sel).forEach(a => a.getAttribute("href") === `#${atual}` ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+    marca("#abas a", emJogadores ? "jogadores" : aba); marca("#sub a", aba);
+    document.getElementById("sub").hidden = !emJogadores;
     if (ativoAntes && ativoAntes.closest("[data-aba].fechada")) {
       const h = document.querySelector(`[data-aba="${aba}"]:not(.fechada) h2`);
       if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); }
     }
     if (aba === "mapa" && !mapaAberto) { mapaAberto = true; mapa3d(); botoesDoMapa(); }
     if (aba === "mods") mods();
-    if (aba === "inicio" && redesenhaHistorico) redesenhaHistorico();
+    if (aba === "servidor-numeros" && redesenhaHistorico) redesenhaHistorico();
   };
   // Aba nova comeca do topo dela, sem perder a barra de abas de vista.
   addEventListener("hashchange", () => { const y = barra.parentElement.offsetTop + barra.offsetTop; abre(); if (scrollY > y) scrollTo(0, y); }); abre();
