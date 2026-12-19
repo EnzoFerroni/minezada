@@ -2026,12 +2026,16 @@ hash = "e60d3b970f63ad37294107580d772d05d5194adb0043f6f002c790d5045757c8"
 
 [[files]]
 file = "config/crash_assistant/config.toml"
-hash = "edd498bad57381381bd495b8d46164701903e6ea4a1bb1f122fdd97d7c9c0a26"
+hash = "1c8944eb2a30d7784a6be87f9bcdd634627fa15db9cea36db28f5cc2468f3e79"
 
 [[files]]
 file = "config/create_blueprint_tweaks-common.toml"
 hash = "6386e1b031c86f7d164729d49ed24c7b70ad2ca249c772fa6745d067f0f271f3"
 preserve = true
+
+[[files]]
+file = "config/everycomp-common.toml"
+hash = "6e7b1d06e945954a418efed4c5e54539c8c0d4b0711f170d9b968804f7e5425c"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
@@ -3311,7 +3315,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "a6d9e810b5e90b0cf751de9ecdaa7993f42a66c074a0e6dab7afd6bf57300856"
+hash = "17ab4b4ab11a2b48c695eb4030ef597f917be3a6008792bb69e217d7819ca275"
 
 [[files]]
 file = "servers.dat"
