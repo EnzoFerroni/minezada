@@ -382,8 +382,8 @@ static final Pattern ESTRUTURA = Pattern.compile("\\{\"id\":\"([^\"]+)\",\"x\":(
                         in.readUTF();
                         if (!(((Map<?, ?>) ler(in, 10)).get("structures") instanceof Map<?, ?> s) || !(s.get("starts") instanceof Map<?, ?> starts)) continue;
                         for (Object v : starts.values()) {
-                            if (!(v instanceof Map<?, ?> e) || !(e.get("ChunkX") instanceof Integer x) || !(e.get("ChunkZ") instanceof Integer z)) continue;
-                            r.add(new Estrutura((String) e.get("id"), x * 16 + 8, z * 16 + 8, e.get("conquered") instanceof Byte c && c == 1));
+                            if (!(v instanceof Map<?, ?> e) || !(e.get("id") instanceof String id) || !(e.get("ChunkX") instanceof Integer x) || !(e.get("ChunkZ") instanceof Integer z)) continue;
+                            r.add(new Estrutura(id, x * 16 + 8, z * 16 + 8, e.get("conquered") instanceof Byte c && c == 1));
                         }
                     } catch (IOException e) {
                         System.err.println("AVISO: chunk ilegivel em " + arq.getFileName() + ": " + e.getMessage());

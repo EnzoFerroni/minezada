@@ -1392,7 +1392,9 @@ function mapa3d() {
     // Abre no Overworld, em perspectiva, perto da base (mapa:x:y:z:distancia:rotacao:angulo:inclinacao:orto:modo).
     frame.src = em3d ? "https://mapa.minezada.dpdns.org/#world:-300:80:430:350:0:0.9:0:0:perspective" : "mapa/";
     real.setAttribute("aria-pressed", String(em3d)); marcas.setAttribute("aria-pressed", String(!em3d));
-    for (const id of ["mundos", "camadas", "achar"]) document.getElementById(id).hidden = em3d;
+    document.getElementById("mundos").hidden = document.getElementById("camadas").hidden = em3d;
+    // A busca volta sozinha quando os marcadores carregam.
+    document.getElementById("achar").hidden = true;
   };
   real.onclick = () => mostra(true); marcas.onclick = () => mostra(false);
   mostra(false);
@@ -1401,32 +1403,36 @@ function mapa3d() {
   sonda.onload = () => { document.getElementById("mapa-3d").hidden = false; mostra(true); };
   sonda.src = "https://mapa.minezada.dpdns.org/assets/steve.png?t=" + Date.now();
 }
-// "Achar perto de": os 5 marcadores mais proximos de um jogador, de um waystone ou de uma coordenada do F3.
+// "Achar perto de": os 5 marcadores mais proximos (chefe vencido por ultimo) de um jogador, de um waystone ou de uma coordenada do F3.
 const rumos = ["leste", "sudeste", "sul", "sudoeste", "oeste", "noroeste", "norte", "nordeste"];
 function maisPerto(pontos, x, z) {
   return pontos.map(p => {
     const dx = p.x - x, dz = p.z - z;
     return { ...p, dist: Math.round(Math.hypot(dx, dz)), rumo: rumos[(Math.round(Math.atan2(dz, dx) / (Math.PI / 4)) + 8) % 8] };
-  }).sort((a, b) => a.dist - b.dist).slice(0, 5);
+  }).sort((a, b) => a.vencido - b.vencido || a.dist - b.dist).slice(0, 5);
 }
-async function acharNoMapa(mapa, frame) {
+async function acharNoMapa(mapa, frame, atual) {
   const $ = id => document.getElementById(id), que = $("achar-que"), de = $("achar-de"), x = $("achar-x"), z = $("achar-z");
   const sets = await pega(`mapa/maps/${mapa}/live/markers.json`) || {}, grupos = new Map();
-  const pontos = id => Object.values((sets[id] || {}).markers || {}).map(m => ({ nome: m.label, x: Math.round(m.position.x), z: Math.round(m.position.z) }));
+  // Trocou de mundo enquanto baixava: vale a busca do mundo novo.
+  if (atual() !== mapa) return;
+  const pontos = id => Object.values((sets[id] || {}).markers || {}).map(m => ({ nome: m.label, vencido: m.label.endsWith("(já vencido)"), x: Math.round(m.position.x), z: Math.round(m.position.z) }));
   const soma = (nome, l) => { if (l.length) grupos.set(nome, [...(grupos.get(nome) || []), ...l]); };
   soma("Vila", pontos("vilas"));
   // Chefe vencido entra no mesmo grupo: o nome do marcador ja avisa.
   for (const id of ["chefes", "lugares"]) for (const p of pontos(id).sort((a, b) => a.nome.localeCompare(b.nome))) soma(p.nome.replace(" (já vencido)", ""), [p]);
   soma("Waystone", pontos("waystones")); soma("Portal do Nether", pontos("portais"));
+  soma("Morte da semana", pontos("mortes")); soma("Animal", pontos("bichos"));
   const antes = que.value;
   que.innerHTML = [...grupos.keys()].map(n => `<option>${esc(n)}</option>`).join("");
   if (grupos.has(antes)) que.value = antes;
-  const lugares = [...pontos("jogadores"), ...pontos("waystones")];
-  de.innerHTML = '<option value="">minhas coordenadas (F3)</option>' + lugares.map((p, i) => `<option value="${i}">${esc(p.nome)}</option>`).join("");
+  const lugares = [...pontos("jogadores"), ...pontos("waystones"), ...pontos("portais")];
+  x.value = z.value = 0;
+  de.innerHTML = '<option value="">spawn (ou digite seu x e z do F3)</option>' + lugares.map((p, i) => `<option value="${i}">${esc(p.nome)}</option>`).join("");
   const desenha = () => {
     const l = maisPerto(grupos.get(que.value) || [], Number(x.value) || 0, Number(z.value) || 0);
     $("achados").innerHTML = l.map(p => `<li><button type="button"><b>${esc(p.nome)}</b> a ${num(p.dist)} blocos${p.dist ? `, ${p.rumo}` : ""}
-      <small>x ${p.x}, z ${p.z}${mapa === "overworld" ? ` (pelo Nether: x ${Math.round(p.x / 8)}, z ${Math.round(p.z / 8)})` : ""}</small></button></li>`).join("");
+      <small>x ${p.x}, z ${p.z}${mapa === "overworld" ? ` (pelo Nether: x ${Math.round(p.x / 8)}, z ${Math.round(p.z / 8)})` : mapa === "nether" ? ` (no Overworld: x ${p.x * 8}, z ${p.z * 8})` : ""}</small></button></li>`).join("");
     $("achados").querySelectorAll("button").forEach((b, i) => { b.onclick = () => {
       // Endereco do BlueMap: mapa:x:y:z:distancia:rotacao:angulo:inclinacao:orto:modo.
       frame.contentWindow.location.hash = `${mapa}:${l[i].x}:64:${l[i].z}:300:0:0:0:1:flat`;
@@ -1475,9 +1481,9 @@ function botoesDoMapa() {
   setInterval(() => {
     const a = app();
     const chave = a && a.mapViewer && a.mapViewer.map ? a.mapViewer.map.data.id + ":" + conjuntos().length : "";
-    if (!chave) ultimo = "";
+    if (!chave) ultimo = buscado = "";
     else if (chave !== ultimo) { ultimo = chave; desenha(); }
-    if (chave && a.mapViewer.map.data.id !== buscado) { buscado = a.mapViewer.map.data.id; acharNoMapa(buscado, frame); }
+    if (chave && a.mapViewer.map.data.id !== buscado) { buscado = a.mapViewer.map.data.id; acharNoMapa(buscado, frame, () => buscado); }
   }, 1000);
 }
 
