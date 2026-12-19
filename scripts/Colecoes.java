@@ -2,6 +2,8 @@ import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.time.Instant;
+import java.time.ZoneId;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.List;
@@ -50,12 +52,13 @@ public class Colecoes {
                 if (comeu.isEmpty() && matou.isEmpty()) continue;
                 comidas.addAll(comeu);
                 mobs.addAll(matou.keySet());
-                Set<String> feitas = feitas(world.resolve("ftbquests").resolve(times.getOrDefault(uuid, uuid) + ".snbt"), livro);
+                Map<String, Long> feitas = feitas(world.resolve("ftbquests").resolve(times.getOrDefault(uuid, uuid) + ".snbt"), livro);
                 jogadores.add("{\"uuid\":" + txt(uuid) + ",\"nick\":" + txt(nicks.getOrDefault(uuid, ""))
                     + ",\"comidas\":" + lista(comeu) + ",\"mobs\":" + mapa(matou)
                     + ",\"waystones\":" + outros.getOrDefault("waystones:waystone_activated", 0L)
                     + ",\"resgatou\":" + outros.getOrDefault("hardcorerevival:players_revived", 0L)
-                    + ",\"livro\":" + porCapitulo(feitas, livro) + ",\"feitas\":" + lista(feitas) + "}");
+                    + ",\"livro\":" + porCapitulo(feitas.keySet(), livro) + ",\"feitas\":" + lista(feitas.keySet())
+                    + ",\"missoesPorDia\":" + mapa(porDia(feitas)) + ",\"mais\":{" + mais(stats, usados) + "},\"extra\":" + extra(outros) + "}");
             } catch (IOException | RuntimeException e) {
                 // Um arquivo estragado nao derruba a pagina dos outros.
                 System.err.println("AVISO: pulei " + uuid + ": " + e);
@@ -143,20 +146,51 @@ public class Colecoes {
         return r;
     }
 
-    // Missoes feitas: so as que ainda existem no livro de agora.
-    static Set<String> feitas(Path prog, List<Capitulo> livro) throws IOException {
-        Set<String> ok = new TreeSet<>();
+    // Missoes feitas, com a hora em ms: so as que ainda existem no livro de agora.
+    static Map<String, Long> feitas(Path prog, List<Capitulo> livro) throws IOException {
+        Map<String, Long> ok = new TreeMap<>();
         if (Files.exists(prog)) {
             Matcher b = Pattern.compile("(?s)\\n\tcompleted: \\{(.*?)\\n\t\\}").matcher(Files.readString(prog).replace("\r", ""));
             if (b.find()) {
-                Matcher m = Pattern.compile("([0-9A-F]{16}):").matcher(b.group(1));
-                while (m.find()) ok.add(m.group(1));
+                Matcher m = Pattern.compile("([0-9A-F]{16}): (\\d+)L").matcher(b.group(1));
+                while (m.find()) ok.put(m.group(1), Long.parseLong(m.group(2)));
             }
         }
         Set<String> doLivro = new TreeSet<>();
         for (Capitulo c : livro) doLivro.addAll(c.missoes.keySet());
-        ok.retainAll(doLivro);
+        ok.keySet().retainAll(doLivro);
         return ok;
+    }
+
+    // Quantas missoes em cada dia de Brasilia.
+    static Map<String, Long> porDia(Map<String, Long> feitas) {
+        Map<String, Long> r = new TreeMap<>();
+        for (long ms : feitas.values()) r.merge(Instant.ofEpochMilli(ms).atZone(ZoneId.of("America/Sao_Paulo")).toLocalDate().toString(), 1L, Long::sum);
+        return r;
+    }
+
+    // Os 3 primeiros de cada categoria do jogo, para a pagina do jogador. Os ids entram em usados, para ganhar nome.
+    static String mais(String stats, Set<String> usados) {
+        List<String> r = new ArrayList<>();
+        Map.of("usou", "used", "fabricou", "crafted", "minerou", "mined", "quebrou", "broken", "inimigo", "killed_by").forEach((nome, chave) -> {
+            Map<String, Long> m = new LinkedHashMap<>();
+            contas(stats, "minecraft:" + chave).entrySet().stream().sorted(Map.Entry.<String, Long>comparingByValue().reversed()).limit(3)
+                .forEach(e -> m.put(e.getKey(), e.getValue()));
+            usados.addAll(m.keySet());
+            r.add(txt(nome) + ":" + mapa(m));
+        });
+        long quebradas = contas(stats, "minecraft:broken").values().stream().mapToLong(Long::longValue).sum();
+        r.add("\"quebradas\":" + quebradas);
+        return String.join(",", r);
+    }
+
+    // Contadores do jogo e dos mods que viram recorde na pagina.
+    static String extra(Map<String, Long> c) {
+        Map<String, Long> r = new LinkedHashMap<>();
+        for (String k : List.of("minecraft:fly_one_cm", "minecraft:boat_one_cm", "minecraft:swim_one_cm", "minecraft:damage_taken", "minecraft:enchant_item",
+            "minecraft:eat_cake_slice", "minecraft:play_record", "minecraft:drop", "minecraft:time_since_death", "lootr:looted_stat", "hardcorerevival:knockouts"))
+            if (c.getOrDefault(k, 0L) > 0) r.put(k.replaceFirst(".*:", ""), c.get(k));
+        return mapa(r);
     }
 
     static String porCapitulo(Set<String> ok, List<Capitulo> livro) {

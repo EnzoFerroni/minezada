@@ -11,7 +11,7 @@ on:
     - cron: '7,37 * * * *'
   push:
     branches: [main]
-    paths: ['site/**', 'sword/**', 'scripts/MapaBlueMap.java', 'scripts/Colecoes.java', '.github/workflows/pagina.yml']
+    paths: ['site/**', 'sword/**', 'scripts/MapaBlueMap.java', 'scripts/Colecoes.java', 'scripts/Evolucao.java', '.github/workflows/pagina.yml']
   workflow_dispatch:
 
 permissions:
@@ -109,6 +109,17 @@ jobs:
           echo "30c73b1c5da787909b2f73340419fdf13b9def88  $RUNNER_TEMP/client.jar" | sha1sum -c -
           command -v convert >/dev/null || sudo apt-get install -y -q imagemagick
           bash scripts/icones.sh "$RUNNER_TEMP/client.jar" _site/icones
+          # Totais por dia: cada pagina parte do evolucao.json da anterior. Se ela ainda nao tem, comeca pelo do repositorio
+          # do mundo. Qualquer outra resposta para aqui: publicar sem o anterior perderia o historico.
+          ant="$RUNNER_TEMP/evolucao.json"; dono="${GITHUB_REPOSITORY%%/*}"; repo="${GITHUB_REPOSITORY#*/}"
+          code="$(curl -sS --retry 3 -o "$ant" -w '%{http_code}' "https://${dono,,}.github.io/$repo/evolucao.json?$GITHUB_RUN_ID")"
+          case "$code" in
+            200) cp "$ant" _site/evolucao.json ;;
+            404) rm -f "$ant"
+              [ -z "$ID" ] || (set +x; curl -fsS --retry 3 -o "$ant" -H "Authorization: Bearer $GH_TOKEN" \
+                -H 'Accept: application/vnd.github.raw+json' "https://api.github.com/repos/$MUNDO_REPO/contents/evolucao.json") ;;
+            *) echo "::error::evolucao.json da pagina respondeu HTTP $code"; exit 1 ;;
+          esac
           if [ -n "$ID" ]; then
             # O mesmo caminho do iniciar: a copia completa e o pacote do que mudou, conferidos pela mundo.lista.
             mkdir -p "$RUNNER_TEMP/drive/segredos"
@@ -130,6 +141,8 @@ jobs:
             sword/bin/pontos "$RUNNER_TEMP/mundo/world/DIM-1" "$RUNNER_TEMP/marcas/nether-pontos.json" $portais
             sword/bin/estado "$RUNNER_TEMP/mundo/world" _site/estado.json
             sword/bin/conquistas "$RUNNER_TEMP/mundo" _site/conquistas.json
+            java scripts/Evolucao.java "$RUNNER_TEMP/mundo" "$NOME" "$ant" _site/evolucao.json \
+              || echo "::warning::Evolucao falhou: a pagina fica com o historico anterior."
             # Os bichos sempre; onde cada um esta, so com as posicoes.
             sword/bin/bichos "$RUNNER_TEMP/mundo" _site/bichos.json $pos
             # Camadas do mapa: estruturas sempre; calor e mortes mostram as bases, so com MOSTRAR_POSICOES.
