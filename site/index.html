@@ -92,6 +92,12 @@ h2 { margin: 0 0 12px; font-size: 22px; font-weight: 600; color: var(--texto); }
 #mapa-quadro { position: relative; height: 62vh; min-height: 320px; overflow: hidden; background: #22262b; }
 #mapa-quadro iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 #mundos, #camadas { margin: 8px 0; }
+#achar input { width: 7em; }
+.achados { list-style: none; margin: 0 0 12px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 6px; }
+.achados button { width: 100%; font: inherit; font-size: 16px; text-align: left; padding: 8px 10px; background: #1e1e1e; color: var(--branco); border: 2px solid #000; cursor: pointer; text-shadow: 2px 2px 0 #000; }
+.achados button:hover, .achados button:focus-visible { background: #2c2c2c; outline: 2px solid var(--amarelo); }
+.achados b { font-weight: 400; color: var(--amarelo); }
+.achados small { display: block; font-size: 14px; color: var(--cinza); }
 img[src^="icones/"] { image-rendering: pixelated; }
 #camadas .botao img { width: 16px; height: 16px; vertical-align: -3px; margin-right: 4px; image-rendering: pixelated; }
 .botao[aria-pressed="false"] { opacity: .55; }
@@ -359,7 +365,7 @@ a.ficha:hover, a.ficha:focus-visible { background: #2c2c2c; outline: 2px solid v
     <p class="nota">Primeira vez? Rode o comando de instalação do <a href="https://github.com/EnzoFerroni/minezada#readme">README</a> uma vez. Depois é só abrir o atalho Minezada.</p>
   </section>
 
-  <a class="painel chamada" href="#mapa" data-aba="inicio"><img src="icones/bandeira.png" alt=""><span><b>Mapa do mundo</b>Veja as casas, as vilas e por onde a galera anda.</span></a>
+  <a class="painel chamada" href="#mapa" data-aba="inicio"><img src="icones/bandeira.png" alt=""><span><b>Mapa do mundo</b>Ache a vila, o chefe ou o amigo mais perto de você.</span></a>
 
   <div class="duplo" data-aba="inicio">
     <section class="painel">
@@ -461,10 +467,18 @@ a.ficha:hover, a.ficha:focus-visible { background: #2c2c2c; outline: 2px solid v
   <section class="painel" data-aba="mapa">
     <h2>Mapa do mundo</h2>
     <div class="controles" id="mundos"></div>
+    <div id="achar" hidden>
+      <div class="escolha">
+        <label for="achar-que">Achar:</label> <select id="achar-que"></select>
+        <label for="achar-de">perto de</label> <select id="achar-de"></select>
+        <label for="achar-x">x</label> <input id="achar-x" type="number" value="0"> <label for="achar-z">z</label> <input id="achar-z" type="number" value="0">
+      </div>
+      <ol class="achados" id="achados" aria-live="polite"></ol>
+    </div>
     <div id="mapa-quadro" class="slot"><iframe id="mapa-frame" title="Mapa do mundo (BlueMap)"></iframe></div>
     <p id="mapa-3d" hidden style="text-align:center"><button class="botao" id="ver-3d" aria-pressed="true">3D em tempo real</button> <button class="botao" id="ver-marcas" aria-pressed="false">Mapa com marcadores</button> <a class="nota" href="https://mapa.minezada.dpdns.org/" target="_blank" rel="noopener">abrir em tela cheia</a></p>
     <div class="controles" id="camadas"></div>
-    <p class="nota">Arraste para mover; roda do mouse ou dois dedos para aproximar. Os botões ligam e desligam o que aparece. <a href="mapa/">Abrir em tela cheia</a>.</p>
+    <p class="nota">Arraste para mover; roda do mouse ou dois dedos para aproximar. Os botões ligam e desligam o que aparece. Clique em um resultado da busca para ir até ele. Chefes e lugares só aparecem onde alguém já passou perto. <a href="mapa/">Abrir em tela cheia</a>.</p>
   </section>
 
   <section class="painel" id="mods-painel" data-aba="mods" aria-labelledby="mods-titulo">
@@ -1369,8 +1383,8 @@ function novidades() {
 // Botoes do mapa fora do menu do BlueMap: trocam o mundo e ligam/desligam cada grupo de marcadores.
 // O BlueMap roda no iframe da mesma origem e expoe window.bluemap.
 const gruposDoMapa = [["jogadores", "Jogadores", "https://mc-heads.net/avatar/MHF_Steve/16"], ["vilas", "Vilas", "icones/vila.png"],
-  ["waystones", "Waystones", "icones/waystone.png"], ["bichos", "Animais", "icones/pata.png"], ["estruturas", "Estruturas", "icones/torre.png"],
-  ["mortes", "Mortes", "icones/caveira.png"], ["calor", "Onde mais jogam", ""], ["terrenos", "Terrenos", ""], ["portais", "Portais", "icones/portal.png"]];
+  ["waystones", "Waystones", "icones/waystone.png"], ["chefes", "Chefes", "icones/espada.png"], ["lugares", "Lugares", "icones/torre.png"],
+  ["portais", "Portais", "icones/portal.png"], ["bichos", "Animais", "icones/pata.png"], ["mortes", "Mortes da semana", "icones/caveira.png"]];
 // Servidor ligado: o mapa abre no 3D em tempo real do servidor; o botao volta ao mapa com marcadores.
 function mapa3d() {
   const frame = document.getElementById("mapa-frame"), real = document.getElementById("ver-3d"), marcas = document.getElementById("ver-marcas");
@@ -1379,6 +1393,8 @@ function mapa3d() {
     frame.src = em3d ? "https://mapa.minezada.dpdns.org/#world:-300:80:430:350:0:0.9:0:0:perspective" : "mapa/";
     real.setAttribute("aria-pressed", String(em3d)); marcas.setAttribute("aria-pressed", String(!em3d));
     document.getElementById("mundos").hidden = document.getElementById("camadas").hidden = em3d;
+    // A busca volta sozinha quando os marcadores carregam.
+    document.getElementById("achar").hidden = true;
   };
   real.onclick = () => mostra(true); marcas.onclick = () => mostra(false);
   mostra(false);
@@ -1386,6 +1402,48 @@ function mapa3d() {
   const sonda = new Image();
   sonda.onload = () => { document.getElementById("mapa-3d").hidden = false; mostra(true); };
   sonda.src = "https://mapa.minezada.dpdns.org/assets/steve.png?t=" + Date.now();
+}
+// "Achar perto de": os 5 marcadores mais proximos (chefe vencido por ultimo) de um jogador, de um waystone ou de uma coordenada do F3.
+const rumos = ["leste", "sudeste", "sul", "sudoeste", "oeste", "noroeste", "norte", "nordeste"];
+function maisPerto(pontos, x, z) {
+  return pontos.map(p => {
+    const dx = p.x - x, dz = p.z - z;
+    return { ...p, dist: Math.round(Math.hypot(dx, dz)), rumo: rumos[(Math.round(Math.atan2(dz, dx) / (Math.PI / 4)) + 8) % 8] };
+  }).sort((a, b) => a.vencido - b.vencido || a.dist - b.dist).slice(0, 5);
+}
+async function acharNoMapa(mapa, frame, atual) {
+  const $ = id => document.getElementById(id), que = $("achar-que"), de = $("achar-de"), x = $("achar-x"), z = $("achar-z");
+  const sets = await pega(`mapa/maps/${mapa}/live/markers.json`) || {}, grupos = new Map();
+  // Trocou de mundo enquanto baixava: vale a busca do mundo novo.
+  if (atual() !== mapa) return;
+  const pontos = id => Object.values((sets[id] || {}).markers || {}).map(m => ({ nome: m.label, vencido: m.label.endsWith("(já vencido)"), x: Math.round(m.position.x), z: Math.round(m.position.z) }));
+  const soma = (nome, l) => { if (l.length) grupos.set(nome, [...(grupos.get(nome) || []), ...l]); };
+  soma("Vila", pontos("vilas"));
+  // Chefe vencido entra no mesmo grupo: o nome do marcador ja avisa.
+  for (const id of ["chefes", "lugares"]) for (const p of pontos(id).sort((a, b) => a.nome.localeCompare(b.nome))) soma(p.nome.replace(" (já vencido)", ""), [p]);
+  soma("Waystone", pontos("waystones")); soma("Portal do Nether", pontos("portais"));
+  soma("Morte da semana", pontos("mortes")); soma("Animal", pontos("bichos"));
+  const antes = que.value;
+  que.innerHTML = [...grupos.keys()].map(n => `<option>${esc(n)}</option>`).join("");
+  if (grupos.has(antes)) que.value = antes;
+  const lugares = [...pontos("jogadores"), ...pontos("waystones"), ...pontos("portais")];
+  x.value = z.value = 0;
+  de.innerHTML = '<option value="">spawn (ou digite seu x e z do F3)</option>' + lugares.map((p, i) => `<option value="${i}">${esc(p.nome)}</option>`).join("");
+  const desenha = () => {
+    const l = maisPerto(grupos.get(que.value) || [], Number(x.value) || 0, Number(z.value) || 0);
+    $("achados").innerHTML = l.map(p => `<li><button type="button"><b>${esc(p.nome)}</b> a ${num(p.dist)} blocos${p.dist ? `, ${p.rumo}` : ""}
+      <small>x ${p.x}, z ${p.z}${mapa === "overworld" ? ` (pelo Nether: x ${Math.round(p.x / 8)}, z ${Math.round(p.z / 8)})` : mapa === "nether" ? ` (no Overworld: x ${p.x * 8}, z ${p.z * 8})` : ""}</small></button></li>`).join("");
+    $("achados").querySelectorAll("button").forEach((b, i) => { b.onclick = () => {
+      // Endereco do BlueMap: mapa:x:y:z:distancia:rotacao:angulo:inclinacao:orto:modo.
+      frame.contentWindow.location.hash = `${mapa}:${l[i].x}:64:${l[i].z}:300:0:0:0:1:flat`;
+      $("mapa-quadro").scrollIntoView({ block: "center" });
+    }; });
+  };
+  de.onchange = () => { const p = lugares[de.value]; if (p) { x.value = p.x; z.value = p.z; } desenha(); };
+  x.oninput = z.oninput = () => { de.value = ""; desenha(); };
+  que.onchange = desenha;
+  $("achar").hidden = !grupos.size;
+  desenha();
 }
 function botoesDoMapa() {
   const frame = document.getElementById("mapa-frame"), mundos = document.getElementById("mundos"), camadas = document.getElementById("camadas");
@@ -1413,18 +1471,19 @@ function botoesDoMapa() {
       if (!c) continue;
       const b = document.createElement("button");
       b.className = "botao"; b.setAttribute("aria-pressed", String(c.visible));
-      b.innerHTML = (ico ? `<img src="${ico}" alt="">` : "") + esc(nome);
+      b.innerHTML = `<img src="${ico}" alt="">${esc(nome)}`;
       b.onclick = () => { c.visible = !c.visible; if (c.saveState) c.saveState(); b.setAttribute("aria-pressed", String(c.visible)); };
       camadas.append(b);
     }
   };
   // Espera o BlueMap carregar os mapas e os marcadores; depois redesenha quando trocar de mundo.
-  let ultimo = "";
+  let ultimo = "", buscado = "";
   setInterval(() => {
     const a = app();
     const chave = a && a.mapViewer && a.mapViewer.map ? a.mapViewer.map.data.id + ":" + conjuntos().length : "";
-    if (!chave) ultimo = "";
+    if (!chave) ultimo = buscado = "";
     else if (chave !== ultimo) { ultimo = chave; desenha(); }
+    if (chave && a.mapViewer.map.data.id !== buscado) { buscado = a.mapViewer.map.data.id; acharNoMapa(buscado, frame, () => buscado); }
   }, 1000);
 }
 
@@ -1438,10 +1497,13 @@ const temasDeMods = [
   { id: "animais", nome: "Animais", frase: "Animais e criaturas pelo mundo", cats: ["Mobs e animais"], foto: "https://cdn.modrinth.com/data/F8BQNPWX/images/b1936e953824cf37600191ca71755bd0eaadedb1_350.webp" },
   { id: "comida", nome: "Comida", frase: "Cozinha, plantações e receitas", cats: ["Comida e fazenda"], foto: "https://cdn.modrinth.com/data/R2OftAxM/images/a5a80d8833b40a7cc5c2baa06ecc7960c819ac74_350.webp" },
   { id: "construcao", nome: "Construção", frase: "Móveis, telhados, portas e luzes", cats: ["Construção e decoração"], foto: "https://cdn.modrinth.com/data/pJmCFF0p/images/75c4a32997610267795bb955f039cf53e897178d_350.webp" },
-  { id: "aventura", nome: "Aventura", frase: "Chefes, estruturas, mochilas e viagem", cats: ["Aventura e chefes", "Estruturas", "Mapas e viagem", "Ferramentas", "Baús e armazenamento"], foto: "https://cdn.modrinth.com/data/8DfbfASn/images/49d30adf89cbbfff2c4bd41c8bc0d8ea96a9c6ab_350.webp" },
+  { id: "aventura", nome: "Aventura", frase: "Chefes, masmorras e estruturas", cats: ["Aventura e chefes", "Estruturas"], foto: "https://cdn.modrinth.com/data/8DfbfASn/images/49d30adf89cbbfff2c4bd41c8bc0d8ea96a9c6ab_350.webp" },
+  { id: "equipamento", nome: "Equipamento", frase: "Ferramentas, mochilas, baús e mapas", cats: ["Ferramentas", "Baús e armazenamento", "Mapas e viagem"], foto: "https://cdn.modrinth.com/data/LOpKHB2A/images/6f91f54ef37b6b19c06685231d81f03d28601e6d_350.webp" },
+  { id: "dia-a-dia", nome: "Dia a dia", frase: "Pequenas melhorias que facilitam o jogo", cats: ["Qualidade de vida"], foto: "https://cdn.modrinth.com/data/SaCpeal4/images/a9837c941a4ea462ea017de1d8e14902f67a020e_350.webp" },
+  { id: "visual", nome: "Visual", frase: "Shaders, texturas e animações", cats: ["Visual e ambiente", "Shaders", "Pacotes de recursos"], foto: "https://cdn.modrinth.com/data/HVnmMxH1/images/111e76bfa966c68b3581a93f7322588e642ce4db_350.webp" },
   { id: "tecnicos", nome: "Mods técnicos", cats: [] },
 ];
-const temaDoMod = m => (temasDeMods.find(x => x.cats.includes(m.cat)) || { id: "tecnicos" }).id;
+const temaDoMod = m => (temasDeMods.find(x => x.cats.includes((m.cat || "").split(" (")[0])) || { id: "tecnicos" }).id;
 let modsCarregando = false, modsPronto = false;
 async function mods() {
   if (modsCarregando || modsPronto) return;
@@ -1485,7 +1547,7 @@ async function mods() {
     } else {
       const total = id => itens.filter(x => x.tema === id).length;
       lista.innerHTML = `<div class="temas">${temasDeMods.filter(x => x.foto).map(x => `<a class="tema" href="#mods/${x.id}"><img src="${x.foto}" alt="" loading="lazy"><span><b>${esc(x.nome)}</b>${esc(x.frase)}</span></a>`).join("")}</div>
-        <p class="mods-tecnicos"><a href="#mods/tecnicos">Mods técnicos (${total("tecnicos")})</a>: desempenho, visual, menus e ajudas.</p>`;
+        <p class="mods-tecnicos"><a href="#mods/tecnicos">Mods técnicos (${total("tecnicos")})</a>: desempenho, menus, guias e servidor.</p>`;
     }
   };
   busca.oninput = desenha;
