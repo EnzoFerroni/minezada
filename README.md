@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="docs/banner.svg" alt="Minezada" width="720">
+  <img src="docs/banner.svg" alt="Minezada" width="400">
 </p>
 
 <p align="center">
   <a href="https://github.com/EnzoFerroni/minezada/blob/status/status.json"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FEnzoFerroni%2Fminezada%2Fstatus%2Fstatus.json&cacheSeconds=60&style=for-the-badge" alt="Servidor"></a>
 </p>
 
-Minecraft com cerca de 400 mods, em português, para jogar com os amigos. Um comando instala tudo.
+Minecraft com mods!
 
 ## Como jogar
 
@@ -26,7 +26,7 @@ curl -fsSL https://raw.githubusercontent.com/EnzoFerroni/minezada/main/jogar.sh 
 ```
 
 3. Responda as perguntas e aceite criar o atalho.
-4. Entre na sua conta. Sem Minecraft original, use o nick que você mandou no grupo.
+4. Entre na sua conta Microsoft ou escolha um nick. Mande o seu nick para o host colocar na whitelist.
 5. No jogo, clique em **Multijogador** e depois em **Minezada**.
 
 Nas próximas vezes, abra pelo atalho **Minezada**. Ele atualiza o jogo sozinho.
@@ -60,7 +60,5 @@ curl -fsSL https://raw.githubusercontent.com/EnzoFerroni/minezada/main/logs.sh |
 Teclas, desinstalar e outras dúvidas: [Ajuda](docs/ajuda.md).
 
 ---
-
-<sub>Ao abrir, o jogo envia as peças do computador ao dono do servidor, sem nick nem nome. [O que vai e como desligar](docs/ajuda.md#dados-enviados).</sub>
 
 <sub>[Hospedar](docs/hospedar.md) · [Documentação](docs/README.md) · [Relatar problema](https://github.com/EnzoFerroni/minezada/issues/new/choose) · [Licença MIT](LICENSE)</sub>
