@@ -33,6 +33,12 @@ main() {
     fi
   fi
 
+  # Servidor ja aberto nesta maquina (atalho clicado duas vezes): nao mexe no mundo dele nem no progresso. Sem die, que
+  # avisaria o bot de uma falha.
+  porta="$(sed -n 's/^server-port=\([0-9]*\).*/\1/p' "$server/server.properties" 2>/dev/null || true)"
+  if lsof -nP -iTCP:"${porta:-25565}" -sTCP:LISTEN > /dev/null 2>&1; then
+    echo "ERRO: ja tem um servidor rodando nesta maquina (porta ${porta:-25565} em uso)." >&2; exit 1
+  fi
   progresso preparar 2 "Conferindo os mods"
   # 2. config.env na primeira vez, com o que der para detectar.
   if [ ! -f "$root/config.env" ]; then
