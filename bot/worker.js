@@ -15,6 +15,7 @@ const PEDIDO_VALE = 900          // pedido some depois de 15 min sem host buscar
 const MAC_BUSCA = 120           // o Mac busca pedidos a cada 30 s; sem buscar em 2 min, vai para o PC
 const DONO_RESPONDE = 120       // dono usando o Mac: tempo para ele mandar para o PC antes de abrir no Mac
 const ABRE_EM = 600              // servidor ainda fechado 10 min depois do pedido ao PC: tenta de novo
+const PROGRESSO_VALE = 1800      // mensagem de abertura com mais de 30 min: o host sumiu
 const HOST_VALE = 600            // sem noticia do host em 10 min: considera fechado
 const SERVIDOR = 'https://mc.minezada.dpdns.org' // rota do tunel: responde 101 so com o servidor aberto
 const enc = new TextEncoder()
@@ -103,7 +104,7 @@ const SILENCIOSA = 4096
 const ABRINDO = 'Servidor abrindo, uns 5 minutos.'
 const noCanal = (env, content) =>
   discord(env, `/channels/${env.CANAL}/messages`, 'POST', { content, flags: SILENCIOSA, allowed_mentions: { parse: [] } })
-// Quanto falta para abrir: uma mensagem so, editada a cada noticia do host (editar nao notifica). KV "abrindo" = id dela.
+// Quanto falta para abrir: uma mensagem so, editada a cada noticia do host (editar nao notifica). KV "abrindo" = { id, t }.
 const ETAPAS = {
   preparar: () => 'Conferindo se tem mod novo para baixar.',
   drive: () => 'Esperando o Google Drive sincronizar. Ele estava fechado, entao leva 1 minuto e meio a mais.',
@@ -131,16 +132,23 @@ function textoProgresso(p) {
 }
 async function guardarAbrindo(env, content) {
   const { id } = await noCanal(env, content)
-  if (id) await env.BOT.put('abrindo', id, { expirationTtl: 1800 })
+  if (id) await env.BOT.put('abrindo', JSON.stringify({ id, t: Date.now() }), { expirationTtl: 7200 })
 }
 async function mostrarProgresso(env, p) {
-  const id = await env.BOT.get('abrindo')
+  const id = (await env.BOT.get('abrindo', 'json'))?.id
   const acabou = p.etapa === 'pronto' || p.etapa === 'erro'
   // Aberto pela janela, sem /ligar: a primeira noticia cria a mensagem.
   if (!id) return acabou ? undefined : guardarAbrindo(env, textoProgresso(p))
   if (acabou) await env.BOT.delete('abrindo')
   await discord(env, `/channels/${env.CANAL}/messages/${id}`, 'PATCH', { content: textoProgresso(p), allowed_mentions: { parse: [] } })
   if (p.etapa === 'erro') await avisarDono(env, 'O servidor nao abriu. O motivo esta na janela do iniciar.')
+}
+// Host que sumiu no meio (desligou, sem internet): encerra a mensagem, para a barra nao ficar parada.
+async function conferirProgresso(env) {
+  const a = await env.BOT.get('abrindo', 'json')
+  if (!a || Date.now() - a.t < PROGRESSO_VALE * 1000) return
+  const aberto = Object.values(await hosts(env)).some((h) => h.rodando) || await abertoPeloTunel()
+  await mostrarProgresso(env, { etapa: aberto ? 'pronto' : 'erro' })
 }
 async function noPrivado(env, corpo) {
   const { id } = await discord(env, '/users/@me/channels', 'POST', { recipient_id: env.DONO })
@@ -587,6 +595,7 @@ export default {
     await insistirPc(env).catch((e) => console.log(`pc: ${e.message}`))
     await passarParaPc(env).catch((e) => console.log(`mac: ${e.message}`))
     await conferirAbertura(env).catch((e) => console.log(`abrir: ${e.message}`))
+    await conferirProgresso(env).catch((e) => console.log(`progresso: ${e.message}`))
     await desligarTomada(env).catch((e) => console.log(`tomada: ${e.message}`))
     await conferirPrazos(env, evento.scheduledTime)
   },

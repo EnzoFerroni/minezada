@@ -311,7 +311,7 @@ async function progresso(resto) {
   await worker.fetch(new Request(`https://bot/host?nome=mac&rodando=0&casa=2&${resto}`, { headers: { authorization: 'Bearer x' } }), env, { waitUntil: (p) => fim.push(p) })
   await Promise.all(fim)
 }
-guarda.clear(); await pedeLigar('20', 2); assert.equal(kv.get('abrindo'), 'm1')
+guarda.clear(); await pedeLigar('20', 2); assert.equal(JSON.parse(kv.get('abrindo')).id, 'm1')
 await progresso('etapa=baixar&pct=40&feito=800&total=1843&falta=130')
 assert.equal(edicoes[0][0], 'm1'); assert.match(edicoes[0][1], /40%\n`█{8}░{12}`\nBaixando o mundo: 800 MB de 1,8 GB\..* Faltam uns 3 minutos\.$/)
 await progresso('etapa=mods&pct=999&falta=20'); assert.match(edicoes[1][1], /100%.*\n`█{20}`\n.*menos de 1 minuto/)
@@ -320,4 +320,11 @@ await progresso('etapa=pronto&pct=100'); await progresso('etapa=pronto&pct=100')
 assert.deepEqual(edicoes.slice(2), [['m1', 'Servidor aberto.']]); assert.equal(kv.has('abrindo'), false)
 limpa(); await progresso('etapa=preparar&pct=x'); assert.equal(canal.length, 1); assert.match(canal[0].content, /abrindo: 0%/); assert.equal(canal[0].flags, 4096)
 await progresso('etapa=erro&pct=0'); assert.match(edicoes.at(-1)[1], /nao abriu/); assert.equal(privado.length, 1)
+// Host que sumiu: depois de 30 min o agendamento encerra a mensagem, como aberto ou como falha.
+for (const [codigo, fim] of [[530, /nao abriu/], [101, /^Servidor aberto\.$/]]) {
+  limpa(); tunel = codigo; await progresso('etapa=baixar&pct=20'); const antes = edicoes.length
+  await worker.scheduled({}, env); assert.equal(edicoes.length, antes)
+  vence('abrindo', 1900); await worker.scheduled({}, env); await worker.scheduled({}, env)
+  assert.equal(edicoes.length, antes + 1); assert.match(edicoes.at(-1)[1], fim)
+}
 console.log('ok: progresso')
