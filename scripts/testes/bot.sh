@@ -58,4 +58,19 @@ parado=10; fonte='AC Power'; tampa=Yes; confere "tomada e tampa fechada" 2 "$(em
 tampa=No; confere "em uso" 1 "$(em_casa)"
 parado=300; confere "tampa aberta, parado 5 min" 2 "$(em_casa)"
 fonte='Battery Power'; tampa=Yes; confere "na bateria nao conta" 0 "$(em_casa)"
+
+# Progresso da abertura: so o formato exato e so o recente.
+mkdir -p "$tmp/server/logs"; p="$tmp/server/logs/.progresso"
+confere "sem abertura" "" "$(ler_progresso)"
+echo 'baixar 40 800 1843 130' > "$p"; confere "progresso para a URL" '&etapa=baixar&pct=40&feito=800&total=1843&falta=130' "$(ler_progresso)"
+touch -t 202001010000 "$p"; confere "progresso velho nao vai" "" "$(ler_progresso)"
+echo 'baixar 40&x=1 0 0 0' > "$p"; confere "formato errado nao vai" "" "$(ler_progresso)"
+
+# O iniciar.sh grava o que o bot.sh le: barra pelo JSON do rclone e o que nao e progresso na tela.
+progresso_iniciar() {
+  (MINEZADA_TESTE=1 . "$raiz/scripts/iniciar.sh"; server="$tmp/server"; echo 40 > "$server/logs/.tempo-mods"
+   printf '%s\n' 'ERRO do rclone' '{"msg":"x","stats":{"bytes":838860800,"checks":0,"eta":90,"fatalError":false,"totalBytes":1932735283,"transferring":[{"bytes":1,"eta":2}]}}' | acompanhar_rclone 2>&1)
+}
+confere "erro do rclone aparece" "ERRO do rclone" "$(progresso_iniciar)"
+confere "download com o tempo dos mods" '&etapa=baixar&pct=34&feito=800&total=1843&falta=130' "$(ler_progresso)"
 exit $falhou
