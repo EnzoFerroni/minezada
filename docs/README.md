@@ -40,13 +40,13 @@ Os scripts da raiz não podem mudar de lugar nem de nome: o atalho de cada jogad
 
 ## Não edite à mão
 
-Estes arquivos são gerados e a próxima montagem apaga a mudança: `modpack/pack/`, `modpack/minezada-prism.zip`, `server-config/config/ftbquests/quests/`, `docs/mods.md`, `docs/missoes.md`, `site/mods.json` e a tabela "Do que precisa" do README.
+Estes arquivos são gerados e a próxima montagem apaga a mudança: `modpack/pack/`, `modpack/minezada-prism.zip`, `server-config/config/ftbquests/quests/`, `docs/mods.md`, `docs/missoes.md`, `site/mods.json` e a tabela "Do que o computador precisa" de `docs/ajuda.md`.
 
 ## Documentos
 
 | Para quem | Documento |
 |---|---|
-| Quem joga | [README](../README.md), [lista de mods](mods.md), [requisitos do computador](requisitos.md) |
+| Quem joga | [README](../README.md), [ajuda](ajuda.md), [lista de mods](mods.md), [requisitos do computador](requisitos.md) |
 | Quem hospeda | [Hospedar o servidor](hospedar.md), [comandos e whitelist](comandos.md), [bot do Discord](bot.md) |
 | Quem mexe no projeto | [Como mexer no projeto](../.github/CONTRIBUTING.md), [decisões](decisoes.md), [estilo do livro](livro-estilo.md), [cobertura do livro](missoes.md) |
 | Dono | [Manutenção](manutencao.md), [limites dos serviços](limites.md) |
