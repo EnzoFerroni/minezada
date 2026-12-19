@@ -60,19 +60,19 @@
 	quest.283402502454BC29.quest_desc: ["Use o &eJEI&r, a lista de itens na direita do inventário, para ver receitas sem decorar nada.", "", "Passe o mouse em um item e aperte &eR&r para ver como fazer, ou &eU&r para saber onde ele é usado.", "", "Busque pelo nome ou comece com &e@&r para filtrar um mod (exemplo: &e@create&r).", "", "Clique em &aConcluir&r."]
 	quest.183B6AD51D05073B.title: "O que é isso?"
 	quest.183B6AD51D05073B.quest_subtitle: "Jade"
-	quest.183B6AD51D05073B.quest_desc: ["Mire em qualquer bloco ou bicho para ver o nome e o mod dele no &etopo da tela&r.", "", "Isso mostra de qual mod é um bloco, a vida de um bicho ou o que há dentro de uma máquina.", "", "Clique em &aConcluir&r."]
+	quest.183B6AD51D05073B.quest_desc: ["Mire em qualquer bloco ou criatura para ver o nome e o mod no &etopo da tela&r.", "", "Isso mostra de qual mod é um bloco, a vida de uma criatura ou o que há dentro de uma máquina.", "", "Clique em &aConcluir&r."]
 	quest.5E170B5BFD87255E.title: "Para que serve?"
 	quest.5E170B5BFD87255E.quest_subtitle: "Item Descriptions"
-	quest.5E170B5BFD87255E.quest_desc: ["Achou um item, bloco ou bicho e não sabe para que serve? Passe o mouse nele e segure &eCtrl&r.", "", "Aparece uma explicação curta do item. Para ver a receita no JEI, aperte &eR&r nele.", "", "Clique em &aConcluir&r."]
+	quest.5E170B5BFD87255E.quest_desc: ["Achou um item, bloco ou animal e não sabe para que serve? Passe o mouse nele e segure &eCtrl&r.", "", "Aparece uma explicação curta do item. Para ver a receita no JEI, aperte &eR&r nele.", "", "Clique em &aConcluir&r."]
 	quest.0E19EE28A91186E6.title: "Mapa e minimapa"
 	quest.0E19EE28A91186E6.quest_subtitle: "Nunca mais se perca"
-	quest.0E19EE28A91186E6.quest_desc: ["O &eminimapa&r fica no canto da tela. A tecla &eM&r abre o mapa do mundo e &eN&r marca um ponto (waypoint) na sua casa.", "", "Aperte &eY&r para mudar tamanho, posição e mostrar coordenadas, bioma ou hora. Em &eY > Radar de entidades&r, ligue bichos e monstros.", "", "Clique em &aConcluir&r."]
+	quest.0E19EE28A91186E6.quest_desc: ["O &eminimapa&r fica no canto da tela. A tecla &eM&r abre o mapa do mundo e &eN&r marca um ponto (waypoint) na sua casa.", "", "Aperte &eY&r para mudar tamanho, posição e mostrar coordenadas, bioma ou hora. Em &eY > Radar de entidades&r, ligue animais e monstros.", "", "Clique em &aConcluir&r."]
 	quest.65610FCC9936E817.title: "Zoom"
 	quest.65610FCC9936E817.quest_subtitle: "Ok Zoomer"
 	quest.65610FCC9936E817.quest_desc: ["O &eOk Zoomer&r aproxima a câmera. A tecla costuma ser &eC&r, e você pode conferir na categoria &eZoom&r em &eOpções > Controles&r.", "", "Segure a tecla para dar zoom e role o mouse para ajustar o nível.", "", "Clique em &aConcluir&r."]
 	quest.71280177F5EB8B5B.title: "Atravessar a grama"
 	quest.71280177F5EB8B5B.quest_subtitle: "Cut Through"
-	quest.71280177F5EB8B5B.quest_desc: ["Com o &eCut Through&r, você consegue &eatacar bichos atrás de blocos transparentes&r, como grama alta, sem quebrar o bloco.", "", "Basta mirar no bicho atrás da grama e atacar normalmente.", "", "Clique em &aConcluir&r."]
+	quest.71280177F5EB8B5B.quest_desc: ["Com o &eCut Through&r, você consegue &eatacar criaturas atrás de blocos transparentes&r, como grama alta, sem quebrar o bloco.", "", "Basta mirar na criatura atrás da grama e atacar normalmente.", "", "Clique em &aConcluir&r."]
 	quest.2507C323E98DA536.title: "Clicar atrás de placas"
 	quest.2507C323E98DA536.quest_subtitle: "Reach Behind"
 	quest.2507C323E98DA536.quest_desc: ["O &eReach Behind&r faz o clique atravessar decorações, como placas, molduras e itens colocados, para acertar o bloco de trás.", "", "Você pode testar esse efeito clicando em uma placa ou moldura presa em um bloco.", "", "Clique em &aConcluir&r."]
@@ -85,9 +85,9 @@
 	quest.6FD7B78E88727E4D.title: "Folhas somem"
 	quest.6FD7B78E88727E4D.quest_subtitle: "Leaves Be Gone"
 	quest.6FD7B78E88727E4D.quest_desc: ["Ao cortar o tronco de uma árvore, as &efolhas&r somem rápido, sem precisar esperar que apodreçam aos poucos.", "", "Faça o teste cortando uma árvore inteira para ver o mod funcionando.", "", "Clique em &aConcluir&r."]
-	quest.611F5DC7B7E656E5.title: "Carregar baús e bichos"
+	quest.611F5DC7B7E656E5.title: "Carregar baús e animais"
 	quest.611F5DC7B7E656E5.quest_subtitle: "Carry On"
-	quest.611F5DC7B7E656E5.quest_desc: ["Com as &emãos vazias&r, segure &eShift&r (tecla &eCarry&r em Controles) e clique com o botão direito em um baú para carregá-lo inteiro, com os itens dentro.", "", "Clique com o botão direito em um bloco para soltar. Funciona com alguns bichos, mas alguns blocos de mods não podem ser carregados.", "", "Clique em &aConcluir&r."]
+	quest.611F5DC7B7E656E5.quest_desc: ["Com as &emãos vazias&r, segure &eShift&r (tecla &eCarry&r em Controles) e clique com o botão direito em um baú para carregá-lo inteiro, com os itens dentro.", "", "Clique com o botão direito em um bloco para soltar. Funciona com alguns animais, mas alguns blocos de mods não podem ser carregados.", "", "Clique em &aConcluir&r."]
 	quest.712E2F6300ED0812.title: "Se você morrer"
 	quest.712E2F6300ED0812.quest_desc: ["Se você morrer, seus itens ficam guardados em um &ecorpo&r no lugar da morte.", "", "Volte até lá e clique no corpo com o botão direito para pegar tudo. Esqueceu o local? Aperte &eAlt + U&r para abrir o histórico de mortes.", "", "Clique em &aConcluir&r."]
 	quest.309DE8242174BCDC.title: "Onde eu morri"
@@ -98,7 +98,7 @@
 	quest.5AD89A5124C6673F.quest_desc: ["Muitos mods têm um &elivro de guia&r. Faça o &eAkashic Tome&r juntando um livro e uma estante de livros, sem forma fixa.", "", "Depois, junte os livros de guia nele na mesa de trabalho. Segure &eShift&r + clique direito com o Tome na mão para trocar o livro.", "", "Objetivo: fazer o Tomo Akáshico."]
 	quest.44105CAAA94EC834.title: "Altura dos minérios"
 	quest.44105CAAA94EC834.quest_subtitle: "Just Enough Resources"
-	quest.44105CAAA94EC834.quest_desc: ["No JEI, aperte &eU&r sobre um minério para abrir as abas do &eJust Enough Resources&r. A aba de geração do mundo mostra em qual altura o minério aparece.", "", "Sobre um bicho ou monstro, a aba &eMob Drops&r mostra o que ele solta, a experiência e os biomas onde aparece.", "", "Clique em &aConcluir&r."]
+	quest.44105CAAA94EC834.quest_desc: ["No JEI, aperte &eU&r sobre um minério para abrir as abas do &eJust Enough Resources&r. A aba de geração do mundo mostra em qual altura o minério aparece.", "", "Sobre um animal ou monstro, a aba &eMob Drops&r mostra o que ele solta, a experiência e os biomas onde aparece.", "", "Clique em &aConcluir&r."]
 	quest.21729E55399BF513.title: "Bigorna melhor"
 	quest.21729E55399BF513.quest_subtitle: "Easy Anvils"
 	quest.21729E55399BF513.quest_desc: ["O &eEasy Anvils&r melhora a &ebigorna&r: os itens que você colocou continuam guardados nela mesmo quando você fecha a tela.", "", "Também dá para renomear a &eEtiqueta&r sem usar bigorna; o jogo mostra a tecla certa no texto do item.", "", "Clique em &aConcluir&r."]
@@ -130,10 +130,10 @@
 	quest.3BB4E147310AB93E.quest_desc: ["Passe o mouse em um item no inventário para ver a moldura e a borda mudarem de cor conforme a raridade.", "", "Branco é comum, amarelo é incomum, ciano é raro e roxo é épico.", "", "Clique em &aConcluir&r."]
 	quest.25EFC3F24F871763.title: "Estatísticas"
 	quest.25EFC3F24F871763.quest_subtitle: "Better Stats"
-	quest.25EFC3F24F871763.quest_desc: ["Na pausa (&eEsc&r), o botão &eEstatísticas&r abre uma tela completa com blocos quebrados, bichos mortos e distância andada.", "", "A tela tem busca e filtro para você encontrar qualquer número.", "", "Clique em &aConcluir&r."]
+	quest.25EFC3F24F871763.quest_desc: ["Na pausa (&eEsc&r), o botão &eEstatísticas&r abre uma tela completa com blocos quebrados, criaturas mortas e distância andada.", "", "A tela tem busca e filtro para você encontrar qualquer número.", "", "Clique em &aConcluir&r."]
 	quest.3746488C5D50F6FE.title: "Pacotes de recursos"
 	quest.3746488C5D50F6FE.quest_subtitle: "Opções > Pacotes de recursos"
-	quest.3746488C5D50F6FE.quest_desc: ["Em &eOpções > Pacotes de recursos&r você ativa pacotes visuais sem mudar o jogo. Bichos animados, plantações em 3D, folhas cheias e fogo menor já vêm ligados.", "", "Folhas cheias pesam em computador fraco. O &eModo patinho&r vem desligado e transforma águas-vivas em patinhos de borracha e bolinhas rosa.", "", "Clique em &aConcluir&r."]
+	quest.3746488C5D50F6FE.quest_desc: ["Em &eOpções > Pacotes de recursos&r você ativa pacotes visuais sem mudar o jogo. Criaturas animadas, plantações em 3D, folhas cheias e fogo menor já vêm ligados.", "", "Folhas cheias pesam em computador fraco. O &eModo patinho&r vem desligado e transforma águas-vivas em patinhos de borracha e bolinhas rosa.", "", "Clique em &aConcluir&r."]
 	quest.4660402F42D5CF4A.title: "Perfis de gráfico"
 	quest.4660402F42D5CF4A.quest_subtitle: "Opções > Perfis"
 	quest.4660402F42D5CF4A.quest_desc: ["Em &eOpções > Perfis&r existem 7 perfis prontos, iguais no PC e no Mac: &e1 - Mínimo&r, &e2 - Leve&r, &e3 - Médio&r, &e4 - Alto&r, &e5 - Shader Leve&r, &e6 - Shader&r e &e7 - Ultra&r.", "", "Escolha o ideal para seu aparelho e ajuste como preferir. Se travar, volte para o 1.", "", "Clique em &aConcluir&r."]
@@ -147,7 +147,7 @@
 	quest.4B170B6D1700B73F.quest_subtitle: "Emotecraft"
 	quest.4B170B6D1700B73F.quest_desc: ["Aperte &e.&r (ponto) para abrir a roda de emotes e escolher ações como acenar ou dançar.", "", "Para parar, use a tecla &eParar de executar emote&r. Veja os atalhos em &eOpções > Controles > Emotecraft&r.", "", "Clique em &aConcluir&r."]
 	quest.0548AD0433996E56.title: "Marcar um lugar"
-	quest.0548AD0433996E56.quest_desc: ["Aponte para um bloco ou bicho e aperte o &ebotão do meio&r do mouse (&ePing Location&r) para marcar o ponto.", "", "A marca aparece para você e seus amigos. Confira as teclas em &eOpções > Controles > Ping Wheel&r.", "", "Clique em &aConcluir&r."]
+	quest.0548AD0433996E56.quest_desc: ["Aponte para um bloco ou criatura e aperte o &ebotão do meio&r do mouse (&ePing Location&r) para marcar o ponto.", "", "A marca aparece para você e seus amigos. Confira as teclas em &eOpções > Controles > Ping Wheel&r.", "", "Clique em &aConcluir&r."]
 	quest.71065BAEE6AA8765.title: "Seu terreno"
 	quest.71065BAEE6AA8765.quest_subtitle: "Open Parties and Claims"
 	quest.71065BAEE6AA8765.quest_desc: ["Aperte &e,&r (vírgula) para abrir o menu &eOpen Parties and Claims&r e cuidar do seu terreno.", "", "O terreno é dividido em chunks. Use &eClaim&r para marcar um chunk como seu e &eUnclaim&r para soltar.", "", "Clique em &aConcluir&r."]
@@ -195,7 +195,7 @@
 	quest.47852883AE15F29C.title: "Empilhar mais itens"
 	quest.47852883AE15F29C.quest_desc: ["O &eMódulo de Empilhamento - Básico&r aumenta a quantidade de itens que cabe em cada pilha dentro da mochila.", "", "Ele evolui do &eTier Inicial&r até o &eTier Ômega&r, e o &eMódulo de Desempilhamento&r faz o oposto. Aperte &eR&r para ver as receitas.", "", "Objetivo: 1 Módulo de Empilhamento - Básico."]
 	quest.116F0B931F0B9C05.title: "Trocar ferramenta"
-	quest.116F0B931F0B9C05.quest_desc: ["O &eMódulo de Troca de Ferramenta&r troca sua ferramenta na mão pela mais adequada da mochila quando você bate em um bloco ou bicho.", "", "A versão &eAvançado&r também deixa filtrar. Aperte &eR&r nos itens para ver as receitas.", "", "Objetivo: 1 Módulo de Troca de Ferramenta."]
+	quest.116F0B931F0B9C05.quest_desc: ["O &eMódulo de Troca de Ferramenta&r troca sua ferramenta na mão pela mais adequada da mochila quando você bate em um bloco ou criatura.", "", "A versão &eAvançado&r também deixa filtrar. Aperte &eR&r nos itens para ver as receitas.", "", "Objetivo: 1 Módulo de Troca de Ferramenta."]
 	quest.156C4CFFE6567086.title: "Fornalhas na mochila"
 	quest.156C4CFFE6567086.quest_desc: ["O &eMódulo de Fornalha&r, o &eMódulo de Alto-forno&r e o &eMódulo de Defumador&r permitem cozinhar e derreter itens direto na mochila.", "", "As versões automáticas puxam e devolvem os itens sozinhas. Aperte &eR&r nos itens para ver as receitas.", "", "Objetivo: 1 Módulo de Fornalha."]
 	quest.4F7775C692F1985E.title: "Tanque, bomba e bateria"
@@ -203,7 +203,7 @@
 	quest.3114A29724A12100.title: "Bancadas e descanso"
 	quest.3114A29724A12100.quest_desc: ["Além da bancada comum, existem o &eMódulo de Cortador de Pedras&r, o &eMódulo de Bigorna&r, o &eMódulo de Ferraria&r e o &eMódulo de Mesa de Alquimia&r (com versão &eAvançado&r).", "", "Para descansar e ouvir música, há a &eMelhoria de dormir&r e o &eMódulo de Toca-discos&r (básico e &eAvançado&r). Aperte &eR&r para ver as receitas.", "", "Objetivo: 1 Módulo de Cortador de Pedras."]
 	quest.01E32F0DAE979260.title: "Módulos raros"
-	quest.01E32F0DAE979260.quest_desc: ["O &eMódulo Perpétuo&r deixa a mochila indestrutível: ela não some nem cai no vazio. O &eMódulo de Profundidade&r permite guardar mochilas dentro de outras mochilas.", "", "O &eMódulo de Captura de Criaturas&r guarda bichos mansos; a versão &eAvançado&r guarda monstros também. Aperte &eR&r nos itens para ver as receitas.", "", "Objetivo: 1 Módulo Perpétuo."]
+	quest.01E32F0DAE979260.quest_desc: ["O &eMódulo Perpétuo&r deixa a mochila indestrutível: ela não some nem cai no vazio. O &eMódulo de Profundidade&r permite guardar mochilas dentro de outras mochilas.", "", "O &eMódulo de Captura de Criaturas&r guarda animais mansos; a versão &eAvançado&r guarda monstros também. Aperte &eR&r nos itens para ver as receitas.", "", "Objetivo: 1 Módulo Perpétuo."]
 	chapter.3182A11AFFBFAF93.title: "Baús"
 	chapter.3182A11AFFBFAF93.chapter_subtitle: ["Baús maiores, cada nível, cada melhoria e cada módulo", "Comece quando quiser"]
 	quest.4DD8BD036B5EA3BE.title: "Baú de ferro"
@@ -336,9 +336,9 @@
 	quest.7FC502687D4E887D.quest_desc: ["Com o mod &eMeadow&r, a &eforma de queijo&r transforma leite em rodas de queijo de vários tipos.", "", "Aperte &eR&r sobre o item no JEI para ver a receita.", "", "Objetivo: fazer 1 forma de queijo."]
 	quest.14682B94DF01C72B.title: "Fondue"
 	quest.14682B94DF01C72B.quest_desc: ["Depois de preparar os queijos do &eMeadow&r, você pode usar a &epanela de fondue&r para servir o queijo derretido.", "", "Objetivo: fazer 1 panela de fondue."]
-	quest.57B5AF2175725D79.title: "Pratos de bichos"
+	quest.57B5AF2175725D79.title: "Pratos de animais"
 	quest.57B5AF2175725D79.quest_subtitle: "Alex's Mobs"
-	quest.57B5AF2175725D79.quest_desc: ["Os bichos do &eAlex's Mobs&r agora entram em pratos do &eFarmer's Delight&r.", "", "Procure por &e@amcdelight&r na busca do JEI para ver as receitas disponíveis e cozinhe um desses pratos antes de encerrar.", "", "Clique em &aConcluir&r."]
+	quest.57B5AF2175725D79.quest_desc: ["Os animais do &eAlex's Mobs&r agora entram em pratos do &eFarmer's Delight&r.", "", "Procure por &e@amcdelight&r na busca do JEI para ver as receitas disponíveis e cozinhe um desses pratos antes de encerrar.", "", "Clique em &aConcluir&r."]
 	quest.637CAEE7FEA9F7E4.title: "Barril de fermentação"
 	quest.637CAEE7FEA9F7E4.quest_subtitle: "Brewin' And Chewin'"
 	quest.637CAEE7FEA9F7E4.quest_desc: ["O &ebarril&r do &eBrewin' And Chewin'&r fermenta ingredientes para criar bebidas, queijos e conservas. Algumas receitas pedem frio ou calor.", "", "Faça também uma &ecaneca&r para receber a bebida pronta do barril. Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 barril."]
@@ -424,11 +424,11 @@
 	quest.74E4524865FB7975.quest_desc: ["O &eBaú do Tesouro&r é o achado mais raro da pescaria. Use um anzol que dá sorte, como o de ouro, para ajudar.", "", "Abra o &eBaú do Tesouro&r para pegar os prêmios, que incluem ferro, ouro, &ediamante&r e &eesmeralda&r.", "", "Objetivo: pescar 1 Baú do Tesouro."]
 	quest.25E22069F6D13FAF.title: "Outras peças de netúnio"
 	quest.25E22069F6D13FAF.quest_desc: ["Com barras de netúnio você também faz &eArco de Netúnio&r, &eEspada de Netúnio&r, &eMachado de Netúnio&r, &ePá de Netúnio&r, &eEnxada de Netúnio&r e &eFaca de Corte de Netúnio&r.", "", "O arco atira bem debaixo d'água, e as &eBotas de Netúnio&r fazem você nadar mais rápido. Aperte &eR&r na peça que quiser fazer.", "", "Objetivo: fazer 1 Arco de Netúnio."]
-	chapter.3E6C9637ED070B82.title: "Bichos e pets"
-	chapter.3E6C9637ED070B82.chapter_subtitle: ["Pets, caça e os itens que guardam bicho", "Comece quando quiser"]
+	chapter.3E6C9637ED070B82.title: "Animais e pets"
+	chapter.3E6C9637ED070B82.chapter_subtitle: ["Pets, caça e os itens que guardam animais", "Comece quando quiser"]
 	quest.709A1A630889A48A.title: "Dicionário animal"
 	quest.709A1A630889A48A.quest_subtitle: "Alex's Mobs"
-	quest.709A1A630889A48A.quest_desc: ["O pack tem muitos bichos novos. O &eDicionário de Animais&r do Alex's Mobs explica os animais do mod. Segure o livro e clique com o botão direito para abrir a lista.", "", "Viu um bicho desconhecido? Mire nele para ver o nome e o mod, ou procure no JEI. Aperte &eR&r no livro para ver a receita.", "", "Objetivo: pegar o &eDicionário de Animais&r."]
+	quest.709A1A630889A48A.quest_desc: ["O pack tem muitos animais novos. O &eDicionário de Animais&r do Alex's Mobs explica os animais do mod. Segure o livro e clique com o botão direito para abrir a lista.", "", "Viu um animal desconhecido? Mire nele para ver o nome e o mod, ou procure no JEI. Aperte &eR&r no livro para ver a receita.", "", "Objetivo: pegar o &eDicionário de Animais&r."]
 	quest.4ADAEBCD1EB47A95.title: "Hamster"
 	quest.4ADAEBCD1EB47A95.quest_subtitle: "Adorable Hamster Pets"
 	quest.4ADAEBCD1EB47A95.quest_desc: ["Hamsters vivem soltos pelo mundo. Para domesticar um hamster selvagem, dê &ePepino Fatiado&r a ele. Aperte &eR&r no item, no JEI, para ver como fazer.", "", "O mod Adorable Hamster Pets também conta com um guia do hamster para tirar dúvidas.", "", "Objetivo: domesticar um hamster."]
@@ -436,20 +436,20 @@
 	quest.61C61A081520CB2D.quest_desc: ["Com um hamster já domesticado, segure um &eQueijo&r e clique com o botão direito nele. O queijo é o item padrão para fazê-lo subir no seu ombro.", "", "Não subiu? Chegue mais perto do hamster e tente novamente.", "", "Objetivo: colocar um hamster no ombro."]
 	quest.0A838F3BD45A0086.title: "Rede de captura"
 	quest.0A838F3BD45A0086.quest_subtitle: "Naturalist"
-	quest.0A838F3BD45A0086.quest_desc: ["O &eNaturalist&r traz bichos realistas, como urso, leão, elefante, girafa, cobra e borboleta. A &eRede de captura&r serve para pegar bichos pequenos, como borboletas e vagalumes.", "", "Aperte &eR&r na &eRede de captura&r, no JEI, para ver a receita.", "", "Objetivo: fazer 1 &eRede de captura&r."]
+	quest.0A838F3BD45A0086.quest_desc: ["O &eNaturalist&r traz animais realistas, como urso, leão, elefante, girafa, cobra e borboleta. A &eRede de captura&r serve para pegar animais pequenos, como borboletas e vagalumes.", "", "Aperte &eR&r na &eRede de captura&r, no JEI, para ver a receita.", "", "Objetivo: fazer 1 &eRede de captura&r."]
 	quest.12A22F5FD487C0A6.title: "Guia e gancho"
-	quest.12A22F5FD487C0A6.quest_desc: ["A &eGuia de Seda&r leva um bicho domesticado pela coleira, como uma guia comum. Já o &eGancho de Escalada&r, do mesmo mod, puxa você até onde ele prender.", "", "Aperte &eR&r nos itens, no JEI, para ver as receitas.", "", "Objetivo: fazer 1 &eGuia de Seda&r e 1 &eGancho de Escalada&r."]
+	quest.12A22F5FD487C0A6.quest_desc: ["A &eGuia de Seda&r leva um animal domesticado pela coleira, como uma guia comum. Já o &eGancho de Escalada&r, do mesmo mod, puxa você até onde ele prender.", "", "Aperte &eR&r nos itens, no JEI, para ver as receitas.", "", "Objetivo: fazer 1 &eGuia de Seda&r e 1 &eGancho de Escalada&r."]
 	quest.1BC70B92D74B0EE0.title: "Golem de cobre"
 	quest.1BC70B92D74B0EE0.quest_subtitle: "Friends and Foes"
 	quest.1BC70B92D74B0EE0.quest_desc: ["O &eGolem de Cobre&r é um ajudante do Friends and Foes, parente do golem de ferro.", "", "A conquista marca assim que você invoca um. Procure no JEI como fazer a invocação.", "", "Objetivo: invocar um golem de cobre."]
 	quest.061A17F495C56EAC.title: "Quadro de recompensas"
 	quest.061A17F495C56EAC.quest_subtitle: "Comece por aqui"
-	quest.061A17F495C56EAC.quest_desc: ["Mire em um bicho para ver o nome e o mod (&eJade&r). No JEI, aperte &eU&r para ver a origem de um item e &eR&r para ver a receita.", "", "O &eMural de Recompensas&r dá &econtratos&r de caça com prêmio. Clique com o botão direito para pegar um contrato e termine no mesmo mural.", "", "Objetivo: 1 Mural de Recompensas."]
+	quest.061A17F495C56EAC.quest_desc: ["Mire em um animal para ver o nome e o mod (&eJade&r). No JEI, aperte &eU&r para ver a origem de um item e &eR&r para ver a receita.", "", "O &eMural de Recompensas&r dá &econtratos&r de caça com prêmio. Clique com o botão direito para pegar um contrato e termine no mesmo mural.", "", "Objetivo: 1 Mural de Recompensas."]
 	quest.12843FAB97AE19B0.title: "Carne de cervo"
 	quest.12843FAB97AE19B0.quest_desc: ["Os &eCervos&r do Wilder Nature soltam &eCarne de Cervo&r.", "", "Saia para caçar um cervo. Usar um arco ajuda bastante a atirar de longe.", "", "Objetivo: 1 Carne de Cervo."]
-	quest.51C07D0701B1003D.title: "Troféu de bicho"
+	quest.51C07D0701B1003D.title: "Troféu de criatura"
 	quest.51C07D0701B1003D.quest_subtitle: "Jonn's Trophies"
-	quest.51C07D0701B1003D.quest_desc: ["O &eJonn's Trophies&r tem troféus de bichos e de itens. Aperte &eR&r no troféu no JEI para ver como fazer um troféu de item.", "", "Eles são blocos: coloque no chão e clique com o botão direito para abrir a tela com controle de rotação.", "", "Objetivo: pegar um troféu."]
+	quest.51C07D0701B1003D.quest_desc: ["O &eJonn's Trophies&r tem troféus de criaturas e de itens. Aperte &eR&r no troféu no JEI para ver como fazer um troféu de item.", "", "Eles são blocos: coloque no chão e clique com o botão direito para abrir a tela com controle de rotação.", "", "Objetivo: pegar um troféu."]
 	quest.7FFB36EC4E5A15E2.title: "Bacamarte"
 	quest.7FFB36EC4E5A15E2.quest_desc: ["O &eBacamarte&r é a arma de fogo do Wilder Nature. Vários contratos do mural pedem para usar ele.", "", "Aperte &eU&r e &eR&r no item, no JEI, para ver de onde ele vem.", "", "Objetivo: 1 Bacamarte."]
 	quest.6E43998609131B73.title: "Capa de pele"
@@ -461,15 +461,15 @@
 	quest.78FAE471475BB2C4.quest_desc: ["O &eTroféu de Cervo&r é um bloco de enfeite que sai como prêmio de um contrato do &eMural de Recompensas&r.", "", "O contrato de nível 3 chamado Mestre Arqueiro pede para caçar 50 cervos com arco. É um desafio longo.", "", "Objetivo: ter 1 Troféu de Cervo."]
 	quest.18D15E8A7AE11075.title: "Pote"
 	quest.18D15E8A7AE11075.quest_subtitle: "Supplementaries"
-	quest.18D15E8A7AE11075.quest_desc: ["O &epote&r guarda tigelas, garrafas, baldes, biscoitos e bichos pequenos, clicando no bicho com o pote vazio.", "Na mesa de trabalho, coloque 1 laje de madeira no meio da fileira de cima e 7 vidros em volta.", "", "Objetivo: 1 pote."]
+	quest.18D15E8A7AE11075.quest_desc: ["O &epote&r guarda tigelas, garrafas, baldes, biscoitos e animais pequenos, clicando no animal com o pote vazio.", "Na mesa de trabalho, coloque 1 laje de madeira no meio da fileira de cima e 7 vidros em volta.", "", "Objetivo: 1 pote."]
 	quest.087EBF8973E9E5DB.title: "Ferramenta de captura"
 	quest.087EBF8973E9E5DB.quest_subtitle: "Mob Capturing Tool"
-	quest.087EBF8973E9E5DB.quest_desc: ["Clique em um bicho com a &eMob Capturing Tool&r para guardar ele dentro. Para soltar, clique em um bloco.", "", "Alguns tipos de bicho não podem ser capturados. Quando for o caso, a dica do item avisa.", "", "Receita: 6 couros, 2 vidros e 1 diamante. Aperte &eR&r no item para ver.", "", "Objetivo: fazer a Mob Capturing Tool."]
-	quest.3A747C5DF6466FC9.title: "Carregar bicho no colo"
+	quest.087EBF8973E9E5DB.quest_desc: ["Clique em um animal com a &eMob Capturing Tool&r para guardar ele dentro. Para soltar, clique em um bloco.", "", "Alguns tipos de criatura não podem ser capturados. Quando for o caso, a dica do item avisa.", "", "Receita: 6 couros, 2 vidros e 1 diamante. Aperte &eR&r no item para ver.", "", "Objetivo: fazer a Mob Capturing Tool."]
+	quest.3A747C5DF6466FC9.title: "Carregar animal no colo"
 	quest.3A747C5DF6466FC9.quest_subtitle: "Carry On"
-	quest.3A747C5DF6466FC9.quest_desc: ["Com o mod &eCarry On&r, você pode pegar animais no colo sem usar item nenhum.", "", "Deixe as duas mãos vazias, segure a tecla &eCarry&r em &eOpções > Controles > Carry On&r e clique com o botão direito no bicho. Clique de novo para soltar.", "", "Clique em &aConcluir&r."]
-	quest.16A5EC8A26F4A113.title: "Qual item guarda bicho"
-	quest.16A5EC8A26F4A113.quest_desc: ["A &eRede de captura&r pega bichos pequenos como borboletas, o &ePote&r guarda bichos pequenos com um clique, e a &eMob Capturing Tool&r guarda quase qualquer bicho.", "", "Para conhecer todos os bichos do pack, separados por mod, abra o capítulo &aZoológico&r no &aMuseu&r.", "", "Clique em &aConcluir&r."]
+	quest.3A747C5DF6466FC9.quest_desc: ["Com o mod &eCarry On&r, você pode pegar animais no colo sem usar item nenhum.", "", "Deixe as duas mãos vazias, segure a tecla &eCarry&r em &eOpções > Controles > Carry On&r e clique com o botão direito no animal. Clique de novo para soltar.", "", "Clique em &aConcluir&r."]
+	quest.16A5EC8A26F4A113.title: "Qual item guarda animais"
+	quest.16A5EC8A26F4A113.quest_desc: ["A &eRede de captura&r pega animais pequenos como borboletas, o &ePote&r guarda animais pequenos com um clique, e a &eMob Capturing Tool&r guarda quase qualquer criatura.", "", "Para conhecer todos os animais do pack, separados por mod, abra o capítulo &aZoológico&r no &aMuseu&r.", "", "Clique em &aConcluir&r."]
 	chapter.4056908385114479.title: "Vilas e aldeões"
 	chapter.4056908385114479.chapter_subtitle: ["Profissões, trocas, guardas e aldeões em um bloco", "Comece quando tiver ferro"]
 	quest.6769BB8BDB9FB348.title: "Trocar ofertas do aldeão"
@@ -489,7 +489,7 @@
 	quest.527C6445BC11466E.quest_desc: ["A &eJardineira de carvalho&r funciona como estação de trabalho para a profissão de horticultor.", "", "Para fazer uma, junte 5 troncos de carvalho sem casca e 1 terra. Aperte &eR&r sobre o item para conferir o formato.", "", "Objetivo: fazer a jardineira de carvalho."]
 	quest.57D6F9512FCCBCB1.title: "Fazenda sem bagunça"
 	quest.57D6F9512FCCBCB1.quest_subtitle: "Leia antes"
-	quest.57D6F9512FCCBCB1.quest_desc: ["Fazendas de bicho normais precisam de muito espaço e deixam o servidor lento.", "", "Aqui o bicho fica &edentro de um bloco&r: o aldeão vira item, o golem de ferro vira uma fazenda e os outros bichos viram cartões.", "", "Em qualquer item, &eR&r mostra a receita e &eU&r mostra para que ele serve.", "", "Clique em &aConcluir&r."]
+	quest.57D6F9512FCCBCB1.quest_desc: ["Fazendas de animais normais precisam de muito espaço e deixam o servidor lento.", "", "Aqui o animal fica &edentro de um bloco&r: o aldeão vira item, o golem de ferro vira uma fazenda e os outros animais viram cartões.", "", "Em qualquer item, &eR&r mostra a receita e &eU&r mostra para que ele serve.", "", "Clique em &aConcluir&r."]
 	quest.445AEC5920F30E30.title: "Aldeão no bolso"
 	quest.445AEC5920F30E30.quest_subtitle: "Easy Villagers"
 	quest.445AEC5920F30E30.quest_desc: ["Agache (&eShift&r) e clique com o botão direito em um &ealdeão&r para pegar ele como item.", "", "Se não funcionar, veja a tecla &ePegar&r em &eOpções > Controles > Easy Villagers&r.", "", "Para soltar, clique com o botão direito no chão.", "", "Objetivo: pegar um aldeão."]
@@ -794,7 +794,7 @@
 	quest.452D1ED958B227A4.title: "Acumulador"
 	quest.452D1ED958B227A4.quest_desc: ["O &eacumulador&r funciona como uma bateria grande e pode ser montado juntando vários blocos. Ele guarda energia para a noite ou para quando o giro parar.", "", "Use a chave inglesa nos conectores dele para configurar qual lado recebe energia e qual envia energia.", "", "Objetivo: fazer o acumulador."]
 	quest.1442DCECE23509B0.title: "Bobina de Tesla"
-	quest.1442DCECE23509B0.quest_desc: ["A &ebobina de Tesla&r usa sua rede elétrica para carregar os itens que passam embaixo dela.", "", "Além de carregar itens, ela também dá choque nos bichos. Cada máquina precisa de um &econector&r para receber energia.", "", "Objetivo: fazer a bobina de Tesla."]
+	quest.1442DCECE23509B0.quest_desc: ["A &ebobina de Tesla&r usa sua rede elétrica para carregar os itens que passam embaixo dela.", "", "Além de carregar itens, ela também dá choque nas criaturas. Cada máquina precisa de um &econector&r para receber energia.", "", "Objetivo: fazer a bobina de Tesla."]
 	quest.188F08EF452DF009.title: "Energia portátil"
 	quest.188F08EF452DF009.quest_desc: ["A &einterface de energia portátil&r transfere energia elétrica entre uma construção móvel, como um trem ou veículo, e a sua base fixa.", "", "Veja no Ponder (&eW&r no item) como ligar o bloco corretamente.", "", "Objetivo: fazer a interface de energia portátil."]
 	quest.1B679C1F900CC7B1.title: "Motor a diesel"
@@ -838,7 +838,7 @@
 	quest.5D0F1F80F49C538F.quest_desc: ["Na &eestação&r, clique em &eMontar&r e clique nos trilhos destacados com o &erevestimento de trem&r para criar o &etruque&r, as rodas do vagão.", "", "Construa os blocos em cima, cole tudo com &esuper cola&r, ponha os &econtroles&r e clique em &eMontar&r de novo para ver o trem andar.", "", "Clique em &aConcluir&r."]
 	quest.44E30799EB06CA68.title: "Horário"
 	quest.44E30799EB06CA68.quest_subtitle: "Trem automático"
-	quest.44E30799EB06CA68.quest_desc: ["Com um &ehorário&r na mão, clique em quem está nos &econtroles&r, que pode até ser um bicho sentado.", "", "Assim o trem passa a andar sozinho seguindo a lista de estações que você configurou.", "", "Objetivo: fazer um horário."]
+	quest.44E30799EB06CA68.quest_desc: ["Com um &ehorário&r na mão, clique em quem está nos &econtroles&r, que pode até ser uma criatura sentada.", "", "Assim o trem passa a andar sozinho seguindo a lista de estações que você configurou.", "", "Objetivo: fazer um horário."]
 	quest.0915FB2189E653C8.title: "Sinais"
 	quest.0915FB2189E653C8.quest_desc: ["Os &esinais&r de trilho dividem a linha em partes separadas para organizar a passagem dos trens.", "", "Com eles, dois trens nunca ficam na mesma parte do trilho ao mesmo tempo, evitando batidas.", "", "Objetivo: 2 sinais de trilho."]
 	quest.232471193654CCCC.title: "Navegador"
@@ -866,7 +866,7 @@
 	quest.5385A589173C3915.title: "Montar a ferrovia"
 	quest.5385A589173C3915.quest_desc: ["Estenda &etrilhos&r (&eW&r no item) ligando dois pontos da base sem curvas fechadas demais.", "", "Coloque uma &eestação&r (&eW&r no item) perto do trilho em cada ponta, com nomes diferentes e observando a seta de direção de entrada.", "", "Clique em &aConcluir&r."]
 	quest.1CB3A3623534E336.title: "Ligar o trem"
-	quest.1CB3A3623534E336.quest_desc: ["Em uma &eestação&r, entre no modo de montagem, aplique &erevestimento de trem&r no trilho, cole os blocos com &esuper cola&r (&eW&r no item) e coloque os &econtroles&r (&eW&r no item).", "", "Ponha um bicho sentado ou queimador de blaze na frente dos controles e confirme a montagem.", "", "Clique em &aConcluir&r."]
+	quest.1CB3A3623534E336.quest_desc: ["Em uma &eestação&r, entre no modo de montagem, aplique &erevestimento de trem&r no trilho, cole os blocos com &esuper cola&r (&eW&r no item) e coloque os &econtroles&r (&eW&r no item).", "", "Ponha uma criatura sentada ou queimador de blaze na frente dos controles e confirme a montagem.", "", "Clique em &aConcluir&r."]
 	quest.28165EBBABBD7AEB.title: "Testar a linha"
 	quest.28165EBBABBD7AEB.quest_subtitle: "Projeto ferroviário"
 	quest.28165EBBABBD7AEB.quest_desc: ["Configure o &ehorário&r (&eW&r no item) com as duas estações e entregue ao maquinista nos &econtroles&r.", "", "Acompanhe o trem viajando sozinho entre os dois pontos para confirmar as &e2 estações&r ativas na linha.", "", "Objetivo: 2 estações de trem."]
@@ -955,7 +955,7 @@
 	quest.6DD3564B3E70EF0F.title: "Montar os pontos"
 	quest.6DD3564B3E70EF0F.quest_desc: ["Prenda o &eempacotador&r (&eW&r no item) e o &elink de estoque&r (&eW&r no item) em um baú com itens.", "", "Ligue duas &ecorrentes transportadoras&r (&eW&r no item) com uma corrente de ferro e ponha 2 &esapos-porto&r (&eW&r no item): um sobre o empacotador e outro sobre um baú vazio de destino.", "", "Objetivo: 2 sapos-porto."]
 	quest.5995BF02112027DD.title: "Ligar os endereços"
-	quest.5995BF02112027DD.quest_desc: ["Dê um nome diferente em cada &esapo-porto&r e gire uma &ecorrente transportadora&r com seu eixo.", "", "Ligue o &epainel de estoque&r (&eW&r no item) ao &elink de estoque&r com um &equeimador de blaze&r (&eW&r no item) ou bicho sentado na frente.", "", "Clique em &aConcluir&r."]
+	quest.5995BF02112027DD.quest_desc: ["Dê um nome diferente em cada &esapo-porto&r e gire uma &ecorrente transportadora&r com seu eixo.", "", "Ligue o &epainel de estoque&r (&eW&r no item) ao &elink de estoque&r com um &equeimador de blaze&r (&eW&r no item) ou criatura sentada na frente.", "", "Clique em &aConcluir&r."]
 	quest.5E245043E1AAB0AB.title: "Testar a entrega"
 	quest.5E245043E1AAB0AB.quest_subtitle: "Projeto de entregas"
 	quest.5E245043E1AAB0AB.quest_desc: ["Peça um item pelo &epainel de estoque&r escrevendo o endereço do &esapo-porto&r de destino.", "", "Veja o pacote atravessar a corrente e pegue ele fechado no baú de destino (sem empacotador embaixo) para comprovar a entrega.", "", "Clique em &aConcluir&r."]
@@ -1307,7 +1307,7 @@
 	chapter.3E3DEEE047FC3DC9.chapter_subtitle: ["Cultive minérios, recursos e criaturas", "Comece quando tiver diamante"]
 	quest.18C4838499E4AB07.title: "Minério que se planta"
 	quest.18C4838499E4AB07.quest_subtitle: "Comece por aqui"
-	quest.18C4838499E4AB07.quest_desc: ["O &eMystical Agriculture&r cria sementes de recursos e bichos que crescem como trigo.", "", "Comece com &eEssência de Infério&r: ache o minério entre Y -32 e 64 ou mate criaturas. Aperte &eU&r nela no JEI.", "", "O &eguia do Mystical Agriculture&r vem de prêmio; clique com o botão direito para ver sementes, máquinas e níveis.", "", "Objetivo: 16 Essências de Infério."]
+	quest.18C4838499E4AB07.quest_desc: ["O &eMystical Agriculture&r cria sementes de recursos e criaturas que crescem como trigo.", "", "Comece com &eEssência de Infério&r: ache o minério entre Y -32 e 64 ou mate criaturas. Aperte &eU&r nela no JEI.", "", "O &eguia do Mystical Agriculture&r vem de prêmio; clique com o botão direito para ver sementes, máquinas e níveis.", "", "Objetivo: 16 Essências de Infério."]
 	quest.0795287AFA07A7F3.title: "Fragmentos de prosperita"
 	quest.0795287AFA07A7F3.quest_desc: ["O &eMinério de Prosperita&r fica entre Y -60 e 24. Fundido na fornalha, ele vira &eFragmentos de Prosperita&r.", "", "Eles formam a &eSemente Base de Prosperita&r, base de toda semente, com 4 fragmentos em volta de uma semente de trigo.", "", "Objetivo: 8 Fragmentos de Prosperita."]
 	quest.3E70F75BC8D4CC9A.title: "Cristal de infusão"
@@ -1334,9 +1334,9 @@
 	quest.23679B379BD7D916.quest_desc: ["A &eFoice&r colhe ou destrói várias plantas em área de uma vez, e níveis maiores aumentam o alcance.", "", "A &eFoice de Infério&r parte de uma &eFoice de Diamante&r com gemas e lingotes de Infério. Aperte &eR&r no JEI.", "", "Objetivo: fazer 1 Foice de Infério."]
 	quest.5E9396AF5661178A.title: "Mesa de melhorias"
 	quest.5E9396AF5661178A.quest_desc: ["A &eMesa de Ajustes&r aplica &eaprimoramentos&r nas suas ferramentas e armaduras de essência.", "", "Ela usa &ePó de Almalio&r, obtido ao fundir Minério de Almalio. Aperte &eR&r no item, no JEI, para ver a receita.", "", "Objetivo: fazer 1 Mesa de Ajustes."]
-	quest.519F78B29C5976A2.title: "Sementes de bichos"
+	quest.519F78B29C5976A2.title: "Sementes de criaturas"
 	quest.519F78B29C5976A2.quest_subtitle: "Almas"
-	quest.519F78B29C5976A2.quest_desc: ["Sementes de bichos pedem almas: mate criaturas com a &eAdaga de Almalio&r para encher o &eJarro de Almas&r e criar a semente.", "", "O &eMinério de Almalio&r nasce em Pedra das Almas no Nether e funde em Pó de Almalio. Aperte &eR&r no JEI.", "", "Objetivo: fazer 1 Jarro de Almas."]
+	quest.519F78B29C5976A2.quest_desc: ["Sementes de criaturas pedem almas: mate criaturas com a &eAdaga de Almalio&r para encher o &eJarro de Almas&r e criar a semente.", "", "O &eMinério de Almalio&r nasce em Pedra das Almas no Nether e funde em Pó de Almalio. Aperte &eR&r no JEI.", "", "Objetivo: fazer 1 Jarro de Almas."]
 	quest.578BE3719C0828EF.title: "Colheitadeira automática"
 	quest.578BE3719C0828EF.quest_desc: ["A &eColheitadeira&r colhe plantas prontas e replanta sozinha, usando &ecombustível sólido&r e guardando tudo no próprio inventário.", "", "A receita pede uma &eEstrutura de Máquina&r e duas Gadanhas de Diamante. Aperte &eR&r no item, no JEI.", "", "Objetivo: fazer 1 Colheitadeira."]
 	quest.221CEA081801BBC5.title: "Reprocessador de sementes"
@@ -1419,7 +1419,7 @@
 	quest.7FD2F8C4B4AD87CC.quest_subtitle: "Almas e geradores"
 	quest.7FD2F8C4B4AD87CC.quest_desc: ["O &eExtrator de Almas&r retira almas direto de itens de criaturas, sem precisar sair caçando.", "", "Ele aceita ossos, pólvora, pérola do end, vara de blaze e crânios para extrair almas. Pede &eEstrutura de Máquina&r, &eAdaga de Almalio&r e &eLingote de Almalio&r. Aperte &eR&r no item.", "", "Objetivo: fazer 1 Extrator de Almas."]
 	quest.020B4924B6281D21.title: "Gerador de Almalio"
-	quest.020B4924B6281D21.quest_desc: ["O &eGerador de Almalio&r cria criaturas usando essências de bichos, como zumbi, esqueleto, creeper, blaze, enderman e esqueleto wither.", "", "Ele usa &eEstrutura de Máquina&r, &eLingote de Almalio&r, ferro e crânio de esqueleto wither. Aperte &eR&r para ver a receita e &eU&r para essências aceitas.", "", "Objetivo: fazer 1 Gerador de Almalio."]
+	quest.020B4924B6281D21.quest_desc: ["O &eGerador de Almalio&r cria criaturas usando essências de criaturas, como zumbi, esqueleto, creeper, blaze, enderman e esqueleto wither.", "", "Ele usa &eEstrutura de Máquina&r, &eLingote de Almalio&r, ferro e crânio de esqueleto wither. Aperte &eR&r para ver a receita e &eU&r para essências aceitas.", "", "Objetivo: fazer 1 Gerador de Almalio."]
 	quest.4E1A5BC4C2C764F2.title: "Altar de Despertar"
 	quest.4E1A5BC4C2C764F2.quest_subtitle: "Despertar"
 	quest.4E1A5BC4C2C764F2.quest_desc: ["O &eAltar de Despertar&r transforma itens de Suprêmio na versão desperta com ajuda de &ePedestal de Despertar&r e &eRecipiente de Essência&r.", "", "Ele fabrica &eBloco de Suprêmio Desperto&r, a melhoria desperta e ferramentas e armaduras despertas. Aperte &eR&r no altar e &eU&r para ver as receitas.", "", "Objetivo: fazer 1 Altar de Despertar."]
@@ -1496,7 +1496,7 @@
 	quest.600B5D3FC38B3A5B.title: "Bloco de ferro"
 	quest.600B5D3FC38B3A5B.quest_subtitle: "Meta medida"
 	quest.600B5D3FC38B3A5B.quest_desc: ["Hora de provar a farm pronta. Cada &e9 pepitas&r viram 1 lingote, e &e9 lingotes&r fecham &e1 bloco de ferro&r (81 pepitas).", "", "Jogue as pepitas em uma &ebacia&r sob uma &eprensa&r (&aCreate 2: fábrica&r e &aCreate 3: latão&r) para compactar tudo sozinho.", "", "Objetivo: 1 bloco de ferro."]
-	chapter.59B16EFED3B88CFD.title: "Farm de bichos"
+	chapter.59B16EFED3B88CFD.title: "Farm de animais"
 	chapter.59B16EFED3B88CFD.chapter_subtitle: ["Animais, monstros e XP líquido em uma fábrica só", "Comece quando tiver diamante"]
 	quest.2DC270F15618991A.title: "O projeto"
 	quest.2DC270F15618991A.quest_subtitle: "Leia antes"
@@ -1505,14 +1505,14 @@
 	quest.6236C8ABBDBFAAF6.quest_desc: ["Ala dos animais: 1 modelo nível 2, 1 &eFazenda de Animais de Planície&r, 1 baú do Sophisticated Storage com &eMódulo de Funil&r e 1 &eVentilador&r com fogueira.", "", "Ala dos monstros e XP: 1 &eJaula de Contenção de Ferro&r, 1 fazenda de caverna nível 2, 1 baú com funil, 2 &eTanques de Fluido&r, 1 &eRalo&r, 1 &eBico&r, 1 &eBomba&r, canos, &eBacia&r e &ePrensa&r.", "", "Clique em &aConcluir&r."]
 	quest.4DAA4A66F9CCA59B.title: "Rede de captura"
 	quest.4DAA4A66F9CCA59B.quest_subtitle: "Easy Mob Farm"
-	quest.4DAA4A66F9CCA59B.quest_desc: ["A &eRede de Captura Duradoura&r guarda um bicho em um &eCartão de Captura de Mob&r ao clicar nele. Passe o mouse no cartão no inventário para ver o nome.", "", "Receita: uma guia (lead), um fio e uma pena. Há redes melhores: &eJaula de Contenção de Ferro&r, &eCristal de Ligação Místico&r e &eCorrente de Ligação do Vazio&r (aperte &eU&r no JEI).", "", "Objetivo: fazer a Rede de Captura Duradoura."]
-	quest.77693C5EABE4B5C0.title: "Fazenda de bicho"
-	quest.77693C5EABE4B5C0.quest_subtitle: "Drops sem bicho solto"
-	quest.77693C5EABE4B5C0.quest_desc: ["Faça o &eModelo de Fazenda de Mobs (Nível 0)&r (6 lingotes de cobre, 1 vidro e 1 funil) e junte na mesa com ovo, grama, trigo, sementes de trigo, uma flor, terra e uma pena.", "", "Coloque no chão, abra com o botão direito e ponha o cartão no espaço do bicho. Há outros tipos no JEI.", "", "Objetivo: fazer a Fazenda de Animais de Planície."]
+	quest.4DAA4A66F9CCA59B.quest_desc: ["A &eRede de Captura Duradoura&r guarda um animal em um &eCartão de Captura de Mob&r ao clicar nele. Passe o mouse no cartão no inventário para ver o nome.", "", "Receita: uma guia (lead), um fio e uma pena. Há redes melhores: &eJaula de Contenção de Ferro&r, &eCristal de Ligação Místico&r e &eCorrente de Ligação do Vazio&r (aperte &eU&r no JEI).", "", "Objetivo: fazer a Rede de Captura Duradoura."]
+	quest.77693C5EABE4B5C0.title: "Fazenda de animais"
+	quest.77693C5EABE4B5C0.quest_subtitle: "Drops sem animal solto"
+	quest.77693C5EABE4B5C0.quest_desc: ["Faça o &eModelo de Fazenda de Mobs (Nível 0)&r (6 lingotes de cobre, 1 vidro e 1 funil) e junte na mesa com ovo, grama, trigo, sementes de trigo, uma flor, terra e uma pena.", "", "Coloque no chão, abra com o botão direito e ponha o cartão no espaço do animal. Há outros tipos no JEI.", "", "Objetivo: fazer a Fazenda de Animais de Planície."]
 	quest.5B4BEAE764529F66.title: "Fazenda de monstros"
 	quest.5B4BEAE764529F66.quest_desc: ["A &eFazenda de Caverna de Monstros da Planície&r é feita com o mesmo modelo de nível 0, mais líquen brilhante, teia, ouro, argila e pedra.", "", "Aperte &eR&r no item para ver a receita e &eU&r nos itens da fazenda para ver os drops.", "", "Objetivo: fazer a Fazenda de Caverna de Monstros da Planície."]
 	quest.26D706CA18886782.title: "Melhorias da fazenda"
-	quest.26D706CA18886782.quest_desc: ["As melhorias vão no espaço de &eMelhoria&r da fazenda. O &eAprimoramento de Experiência&r faz a fazenda coletar orbes de experiência como frascos.", "", "Receita: 4 lápis-lazúli e 1 quartzo. A dica do item mostra a chance e o mínimo de experiência que o bicho precisa dar.", "", "Objetivo: fazer o Aprimoramento de Experiência."]
+	quest.26D706CA18886782.quest_desc: ["As melhorias vão no espaço de &eMelhoria&r da fazenda. O &eAprimoramento de Experiência&r faz a fazenda coletar orbes de experiência como frascos.", "", "Receita: 4 lápis-lazúli e 1 quartzo. A dica do item mostra a chance e o mínimo de experiência que o animal precisa dar.", "", "Objetivo: fazer o Aprimoramento de Experiência."]
 	quest.30FBDF6639ED570E.title: "Fazendas nível 2"
 	quest.30FBDF6639ED570E.quest_subtitle: "Ala dos animais"
 	quest.30FBDF6639ED570E.quest_desc: ["O nível 0 leva &e300 s&r (5 minutos) por ciclo; o nível 1 cai para &e272,7 s&r; o nível 2 baixa para &e250 s&r (24 ticks/s), sem nada do Nether.", "", "Use um modelo na fazenda de animais e outro na de monstros. Aperte &eR&r no item.", "", "Objetivo: 2 modelos de fazenda de mobs (nível 2)."]
@@ -1783,7 +1783,7 @@
 	quest.5B7FA431FCA96E9D.quest_desc: ["O &eMoog's Voyager Structures&r espalha mais de 100 estruturas pequenas pelo mundo: casas, poços, ilhas flutuantes e muito mais.", "", "Objetivo: achar três estruturas diferentes e clicar em &aConcluir&r."]
 	quest.2BEDE7C4AEFC5ABF.title: "Torre do mago"
 	quest.2BEDE7C4AEFC5ABF.quest_subtitle: "Torres e ruínas"
-	quest.2BEDE7C4AEFC5ABF.quest_desc: ["O &eStructory Towers&r espalha torres pelo mundo. A &etorre do mago&r aparece em florestas.", "", "Entre com cuidado: pode ter &cbichos&r no caminho.", "", "Objetivo: achar a torre do mago."]
+	quest.2BEDE7C4AEFC5ABF.quest_desc: ["O &eStructory Towers&r espalha torres pelo mundo. A &etorre do mago&r aparece em florestas.", "", "Entre com cuidado: pode ter &ccriaturas&r no caminho.", "", "Objetivo: achar a torre do mago."]
 	quest.394247738FB30054.title: "Acampamento"
 	quest.394247738FB30054.quest_desc: ["O &eExplorify&r traz acampamentos, mausoléus e torres de vigia pelo mundo.", "", "O &eacampamento&r aparece em biomas de taigas durante a sua exploração.", "", "Objetivo: achar um acampamento."]
 	quest.26E7AC659E8C7E0E.title: "Mansão velha"
@@ -1855,7 +1855,7 @@
 	quest.6E9DF870F1EE70DB.quest_desc: ["O &eDungeons and Taverns&r espalha &etavernas&r pelo mundo inteiro, com construções de vários tipos de madeira.", "", "Ao encontrar uma pelo caminho, entre, converse e veja o que há lá dentro.", "", "Objetivo: achar uma taverna."]
 	quest.5C0144FA3796F319.title: "Masmorra"
 	quest.5C0144FA3796F319.quest_subtitle: "YUNG's Better Dungeons"
-	quest.5C0144FA3796F319.quest_desc: ["As pequenas salas de monstro ficaram maiores e mudam conforme o bicho: zumbi, esqueleto ou aranha. Você pode achar uma andando por cavernas e minas.", "", "Cuidado com o &egerador de monstros&r no centro: quebre com uma picareta ou ilumine tudo com tochas antes de abrir os baús.", "", "Objetivo: achar uma sala de monstros reformada."]
+	quest.5C0144FA3796F319.quest_desc: ["As pequenas salas de monstro ficaram maiores e mudam conforme o monstro: zumbi, esqueleto ou aranha. Você pode achar uma andando por cavernas e minas.", "", "Cuidado com o &egerador de monstros&r no centro: quebre com uma picareta ou ilumine tudo com tochas antes de abrir os baús.", "", "Objetivo: achar uma sala de monstros reformada."]
 	quest.0554847C6B75FAFD.title: "Mina abandonada"
 	quest.0554847C6B75FAFD.quest_desc: ["As minas abandonadas mudam conforme o bioma: de gelo, deserto, selva, cogumelo, mesa e outros. Para entrar, ache a boca na superfície ou cave até cruzar com uma.", "", "Leve tochas e uma picareta para iluminar o caminho e não se perder no escuro.", "", "Objetivo: achar uma mina abandonada."]
 	quest.78C7BB77263FD95E.title: "Artefato"
@@ -1886,7 +1886,7 @@
 	chapter.668FEB750E511442.chapter_subtitle: ["Do portal aos perigos e estruturas do mundo de fogo", "Comece depois de ir ao Nether"]
 	quest.6C16BE86ABE1EF4C.title: "Portal de obsidiana"
 	quest.6C16BE86ABE1EF4C.quest_subtitle: "Comece por aqui"
-	quest.6C16BE86ABE1EF4C.quest_desc: ["Além do mundo normal, há outros &emundos&r com bichos e itens próprios. Leve &ecomida&r, arma, armadura e blocos. &cNão durma em cama no Nether:&r ela explode.", "", "A moldura do portal usa &eobsidiana&r: 4 blocos de largura por 5 de altura, sem os 4 cantos. Faça obsidiana com água em lava parada e quebre com picareta de &ediamante&r.", "", "Objetivo: 10 obsidianas."]
+	quest.6C16BE86ABE1EF4C.quest_desc: ["Além do mundo normal, há outros &emundos&r com criaturas e itens próprios. Leve &ecomida&r, arma, armadura e blocos. &cNão durma em cama no Nether:&r ela explode.", "", "A moldura do portal usa &eobsidiana&r: 4 blocos de largura por 5 de altura, sem os 4 cantos. Faça obsidiana com água em lava parada e quebre com picareta de &ediamante&r.", "", "Objetivo: 10 obsidianas."]
 	quest.7849B1E04DA7A9A4.title: "Isqueiro"
 	quest.7849B1E04DA7A9A4.quest_desc: ["O &eisqueiro&r acende a moldura do portal: aperte o botão direito na obsidiana de baixo da moldura.", "", "Aperte &eR&r no item no JEI para ver a receita.", "", "Objetivo: fazer um isqueiro."]
 	quest.29026A4FF6CEB946.title: "Entrar no Nether"
@@ -1923,7 +1923,7 @@
 	chapter.2D417A57637F292D.chapter_subtitle: ["Explore a floresta e vença os primeiros chefes", "Comece quando tiver diamante"]
 	quest.4CF77308F69DB2E6.title: "A Twilight Forest"
 	quest.4CF77308F69DB2E6.quest_subtitle: "Comece por aqui"
-	quest.4CF77308F69DB2E6.quest_desc: ["{image:twilightforest:textures/item/naga_scale.png width:32 height:32 align:center}", "", "A &eTwilight Forest&r é uma floresta em eterno pôr do sol, cheia de estruturas, bichos novos e chefes em sequência.", "", "Algumas estruturas têm uma barreira mágica: você precisa vencer o chefe anterior para abrir. Siga a ordem deste capítulo.", "", "&cLeve comida, cama e armadura: é fácil se perder.&r", "", "Clique em &aConcluir&r."]
+	quest.4CF77308F69DB2E6.quest_desc: ["{image:twilightforest:textures/item/naga_scale.png width:32 height:32 align:center}", "", "A &eTwilight Forest&r é uma floresta em eterno pôr do sol, cheia de estruturas, criaturas novas e chefes em sequência.", "", "Algumas estruturas têm uma barreira mágica: você precisa vencer o chefe anterior para abrir. Siga a ordem deste capítulo.", "", "&cLeve comida, cama e armadura: é fácil se perder.&r", "", "Clique em &aConcluir&r."]
 	quest.7F94D60B33668C50.title: "Entrar no crepúsculo"
 	quest.7F94D60B33668C50.quest_desc: ["Faça uma poça de &eágua&r em um buraco no chão, com &eterra&r em volta, e coloque &eflores&r, grama ou outras plantas ao redor.", "", "Depois jogue um &ediamante&r na água usando a tecla &eQ&r. Se o portal não abrir, confira a terra e as plantas.", "", "Objetivo: entrar na Twilight Forest."]
 	quest.2C80CC49B4FBC637.title: "Livro da cozinha"
@@ -2045,7 +2045,7 @@
 	chapter.62BEA1E66A80BAE3.chapter_subtitle: ["Ilhas flutuantes e três masmorras", "Comece depois de ir ao Nether"]
 	quest.2DAF4161918683F6.title: "Mundo do Aether"
 	quest.2DAF4161918683F6.quest_subtitle: "Comece por aqui"
-	quest.2DAF4161918683F6.quest_desc: ["{image:aether:textures/item/materials/zanite_gemstone.png width:32 height:32 align:center}", "", "O &eAether&r é um mundo de ilhas flutuantes sobre as nuvens, com bichos mansos, ferramentas próprias, armaduras e três masmorras com chefes.", "", "Aqui tudo fica no alto e os minérios têm nomes novos: &eAmbrósio&r, &eZanita&r e &eGravitita&r.", "", "Clique em &aConcluir&r."]
+	quest.2DAF4161918683F6.quest_desc: ["{image:aether:textures/item/materials/zanite_gemstone.png width:32 height:32 align:center}", "", "O &eAether&r é um mundo de ilhas flutuantes sobre as nuvens, com animais mansos, ferramentas próprias, armaduras e três masmorras com chefes.", "", "Aqui tudo fica no alto e os minérios têm nomes novos: &eAmbrósio&r, &eZanita&r e &eGravitita&r.", "", "Clique em &aConcluir&r."]
 	quest.6B1A452EC3CA1779.title: "Chegar no Aether"
 	quest.6B1A452EC3CA1779.quest_desc: ["Faça uma moldura de &eglowstone&r no formato do portal do Nether e jogue um &ebalde de água&r dentro para acender o portal.", "", "&cCuidado:&r as ilhas flutuam sobre o vazio, então ande agachado (&eShift&r) nas bordas. O &eLivro de Lore&r explica itens do mod (aperte &eR&r nele no JEI para fazer outro).", "", "Objetivo: entrar no Aether."]
 	quest.787B744669ADA254.title: "Ferramentas do céu"
@@ -2058,7 +2058,7 @@
 	quest.745C241BECCB4616.quest_subtitle: "Mansos e perigosos"
 	quest.745C241BECCB4616.quest_desc: ["As &emoas&r dão pulos no ar (azul 3, branca 4, &emoa preta&r 8) e viram montaria com uma &esela&r.", "", "Choque um ovo (o &eOvo de Moa Preto&r é raro) na &eIncubadora&r com &eTocha de Ambrósio&r (aperte &eR&r no JEI). O filhote come &ePétala de Aechor&r.", "", "Objetivo: incubar uma moa."]
 	quest.4D3D7F2DF8702746.title: "Porco voador"
-	quest.4D3D7F2DF8702746.quest_desc: ["O &ePhyg&r é um porco com asas que vive nas ilhas flutuantes do Aether. Ele é um dos bichos mansos desse mundo.", "", "Quando encontrar um &ePhyg&r, coloque uma &esela&r nele usando o botão direito para montar.", "", "Objetivo: montar em um phyg."]
+	quest.4D3D7F2DF8702746.quest_desc: ["O &ePhyg&r é um porco com asas que vive nas ilhas flutuantes do Aether. Ele é um dos animais mansos desse mundo.", "", "Quando encontrar um &ePhyg&r, coloque uma &esela&r nele usando o botão direito para montar.", "", "Objetivo: montar em um phyg."]
 	quest.621DB70B35FFD020.title: "Vila do Aether"
 	quest.621DB70B35FFD020.quest_subtitle: "Aether Villages"
 	quest.621DB70B35FFD020.quest_desc: ["O addon &eAether Villages&r adiciona uma &ecidadela&r grande às ilhas flutuantes do Aether, com moradores e baús para explorar.", "", "Procure essa construção enquanto anda pelas ilhas acima das nuvens.", "", "Objetivo: achar a cidadela do Aether."]
@@ -2076,7 +2076,7 @@
 	quest.3B59C0915AC3B81C.quest_subtitle: "Masmorra de bronze"
 	quest.3B59C0915AC3B81C.quest_desc: ["A &eMasmorra de Bronze&r é a primeira do Aether. &cCuidado:&r as salas têm armadilhas, então leve armadura boa, comida e uma picareta.", "", "O chefe &eSlider&r desliza pela sala: desvie dos avanços, troque de ferramenta se o jogo avisar e use a &eChave de Bronze&r no &eBaú do Tesouro&r.", "", "Objetivo: derrotar o Slider."]
 	quest.242726B82D0C75B9.title: "Martelo dos deuses"
-	quest.242726B82D0C75B9.quest_desc: ["O &eMartelo de Kingbdogz&r pode ser achado na &eMasmorra de Bronze&r. Vale guardar essa arma depois de enfrentar a primeira masmorra, pois ela atira projéteis pesados nos bichos.", "", "Objetivo: ter o martelo."]
+	quest.242726B82D0C75B9.quest_desc: ["O &eMartelo de Kingbdogz&r pode ser achado na &eMasmorra de Bronze&r. Vale guardar essa arma depois de enfrentar a primeira masmorra, pois ela atira projéteis pesados nos inimigos.", "", "Objetivo: ter o martelo."]
 	quest.4AF87777C727F2E1.title: "Rainha Valquíria"
 	quest.4AF87777C727F2E1.quest_subtitle: "Masmorra de prata"
 	quest.4AF87777C727F2E1.quest_desc: ["Na &eMasmorra de Prata&r, leve armadura boa, escudo, comida, poções de cura e a &eLança de Valquíria&r pega na de bronze.", "", "Derrote a &eRainha Valquíria&r pela &eChave de Prata&r do &eBaú do Tesouro&r; lá também há &ePedra de Regeneração&r e equipamento de Valquíria.", "", "Objetivo: derrotar a Rainha Valquíria."]
@@ -2089,7 +2089,7 @@
 	quest.31D66D09635F63A8.quest_desc: ["A &eArmadura de Fênix&r vem da &eMasmorra de Ouro&r. Com o conjunto completo, você ganha resistência ao fogo e consegue nadar na lava.", "", "&cCuidado:&r ficar na água por tempo suficiente transforma a armadura em obsidiana.", "", "Objetivo: conseguir a armadura de fênix."]
 	quest.2831C726BF3D218F.title: "Sobre o Deep Aether"
 	quest.2831C726BF3D218F.quest_subtitle: "Comece por aqui"
-	quest.2831C726BF3D218F.quest_desc: ["{image:deep_aether:textures/item/skyjade.png width:32 height:32 align:center}", "", "O &eDeep Aether&r adiciona ao Aether &ebiomas novos&r, bichos, um metal chamado &eJade Celeste&r, uma masmorra de latão e armaduras.", "", "Tudo fica no mesmo mundo do Aether: basta entrar pelo mesmo portal.", "", "Clique em &aConcluir&r."]
+	quest.2831C726BF3D218F.quest_desc: ["{image:deep_aether:textures/item/skyjade.png width:32 height:32 align:center}", "", "O &eDeep Aether&r adiciona ao Aether &ebiomas novos&r, criaturas, um metal chamado &eJade Celeste&r, uma masmorra de latão e armaduras.", "", "Tudo fica no mesmo mundo do Aether: basta entrar pelo mesmo portal.", "", "Clique em &aConcluir&r."]
 	quest.7F196CDEA0EFD4D5.title: "Explorar o Aether"
 	quest.7F196CDEA0EFD4D5.quest_desc: ["Explore o Aether e visite todos os biomas: os de skyroot do Aether original (Floresta, Bosque, Campo e Mata de Skyroot) e os do Deep Aether (Floresta Brilhariso, Campos de Lavandérea, Floresta Brilhariso Azul, Floresta Brilhariso Mítica e Bosque Dourado).", "", "Ao completar a lista, você libera a conquista &aAtrações Paradisíacas&r.", "", "Objetivo: visitar todos os biomas do Aether."]
 	quest.3DD8B31C11C50716.title: "Skyjade"
@@ -2243,7 +2243,7 @@
 	quest.2BF59C25B1CFA6A9.quest_subtitle: "Dungeons and Taverns"
 	quest.2BF59C25B1CFA6A9.quest_desc: ["Várias estruturas do &eDungeons and Taverns&r espalhadas pelo mundo guardam um &eminichefe&r forte.", "", "Você precisa vencer cada um deles pelo menos uma vez. O próprio jogo registra seu progresso sozinho.", "", "Objetivo: matar todos os minichefes."]
 	quest.1CC03AE1679F7062.title: "Câmaras de desafio"
-	quest.1CC03AE1679F7062.quest_desc: ["São salas com &eGeradores do Desafio&r que colocam ondas de bichos para você enfrentar.", "", "Vença todas as ondas para ganhar &eChaves do Desafio&r e abrir os cofres do local.", "", "Objetivo: achar uma câmara de desafio."]
+	quest.1CC03AE1679F7062.quest_desc: ["São salas com &eGeradores do Desafio&r que colocam ondas de monstros para você enfrentar.", "", "Vença todas as ondas para ganhar &eChaves do Desafio&r e abrir os cofres do local.", "", "Objetivo: achar uma câmara de desafio."]
 	quest.6EAA7D65C829EAEC.title: "Cavaleiro de ferro"
 	quest.6EAA7D65C829EAEC.quest_subtitle: "Mowzie's Mobs"
 	quest.6EAA7D65C829EAEC.quest_desc: ["O &eForjonauta Férreo&r (Ferrous Wroughtnaut) guarda uma câmara de ferro em qualquer bioma do mundo normal.", "", "&cPerigo:&r ele ataca com um machado grande, então cuidado com os golpes e lute com a vida cheia.", "", "Objetivo: matar o Ferrous Wroughtnaut."]
@@ -2299,7 +2299,7 @@
 	quest.7A42585F4AF7197D.title: "Duelo de atiradores"
 	quest.7A42585F4AF7197D.quest_desc: ["Para completar este desafio, você precisa acertar e matar um esqueleto usando uma &eflecha&r a longa distância.", "", "Afaste-se pelo menos 50 blocos do alvo antes de disparar o tiro fatal.", "", "Objetivo: ganhar a conquista Duelo de atiradores."]
 	quest.436330D8E0315AAE.title: "Dois a dois"
-	quest.436330D8E0315AAE.quest_desc: ["Faça filhotes de todos os bichos do Minecraft que podem cruzar para completar toda a lista de criação.", "", "Confira a conquista para acompanhar quais animais ainda faltam cruzar.", "", "Objetivo: ganhar a conquista De dois em dois."]
+	quest.436330D8E0315AAE.quest_desc: ["Faça filhotes de todos os animais do Minecraft que podem cruzar para completar toda a lista de criação.", "", "Confira a conquista para acompanhar quais animais ainda faltam cruzar.", "", "Objetivo: ganhar a conquista De dois em dois."]
 	quest.4E05536216CE0D3C.title: "Dieta balanceada"
 	quest.4E05536216CE0D3C.quest_desc: ["Experimente todas as comidas que existem no Minecraft, inclusive aquelas que fazem mal ao personagem.", "", "Tenha cuidado especial na hora de comer a &cBatata Venenosa&r e o &cOlho de Aranha&r.", "", "Objetivo: ganhar a conquista Uma dieta equilibrada."]
 	quest.7D39318A46A4A28E.title: "Totem da imortalidade"
@@ -2324,114 +2324,114 @@
 	quest.16BEF048B367C870.quest_desc: ["Construa uma linha automatizada do Create para produzir &eMecanismos de Precisão&r sozinha, pois fazer tudo à mão leva horas.", "", "Use a tecla &eW&r no item para abrir o Ponder e ver como funciona a montagem.", "", "Objetivo: 64 Mecanismos de Precisão."]
 	quest.583A36E73CF8DE32.title: "Como chegamos aqui"
 	quest.583A36E73CF8DE32.quest_subtitle: "Desafio supremo"
-	quest.583A36E73CF8DE32.quest_desc: ["Ative todos os efeitos do Minecraft no seu personagem ao mesmo tempo.", "", "Este é o desafio mais difícil do jogo, então planeje com calma o uso de poções, &esinalizador&r e bichos.", "", "Objetivo: ganhar a conquista A que ponto chegamos?."]
+	quest.583A36E73CF8DE32.quest_desc: ["Ative todos os efeitos do Minecraft no seu personagem ao mesmo tempo.", "", "Este é o desafio mais difícil do jogo, então planeje com calma o uso de poções, &esinalizador&r e animais.", "", "Objetivo: ganhar a conquista A que ponto chegamos?."]
 	chapter.4A5D3D49CA855AC6.title: "Troféus e cartas"
-	chapter.4A5D3D49CA855AC6.chapter_subtitle: ["Uma estátua e uma carta de cada bicho"]
+	chapter.4A5D3D49CA855AC6.chapter_subtitle: ["Uma estátua e uma carta de cada criatura"]
 	quest.6DBD8BB3E0BCCDA1.title: "Como conseguir troféus"
 	quest.6DBD8BB3E0BCCDA1.quest_subtitle: "Comece por aqui"
-	quest.6DBD8BB3E0BCCDA1.quest_desc: ["Todo bicho que &evocê&r mata pode soltar um &etroféu&r: uma estátua dele para enfeitar a base.", "", "A chance é de &e2 em 100&r nos bichos comuns e de &e20 em 100&r nos chefes. O &eDragão do Ender&r sempre solta. O encantamento &ePilhagem&r aumenta a chance.", "", "Clique em &aConcluir&r."]
+	quest.6DBD8BB3E0BCCDA1.quest_desc: ["Todo animal ou monstro que &evocê&r mata pode soltar um &etroféu&r: uma estátua dele para enfeitar a base.", "", "A chance é de &e2 em 100&r nas criaturas comuns e de &e20 em 100&r nos chefes. O &eDragão do Ender&r sempre solta. O encantamento &ePilhagem&r aumenta a chance.", "", "Clique em &aConcluir&r."]
 	quest.2329B630BD5AA6CF.title: "Primeiro troféu"
-	quest.2329B630BD5AA6CF.quest_desc: ["Uma farm de bichos em que você dá o golpe final junta troféus bem mais rápido.", "", "Objetivo: ter 1 troféu de qualquer bicho."]
+	quest.2329B630BD5AA6CF.quest_desc: ["Uma farm de animais em que você dá o golpe final junta troféus bem mais rápido.", "", "Objetivo: ter 1 troféu de qualquer criatura."]
 	quest.4FE9F93C58B07CB6.title: "Troféu de item"
 	quest.4FE9F93C58B07CB6.quest_desc: ["Também dá para fazer o troféu de um &eitem&r, para expor algo raro sem guardar em baú.", "", "Aperte &eU&r no troféu dentro do JEI para ver a receita. Leva pepitas de ferro, pó de redstone e o item que você quer mostrar.", "", "Clique em &aConcluir&r."]
-	quest.6B8C8D55A9D59592.title: "Cartas de bicho"
+	quest.6B8C8D55A9D59592.title: "Cartas de criaturas"
 	quest.6B8C8D55A9D59592.quest_subtitle: "Easy Mob Farm"
-	quest.6B8C8D55A9D59592.quest_desc: ["Todo bicho que &evocê&r mata tem &e10 em 100&r de chance de soltar o &eCartão de Captura&r dele. Na pescaria, a chance é de &e15 em 100&r.", "", "Poucos cartões vêm &ebrilhantes&r: 1 em 100. Esses valem guardar.", "", "Objetivo: conseguir seu primeiro cartão."]
+	quest.6B8C8D55A9D59592.quest_desc: ["Todo animal ou monstro que &evocê&r mata tem &e10 em 100&r de chance de soltar o &eCartão de Captura&r dele. Na pescaria, a chance é de &e15 em 100&r.", "", "Poucos cartões vêm &ebrilhantes&r: 1 em 100. Esses valem guardar.", "", "Objetivo: conseguir seu primeiro cartão."]
 	quest.567C0E4DE9A80686.title: "Fichário de cartas"
 	quest.567C0E4DE9A80686.quest_desc: ["O &eFichário de cartas&r guarda a coleção em um item só. Leva &ecouro&r, &elinha&r e um &elivro&r; aperte &eR&r nele no JEI para ver a receita.", "", "Também existem o fichário do &eNether&r, com pó de blaze, e o do &eEnd&r, com pérola do ender.", "", "Objetivo: fazer o Fichário de cartas."]
 	chapter.5907BF64BF87173C.title: "Zoológico"
-	chapter.5907BF64BF87173C.chapter_subtitle: ["Todos os bichos do pack, até os perigosos"]
+	chapter.5907BF64BF87173C.chapter_subtitle: ["Todos os animais do pack, até os perigosos"]
 	quest.126CF2440561A7F1.title: "Como funciona"
 	quest.126CF2440561A7F1.quest_subtitle: "Coleção"
-	quest.126CF2440561A7F1.quest_desc: ["Todos os bichos do pack, até os perigosos. Todas as missões deste capítulo são opcionais e cada uma dá uma sacola.  Passe o mouse nas tarefas para ver o nome de cada coisa.  Clique em &aConcluir&r."]
+	quest.126CF2440561A7F1.quest_desc: ["Todos os animais do pack, até os perigosos. Todas as missões deste capítulo são opcionais e cada uma dá uma sacola.  Passe o mouse nas tarefas para ver o nome de cada coisa.  Clique em &aConcluir&r."]
 	quest.1E5BC11813936B9C.title: "ad_astra"
-	quest.1E5BC11813936B9C.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.1E5BC11813936B9C.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (12)."]
 	quest.33D1BDF58436C5B7.title: "Adorable Hamster Pets"
-	quest.33D1BDF58436C5B7.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (1)."]
+	quest.33D1BDF58436C5B7.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (1)."]
 	quest.6C1A69412F0AA664.title: "The Aether 1"
-	quest.6C1A69412F0AA664.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.6C1A69412F0AA664.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (12)."]
 	quest.0DDEE9729CB1B9D8.title: "The Aether 2"
-	quest.0DDEE9729CB1B9D8.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (8)."]
+	quest.0DDEE9729CB1B9D8.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (8)."]
 	quest.674117A3F34BE9F1.title: "Aquaculture 2"
-	quest.674117A3F34BE9F1.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (3)."]
+	quest.674117A3F34BE9F1.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (3)."]
 	quest.4106030E791BEA2A.title: "Aquamirae"
-	quest.4106030E791BEA2A.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (11)."]
+	quest.4106030E791BEA2A.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (11)."]
 	quest.60B3E09BA8F27655.title: "Artifacts"
-	quest.60B3E09BA8F27655.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (1)."]
+	quest.60B3E09BA8F27655.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (1)."]
 	quest.71B39BC8295D1FBE.title: "[Let's Do] Camping"
-	quest.71B39BC8295D1FBE.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (1)."]
+	quest.71B39BC8295D1FBE.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (1)."]
 	quest.02C672402B1DF752.title: "Create Confectionery"
-	quest.02C672402B1DF752.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (1)."]
+	quest.02C672402B1DF752.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (1)."]
 	quest.61AEBA860BC87140.title: "Creeper Overhaul 1"
-	quest.61AEBA860BC87140.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.61AEBA860BC87140.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (12)."]
 	quest.1256E2BB244F22C5.title: "Creeper Overhaul 2"
-	quest.1256E2BB244F22C5.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (4)."]
+	quest.1256E2BB244F22C5.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (4)."]
 	quest.66FE333647E90E70.title: "Critters and Companions 1"
-	quest.66FE333647E90E70.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.66FE333647E90E70.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (12)."]
 	quest.745D71C748721B6B.title: "Critters and Companions 2"
-	quest.745D71C748721B6B.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (4)."]
+	quest.745D71C748721B6B.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (4)."]
 	quest.782FD0F282737ED7.title: "Deep Aether"
-	quest.782FD0F282737ED7.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (5)."]
+	quest.782FD0F282737ED7.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (5)."]
 	quest.34382CE0DE1F0329.title: "Deeper and Darker"
-	quest.34382CE0DE1F0329.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (11)."]
+	quest.34382CE0DE1F0329.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (11)."]
 	quest.5BAB89D1559E1EF3.title: "Archies Dinosaurs"
-	quest.5BAB89D1559E1EF3.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (7)."]
+	quest.5BAB89D1559E1EF3.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (7)."]
 	quest.217B6290802461D2.title: "Friends and Foes"
-	quest.217B6290802461D2.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.217B6290802461D2.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (12)."]
 	quest.6D6AC1598052417F.title: "Galosphere"
-	quest.6D6AC1598052417F.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (6)."]
+	quest.6D6AC1598052417F.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (6)."]
 	quest.1B2C21C455F99D7C.title: "Guard Villagers"
-	quest.1B2C21C455F99D7C.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (1)."]
+	quest.1B2C21C455F99D7C.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (1)."]
 	quest.33095BA660A6D5F9.title: "Pigeon"
-	quest.33095BA660A6D5F9.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (1)."]
+	quest.33095BA660A6D5F9.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (1)."]
 	quest.5CC244EC4953751C.title: "[Let's Do] Meadow"
-	quest.5CC244EC4953751C.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (2)."]
+	quest.5CC244EC4953751C.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (2)."]
 	quest.0E87369F33BAA9E2.title: "Minecraft 1"
-	quest.0E87369F33BAA9E2.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.0E87369F33BAA9E2.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (12)."]
 	quest.18487AD2CA360F4E.title: "Minecraft 2"
-	quest.18487AD2CA360F4E.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.18487AD2CA360F4E.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (12)."]
 	quest.6EBE21471C0F8971.title: "Minecraft 3"
-	quest.6EBE21471C0F8971.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.6EBE21471C0F8971.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (12)."]
 	quest.1C13B32C416A5BFE.title: "Minecraft 4"
-	quest.1C13B32C416A5BFE.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.1C13B32C416A5BFE.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (12)."]
 	quest.009A6DAB5A300CC1.title: "Mowzie's Mobs"
-	quest.009A6DAB5A300CC1.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.009A6DAB5A300CC1.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (12)."]
 	quest.7BF3876560ACA496.title: "Naturalist 1"
-	quest.7BF3876560ACA496.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.7BF3876560ACA496.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (12)."]
 	quest.6951171FA20555FF.title: "Naturalist 2"
-	quest.6951171FA20555FF.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.6951171FA20555FF.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (12)."]
 	quest.7D9A4D3BC47499A9.title: "Naturalist 3"
-	quest.7D9A4D3BC47499A9.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.7D9A4D3BC47499A9.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (12)."]
 	quest.027C7D0AE9F98721.title: "Naturalist 4"
-	quest.027C7D0AE9F98721.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (11)."]
+	quest.027C7D0AE9F98721.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (11)."]
 	quest.06D54FB9F37F6C57.title: "Supplementaries"
-	quest.06D54FB9F37F6C57.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (2)."]
+	quest.06D54FB9F37F6C57.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (2)."]
 	quest.051555077EFA7120.title: "Neo Tinkers'"
-	quest.051555077EFA7120.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (4)."]
+	quest.051555077EFA7120.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (4)."]
 	quest.1E0090A89BCD870D.title: "The Twilight Forest 1"
-	quest.1E0090A89BCD870D.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.1E0090A89BCD870D.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (12)."]
 	quest.657225E57E7CB126.title: "The Twilight Forest 2"
-	quest.657225E57E7CB126.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.657225E57E7CB126.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (12)."]
 	quest.44EC439641431910.title: "The Twilight Forest 3"
-	quest.44EC439641431910.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.44EC439641431910.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (12)."]
 	quest.49F8D91EC9BD941E.title: "The Twilight Forest 4"
-	quest.49F8D91EC9BD941E.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.49F8D91EC9BD941E.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (12)."]
 	quest.1F947489AAAEFAEF.title: "The Twilight Forest 5"
-	quest.1F947489AAAEFAEF.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (3)."]
+	quest.1F947489AAAEFAEF.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (3)."]
 	quest.08983651FDF062D3.title: "The Undergarden 1"
-	quest.08983651FDF062D3.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.08983651FDF062D3.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (12)."]
 	quest.0FAEE80B86DF71DF.title: "The Undergarden 2"
-	quest.0FAEE80B86DF71DF.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (10)."]
+	quest.0FAEE80B86DF71DF.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (10)."]
 	quest.6FECF39BB9B39882.title: "Variants and Ventures"
-	quest.6FECF39BB9B39882.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (4)."]
+	quest.6FECF39BB9B39882.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (4)."]
 	quest.6ED95DE50C2C996C.title: "[Let's Do] Vinery"
-	quest.6ED95DE50C2C996C.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (2)."]
+	quest.6ED95DE50C2C996C.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (2)."]
 	quest.11D5B6A383B36AAD.title: "[Let's Do] Wilder Nature 1"
-	quest.11D5B6A383B36AAD.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (12)."]
+	quest.11D5B6A383B36AAD.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (12)."]
 	quest.42AA93F65BA63B09.title: "[Let's Do] Wilder Nature 2"
-	quest.42AA93F65BA63B09.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (4)."]
+	quest.42AA93F65BA63B09.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (4)."]
 	quest.6F8054D901E1399F.title: "YUNG's Cave Biomes"
-	quest.6F8054D901E1399F.quest_desc: ["Cada missão tem os bichos de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada bicho da lista (2)."]
+	quest.6F8054D901E1399F.quest_desc: ["Cada missão tem os animais de um mod. Mire em cada um e espere 1 segundo, de perto, para a tarefa contar.", "", "Objetivo: olhar para cada animal da lista (2)."]
 	chapter.111A41E1ACDC4A89.title: "Gourmet"
 	chapter.111A41E1ACDC4A89.chapter_subtitle: ["Uma de cada comida"]
 	quest.0C5FF53C7B98A218.title: "Como funciona"
