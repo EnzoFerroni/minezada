@@ -66,5 +66,5 @@ curl -fsSL https://raw.githubusercontent.com/EnzoFerroni/minezada/main/logs.sh |
 ---
 
 <div align="center">
-<sub><a href="docs/hospedar.md">Hospedar</a> · <a href="docs/README.md">Documentação</a> · <a href="https://github.com/EnzoFerroni/minezada/issues/new/choose">Relatar problema</a> · <a href="LICENSE">Licença MIT</a></sub>
+<sub><a href="docs/esquemas.md">Esquemas para construir</a> · <a href="docs/hospedar.md">Hospedar</a> · <a href="docs/README.md">Documentação</a> · <a href="https://github.com/EnzoFerroni/minezada/issues/new/choose">Relatar problema</a> · <a href="LICENSE">Licença MIT</a></sub>
 </div>
