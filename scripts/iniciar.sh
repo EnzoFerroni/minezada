@@ -72,8 +72,20 @@ main() {
       case "$(uname -s)" in Darwin) os=mac ;; *) os=linux ;; esac
       case "$(uname -m)" in arm64|aarch64) arch=aarch64 ;; *) arch=x64 ;; esac
       rm -rf "$tools/jdk" "$tools/jre"; mkdir -p "$tools/jdk"
-      curl -fsSL "https://api.adoptium.net/v3/binary/latest/25/ga/$os/$arch/jdk/hotspot/normal/eclipse" \
-        | tar -xz -C "$tools/jdk" --strip-components 1 || die "Download do Java falhou."
+      # Versao e SHA-256 fixos, a mesma no iniciar.ps1. Atualizar:
+      # https://api.adoptium.net/v3/assets/latest/25/hotspot?image_type=jdk&vendor=eclipse
+      jdk_versao=25.0.5.1_2
+      case "$os-$arch" in
+        mac-aarch64) jdk_sha=248353ea41be39d5d2c1c67c7ce0ae4d1668966aacd0c5308464bc1be42f677b ;;
+        mac-x64) jdk_sha=b4b96fb7b9babd1b4faab1238e1835d0d7dd77b0690d220643c749a9ac00db36 ;;
+        linux-aarch64) jdk_sha=c37879e0d08eeb1baa69fcbb7758cd455b7b1c0ceab1e2a136ccb1713c530984 ;;
+        *) jdk_sha=760f91b22c3efc9bd1b64ff950598231be82928cc807e30691a0e7a2995a62c0 ;;
+      esac
+      curl -fsSL "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-${jdk_versao/_/%2B}/OpenJDK25U-jdk_${arch}_${os}_hotspot_$jdk_versao.tar.gz" \
+        -o "$tools/jdk.tgz" || die "Download do Java falhou."
+      [ "$(sha256 "$tools/jdk.tgz")" = "$jdk_sha" ] || { rm -f "$tools/jdk.tgz"; die "Checksum do Java nao confere; nada foi instalado."; }
+      tar -xzf "$tools/jdk.tgz" -C "$tools/jdk" --strip-components 1 || die "Nao deu para extrair o Java (disco cheio?)."
+      rm -f "$tools/jdk.tgz"
     fi
     JAVA="$jdk"
     java_ok "$JAVA" || die "Java nao instalado. Veja docs/hospedar.md"
@@ -87,6 +99,9 @@ main() {
     echo "Instalando NeoForge $neo..."
     curl -fsSL "https://maven.neoforged.net/releases/net/neoforged/neoforge/$neo/neoforge-$neo-installer.jar" \
       -o "$server/neoforge-installer.jar" || die "Download do NeoForge falhou (sem internet?)."
+    # Hash gravado pelo montar-pack quando a versao do NeoForge muda.
+    [ "$neo $(sha256 "$server/neoforge-installer.jar")" = "$(tr -d '\r' < "$root/modpack/neoforge.sha256")" ] \
+      || { rm -f "$server/neoforge-installer.jar"; die "Checksum do NeoForge nao confere; nada foi instalado."; }
     (cd "$server" && "$JAVA" -jar neoforge-installer.jar --installServer . >/dev/null) || die "Instalacao do NeoForge falhou."
     rm -f "$server/neoforge-installer.jar" "$server/neoforge-installer.jar.log"
   fi

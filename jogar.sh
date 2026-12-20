@@ -6,7 +6,6 @@ set -Eeuo pipefail
 # BASH_SUBSHELL evita repetir a mensagem quando a falha e dentro de $( ).
 trap '[ "$BASH_SUBSHELL" -gt 0 ] || printf "\nERRO: a instalacao parou e nada seu foi apagado.\nConfira a internet e se ha 4 GB livres no disco, e rode o comando de novo. Se repetir, mande para o host uma foto desta janela.\n" >&2' ERR
 # No CI o GITHUB_TOKEN evita o limite de acessos da API (o jogador nao tem e nao precisa).
-gh_auth=(); [ -n "${GITHUB_TOKEN:-}" ] && gh_auth=(-H "Authorization: Bearer $GITHUB_TOKEN")
 # --abrir: modo do atalho Minezada, que baixa este script a cada abertura. Sem perguntas; so refaz o launcher e a
 # instancia se mudaram.
 atalho=0; [ "${1:-}" != "--abrir" ] || atalho=1
@@ -18,8 +17,12 @@ fork_repo="Diegiwg/PrismLauncher-Cracked"
 fork_url="https://github.com/$fork_repo/releases/download/11.1.1/PrismLauncher-macOS-11.1.1.zip"
 fork_sha="f99e61328f1c9ed07788badc0e67277481309a0a2b97b8583bba4f89143aeb6c"
 # Linux: AppImage do fork (mesma versao) e pasta onde o jogar.sh guarda os launchers que baixa.
-case "$(uname -m)" in aarch64|arm64) lx_arch=aarch64; fork_sha_linux="ed2545077823e9fc851c7d7d255ad0c50281633ae52c16e69513a1c9d11ad97b" ;;
-  *) lx_arch=x86_64; fork_sha_linux="653e05238b93b784f3ebb766c5ca348a100a9d6c256435684f1412eb0b292c7c" ;; esac
+# Prism oficial: mesma regra (versao fixa com SHA-256). So baixa quem ainda nao tem o Prism.
+prism_versao="12.0.0"
+prism_url="https://github.com/PrismLauncher/PrismLauncher/releases/download/$prism_versao"
+prism_sha="b39642404030a6200d3b064a5975a47c3dc32bc863e13554c46149a79d6b808b"
+case "$(uname -m)" in aarch64|arm64) lx_arch=aarch64; prism_sha_linux="0a9e5abb2869155f76f9a54c272593816710d747ee2939c4384f63c5706b9a4d"; fork_sha_linux="ed2545077823e9fc851c7d7d255ad0c50281633ae52c16e69513a1c9d11ad97b" ;;
+  *) lx_arch=x86_64; prism_sha_linux="272c0a3278a8035dd3fcee9dc124783cc27d4c8b9f820684704034b0786b6863"; fork_sha_linux="653e05238b93b784f3ebb766c5ca348a100a9d6c256435684f1412eb0b292c7c" ;; esac
 lx_dir="$HOME/.local/share/minezada"
 flatpak_id="org.prismlauncher.PrismLauncher"
 
@@ -44,12 +47,12 @@ else
   case "$resp" in [nN]*) original=0 ;; *) original=1 ;; esac
 fi
 
-# Baixa o zip do Prism ($1) para a pasta $2; com $3, so instala se o SHA-256 bater.
+# Baixa o zip do Prism ($1) para a pasta $2; so instala se o SHA-256 ($3) bater.
 baixar_prism_mac() {
   local tmp
   tmp="$(mktemp -d)"
   curl -fsSL "$1" -o "$tmp/prism.zip"
-  if [ -n "${3:-}" ] && [ "$(shasum -a 256 "$tmp/prism.zip" | awk '{print $1}')" != "$3" ]; then
+  if [ "$(shasum -a 256 "$tmp/prism.zip" | awk '{print $1}')" != "$3" ]; then
     rm -rf "$tmp"; echo "ERRO: o launcher baixado nao confere (checksum). Avise o Enzo."; exit 1
   fi
   # Extrai antes de apagar o launcher atual: disco cheio ou zip ruim nao deixa o jogador sem nada.
@@ -69,10 +72,7 @@ if [ "$(uname -s)" = "Darwin" ]; then
     for d in "/Applications/Prism Launcher.app" "$HOME/Applications/Prism Launcher.app"; do [ -d "$d" ] && app="$d"; done
     if [ -z "$app" ]; then
       echo "Instalando o Prism Launcher..."
-      url="$(curl -fsSL ${gh_auth[@]+"${gh_auth[@]}"} https://api.github.com/repos/PrismLauncher/PrismLauncher/releases/latest \
-        | grep -o 'https://[^"]*PrismLauncher-macOS-[0-9.]*\.zip' | head -n 1)" || true
-      [ -n "$url" ] || { echo "ERRO: o GitHub nao respondeu (limite de acessos da rede). Espere uns minutos e rode de novo."; exit 1; }
-      baixar_prism_mac "$url" "$HOME/Applications"
+      baixar_prism_mac "$prism_url/PrismLauncher-macOS-$prism_versao.zip" "$HOME/Applications" "$prism_sha"
       app="$HOME/Applications/Prism Launcher.app"
     fi
   else
@@ -109,11 +109,11 @@ else
     prism="$lx_dir/PrismLauncher.AppImage"
     if [ ! -f "$prism" ]; then
       echo "Instalando o Prism Launcher..."
-      url="$(curl -fsSL ${gh_auth[@]+"${gh_auth[@]}"} https://api.github.com/repos/PrismLauncher/PrismLauncher/releases/latest \
-        | grep -o "https://[^\"]*PrismLauncher-Linux-$lx_arch\.AppImage\"" | head -n 1 | tr -d '"')" || true
-      [ -n "$url" ] || { echo "ERRO: o GitHub nao respondeu (limite de acessos da rede). Espere uns minutos e rode de novo."; exit 1; }
       mkdir -p "$lx_dir"
-      curl -fsSL "$url" -o "$prism.tmp"; mv -f "$prism.tmp" "$prism"; chmod +x "$prism"
+      curl -fsSL "$prism_url/PrismLauncher-Linux-$lx_arch.AppImage" -o "$prism.tmp"
+      [ "$(sha256sum "$prism.tmp" | awk '{print $1}')" = "$prism_sha_linux" ] \
+        || { rm -f "$prism.tmp"; echo "ERRO: o launcher baixado nao confere (checksum). Avise o Enzo."; exit 1; }
+      mv -f "$prism.tmp" "$prism"; chmod +x "$prism"
     fi
   fi
   # AppImage sem FUSE (comum em distro nova): extrai e roda.

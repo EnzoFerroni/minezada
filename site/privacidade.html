@@ -7,6 +7,7 @@
 <style>
 body { margin: 0 auto; max-width: 720px; padding: 24px; font: 18px/1.5 ui-monospace, monospace; color: #3f3f3f; background: #c6c6c6; }
 h1 { font-size: 24px; }
+h2 { font-size: 20px; }
 </style>
 </head>
 <body>
@@ -15,9 +16,18 @@ h1 { font-size: 24px; }
 guardar o mundo do jogo no Google Drive do dono do servidor.</p>
 <p>Ele pede apenas o acesso <code>drive.file</code>: lê e grava somente os arquivos que ele mesmo criou (a cópia do
 mundo). Não vê nenhum outro arquivo do Drive.</p>
-<p>Nenhum dado é enviado a terceiros, vendido ou usado para outra finalidade. Não há coleta de dados de quem joga.</p>
-<p>A página da Minezada mostra o nick de quem está jogando no momento. Para não aparecer, desligue "Permitir listagem em
-servidores" nas opções online do jogo.</p>
+<p>O app não vende os dados nem usa para outra finalidade.</p>
+<h2>O que o jogo envia</h2>
+<p>Ao abrir, o jogo envia ao dono do servidor as peças do computador: processador, memória, vídeo, espaço livre, sistema
+e tela. Vão junto o perfil de gráfico, a memória do jogo, a versão do pack, os avisos de atraso e se a última partida travou.</p>
+<p>O envio leva um número aleatório, sem nick, nome ou pastas. Só o dono vê, pelo bot do Discord. O dado some depois de
+90 dias sem novo envio. Para desligar, crie um arquivo vazio chamado <code>sem-envio.txt</code> na pasta
+<code>.minecraft</code> da instância.</p>
+<h2>O que a página mostra</h2>
+<p>A página é pública. Ela mostra o nick, o identificador da conta no jogo e os números de cada jogador: horas, mortes, missões, conquistas e
+outros. O mapa pode mostrar as construções, os bichos com o nome do dono, onde cada um saiu do jogo, as mortes e os portais.</p>
+<p>O nick de quem está jogando no momento também aparece. Para sair dessa lista, desligue "Permitir listagem em
+servidores" nas opções online do jogo. Para sair do resto, peça ao dono do servidor.</p>
 <p>Para remover o acesso: <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
 <p><a href="./">Voltar para a página da Minezada</a></p>
 </body>
