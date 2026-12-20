@@ -43,6 +43,7 @@ jobs:
           neo="$(sed -n 's/^neoforge = "\(.*\)"/\1/p' modpack/pack/pack.toml)"
           mkdir -p server && cd server
           curl -fsSL --retry 5 --retry-all-errors "https://maven.neoforged.net/releases/net/neoforged/neoforge/$neo/neoforge-$neo-installer.jar" -o installer.jar
+          [ "$neo $(sha256sum installer.jar | cut -d' ' -f1)" = "$(cat ../modpack/neoforge.sha256)" ] || { echo "::error::checksum do NeoForge nao confere"; exit 1; }
           java -jar installer.jar --installServer . > /dev/null
           unzip -o -q -j ../modpack/minezada-prism.zip .minecraft/packwiz-installer-bootstrap.jar .minecraft/packwiz-installer.jar -d .
           # Ate 3 tentativas: o Modrinth e o CurseForge as vezes demoram (522, 429); o packwiz continua de onde parou.

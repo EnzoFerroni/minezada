@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Testa no Linux o download de verdade dos launchers pelo jogar.sh, em um HOME falso e sem Prism instalado:
-# o Prism oficial (AppImage da release mais nova) e o de conta offline (AppImage fixo, conferido pelo SHA-256).
+# o Prism oficial (AppImage fixo, conferido pelo SHA-256) e o de conta offline (AppImage fixo, conferido pelo SHA-256).
 # Confere que cada AppImage e um executavel que roda (--version, sem tela). Nao abre o jogo.
 set -euo pipefail
 raiz="$(cd "$(dirname "$0")/../.." && pwd)"
