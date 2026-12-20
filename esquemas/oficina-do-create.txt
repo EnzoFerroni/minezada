@@ -1,0 +1,117 @@
+# Oficina para as primeiras maquinas do Create. A porta fica na frente (norte).
+# Dentro sobra um vao livre de 7x5, com 4 de altura.
+p = minecraft:stone_bricks
+c = minecraft:spruce_planks
+t = minecraft:stripped_spruce_log[axis=y]
+h = minecraft:stripped_spruce_log[axis=x]
+v = minecraft:glass
+a = create:andesite_casing
+d = minecraft:spruce_door[facing=south,half=lower,hinge=left]
+e = minecraft:spruce_door[facing=south,half=upper,hinge=left]
+l = minecraft:lantern[hanging=true]
+n = minecraft:deepslate_tile_stairs[facing=south]
+s = minecraft:deepslate_tile_stairs[facing=north]
+k = minecraft:deepslate_tiles
+
+# chao
+camada
+...........
+.ppppppppp.
+.pcccccccp.
+.pcccccccp.
+.pcaaaaacp.
+.pcccccccp.
+.pcccccccp.
+.ppppppppp.
+...........
+
+# paredes
+camada
+...........
+.tppcdcppt.
+.p.......p.
+.p.......p.
+.p.......p.
+.p.......p.
+.p.......p.
+.tpppppppt.
+...........
+
+camada
+...........
+.tvvcecvvt.
+.c.......c.
+.v.......v.
+.v.......v.
+.v.......v.
+.c.......c.
+.tvvcccvvt.
+...........
+
+camada
+...........
+.tvvcccvvt.
+.c.......c.
+.v.......v.
+.v.......v.
+.v.......v.
+.c.......c.
+.tvvcccvvt.
+...........
+
+# vigas e beiral
+camada
+nnnnnnnnnnn
+.hhhhhhhhh.
+.c.......c.
+.c.......c.
+.c.l...l.c.
+.c.......c.
+.c.......c.
+.hhhhhhhhh.
+sssssssssss
+
+# telhado
+camada
+...........
+nnnnnnnnnnn
+.c.......c.
+.c.......c.
+.chhhhhhhc.
+.c.......c.
+.c.......c.
+sssssssssss
+...........
+
+camada
+...........
+...........
+nnnnnnnnnnn
+.c.......c.
+.c.......c.
+.c.......c.
+sssssssssss
+...........
+...........
+
+camada
+...........
+...........
+...........
+nnnnnnnnnnn
+.c.......c.
+sssssssssss
+...........
+...........
+...........
+
+camada
+...........
+...........
+...........
+...........
+kkkkkkkkkkk
+...........
+...........
+...........
+...........
