@@ -100,7 +100,7 @@ O mundo maior demora mais para subir ao Drive no `stop` e para baixar no próxim
   verificação em duas etapas ligada no GitHub** e não dê acesso de escrita a ninguém. O `main` é protegido: ninguém
   consegue force push ou apagar o branch.
 - Vazou um segredo do Drive? Token novo no túnel da Cloudflare e no playit.
-- Downloads com checksum e versão fixa: launcher sem original, cloudflared, playit e packwiz-installer. Os mods vêm
+- Downloads com checksum e versão fixa: launcher (no Windows, o Prism oficial vem do winget), Java, NeoForge, cloudflared, playit e packwiz-installer. Os mods vêm
   com hash conferido pelo packwiz. A cada push no pack, a Action **Servidor de teste** sobe o servidor e o jogo no
   GitHub e avisa se algo falhar.
 - Outras Actions: **Lint e segredos** (PSScriptAnalyzer nos `.ps1`, gitleaks em todo o histórico e a lista de dados

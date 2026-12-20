@@ -213,6 +213,14 @@ Write-Host "`nMudancas desde o pack anterior: $(if (-not ($saiu + $entrou)) { 'n
 $saiu | ForEach-Object { Write-Host "  - $_" }
 $entrou | ForEach-Object { Write-Host "  + $_" }
 
+# Hash do instalador do NeoForge, que o iniciar confere antes de rodar. So muda junto com a versao.
+$neoSoma = Join-Path $root 'modpack/neoforge.sha256'
+if (-not (Test-Path $neoSoma) -or -not (Get-Content $neoSoma -Raw).StartsWith("$neo ")) {
+    $neoJar = Join-Path $tmp 'neoforge-installer.jar'
+    Tentar { Invoke-WebRequest "https://maven.neoforged.net/releases/net/neoforged/neoforge/$neo/neoforge-$neo-installer.jar" -OutFile $neoJar -UseBasicParsing }
+    Escrever $neoSoma "$neo $(Sha256 $neoJar)`n"
+}
+
 # Formato packwiz em modpack/pack: o Prism le pelo link raw do GitHub a cada abertura e sincroniza os mods.
 $utf8 = New-Object Text.UTF8Encoding $false
 function Escrever($caminho, $texto) { [IO.File]::WriteAllText($caminho, $texto.Replace("`r`n", "`n"), $utf8) }

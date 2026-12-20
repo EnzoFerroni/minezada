@@ -427,8 +427,12 @@ if (-not (Java-Ok $cfg.JAVA)) {
         $zip = Join-Path $tools 'jdk.zip'; $tmp = Join-Path $tools 'jdk-tmp'
         Remove-Item -Recurse -Force $tmp, (Join-Path $tools 'jdk') -ErrorAction SilentlyContinue
         # curl: mostra a barra do download.
-        & curl.exe -fL --progress-bar -o $zip 'https://api.adoptium.net/v3/binary/latest/25/ga/windows/x64/jdk/hotspot/normal/eclipse'
+        # Versao e SHA-256 fixos, a mesma no iniciar.sh.
+        & curl.exe -fL --progress-bar -o $zip 'https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5.1%2B2/OpenJDK25U-jdk_x64_windows_hotspot_25.0.5.1_2.zip'
         if ($LASTEXITCODE) { throw 'O Java nao baixou. Confira a internet e rode de novo.' }
+        if ((Get-FileHash $zip -Algorithm SHA256).Hash -ne '849d380ab0a64d9098e7d3a2de28beb73841c3b255c8284f019ccd8748c5eb5b') {
+            Remove-Item $zip; throw 'Checksum do Java nao confere; nada foi instalado.'
+        }
         New-Item -ItemType Directory $tmp | Out-Null
         & $tar -xf $zip -C $tmp
         Move-Item (Get-ChildItem $tmp -Directory | Select-Object -First 1).FullName (Join-Path $tools 'jdk')
@@ -456,6 +460,10 @@ if (-not $Rodar) {
         Write-Host "Instalando NeoForge $neo..."
         $inst = Join-Path $server 'neoforge-installer.jar'
         Invoke-WebRequest "https://maven.neoforged.net/releases/net/neoforged/neoforge/$neo/neoforge-$neo-installer.jar" -OutFile $inst
+        # Hash gravado pelo montar-pack quando a versao do NeoForge muda.
+        if ("$neo $((Get-FileHash $inst -Algorithm SHA256).Hash)" -ne (Get-Content (Join-Path $root 'modpack/neoforge.sha256') -Raw).Trim()) {
+            Remove-Item $inst; throw 'Checksum do NeoForge nao confere; nada foi instalado.'
+        }
         Push-Location $server
         & $cfg.JAVA -jar $inst --installServer . | Out-Null
         $ok = -not $LASTEXITCODE
