@@ -3,7 +3,7 @@
 $ErrorActionPreference = 'Stop'
 $arq = Join-Path $PSScriptRoot '..\montar-pack.ps1'
 $ast = [Management.Automation.Language.Parser]::ParseFile($arq, [ref]$null, [ref]$null)
-$ast.FindAll({ param($n) $n -is [Management.Automation.Language.FunctionDefinitionAst] -and $n.Name -in 'Comparar-Versao', 'Na-Faixa' }, $true) |
+$ast.FindAll({ param($n) $n -is [Management.Automation.Language.FunctionDefinitionAst] -and $n.Name -in 'Comparar-Versao', 'Na-Faixa', 'Maduras' }, $true) |
     ForEach-Object { Invoke-Expression $_.Extent.Text }
 
 $erros = 0
@@ -27,5 +27,15 @@ Conferir 'varias faixas' (Na-Faixa '3.1' '[1,2),[3,4)') $true
 Conferir 'qualquer' (Na-Faixa '9' '*') $true
 Conferir 'versao solta aceita tudo' (Na-Faixa '0.1' '1.0') $true
 Conferir 'espaco na faixa' (Na-Faixa '21.1.215' '[21.1.0, 22)') $true
+# Trava de 7 dias: datas em texto (Modrinth no PS 5.1) e em DateTime (PS 7).
+$diasMin = 7
+$agora = [DateTime]::UtcNow
+$lista = @([pscustomobject]@{ id = 'nova'; d = $agora.AddDays(-2).ToString('o') }, [pscustomobject]@{ id = 'quase'; d = $agora.AddDays(-6.9) },
+    [pscustomobject]@{ id = 'velha'; d = $agora.AddDays(-7.1).ToString('o') }, [pscustomobject]@{ id = 'antiga'; d = $agora.AddDays(-90) })
+Conferir 'so as de 7 dias ou mais' (@(Maduras $lista 'd' 'id' $null 'teste').id -join ',') 'velha,antiga'
+Conferir 'a que o pack ja usa fica' (@(Maduras $lista 'd' 'id' 'nova' 'teste').id -join ',') 'nova,velha,antiga'
+Conferir 'so versao nova: nada serve' @(Maduras $lista[0] 'd' 'id' $null 'teste').Count 0
+$semData = try { [void](Maduras @([pscustomobject]@{ id = 'x'; d = $null }) 'd' 'id' $null 'teste'); 'passou' } catch { 'parou' }
+Conferir 'sem data a montagem para' $semData 'parou'
 if ($erros) { exit 1 }
 Write-Host 'versoes: ok'

@@ -3,6 +3,7 @@
 # Uso: powershell -ExecutionPolicy Bypass -File scripts/montar-pack.ps1 (Mac: pwsh scripts/montar-pack.ps1) [-Versao 1.0.0] [-Atualizar]
 # Versoes fixas: cada mod repete a versao do modpack/pack atual (o link de cada arquivo tem o id da versao); mod novo
 # pega a mais nova. -Atualizar busca a versao mais nova de todos (revise a lista de mudancas antes do push).
+# Trava: so entra versao publicada ha 7 dias ou mais. Conserto urgente: conferir o mod e por a versao em $presas.
 param([string]$Versao = (Get-Date -Format 'yyyy.MM.dd'), [switch]$Atualizar)
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
@@ -35,6 +36,17 @@ function Tentar([scriptblock]$bloco) {
 function Get-Api($path) {
     $r = Tentar { Invoke-WebRequest "$api/$path" -Headers $h -UseBasicParsing }
     @([Text.Encoding]::UTF8.GetString($r.RawContentStream.ToArray()) | ConvertFrom-Json) | ForEach-Object { $_ }
+}
+
+# Trava de 7 dias: conta de autor invadida costuma ser descoberta em poucos dias. Fica a versao que o pack ja usa ($fixa)
+# e as antigas o bastante; as recusadas aparecem no log. Sem data, o cast falha e a montagem para.
+$diasMin = 7
+function Maduras($versoes, $campoData, $campoId, $fixa, $nome) {
+    foreach ($x in $versoes) {
+        $dias = ([DateTime]::UtcNow - ([datetime]$x.$campoData).ToUniversalTime()).TotalDays
+        if ($dias -ge $diasMin -or ($fixa -and "$($x.$campoId)" -eq $fixa)) { $x }
+        else { Write-Host "  $nome $($x.$campoId): publicada ha $([int][math]::Floor($dias)) dia(s), espera completar $diasMin" }
+    }
 }
 
 $filtroMc = 'game_versions=' + [uri]::EscapeDataString("[`"$mc`"]")
@@ -115,10 +127,11 @@ while ($fila.Count) {
     else {
         # Pacotes de recursos e shaders nao tem loader NeoForge: filtra so pela versao do jogo.
         $vs = Get-Api "project/$($p.id)/version?$(if ($p.project_type -eq 'mod' -and -not $dp) { $filtro } else { $filtroMc })"
+        $vs = @(Maduras $vs 'date_published' 'id' $fixas[$p.id] $p.slug)
         $v = ($vs | Where-Object version_type -eq 'release' | Select-Object -First 1)
         if (-not $v) { $v = $vs | Select-Object -First 1 }
     }
-    if (-not $v) { throw "$($p.slug): sem versao para $loader $mc" }
+    if (-not $v) { throw "$($p.slug): sem versao para $loader $mc com $diasMin dias ou mais" }
     $f = $v.files | Where-Object primary | Select-Object -First 1
     if (-not $f) { $f = $v.files[0] }
     $deps = @($v.dependencies | Where-Object { $_.dependency_type -eq 'required' -and $_.project_id } | ForEach-Object project_id) + @($depsExtras[$p.slug] | Where-Object { $_ })
@@ -151,9 +164,10 @@ while ($cfFila.Count) {
         else {
             # Release primeiro; beta so quando o mod nao tem release (Framework do MrCrayfish).
             $arqs = @(Get-Cf "mods/$cid/files?gameVersion=$mc&modLoaderType=6&pageSize=50")
+            $arqs = @(Maduras $arqs 'fileDate' 'id' $fixas[$chave] $m.slug)
             @($arqs | Where-Object releaseType -eq 1) + @($arqs | Where-Object releaseType -eq 2) | Select-Object -First 1
         }
-    if (-not $cf) { throw "$($m.name) (cf:$cid): sem arquivo release para $loader $mc" }
+    if (-not $cf) { throw "$($m.name) (cf:$cid): sem arquivo release para $loader $mc com $diasMin dias ou mais" }
     # Dependencia obrigatoria do CurseForge entra sozinha (se ja vem pelo Modrinth, va para $cfNoModrinth).
     $cf.dependencies | Where-Object { $_.relationType -eq 3 -and "$($_.modId)" -notin $cfIds } | ForEach-Object { $cfIds += "$($_.modId)"; $cfFila.Enqueue("cf:$($_.modId)") }
     $url = if ($cf.downloadUrl) { $cf.downloadUrl } else { "https://edge.forgecdn.net/files/$([math]::Floor($cf.id / 1000))/$($cf.id % 1000)/$([uri]::EscapeDataString($cf.fileName))" }
@@ -199,7 +213,7 @@ foreach ($x in $projs.Values) {
 # NeoForge mais novo que o Prism ja conhece: o meta dele atrasa algumas horas em relacao ao maven,
 # e uma versao que ainda nao esta la faz a instancia falhar ao abrir.
 $metaNeo = [Text.Encoding]::UTF8.GetString((Tentar { Invoke-WebRequest 'https://meta.prismlauncher.org/v1/net.neoforged/index.json' -UseBasicParsing }).RawContentStream.ToArray()) | ConvertFrom-Json
-$neo = ($metaNeo.versions | Where-Object { $_.version -like "$($mc.Substring(2)).*" } | Select-Object -First 1).version  # "21.1.*"
+$neo = (Maduras @($metaNeo.versions | Where-Object { $_.version -like "$($mc.Substring(2)).*" }) 'releaseTime' 'version' $neoAntes 'neoforge' | Select-Object -First 1).version  # "21.1.*"
 # Versao fixa como a dos mods (trocar o NeoForge faz o Prism de quem abre sem o atalho perguntar "Update"). -Atualizar busca a mais nova.
 if ($neoAntes -and -not $Atualizar -and ($metaNeo.versions | Where-Object version -eq $neoAntes)) { $neo = $neoAntes }
 if (-not $neo) { throw "Nenhum NeoForge para $mc no meta do Prism" }

@@ -3308,6 +3308,16 @@ file = "resourcepacks/modo-patinho/pack.mcmeta"
 hash = "6b9c69bb31b28df2f9fda29f5bc8f00053eff4cf3387f168d9f0386a3775a579"
 
 [[files]]
+file = "schematics/minezada-mekanism-torre-de-evaporacao.nbt"
+hash = "2266627971eb5cb650145e82a0223b4eba409bd412d5944fadbcf949a3338c22"
+preserve = true
+
+[[files]]
+file = "schematics/minezada-oficina-do-create.nbt"
+hash = "8dc26f62bf7530da43c155b8cac8d8b63dcf0a939be80d5d7fbca4e90fd22560"
+preserve = true
+
+[[files]]
 file = "schematics/minezada-pedra-sem-fim.nbt"
 hash = "960c3412a3b72f5631a968b91bdc9e5f2d0eccdf935391940743a5895597337b"
 preserve = true
@@ -3319,7 +3329,7 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "f865df6d0b2706439451c6f52f64e911f96590bf999b5258c07ae8f9c9b13671"
+hash = "52a111c4ab8437e581ebc72121ef9807a4e9326b7610d843a353097569ab0835"
 
 [[files]]
 file = "servers.dat"
