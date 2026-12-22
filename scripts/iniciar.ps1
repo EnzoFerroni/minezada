@@ -509,7 +509,9 @@ if (-not $Rodar) {
         # o enviaria por cima do bom. Igual ao iniciar.sh: abre o Drive e espera o Enter.
         $app = "$env:ProgramFiles\Google\Drive File Stream\launch.bat"
         # -Auto logo depois do login: o Drive abre sozinho com o Windows, espera ele em vez de abrir outro.
-        if ($Auto) { for ($i = 0; $i -lt 180 -and -not (Get-Process GoogleDriveFS -ErrorAction SilentlyContinue); $i++) { Start-Sleep 1 } }
+        # Fora do inicio automatico (primeiro byte impar no Gerenciador de Tarefas) ele nao vem: abre logo abaixo.
+        $driveNoLogin = (Get-ItemProperty 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\StartupApproved\Run' -ErrorAction SilentlyContinue).GoogleDriveFS
+        if ($Auto -and -not ($driveNoLogin -and $driveNoLogin[0] % 2)) { for ($i = 0; $i -lt 180 -and -not (Get-Process GoogleDriveFS -ErrorAction SilentlyContinue); $i++) { Start-Sleep 1 } }
         if ($sync -match '\\(Meu|My) Drive\\' -and (Test-Path $app) -and -not (Get-Process GoogleDriveFS -ErrorAction SilentlyContinue)) {
             Write-Host 'O Google Drive estava fechado. Abrindo agora...'
             Mostrar-Progresso 'drive' 8 'Esperando o Google Drive sincronizar (uns 90 s)'
