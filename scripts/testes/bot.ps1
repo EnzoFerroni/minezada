@@ -57,6 +57,16 @@ try {
     [IO.File]::WriteAllText($p, "baixar 40&x=1 0 0 0`n")
     Confere 'formato errado nao vai' '' "$(Ler-Progresso $p)"
 
+    # Token com o Drive fechado: usa a copia local, que nao guarda o texto aberto.
+    $origem = Join-Path $tmp 'drive/bot-host.txt'; $copia = Join-Path $tmp '.bot-host'
+    Confere 'sem Drive e sem copia avisa' 'True' "$(try { Ler-Segredo $origem $copia; $false } catch { "$_" -match 'abra o Google Drive' })"
+    [IO.File]::WriteAllText($origem, "URL=https://x`r`nHOST_TOKEN=abc123`r`n")
+    $null = Ler-Segredo $origem $copia
+    Confere 'copia sem o token aberto' 'False' "$([IO.File]::ReadAllText($copia) -match 'abc123')"
+    [IO.File]::WriteAllText($origem, '')
+    Confere 'arquivo vazio usa a copia' "URL=https://x`r`nHOST_TOKEN=abc123`r`n" (Ler-Segredo $origem $copia)
+    Confere 'sem a unidade usa a copia' "URL=https://x`r`nHOST_TOKEN=abc123`r`n" (Ler-Segredo 'Q:\nao\bot-host.txt' $copia)
+
     # Login do Windows: o bot abre antes de o Drive montar a unidade.
     [IO.File]::WriteAllText((Join-Path $tmp 'config.env'), 'SYNC_DIR="Q:\Nao existe\minezada"')
     $abriu = try { . (Join-Path $tmp 'scripts/bot.ps1'); 'sim' } catch { "nao: $_" }

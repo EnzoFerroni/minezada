@@ -62,6 +62,22 @@ function Ler-Progresso($arquivo) {
     if ("$(Get-Content -LiteralPath $arquivo -Raw -ErrorAction SilentlyContinue)" -notmatch '^([a-z]+) (\d+) (\d+) (\d+) (\d+)\s*$') { return '' }
     "&etapa=$($Matches[1])&pct=$($Matches[2])&feito=$($Matches[3])&total=$($Matches[4])&falta=$($Matches[5])"
 }
+# URL e token do Worker. Com o Drive fechado vale a copia local, que so este usuario do Windows abre (DPAPI).
+function Ler-Segredo($origem, $copia) {
+    if (Test-Path -LiteralPath $origem) {
+        $texto = [IO.File]::ReadAllText($origem)
+        # Arquivo pela metade (Drive sincronizando) nao troca a copia boa.
+        if ($texto -match '(?m)^\s*URL\s*=\s*\S' -and $texto -match '(?m)^\s*HOST_TOKEN\s*=\s*\S') {
+            if ($texto -cne $script:segredo) {
+                ConvertTo-SecureString $texto -AsPlainText -Force | ConvertFrom-SecureString | Set-Content -LiteralPath $copia
+                $script:segredo = $texto
+            }
+            return $texto
+        }
+    }
+    if (-not (Test-Path -LiteralPath $copia)) { throw 'sem bot-host.txt: abra o Google Drive uma vez para criar a copia local.' }
+    [Net.NetworkCredential]::new('', (Get-Content -LiteralPath $copia | ConvertTo-SecureString)).Password
+}
 if ($env:BOT_TESTE) { return }
 
 # PC voltou de uma queda com a trava ainda em nome dele: a sessao caiu sem stop, entao reabre o servidor (uma vez so).
@@ -72,7 +88,7 @@ $mandado = ''; $prog = ''
 while ($true) {
     try {
         $seg = @{}
-        Get-Content (Join-Path $sync 'segredos\bot-host.txt') | Where-Object { $_ -match '^\s*(\w+)\s*=\s*(.+?)\s*$' } | ForEach-Object { $seg[$Matches[1]] = $Matches[2] }
+        (Ler-Segredo "$sync\segredos\bot-host.txt" (Join-Path $root 'server\.bot-host')) -split '\r?\n' | Where-Object { $_ -match '^\s*(\w+)\s*=\s*(.+?)\s*$' } | ForEach-Object { $seg[$Matches[1]] = $Matches[2] }
         $rodando = [bool](Get-NetTCPConnection -LocalPort $Porta -State Listen -ErrorAction SilentlyContinue)
         # Jogadores online pela ultima resposta do 'list' que o iniciar manda a cada 2 min (-1 = nao sei).
         $jogadores = -1
@@ -89,8 +105,9 @@ while ($true) {
                 if ($idade -ge 0 -and $idade -le 200) { $jogadores = [int]$ult.Matches[0].Groups[1].Value }
             }
         }
-        if (-not $conferiuQueda -and ((Get-Date) - $ligado).TotalMinutes -ge 3) {
-            $trava = "$(Get-Content (Join-Path $sync 'host.lock') -Raw -ErrorAction SilentlyContinue)".Trim()
+        # Sem o Drive nao da para ler a trava: confere quando ele abrir.
+        if (-not $conferiuQueda -and ((Get-Date) - $ligado).TotalMinutes -ge 3 -and (Test-Path -LiteralPath $sync)) {
+            $trava = "$(Get-Content "$sync\host.lock" -Raw -ErrorAction SilentlyContinue)".Trim()
             $abrindo = Get-CimInstance Win32_Process -Filter "Name='powershell.exe'" | Where-Object { $_.CommandLine -match 'iniciar\.ps1' }
             if ($trava -ne $env:COMPUTERNAME -or $rodando -or $abrindo) { $conferiuQueda = $true }
             else {
@@ -105,7 +122,7 @@ while ($true) {
         }
         # Voltou de uma queda (trava ainda daqui): nos primeiros 10 min nao diz "fechado", senao o bot oferece a troca de host
         # enquanto esta maquina reabre.
-        if (-not $rodando -and ((Get-Date) - $ligado).TotalMinutes -lt 10 -and "$(Get-Content (Join-Path $sync 'host.lock') -Raw -ErrorAction SilentlyContinue)".Trim() -eq $env:COMPUTERNAME) { Start-Sleep 30; continue }
+        if (-not $rodando -and ((Get-Date) - $ligado).TotalMinutes -lt 10 -and "$(Get-Content "$sync\host.lock" -Raw -ErrorAction SilentlyContinue)".Trim() -eq $env:COMPUTERNAME) { Start-Sleep 30; continue }
         # So o que mudou: cada envio edita a mensagem do Discord.
         $prog = Ler-Progresso (Join-Path $root 'server\logs\.progresso')
         $novo = if ($prog -ne $mandado) { $prog }

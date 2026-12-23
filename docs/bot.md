@@ -42,7 +42,7 @@ O canal so recebe avisos curtos (abrindo, aberto, fechado, caiu), com a opcao do
 Ficam so em `segredos/` no Drive e nos segredos do Worker, nunca no repo:
 - `discord.txt`: `APPLICATION_ID`, `PUBLIC_KEY`, `BOT_TOKEN`, `DONO`, `AMIGOS` (lista inicial; depois a lista fica no KV e muda por `/adicionar` e `/remover`), `CANAL`.
 - `tuya.txt`: `ACCESS_ID`, `ACCESS_SECRET`, `DEVICE_ID` (projeto da Tuya no data center Western America).
-- `bot-host.txt`: `URL` e `HOST_TOKEN` (aleatorio, so o host usa).
+- `bot-host.txt`: `URL` e `HOST_TOKEN` (aleatorio, so o host usa). O `bot.ps1` guarda uma copia em `server/.bot-host`, criptografada para o usuario do Windows, para funcionar com o Drive fechado. Trocou o token: abrir o Drive no PC uma vez.
 
 Mudou o codigo: `npx wrangler deploy` dentro de `bot/`. Comando novo tambem precisa ser registrado uma vez na API do Discord (`POST /applications/APPLICATION_ID/commands`, com `name`, `description` e `type: 1`).
 
