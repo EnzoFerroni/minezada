@@ -69,7 +69,7 @@ function Ler-Segredo($origem, $copia) {
         # Arquivo pela metade (Drive sincronizando) nao troca a copia boa.
         if ($texto -match '(?m)^\s*URL\s*=\s*\S' -and $texto -match '(?m)^\s*HOST_TOKEN\s*=\s*\S') {
             if ($texto -cne $script:segredo) {
-                ConvertTo-SecureString $texto -AsPlainText -Force | ConvertFrom-SecureString | Set-Content -LiteralPath $copia
+                [Net.NetworkCredential]::new('', $texto).SecurePassword | ConvertFrom-SecureString | Set-Content -LiteralPath $copia
                 $script:segredo = $texto
             }
             return $texto
