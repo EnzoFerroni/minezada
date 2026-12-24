@@ -185,7 +185,7 @@ if [ "$(uname -s)" = "Darwin" ] && [ "$(uname -m)" = "arm64" ]; then
     # Reserva: sem o binario ARM, o Intel do Modflared so roda com a Rosetta.
     echo "Instalando a Rosetta (o Mac vai pedir a sua senha)..."
     sudo softwareupdate --install-rosetta --agree-to-license \
-      || echo "AVISO: sem Rosetta. Se o jogo nao conectar, entre em 'Minezada (playit)' na lista de servidores." >&2
+      || echo "AVISO: sem Rosetta. Se o jogo nao conectar, entre em 'Minezada - reserva' na lista de servidores." >&2
   fi
 fi
 for f in servers.dat options.txt; do [ -f "$inst/.minecraft/$f" ] || cp "$tmp/x/.minecraft/$f" "$inst/.minecraft/"; done
