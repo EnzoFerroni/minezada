@@ -298,7 +298,7 @@ $idx += "`n[[files]]`nfile = `"config/bcc-common.toml`"`nhash = `"$(Sha256 (Join
 # sem preserve, entao todo mundo recebe a lista nova a cada abertura (servidor adicionado a mao some).
 # Principal: Cloudflare (HTTPS na 443, passa em rede de faculdade). Reserva: playit (segredos/playit-endereco.txt no Drive).
 function NbtStr($ms, $s) { $b = [Text.Encoding]::UTF8.GetBytes($s); $ms.WriteByte($b.Length -shr 8); $ms.WriteByte($b.Length -band 255); $ms.Write($b, 0, $b.Length) }
-$entradas = @(@('Minezada - principal (passa em rede bloqueada)', $servidor), @('Minezada - reserva (mais rapido, casa)', $tunel), @('Minezada - so quem hospeda', '127.0.0.1'))
+$entradas = @(@('Minezada - principal (passa em rede bloqueada)', $servidor), @('Minezada - reserva (so se a principal falhar)', $tunel), @('Minezada - so quem hospeda', '127.0.0.1'))
 $ms = New-Object IO.MemoryStream
 $ms.WriteByte(10); NbtStr $ms ''                                                                 # compound raiz
 $ms.WriteByte(9); NbtStr $ms 'servers'; $ms.WriteByte(10); $ms.Write([byte[]](0, 0, 0, $entradas.Count), 0, 4)  # lista de compounds
