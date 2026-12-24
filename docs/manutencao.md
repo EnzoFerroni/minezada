@@ -56,7 +56,7 @@ selo fica "ligado" até a próxima consulta do horário.
 
 ## Logs e erros
 
-- **Servidor:** a cada desligamento o iniciar guarda em `logs/AAAAMMDD-HHMM` no Drive o `latest.log`, um `erros.txt` só com as linhas WARN/ERROR/FATAL e os relatórios de crash da sessão (pasta `crash-reports` e `hs_err_pid*.log`). Ficam as 20 sessões mais novas. Se o host cair sem desligar, o log fica em `server/logs` da máquina dele.
+- **Servidor:** a cada desligamento o iniciar guarda em `logs/AAAAMMDD-HHMM` no Drive o `latest.log`, um `erros.txt` só com as linhas WARN/ERROR/FATAL, um `tuneis.txt` (hora em UTC, datacenter de cada entrada pelo playit e quedas dos túneis, sem IP nem token) e os relatórios de crash da sessão (pasta `crash-reports` e `hs_err_pid*.log`). Ficam as 20 sessões mais novas. Se o host cair sem desligar, o log fica em `server/logs` da máquina dele.
 - **Jogo:** quando o jogo de alguém fecha com erro, o Crash Assistant abre uma janela que manda o log e gera um link do mclo.gs. Sem a janela, o comando de logs do README faz o mesmo.
 
 ## Recomeçar o mundo do zero

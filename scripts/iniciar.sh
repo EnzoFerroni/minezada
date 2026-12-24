@@ -524,7 +524,7 @@ medir() {
   return $r
 }
 
-# Logs da sessao no Drive: latest.log, erros.txt, logs da virada do dia (.log.gz), crash reports e hs_err da sessao (sem inicio: ultimas 12 h).
+# Logs da sessao no Drive: latest.log, erros.txt, tuneis.txt, logs da virada do dia (.log.gz), crash reports e hs_err da sessao (sem inicio: ultimas 12 h).
 guardar_logs() {
   local destino f
   destino="$SYNC_DIR/logs/$(date +%Y%m%d-%H%M)"
@@ -534,6 +534,14 @@ guardar_logs() {
     cp "$server/logs/latest.log" "$destino/" || true
     grep -E '/(WARN|ERROR|FATAL)\]' "$server/logs/latest.log" > "$destino/erros.txt" || true
   fi
+  # Tuneis: so hora, datacenter e queda. O log inteiro tem IP de jogador e token, nao vai para o Drive.
+  {
+    sed -nE -e 's/^([^ ]+) .*New TCP Client.*data_center_id: ([0-9]+).*/\1 playit jogador pelo datacenter \2/p' \
+      -e 's/^([0-9][^ ]+) +(WARN|ERROR) .*/\1 playit \2/p' "$server/logs/playit.log" 2>/dev/null || true
+    sed -nE -e 's/.*"location":"([a-z0-9]+)".*"time":"([^"]+)".*Registered tunnel.*/\2 cloudflare ligado em \1/p' \
+      -e 's/.*"level":"(warn|error)".*"time":"([^"]+)".*/\2 cloudflare \1/p' "$server/logs/cloudflared.log" 2>/dev/null || true
+  } > "$destino/tuneis.txt"
+  [ -s "$destino/tuneis.txt" ] || rm -f "$destino/tuneis.txt"
   find "$server/crash-reports" "$server" "$server/logs" -maxdepth 1 -type f \( -path "$server/crash-reports/*" -o -name 'hs_err_pid*.log' -o -path "$server/logs/*.log.gz" \) "${novo[@]}" 2>/dev/null |
     while read -r f; do cp "$f" "$destino/" || true; done
   ls -1d "$SYNC_DIR"/logs/*/ 2>/dev/null | sort -r | tail -n +21 | while read -r f; do rm -rf "$f"; done
