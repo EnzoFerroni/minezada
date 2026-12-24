@@ -102,15 +102,15 @@ baixa o `cloudflared` (versão fixa, SHA-256) para `tools/cloudflared` e liga o 
 precisa de saída na porta 7844 (UDP ou TCP), livre em casa.
 
 **2. `molecule-spindle.tun.ply.gg` (túnel playit.gg).** Ligado junto, para quem não conseguir pela
-Cloudflare (entrada **Minezada (playit)**). Usa outra porta, então não passa em rede que só libera
+Cloudflare (entrada **Minezada - reserva**). Usa outra porta, então não passa em rede que só libera
 80/443. O segredo do agente fica em `segredos/playit.txt` e o endereço em `segredos/playit-endereco.txt`, na pasta do
 Drive. Plano grátis: a rota não é garantida para quem está longe.
 
-**Mesma casa.** O host entra por **Minezada (neste computador)** (`127.0.0.1`). Outro computador da mesma
+**Mesma casa.** O host entra por **Minezada - so quem hospeda** (`127.0.0.1`). Outro computador da mesma
 casa entra pelo túnel, como todo mundo (**Minezada**).
 
 **Lista de servidores do jogo.** Vem pronta e se atualiza a cada abertura (packwiz): Minezada
-(principal, pelo túnel da Cloudflare), Minezada (playit) e Minezada (neste computador). Servidor adicionado
+(principal, pelo túnel da Cloudflare), Minezada - reserva (playit) e Minezada - so quem hospeda. Servidor adicionado
 à mão some na próxima abertura. Mudou algum endereço? Troque `$servidor` ou `$tunel` em
 `scripts/montar-pack.ps1` e gere o pack.
 

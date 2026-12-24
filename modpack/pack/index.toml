@@ -3329,8 +3329,8 @@ preserve = true
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "52a111c4ab8437e581ebc72121ef9807a4e9326b7610d843a353097569ab0835"
+hash = "b96be4047a75a2cddd625778a065c054fc06d30732ab020622774fa6f7e3933b"
 
 [[files]]
 file = "servers.dat"
-hash = "81730f57b7db63aee22df6d36a6aa6c4af19be8740b0d9b43227075dd0e492f3"
+hash = "bcdc9f3c0c66357cb95abc1f7a0f40c7ee2d62f07a3f7b0ec8f13492d04b4b19"
