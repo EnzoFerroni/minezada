@@ -874,7 +874,7 @@ finally {
     if ($sync -and (Test-Path (Join-Path $sync 'segredos/dispatch.txt'))) {
         & $cfg.JAVA (Join-Path $PSScriptRoot 'Selo.java') $sync 'desligou' | ForEach-Object { Write-Host $_ }
     }
-    # Logs da sessao no Drive (logs/AAAAMMDD-HHMM): latest.log, logs da virada do dia (.log.gz), crashes e erros.txt so com WARN/ERROR. Guarda as 20 ultimas.
+    # Logs da sessao no Drive (logs/AAAAMMDD-HHMM): latest.log, logs da virada do dia (.log.gz), crashes, erros.txt so com WARN/ERROR e tuneis.txt. Guarda as 20 ultimas.
     if ($sync) {
         try {
             $desde = if ($inicio) { $inicio } else { (Get-Date).AddHours(-12) }
@@ -885,6 +885,19 @@ finally {
                 Copy-Item $ll $dl
                 Select-String -Path $ll -Pattern '/(WARN|ERROR|FATAL)\]' | ForEach-Object Line | Set-Content (Join-Path $dl 'erros.txt')
             }
+            # Tuneis: so hora, datacenter e queda. O log inteiro tem IP de jogador e token, nao vai para o Drive.
+            $rede = @(foreach ($arq in 'playit.log', 'cloudflared.log') {
+                    $a = Join-Path $server "logs\$arq"
+                    if (Test-Path $a) {
+                        switch -Regex (Get-Content $a) {
+                            '^(\S+) .*New TCP Client.*data_center_id: (\d+)' { "$($Matches[1]) playit jogador pelo datacenter $($Matches[2])"; continue }
+                            '^(\d\S+) +(WARN|ERROR) ' { "$($Matches[1]) playit $($Matches[2])"; continue }
+                            '"location":"(\w+)".*"time":"([^"]+)".*Registered tunnel' { "$($Matches[2]) cloudflare ligado em $($Matches[1])"; continue }
+                            '"level":"(warn|error)".*"time":"([^"]+)"' { "$($Matches[2]) cloudflare $($Matches[1])" }
+                        }
+                    }
+                })
+            if ($rede) { Set-Content (Join-Path $dl 'tuneis.txt') $rede }
             @(Get-ChildItem (Join-Path $server 'crash-reports') -ErrorAction SilentlyContinue) + @(Get-ChildItem $server -Filter 'hs_err_pid*.log') + @(Get-ChildItem (Join-Path $server 'logs') -Filter '*.log.gz' -ErrorAction SilentlyContinue) |
                 Where-Object { $_ -and $_.LastWriteTime -ge $desde } | Copy-Item -Destination $dl
             Get-ChildItem (Join-Path $sync 'logs') -Directory | Sort-Object Name -Descending | Select-Object -Skip 20 | Remove-Item -Recurse -Force
