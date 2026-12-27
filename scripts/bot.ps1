@@ -78,12 +78,14 @@ function Ler-Segredo($origem, $copia) {
     if (-not (Test-Path -LiteralPath $copia)) { throw 'sem bot-host.txt: abra o Google Drive uma vez para criar a copia local.' }
     [Net.NetworkCredential]::new('', (Get-Content -LiteralPath $copia | ConvertTo-SecureString)).Password
 }
+# A ultima sessao daqui nao fechou? O iniciar grava "NOME aberto id" ao abrir e "NOME fechado id" no stop. Nao depende do Drive.
+function Caiu-Aqui { "$(Get-Content -LiteralPath (Join-Path $root 'server\.dono-novo') -ErrorAction SilentlyContinue | Select-Object -First 1)" -like "$env:COMPUTERNAME aberto *" }
 if ($env:BOT_TESTE) { return }
 
 # PC voltou de uma queda com a trava ainda em nome dele: a sessao caiu sem stop, entao reabre o servidor (uma vez so).
 # Espera 3 min para o Drive sincronizar a trava e so abre se o tunel disser que nao ha servidor em outra maquina.
 $ligado = Get-Date
-$conferiuQueda = $false
+$conferiuQueda = $false; $abriuDrive = $false
 $mandado = ''; $prog = ''
 while ($true) {
     try {
@@ -105,6 +107,16 @@ while ($true) {
                 if ($idade -ge 0 -and $idade -le 200) { $jogadores = [int]$ult.Matches[0].Groups[1].Value }
             }
         }
+        # Caiu com o Drive fora do inicio automatico: abre ele, senao a conferencia abaixo nunca acontece. 1 min de folga para
+        # ele abrir sozinho com o Windows.
+        if (-not $conferiuQueda -and -not $abriuDrive -and -not $rodando -and ((Get-Date) - $ligado).TotalMinutes -ge 1 -and -not (Test-Path -LiteralPath $sync) -and (Caiu-Aqui)) {
+            $abriuDrive = $true
+            $app = "$env:ProgramFiles\Google\Drive File Stream\launch.bat"
+            if ((Test-Path $app) -and -not (Get-Process GoogleDriveFS -ErrorAction SilentlyContinue)) {
+                Add-Content $log "$(Get-Date -Format s) a sessao caiu sem stop: abrindo o Google Drive"
+                Start-Process -WindowStyle Hidden $app
+            }
+        }
         # Sem o Drive nao da para ler a trava: confere quando ele abrir.
         if (-not $conferiuQueda -and ((Get-Date) - $ligado).TotalMinutes -ge 3 -and (Test-Path -LiteralPath $sync)) {
             $trava = "$(Get-Content "$sync\host.lock" -Raw -ErrorAction SilentlyContinue)".Trim()
@@ -122,7 +134,7 @@ while ($true) {
         }
         # Voltou de uma queda (trava ainda daqui): nos primeiros 10 min nao diz "fechado", senao o bot oferece a troca de host
         # enquanto esta maquina reabre.
-        if (-not $rodando -and ((Get-Date) - $ligado).TotalMinutes -lt 10 -and (Test-Path -LiteralPath $sync) -and "$(Get-Content "$sync\host.lock" -Raw -ErrorAction SilentlyContinue)".Trim() -eq $env:COMPUTERNAME) { Start-Sleep 30; continue }
+        if (-not $rodando -and ((Get-Date) - $ligado).TotalMinutes -lt 10 -and $(if (Test-Path -LiteralPath $sync) { "$(Get-Content "$sync\host.lock" -Raw -ErrorAction SilentlyContinue)".Trim() -eq $env:COMPUTERNAME } else { Caiu-Aqui })) { Start-Sleep 30; continue }
         # So o que mudou: cada envio edita a mensagem do Discord.
         $prog = Ler-Progresso (Join-Path $root 'server\logs\.progresso')
         $novo = if ($prog -ne $mandado) { $prog }
