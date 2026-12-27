@@ -19,12 +19,20 @@ try {
     git -C $origem add . ; git -C $origem @g commit -q -m depois
     powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $host1 'scripts/iniciar.ps1') -Auto -Esperar
     $veio = "$(Get-Content (Join-Path $host1 'scripts/veio.txt') -ErrorAction SilentlyContinue)"
+    # Erro logo no inicio (config.env ilegivel), aberto pelo bot: tem que ficar no bot.log e no progresso.
+    New-Item -ItemType Directory -Force (Join-Path $tmp 'cedo/scripts'), (Join-Path $tmp 'cedo/config.env') | Out-Null
+    Copy-Item (Join-Path $raiz 'scripts/iniciar.ps1') (Join-Path $tmp 'cedo/scripts')
+    powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $tmp 'cedo/scripts/iniciar.ps1') -Auto 2>$null | Out-Null
+    $avisou = "$(Get-Content (Join-Path $tmp 'cedo/server/logs/bot.log') -ErrorAction SilentlyContinue)"
+    $etapa = "$(Get-Content (Join-Path $tmp 'cedo/server/logs/.progresso') -ErrorAction SilentlyContinue)"
 } finally {
     $env:MINEZADA_REEXEC = $reexec
     Remove-Item -Recurse -Force $tmp -ErrorAction SilentlyContinue
 }
 if ($veio -cne 'True True False') { Write-Host "FALHOU: opcoes na versao nova`n esperado: True True False`n veio: $veio"; exit 1 }
 Write-Host 'ok: atualiza e recomeca com as mesmas opcoes'
+if ($avisou -notmatch 'o servidor nao abriu' -or $etapa -notmatch '^erro ') { Write-Host "FALHOU: erro no inicio ficou calado: '$avisou' '$etapa'"; exit 1 }
+Write-Host 'ok: erro no inicio avisa o bot'
 
 # Drive fechado: a letra dele nao existe, e os caminhos nao podem parar o script antes de ele abrir o Drive.
 $ErrorActionPreference = 'Stop'

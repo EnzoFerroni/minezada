@@ -59,7 +59,8 @@ function Desenhar-Barra($etapa, [int]$pct, $texto, [int]$falta) {
 function Fechar-Linha { if ($script:linhaAberta) { Write-Host ''; $script:linhaAberta = $false } }
 # Qualquer erro que para o script depois de comecar a abrir: avisa o bot, guarda o motivo (a janela aberta pelo bot fecha)
 # e segue com o erro normal.
-$comecou = $false; $linhaAberta = $false
+# -Auto (pedido do Discord): ninguem ve a janela, entao avisa qualquer erro desde o inicio.
+$comecou = [bool]$Auto; $linhaAberta = $false
 trap {
     if ($script:comecou) {
         Mostrar-Progresso 'erro' 0 'Nao abriu'
@@ -452,7 +453,7 @@ $neo = [regex]::Match((Get-Content (Join-Path $root 'modpack/pack/pack.toml') -R
 if (-not $neo) { throw 'Versao do NeoForge nao encontrada em modpack/pack/pack.toml.' }
 if (-not $Rodar) {
     # Servidor ja rodando nesta maquina (atalho clicado duas vezes): nao mexe no mundo dele.
-    if (Get-NetTCPConnection -LocalPort $porta -State Listen -ErrorAction SilentlyContinue) { throw "Ja tem um servidor rodando nesta maquina (porta $porta em uso)." }
+    if (Get-NetTCPConnection -LocalPort $porta -State Listen -ErrorAction SilentlyContinue) { $comecou = $false; throw "Ja tem um servidor rodando nesta maquina (porta $porta em uso)." }
     # So daqui em diante e uma abertura: com o servidor ja aberto, o Discord nao recebe nada.
     Mostrar-Progresso 'preparar' 2 'Conferindo os mods'
     # Instalador oficial do NeoForge e packwiz, igual ao iniciar.sh (e ao jogo de cada jogador).
