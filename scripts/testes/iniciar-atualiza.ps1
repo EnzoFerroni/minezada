@@ -25,4 +25,13 @@ try {
 }
 if ($veio -cne 'True True False') { Write-Host "FALHOU: opcoes na versao nova`n esperado: True True False`n veio: $veio"; exit 1 }
 Write-Host 'ok: atualiza e recomeca com as mesmas opcoes'
+
+# Drive fechado: a letra dele nao existe, e os caminhos nao podem parar o script antes de ele abrir o Drive.
+$ErrorActionPreference = 'Stop'
+$livre = [char[]](90..68) | Where-Object { -not (Test-Path "${_}:\") } | Select-Object -First 1
+$sync = "${livre}:\Meu Drive\minezada"; $server = $raiz
+$linhas = @(Get-Content (Join-Path $raiz 'scripts/iniciar.ps1') | Where-Object { $_ -match '^\$(lock|estado|lista) = if \(\$sync\)' })
+if ($linhas.Count -ne 3) { Write-Host "FALHOU: esperava 3 caminhos do Drive, achei $($linhas.Count)"; exit 1 }
+try { $linhas | ForEach-Object { . ([scriptblock]::Create($_)) } } catch { Write-Host "FALHOU: Drive fechado: $_"; exit 1 }
+Write-Host 'ok: Drive fechado nao para o script'
 exit 0

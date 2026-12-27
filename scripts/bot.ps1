@@ -122,7 +122,7 @@ while ($true) {
         }
         # Voltou de uma queda (trava ainda daqui): nos primeiros 10 min nao diz "fechado", senao o bot oferece a troca de host
         # enquanto esta maquina reabre.
-        if (-not $rodando -and ((Get-Date) - $ligado).TotalMinutes -lt 10 -and "$(Get-Content "$sync\host.lock" -Raw -ErrorAction SilentlyContinue)".Trim() -eq $env:COMPUTERNAME) { Start-Sleep 30; continue }
+        if (-not $rodando -and ((Get-Date) - $ligado).TotalMinutes -lt 10 -and (Test-Path -LiteralPath $sync) -and "$(Get-Content "$sync\host.lock" -Raw -ErrorAction SilentlyContinue)".Trim() -eq $env:COMPUTERNAME) { Start-Sleep 30; continue }
         # So o que mudou: cada envio edita a mensagem do Discord.
         $prog = Ler-Progresso (Join-Path $root 'server\logs\.progresso')
         $novo = if ($prog -ne $mandado) { $prog }

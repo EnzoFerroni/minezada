@@ -442,11 +442,12 @@ if (-not (Java-Ok $cfg.JAVA)) {
     $cfg.JAVA = $jdk
 }
 # 4. Pack -> servidor.
+# Sem Join-Path: com o Drive fechado o G: nao existe, e ele pararia o script antes de abrir o Drive (passo 5).
 $sync = $cfg.SYNC_DIR
-$lock = if ($sync) { Join-Path $sync 'host.lock' }
-$estado = if ($sync) { Join-Path $sync 'mundo.tar.gz' }
+$lock = if ($sync) { "$sync\host.lock" }
+$estado = if ($sync) { "$sync\mundo.tar.gz" }
 # Whitelist e admins: lista na pasta do Drive (vale para todos os hosts) ou, sem Drive, no servidor.
-$lista = if ($sync) { Join-Path $sync 'jogadores.txt' } else { Join-Path $server 'jogadores.txt' }
+$lista = if ($sync) { "$sync\jogadores.txt" } else { Join-Path $server 'jogadores.txt' }
 $neo = [regex]::Match((Get-Content (Join-Path $root 'modpack/pack/pack.toml') -Raw), 'neoforge = "(.+?)"').Groups[1].Value
 if (-not $neo) { throw 'Versao do NeoForge nao encontrada em modpack/pack/pack.toml.' }
 if (-not $Rodar) {
