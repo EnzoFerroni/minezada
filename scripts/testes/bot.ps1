@@ -67,6 +67,15 @@ try {
     Confere 'arquivo vazio usa a copia' "URL=https://x`r`nHOST_TOKEN=abc123`r`n" (Ler-Segredo $origem $copia)
     Confere 'sem a unidade usa a copia' "URL=https://x`r`nHOST_TOKEN=abc123`r`n" (Ler-Segredo 'Q:\nao\bot-host.txt' $copia)
 
+    # Queda com o Drive fechado: quem diz que a sessao nao fechou e o server/.dono-novo.
+    $dono = Join-Path $tmp 'server/.dono-novo'
+    New-Item -ItemType Directory -Force (Split-Path $dono) | Out-Null
+    Confere 'nunca hospedou: nao caiu' 'False' "$(Caiu-Aqui)"
+    [IO.File]::WriteAllText($dono, "$env:COMPUTERNAME aberto 1-2`n")
+    Confere 'sessao aberta: caiu' 'True' "$(Caiu-Aqui)"
+    [IO.File]::WriteAllText($dono, "$env:COMPUTERNAME fechado 1-2`n")
+    Confere 'fechou com stop: nao caiu' 'False' "$(Caiu-Aqui)"
+
     # Login do Windows: o bot abre antes de o Drive montar a unidade.
     [IO.File]::WriteAllText((Join-Path $tmp 'config.env'), 'SYNC_DIR="Q:\Nao existe\minezada"')
     $abriu = try { . (Join-Path $tmp 'scripts/bot.ps1'); 'sim' } catch { "nao: $_" }
